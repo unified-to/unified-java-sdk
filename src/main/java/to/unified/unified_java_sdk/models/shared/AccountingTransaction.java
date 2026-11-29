@@ -108,6 +108,13 @@ public class AccountingTransaction {
     @JsonProperty("raw")
     private Map<String, Object> raw;
 
+    /**
+     * Bank reconciliation state of the transaction
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("reconcile_status")
+    private ReconcileStatus reconcileStatus;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("reference")
@@ -188,6 +195,7 @@ public class AccountingTransaction {
             @JsonProperty("payment_terms") @Nullable String paymentTerms,
             @JsonProperty("project_id") @Nullable String projectId,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
+            @JsonProperty("reconcile_status") @Nullable ReconcileStatus reconcileStatus,
             @JsonProperty("reference") @Nullable String reference,
             @JsonProperty("split_account_id") @Nullable String splitAccountId,
             @JsonProperty("status") @Nullable AccountingTransactionStatus status,
@@ -213,6 +221,7 @@ public class AccountingTransaction {
         this.paymentTerms = paymentTerms;
         this.projectId = projectId;
         this.raw = raw;
+        this.reconcileStatus = reconcileStatus;
         this.reference = reference;
         this.splitAccountId = splitAccountId;
         this.status = status;
@@ -233,7 +242,7 @@ public class AccountingTransaction {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -310,6 +319,13 @@ public class AccountingTransaction {
 
     public Optional<Map<String, Object>> raw() {
         return Optional.ofNullable(this.raw);
+    }
+
+    /**
+     * Bank reconciliation state of the transaction
+     */
+    public Optional<ReconcileStatus> reconcileStatus() {
+        return Optional.ofNullable(this.reconcileStatus);
     }
 
     public Optional<String> reference() {
@@ -484,6 +500,15 @@ public class AccountingTransaction {
     }
 
 
+    /**
+     * Bank reconciliation state of the transaction
+     */
+    public AccountingTransaction withReconcileStatus(@Nullable ReconcileStatus reconcileStatus) {
+        this.reconcileStatus = reconcileStatus;
+        return this;
+    }
+
+
     public AccountingTransaction withReference(@Nullable String reference) {
         this.reference = reference;
         return this;
@@ -587,6 +612,7 @@ public class AccountingTransaction {
             Utils.enhancedDeepEquals(this.paymentTerms, other.paymentTerms) &&
             Utils.enhancedDeepEquals(this.projectId, other.projectId) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
+            Utils.enhancedDeepEquals(this.reconcileStatus, other.reconcileStatus) &&
             Utils.enhancedDeepEquals(this.reference, other.reference) &&
             Utils.enhancedDeepEquals(this.splitAccountId, other.splitAccountId) &&
             Utils.enhancedDeepEquals(this.status, other.status) &&
@@ -606,10 +632,10 @@ public class AccountingTransaction {
             exchangeRate, id, lineitems,
             memo, metadata, organizationId,
             paymentMethod, paymentTerms, projectId,
-            raw, reference, splitAccountId,
-            status, subTotalAmount, taxAmount,
-            totalAmount, transactionAt, type,
-            updatedAt);
+            raw, reconcileStatus, reference,
+            splitAccountId, status, subTotalAmount,
+            taxAmount, totalAmount, transactionAt,
+            type, updatedAt);
     }
     
     @Override
@@ -631,6 +657,7 @@ public class AccountingTransaction {
                 "paymentTerms", paymentTerms,
                 "projectId", projectId,
                 "raw", raw,
+                "reconcileStatus", reconcileStatus,
                 "reference", reference,
                 "splitAccountId", splitAccountId,
                 "status", status,
@@ -676,6 +703,8 @@ public class AccountingTransaction {
         private String projectId;
 
         private Map<String, Object> raw;
+
+        private ReconcileStatus reconcileStatus;
 
         private String reference;
 
@@ -791,6 +820,14 @@ public class AccountingTransaction {
             return this;
         }
 
+        /**
+         * Bank reconciliation state of the transaction
+         */
+        public Builder reconcileStatus(@Nullable ReconcileStatus reconcileStatus) {
+            this.reconcileStatus = reconcileStatus;
+            return this;
+        }
+
         public Builder reference(@Nullable String reference) {
             this.reference = reference;
             return this;
@@ -866,10 +903,10 @@ public class AccountingTransaction {
                 exchangeRate, id, lineitems,
                 memo, metadata, organizationId,
                 paymentMethod, paymentTerms, projectId,
-                raw, reference, splitAccountId,
-                status, subTotalAmount, taxAmount,
-                totalAmount, transactionAt, type,
-                updatedAt);
+                raw, reconcileStatus, reference,
+                splitAccountId, status, subTotalAmount,
+                taxAmount, totalAmount, transactionAt,
+                type, updatedAt);
         }
 
     }

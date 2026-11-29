@@ -33,6 +33,7 @@ public enum PatchAccountingTransactionQueryParamFields {
     EXCHANGE_RATE("exchange_rate"),
     STATUS("status"),
     METADATA("metadata"),
+    RECONCILE_STATUS("reconcile_status"),
     RAW("raw");
 
     @JsonValue
