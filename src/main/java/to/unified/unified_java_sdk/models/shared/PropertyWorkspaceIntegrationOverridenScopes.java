@@ -1970,6 +1970,26 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
 
 
     @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_building_read")
+    private String propertyBuildingRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_building_write")
+    private String propertyBuildingWrite;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_charge_read")
+    private String propertyChargeRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_charge_write")
+    private String propertyChargeWrite;
+
+
+    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("property_conversation_read")
     private String propertyConversationRead;
 
@@ -1990,6 +2010,16 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
 
 
     @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_lease_read")
+    private String propertyLeaseRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_lease_write")
+    private String propertyLeaseWrite;
+
+
+    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("property_listing_read")
     private String propertyListingRead;
 
@@ -1997,6 +2027,26 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("property_listing_write")
     private String propertyListingWrite;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_payment_read")
+    private String propertyPaymentRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_payment_write")
+    private String propertyPaymentWrite;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_prospect_read")
+    private String propertyProspectRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_prospect_write")
+    private String propertyProspectWrite;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -2020,6 +2070,16 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
 
 
     @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_resident_read")
+    private String propertyResidentRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_resident_write")
+    private String propertyResidentWrite;
+
+
+    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("property_review_read")
     private String propertyReviewRead;
 
@@ -2030,8 +2090,28 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
 
 
     @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_unit_read")
+    private String propertyUnitRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_unit_write")
+    private String propertyUnitWrite;
+
+
+    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("property_unittype_read")
     private String propertyUnittypeRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_workorder_read")
+    private String propertyWorkorderRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_workorder_write")
+    private String propertyWorkorderWrite;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -3985,6 +4065,22 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
         return Optional.ofNullable(this.propertyAvailabilityRead);
     }
 
+    public Optional<String> propertyBuildingRead() {
+        return Optional.ofNullable(this.propertyBuildingRead);
+    }
+
+    public Optional<String> propertyBuildingWrite() {
+        return Optional.ofNullable(this.propertyBuildingWrite);
+    }
+
+    public Optional<String> propertyChargeRead() {
+        return Optional.ofNullable(this.propertyChargeRead);
+    }
+
+    public Optional<String> propertyChargeWrite() {
+        return Optional.ofNullable(this.propertyChargeWrite);
+    }
+
     public Optional<String> propertyConversationRead() {
         return Optional.ofNullable(this.propertyConversationRead);
     }
@@ -4001,12 +4097,36 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
         return Optional.ofNullable(this.propertyGuestWrite);
     }
 
+    public Optional<String> propertyLeaseRead() {
+        return Optional.ofNullable(this.propertyLeaseRead);
+    }
+
+    public Optional<String> propertyLeaseWrite() {
+        return Optional.ofNullable(this.propertyLeaseWrite);
+    }
+
     public Optional<String> propertyListingRead() {
         return Optional.ofNullable(this.propertyListingRead);
     }
 
     public Optional<String> propertyListingWrite() {
         return Optional.ofNullable(this.propertyListingWrite);
+    }
+
+    public Optional<String> propertyPaymentRead() {
+        return Optional.ofNullable(this.propertyPaymentRead);
+    }
+
+    public Optional<String> propertyPaymentWrite() {
+        return Optional.ofNullable(this.propertyPaymentWrite);
+    }
+
+    public Optional<String> propertyProspectRead() {
+        return Optional.ofNullable(this.propertyProspectRead);
+    }
+
+    public Optional<String> propertyProspectWrite() {
+        return Optional.ofNullable(this.propertyProspectWrite);
     }
 
     public Optional<String> propertyQuoteRead() {
@@ -4025,6 +4145,14 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
         return Optional.ofNullable(this.propertyReservationWrite);
     }
 
+    public Optional<String> propertyResidentRead() {
+        return Optional.ofNullable(this.propertyResidentRead);
+    }
+
+    public Optional<String> propertyResidentWrite() {
+        return Optional.ofNullable(this.propertyResidentWrite);
+    }
+
     public Optional<String> propertyReviewRead() {
         return Optional.ofNullable(this.propertyReviewRead);
     }
@@ -4033,8 +4161,24 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
         return Optional.ofNullable(this.propertyReviewWrite);
     }
 
+    public Optional<String> propertyUnitRead() {
+        return Optional.ofNullable(this.propertyUnitRead);
+    }
+
+    public Optional<String> propertyUnitWrite() {
+        return Optional.ofNullable(this.propertyUnitWrite);
+    }
+
     public Optional<String> propertyUnittypeRead() {
         return Optional.ofNullable(this.propertyUnittypeRead);
+    }
+
+    public Optional<String> propertyWorkorderRead() {
+        return Optional.ofNullable(this.propertyWorkorderRead);
+    }
+
+    public Optional<String> propertyWorkorderWrite() {
+        return Optional.ofNullable(this.propertyWorkorderWrite);
     }
 
     public Optional<String> qmsActionRead() {
@@ -6694,6 +6838,30 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
     }
 
 
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyBuildingRead(@Nullable String propertyBuildingRead) {
+        this.propertyBuildingRead = propertyBuildingRead;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyBuildingWrite(@Nullable String propertyBuildingWrite) {
+        this.propertyBuildingWrite = propertyBuildingWrite;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyChargeRead(@Nullable String propertyChargeRead) {
+        this.propertyChargeRead = propertyChargeRead;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyChargeWrite(@Nullable String propertyChargeWrite) {
+        this.propertyChargeWrite = propertyChargeWrite;
+        return this;
+    }
+
+
     public PropertyWorkspaceIntegrationOverridenScopes withPropertyConversationRead(@Nullable String propertyConversationRead) {
         this.propertyConversationRead = propertyConversationRead;
         return this;
@@ -6718,6 +6886,18 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
     }
 
 
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyLeaseRead(@Nullable String propertyLeaseRead) {
+        this.propertyLeaseRead = propertyLeaseRead;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyLeaseWrite(@Nullable String propertyLeaseWrite) {
+        this.propertyLeaseWrite = propertyLeaseWrite;
+        return this;
+    }
+
+
     public PropertyWorkspaceIntegrationOverridenScopes withPropertyListingRead(@Nullable String propertyListingRead) {
         this.propertyListingRead = propertyListingRead;
         return this;
@@ -6726,6 +6906,30 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
 
     public PropertyWorkspaceIntegrationOverridenScopes withPropertyListingWrite(@Nullable String propertyListingWrite) {
         this.propertyListingWrite = propertyListingWrite;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyPaymentRead(@Nullable String propertyPaymentRead) {
+        this.propertyPaymentRead = propertyPaymentRead;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyPaymentWrite(@Nullable String propertyPaymentWrite) {
+        this.propertyPaymentWrite = propertyPaymentWrite;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyProspectRead(@Nullable String propertyProspectRead) {
+        this.propertyProspectRead = propertyProspectRead;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyProspectWrite(@Nullable String propertyProspectWrite) {
+        this.propertyProspectWrite = propertyProspectWrite;
         return this;
     }
 
@@ -6754,6 +6958,18 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
     }
 
 
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyResidentRead(@Nullable String propertyResidentRead) {
+        this.propertyResidentRead = propertyResidentRead;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyResidentWrite(@Nullable String propertyResidentWrite) {
+        this.propertyResidentWrite = propertyResidentWrite;
+        return this;
+    }
+
+
     public PropertyWorkspaceIntegrationOverridenScopes withPropertyReviewRead(@Nullable String propertyReviewRead) {
         this.propertyReviewRead = propertyReviewRead;
         return this;
@@ -6766,8 +6982,32 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
     }
 
 
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyUnitRead(@Nullable String propertyUnitRead) {
+        this.propertyUnitRead = propertyUnitRead;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyUnitWrite(@Nullable String propertyUnitWrite) {
+        this.propertyUnitWrite = propertyUnitWrite;
+        return this;
+    }
+
+
     public PropertyWorkspaceIntegrationOverridenScopes withPropertyUnittypeRead(@Nullable String propertyUnittypeRead) {
         this.propertyUnittypeRead = propertyUnittypeRead;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyWorkorderRead(@Nullable String propertyWorkorderRead) {
+        this.propertyWorkorderRead = propertyWorkorderRead;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withPropertyWorkorderWrite(@Nullable String propertyWorkorderWrite) {
+        this.propertyWorkorderWrite = propertyWorkorderWrite;
         return this;
     }
 
@@ -7640,19 +7880,35 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
             Utils.enhancedDeepEquals(this.printingTemplateRead, other.printingTemplateRead) &&
             Utils.enhancedDeepEquals(this.printingTemplateWrite, other.printingTemplateWrite) &&
             Utils.enhancedDeepEquals(this.propertyAvailabilityRead, other.propertyAvailabilityRead) &&
+            Utils.enhancedDeepEquals(this.propertyBuildingRead, other.propertyBuildingRead) &&
+            Utils.enhancedDeepEquals(this.propertyBuildingWrite, other.propertyBuildingWrite) &&
+            Utils.enhancedDeepEquals(this.propertyChargeRead, other.propertyChargeRead) &&
+            Utils.enhancedDeepEquals(this.propertyChargeWrite, other.propertyChargeWrite) &&
             Utils.enhancedDeepEquals(this.propertyConversationRead, other.propertyConversationRead) &&
             Utils.enhancedDeepEquals(this.propertyConversationWrite, other.propertyConversationWrite) &&
             Utils.enhancedDeepEquals(this.propertyGuestRead, other.propertyGuestRead) &&
             Utils.enhancedDeepEquals(this.propertyGuestWrite, other.propertyGuestWrite) &&
+            Utils.enhancedDeepEquals(this.propertyLeaseRead, other.propertyLeaseRead) &&
+            Utils.enhancedDeepEquals(this.propertyLeaseWrite, other.propertyLeaseWrite) &&
             Utils.enhancedDeepEquals(this.propertyListingRead, other.propertyListingRead) &&
             Utils.enhancedDeepEquals(this.propertyListingWrite, other.propertyListingWrite) &&
+            Utils.enhancedDeepEquals(this.propertyPaymentRead, other.propertyPaymentRead) &&
+            Utils.enhancedDeepEquals(this.propertyPaymentWrite, other.propertyPaymentWrite) &&
+            Utils.enhancedDeepEquals(this.propertyProspectRead, other.propertyProspectRead) &&
+            Utils.enhancedDeepEquals(this.propertyProspectWrite, other.propertyProspectWrite) &&
             Utils.enhancedDeepEquals(this.propertyQuoteRead, other.propertyQuoteRead) &&
             Utils.enhancedDeepEquals(this.propertyQuoteWrite, other.propertyQuoteWrite) &&
             Utils.enhancedDeepEquals(this.propertyReservationRead, other.propertyReservationRead) &&
             Utils.enhancedDeepEquals(this.propertyReservationWrite, other.propertyReservationWrite) &&
+            Utils.enhancedDeepEquals(this.propertyResidentRead, other.propertyResidentRead) &&
+            Utils.enhancedDeepEquals(this.propertyResidentWrite, other.propertyResidentWrite) &&
             Utils.enhancedDeepEquals(this.propertyReviewRead, other.propertyReviewRead) &&
             Utils.enhancedDeepEquals(this.propertyReviewWrite, other.propertyReviewWrite) &&
+            Utils.enhancedDeepEquals(this.propertyUnitRead, other.propertyUnitRead) &&
+            Utils.enhancedDeepEquals(this.propertyUnitWrite, other.propertyUnitWrite) &&
             Utils.enhancedDeepEquals(this.propertyUnittypeRead, other.propertyUnittypeRead) &&
+            Utils.enhancedDeepEquals(this.propertyWorkorderRead, other.propertyWorkorderRead) &&
+            Utils.enhancedDeepEquals(this.propertyWorkorderWrite, other.propertyWorkorderWrite) &&
             Utils.enhancedDeepEquals(this.qmsActionRead, other.qmsActionRead) &&
             Utils.enhancedDeepEquals(this.qmsActionWrite, other.qmsActionWrite) &&
             Utils.enhancedDeepEquals(this.qmsAuditRead, other.qmsAuditRead) &&
@@ -7866,37 +8122,42 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
             printingOrderRead, printingOrderWrite, printingProductRead,
             printingProductWrite, printingQuoteRead, printingQuoteWrite,
             printingTemplateRead, printingTemplateWrite, propertyAvailabilityRead,
-            propertyConversationRead, propertyConversationWrite, propertyGuestRead,
-            propertyGuestWrite, propertyListingRead, propertyListingWrite,
-            propertyQuoteRead, propertyQuoteWrite, propertyReservationRead,
-            propertyReservationWrite, propertyReviewRead, propertyReviewWrite,
-            propertyUnittypeRead, qmsActionRead, qmsActionWrite,
-            qmsAuditRead, qmsAuditWrite, qmsInspectionRead,
-            qmsInspectionWrite, qmsIssueRead, qmsIssueWrite,
-            repoBranchRead, repoBranchWrite, repoCommitRead,
-            repoCommitWrite, repoOrganizationRead, repoOrganizationWrite,
-            repoPullrequestRead, repoPullrequestWrite, repoRepositoryRead,
-            repoRepositoryWrite, scimGroupsRead, scimGroupsWrite,
-            scimUsersRead, scimUsersWrite, shippingCarrierRead,
-            shippingLabelRead, shippingLabelWrite, shippingRateRead,
-            shippingRateWrite, shippingShipmentRead, shippingShipmentWrite,
-            shippingTrackingRead, signingDocumentRead, signingDocumentWrite,
-            signingSignatoryRead, signingSignatoryWrite, signingTemplateRead,
-            signingTemplateWrite, socialCommentRead, socialCommentWrite,
-            socialInsightRead, socialInsightWrite, socialPostRead,
-            socialPostWrite, socialProfileRead, socialProfileWrite,
-            socialReviewRead, socialReviewWrite, storageFileRead,
-            storageFileWrite, taskChangeRead, taskCommentRead,
-            taskCommentWrite, taskProjectRead, taskProjectWrite,
-            taskTaskRead, taskTaskWrite, ticketingCategoryRead,
-            ticketingCategoryWrite, ticketingCustomerRead, ticketingCustomerWrite,
-            ticketingNoteRead, ticketingNoteWrite, ticketingTicketRead,
-            ticketingTicketWrite, ucCallRead, ucCallWrite,
-            ucCommentRead, ucCommentWrite, ucContactRead,
-            ucContactWrite, ucFaxRead, ucFaxWrite,
-            ucRecordingRead, ucScorecardRead, ucScorecardtemplateRead,
-            verificationPackageRead, verificationRequestRead, verificationRequestWrite,
-            webhook);
+            propertyBuildingRead, propertyBuildingWrite, propertyChargeRead,
+            propertyChargeWrite, propertyConversationRead, propertyConversationWrite,
+            propertyGuestRead, propertyGuestWrite, propertyLeaseRead,
+            propertyLeaseWrite, propertyListingRead, propertyListingWrite,
+            propertyPaymentRead, propertyPaymentWrite, propertyProspectRead,
+            propertyProspectWrite, propertyQuoteRead, propertyQuoteWrite,
+            propertyReservationRead, propertyReservationWrite, propertyResidentRead,
+            propertyResidentWrite, propertyReviewRead, propertyReviewWrite,
+            propertyUnitRead, propertyUnitWrite, propertyUnittypeRead,
+            propertyWorkorderRead, propertyWorkorderWrite, qmsActionRead,
+            qmsActionWrite, qmsAuditRead, qmsAuditWrite,
+            qmsInspectionRead, qmsInspectionWrite, qmsIssueRead,
+            qmsIssueWrite, repoBranchRead, repoBranchWrite,
+            repoCommitRead, repoCommitWrite, repoOrganizationRead,
+            repoOrganizationWrite, repoPullrequestRead, repoPullrequestWrite,
+            repoRepositoryRead, repoRepositoryWrite, scimGroupsRead,
+            scimGroupsWrite, scimUsersRead, scimUsersWrite,
+            shippingCarrierRead, shippingLabelRead, shippingLabelWrite,
+            shippingRateRead, shippingRateWrite, shippingShipmentRead,
+            shippingShipmentWrite, shippingTrackingRead, signingDocumentRead,
+            signingDocumentWrite, signingSignatoryRead, signingSignatoryWrite,
+            signingTemplateRead, signingTemplateWrite, socialCommentRead,
+            socialCommentWrite, socialInsightRead, socialInsightWrite,
+            socialPostRead, socialPostWrite, socialProfileRead,
+            socialProfileWrite, socialReviewRead, socialReviewWrite,
+            storageFileRead, storageFileWrite, taskChangeRead,
+            taskCommentRead, taskCommentWrite, taskProjectRead,
+            taskProjectWrite, taskTaskRead, taskTaskWrite,
+            ticketingCategoryRead, ticketingCategoryWrite, ticketingCustomerRead,
+            ticketingCustomerWrite, ticketingNoteRead, ticketingNoteWrite,
+            ticketingTicketRead, ticketingTicketWrite, ucCallRead,
+            ucCallWrite, ucCommentRead, ucCommentWrite,
+            ucContactRead, ucContactWrite, ucFaxRead,
+            ucFaxWrite, ucRecordingRead, ucScorecardRead,
+            ucScorecardtemplateRead, verificationPackageRead, verificationRequestRead,
+            verificationRequestWrite, webhook);
     }
     
     @Override
@@ -8292,19 +8553,35 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
                 "printingTemplateRead", printingTemplateRead,
                 "printingTemplateWrite", printingTemplateWrite,
                 "propertyAvailabilityRead", propertyAvailabilityRead,
+                "propertyBuildingRead", propertyBuildingRead,
+                "propertyBuildingWrite", propertyBuildingWrite,
+                "propertyChargeRead", propertyChargeRead,
+                "propertyChargeWrite", propertyChargeWrite,
                 "propertyConversationRead", propertyConversationRead,
                 "propertyConversationWrite", propertyConversationWrite,
                 "propertyGuestRead", propertyGuestRead,
                 "propertyGuestWrite", propertyGuestWrite,
+                "propertyLeaseRead", propertyLeaseRead,
+                "propertyLeaseWrite", propertyLeaseWrite,
                 "propertyListingRead", propertyListingRead,
                 "propertyListingWrite", propertyListingWrite,
+                "propertyPaymentRead", propertyPaymentRead,
+                "propertyPaymentWrite", propertyPaymentWrite,
+                "propertyProspectRead", propertyProspectRead,
+                "propertyProspectWrite", propertyProspectWrite,
                 "propertyQuoteRead", propertyQuoteRead,
                 "propertyQuoteWrite", propertyQuoteWrite,
                 "propertyReservationRead", propertyReservationRead,
                 "propertyReservationWrite", propertyReservationWrite,
+                "propertyResidentRead", propertyResidentRead,
+                "propertyResidentWrite", propertyResidentWrite,
                 "propertyReviewRead", propertyReviewRead,
                 "propertyReviewWrite", propertyReviewWrite,
+                "propertyUnitRead", propertyUnitRead,
+                "propertyUnitWrite", propertyUnitWrite,
                 "propertyUnittypeRead", propertyUnittypeRead,
+                "propertyWorkorderRead", propertyWorkorderRead,
+                "propertyWorkorderWrite", propertyWorkorderWrite,
                 "qmsActionRead", qmsActionRead,
                 "qmsActionWrite", qmsActionWrite,
                 "qmsAuditRead", qmsAuditRead,
@@ -9170,6 +9447,14 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
 
         private String propertyAvailabilityRead;
 
+        private String propertyBuildingRead;
+
+        private String propertyBuildingWrite;
+
+        private String propertyChargeRead;
+
+        private String propertyChargeWrite;
+
         private String propertyConversationRead;
 
         private String propertyConversationWrite;
@@ -9178,9 +9463,21 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
 
         private String propertyGuestWrite;
 
+        private String propertyLeaseRead;
+
+        private String propertyLeaseWrite;
+
         private String propertyListingRead;
 
         private String propertyListingWrite;
+
+        private String propertyPaymentRead;
+
+        private String propertyPaymentWrite;
+
+        private String propertyProspectRead;
+
+        private String propertyProspectWrite;
 
         private String propertyQuoteRead;
 
@@ -9190,11 +9487,23 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
 
         private String propertyReservationWrite;
 
+        private String propertyResidentRead;
+
+        private String propertyResidentWrite;
+
         private String propertyReviewRead;
 
         private String propertyReviewWrite;
 
+        private String propertyUnitRead;
+
+        private String propertyUnitWrite;
+
         private String propertyUnittypeRead;
+
+        private String propertyWorkorderRead;
+
+        private String propertyWorkorderWrite;
 
         private String qmsActionRead;
 
@@ -11696,6 +12005,30 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
             return this;
         }
 
+        @JsonProperty("property_building_read")
+        public Builder propertyBuildingRead(@Nullable String propertyBuildingRead) {
+            this.propertyBuildingRead = propertyBuildingRead;
+            return this;
+        }
+
+        @JsonProperty("property_building_write")
+        public Builder propertyBuildingWrite(@Nullable String propertyBuildingWrite) {
+            this.propertyBuildingWrite = propertyBuildingWrite;
+            return this;
+        }
+
+        @JsonProperty("property_charge_read")
+        public Builder propertyChargeRead(@Nullable String propertyChargeRead) {
+            this.propertyChargeRead = propertyChargeRead;
+            return this;
+        }
+
+        @JsonProperty("property_charge_write")
+        public Builder propertyChargeWrite(@Nullable String propertyChargeWrite) {
+            this.propertyChargeWrite = propertyChargeWrite;
+            return this;
+        }
+
         @JsonProperty("property_conversation_read")
         public Builder propertyConversationRead(@Nullable String propertyConversationRead) {
             this.propertyConversationRead = propertyConversationRead;
@@ -11720,6 +12053,18 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
             return this;
         }
 
+        @JsonProperty("property_lease_read")
+        public Builder propertyLeaseRead(@Nullable String propertyLeaseRead) {
+            this.propertyLeaseRead = propertyLeaseRead;
+            return this;
+        }
+
+        @JsonProperty("property_lease_write")
+        public Builder propertyLeaseWrite(@Nullable String propertyLeaseWrite) {
+            this.propertyLeaseWrite = propertyLeaseWrite;
+            return this;
+        }
+
         @JsonProperty("property_listing_read")
         public Builder propertyListingRead(@Nullable String propertyListingRead) {
             this.propertyListingRead = propertyListingRead;
@@ -11729,6 +12074,30 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
         @JsonProperty("property_listing_write")
         public Builder propertyListingWrite(@Nullable String propertyListingWrite) {
             this.propertyListingWrite = propertyListingWrite;
+            return this;
+        }
+
+        @JsonProperty("property_payment_read")
+        public Builder propertyPaymentRead(@Nullable String propertyPaymentRead) {
+            this.propertyPaymentRead = propertyPaymentRead;
+            return this;
+        }
+
+        @JsonProperty("property_payment_write")
+        public Builder propertyPaymentWrite(@Nullable String propertyPaymentWrite) {
+            this.propertyPaymentWrite = propertyPaymentWrite;
+            return this;
+        }
+
+        @JsonProperty("property_prospect_read")
+        public Builder propertyProspectRead(@Nullable String propertyProspectRead) {
+            this.propertyProspectRead = propertyProspectRead;
+            return this;
+        }
+
+        @JsonProperty("property_prospect_write")
+        public Builder propertyProspectWrite(@Nullable String propertyProspectWrite) {
+            this.propertyProspectWrite = propertyProspectWrite;
             return this;
         }
 
@@ -11756,6 +12125,18 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
             return this;
         }
 
+        @JsonProperty("property_resident_read")
+        public Builder propertyResidentRead(@Nullable String propertyResidentRead) {
+            this.propertyResidentRead = propertyResidentRead;
+            return this;
+        }
+
+        @JsonProperty("property_resident_write")
+        public Builder propertyResidentWrite(@Nullable String propertyResidentWrite) {
+            this.propertyResidentWrite = propertyResidentWrite;
+            return this;
+        }
+
         @JsonProperty("property_review_read")
         public Builder propertyReviewRead(@Nullable String propertyReviewRead) {
             this.propertyReviewRead = propertyReviewRead;
@@ -11768,9 +12149,33 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
             return this;
         }
 
+        @JsonProperty("property_unit_read")
+        public Builder propertyUnitRead(@Nullable String propertyUnitRead) {
+            this.propertyUnitRead = propertyUnitRead;
+            return this;
+        }
+
+        @JsonProperty("property_unit_write")
+        public Builder propertyUnitWrite(@Nullable String propertyUnitWrite) {
+            this.propertyUnitWrite = propertyUnitWrite;
+            return this;
+        }
+
         @JsonProperty("property_unittype_read")
         public Builder propertyUnittypeRead(@Nullable String propertyUnittypeRead) {
             this.propertyUnittypeRead = propertyUnittypeRead;
+            return this;
+        }
+
+        @JsonProperty("property_workorder_read")
+        public Builder propertyWorkorderRead(@Nullable String propertyWorkorderRead) {
+            this.propertyWorkorderRead = propertyWorkorderRead;
+            return this;
+        }
+
+        @JsonProperty("property_workorder_write")
+        public Builder propertyWorkorderWrite(@Nullable String propertyWorkorderWrite) {
+            this.propertyWorkorderWrite = propertyWorkorderWrite;
             return this;
         }
 
@@ -12633,19 +13038,35 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
             _instance.printingTemplateRead = printingTemplateRead;
             _instance.printingTemplateWrite = printingTemplateWrite;
             _instance.propertyAvailabilityRead = propertyAvailabilityRead;
+            _instance.propertyBuildingRead = propertyBuildingRead;
+            _instance.propertyBuildingWrite = propertyBuildingWrite;
+            _instance.propertyChargeRead = propertyChargeRead;
+            _instance.propertyChargeWrite = propertyChargeWrite;
             _instance.propertyConversationRead = propertyConversationRead;
             _instance.propertyConversationWrite = propertyConversationWrite;
             _instance.propertyGuestRead = propertyGuestRead;
             _instance.propertyGuestWrite = propertyGuestWrite;
+            _instance.propertyLeaseRead = propertyLeaseRead;
+            _instance.propertyLeaseWrite = propertyLeaseWrite;
             _instance.propertyListingRead = propertyListingRead;
             _instance.propertyListingWrite = propertyListingWrite;
+            _instance.propertyPaymentRead = propertyPaymentRead;
+            _instance.propertyPaymentWrite = propertyPaymentWrite;
+            _instance.propertyProspectRead = propertyProspectRead;
+            _instance.propertyProspectWrite = propertyProspectWrite;
             _instance.propertyQuoteRead = propertyQuoteRead;
             _instance.propertyQuoteWrite = propertyQuoteWrite;
             _instance.propertyReservationRead = propertyReservationRead;
             _instance.propertyReservationWrite = propertyReservationWrite;
+            _instance.propertyResidentRead = propertyResidentRead;
+            _instance.propertyResidentWrite = propertyResidentWrite;
             _instance.propertyReviewRead = propertyReviewRead;
             _instance.propertyReviewWrite = propertyReviewWrite;
+            _instance.propertyUnitRead = propertyUnitRead;
+            _instance.propertyUnitWrite = propertyUnitWrite;
             _instance.propertyUnittypeRead = propertyUnittypeRead;
+            _instance.propertyWorkorderRead = propertyWorkorderRead;
+            _instance.propertyWorkorderWrite = propertyWorkorderWrite;
             _instance.qmsActionRead = qmsActionRead;
             _instance.qmsActionWrite = qmsActionWrite;
             _instance.qmsAuditRead = qmsAuditRead;

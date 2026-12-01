@@ -399,13 +399,27 @@ public class AsyncUnifiedTo {
 
     private final AsyncProduct product;
 
+    private final AsyncBuilding building;
+
+    private final AsyncCharge charge;
+
     private final AsyncConversation conversation;
 
     private final AsyncGuest guest;
 
+    private final AsyncLease lease;
+
     private final AsyncListing listing;
 
+    private final AsyncProspect prospect;
+
+    private final AsyncResident resident;
+
+    private final AsyncUnit unit;
+
     private final AsyncUnittype unittype;
+
+    private final AsyncWorkorder workorder;
 
     private final AsyncQms qms;
 
@@ -1271,6 +1285,14 @@ public class AsyncUnifiedTo {
         return product;
     }
 
+    public AsyncBuilding building() {
+        return building;
+    }
+
+    public AsyncCharge charge() {
+        return charge;
+    }
+
     public AsyncConversation conversation() {
         return conversation;
     }
@@ -1279,12 +1301,32 @@ public class AsyncUnifiedTo {
         return guest;
     }
 
+    public AsyncLease lease() {
+        return lease;
+    }
+
     public AsyncListing listing() {
         return listing;
     }
 
+    public AsyncProspect prospect() {
+        return prospect;
+    }
+
+    public AsyncResident resident() {
+        return resident;
+    }
+
+    public AsyncUnit unit() {
+        return unit;
+    }
+
     public AsyncUnittype unittype() {
         return unittype;
+    }
+
+    public AsyncWorkorder workorder() {
+        return workorder;
     }
 
     public AsyncQms qms() {
@@ -1670,10 +1712,17 @@ public class AsyncUnifiedTo {
         this.printing = new AsyncPrinting(syncSDK.printing(), sdkConfiguration);
         this.file = new AsyncFile(syncSDK.file(), sdkConfiguration);
         this.product = new AsyncProduct(syncSDK.product(), sdkConfiguration);
+        this.building = new AsyncBuilding(syncSDK.building(), sdkConfiguration);
+        this.charge = new AsyncCharge(syncSDK.charge(), sdkConfiguration);
         this.conversation = new AsyncConversation(syncSDK.conversation(), sdkConfiguration);
         this.guest = new AsyncGuest(syncSDK.guest(), sdkConfiguration);
+        this.lease = new AsyncLease(syncSDK.lease(), sdkConfiguration);
         this.listing = new AsyncListing(syncSDK.listing(), sdkConfiguration);
+        this.prospect = new AsyncProspect(syncSDK.prospect(), sdkConfiguration);
+        this.resident = new AsyncResident(syncSDK.resident(), sdkConfiguration);
+        this.unit = new AsyncUnit(syncSDK.unit(), sdkConfiguration);
         this.unittype = new AsyncUnittype(syncSDK.unittype(), sdkConfiguration);
+        this.workorder = new AsyncWorkorder(syncSDK.workorder(), sdkConfiguration);
         this.qms = new AsyncQms(syncSDK.qms(), sdkConfiguration);
         this.action = new AsyncAction(syncSDK.action(), sdkConfiguration);
         this.audit = new AsyncAudit(syncSDK.audit(), sdkConfiguration);

@@ -459,6 +459,22 @@ public class PropertyConnectionPermissions {
     public static final PropertyConnectionPermissions PROPERTY_REVIEW_WRITE = new PropertyConnectionPermissions("property_review_write");
     public static final PropertyConnectionPermissions PROPERTY_CONVERSATION_READ = new PropertyConnectionPermissions("property_conversation_read");
     public static final PropertyConnectionPermissions PROPERTY_CONVERSATION_WRITE = new PropertyConnectionPermissions("property_conversation_write");
+    public static final PropertyConnectionPermissions PROPERTY_BUILDING_READ = new PropertyConnectionPermissions("property_building_read");
+    public static final PropertyConnectionPermissions PROPERTY_BUILDING_WRITE = new PropertyConnectionPermissions("property_building_write");
+    public static final PropertyConnectionPermissions PROPERTY_UNIT_READ = new PropertyConnectionPermissions("property_unit_read");
+    public static final PropertyConnectionPermissions PROPERTY_UNIT_WRITE = new PropertyConnectionPermissions("property_unit_write");
+    public static final PropertyConnectionPermissions PROPERTY_RESIDENT_READ = new PropertyConnectionPermissions("property_resident_read");
+    public static final PropertyConnectionPermissions PROPERTY_RESIDENT_WRITE = new PropertyConnectionPermissions("property_resident_write");
+    public static final PropertyConnectionPermissions PROPERTY_LEASE_READ = new PropertyConnectionPermissions("property_lease_read");
+    public static final PropertyConnectionPermissions PROPERTY_LEASE_WRITE = new PropertyConnectionPermissions("property_lease_write");
+    public static final PropertyConnectionPermissions PROPERTY_CHARGE_READ = new PropertyConnectionPermissions("property_charge_read");
+    public static final PropertyConnectionPermissions PROPERTY_CHARGE_WRITE = new PropertyConnectionPermissions("property_charge_write");
+    public static final PropertyConnectionPermissions PROPERTY_PAYMENT_READ = new PropertyConnectionPermissions("property_payment_read");
+    public static final PropertyConnectionPermissions PROPERTY_PAYMENT_WRITE = new PropertyConnectionPermissions("property_payment_write");
+    public static final PropertyConnectionPermissions PROPERTY_WORKORDER_READ = new PropertyConnectionPermissions("property_workorder_read");
+    public static final PropertyConnectionPermissions PROPERTY_WORKORDER_WRITE = new PropertyConnectionPermissions("property_workorder_write");
+    public static final PropertyConnectionPermissions PROPERTY_PROSPECT_READ = new PropertyConnectionPermissions("property_prospect_read");
+    public static final PropertyConnectionPermissions PROPERTY_PROSPECT_WRITE = new PropertyConnectionPermissions("property_prospect_write");
     public static final PropertyConnectionPermissions PLM_PART_READ = new PropertyConnectionPermissions("plm_part_read");
     public static final PropertyConnectionPermissions PLM_PART_WRITE = new PropertyConnectionPermissions("plm_part_write");
     public static final PropertyConnectionPermissions PLM_BOMLINE_READ = new PropertyConnectionPermissions("plm_bomline_read");
@@ -1013,6 +1029,22 @@ public class PropertyConnectionPermissions {
         map.put("property_review_write", PROPERTY_REVIEW_WRITE);
         map.put("property_conversation_read", PROPERTY_CONVERSATION_READ);
         map.put("property_conversation_write", PROPERTY_CONVERSATION_WRITE);
+        map.put("property_building_read", PROPERTY_BUILDING_READ);
+        map.put("property_building_write", PROPERTY_BUILDING_WRITE);
+        map.put("property_unit_read", PROPERTY_UNIT_READ);
+        map.put("property_unit_write", PROPERTY_UNIT_WRITE);
+        map.put("property_resident_read", PROPERTY_RESIDENT_READ);
+        map.put("property_resident_write", PROPERTY_RESIDENT_WRITE);
+        map.put("property_lease_read", PROPERTY_LEASE_READ);
+        map.put("property_lease_write", PROPERTY_LEASE_WRITE);
+        map.put("property_charge_read", PROPERTY_CHARGE_READ);
+        map.put("property_charge_write", PROPERTY_CHARGE_WRITE);
+        map.put("property_payment_read", PROPERTY_PAYMENT_READ);
+        map.put("property_payment_write", PROPERTY_PAYMENT_WRITE);
+        map.put("property_workorder_read", PROPERTY_WORKORDER_READ);
+        map.put("property_workorder_write", PROPERTY_WORKORDER_WRITE);
+        map.put("property_prospect_read", PROPERTY_PROSPECT_READ);
+        map.put("property_prospect_write", PROPERTY_PROSPECT_WRITE);
         map.put("plm_part_read", PLM_PART_READ);
         map.put("plm_part_write", PLM_PART_WRITE);
         map.put("plm_bomline_read", PLM_BOMLINE_READ);
@@ -1499,6 +1531,22 @@ public class PropertyConnectionPermissions {
         map.put("property_review_write", PropertyConnectionPermissionsEnum.PROPERTY_REVIEW_WRITE);
         map.put("property_conversation_read", PropertyConnectionPermissionsEnum.PROPERTY_CONVERSATION_READ);
         map.put("property_conversation_write", PropertyConnectionPermissionsEnum.PROPERTY_CONVERSATION_WRITE);
+        map.put("property_building_read", PropertyConnectionPermissionsEnum.PROPERTY_BUILDING_READ);
+        map.put("property_building_write", PropertyConnectionPermissionsEnum.PROPERTY_BUILDING_WRITE);
+        map.put("property_unit_read", PropertyConnectionPermissionsEnum.PROPERTY_UNIT_READ);
+        map.put("property_unit_write", PropertyConnectionPermissionsEnum.PROPERTY_UNIT_WRITE);
+        map.put("property_resident_read", PropertyConnectionPermissionsEnum.PROPERTY_RESIDENT_READ);
+        map.put("property_resident_write", PropertyConnectionPermissionsEnum.PROPERTY_RESIDENT_WRITE);
+        map.put("property_lease_read", PropertyConnectionPermissionsEnum.PROPERTY_LEASE_READ);
+        map.put("property_lease_write", PropertyConnectionPermissionsEnum.PROPERTY_LEASE_WRITE);
+        map.put("property_charge_read", PropertyConnectionPermissionsEnum.PROPERTY_CHARGE_READ);
+        map.put("property_charge_write", PropertyConnectionPermissionsEnum.PROPERTY_CHARGE_WRITE);
+        map.put("property_payment_read", PropertyConnectionPermissionsEnum.PROPERTY_PAYMENT_READ);
+        map.put("property_payment_write", PropertyConnectionPermissionsEnum.PROPERTY_PAYMENT_WRITE);
+        map.put("property_workorder_read", PropertyConnectionPermissionsEnum.PROPERTY_WORKORDER_READ);
+        map.put("property_workorder_write", PropertyConnectionPermissionsEnum.PROPERTY_WORKORDER_WRITE);
+        map.put("property_prospect_read", PropertyConnectionPermissionsEnum.PROPERTY_PROSPECT_READ);
+        map.put("property_prospect_write", PropertyConnectionPermissionsEnum.PROPERTY_PROSPECT_WRITE);
         map.put("plm_part_read", PropertyConnectionPermissionsEnum.PLM_PART_READ);
         map.put("plm_part_write", PropertyConnectionPermissionsEnum.PLM_PART_WRITE);
         map.put("plm_bomline_read", PropertyConnectionPermissionsEnum.PLM_BOMLINE_READ);
@@ -1986,6 +2034,22 @@ public class PropertyConnectionPermissions {
         PROPERTY_REVIEW_WRITE("property_review_write"),
         PROPERTY_CONVERSATION_READ("property_conversation_read"),
         PROPERTY_CONVERSATION_WRITE("property_conversation_write"),
+        PROPERTY_BUILDING_READ("property_building_read"),
+        PROPERTY_BUILDING_WRITE("property_building_write"),
+        PROPERTY_UNIT_READ("property_unit_read"),
+        PROPERTY_UNIT_WRITE("property_unit_write"),
+        PROPERTY_RESIDENT_READ("property_resident_read"),
+        PROPERTY_RESIDENT_WRITE("property_resident_write"),
+        PROPERTY_LEASE_READ("property_lease_read"),
+        PROPERTY_LEASE_WRITE("property_lease_write"),
+        PROPERTY_CHARGE_READ("property_charge_read"),
+        PROPERTY_CHARGE_WRITE("property_charge_write"),
+        PROPERTY_PAYMENT_READ("property_payment_read"),
+        PROPERTY_PAYMENT_WRITE("property_payment_write"),
+        PROPERTY_WORKORDER_READ("property_workorder_read"),
+        PROPERTY_WORKORDER_WRITE("property_workorder_write"),
+        PROPERTY_PROSPECT_READ("property_prospect_read"),
+        PROPERTY_PROSPECT_WRITE("property_prospect_write"),
         PLM_PART_READ("plm_part_read"),
         PLM_PART_WRITE("plm_part_write"),
         PLM_BOMLINE_READ("plm_bomline_read"),

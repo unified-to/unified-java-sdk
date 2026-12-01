@@ -44,7 +44,7 @@ public class PropertyCrmEventTask {
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("priority")
-    private Priority priority;
+    private PropertyCrmEventTaskPriority priority;
 
     /**
      * The event task's status
@@ -58,7 +58,7 @@ public class PropertyCrmEventTask {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("due_at") @Nullable OffsetDateTime dueAt,
             @JsonProperty("name") @Nullable String name,
-            @JsonProperty("priority") @Nullable Priority priority,
+            @JsonProperty("priority") @Nullable PropertyCrmEventTaskPriority priority,
             @JsonProperty("status") @Nullable PropertyCrmEventTaskStatus status) {
         this.description = description;
         this.dueAt = dueAt;
@@ -93,7 +93,7 @@ public class PropertyCrmEventTask {
         return Optional.ofNullable(this.name);
     }
 
-    public Optional<Priority> priority() {
+    public Optional<PropertyCrmEventTaskPriority> priority() {
         return Optional.ofNullable(this.priority);
     }
 
@@ -136,7 +136,7 @@ public class PropertyCrmEventTask {
     }
 
 
-    public PropertyCrmEventTask withPriority(@Nullable Priority priority) {
+    public PropertyCrmEventTask withPriority(@Nullable PropertyCrmEventTaskPriority priority) {
         this.priority = priority;
         return this;
     }
@@ -194,7 +194,7 @@ public class PropertyCrmEventTask {
 
         private String name;
 
-        private Priority priority;
+        private PropertyCrmEventTaskPriority priority;
 
         private PropertyCrmEventTaskStatus status;
 
@@ -226,7 +226,7 @@ public class PropertyCrmEventTask {
             return this;
         }
 
-        public Builder priority(@Nullable Priority priority) {
+        public Builder priority(@Nullable PropertyCrmEventTaskPriority priority) {
             this.priority = priority;
             return this;
         }

@@ -11,31 +11,39 @@ import java.util.concurrent.CompletableFuture;
 import to.unified.unified_java_sdk.models.operations.CreatePaymentLinkRequest;
 import to.unified.unified_java_sdk.models.operations.CreatePaymentPaymentRequest;
 import to.unified.unified_java_sdk.models.operations.CreatePaymentSubscriptionRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyPaymentRequest;
 import to.unified.unified_java_sdk.models.operations.GetPaymentLinkRequest;
 import to.unified.unified_java_sdk.models.operations.GetPaymentPaymentRequest;
 import to.unified.unified_java_sdk.models.operations.GetPaymentPayoutRequest;
 import to.unified.unified_java_sdk.models.operations.GetPaymentRefundRequest;
 import to.unified.unified_java_sdk.models.operations.GetPaymentSubscriptionRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyPaymentRequest;
 import to.unified.unified_java_sdk.models.operations.ListPaymentLinksRequest;
 import to.unified.unified_java_sdk.models.operations.ListPaymentPaymentsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPaymentPayoutsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPaymentRefundsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPaymentSubscriptionsRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyPaymentsRequest;
 import to.unified.unified_java_sdk.models.operations.PatchPaymentLinkRequest;
 import to.unified.unified_java_sdk.models.operations.PatchPaymentPaymentRequest;
 import to.unified.unified_java_sdk.models.operations.PatchPaymentSubscriptionRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyPaymentRequest;
 import to.unified.unified_java_sdk.models.operations.RemovePaymentLinkRequest;
 import to.unified.unified_java_sdk.models.operations.RemovePaymentPaymentRequest;
 import to.unified.unified_java_sdk.models.operations.RemovePaymentSubscriptionRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyPaymentRequest;
 import to.unified.unified_java_sdk.models.operations.UpdatePaymentLinkRequest;
 import to.unified.unified_java_sdk.models.operations.UpdatePaymentPaymentRequest;
 import to.unified.unified_java_sdk.models.operations.UpdatePaymentSubscriptionRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyPaymentRequest;
 import to.unified.unified_java_sdk.models.operations.async.CreatePaymentLinkRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreatePaymentLinkResponse;
 import to.unified.unified_java_sdk.models.operations.async.CreatePaymentPaymentRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreatePaymentPaymentResponse;
 import to.unified.unified_java_sdk.models.operations.async.CreatePaymentSubscriptionRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreatePaymentSubscriptionResponse;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyPaymentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyPaymentResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetPaymentLinkRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetPaymentLinkResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetPaymentPaymentRequestBuilder;
@@ -46,6 +54,8 @@ import to.unified.unified_java_sdk.models.operations.async.GetPaymentRefundReque
 import to.unified.unified_java_sdk.models.operations.async.GetPaymentRefundResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetPaymentSubscriptionRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetPaymentSubscriptionResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyPaymentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyPaymentResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListPaymentLinksRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListPaymentLinksResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListPaymentPaymentsRequestBuilder;
@@ -56,46 +66,60 @@ import to.unified.unified_java_sdk.models.operations.async.ListPaymentRefundsReq
 import to.unified.unified_java_sdk.models.operations.async.ListPaymentRefundsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListPaymentSubscriptionsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListPaymentSubscriptionsResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyPaymentsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyPaymentsResponse;
 import to.unified.unified_java_sdk.models.operations.async.PatchPaymentLinkRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.PatchPaymentLinkResponse;
 import to.unified.unified_java_sdk.models.operations.async.PatchPaymentPaymentRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.PatchPaymentPaymentResponse;
 import to.unified.unified_java_sdk.models.operations.async.PatchPaymentSubscriptionRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.PatchPaymentSubscriptionResponse;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyPaymentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyPaymentResponse;
 import to.unified.unified_java_sdk.models.operations.async.RemovePaymentLinkRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.RemovePaymentLinkResponse;
 import to.unified.unified_java_sdk.models.operations.async.RemovePaymentPaymentRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.RemovePaymentPaymentResponse;
 import to.unified.unified_java_sdk.models.operations.async.RemovePaymentSubscriptionRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.RemovePaymentSubscriptionResponse;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyPaymentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyPaymentResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdatePaymentLinkRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdatePaymentLinkResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdatePaymentPaymentRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdatePaymentPaymentResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdatePaymentSubscriptionRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdatePaymentSubscriptionResponse;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyPaymentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyPaymentResponse;
 import to.unified.unified_java_sdk.operations.CreatePaymentLink;
 import to.unified.unified_java_sdk.operations.CreatePaymentPayment;
 import to.unified.unified_java_sdk.operations.CreatePaymentSubscription;
+import to.unified.unified_java_sdk.operations.CreatePropertyPayment;
 import to.unified.unified_java_sdk.operations.GetPaymentLink;
 import to.unified.unified_java_sdk.operations.GetPaymentPayment;
 import to.unified.unified_java_sdk.operations.GetPaymentPayout;
 import to.unified.unified_java_sdk.operations.GetPaymentRefund;
 import to.unified.unified_java_sdk.operations.GetPaymentSubscription;
+import to.unified.unified_java_sdk.operations.GetPropertyPayment;
 import to.unified.unified_java_sdk.operations.ListPaymentLinks;
 import to.unified.unified_java_sdk.operations.ListPaymentPayments;
 import to.unified.unified_java_sdk.operations.ListPaymentPayouts;
 import to.unified.unified_java_sdk.operations.ListPaymentRefunds;
 import to.unified.unified_java_sdk.operations.ListPaymentSubscriptions;
+import to.unified.unified_java_sdk.operations.ListPropertyPayments;
 import to.unified.unified_java_sdk.operations.PatchPaymentLink;
 import to.unified.unified_java_sdk.operations.PatchPaymentPayment;
 import to.unified.unified_java_sdk.operations.PatchPaymentSubscription;
+import to.unified.unified_java_sdk.operations.PatchPropertyPayment;
 import to.unified.unified_java_sdk.operations.RemovePaymentLink;
 import to.unified.unified_java_sdk.operations.RemovePaymentPayment;
 import to.unified.unified_java_sdk.operations.RemovePaymentSubscription;
+import to.unified.unified_java_sdk.operations.RemovePropertyPayment;
 import to.unified.unified_java_sdk.operations.UpdatePaymentLink;
 import to.unified.unified_java_sdk.operations.UpdatePaymentPayment;
 import to.unified.unified_java_sdk.operations.UpdatePaymentSubscription;
+import to.unified.unified_java_sdk.operations.UpdatePropertyPayment;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
 
@@ -244,6 +268,49 @@ public class AsyncPayment {
     public CompletableFuture<CreatePaymentSubscriptionResponse> createPaymentSubscription(@Nonnull CreatePaymentSubscriptionRequest request, @Nullable Options options) {
         AsyncRequestOperation<CreatePaymentSubscriptionRequest, CreatePaymentSubscriptionResponse> operation
               = new CreatePaymentSubscription.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Create a payment
+     * 
+     * <p>Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyPayment.
+     * 
+     * @return The async call builder
+     */
+    public CreatePropertyPaymentRequestBuilder createPropertyPayment() {
+        return new CreatePropertyPaymentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a payment
+     * 
+     * <p>Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyPayment.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreatePropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyPaymentResponse> createPropertyPayment(@Nonnull CreatePropertyPaymentRequest request) {
+        return createPropertyPayment(request, null);
+    }
+
+    /**
+     * Create a payment
+     * 
+     * <p>Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyPayment.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreatePropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyPaymentResponse> createPropertyPayment(@Nonnull CreatePropertyPaymentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreatePropertyPaymentRequest, CreatePropertyPaymentResponse> operation
+              = new CreatePropertyPayment.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -459,6 +526,49 @@ public class AsyncPayment {
     public CompletableFuture<GetPaymentSubscriptionResponse> getPaymentSubscription(@Nonnull GetPaymentSubscriptionRequest request, @Nullable Options options) {
         AsyncRequestOperation<GetPaymentSubscriptionRequest, GetPaymentSubscriptionResponse> operation
               = new GetPaymentSubscription.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Retrieve a payment
+     * 
+     * <p>Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The async call builder
+     */
+    public GetPropertyPaymentRequestBuilder getPropertyPayment() {
+        return new GetPropertyPaymentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a payment
+     * 
+     * <p>Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetPropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyPaymentResponse> getPropertyPayment(@Nonnull GetPropertyPaymentRequest request) {
+        return getPropertyPayment(request, null);
+    }
+
+    /**
+     * Retrieve a payment
+     * 
+     * <p>Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetPropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyPaymentResponse> getPropertyPayment(@Nonnull GetPropertyPaymentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetPropertyPaymentRequest, GetPropertyPaymentResponse> operation
+              = new GetPropertyPayment.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -740,6 +850,61 @@ public class AsyncPayment {
 
 
     /**
+     * List all payments
+     * 
+     * <p>Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListPropertyPaymentsRequestBuilder listPropertyPayments() {
+        return new ListPropertyPaymentsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all payments
+     * 
+     * <p>Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListPropertyPaymentsResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyPaymentsResponse> listPropertyPayments(@Nonnull ListPropertyPaymentsRequest request) {
+        return listPropertyPayments(request, null);
+    }
+
+    /**
+     * List all payments
+     * 
+     * <p>Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListPropertyPaymentsResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyPaymentsResponse> listPropertyPayments(@Nonnull ListPropertyPaymentsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListPropertyPaymentsRequest, ListPropertyPaymentsResponse> operation
+              = new ListPropertyPayments.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Update a link
      * 
      * <p>Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the
@@ -869,6 +1034,49 @@ public class AsyncPayment {
 
 
     /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @return The async call builder
+     */
+    public PatchPropertyPaymentRequestBuilder patchPropertyPayment() {
+        return new PatchPropertyPaymentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<PatchPropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyPaymentResponse> patchPropertyPayment(@Nonnull PatchPropertyPaymentRequest request) {
+        return patchPropertyPayment(request, null);
+    }
+
+    /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<PatchPropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyPaymentResponse> patchPropertyPayment(@Nonnull PatchPropertyPaymentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<PatchPropertyPaymentRequest, PatchPropertyPaymentResponse> operation
+              = new PatchPropertyPayment.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Remove a link
      * 
      * <p>Deletes the PaymentLink identified by `id`.
@@ -983,6 +1191,46 @@ public class AsyncPayment {
     public CompletableFuture<RemovePaymentSubscriptionResponse> removePaymentSubscription(@Nonnull RemovePaymentSubscriptionRequest request, @Nullable Options options) {
         AsyncRequestOperation<RemovePaymentSubscriptionRequest, RemovePaymentSubscriptionResponse> operation
               = new RemovePaymentSubscription.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Remove a payment
+     * 
+     * <p>Deletes the PropertyPayment identified by `id`.
+     * 
+     * @return The async call builder
+     */
+    public RemovePropertyPaymentRequestBuilder removePropertyPayment() {
+        return new RemovePropertyPaymentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a payment
+     * 
+     * <p>Deletes the PropertyPayment identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<RemovePropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyPaymentResponse> removePropertyPayment(@Nonnull RemovePropertyPaymentRequest request) {
+        return removePropertyPayment(request, null);
+    }
+
+    /**
+     * Remove a payment
+     * 
+     * <p>Deletes the PropertyPayment identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<RemovePropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyPaymentResponse> removePropertyPayment(@Nonnull RemovePropertyPaymentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<RemovePropertyPaymentRequest, RemovePropertyPaymentResponse> operation
+              = new RemovePropertyPayment.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -1112,6 +1360,49 @@ public class AsyncPayment {
     public CompletableFuture<UpdatePaymentSubscriptionResponse> updatePaymentSubscription(@Nonnull UpdatePaymentSubscriptionRequest request, @Nullable Options options) {
         AsyncRequestOperation<UpdatePaymentSubscriptionRequest, UpdatePaymentSubscriptionResponse> operation
               = new UpdatePaymentSubscription.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @return The async call builder
+     */
+    public UpdatePropertyPaymentRequestBuilder updatePropertyPayment() {
+        return new UpdatePropertyPaymentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<UpdatePropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyPaymentResponse> updatePropertyPayment(@Nonnull UpdatePropertyPaymentRequest request) {
+        return updatePropertyPayment(request, null);
+    }
+
+    /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<UpdatePropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyPaymentResponse> updatePropertyPayment(@Nonnull UpdatePropertyPaymentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<UpdatePropertyPaymentRequest, UpdatePropertyPaymentResponse> operation
+              = new UpdatePropertyPayment.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

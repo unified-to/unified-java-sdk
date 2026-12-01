@@ -7,25 +7,31 @@
 * [createPaymentLink](#createpaymentlink) - Create a link
 * [createPaymentPayment](#createpaymentpayment) - Create a payment
 * [createPaymentSubscription](#createpaymentsubscription) - Create a subscription
+* [createPropertyPayment](#createpropertypayment) - Create a payment
 * [getPaymentLink](#getpaymentlink) - Retrieve a link
 * [getPaymentPayment](#getpaymentpayment) - Retrieve a payment
 * [getPaymentPayout](#getpaymentpayout) - Retrieve a payout
 * [getPaymentRefund](#getpaymentrefund) - Retrieve a refund
 * [getPaymentSubscription](#getpaymentsubscription) - Retrieve a subscription
+* [getPropertyPayment](#getpropertypayment) - Retrieve a payment
 * [listPaymentLinks](#listpaymentlinks) - List all links
 * [listPaymentPayments](#listpaymentpayments) - List all payments
 * [listPaymentPayouts](#listpaymentpayouts) - List all payouts
 * [listPaymentRefunds](#listpaymentrefunds) - List all refunds
 * [listPaymentSubscriptions](#listpaymentsubscriptions) - List all subscriptions
+* [listPropertyPayments](#listpropertypayments) - List all payments
 * [patchPaymentLink](#patchpaymentlink) - Update a link
 * [patchPaymentPayment](#patchpaymentpayment) - Update a payment
 * [patchPaymentSubscription](#patchpaymentsubscription) - Update a subscription
+* [patchPropertyPayment](#patchpropertypayment) - Update a payment
 * [removePaymentLink](#removepaymentlink) - Remove a link
 * [removePaymentPayment](#removepaymentpayment) - Remove a payment
 * [removePaymentSubscription](#removepaymentsubscription) - Remove a subscription
+* [removePropertyPayment](#removepropertypayment) - Remove a payment
 * [updatePaymentLink](#updatepaymentlink) - Update a link
 * [updatePaymentPayment](#updatepaymentpayment) - Update a payment
 * [updatePaymentSubscription](#updatepaymentsubscription) - Update a subscription
+* [updatePropertyPayment](#updatepropertypayment) - Update a payment
 
 ## createPaymentLink
 
@@ -64,13 +70,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-06-04T16:11:45.685Z"))
                     .currency("CAD")
                     .description("The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen")
-                    .id("79ce1506-db3e-4230-a807-ec9571751c04")
+                    .id("d1e3967c-f3ea-49de-a44d-3009c0c6ff41")
                     .isActive(true)
                     .isChargeableNow(true)
                     .lineitems(List.of(
                         PaymentLineitem.builder()
                             .createdAt(OffsetDateTime.parse("2023-06-04T16:11:45.685Z"))
-                            .id("006e4591-e024-46be-803c-8a5d163a8da7")
+                            .id("a448d394-8c96-4435-9400-d0babcd8074a")
                             .itemDescription("Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship")
                             .itemName("Electronic Metal Tuna")
                             .taxAmount(0d)
@@ -82,7 +88,7 @@ public class Application {
                         PaymentLineitem.builder()
                             .createdAt(OffsetDateTime.parse("2023-06-04T16:11:45.685Z"))
                             .discountAmount(424.32)
-                            .id("624557e0-e45c-4315-9352-ce607ed4aa53")
+                            .id("80a20914-ff44-4f8a-9b8f-8e457d81ba0f")
                             .itemDescription("Soft Computer designed with Bronze for junior performance")
                             .itemName("Rustic Concrete Shoes")
                             .notes("Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.")
@@ -94,7 +100,7 @@ public class Application {
                             .build(),
                         PaymentLineitem.builder()
                             .createdAt(OffsetDateTime.parse("2023-06-04T16:11:45.685Z"))
-                            .id("02084da2-945e-4222-b06e-10b93e321d43")
+                            .id("36f6c474-ef54-420d-af79-7bf8fae08a75")
                             .itemDescription("The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons")
                             .itemName("Intelligent Marble Keyboard")
                             .notes("Damnatio aut bene.")
@@ -106,8 +112,8 @@ public class Application {
                             .build()))
                     .metadata(List.of())
                     .successUrl("https://finished-retention.com")
-                    .updatedAt(OffsetDateTime.parse("2024-04-23T07:34:45.079Z"))
-                    .url("https://pay.example.com/79ce1506-db3e-4230-a807-ec9571751c04")
+                    .updatedAt(OffsetDateTime.parse("2024-04-23T19:35:26.353Z"))
+                    .url("https://pay.example.com/d1e3967c-f3ea-49de-a44d-3009c0c6ff41")
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -176,7 +182,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-10T00:19:42.086Z"))
                     .currency("EUR")
                     .feeAmount(2055.82)
-                    .id("70288823-6e00-48a3-93f8-26a836eea808")
+                    .id("181255bf-723d-4c56-97f0-fae0e96ff19b")
                     .metadata(List.of())
                     .netAmount(68824.18)
                     .notes("Auctus patruus causa vulnus decet thymum curvo eligendi.")
@@ -188,7 +194,7 @@ public class Application {
                     .tipAmount(0d)
                     .totalAmount(70880d)
                     .type(PaymentPaymentType.INVOICE)
-                    .updatedAt(OffsetDateTime.parse("2025-11-07T07:14:01.653Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-11-08T19:53:51.094Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -256,7 +262,7 @@ public class Application {
                     .currentPeriodStartAt(OffsetDateTime.parse("2023-05-08T10:11:03.414Z"))
                     .dayOfMonth(8d)
                     .description("New Bike model with 94 GB RAM, 813 GB storage, and narrow features")
-                    .id("3c35122a-fea4-4a5d-8f4f-bb499ee883af")
+                    .id("d323b6d1-6ced-44f3-bfdb-8c1dcf52ca04")
                     .interval(1d)
                     .intervalUnit(IntervalUnit.YEAR)
                     .lineitems(List.of())
@@ -265,7 +271,7 @@ public class Application {
                     .startAt(OffsetDateTime.parse("2023-05-08T10:11:03.414Z"))
                     .status(PaymentSubscriptionStatus.ACTIVE)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-10-09T03:35:06.907Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-09T09:10:15.579Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -290,6 +296,77 @@ public class Application {
 ### Response
 
 **[CreatePaymentSubscriptionResponse](../../models/operations/CreatePaymentSubscriptionResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## createPropertyPayment
+
+Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="createPropertyPayment" method="post" path="/property/{connection_id}/payment" example="property_payment" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyPaymentRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyPaymentResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        CreatePropertyPaymentRequest req = CreatePropertyPaymentRequest.builder()
+                .propertyPayment(PropertyPayment.builder()
+                    .createdAt(OffsetDateTime.parse("2021-04-12T17:20:54.352Z"))
+                    .currency("USD")
+                    .id("9d70b402-46fb-4dfc-a468-1c01b7c5a9d1")
+                    .metadata(List.of())
+                    .method(Method.DEBIT_CARD)
+                    .notes("Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.")
+                    .paidAt(OffsetDateTime.parse("2023-12-18T07:11:07.579Z"))
+                    .status(PropertyPaymentStatus.OTHER)
+                    .totalAmount(4484d)
+                    .updatedAt(OffsetDateTime.parse("2021-12-21T09:28:47.310Z"))
+                    .build())
+                .connectionId("<id>")
+                .build();
+
+        CreatePropertyPaymentResponse res = sdk.payment().createPropertyPayment()
+                .request(req)
+                .call();
+
+        if (res.propertyPayment().isPresent()) {
+            System.out.println(res.propertyPayment().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                               | Type                                                                                    | Required                                                                                | Description                                                                             |
+| --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| `request`                                                                               | [CreatePropertyPaymentRequest](../../models/operations/CreatePropertyPaymentRequest.md) | :heavy_check_mark:                                                                      | The request object to use for the request.                                              |
+
+### Response
+
+**[CreatePropertyPaymentResponse](../../models/operations/CreatePropertyPaymentResponse.md)**
 
 ### Errors
 
@@ -587,6 +664,64 @@ public class Application {
 | ---------------------- | ---------------------- | ---------------------- |
 | models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
 
+## getPropertyPayment
+
+Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="getPropertyPayment" method="get" path="/property/{connection_id}/payment/{id}" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.GetPropertyPaymentRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyPaymentResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        GetPropertyPaymentRequest req = GetPropertyPaymentRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        GetPropertyPaymentResponse res = sdk.payment().getPropertyPayment()
+                .request(req)
+                .call();
+
+        if (res.propertyPayment().isPresent()) {
+            System.out.println(res.propertyPayment().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                         | Type                                                                              | Required                                                                          | Description                                                                       |
+| --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| `request`                                                                         | [GetPropertyPaymentRequest](../../models/operations/GetPropertyPaymentRequest.md) | :heavy_check_mark:                                                                | The request object to use for the request.                                        |
+
+### Response
+
+**[GetPropertyPaymentResponse](../../models/operations/GetPropertyPaymentResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
 ## listPaymentLinks
 
 Returns a list of PaymentLinks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -872,6 +1007,63 @@ public class Application {
 | ---------------------- | ---------------------- | ---------------------- |
 | models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
 
+## listPropertyPayments
+
+Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="listPropertyPayments" method="get" path="/property/{connection_id}/payment" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.ListPropertyPaymentsRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyPaymentsResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        ListPropertyPaymentsRequest req = ListPropertyPaymentsRequest.builder()
+                .connectionId("<id>")
+                .build();
+
+        ListPropertyPaymentsResponse res = sdk.payment().listPropertyPayments()
+                .request(req)
+                .call();
+
+        if (res.propertyPayments().isPresent()) {
+            System.out.println(res.propertyPayments().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                             | Type                                                                                  | Required                                                                              | Description                                                                           |
+| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| `request`                                                                             | [ListPropertyPaymentsRequest](../../models/operations/ListPropertyPaymentsRequest.md) | :heavy_check_mark:                                                                    | The request object to use for the request.                                            |
+
+### Response
+
+**[ListPropertyPaymentsResponse](../../models/operations/ListPropertyPaymentsResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
 ## patchPaymentLink
 
 Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
@@ -909,13 +1101,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-06-04T16:11:45.685Z"))
                     .currency("CAD")
                     .description("The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen")
-                    .id("e32cef24-2d4c-44cb-83c5-be65f1cb026c")
+                    .id("598fdc14-84eb-48a4-acb8-e87579b7005c")
                     .isActive(true)
                     .isChargeableNow(true)
                     .lineitems(List.of(
                         PaymentLineitem.builder()
                             .createdAt(OffsetDateTime.parse("2023-06-04T16:11:45.685Z"))
-                            .id("83c2215d-a235-4c71-a10a-63da555cd2c8")
+                            .id("a8295baa-28f8-4c18-b692-96356a0cc16d")
                             .itemDescription("Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship")
                             .itemName("Electronic Metal Tuna")
                             .taxAmount(0d)
@@ -927,7 +1119,7 @@ public class Application {
                         PaymentLineitem.builder()
                             .createdAt(OffsetDateTime.parse("2023-06-04T16:11:45.685Z"))
                             .discountAmount(424.32)
-                            .id("4fc074c7-28c2-481b-a4e9-bde89d13d02f")
+                            .id("2854a563-cfc2-4648-bcf0-978ae7919d68")
                             .itemDescription("Soft Computer designed with Bronze for junior performance")
                             .itemName("Rustic Concrete Shoes")
                             .notes("Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.")
@@ -939,7 +1131,7 @@ public class Application {
                             .build(),
                         PaymentLineitem.builder()
                             .createdAt(OffsetDateTime.parse("2023-06-04T16:11:45.685Z"))
-                            .id("4afe5e28-8f00-400c-9c16-88effcae48f2")
+                            .id("88b0ba6c-5463-401e-916f-b2b5d691a9c5")
                             .itemDescription("The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons")
                             .itemName("Intelligent Marble Keyboard")
                             .notes("Damnatio aut bene.")
@@ -951,8 +1143,8 @@ public class Application {
                             .build()))
                     .metadata(List.of())
                     .successUrl("https://finished-retention.com")
-                    .updatedAt(OffsetDateTime.parse("2024-04-23T07:34:45.085Z"))
-                    .url("https://pay.example.com/e32cef24-2d4c-44cb-83c5-be65f1cb026c")
+                    .updatedAt(OffsetDateTime.parse("2024-04-23T19:35:26.359Z"))
+                    .url("https://pay.example.com/598fdc14-84eb-48a4-acb8-e87579b7005c")
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1022,7 +1214,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-10T00:19:42.086Z"))
                     .currency("EUR")
                     .feeAmount(2055.82)
-                    .id("c8453553-37d9-46cd-a6ce-79f23b514f40")
+                    .id("f5406500-a53d-4ae2-ad8d-8b3687e1b9d4")
                     .metadata(List.of())
                     .netAmount(68824.18)
                     .notes("Auctus patruus causa vulnus decet thymum curvo eligendi.")
@@ -1034,7 +1226,7 @@ public class Application {
                     .tipAmount(0d)
                     .totalAmount(70880d)
                     .type(PaymentPaymentType.INVOICE)
-                    .updatedAt(OffsetDateTime.parse("2025-11-07T07:14:01.676Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-11-08T19:53:51.115Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1103,7 +1295,7 @@ public class Application {
                     .currentPeriodStartAt(OffsetDateTime.parse("2023-05-08T10:11:03.414Z"))
                     .dayOfMonth(8d)
                     .description("New Bike model with 94 GB RAM, 813 GB storage, and narrow features")
-                    .id("09741da3-25f5-4447-b787-caeea52bf250")
+                    .id("0188d421-c522-4273-bba0-1b595b34debb")
                     .interval(1d)
                     .intervalUnit(IntervalUnit.YEAR)
                     .lineitems(List.of())
@@ -1112,7 +1304,7 @@ public class Application {
                     .startAt(OffsetDateTime.parse("2023-05-08T10:11:03.414Z"))
                     .status(PaymentSubscriptionStatus.ACTIVE)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-10-09T03:35:06.910Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-09T09:10:15.582Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1138,6 +1330,78 @@ public class Application {
 ### Response
 
 **[PatchPaymentSubscriptionResponse](../../models/operations/PatchPaymentSubscriptionResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## patchPropertyPayment
+
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="patchPropertyPayment" method="patch" path="/property/{connection_id}/payment/{id}" example="property_payment" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyPaymentRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyPaymentResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        PatchPropertyPaymentRequest req = PatchPropertyPaymentRequest.builder()
+                .propertyPayment(PropertyPayment.builder()
+                    .createdAt(OffsetDateTime.parse("2021-04-12T17:20:54.352Z"))
+                    .currency("USD")
+                    .id("f91502d8-01b5-433a-bde2-ef8d36a1a196")
+                    .metadata(List.of())
+                    .method(Method.DEBIT_CARD)
+                    .notes("Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.")
+                    .paidAt(OffsetDateTime.parse("2023-12-18T07:11:07.579Z"))
+                    .status(PropertyPaymentStatus.OTHER)
+                    .totalAmount(4484d)
+                    .updatedAt(OffsetDateTime.parse("2021-12-21T09:28:47.312Z"))
+                    .build())
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        PatchPropertyPaymentResponse res = sdk.payment().patchPropertyPayment()
+                .request(req)
+                .call();
+
+        if (res.propertyPayment().isPresent()) {
+            System.out.println(res.propertyPayment().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                             | Type                                                                                  | Required                                                                              | Description                                                                           |
+| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| `request`                                                                             | [PatchPropertyPaymentRequest](../../models/operations/PatchPropertyPaymentRequest.md) | :heavy_check_mark:                                                                    | The request object to use for the request.                                            |
+
+### Response
+
+**[PatchPropertyPaymentResponse](../../models/operations/PatchPropertyPaymentResponse.md)**
 
 ### Errors
 
@@ -1313,6 +1577,62 @@ public class Application {
 | ---------------------- | ---------------------- | ---------------------- |
 | models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
 
+## removePropertyPayment
+
+Deletes the PropertyPayment identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="removePropertyPayment" method="delete" path="/property/{connection_id}/payment/{id}" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyPaymentRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyPaymentResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        RemovePropertyPaymentRequest req = RemovePropertyPaymentRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        RemovePropertyPaymentResponse res = sdk.payment().removePropertyPayment()
+                .request(req)
+                .call();
+
+        // handle response
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                               | Type                                                                                    | Required                                                                                | Description                                                                             |
+| --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| `request`                                                                               | [RemovePropertyPaymentRequest](../../models/operations/RemovePropertyPaymentRequest.md) | :heavy_check_mark:                                                                      | The request object to use for the request.                                              |
+
+### Response
+
+**[RemovePropertyPaymentResponse](../../models/operations/RemovePropertyPaymentResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
 ## updatePaymentLink
 
 Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
@@ -1350,13 +1670,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-06-04T16:11:45.685Z"))
                     .currency("CAD")
                     .description("The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen")
-                    .id("e32cef24-2d4c-44cb-83c5-be65f1cb026c")
+                    .id("598fdc14-84eb-48a4-acb8-e87579b7005c")
                     .isActive(true)
                     .isChargeableNow(true)
                     .lineitems(List.of(
                         PaymentLineitem.builder()
                             .createdAt(OffsetDateTime.parse("2023-06-04T16:11:45.685Z"))
-                            .id("83c2215d-a235-4c71-a10a-63da555cd2c8")
+                            .id("a8295baa-28f8-4c18-b692-96356a0cc16d")
                             .itemDescription("Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship")
                             .itemName("Electronic Metal Tuna")
                             .taxAmount(0d)
@@ -1368,7 +1688,7 @@ public class Application {
                         PaymentLineitem.builder()
                             .createdAt(OffsetDateTime.parse("2023-06-04T16:11:45.685Z"))
                             .discountAmount(424.32)
-                            .id("4fc074c7-28c2-481b-a4e9-bde89d13d02f")
+                            .id("2854a563-cfc2-4648-bcf0-978ae7919d68")
                             .itemDescription("Soft Computer designed with Bronze for junior performance")
                             .itemName("Rustic Concrete Shoes")
                             .notes("Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.")
@@ -1380,7 +1700,7 @@ public class Application {
                             .build(),
                         PaymentLineitem.builder()
                             .createdAt(OffsetDateTime.parse("2023-06-04T16:11:45.685Z"))
-                            .id("4afe5e28-8f00-400c-9c16-88effcae48f2")
+                            .id("88b0ba6c-5463-401e-916f-b2b5d691a9c5")
                             .itemDescription("The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons")
                             .itemName("Intelligent Marble Keyboard")
                             .notes("Damnatio aut bene.")
@@ -1392,8 +1712,8 @@ public class Application {
                             .build()))
                     .metadata(List.of())
                     .successUrl("https://finished-retention.com")
-                    .updatedAt(OffsetDateTime.parse("2024-04-23T07:34:45.085Z"))
-                    .url("https://pay.example.com/e32cef24-2d4c-44cb-83c5-be65f1cb026c")
+                    .updatedAt(OffsetDateTime.parse("2024-04-23T19:35:26.359Z"))
+                    .url("https://pay.example.com/598fdc14-84eb-48a4-acb8-e87579b7005c")
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1463,7 +1783,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-10T00:19:42.086Z"))
                     .currency("EUR")
                     .feeAmount(2055.82)
-                    .id("c8453553-37d9-46cd-a6ce-79f23b514f40")
+                    .id("f5406500-a53d-4ae2-ad8d-8b3687e1b9d4")
                     .metadata(List.of())
                     .netAmount(68824.18)
                     .notes("Auctus patruus causa vulnus decet thymum curvo eligendi.")
@@ -1475,7 +1795,7 @@ public class Application {
                     .tipAmount(0d)
                     .totalAmount(70880d)
                     .type(PaymentPaymentType.INVOICE)
-                    .updatedAt(OffsetDateTime.parse("2025-11-07T07:14:01.676Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-11-08T19:53:51.115Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1544,7 +1864,7 @@ public class Application {
                     .currentPeriodStartAt(OffsetDateTime.parse("2023-05-08T10:11:03.414Z"))
                     .dayOfMonth(8d)
                     .description("New Bike model with 94 GB RAM, 813 GB storage, and narrow features")
-                    .id("09741da3-25f5-4447-b787-caeea52bf250")
+                    .id("0188d421-c522-4273-bba0-1b595b34debb")
                     .interval(1d)
                     .intervalUnit(IntervalUnit.YEAR)
                     .lineitems(List.of())
@@ -1553,7 +1873,7 @@ public class Application {
                     .startAt(OffsetDateTime.parse("2023-05-08T10:11:03.414Z"))
                     .status(PaymentSubscriptionStatus.ACTIVE)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-10-09T03:35:06.910Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-09T09:10:15.582Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1579,6 +1899,78 @@ public class Application {
 ### Response
 
 **[UpdatePaymentSubscriptionResponse](../../models/operations/UpdatePaymentSubscriptionResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## updatePropertyPayment
+
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="updatePropertyPayment" method="put" path="/property/{connection_id}/payment/{id}" example="property_payment" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyPaymentRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyPaymentResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        UpdatePropertyPaymentRequest req = UpdatePropertyPaymentRequest.builder()
+                .propertyPayment(PropertyPayment.builder()
+                    .createdAt(OffsetDateTime.parse("2021-04-12T17:20:54.352Z"))
+                    .currency("USD")
+                    .id("f91502d8-01b5-433a-bde2-ef8d36a1a196")
+                    .metadata(List.of())
+                    .method(Method.DEBIT_CARD)
+                    .notes("Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.")
+                    .paidAt(OffsetDateTime.parse("2023-12-18T07:11:07.579Z"))
+                    .status(PropertyPaymentStatus.OTHER)
+                    .totalAmount(4484d)
+                    .updatedAt(OffsetDateTime.parse("2021-12-21T09:28:47.312Z"))
+                    .build())
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        UpdatePropertyPaymentResponse res = sdk.payment().updatePropertyPayment()
+                .request(req)
+                .call();
+
+        if (res.propertyPayment().isPresent()) {
+            System.out.println(res.propertyPayment().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                               | Type                                                                                    | Required                                                                                | Description                                                                             |
+| --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| `request`                                                                               | [UpdatePropertyPaymentRequest](../../models/operations/UpdatePropertyPaymentRequest.md) | :heavy_check_mark:                                                                      | The request object to use for the request.                                              |
+
+### Response
+
+**[UpdatePropertyPaymentResponse](../../models/operations/UpdatePropertyPaymentResponse.md)**
 
 ### Errors
 

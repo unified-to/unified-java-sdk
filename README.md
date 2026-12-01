@@ -39,7 +39,7 @@ The samples below show how a published SDK artifact is used:
 
 Gradle:
 ```groovy
-implementation 'to.unified:unified-java-sdk:0.50.33'
+implementation 'to.unified:unified-java-sdk:0.50.34'
 ```
 
 Maven:
@@ -47,7 +47,7 @@ Maven:
 <dependency>
     <groupId>to.unified</groupId>
     <artifactId>unified-java-sdk</artifactId>
-    <version>0.50.33</version>
+    <version>0.50.34</version>
 </dependency>
 ```
 
@@ -99,7 +99,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("fa465e3d-ed1e-4653-a52f-6556466b9efa")
+                    .id("4738d494-fae2-4dd0-a909-85bdc8103c91")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -111,7 +111,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-16T19:46:03.439Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-17T07:46:50.173Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -158,7 +158,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("fa465e3d-ed1e-4653-a52f-6556466b9efa")
+                    .id("4738d494-fae2-4dd0-a909-85bdc8103c91")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -170,7 +170,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-16T19:46:03.439Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-17T07:46:50.173Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -709,6 +709,15 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [removeRepoBranch](docs/sdks/branch/README.md#removerepobranch) - Remove a branch
 * [updateRepoBranch](docs/sdks/branch/README.md#updaterepobranch) - Update a branch
 
+### [Building](docs/sdks/building/README.md)
+
+* [createPropertyBuilding](docs/sdks/building/README.md#createpropertybuilding) - Create a building
+* [getPropertyBuilding](docs/sdks/building/README.md#getpropertybuilding) - Retrieve a building
+* [listPropertyBuildings](docs/sdks/building/README.md#listpropertybuildings) - List all buildings
+* [patchPropertyBuilding](docs/sdks/building/README.md#patchpropertybuilding) - Update a building
+* [removePropertyBuilding](docs/sdks/building/README.md#removepropertybuilding) - Remove a building
+* [updatePropertyBuilding](docs/sdks/building/README.md#updatepropertybuilding) - Update a building
+
 ### [Busy](docs/sdks/busy/README.md)
 
 * [listCalendarBusies](docs/sdks/busy/README.md#listcalendarbusies) - List all busies
@@ -874,6 +883,15 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [patchMessagingChannel](docs/sdks/channel/README.md#patchmessagingchannel) - Update a channel
 * [removeMessagingChannel](docs/sdks/channel/README.md#removemessagingchannel) - Remove a channel
 * [updateMessagingChannel](docs/sdks/channel/README.md#updatemessagingchannel) - Update a channel
+
+### [Charge](docs/sdks/charge/README.md)
+
+* [createPropertyCharge](docs/sdks/charge/README.md#createpropertycharge) - Create a charge
+* [getPropertyCharge](docs/sdks/charge/README.md#getpropertycharge) - Retrieve a charge
+* [listPropertyCharges](docs/sdks/charge/README.md#listpropertycharges) - List all charges
+* [patchPropertyCharge](docs/sdks/charge/README.md#patchpropertycharge) - Update a charge
+* [removePropertyCharge](docs/sdks/charge/README.md#removepropertycharge) - Remove a charge
+* [updatePropertyCharge](docs/sdks/charge/README.md#updatepropertycharge) - Update a charge
 
 ### [Class](docs/sdks/class/README.md)
 
@@ -1968,6 +1986,15 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [removeCrmLead](docs/sdks/lead/README.md#removecrmlead) - Remove a lead
 * [updateCrmLead](docs/sdks/lead/README.md#updatecrmlead) - Update a lead
 
+### [Lease](docs/sdks/lease/README.md)
+
+* [createPropertyLease](docs/sdks/lease/README.md#createpropertylease) - Create a lease
+* [getPropertyLease](docs/sdks/lease/README.md#getpropertylease) - Retrieve a lease
+* [listPropertyLeases](docs/sdks/lease/README.md#listpropertyleases) - List all leases
+* [patchPropertyLease](docs/sdks/lease/README.md#patchpropertylease) - Update a lease
+* [removePropertyLease](docs/sdks/lease/README.md#removepropertylease) - Remove a lease
+* [updatePropertyLease](docs/sdks/lease/README.md#updatepropertylease) - Update a lease
+
 ### [Legal](docs/sdks/legal/README.md)
 
 * [createLegalExpense](docs/sdks/legal/README.md#createlegalexpense) - Create an expense
@@ -2344,25 +2371,31 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [createPaymentLink](docs/sdks/payment/README.md#createpaymentlink) - Create a link
 * [createPaymentPayment](docs/sdks/payment/README.md#createpaymentpayment) - Create a payment
 * [createPaymentSubscription](docs/sdks/payment/README.md#createpaymentsubscription) - Create a subscription
+* [createPropertyPayment](docs/sdks/payment/README.md#createpropertypayment) - Create a payment
 * [getPaymentLink](docs/sdks/payment/README.md#getpaymentlink) - Retrieve a link
 * [getPaymentPayment](docs/sdks/payment/README.md#getpaymentpayment) - Retrieve a payment
 * [getPaymentPayout](docs/sdks/payment/README.md#getpaymentpayout) - Retrieve a payout
 * [getPaymentRefund](docs/sdks/payment/README.md#getpaymentrefund) - Retrieve a refund
 * [getPaymentSubscription](docs/sdks/payment/README.md#getpaymentsubscription) - Retrieve a subscription
+* [getPropertyPayment](docs/sdks/payment/README.md#getpropertypayment) - Retrieve a payment
 * [listPaymentLinks](docs/sdks/payment/README.md#listpaymentlinks) - List all links
 * [listPaymentPayments](docs/sdks/payment/README.md#listpaymentpayments) - List all payments
 * [listPaymentPayouts](docs/sdks/payment/README.md#listpaymentpayouts) - List all payouts
 * [listPaymentRefunds](docs/sdks/payment/README.md#listpaymentrefunds) - List all refunds
 * [listPaymentSubscriptions](docs/sdks/payment/README.md#listpaymentsubscriptions) - List all subscriptions
+* [listPropertyPayments](docs/sdks/payment/README.md#listpropertypayments) - List all payments
 * [patchPaymentLink](docs/sdks/payment/README.md#patchpaymentlink) - Update a link
 * [patchPaymentPayment](docs/sdks/payment/README.md#patchpaymentpayment) - Update a payment
 * [patchPaymentSubscription](docs/sdks/payment/README.md#patchpaymentsubscription) - Update a subscription
+* [patchPropertyPayment](docs/sdks/payment/README.md#patchpropertypayment) - Update a payment
 * [removePaymentLink](docs/sdks/payment/README.md#removepaymentlink) - Remove a link
 * [removePaymentPayment](docs/sdks/payment/README.md#removepaymentpayment) - Remove a payment
 * [removePaymentSubscription](docs/sdks/payment/README.md#removepaymentsubscription) - Remove a subscription
+* [removePropertyPayment](docs/sdks/payment/README.md#removepropertypayment) - Remove a payment
 * [updatePaymentLink](docs/sdks/payment/README.md#updatepaymentlink) - Update a link
 * [updatePaymentPayment](docs/sdks/payment/README.md#updatepaymentpayment) - Update a payment
 * [updatePaymentSubscription](docs/sdks/payment/README.md#updatepaymentsubscription) - Update a subscription
+* [updatePropertyPayment](docs/sdks/payment/README.md#updatepropertypayment) - Update a payment
 
 ### [Paymentterm](docs/sdks/paymentterm/README.md)
 
@@ -2542,40 +2575,97 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 ### [Property](docs/sdks/property/README.md)
 
 * [createAnalyticsProperty](docs/sdks/property/README.md#createanalyticsproperty) - Create a property
+* [createPropertyBuilding](docs/sdks/property/README.md#createpropertybuilding) - Create a building
+* [createPropertyCharge](docs/sdks/property/README.md#createpropertycharge) - Create a charge
 * [createPropertyConversation](docs/sdks/property/README.md#createpropertyconversation) - Create a conversation
 * [createPropertyGuest](docs/sdks/property/README.md#createpropertyguest) - Create a guest
+* [createPropertyLease](docs/sdks/property/README.md#createpropertylease) - Create a lease
 * [createPropertyListing](docs/sdks/property/README.md#createpropertylisting) - Create a listing
+* [createPropertyPayment](docs/sdks/property/README.md#createpropertypayment) - Create a payment
+* [createPropertyProspect](docs/sdks/property/README.md#createpropertyprospect) - Create a prospect
 * [createPropertyQuote](docs/sdks/property/README.md#createpropertyquote) - Create a quote
 * [createPropertyReservation](docs/sdks/property/README.md#createpropertyreservation) - Create a reservation
+* [createPropertyResident](docs/sdks/property/README.md#createpropertyresident) - Create a resident
+* [createPropertyUnit](docs/sdks/property/README.md#createpropertyunit) - Create an unit
+* [createPropertyWorkorder](docs/sdks/property/README.md#createpropertyworkorder) - Create a workorder
 * [getAnalyticsProperty](docs/sdks/property/README.md#getanalyticsproperty) - Retrieve a property
+* [getPropertyBuilding](docs/sdks/property/README.md#getpropertybuilding) - Retrieve a building
+* [getPropertyCharge](docs/sdks/property/README.md#getpropertycharge) - Retrieve a charge
 * [getPropertyConversation](docs/sdks/property/README.md#getpropertyconversation) - Retrieve a conversation
 * [getPropertyGuest](docs/sdks/property/README.md#getpropertyguest) - Retrieve a guest
+* [getPropertyLease](docs/sdks/property/README.md#getpropertylease) - Retrieve a lease
 * [getPropertyListing](docs/sdks/property/README.md#getpropertylisting) - Retrieve a listing
+* [getPropertyPayment](docs/sdks/property/README.md#getpropertypayment) - Retrieve a payment
+* [getPropertyProspect](docs/sdks/property/README.md#getpropertyprospect) - Retrieve a prospect
 * [getPropertyReservation](docs/sdks/property/README.md#getpropertyreservation) - Retrieve a reservation
+* [getPropertyResident](docs/sdks/property/README.md#getpropertyresident) - Retrieve a resident
 * [getPropertyReview](docs/sdks/property/README.md#getpropertyreview) - Retrieve a review
+* [getPropertyUnit](docs/sdks/property/README.md#getpropertyunit) - Retrieve an unit
 * [getPropertyUnittype](docs/sdks/property/README.md#getpropertyunittype) - Retrieve an unittype
+* [getPropertyWorkorder](docs/sdks/property/README.md#getpropertyworkorder) - Retrieve a workorder
 * [listAnalyticsProperties](docs/sdks/property/README.md#listanalyticsproperties) - List all properties
 * [listPropertyAvailabilities](docs/sdks/property/README.md#listpropertyavailabilities) - List all availabilities
+* [listPropertyBuildings](docs/sdks/property/README.md#listpropertybuildings) - List all buildings
+* [listPropertyCharges](docs/sdks/property/README.md#listpropertycharges) - List all charges
 * [listPropertyConversations](docs/sdks/property/README.md#listpropertyconversations) - List all conversations
 * [listPropertyGuests](docs/sdks/property/README.md#listpropertyguests) - List all guests
+* [listPropertyLeases](docs/sdks/property/README.md#listpropertyleases) - List all leases
 * [listPropertyListings](docs/sdks/property/README.md#listpropertylistings) - List all listings
+* [listPropertyPayments](docs/sdks/property/README.md#listpropertypayments) - List all payments
+* [listPropertyProspects](docs/sdks/property/README.md#listpropertyprospects) - List all prospects
 * [listPropertyReservations](docs/sdks/property/README.md#listpropertyreservations) - List all reservations
+* [listPropertyResidents](docs/sdks/property/README.md#listpropertyresidents) - List all residents
 * [listPropertyReviews](docs/sdks/property/README.md#listpropertyreviews) - List all reviews
+* [listPropertyUnits](docs/sdks/property/README.md#listpropertyunits) - List all units
 * [listPropertyUnittypes](docs/sdks/property/README.md#listpropertyunittypes) - List all unittypes
+* [listPropertyWorkorders](docs/sdks/property/README.md#listpropertyworkorders) - List all workorders
 * [patchAnalyticsProperty](docs/sdks/property/README.md#patchanalyticsproperty) - Update a property
+* [patchPropertyBuilding](docs/sdks/property/README.md#patchpropertybuilding) - Update a building
+* [patchPropertyCharge](docs/sdks/property/README.md#patchpropertycharge) - Update a charge
 * [patchPropertyGuest](docs/sdks/property/README.md#patchpropertyguest) - Update a guest
+* [patchPropertyLease](docs/sdks/property/README.md#patchpropertylease) - Update a lease
 * [patchPropertyListing](docs/sdks/property/README.md#patchpropertylisting) - Update a listing
+* [patchPropertyPayment](docs/sdks/property/README.md#patchpropertypayment) - Update a payment
+* [patchPropertyProspect](docs/sdks/property/README.md#patchpropertyprospect) - Update a prospect
 * [patchPropertyReservation](docs/sdks/property/README.md#patchpropertyreservation) - Update a reservation
+* [patchPropertyResident](docs/sdks/property/README.md#patchpropertyresident) - Update a resident
 * [patchPropertyReview](docs/sdks/property/README.md#patchpropertyreview) - Update a review
+* [patchPropertyUnit](docs/sdks/property/README.md#patchpropertyunit) - Update an unit
+* [patchPropertyWorkorder](docs/sdks/property/README.md#patchpropertyworkorder) - Update a workorder
 * [removeAnalyticsProperty](docs/sdks/property/README.md#removeanalyticsproperty) - Remove a property
+* [removePropertyBuilding](docs/sdks/property/README.md#removepropertybuilding) - Remove a building
+* [removePropertyCharge](docs/sdks/property/README.md#removepropertycharge) - Remove a charge
 * [removePropertyGuest](docs/sdks/property/README.md#removepropertyguest) - Remove a guest
+* [removePropertyLease](docs/sdks/property/README.md#removepropertylease) - Remove a lease
 * [removePropertyListing](docs/sdks/property/README.md#removepropertylisting) - Remove a listing
+* [removePropertyPayment](docs/sdks/property/README.md#removepropertypayment) - Remove a payment
+* [removePropertyProspect](docs/sdks/property/README.md#removepropertyprospect) - Remove a prospect
 * [removePropertyReservation](docs/sdks/property/README.md#removepropertyreservation) - Remove a reservation
+* [removePropertyResident](docs/sdks/property/README.md#removepropertyresident) - Remove a resident
+* [removePropertyUnit](docs/sdks/property/README.md#removepropertyunit) - Remove an unit
+* [removePropertyWorkorder](docs/sdks/property/README.md#removepropertyworkorder) - Remove a workorder
 * [updateAnalyticsProperty](docs/sdks/property/README.md#updateanalyticsproperty) - Update a property
+* [updatePropertyBuilding](docs/sdks/property/README.md#updatepropertybuilding) - Update a building
+* [updatePropertyCharge](docs/sdks/property/README.md#updatepropertycharge) - Update a charge
 * [updatePropertyGuest](docs/sdks/property/README.md#updatepropertyguest) - Update a guest
+* [updatePropertyLease](docs/sdks/property/README.md#updatepropertylease) - Update a lease
 * [updatePropertyListing](docs/sdks/property/README.md#updatepropertylisting) - Update a listing
+* [updatePropertyPayment](docs/sdks/property/README.md#updatepropertypayment) - Update a payment
+* [updatePropertyProspect](docs/sdks/property/README.md#updatepropertyprospect) - Update a prospect
 * [updatePropertyReservation](docs/sdks/property/README.md#updatepropertyreservation) - Update a reservation
+* [updatePropertyResident](docs/sdks/property/README.md#updatepropertyresident) - Update a resident
 * [updatePropertyReview](docs/sdks/property/README.md#updatepropertyreview) - Update a review
+* [updatePropertyUnit](docs/sdks/property/README.md#updatepropertyunit) - Update an unit
+* [updatePropertyWorkorder](docs/sdks/property/README.md#updatepropertyworkorder) - Update a workorder
+
+### [Prospect](docs/sdks/prospect/README.md)
+
+* [createPropertyProspect](docs/sdks/prospect/README.md#createpropertyprospect) - Create a prospect
+* [getPropertyProspect](docs/sdks/prospect/README.md#getpropertyprospect) - Retrieve a prospect
+* [listPropertyProspects](docs/sdks/prospect/README.md#listpropertyprospects) - List all prospects
+* [patchPropertyProspect](docs/sdks/prospect/README.md#patchpropertyprospect) - Update a prospect
+* [removePropertyProspect](docs/sdks/prospect/README.md#removepropertyprospect) - Remove a prospect
+* [updatePropertyProspect](docs/sdks/prospect/README.md#updatepropertyprospect) - Update a prospect
 
 ### [Pullrequest](docs/sdks/pullrequest/README.md)
 
@@ -2753,6 +2843,15 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [removePropertyReservation](docs/sdks/reservation/README.md#removepropertyreservation) - Remove a reservation
 * [updateCommerceReservation](docs/sdks/reservation/README.md#updatecommercereservation) - Update a reservation
 * [updatePropertyReservation](docs/sdks/reservation/README.md#updatepropertyreservation) - Update a reservation
+
+### [Resident](docs/sdks/resident/README.md)
+
+* [createPropertyResident](docs/sdks/resident/README.md#createpropertyresident) - Create a resident
+* [getPropertyResident](docs/sdks/resident/README.md#getpropertyresident) - Retrieve a resident
+* [listPropertyResidents](docs/sdks/resident/README.md#listpropertyresidents) - List all residents
+* [patchPropertyResident](docs/sdks/resident/README.md#patchpropertyresident) - Update a resident
+* [removePropertyResident](docs/sdks/resident/README.md#removepropertyresident) - Remove a resident
+* [updatePropertyResident](docs/sdks/resident/README.md#updatepropertyresident) - Update a resident
 
 ### [Return](docs/sdks/return/README.md)
 
@@ -3273,6 +3372,15 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [updateUnifiedWebhookTrigger](docs/sdks/unified/README.md#updateunifiedwebhooktrigger) - Trigger webhook
 * [updateUnifiedWorkspaceintegration](docs/sdks/unified/README.md#updateunifiedworkspaceintegration) - Update workspace integration
 
+### [Unit](docs/sdks/unit/README.md)
+
+* [createPropertyUnit](docs/sdks/unit/README.md#createpropertyunit) - Create an unit
+* [getPropertyUnit](docs/sdks/unit/README.md#getpropertyunit) - Retrieve an unit
+* [listPropertyUnits](docs/sdks/unit/README.md#listpropertyunits) - List all units
+* [patchPropertyUnit](docs/sdks/unit/README.md#patchpropertyunit) - Update an unit
+* [removePropertyUnit](docs/sdks/unit/README.md#removepropertyunit) - Remove an unit
+* [updatePropertyUnit](docs/sdks/unit/README.md#updatepropertyunit) - Update an unit
+
 ### [Unittype](docs/sdks/unittype/README.md)
 
 * [getPropertyUnittype](docs/sdks/unittype/README.md#getpropertyunittype) - Retrieve an unittype
@@ -3367,6 +3475,15 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [removeCalendarWebinar](docs/sdks/webinar/README.md#removecalendarwebinar) - Remove a webinar
 * [updateCalendarWebinar](docs/sdks/webinar/README.md#updatecalendarwebinar) - Update a webinar
 
+### [Workorder](docs/sdks/workorder/README.md)
+
+* [createPropertyWorkorder](docs/sdks/workorder/README.md#createpropertyworkorder) - Create a workorder
+* [getPropertyWorkorder](docs/sdks/workorder/README.md#getpropertyworkorder) - Retrieve a workorder
+* [listPropertyWorkorders](docs/sdks/workorder/README.md#listpropertyworkorders) - List all workorders
+* [patchPropertyWorkorder](docs/sdks/workorder/README.md#patchpropertyworkorder) - Update a workorder
+* [removePropertyWorkorder](docs/sdks/workorder/README.md#removepropertyworkorder) - Remove a workorder
+* [updatePropertyWorkorder](docs/sdks/workorder/README.md#updatepropertyworkorder) - Update a workorder
+
 ### [Workspaceintegration](docs/sdks/workspaceintegration/README.md)
 
 * [createUnifiedWorkspaceintegration](docs/sdks/workspaceintegration/README.md#createunifiedworkspaceintegration) - Create workspace integration
@@ -3425,7 +3542,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("fa465e3d-ed1e-4653-a52f-6556466b9efa")
+                    .id("4738d494-fae2-4dd0-a909-85bdc8103c91")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3437,7 +3554,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-16T19:46:03.439Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-17T07:46:50.173Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3485,7 +3602,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("fa465e3d-ed1e-4653-a52f-6556466b9efa")
+                    .id("4738d494-fae2-4dd0-a909-85bdc8103c91")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3497,7 +3614,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-16T19:46:03.439Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-17T07:46:50.173Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3564,7 +3681,7 @@ public class Application {
                         .currency("CAD")
                         .customerDefinedCode("6170")
                         .description("Comedo vilitas harum cupiditate animus quo iste.")
-                        .id("fa465e3d-ed1e-4653-a52f-6556466b9efa")
+                        .id("4738d494-fae2-4dd0-a909-85bdc8103c91")
                         .isPayable(false)
                         .metadata(List.of())
                         .name("Savings Account")
@@ -3576,7 +3693,7 @@ public class Application {
                                 .originalType("peccatus")
                                 .build()))
                         .type(Type.ACCOUNTS_RECEIVABLE)
-                        .updatedAt(OffsetDateTime.parse("2023-08-16T19:46:03.439Z"))
+                        .updatedAt(OffsetDateTime.parse("2023-08-17T07:46:50.173Z"))
                         .build())
                     .connectionId("<id>")
                     .build();
@@ -3731,7 +3848,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("fa465e3d-ed1e-4653-a52f-6556466b9efa")
+                    .id("4738d494-fae2-4dd0-a909-85bdc8103c91")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3743,7 +3860,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-16T19:46:03.439Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-17T07:46:50.173Z"))
                     .build())
                 .connectionId("<id>")
                 .build();

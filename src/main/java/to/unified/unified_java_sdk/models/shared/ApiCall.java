@@ -22,6 +22,13 @@ import to.unified.unified_java_sdk.utils.Utils;
 
 
 public class ApiCall {
+    /**
+     * How the call was authenticated
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("auth_method")
+    private AuthMethod authMethod;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("connection_id")
@@ -81,6 +88,13 @@ public class ApiCall {
     @JsonProperty("is_billable")
     private Boolean isBillable;
 
+    /**
+     * The ID of the API key that made this call (never the key itself)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("key_id")
+    private String keyId;
+
 
     @JsonProperty("method")
     private String method;
@@ -134,6 +148,14 @@ public class ApiCall {
     @JsonProperty("user_agent")
     private String userAgent;
 
+    /**
+     * The workspace user ID for the caller when known (omitted for service keys) (reference to
+     * HrisEmployee)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("user_id")
+    private String userId;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("webhook_id")
@@ -148,6 +170,7 @@ public class ApiCall {
 
     @JsonCreator
     public ApiCall(
+            @JsonProperty("auth_method") @Nullable AuthMethod authMethod,
             @JsonProperty("connection_id") @Nullable String connectionId,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("endapi_response_time") @Nullable Double endapiResponseTime,
@@ -158,6 +181,7 @@ public class ApiCall {
             @JsonProperty("integration_type") @Nonnull String integrationType,
             @JsonProperty("ip_address") @Nullable String ipAddress,
             @JsonProperty("is_billable") @Nullable Boolean isBillable,
+            @JsonProperty("key_id") @Nullable String keyId,
             @JsonProperty("method") @Nonnull String method,
             @JsonProperty("name") @Nonnull String name,
             @JsonProperty("path") @Nonnull String path,
@@ -167,8 +191,10 @@ public class ApiCall {
             @JsonProperty("type") @Nonnull ApiCallType type,
             @JsonProperty("unified_response_time") @Nullable Double unifiedResponseTime,
             @JsonProperty("user_agent") @Nullable String userAgent,
+            @JsonProperty("user_id") @Nullable String userId,
             @JsonProperty("webhook_id") @Nullable String webhookId,
             @JsonProperty("workspace_id") @Nullable String workspaceId) {
+        this.authMethod = authMethod;
         this.connectionId = connectionId;
         this.createdAt = createdAt;
         this.endapiResponseTime = endapiResponseTime;
@@ -181,6 +207,7 @@ public class ApiCall {
             .orElseThrow(() -> new IllegalArgumentException("integrationType cannot be null"));
         this.ipAddress = ipAddress;
         this.isBillable = isBillable;
+        this.keyId = keyId;
         this.method = Optional.ofNullable(method)
             .orElseThrow(() -> new IllegalArgumentException("method cannot be null"));
         this.name = Optional.ofNullable(name)
@@ -195,6 +222,7 @@ public class ApiCall {
             .orElseThrow(() -> new IllegalArgumentException("type cannot be null"));
         this.unifiedResponseTime = unifiedResponseTime;
         this.userAgent = userAgent;
+        this.userId = userId;
         this.webhookId = webhookId;
         this.workspaceId = workspaceId;
     }
@@ -208,11 +236,19 @@ public class ApiCall {
             @Nonnull ApiCallType type) {
         this(null, null, null,
             null, null, null,
-            null, integrationType, null,
-            null, method, name,
-            path, null, null,
-            status, type, null,
+            null, null, integrationType,
+            null, null, null,
+            method, name, path,
+            null, null, status,
+            type, null, null,
             null, null, null);
+    }
+
+    /**
+     * How the call was authenticated
+     */
+    public Optional<AuthMethod> authMethod() {
+        return Optional.ofNullable(this.authMethod);
     }
 
     public Optional<String> connectionId() {
@@ -270,6 +306,13 @@ public class ApiCall {
         return Optional.ofNullable(this.isBillable);
     }
 
+    /**
+     * The ID of the API key that made this call (never the key itself)
+     */
+    public Optional<String> keyId() {
+        return Optional.ofNullable(this.keyId);
+    }
+
     public String method() {
         return this.method;
     }
@@ -325,6 +368,14 @@ public class ApiCall {
         return Optional.ofNullable(this.userAgent);
     }
 
+    /**
+     * The workspace user ID for the caller when known (omitted for service keys) (reference to
+     * HrisEmployee)
+     */
+    public Optional<String> userId() {
+        return Optional.ofNullable(this.userId);
+    }
+
     public Optional<String> webhookId() {
         return Optional.ofNullable(this.webhookId);
     }
@@ -338,6 +389,15 @@ public class ApiCall {
 
     public static Builder builder() {
         return new Builder();
+    }
+
+
+    /**
+     * How the call was authenticated
+     */
+    public ApiCall withAuthMethod(@Nullable AuthMethod authMethod) {
+        this.authMethod = authMethod;
+        return this;
     }
 
 
@@ -416,6 +476,15 @@ public class ApiCall {
     }
 
 
+    /**
+     * The ID of the API key that made this call (never the key itself)
+     */
+    public ApiCall withKeyId(@Nullable String keyId) {
+        this.keyId = keyId;
+        return this;
+    }
+
+
     public ApiCall withMethod(@Nonnull String method) {
         this.method = Utils.checkNotNull(method, "method");
         return this;
@@ -489,6 +558,16 @@ public class ApiCall {
     }
 
 
+    /**
+     * The workspace user ID for the caller when known (omitted for service keys) (reference to
+     * HrisEmployee)
+     */
+    public ApiCall withUserId(@Nullable String userId) {
+        this.userId = userId;
+        return this;
+    }
+
+
     public ApiCall withWebhookId(@Nullable String webhookId) {
         this.webhookId = webhookId;
         return this;
@@ -514,6 +593,7 @@ public class ApiCall {
         }
         ApiCall other = (ApiCall) o;
         return 
+            Utils.enhancedDeepEquals(this.authMethod, other.authMethod) &&
             Utils.enhancedDeepEquals(this.connectionId, other.connectionId) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.endapiResponseTime, other.endapiResponseTime) &&
@@ -524,6 +604,7 @@ public class ApiCall {
             Utils.enhancedDeepEquals(this.integrationType, other.integrationType) &&
             Utils.enhancedDeepEquals(this.ipAddress, other.ipAddress) &&
             Utils.enhancedDeepEquals(this.isBillable, other.isBillable) &&
+            Utils.enhancedDeepEquals(this.keyId, other.keyId) &&
             Utils.enhancedDeepEquals(this.method, other.method) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.path, other.path) &&
@@ -533,6 +614,7 @@ public class ApiCall {
             Utils.enhancedDeepEquals(this.type, other.type) &&
             Utils.enhancedDeepEquals(this.unifiedResponseTime, other.unifiedResponseTime) &&
             Utils.enhancedDeepEquals(this.userAgent, other.userAgent) &&
+            Utils.enhancedDeepEquals(this.userId, other.userId) &&
             Utils.enhancedDeepEquals(this.webhookId, other.webhookId) &&
             Utils.enhancedDeepEquals(this.workspaceId, other.workspaceId);
     }
@@ -540,18 +622,20 @@ public class ApiCall {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            connectionId, createdAt, endapiResponseTime,
-            environment, error, externalXref,
-            id, integrationType, ipAddress,
-            isBillable, method, name,
-            path, queryParams, size,
-            status, type, unifiedResponseTime,
-            userAgent, webhookId, workspaceId);
+            authMethod, connectionId, createdAt,
+            endapiResponseTime, environment, error,
+            externalXref, id, integrationType,
+            ipAddress, isBillable, keyId,
+            method, name, path,
+            queryParams, size, status,
+            type, unifiedResponseTime, userAgent,
+            userId, webhookId, workspaceId);
     }
     
     @Override
     public String toString() {
         return Utils.toString(ApiCall.class,
+                "authMethod", authMethod,
                 "connectionId", connectionId,
                 "createdAt", createdAt,
                 "endapiResponseTime", endapiResponseTime,
@@ -562,6 +646,7 @@ public class ApiCall {
                 "integrationType", integrationType,
                 "ipAddress", ipAddress,
                 "isBillable", isBillable,
+                "keyId", keyId,
                 "method", method,
                 "name", name,
                 "path", path,
@@ -571,12 +656,15 @@ public class ApiCall {
                 "type", type,
                 "unifiedResponseTime", unifiedResponseTime,
                 "userAgent", userAgent,
+                "userId", userId,
                 "webhookId", webhookId,
                 "workspaceId", workspaceId);
     }
 
     @SuppressWarnings("UnusedReturnValue")
     public final static class Builder {
+
+        private AuthMethod authMethod;
 
         private String connectionId;
 
@@ -598,6 +686,8 @@ public class ApiCall {
 
         private Boolean isBillable;
 
+        private String keyId;
+
         private String method;
 
         private String name;
@@ -616,12 +706,22 @@ public class ApiCall {
 
         private String userAgent;
 
+        private String userId;
+
         private String webhookId;
 
         private String workspaceId;
 
         private Builder() {
           // force use of static builder() method
+        }
+
+        /**
+         * How the call was authenticated
+         */
+        public Builder authMethod(@Nullable AuthMethod authMethod) {
+            this.authMethod = authMethod;
+            return this;
         }
 
         public Builder connectionId(@Nullable String connectionId) {
@@ -689,6 +789,14 @@ public class ApiCall {
             return this;
         }
 
+        /**
+         * The ID of the API key that made this call (never the key itself)
+         */
+        public Builder keyId(@Nullable String keyId) {
+            this.keyId = keyId;
+            return this;
+        }
+
         public Builder method(@Nonnull String method) {
             this.method = Utils.checkNotNull(method, "method");
             return this;
@@ -753,6 +861,15 @@ public class ApiCall {
             return this;
         }
 
+        /**
+         * The workspace user ID for the caller when known (omitted for service keys) (reference to
+         * HrisEmployee)
+         */
+        public Builder userId(@Nullable String userId) {
+            this.userId = userId;
+            return this;
+        }
+
         public Builder webhookId(@Nullable String webhookId) {
             this.webhookId = webhookId;
             return this;
@@ -768,13 +885,14 @@ public class ApiCall {
 
         public ApiCall build() {
             return new ApiCall(
-                connectionId, createdAt, endapiResponseTime,
-                environment, error, externalXref,
-                id, integrationType, ipAddress,
-                isBillable, method, name,
-                path, queryParams, size,
-                status, type, unifiedResponseTime,
-                userAgent, webhookId, workspaceId);
+                authMethod, connectionId, createdAt,
+                endapiResponseTime, environment, error,
+                externalXref, id, integrationType,
+                ipAddress, isBillable, keyId,
+                method, name, path,
+                queryParams, size, status,
+                type, unifiedResponseTime, userAgent,
+                userId, webhookId, workspaceId);
         }
 
 

@@ -262,6 +262,14 @@ public class WebhookObjectType {
     public static final WebhookObjectType PROPERTY_QUOTE = new WebhookObjectType("property_quote");
     public static final WebhookObjectType PROPERTY_REVIEW = new WebhookObjectType("property_review");
     public static final WebhookObjectType PROPERTY_CONVERSATION = new WebhookObjectType("property_conversation");
+    public static final WebhookObjectType PROPERTY_BUILDING = new WebhookObjectType("property_building");
+    public static final WebhookObjectType PROPERTY_UNIT = new WebhookObjectType("property_unit");
+    public static final WebhookObjectType PROPERTY_RESIDENT = new WebhookObjectType("property_resident");
+    public static final WebhookObjectType PROPERTY_LEASE = new WebhookObjectType("property_lease");
+    public static final WebhookObjectType PROPERTY_CHARGE = new WebhookObjectType("property_charge");
+    public static final WebhookObjectType PROPERTY_PAYMENT = new WebhookObjectType("property_payment");
+    public static final WebhookObjectType PROPERTY_WORKORDER = new WebhookObjectType("property_workorder");
+    public static final WebhookObjectType PROPERTY_PROSPECT = new WebhookObjectType("property_prospect");
     public static final WebhookObjectType PLM_PART = new WebhookObjectType("plm_part");
     public static final WebhookObjectType PLM_BOMLINE = new WebhookObjectType("plm_bomline");
     public static final WebhookObjectType PLM_DOCUMENT = new WebhookObjectType("plm_document");
@@ -593,6 +601,14 @@ public class WebhookObjectType {
         map.put("property_quote", PROPERTY_QUOTE);
         map.put("property_review", PROPERTY_REVIEW);
         map.put("property_conversation", PROPERTY_CONVERSATION);
+        map.put("property_building", PROPERTY_BUILDING);
+        map.put("property_unit", PROPERTY_UNIT);
+        map.put("property_resident", PROPERTY_RESIDENT);
+        map.put("property_lease", PROPERTY_LEASE);
+        map.put("property_charge", PROPERTY_CHARGE);
+        map.put("property_payment", PROPERTY_PAYMENT);
+        map.put("property_workorder", PROPERTY_WORKORDER);
+        map.put("property_prospect", PROPERTY_PROSPECT);
         map.put("plm_part", PLM_PART);
         map.put("plm_bomline", PLM_BOMLINE);
         map.put("plm_document", PLM_DOCUMENT);
@@ -856,6 +872,14 @@ public class WebhookObjectType {
         map.put("property_quote", WebhookObjectTypeEnum.PROPERTY_QUOTE);
         map.put("property_review", WebhookObjectTypeEnum.PROPERTY_REVIEW);
         map.put("property_conversation", WebhookObjectTypeEnum.PROPERTY_CONVERSATION);
+        map.put("property_building", WebhookObjectTypeEnum.PROPERTY_BUILDING);
+        map.put("property_unit", WebhookObjectTypeEnum.PROPERTY_UNIT);
+        map.put("property_resident", WebhookObjectTypeEnum.PROPERTY_RESIDENT);
+        map.put("property_lease", WebhookObjectTypeEnum.PROPERTY_LEASE);
+        map.put("property_charge", WebhookObjectTypeEnum.PROPERTY_CHARGE);
+        map.put("property_payment", WebhookObjectTypeEnum.PROPERTY_PAYMENT);
+        map.put("property_workorder", WebhookObjectTypeEnum.PROPERTY_WORKORDER);
+        map.put("property_prospect", WebhookObjectTypeEnum.PROPERTY_PROSPECT);
         map.put("plm_part", WebhookObjectTypeEnum.PLM_PART);
         map.put("plm_bomline", WebhookObjectTypeEnum.PLM_BOMLINE);
         map.put("plm_document", WebhookObjectTypeEnum.PLM_DOCUMENT);
@@ -1120,6 +1144,14 @@ public class WebhookObjectType {
         PROPERTY_QUOTE("property_quote"),
         PROPERTY_REVIEW("property_review"),
         PROPERTY_CONVERSATION("property_conversation"),
+        PROPERTY_BUILDING("property_building"),
+        PROPERTY_UNIT("property_unit"),
+        PROPERTY_RESIDENT("property_resident"),
+        PROPERTY_LEASE("property_lease"),
+        PROPERTY_CHARGE("property_charge"),
+        PROPERTY_PAYMENT("property_payment"),
+        PROPERTY_WORKORDER("property_workorder"),
+        PROPERTY_PROSPECT("property_prospect"),
         PLM_PART("plm_part"),
         PLM_BOMLINE("plm_bomline"),
         PLM_DOCUMENT("plm_document"),

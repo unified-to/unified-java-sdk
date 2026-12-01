@@ -9,145 +9,337 @@ import jakarta.annotation.Nonnull;
 import jakarta.annotation.Nullable;
 import java.util.concurrent.CompletableFuture;
 import to.unified.unified_java_sdk.models.operations.CreateAnalyticsPropertyRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyBuildingRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyChargeRequest;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyConversationRequest;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyGuestRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyLeaseRequest;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyListingRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyPaymentRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyProspectRequest;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyQuoteRequest;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyReservationRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyResidentRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyUnitRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyWorkorderRequest;
 import to.unified.unified_java_sdk.models.operations.GetAnalyticsPropertyRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyBuildingRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyChargeRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyConversationRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyGuestRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyLeaseRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyListingRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyPaymentRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyProspectRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyReservationRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyResidentRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyReviewRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyUnitRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyUnittypeRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyWorkorderRequest;
 import to.unified.unified_java_sdk.models.operations.ListAnalyticsPropertiesRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyAvailabilitiesRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyBuildingsRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyChargesRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyConversationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyGuestsRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyLeasesRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyListingsRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyPaymentsRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyProspectsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyReservationsRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyResidentsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyReviewsRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyUnitsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyUnittypesRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyWorkordersRequest;
 import to.unified.unified_java_sdk.models.operations.PatchAnalyticsPropertyRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyBuildingRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyChargeRequest;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyGuestRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyLeaseRequest;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyListingRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyPaymentRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyProspectRequest;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyReservationRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyResidentRequest;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyReviewRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyUnitRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyWorkorderRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveAnalyticsPropertyRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyBuildingRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyChargeRequest;
 import to.unified.unified_java_sdk.models.operations.RemovePropertyGuestRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyLeaseRequest;
 import to.unified.unified_java_sdk.models.operations.RemovePropertyListingRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyPaymentRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyProspectRequest;
 import to.unified.unified_java_sdk.models.operations.RemovePropertyReservationRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyResidentRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyUnitRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyWorkorderRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateAnalyticsPropertyRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyBuildingRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyChargeRequest;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyGuestRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyLeaseRequest;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyListingRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyPaymentRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyProspectRequest;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyReservationRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyResidentRequest;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyReviewRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyUnitRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyWorkorderRequest;
 import to.unified.unified_java_sdk.models.operations.async.CreateAnalyticsPropertyRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreateAnalyticsPropertyResponse;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyBuildingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyBuildingResponse;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyChargeRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyChargeResponse;
 import to.unified.unified_java_sdk.models.operations.async.CreatePropertyConversationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreatePropertyConversationResponse;
 import to.unified.unified_java_sdk.models.operations.async.CreatePropertyGuestRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreatePropertyGuestResponse;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyLeaseRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyLeaseResponse;
 import to.unified.unified_java_sdk.models.operations.async.CreatePropertyListingRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreatePropertyListingResponse;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyPaymentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyPaymentResponse;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyProspectRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyProspectResponse;
 import to.unified.unified_java_sdk.models.operations.async.CreatePropertyQuoteRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreatePropertyQuoteResponse;
 import to.unified.unified_java_sdk.models.operations.async.CreatePropertyReservationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreatePropertyReservationResponse;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyResidentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyResidentResponse;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyUnitRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyUnitResponse;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyWorkorderRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreatePropertyWorkorderResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetAnalyticsPropertyRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetAnalyticsPropertyResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyBuildingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyBuildingResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyChargeRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyChargeResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyConversationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyConversationResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyGuestRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyGuestResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyLeaseRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyLeaseResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyListingRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyListingResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyPaymentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyPaymentResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyProspectRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyProspectResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyReservationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyReservationResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyResidentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyResidentResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyReviewRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyReviewResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyUnitRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyUnitResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyUnittypeRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyUnittypeResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyWorkorderRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyWorkorderResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListAnalyticsPropertiesRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListAnalyticsPropertiesResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyAvailabilitiesRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyAvailabilitiesResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyBuildingsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyBuildingsResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyChargesRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyChargesResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyConversationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyConversationsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyGuestsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyGuestsResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyLeasesRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyLeasesResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyListingsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyListingsResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyPaymentsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyPaymentsResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyProspectsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyProspectsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyReservationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyReservationsResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyResidentsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyResidentsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyReviewsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyReviewsResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyUnitsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyUnitsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyUnittypesRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyUnittypesResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyWorkordersRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyWorkordersResponse;
 import to.unified.unified_java_sdk.models.operations.async.PatchAnalyticsPropertyRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.PatchAnalyticsPropertyResponse;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyBuildingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyBuildingResponse;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyChargeRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyChargeResponse;
 import to.unified.unified_java_sdk.models.operations.async.PatchPropertyGuestRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.PatchPropertyGuestResponse;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyLeaseRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyLeaseResponse;
 import to.unified.unified_java_sdk.models.operations.async.PatchPropertyListingRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.PatchPropertyListingResponse;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyPaymentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyPaymentResponse;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyProspectRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyProspectResponse;
 import to.unified.unified_java_sdk.models.operations.async.PatchPropertyReservationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.PatchPropertyReservationResponse;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyResidentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyResidentResponse;
 import to.unified.unified_java_sdk.models.operations.async.PatchPropertyReviewRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.PatchPropertyReviewResponse;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyUnitRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyUnitResponse;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyWorkorderRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.PatchPropertyWorkorderResponse;
 import to.unified.unified_java_sdk.models.operations.async.RemoveAnalyticsPropertyRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.RemoveAnalyticsPropertyResponse;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyBuildingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyBuildingResponse;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyChargeRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyChargeResponse;
 import to.unified.unified_java_sdk.models.operations.async.RemovePropertyGuestRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.RemovePropertyGuestResponse;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyLeaseRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyLeaseResponse;
 import to.unified.unified_java_sdk.models.operations.async.RemovePropertyListingRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.RemovePropertyListingResponse;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyPaymentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyPaymentResponse;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyProspectRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyProspectResponse;
 import to.unified.unified_java_sdk.models.operations.async.RemovePropertyReservationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.RemovePropertyReservationResponse;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyResidentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyResidentResponse;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyUnitRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyUnitResponse;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyWorkorderRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.RemovePropertyWorkorderResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAnalyticsPropertyRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAnalyticsPropertyResponse;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyBuildingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyBuildingResponse;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyChargeRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyChargeResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyGuestRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyGuestResponse;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyLeaseRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyLeaseResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyListingRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyListingResponse;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyPaymentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyPaymentResponse;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyProspectRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyProspectResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyReservationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyReservationResponse;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyResidentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyResidentResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyReviewRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyReviewResponse;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyUnitRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyUnitResponse;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyWorkorderRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.UpdatePropertyWorkorderResponse;
 import to.unified.unified_java_sdk.operations.CreateAnalyticsProperty;
+import to.unified.unified_java_sdk.operations.CreatePropertyBuilding;
+import to.unified.unified_java_sdk.operations.CreatePropertyCharge;
 import to.unified.unified_java_sdk.operations.CreatePropertyConversation;
 import to.unified.unified_java_sdk.operations.CreatePropertyGuest;
+import to.unified.unified_java_sdk.operations.CreatePropertyLease;
 import to.unified.unified_java_sdk.operations.CreatePropertyListing;
+import to.unified.unified_java_sdk.operations.CreatePropertyPayment;
+import to.unified.unified_java_sdk.operations.CreatePropertyProspect;
 import to.unified.unified_java_sdk.operations.CreatePropertyQuote;
 import to.unified.unified_java_sdk.operations.CreatePropertyReservation;
+import to.unified.unified_java_sdk.operations.CreatePropertyResident;
+import to.unified.unified_java_sdk.operations.CreatePropertyUnit;
+import to.unified.unified_java_sdk.operations.CreatePropertyWorkorder;
 import to.unified.unified_java_sdk.operations.GetAnalyticsProperty;
+import to.unified.unified_java_sdk.operations.GetPropertyBuilding;
+import to.unified.unified_java_sdk.operations.GetPropertyCharge;
 import to.unified.unified_java_sdk.operations.GetPropertyConversation;
 import to.unified.unified_java_sdk.operations.GetPropertyGuest;
+import to.unified.unified_java_sdk.operations.GetPropertyLease;
 import to.unified.unified_java_sdk.operations.GetPropertyListing;
+import to.unified.unified_java_sdk.operations.GetPropertyPayment;
+import to.unified.unified_java_sdk.operations.GetPropertyProspect;
 import to.unified.unified_java_sdk.operations.GetPropertyReservation;
+import to.unified.unified_java_sdk.operations.GetPropertyResident;
 import to.unified.unified_java_sdk.operations.GetPropertyReview;
+import to.unified.unified_java_sdk.operations.GetPropertyUnit;
 import to.unified.unified_java_sdk.operations.GetPropertyUnittype;
+import to.unified.unified_java_sdk.operations.GetPropertyWorkorder;
 import to.unified.unified_java_sdk.operations.ListAnalyticsProperties;
 import to.unified.unified_java_sdk.operations.ListPropertyAvailabilities;
+import to.unified.unified_java_sdk.operations.ListPropertyBuildings;
+import to.unified.unified_java_sdk.operations.ListPropertyCharges;
 import to.unified.unified_java_sdk.operations.ListPropertyConversations;
 import to.unified.unified_java_sdk.operations.ListPropertyGuests;
+import to.unified.unified_java_sdk.operations.ListPropertyLeases;
 import to.unified.unified_java_sdk.operations.ListPropertyListings;
+import to.unified.unified_java_sdk.operations.ListPropertyPayments;
+import to.unified.unified_java_sdk.operations.ListPropertyProspects;
 import to.unified.unified_java_sdk.operations.ListPropertyReservations;
+import to.unified.unified_java_sdk.operations.ListPropertyResidents;
 import to.unified.unified_java_sdk.operations.ListPropertyReviews;
+import to.unified.unified_java_sdk.operations.ListPropertyUnits;
 import to.unified.unified_java_sdk.operations.ListPropertyUnittypes;
+import to.unified.unified_java_sdk.operations.ListPropertyWorkorders;
 import to.unified.unified_java_sdk.operations.PatchAnalyticsProperty;
+import to.unified.unified_java_sdk.operations.PatchPropertyBuilding;
+import to.unified.unified_java_sdk.operations.PatchPropertyCharge;
 import to.unified.unified_java_sdk.operations.PatchPropertyGuest;
+import to.unified.unified_java_sdk.operations.PatchPropertyLease;
 import to.unified.unified_java_sdk.operations.PatchPropertyListing;
+import to.unified.unified_java_sdk.operations.PatchPropertyPayment;
+import to.unified.unified_java_sdk.operations.PatchPropertyProspect;
 import to.unified.unified_java_sdk.operations.PatchPropertyReservation;
+import to.unified.unified_java_sdk.operations.PatchPropertyResident;
 import to.unified.unified_java_sdk.operations.PatchPropertyReview;
+import to.unified.unified_java_sdk.operations.PatchPropertyUnit;
+import to.unified.unified_java_sdk.operations.PatchPropertyWorkorder;
 import to.unified.unified_java_sdk.operations.RemoveAnalyticsProperty;
+import to.unified.unified_java_sdk.operations.RemovePropertyBuilding;
+import to.unified.unified_java_sdk.operations.RemovePropertyCharge;
 import to.unified.unified_java_sdk.operations.RemovePropertyGuest;
+import to.unified.unified_java_sdk.operations.RemovePropertyLease;
 import to.unified.unified_java_sdk.operations.RemovePropertyListing;
+import to.unified.unified_java_sdk.operations.RemovePropertyPayment;
+import to.unified.unified_java_sdk.operations.RemovePropertyProspect;
 import to.unified.unified_java_sdk.operations.RemovePropertyReservation;
+import to.unified.unified_java_sdk.operations.RemovePropertyResident;
+import to.unified.unified_java_sdk.operations.RemovePropertyUnit;
+import to.unified.unified_java_sdk.operations.RemovePropertyWorkorder;
 import to.unified.unified_java_sdk.operations.UpdateAnalyticsProperty;
+import to.unified.unified_java_sdk.operations.UpdatePropertyBuilding;
+import to.unified.unified_java_sdk.operations.UpdatePropertyCharge;
 import to.unified.unified_java_sdk.operations.UpdatePropertyGuest;
+import to.unified.unified_java_sdk.operations.UpdatePropertyLease;
 import to.unified.unified_java_sdk.operations.UpdatePropertyListing;
+import to.unified.unified_java_sdk.operations.UpdatePropertyPayment;
+import to.unified.unified_java_sdk.operations.UpdatePropertyProspect;
 import to.unified.unified_java_sdk.operations.UpdatePropertyReservation;
+import to.unified.unified_java_sdk.operations.UpdatePropertyResident;
 import to.unified.unified_java_sdk.operations.UpdatePropertyReview;
+import to.unified.unified_java_sdk.operations.UpdatePropertyUnit;
+import to.unified.unified_java_sdk.operations.UpdatePropertyWorkorder;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
 
@@ -210,6 +402,92 @@ public class AsyncProperty {
     public CompletableFuture<CreateAnalyticsPropertyResponse> createAnalyticsProperty(@Nonnull CreateAnalyticsPropertyRequest request, @Nullable Options options) {
         AsyncRequestOperation<CreateAnalyticsPropertyRequest, CreateAnalyticsPropertyResponse> operation
               = new CreateAnalyticsProperty.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Create a building
+     * 
+     * <p>Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyBuilding.
+     * 
+     * @return The async call builder
+     */
+    public CreatePropertyBuildingRequestBuilder createPropertyBuilding() {
+        return new CreatePropertyBuildingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a building
+     * 
+     * <p>Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyBuilding.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreatePropertyBuildingResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyBuildingResponse> createPropertyBuilding(@Nonnull CreatePropertyBuildingRequest request) {
+        return createPropertyBuilding(request, null);
+    }
+
+    /**
+     * Create a building
+     * 
+     * <p>Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyBuilding.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreatePropertyBuildingResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyBuildingResponse> createPropertyBuilding(@Nonnull CreatePropertyBuildingRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreatePropertyBuildingRequest, CreatePropertyBuildingResponse> operation
+              = new CreatePropertyBuilding.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Create a charge
+     * 
+     * <p>Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyCharge.
+     * 
+     * @return The async call builder
+     */
+    public CreatePropertyChargeRequestBuilder createPropertyCharge() {
+        return new CreatePropertyChargeRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a charge
+     * 
+     * <p>Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyCharge.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreatePropertyChargeResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyChargeResponse> createPropertyCharge(@Nonnull CreatePropertyChargeRequest request) {
+        return createPropertyCharge(request, null);
+    }
+
+    /**
+     * Create a charge
+     * 
+     * <p>Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyCharge.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreatePropertyChargeResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyChargeResponse> createPropertyCharge(@Nonnull CreatePropertyChargeRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreatePropertyChargeRequest, CreatePropertyChargeResponse> operation
+              = new CreatePropertyCharge.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -302,6 +580,49 @@ public class AsyncProperty {
 
 
     /**
+     * Create a lease
+     * 
+     * <p>Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyLease.
+     * 
+     * @return The async call builder
+     */
+    public CreatePropertyLeaseRequestBuilder createPropertyLease() {
+        return new CreatePropertyLeaseRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a lease
+     * 
+     * <p>Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyLease.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreatePropertyLeaseResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyLeaseResponse> createPropertyLease(@Nonnull CreatePropertyLeaseRequest request) {
+        return createPropertyLease(request, null);
+    }
+
+    /**
+     * Create a lease
+     * 
+     * <p>Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyLease.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreatePropertyLeaseResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyLeaseResponse> createPropertyLease(@Nonnull CreatePropertyLeaseRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreatePropertyLeaseRequest, CreatePropertyLeaseResponse> operation
+              = new CreatePropertyLease.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Create a listing
      * 
      * <p>Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are
@@ -339,6 +660,92 @@ public class AsyncProperty {
     public CompletableFuture<CreatePropertyListingResponse> createPropertyListing(@Nonnull CreatePropertyListingRequest request, @Nullable Options options) {
         AsyncRequestOperation<CreatePropertyListingRequest, CreatePropertyListingResponse> operation
               = new CreatePropertyListing.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Create a payment
+     * 
+     * <p>Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyPayment.
+     * 
+     * @return The async call builder
+     */
+    public CreatePropertyPaymentRequestBuilder createPropertyPayment() {
+        return new CreatePropertyPaymentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a payment
+     * 
+     * <p>Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyPayment.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreatePropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyPaymentResponse> createPropertyPayment(@Nonnull CreatePropertyPaymentRequest request) {
+        return createPropertyPayment(request, null);
+    }
+
+    /**
+     * Create a payment
+     * 
+     * <p>Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyPayment.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreatePropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyPaymentResponse> createPropertyPayment(@Nonnull CreatePropertyPaymentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreatePropertyPaymentRequest, CreatePropertyPaymentResponse> operation
+              = new CreatePropertyPayment.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Create a prospect
+     * 
+     * <p>Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyProspect.
+     * 
+     * @return The async call builder
+     */
+    public CreatePropertyProspectRequestBuilder createPropertyProspect() {
+        return new CreatePropertyProspectRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a prospect
+     * 
+     * <p>Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyProspect.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreatePropertyProspectResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyProspectResponse> createPropertyProspect(@Nonnull CreatePropertyProspectRequest request) {
+        return createPropertyProspect(request, null);
+    }
+
+    /**
+     * Create a prospect
+     * 
+     * <p>Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyProspect.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreatePropertyProspectResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyProspectResponse> createPropertyProspect(@Nonnull CreatePropertyProspectRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreatePropertyProspectRequest, CreatePropertyProspectResponse> operation
+              = new CreatePropertyProspect.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -431,6 +838,135 @@ public class AsyncProperty {
 
 
     /**
+     * Create a resident
+     * 
+     * <p>Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyResident.
+     * 
+     * @return The async call builder
+     */
+    public CreatePropertyResidentRequestBuilder createPropertyResident() {
+        return new CreatePropertyResidentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a resident
+     * 
+     * <p>Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyResident.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreatePropertyResidentResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyResidentResponse> createPropertyResident(@Nonnull CreatePropertyResidentRequest request) {
+        return createPropertyResident(request, null);
+    }
+
+    /**
+     * Create a resident
+     * 
+     * <p>Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyResident.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreatePropertyResidentResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyResidentResponse> createPropertyResident(@Nonnull CreatePropertyResidentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreatePropertyResidentRequest, CreatePropertyResidentResponse> operation
+              = new CreatePropertyResident.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Create an unit
+     * 
+     * <p>Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped
+     * to the provider's API. Returns the created PropertyUnit.
+     * 
+     * @return The async call builder
+     */
+    public CreatePropertyUnitRequestBuilder createPropertyUnit() {
+        return new CreatePropertyUnitRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create an unit
+     * 
+     * <p>Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped
+     * to the provider's API. Returns the created PropertyUnit.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreatePropertyUnitResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyUnitResponse> createPropertyUnit(@Nonnull CreatePropertyUnitRequest request) {
+        return createPropertyUnit(request, null);
+    }
+
+    /**
+     * Create an unit
+     * 
+     * <p>Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped
+     * to the provider's API. Returns the created PropertyUnit.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreatePropertyUnitResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyUnitResponse> createPropertyUnit(@Nonnull CreatePropertyUnitRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreatePropertyUnitRequest, CreatePropertyUnitResponse> operation
+              = new CreatePropertyUnit.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Create a workorder
+     * 
+     * <p>Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyWorkorder.
+     * 
+     * @return The async call builder
+     */
+    public CreatePropertyWorkorderRequestBuilder createPropertyWorkorder() {
+        return new CreatePropertyWorkorderRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a workorder
+     * 
+     * <p>Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyWorkorder.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreatePropertyWorkorderResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyWorkorderResponse> createPropertyWorkorder(@Nonnull CreatePropertyWorkorderRequest request) {
+        return createPropertyWorkorder(request, null);
+    }
+
+    /**
+     * Create a workorder
+     * 
+     * <p>Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyWorkorder.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreatePropertyWorkorderResponse>} - The async response
+     */
+    public CompletableFuture<CreatePropertyWorkorderResponse> createPropertyWorkorder(@Nonnull CreatePropertyWorkorderRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreatePropertyWorkorderRequest, CreatePropertyWorkorderResponse> operation
+              = new CreatePropertyWorkorder.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Retrieve a property
      * 
      * <p>Retrieves a single AnalyticsProperty by its `id`. Obtain `id` values from the corresponding list
@@ -468,6 +1004,92 @@ public class AsyncProperty {
     public CompletableFuture<GetAnalyticsPropertyResponse> getAnalyticsProperty(@Nonnull GetAnalyticsPropertyRequest request, @Nullable Options options) {
         AsyncRequestOperation<GetAnalyticsPropertyRequest, GetAnalyticsPropertyResponse> operation
               = new GetAnalyticsProperty.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Retrieve a building
+     * 
+     * <p>Retrieves a single PropertyBuilding by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The async call builder
+     */
+    public GetPropertyBuildingRequestBuilder getPropertyBuilding() {
+        return new GetPropertyBuildingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a building
+     * 
+     * <p>Retrieves a single PropertyBuilding by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetPropertyBuildingResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyBuildingResponse> getPropertyBuilding(@Nonnull GetPropertyBuildingRequest request) {
+        return getPropertyBuilding(request, null);
+    }
+
+    /**
+     * Retrieve a building
+     * 
+     * <p>Retrieves a single PropertyBuilding by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetPropertyBuildingResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyBuildingResponse> getPropertyBuilding(@Nonnull GetPropertyBuildingRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetPropertyBuildingRequest, GetPropertyBuildingResponse> operation
+              = new GetPropertyBuilding.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Retrieve a charge
+     * 
+     * <p>Retrieves a single PropertyCharge by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The async call builder
+     */
+    public GetPropertyChargeRequestBuilder getPropertyCharge() {
+        return new GetPropertyChargeRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a charge
+     * 
+     * <p>Retrieves a single PropertyCharge by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetPropertyChargeResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyChargeResponse> getPropertyCharge(@Nonnull GetPropertyChargeRequest request) {
+        return getPropertyCharge(request, null);
+    }
+
+    /**
+     * Retrieve a charge
+     * 
+     * <p>Retrieves a single PropertyCharge by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetPropertyChargeResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyChargeResponse> getPropertyCharge(@Nonnull GetPropertyChargeRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetPropertyChargeRequest, GetPropertyChargeResponse> operation
+              = new GetPropertyCharge.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -560,6 +1182,49 @@ public class AsyncProperty {
 
 
     /**
+     * Retrieve a lease
+     * 
+     * <p>Retrieves a single PropertyLease by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The async call builder
+     */
+    public GetPropertyLeaseRequestBuilder getPropertyLease() {
+        return new GetPropertyLeaseRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a lease
+     * 
+     * <p>Retrieves a single PropertyLease by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetPropertyLeaseResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyLeaseResponse> getPropertyLease(@Nonnull GetPropertyLeaseRequest request) {
+        return getPropertyLease(request, null);
+    }
+
+    /**
+     * Retrieve a lease
+     * 
+     * <p>Retrieves a single PropertyLease by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetPropertyLeaseResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyLeaseResponse> getPropertyLease(@Nonnull GetPropertyLeaseRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetPropertyLeaseRequest, GetPropertyLeaseResponse> operation
+              = new GetPropertyLease.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Retrieve a listing
      * 
      * <p>Retrieves a single PropertyListing by its `id`. Obtain `id` values from the corresponding list
@@ -597,6 +1262,92 @@ public class AsyncProperty {
     public CompletableFuture<GetPropertyListingResponse> getPropertyListing(@Nonnull GetPropertyListingRequest request, @Nullable Options options) {
         AsyncRequestOperation<GetPropertyListingRequest, GetPropertyListingResponse> operation
               = new GetPropertyListing.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Retrieve a payment
+     * 
+     * <p>Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The async call builder
+     */
+    public GetPropertyPaymentRequestBuilder getPropertyPayment() {
+        return new GetPropertyPaymentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a payment
+     * 
+     * <p>Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetPropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyPaymentResponse> getPropertyPayment(@Nonnull GetPropertyPaymentRequest request) {
+        return getPropertyPayment(request, null);
+    }
+
+    /**
+     * Retrieve a payment
+     * 
+     * <p>Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetPropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyPaymentResponse> getPropertyPayment(@Nonnull GetPropertyPaymentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetPropertyPaymentRequest, GetPropertyPaymentResponse> operation
+              = new GetPropertyPayment.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Retrieve a prospect
+     * 
+     * <p>Retrieves a single PropertyProspect by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The async call builder
+     */
+    public GetPropertyProspectRequestBuilder getPropertyProspect() {
+        return new GetPropertyProspectRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a prospect
+     * 
+     * <p>Retrieves a single PropertyProspect by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetPropertyProspectResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyProspectResponse> getPropertyProspect(@Nonnull GetPropertyProspectRequest request) {
+        return getPropertyProspect(request, null);
+    }
+
+    /**
+     * Retrieve a prospect
+     * 
+     * <p>Retrieves a single PropertyProspect by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetPropertyProspectResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyProspectResponse> getPropertyProspect(@Nonnull GetPropertyProspectRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetPropertyProspectRequest, GetPropertyProspectResponse> operation
+              = new GetPropertyProspect.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -646,6 +1397,49 @@ public class AsyncProperty {
 
 
     /**
+     * Retrieve a resident
+     * 
+     * <p>Retrieves a single PropertyResident by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The async call builder
+     */
+    public GetPropertyResidentRequestBuilder getPropertyResident() {
+        return new GetPropertyResidentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a resident
+     * 
+     * <p>Retrieves a single PropertyResident by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetPropertyResidentResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyResidentResponse> getPropertyResident(@Nonnull GetPropertyResidentRequest request) {
+        return getPropertyResident(request, null);
+    }
+
+    /**
+     * Retrieve a resident
+     * 
+     * <p>Retrieves a single PropertyResident by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetPropertyResidentResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyResidentResponse> getPropertyResident(@Nonnull GetPropertyResidentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetPropertyResidentRequest, GetPropertyResidentResponse> operation
+              = new GetPropertyResident.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Retrieve a review
      * 
      * <p>Retrieves a single PropertyReview by its `id`. Obtain `id` values from the corresponding list
@@ -689,6 +1483,49 @@ public class AsyncProperty {
 
 
     /**
+     * Retrieve an unit
+     * 
+     * <p>Retrieves a single PropertyUnit by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The async call builder
+     */
+    public GetPropertyUnitRequestBuilder getPropertyUnit() {
+        return new GetPropertyUnitRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve an unit
+     * 
+     * <p>Retrieves a single PropertyUnit by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetPropertyUnitResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyUnitResponse> getPropertyUnit(@Nonnull GetPropertyUnitRequest request) {
+        return getPropertyUnit(request, null);
+    }
+
+    /**
+     * Retrieve an unit
+     * 
+     * <p>Retrieves a single PropertyUnit by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetPropertyUnitResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyUnitResponse> getPropertyUnit(@Nonnull GetPropertyUnitRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetPropertyUnitRequest, GetPropertyUnitResponse> operation
+              = new GetPropertyUnit.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Retrieve an unittype
      * 
      * <p>Retrieves a single PropertyUnittype by its `id`. Obtain `id` values from the corresponding list
@@ -726,6 +1563,49 @@ public class AsyncProperty {
     public CompletableFuture<GetPropertyUnittypeResponse> getPropertyUnittype(@Nonnull GetPropertyUnittypeRequest request, @Nullable Options options) {
         AsyncRequestOperation<GetPropertyUnittypeRequest, GetPropertyUnittypeResponse> operation
               = new GetPropertyUnittype.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Retrieve a workorder
+     * 
+     * <p>Retrieves a single PropertyWorkorder by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The async call builder
+     */
+    public GetPropertyWorkorderRequestBuilder getPropertyWorkorder() {
+        return new GetPropertyWorkorderRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a workorder
+     * 
+     * <p>Retrieves a single PropertyWorkorder by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetPropertyWorkorderResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyWorkorderResponse> getPropertyWorkorder(@Nonnull GetPropertyWorkorderRequest request) {
+        return getPropertyWorkorder(request, null);
+    }
+
+    /**
+     * Retrieve a workorder
+     * 
+     * <p>Retrieves a single PropertyWorkorder by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetPropertyWorkorderResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyWorkorderResponse> getPropertyWorkorder(@Nonnull GetPropertyWorkorderRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetPropertyWorkorderRequest, GetPropertyWorkorderResponse> operation
+              = new GetPropertyWorkorder.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -842,6 +1722,116 @@ public class AsyncProperty {
 
 
     /**
+     * List all buildings
+     * 
+     * <p>Returns a list of PropertyBuildings. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListPropertyBuildingsRequestBuilder listPropertyBuildings() {
+        return new ListPropertyBuildingsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all buildings
+     * 
+     * <p>Returns a list of PropertyBuildings. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListPropertyBuildingsResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyBuildingsResponse> listPropertyBuildings(@Nonnull ListPropertyBuildingsRequest request) {
+        return listPropertyBuildings(request, null);
+    }
+
+    /**
+     * List all buildings
+     * 
+     * <p>Returns a list of PropertyBuildings. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListPropertyBuildingsResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyBuildingsResponse> listPropertyBuildings(@Nonnull ListPropertyBuildingsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListPropertyBuildingsRequest, ListPropertyBuildingsResponse> operation
+              = new ListPropertyBuildings.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * List all charges
+     * 
+     * <p>Returns a list of PropertyCharges. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListPropertyChargesRequestBuilder listPropertyCharges() {
+        return new ListPropertyChargesRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all charges
+     * 
+     * <p>Returns a list of PropertyCharges. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListPropertyChargesResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyChargesResponse> listPropertyCharges(@Nonnull ListPropertyChargesRequest request) {
+        return listPropertyCharges(request, null);
+    }
+
+    /**
+     * List all charges
+     * 
+     * <p>Returns a list of PropertyCharges. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListPropertyChargesResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyChargesResponse> listPropertyCharges(@Nonnull ListPropertyChargesRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListPropertyChargesRequest, ListPropertyChargesResponse> operation
+              = new ListPropertyCharges.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * List all conversations
      * 
      * <p>Returns a list of PropertyConversations. Narrow the results with the query parameters before paging,
@@ -952,6 +1942,61 @@ public class AsyncProperty {
 
 
     /**
+     * List all leases
+     * 
+     * <p>Returns a list of PropertyLeases. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListPropertyLeasesRequestBuilder listPropertyLeases() {
+        return new ListPropertyLeasesRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all leases
+     * 
+     * <p>Returns a list of PropertyLeases. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListPropertyLeasesResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyLeasesResponse> listPropertyLeases(@Nonnull ListPropertyLeasesRequest request) {
+        return listPropertyLeases(request, null);
+    }
+
+    /**
+     * List all leases
+     * 
+     * <p>Returns a list of PropertyLeases. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListPropertyLeasesResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyLeasesResponse> listPropertyLeases(@Nonnull ListPropertyLeasesRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListPropertyLeasesRequest, ListPropertyLeasesResponse> operation
+              = new ListPropertyLeases.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * List all listings
      * 
      * <p>Returns a list of PropertyListings. Narrow the results with the query parameters before paging, then
@@ -1001,6 +2046,116 @@ public class AsyncProperty {
     public CompletableFuture<ListPropertyListingsResponse> listPropertyListings(@Nonnull ListPropertyListingsRequest request, @Nullable Options options) {
         AsyncRequestOperation<ListPropertyListingsRequest, ListPropertyListingsResponse> operation
               = new ListPropertyListings.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * List all payments
+     * 
+     * <p>Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListPropertyPaymentsRequestBuilder listPropertyPayments() {
+        return new ListPropertyPaymentsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all payments
+     * 
+     * <p>Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListPropertyPaymentsResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyPaymentsResponse> listPropertyPayments(@Nonnull ListPropertyPaymentsRequest request) {
+        return listPropertyPayments(request, null);
+    }
+
+    /**
+     * List all payments
+     * 
+     * <p>Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListPropertyPaymentsResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyPaymentsResponse> listPropertyPayments(@Nonnull ListPropertyPaymentsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListPropertyPaymentsRequest, ListPropertyPaymentsResponse> operation
+              = new ListPropertyPayments.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * List all prospects
+     * 
+     * <p>Returns a list of PropertyProspects. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListPropertyProspectsRequestBuilder listPropertyProspects() {
+        return new ListPropertyProspectsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all prospects
+     * 
+     * <p>Returns a list of PropertyProspects. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListPropertyProspectsResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyProspectsResponse> listPropertyProspects(@Nonnull ListPropertyProspectsRequest request) {
+        return listPropertyProspects(request, null);
+    }
+
+    /**
+     * List all prospects
+     * 
+     * <p>Returns a list of PropertyProspects. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListPropertyProspectsResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyProspectsResponse> listPropertyProspects(@Nonnull ListPropertyProspectsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListPropertyProspectsRequest, ListPropertyProspectsResponse> operation
+              = new ListPropertyProspects.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -1062,6 +2217,61 @@ public class AsyncProperty {
 
 
     /**
+     * List all residents
+     * 
+     * <p>Returns a list of PropertyResidents. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListPropertyResidentsRequestBuilder listPropertyResidents() {
+        return new ListPropertyResidentsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all residents
+     * 
+     * <p>Returns a list of PropertyResidents. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListPropertyResidentsResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyResidentsResponse> listPropertyResidents(@Nonnull ListPropertyResidentsRequest request) {
+        return listPropertyResidents(request, null);
+    }
+
+    /**
+     * List all residents
+     * 
+     * <p>Returns a list of PropertyResidents. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListPropertyResidentsResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyResidentsResponse> listPropertyResidents(@Nonnull ListPropertyResidentsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListPropertyResidentsRequest, ListPropertyResidentsResponse> operation
+              = new ListPropertyResidents.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * List all reviews
      * 
      * <p>Returns a list of PropertyReviews. Narrow the results with the query parameters before paging, then
@@ -1111,6 +2321,61 @@ public class AsyncProperty {
     public CompletableFuture<ListPropertyReviewsResponse> listPropertyReviews(@Nonnull ListPropertyReviewsRequest request, @Nullable Options options) {
         AsyncRequestOperation<ListPropertyReviewsRequest, ListPropertyReviewsResponse> operation
               = new ListPropertyReviews.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * List all units
+     * 
+     * <p>Returns a list of PropertyUnits. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListPropertyUnitsRequestBuilder listPropertyUnits() {
+        return new ListPropertyUnitsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all units
+     * 
+     * <p>Returns a list of PropertyUnits. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListPropertyUnitsResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyUnitsResponse> listPropertyUnits(@Nonnull ListPropertyUnitsRequest request) {
+        return listPropertyUnits(request, null);
+    }
+
+    /**
+     * List all units
+     * 
+     * <p>Returns a list of PropertyUnits. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListPropertyUnitsResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyUnitsResponse> listPropertyUnits(@Nonnull ListPropertyUnitsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListPropertyUnitsRequest, ListPropertyUnitsResponse> operation
+              = new ListPropertyUnits.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -1172,6 +2437,61 @@ public class AsyncProperty {
 
 
     /**
+     * List all workorders
+     * 
+     * <p>Returns a list of PropertyWorkorders. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListPropertyWorkordersRequestBuilder listPropertyWorkorders() {
+        return new ListPropertyWorkordersRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all workorders
+     * 
+     * <p>Returns a list of PropertyWorkorders. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListPropertyWorkordersResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyWorkordersResponse> listPropertyWorkorders(@Nonnull ListPropertyWorkordersRequest request) {
+        return listPropertyWorkorders(request, null);
+    }
+
+    /**
+     * List all workorders
+     * 
+     * <p>Returns a list of PropertyWorkorders. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListPropertyWorkordersResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyWorkordersResponse> listPropertyWorkorders(@Nonnull ListPropertyWorkordersRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListPropertyWorkordersRequest, ListPropertyWorkordersResponse> operation
+              = new ListPropertyWorkorders.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Update a property
      * 
      * <p>Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to
@@ -1209,6 +2529,92 @@ public class AsyncProperty {
     public CompletableFuture<PatchAnalyticsPropertyResponse> patchAnalyticsProperty(@Nonnull PatchAnalyticsPropertyRequest request, @Nullable Options options) {
         AsyncRequestOperation<PatchAnalyticsPropertyRequest, PatchAnalyticsPropertyResponse> operation
               = new PatchAnalyticsProperty.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update a building
+     * 
+     * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
+     * change in the request body.
+     * 
+     * @return The async call builder
+     */
+    public PatchPropertyBuildingRequestBuilder patchPropertyBuilding() {
+        return new PatchPropertyBuildingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a building
+     * 
+     * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<PatchPropertyBuildingResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyBuildingResponse> patchPropertyBuilding(@Nonnull PatchPropertyBuildingRequest request) {
+        return patchPropertyBuilding(request, null);
+    }
+
+    /**
+     * Update a building
+     * 
+     * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<PatchPropertyBuildingResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyBuildingResponse> patchPropertyBuilding(@Nonnull PatchPropertyBuildingRequest request, @Nullable Options options) {
+        AsyncRequestOperation<PatchPropertyBuildingRequest, PatchPropertyBuildingResponse> operation
+              = new PatchPropertyBuilding.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update a charge
+     * 
+     * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
+     * in the request body.
+     * 
+     * @return The async call builder
+     */
+    public PatchPropertyChargeRequestBuilder patchPropertyCharge() {
+        return new PatchPropertyChargeRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a charge
+     * 
+     * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<PatchPropertyChargeResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyChargeResponse> patchPropertyCharge(@Nonnull PatchPropertyChargeRequest request) {
+        return patchPropertyCharge(request, null);
+    }
+
+    /**
+     * Update a charge
+     * 
+     * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<PatchPropertyChargeResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyChargeResponse> patchPropertyCharge(@Nonnull PatchPropertyChargeRequest request, @Nullable Options options) {
+        AsyncRequestOperation<PatchPropertyChargeRequest, PatchPropertyChargeResponse> operation
+              = new PatchPropertyCharge.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -1258,6 +2664,49 @@ public class AsyncProperty {
 
 
     /**
+     * Update a lease
+     * 
+     * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
+     * the request body.
+     * 
+     * @return The async call builder
+     */
+    public PatchPropertyLeaseRequestBuilder patchPropertyLease() {
+        return new PatchPropertyLeaseRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a lease
+     * 
+     * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<PatchPropertyLeaseResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyLeaseResponse> patchPropertyLease(@Nonnull PatchPropertyLeaseRequest request) {
+        return patchPropertyLease(request, null);
+    }
+
+    /**
+     * Update a lease
+     * 
+     * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<PatchPropertyLeaseResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyLeaseResponse> patchPropertyLease(@Nonnull PatchPropertyLeaseRequest request, @Nullable Options options) {
+        AsyncRequestOperation<PatchPropertyLeaseRequest, PatchPropertyLeaseResponse> operation
+              = new PatchPropertyLease.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Update a listing
      * 
      * <p>Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change
@@ -1295,6 +2744,92 @@ public class AsyncProperty {
     public CompletableFuture<PatchPropertyListingResponse> patchPropertyListing(@Nonnull PatchPropertyListingRequest request, @Nullable Options options) {
         AsyncRequestOperation<PatchPropertyListingRequest, PatchPropertyListingResponse> operation
               = new PatchPropertyListing.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @return The async call builder
+     */
+    public PatchPropertyPaymentRequestBuilder patchPropertyPayment() {
+        return new PatchPropertyPaymentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<PatchPropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyPaymentResponse> patchPropertyPayment(@Nonnull PatchPropertyPaymentRequest request) {
+        return patchPropertyPayment(request, null);
+    }
+
+    /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<PatchPropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyPaymentResponse> patchPropertyPayment(@Nonnull PatchPropertyPaymentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<PatchPropertyPaymentRequest, PatchPropertyPaymentResponse> operation
+              = new PatchPropertyPayment.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update a prospect
+     * 
+     * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
+     * change in the request body.
+     * 
+     * @return The async call builder
+     */
+    public PatchPropertyProspectRequestBuilder patchPropertyProspect() {
+        return new PatchPropertyProspectRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a prospect
+     * 
+     * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<PatchPropertyProspectResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyProspectResponse> patchPropertyProspect(@Nonnull PatchPropertyProspectRequest request) {
+        return patchPropertyProspect(request, null);
+    }
+
+    /**
+     * Update a prospect
+     * 
+     * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<PatchPropertyProspectResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyProspectResponse> patchPropertyProspect(@Nonnull PatchPropertyProspectRequest request, @Nullable Options options) {
+        AsyncRequestOperation<PatchPropertyProspectRequest, PatchPropertyProspectResponse> operation
+              = new PatchPropertyProspect.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -1344,6 +2879,49 @@ public class AsyncProperty {
 
 
     /**
+     * Update a resident
+     * 
+     * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
+     * change in the request body.
+     * 
+     * @return The async call builder
+     */
+    public PatchPropertyResidentRequestBuilder patchPropertyResident() {
+        return new PatchPropertyResidentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a resident
+     * 
+     * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<PatchPropertyResidentResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyResidentResponse> patchPropertyResident(@Nonnull PatchPropertyResidentRequest request) {
+        return patchPropertyResident(request, null);
+    }
+
+    /**
+     * Update a resident
+     * 
+     * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<PatchPropertyResidentResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyResidentResponse> patchPropertyResident(@Nonnull PatchPropertyResidentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<PatchPropertyResidentRequest, PatchPropertyResidentResponse> operation
+              = new PatchPropertyResident.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
@@ -1381,6 +2959,92 @@ public class AsyncProperty {
     public CompletableFuture<PatchPropertyReviewResponse> patchPropertyReview(@Nonnull PatchPropertyReviewRequest request, @Nullable Options options) {
         AsyncRequestOperation<PatchPropertyReviewRequest, PatchPropertyReviewResponse> operation
               = new PatchPropertyReview.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update an unit
+     * 
+     * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
+     * the request body.
+     * 
+     * @return The async call builder
+     */
+    public PatchPropertyUnitRequestBuilder patchPropertyUnit() {
+        return new PatchPropertyUnitRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an unit
+     * 
+     * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<PatchPropertyUnitResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyUnitResponse> patchPropertyUnit(@Nonnull PatchPropertyUnitRequest request) {
+        return patchPropertyUnit(request, null);
+    }
+
+    /**
+     * Update an unit
+     * 
+     * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<PatchPropertyUnitResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyUnitResponse> patchPropertyUnit(@Nonnull PatchPropertyUnitRequest request, @Nullable Options options) {
+        AsyncRequestOperation<PatchPropertyUnitRequest, PatchPropertyUnitResponse> operation
+              = new PatchPropertyUnit.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update a workorder
+     * 
+     * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
+     * change in the request body.
+     * 
+     * @return The async call builder
+     */
+    public PatchPropertyWorkorderRequestBuilder patchPropertyWorkorder() {
+        return new PatchPropertyWorkorderRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a workorder
+     * 
+     * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<PatchPropertyWorkorderResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyWorkorderResponse> patchPropertyWorkorder(@Nonnull PatchPropertyWorkorderRequest request) {
+        return patchPropertyWorkorder(request, null);
+    }
+
+    /**
+     * Update a workorder
+     * 
+     * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<PatchPropertyWorkorderResponse>} - The async response
+     */
+    public CompletableFuture<PatchPropertyWorkorderResponse> patchPropertyWorkorder(@Nonnull PatchPropertyWorkorderRequest request, @Nullable Options options) {
+        AsyncRequestOperation<PatchPropertyWorkorderRequest, PatchPropertyWorkorderResponse> operation
+              = new PatchPropertyWorkorder.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -1427,6 +3091,86 @@ public class AsyncProperty {
 
 
     /**
+     * Remove a building
+     * 
+     * <p>Deletes the PropertyBuilding identified by `id`.
+     * 
+     * @return The async call builder
+     */
+    public RemovePropertyBuildingRequestBuilder removePropertyBuilding() {
+        return new RemovePropertyBuildingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a building
+     * 
+     * <p>Deletes the PropertyBuilding identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<RemovePropertyBuildingResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyBuildingResponse> removePropertyBuilding(@Nonnull RemovePropertyBuildingRequest request) {
+        return removePropertyBuilding(request, null);
+    }
+
+    /**
+     * Remove a building
+     * 
+     * <p>Deletes the PropertyBuilding identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<RemovePropertyBuildingResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyBuildingResponse> removePropertyBuilding(@Nonnull RemovePropertyBuildingRequest request, @Nullable Options options) {
+        AsyncRequestOperation<RemovePropertyBuildingRequest, RemovePropertyBuildingResponse> operation
+              = new RemovePropertyBuilding.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Remove a charge
+     * 
+     * <p>Deletes the PropertyCharge identified by `id`.
+     * 
+     * @return The async call builder
+     */
+    public RemovePropertyChargeRequestBuilder removePropertyCharge() {
+        return new RemovePropertyChargeRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a charge
+     * 
+     * <p>Deletes the PropertyCharge identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<RemovePropertyChargeResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyChargeResponse> removePropertyCharge(@Nonnull RemovePropertyChargeRequest request) {
+        return removePropertyCharge(request, null);
+    }
+
+    /**
+     * Remove a charge
+     * 
+     * <p>Deletes the PropertyCharge identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<RemovePropertyChargeResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyChargeResponse> removePropertyCharge(@Nonnull RemovePropertyChargeRequest request, @Nullable Options options) {
+        AsyncRequestOperation<RemovePropertyChargeRequest, RemovePropertyChargeResponse> operation
+              = new RemovePropertyCharge.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Remove a guest
      * 
      * <p>Deletes the PropertyGuest identified by `id`.
@@ -1461,6 +3205,46 @@ public class AsyncProperty {
     public CompletableFuture<RemovePropertyGuestResponse> removePropertyGuest(@Nonnull RemovePropertyGuestRequest request, @Nullable Options options) {
         AsyncRequestOperation<RemovePropertyGuestRequest, RemovePropertyGuestResponse> operation
               = new RemovePropertyGuest.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Remove a lease
+     * 
+     * <p>Deletes the PropertyLease identified by `id`.
+     * 
+     * @return The async call builder
+     */
+    public RemovePropertyLeaseRequestBuilder removePropertyLease() {
+        return new RemovePropertyLeaseRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a lease
+     * 
+     * <p>Deletes the PropertyLease identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<RemovePropertyLeaseResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyLeaseResponse> removePropertyLease(@Nonnull RemovePropertyLeaseRequest request) {
+        return removePropertyLease(request, null);
+    }
+
+    /**
+     * Remove a lease
+     * 
+     * <p>Deletes the PropertyLease identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<RemovePropertyLeaseResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyLeaseResponse> removePropertyLease(@Nonnull RemovePropertyLeaseRequest request, @Nullable Options options) {
+        AsyncRequestOperation<RemovePropertyLeaseRequest, RemovePropertyLeaseResponse> operation
+              = new RemovePropertyLease.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -1507,6 +3291,86 @@ public class AsyncProperty {
 
 
     /**
+     * Remove a payment
+     * 
+     * <p>Deletes the PropertyPayment identified by `id`.
+     * 
+     * @return The async call builder
+     */
+    public RemovePropertyPaymentRequestBuilder removePropertyPayment() {
+        return new RemovePropertyPaymentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a payment
+     * 
+     * <p>Deletes the PropertyPayment identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<RemovePropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyPaymentResponse> removePropertyPayment(@Nonnull RemovePropertyPaymentRequest request) {
+        return removePropertyPayment(request, null);
+    }
+
+    /**
+     * Remove a payment
+     * 
+     * <p>Deletes the PropertyPayment identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<RemovePropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyPaymentResponse> removePropertyPayment(@Nonnull RemovePropertyPaymentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<RemovePropertyPaymentRequest, RemovePropertyPaymentResponse> operation
+              = new RemovePropertyPayment.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Remove a prospect
+     * 
+     * <p>Deletes the PropertyProspect identified by `id`.
+     * 
+     * @return The async call builder
+     */
+    public RemovePropertyProspectRequestBuilder removePropertyProspect() {
+        return new RemovePropertyProspectRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a prospect
+     * 
+     * <p>Deletes the PropertyProspect identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<RemovePropertyProspectResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyProspectResponse> removePropertyProspect(@Nonnull RemovePropertyProspectRequest request) {
+        return removePropertyProspect(request, null);
+    }
+
+    /**
+     * Remove a prospect
+     * 
+     * <p>Deletes the PropertyProspect identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<RemovePropertyProspectResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyProspectResponse> removePropertyProspect(@Nonnull RemovePropertyProspectRequest request, @Nullable Options options) {
+        AsyncRequestOperation<RemovePropertyProspectRequest, RemovePropertyProspectResponse> operation
+              = new RemovePropertyProspect.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Remove a reservation
      * 
      * <p>Deletes the PropertyReservation identified by `id`.
@@ -1541,6 +3405,126 @@ public class AsyncProperty {
     public CompletableFuture<RemovePropertyReservationResponse> removePropertyReservation(@Nonnull RemovePropertyReservationRequest request, @Nullable Options options) {
         AsyncRequestOperation<RemovePropertyReservationRequest, RemovePropertyReservationResponse> operation
               = new RemovePropertyReservation.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Remove a resident
+     * 
+     * <p>Deletes the PropertyResident identified by `id`.
+     * 
+     * @return The async call builder
+     */
+    public RemovePropertyResidentRequestBuilder removePropertyResident() {
+        return new RemovePropertyResidentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a resident
+     * 
+     * <p>Deletes the PropertyResident identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<RemovePropertyResidentResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyResidentResponse> removePropertyResident(@Nonnull RemovePropertyResidentRequest request) {
+        return removePropertyResident(request, null);
+    }
+
+    /**
+     * Remove a resident
+     * 
+     * <p>Deletes the PropertyResident identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<RemovePropertyResidentResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyResidentResponse> removePropertyResident(@Nonnull RemovePropertyResidentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<RemovePropertyResidentRequest, RemovePropertyResidentResponse> operation
+              = new RemovePropertyResident.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Remove an unit
+     * 
+     * <p>Deletes the PropertyUnit identified by `id`.
+     * 
+     * @return The async call builder
+     */
+    public RemovePropertyUnitRequestBuilder removePropertyUnit() {
+        return new RemovePropertyUnitRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove an unit
+     * 
+     * <p>Deletes the PropertyUnit identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<RemovePropertyUnitResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyUnitResponse> removePropertyUnit(@Nonnull RemovePropertyUnitRequest request) {
+        return removePropertyUnit(request, null);
+    }
+
+    /**
+     * Remove an unit
+     * 
+     * <p>Deletes the PropertyUnit identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<RemovePropertyUnitResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyUnitResponse> removePropertyUnit(@Nonnull RemovePropertyUnitRequest request, @Nullable Options options) {
+        AsyncRequestOperation<RemovePropertyUnitRequest, RemovePropertyUnitResponse> operation
+              = new RemovePropertyUnit.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Remove a workorder
+     * 
+     * <p>Deletes the PropertyWorkorder identified by `id`.
+     * 
+     * @return The async call builder
+     */
+    public RemovePropertyWorkorderRequestBuilder removePropertyWorkorder() {
+        return new RemovePropertyWorkorderRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a workorder
+     * 
+     * <p>Deletes the PropertyWorkorder identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<RemovePropertyWorkorderResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyWorkorderResponse> removePropertyWorkorder(@Nonnull RemovePropertyWorkorderRequest request) {
+        return removePropertyWorkorder(request, null);
+    }
+
+    /**
+     * Remove a workorder
+     * 
+     * <p>Deletes the PropertyWorkorder identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<RemovePropertyWorkorderResponse>} - The async response
+     */
+    public CompletableFuture<RemovePropertyWorkorderResponse> removePropertyWorkorder(@Nonnull RemovePropertyWorkorderRequest request, @Nullable Options options) {
+        AsyncRequestOperation<RemovePropertyWorkorderRequest, RemovePropertyWorkorderResponse> operation
+              = new RemovePropertyWorkorder.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -1590,6 +3574,92 @@ public class AsyncProperty {
 
 
     /**
+     * Update a building
+     * 
+     * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
+     * change in the request body.
+     * 
+     * @return The async call builder
+     */
+    public UpdatePropertyBuildingRequestBuilder updatePropertyBuilding() {
+        return new UpdatePropertyBuildingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a building
+     * 
+     * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<UpdatePropertyBuildingResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyBuildingResponse> updatePropertyBuilding(@Nonnull UpdatePropertyBuildingRequest request) {
+        return updatePropertyBuilding(request, null);
+    }
+
+    /**
+     * Update a building
+     * 
+     * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<UpdatePropertyBuildingResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyBuildingResponse> updatePropertyBuilding(@Nonnull UpdatePropertyBuildingRequest request, @Nullable Options options) {
+        AsyncRequestOperation<UpdatePropertyBuildingRequest, UpdatePropertyBuildingResponse> operation
+              = new UpdatePropertyBuilding.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update a charge
+     * 
+     * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
+     * in the request body.
+     * 
+     * @return The async call builder
+     */
+    public UpdatePropertyChargeRequestBuilder updatePropertyCharge() {
+        return new UpdatePropertyChargeRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a charge
+     * 
+     * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<UpdatePropertyChargeResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyChargeResponse> updatePropertyCharge(@Nonnull UpdatePropertyChargeRequest request) {
+        return updatePropertyCharge(request, null);
+    }
+
+    /**
+     * Update a charge
+     * 
+     * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<UpdatePropertyChargeResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyChargeResponse> updatePropertyCharge(@Nonnull UpdatePropertyChargeRequest request, @Nullable Options options) {
+        AsyncRequestOperation<UpdatePropertyChargeRequest, UpdatePropertyChargeResponse> operation
+              = new UpdatePropertyCharge.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Update a guest
      * 
      * <p>Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in
@@ -1627,6 +3697,49 @@ public class AsyncProperty {
     public CompletableFuture<UpdatePropertyGuestResponse> updatePropertyGuest(@Nonnull UpdatePropertyGuestRequest request, @Nullable Options options) {
         AsyncRequestOperation<UpdatePropertyGuestRequest, UpdatePropertyGuestResponse> operation
               = new UpdatePropertyGuest.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update a lease
+     * 
+     * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
+     * the request body.
+     * 
+     * @return The async call builder
+     */
+    public UpdatePropertyLeaseRequestBuilder updatePropertyLease() {
+        return new UpdatePropertyLeaseRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a lease
+     * 
+     * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<UpdatePropertyLeaseResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyLeaseResponse> updatePropertyLease(@Nonnull UpdatePropertyLeaseRequest request) {
+        return updatePropertyLease(request, null);
+    }
+
+    /**
+     * Update a lease
+     * 
+     * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<UpdatePropertyLeaseResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyLeaseResponse> updatePropertyLease(@Nonnull UpdatePropertyLeaseRequest request, @Nullable Options options) {
+        AsyncRequestOperation<UpdatePropertyLeaseRequest, UpdatePropertyLeaseResponse> operation
+              = new UpdatePropertyLease.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -1676,6 +3789,92 @@ public class AsyncProperty {
 
 
     /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @return The async call builder
+     */
+    public UpdatePropertyPaymentRequestBuilder updatePropertyPayment() {
+        return new UpdatePropertyPaymentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<UpdatePropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyPaymentResponse> updatePropertyPayment(@Nonnull UpdatePropertyPaymentRequest request) {
+        return updatePropertyPayment(request, null);
+    }
+
+    /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<UpdatePropertyPaymentResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyPaymentResponse> updatePropertyPayment(@Nonnull UpdatePropertyPaymentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<UpdatePropertyPaymentRequest, UpdatePropertyPaymentResponse> operation
+              = new UpdatePropertyPayment.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update a prospect
+     * 
+     * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
+     * change in the request body.
+     * 
+     * @return The async call builder
+     */
+    public UpdatePropertyProspectRequestBuilder updatePropertyProspect() {
+        return new UpdatePropertyProspectRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a prospect
+     * 
+     * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<UpdatePropertyProspectResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyProspectResponse> updatePropertyProspect(@Nonnull UpdatePropertyProspectRequest request) {
+        return updatePropertyProspect(request, null);
+    }
+
+    /**
+     * Update a prospect
+     * 
+     * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<UpdatePropertyProspectResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyProspectResponse> updatePropertyProspect(@Nonnull UpdatePropertyProspectRequest request, @Nullable Options options) {
+        AsyncRequestOperation<UpdatePropertyProspectRequest, UpdatePropertyProspectResponse> operation
+              = new UpdatePropertyProspect.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Update a reservation
      * 
      * <p>Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields
@@ -1719,6 +3918,49 @@ public class AsyncProperty {
 
 
     /**
+     * Update a resident
+     * 
+     * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
+     * change in the request body.
+     * 
+     * @return The async call builder
+     */
+    public UpdatePropertyResidentRequestBuilder updatePropertyResident() {
+        return new UpdatePropertyResidentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a resident
+     * 
+     * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<UpdatePropertyResidentResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyResidentResponse> updatePropertyResident(@Nonnull UpdatePropertyResidentRequest request) {
+        return updatePropertyResident(request, null);
+    }
+
+    /**
+     * Update a resident
+     * 
+     * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<UpdatePropertyResidentResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyResidentResponse> updatePropertyResident(@Nonnull UpdatePropertyResidentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<UpdatePropertyResidentRequest, UpdatePropertyResidentResponse> operation
+              = new UpdatePropertyResident.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
@@ -1756,6 +3998,92 @@ public class AsyncProperty {
     public CompletableFuture<UpdatePropertyReviewResponse> updatePropertyReview(@Nonnull UpdatePropertyReviewRequest request, @Nullable Options options) {
         AsyncRequestOperation<UpdatePropertyReviewRequest, UpdatePropertyReviewResponse> operation
               = new UpdatePropertyReview.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update an unit
+     * 
+     * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
+     * the request body.
+     * 
+     * @return The async call builder
+     */
+    public UpdatePropertyUnitRequestBuilder updatePropertyUnit() {
+        return new UpdatePropertyUnitRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an unit
+     * 
+     * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<UpdatePropertyUnitResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyUnitResponse> updatePropertyUnit(@Nonnull UpdatePropertyUnitRequest request) {
+        return updatePropertyUnit(request, null);
+    }
+
+    /**
+     * Update an unit
+     * 
+     * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<UpdatePropertyUnitResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyUnitResponse> updatePropertyUnit(@Nonnull UpdatePropertyUnitRequest request, @Nullable Options options) {
+        AsyncRequestOperation<UpdatePropertyUnitRequest, UpdatePropertyUnitResponse> operation
+              = new UpdatePropertyUnit.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update a workorder
+     * 
+     * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
+     * change in the request body.
+     * 
+     * @return The async call builder
+     */
+    public UpdatePropertyWorkorderRequestBuilder updatePropertyWorkorder() {
+        return new UpdatePropertyWorkorderRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a workorder
+     * 
+     * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<UpdatePropertyWorkorderResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyWorkorderResponse> updatePropertyWorkorder(@Nonnull UpdatePropertyWorkorderRequest request) {
+        return updatePropertyWorkorder(request, null);
+    }
+
+    /**
+     * Update a workorder
+     * 
+     * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<UpdatePropertyWorkorderResponse>} - The async response
+     */
+    public CompletableFuture<UpdatePropertyWorkorderResponse> updatePropertyWorkorder(@Nonnull UpdatePropertyWorkorderRequest request, @Nullable Options options) {
+        AsyncRequestOperation<UpdatePropertyWorkorderRequest, UpdatePropertyWorkorderResponse> operation
+              = new UpdatePropertyWorkorder.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

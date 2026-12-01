@@ -106,7 +106,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2019-01-02T03:42:06.944Z"))
                     .currency("USD")
                     .discountAmount(0d)
-                    .id("180a7576-d2c3-44f7-819d-2a1e25687443")
+                    .id("7e813657-dfac-4d90-a180-73564cf4df65")
                     .lineitems(List.of(
                         PrintingLineitem.builder()
                             .files(List.of(
@@ -237,9 +237,9 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-12-18T19:14:11.415Z"))
                     .currency("USD")
                     .depositAmount(594.54)
-                    .endAt(OffsetDateTime.parse("2026-12-13"))
+                    .endAt(OffsetDateTime.parse("2026-12-15"))
                     .guests(2d)
-                    .id("767f8245-85b2-4249-b4c0-1683723386bb")
+                    .id("e1dfc849-c814-4c68-993d-6d526a8fcb47")
                     .lineItems(List.of(
                         PropertyLineitem.builder()
                             .amount(1665d)
@@ -260,7 +260,7 @@ public class Application {
                             .name("Lodging tax")
                             .type(PropertyLineitemType.TAX)
                             .build()))
-                    .startAt(OffsetDateTime.parse("2026-12-04"))
+                    .startAt(OffsetDateTime.parse("2026-12-06"))
                     .totalAmount(1981.8)
                     .build())
                 .connectionId("<id>")

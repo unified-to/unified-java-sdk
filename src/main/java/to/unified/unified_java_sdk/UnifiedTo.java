@@ -622,16 +622,37 @@ public class UnifiedTo {
     private final Product product;
 
 
+    private final Building building;
+
+
+    private final Charge charge;
+
+
     private final Conversation conversation;
 
 
     private final Guest guest;
 
 
+    private final Lease lease;
+
+
     private final Listing listing;
 
 
+    private final Prospect prospect;
+
+
+    private final Resident resident;
+
+
+    private final Unit unit;
+
+
     private final Unittype unittype;
+
+
+    private final Workorder workorder;
 
 
     private final Qms qms;
@@ -1737,6 +1758,16 @@ public class UnifiedTo {
     }
 
 
+    public Building building() {
+        return building;
+    }
+
+
+    public Charge charge() {
+        return charge;
+    }
+
+
     public Conversation conversation() {
         return conversation;
     }
@@ -1747,13 +1778,38 @@ public class UnifiedTo {
     }
 
 
+    public Lease lease() {
+        return lease;
+    }
+
+
     public Listing listing() {
         return listing;
     }
 
 
+    public Prospect prospect() {
+        return prospect;
+    }
+
+
+    public Resident resident() {
+        return resident;
+    }
+
+
+    public Unit unit() {
+        return unit;
+    }
+
+
     public Unittype unittype() {
         return unittype;
+    }
+
+
+    public Workorder workorder() {
+        return workorder;
     }
 
 
@@ -2333,10 +2389,17 @@ public class UnifiedTo {
         this.printing = new Printing(sdkConfiguration);
         this.file = new File(sdkConfiguration);
         this.product = new Product(sdkConfiguration);
+        this.building = new Building(sdkConfiguration);
+        this.charge = new Charge(sdkConfiguration);
         this.conversation = new Conversation(sdkConfiguration);
         this.guest = new Guest(sdkConfiguration);
+        this.lease = new Lease(sdkConfiguration);
         this.listing = new Listing(sdkConfiguration);
+        this.prospect = new Prospect(sdkConfiguration);
+        this.resident = new Resident(sdkConfiguration);
+        this.unit = new Unit(sdkConfiguration);
         this.unittype = new Unittype(sdkConfiguration);
+        this.workorder = new Workorder(sdkConfiguration);
         this.qms = new Qms(sdkConfiguration);
         this.action = new Action(sdkConfiguration);
         this.audit = new Audit(sdkConfiguration);

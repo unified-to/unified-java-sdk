@@ -10,143 +10,335 @@ import jakarta.annotation.Nullable;
 import to.unified.unified_java_sdk.models.operations.CreateAnalyticsPropertyRequest;
 import to.unified.unified_java_sdk.models.operations.CreateAnalyticsPropertyRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreateAnalyticsPropertyResponse;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyBuildingRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyBuildingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyBuildingResponse;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyChargeRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyChargeRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyChargeResponse;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyConversationRequest;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyConversationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyConversationResponse;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyGuestRequest;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyGuestRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyGuestResponse;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyLeaseRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyLeaseRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyLeaseResponse;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyListingRequest;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyListingRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyListingResponse;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyPaymentRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyPaymentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyPaymentResponse;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyProspectRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyProspectRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyProspectResponse;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyQuoteRequest;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyQuoteRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyQuoteResponse;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyReservationRequest;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyReservationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyReservationResponse;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyResidentRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyResidentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyResidentResponse;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyUnitRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyUnitRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyUnitResponse;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyWorkorderRequest;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyWorkorderRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.CreatePropertyWorkorderResponse;
 import to.unified.unified_java_sdk.models.operations.GetAnalyticsPropertyRequest;
 import to.unified.unified_java_sdk.models.operations.GetAnalyticsPropertyRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetAnalyticsPropertyResponse;
+import to.unified.unified_java_sdk.models.operations.GetPropertyBuildingRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyBuildingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetPropertyBuildingResponse;
+import to.unified.unified_java_sdk.models.operations.GetPropertyChargeRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyChargeRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetPropertyChargeResponse;
 import to.unified.unified_java_sdk.models.operations.GetPropertyConversationRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyConversationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetPropertyConversationResponse;
 import to.unified.unified_java_sdk.models.operations.GetPropertyGuestRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyGuestRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetPropertyGuestResponse;
+import to.unified.unified_java_sdk.models.operations.GetPropertyLeaseRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyLeaseRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetPropertyLeaseResponse;
 import to.unified.unified_java_sdk.models.operations.GetPropertyListingRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyListingRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetPropertyListingResponse;
+import to.unified.unified_java_sdk.models.operations.GetPropertyPaymentRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyPaymentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetPropertyPaymentResponse;
+import to.unified.unified_java_sdk.models.operations.GetPropertyProspectRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyProspectRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetPropertyProspectResponse;
 import to.unified.unified_java_sdk.models.operations.GetPropertyReservationRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyReservationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetPropertyReservationResponse;
+import to.unified.unified_java_sdk.models.operations.GetPropertyResidentRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyResidentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetPropertyResidentResponse;
 import to.unified.unified_java_sdk.models.operations.GetPropertyReviewRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyReviewRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetPropertyReviewResponse;
+import to.unified.unified_java_sdk.models.operations.GetPropertyUnitRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyUnitRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetPropertyUnitResponse;
 import to.unified.unified_java_sdk.models.operations.GetPropertyUnittypeRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyUnittypeRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetPropertyUnittypeResponse;
+import to.unified.unified_java_sdk.models.operations.GetPropertyWorkorderRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyWorkorderRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetPropertyWorkorderResponse;
 import to.unified.unified_java_sdk.models.operations.ListAnalyticsPropertiesRequest;
 import to.unified.unified_java_sdk.models.operations.ListAnalyticsPropertiesRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListAnalyticsPropertiesResponse;
 import to.unified.unified_java_sdk.models.operations.ListPropertyAvailabilitiesRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyAvailabilitiesRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListPropertyAvailabilitiesResponse;
+import to.unified.unified_java_sdk.models.operations.ListPropertyBuildingsRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyBuildingsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListPropertyBuildingsResponse;
+import to.unified.unified_java_sdk.models.operations.ListPropertyChargesRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyChargesRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListPropertyChargesResponse;
 import to.unified.unified_java_sdk.models.operations.ListPropertyConversationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyConversationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListPropertyConversationsResponse;
 import to.unified.unified_java_sdk.models.operations.ListPropertyGuestsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyGuestsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListPropertyGuestsResponse;
+import to.unified.unified_java_sdk.models.operations.ListPropertyLeasesRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyLeasesRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListPropertyLeasesResponse;
 import to.unified.unified_java_sdk.models.operations.ListPropertyListingsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyListingsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListPropertyListingsResponse;
+import to.unified.unified_java_sdk.models.operations.ListPropertyPaymentsRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyPaymentsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListPropertyPaymentsResponse;
+import to.unified.unified_java_sdk.models.operations.ListPropertyProspectsRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyProspectsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListPropertyProspectsResponse;
 import to.unified.unified_java_sdk.models.operations.ListPropertyReservationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyReservationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListPropertyReservationsResponse;
+import to.unified.unified_java_sdk.models.operations.ListPropertyResidentsRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyResidentsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListPropertyResidentsResponse;
 import to.unified.unified_java_sdk.models.operations.ListPropertyReviewsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyReviewsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListPropertyReviewsResponse;
+import to.unified.unified_java_sdk.models.operations.ListPropertyUnitsRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyUnitsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListPropertyUnitsResponse;
 import to.unified.unified_java_sdk.models.operations.ListPropertyUnittypesRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyUnittypesRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListPropertyUnittypesResponse;
+import to.unified.unified_java_sdk.models.operations.ListPropertyWorkordersRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyWorkordersRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListPropertyWorkordersResponse;
 import to.unified.unified_java_sdk.models.operations.PatchAnalyticsPropertyRequest;
 import to.unified.unified_java_sdk.models.operations.PatchAnalyticsPropertyRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.PatchAnalyticsPropertyResponse;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyBuildingRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyBuildingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyBuildingResponse;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyChargeRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyChargeRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyChargeResponse;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyGuestRequest;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyGuestRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyGuestResponse;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyLeaseRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyLeaseRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyLeaseResponse;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyListingRequest;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyListingRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyListingResponse;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyPaymentRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyPaymentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyPaymentResponse;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyProspectRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyProspectRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyProspectResponse;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyReservationRequest;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyReservationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyReservationResponse;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyResidentRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyResidentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyResidentResponse;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyReviewRequest;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyReviewRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.PatchPropertyReviewResponse;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyUnitRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyUnitRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyUnitResponse;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyWorkorderRequest;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyWorkorderRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.PatchPropertyWorkorderResponse;
 import to.unified.unified_java_sdk.models.operations.RemoveAnalyticsPropertyRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveAnalyticsPropertyRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.RemoveAnalyticsPropertyResponse;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyBuildingRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyBuildingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyBuildingResponse;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyChargeRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyChargeRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyChargeResponse;
 import to.unified.unified_java_sdk.models.operations.RemovePropertyGuestRequest;
 import to.unified.unified_java_sdk.models.operations.RemovePropertyGuestRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.RemovePropertyGuestResponse;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyLeaseRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyLeaseRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyLeaseResponse;
 import to.unified.unified_java_sdk.models.operations.RemovePropertyListingRequest;
 import to.unified.unified_java_sdk.models.operations.RemovePropertyListingRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.RemovePropertyListingResponse;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyPaymentRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyPaymentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyPaymentResponse;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyProspectRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyProspectRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyProspectResponse;
 import to.unified.unified_java_sdk.models.operations.RemovePropertyReservationRequest;
 import to.unified.unified_java_sdk.models.operations.RemovePropertyReservationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.RemovePropertyReservationResponse;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyResidentRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyResidentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyResidentResponse;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyUnitRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyUnitRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyUnitResponse;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyWorkorderRequest;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyWorkorderRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.RemovePropertyWorkorderResponse;
 import to.unified.unified_java_sdk.models.operations.UpdateAnalyticsPropertyRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateAnalyticsPropertyRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdateAnalyticsPropertyResponse;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyBuildingRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyBuildingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyBuildingResponse;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyChargeRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyChargeRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyChargeResponse;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyGuestRequest;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyGuestRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyGuestResponse;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyLeaseRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyLeaseRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyLeaseResponse;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyListingRequest;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyListingRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyListingResponse;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyPaymentRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyPaymentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyPaymentResponse;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyProspectRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyProspectRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyProspectResponse;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyReservationRequest;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyReservationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyReservationResponse;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyResidentRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyResidentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyResidentResponse;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyReviewRequest;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyReviewRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdatePropertyReviewResponse;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyUnitRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyUnitRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyUnitResponse;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyWorkorderRequest;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyWorkorderRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.UpdatePropertyWorkorderResponse;
 import to.unified.unified_java_sdk.operations.CreateAnalyticsProperty;
+import to.unified.unified_java_sdk.operations.CreatePropertyBuilding;
+import to.unified.unified_java_sdk.operations.CreatePropertyCharge;
 import to.unified.unified_java_sdk.operations.CreatePropertyConversation;
 import to.unified.unified_java_sdk.operations.CreatePropertyGuest;
+import to.unified.unified_java_sdk.operations.CreatePropertyLease;
 import to.unified.unified_java_sdk.operations.CreatePropertyListing;
+import to.unified.unified_java_sdk.operations.CreatePropertyPayment;
+import to.unified.unified_java_sdk.operations.CreatePropertyProspect;
 import to.unified.unified_java_sdk.operations.CreatePropertyQuote;
 import to.unified.unified_java_sdk.operations.CreatePropertyReservation;
+import to.unified.unified_java_sdk.operations.CreatePropertyResident;
+import to.unified.unified_java_sdk.operations.CreatePropertyUnit;
+import to.unified.unified_java_sdk.operations.CreatePropertyWorkorder;
 import to.unified.unified_java_sdk.operations.GetAnalyticsProperty;
+import to.unified.unified_java_sdk.operations.GetPropertyBuilding;
+import to.unified.unified_java_sdk.operations.GetPropertyCharge;
 import to.unified.unified_java_sdk.operations.GetPropertyConversation;
 import to.unified.unified_java_sdk.operations.GetPropertyGuest;
+import to.unified.unified_java_sdk.operations.GetPropertyLease;
 import to.unified.unified_java_sdk.operations.GetPropertyListing;
+import to.unified.unified_java_sdk.operations.GetPropertyPayment;
+import to.unified.unified_java_sdk.operations.GetPropertyProspect;
 import to.unified.unified_java_sdk.operations.GetPropertyReservation;
+import to.unified.unified_java_sdk.operations.GetPropertyResident;
 import to.unified.unified_java_sdk.operations.GetPropertyReview;
+import to.unified.unified_java_sdk.operations.GetPropertyUnit;
 import to.unified.unified_java_sdk.operations.GetPropertyUnittype;
+import to.unified.unified_java_sdk.operations.GetPropertyWorkorder;
 import to.unified.unified_java_sdk.operations.ListAnalyticsProperties;
 import to.unified.unified_java_sdk.operations.ListPropertyAvailabilities;
+import to.unified.unified_java_sdk.operations.ListPropertyBuildings;
+import to.unified.unified_java_sdk.operations.ListPropertyCharges;
 import to.unified.unified_java_sdk.operations.ListPropertyConversations;
 import to.unified.unified_java_sdk.operations.ListPropertyGuests;
+import to.unified.unified_java_sdk.operations.ListPropertyLeases;
 import to.unified.unified_java_sdk.operations.ListPropertyListings;
+import to.unified.unified_java_sdk.operations.ListPropertyPayments;
+import to.unified.unified_java_sdk.operations.ListPropertyProspects;
 import to.unified.unified_java_sdk.operations.ListPropertyReservations;
+import to.unified.unified_java_sdk.operations.ListPropertyResidents;
 import to.unified.unified_java_sdk.operations.ListPropertyReviews;
+import to.unified.unified_java_sdk.operations.ListPropertyUnits;
 import to.unified.unified_java_sdk.operations.ListPropertyUnittypes;
+import to.unified.unified_java_sdk.operations.ListPropertyWorkorders;
 import to.unified.unified_java_sdk.operations.PatchAnalyticsProperty;
+import to.unified.unified_java_sdk.operations.PatchPropertyBuilding;
+import to.unified.unified_java_sdk.operations.PatchPropertyCharge;
 import to.unified.unified_java_sdk.operations.PatchPropertyGuest;
+import to.unified.unified_java_sdk.operations.PatchPropertyLease;
 import to.unified.unified_java_sdk.operations.PatchPropertyListing;
+import to.unified.unified_java_sdk.operations.PatchPropertyPayment;
+import to.unified.unified_java_sdk.operations.PatchPropertyProspect;
 import to.unified.unified_java_sdk.operations.PatchPropertyReservation;
+import to.unified.unified_java_sdk.operations.PatchPropertyResident;
 import to.unified.unified_java_sdk.operations.PatchPropertyReview;
+import to.unified.unified_java_sdk.operations.PatchPropertyUnit;
+import to.unified.unified_java_sdk.operations.PatchPropertyWorkorder;
 import to.unified.unified_java_sdk.operations.RemoveAnalyticsProperty;
+import to.unified.unified_java_sdk.operations.RemovePropertyBuilding;
+import to.unified.unified_java_sdk.operations.RemovePropertyCharge;
 import to.unified.unified_java_sdk.operations.RemovePropertyGuest;
+import to.unified.unified_java_sdk.operations.RemovePropertyLease;
 import to.unified.unified_java_sdk.operations.RemovePropertyListing;
+import to.unified.unified_java_sdk.operations.RemovePropertyPayment;
+import to.unified.unified_java_sdk.operations.RemovePropertyProspect;
 import to.unified.unified_java_sdk.operations.RemovePropertyReservation;
+import to.unified.unified_java_sdk.operations.RemovePropertyResident;
+import to.unified.unified_java_sdk.operations.RemovePropertyUnit;
+import to.unified.unified_java_sdk.operations.RemovePropertyWorkorder;
 import to.unified.unified_java_sdk.operations.UpdateAnalyticsProperty;
+import to.unified.unified_java_sdk.operations.UpdatePropertyBuilding;
+import to.unified.unified_java_sdk.operations.UpdatePropertyCharge;
 import to.unified.unified_java_sdk.operations.UpdatePropertyGuest;
+import to.unified.unified_java_sdk.operations.UpdatePropertyLease;
 import to.unified.unified_java_sdk.operations.UpdatePropertyListing;
+import to.unified.unified_java_sdk.operations.UpdatePropertyPayment;
+import to.unified.unified_java_sdk.operations.UpdatePropertyProspect;
 import to.unified.unified_java_sdk.operations.UpdatePropertyReservation;
+import to.unified.unified_java_sdk.operations.UpdatePropertyResident;
 import to.unified.unified_java_sdk.operations.UpdatePropertyReview;
+import to.unified.unified_java_sdk.operations.UpdatePropertyUnit;
+import to.unified.unified_java_sdk.operations.UpdatePropertyWorkorder;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
 
@@ -210,6 +402,92 @@ public class Property {
     public CreateAnalyticsPropertyResponse createAnalyticsProperty(@Nonnull CreateAnalyticsPropertyRequest request, @Nullable Options options) {
         RequestOperation<CreateAnalyticsPropertyRequest, CreateAnalyticsPropertyResponse> operation
               = new CreateAnalyticsProperty.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Create a building
+     * 
+     * <p>Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyBuilding.
+     * 
+     * @return The call builder
+     */
+    public CreatePropertyBuildingRequestBuilder createPropertyBuilding() {
+        return new CreatePropertyBuildingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a building
+     * 
+     * <p>Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyBuilding.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyBuildingResponse createPropertyBuilding(@Nonnull CreatePropertyBuildingRequest request) {
+        return createPropertyBuilding(request, null);
+    }
+
+    /**
+     * Create a building
+     * 
+     * <p>Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyBuilding.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyBuildingResponse createPropertyBuilding(@Nonnull CreatePropertyBuildingRequest request, @Nullable Options options) {
+        RequestOperation<CreatePropertyBuildingRequest, CreatePropertyBuildingResponse> operation
+              = new CreatePropertyBuilding.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Create a charge
+     * 
+     * <p>Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyCharge.
+     * 
+     * @return The call builder
+     */
+    public CreatePropertyChargeRequestBuilder createPropertyCharge() {
+        return new CreatePropertyChargeRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a charge
+     * 
+     * <p>Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyCharge.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyChargeResponse createPropertyCharge(@Nonnull CreatePropertyChargeRequest request) {
+        return createPropertyCharge(request, null);
+    }
+
+    /**
+     * Create a charge
+     * 
+     * <p>Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyCharge.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyChargeResponse createPropertyCharge(@Nonnull CreatePropertyChargeRequest request, @Nullable Options options) {
+        RequestOperation<CreatePropertyChargeRequest, CreatePropertyChargeResponse> operation
+              = new CreatePropertyCharge.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -300,6 +578,49 @@ public class Property {
     }
 
     /**
+     * Create a lease
+     * 
+     * <p>Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyLease.
+     * 
+     * @return The call builder
+     */
+    public CreatePropertyLeaseRequestBuilder createPropertyLease() {
+        return new CreatePropertyLeaseRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a lease
+     * 
+     * <p>Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyLease.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyLeaseResponse createPropertyLease(@Nonnull CreatePropertyLeaseRequest request) {
+        return createPropertyLease(request, null);
+    }
+
+    /**
+     * Create a lease
+     * 
+     * <p>Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyLease.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyLeaseResponse createPropertyLease(@Nonnull CreatePropertyLeaseRequest request, @Nullable Options options) {
+        RequestOperation<CreatePropertyLeaseRequest, CreatePropertyLeaseResponse> operation
+              = new CreatePropertyLease.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Create a listing
      * 
      * <p>Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are
@@ -339,6 +660,92 @@ public class Property {
     public CreatePropertyListingResponse createPropertyListing(@Nonnull CreatePropertyListingRequest request, @Nullable Options options) {
         RequestOperation<CreatePropertyListingRequest, CreatePropertyListingResponse> operation
               = new CreatePropertyListing.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Create a payment
+     * 
+     * <p>Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyPayment.
+     * 
+     * @return The call builder
+     */
+    public CreatePropertyPaymentRequestBuilder createPropertyPayment() {
+        return new CreatePropertyPaymentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a payment
+     * 
+     * <p>Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyPayment.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyPaymentResponse createPropertyPayment(@Nonnull CreatePropertyPaymentRequest request) {
+        return createPropertyPayment(request, null);
+    }
+
+    /**
+     * Create a payment
+     * 
+     * <p>Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are
+     * mapped to the provider's API. Returns the created PropertyPayment.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyPaymentResponse createPropertyPayment(@Nonnull CreatePropertyPaymentRequest request, @Nullable Options options) {
+        RequestOperation<CreatePropertyPaymentRequest, CreatePropertyPaymentResponse> operation
+              = new CreatePropertyPayment.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Create a prospect
+     * 
+     * <p>Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyProspect.
+     * 
+     * @return The call builder
+     */
+    public CreatePropertyProspectRequestBuilder createPropertyProspect() {
+        return new CreatePropertyProspectRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a prospect
+     * 
+     * <p>Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyProspect.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyProspectResponse createPropertyProspect(@Nonnull CreatePropertyProspectRequest request) {
+        return createPropertyProspect(request, null);
+    }
+
+    /**
+     * Create a prospect
+     * 
+     * <p>Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyProspect.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyProspectResponse createPropertyProspect(@Nonnull CreatePropertyProspectRequest request, @Nullable Options options) {
+        RequestOperation<CreatePropertyProspectRequest, CreatePropertyProspectResponse> operation
+              = new CreatePropertyProspect.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -429,6 +836,135 @@ public class Property {
     }
 
     /**
+     * Create a resident
+     * 
+     * <p>Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyResident.
+     * 
+     * @return The call builder
+     */
+    public CreatePropertyResidentRequestBuilder createPropertyResident() {
+        return new CreatePropertyResidentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a resident
+     * 
+     * <p>Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyResident.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyResidentResponse createPropertyResident(@Nonnull CreatePropertyResidentRequest request) {
+        return createPropertyResident(request, null);
+    }
+
+    /**
+     * Create a resident
+     * 
+     * <p>Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyResident.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyResidentResponse createPropertyResident(@Nonnull CreatePropertyResidentRequest request, @Nullable Options options) {
+        RequestOperation<CreatePropertyResidentRequest, CreatePropertyResidentResponse> operation
+              = new CreatePropertyResident.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Create an unit
+     * 
+     * <p>Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped
+     * to the provider's API. Returns the created PropertyUnit.
+     * 
+     * @return The call builder
+     */
+    public CreatePropertyUnitRequestBuilder createPropertyUnit() {
+        return new CreatePropertyUnitRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create an unit
+     * 
+     * <p>Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped
+     * to the provider's API. Returns the created PropertyUnit.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyUnitResponse createPropertyUnit(@Nonnull CreatePropertyUnitRequest request) {
+        return createPropertyUnit(request, null);
+    }
+
+    /**
+     * Create an unit
+     * 
+     * <p>Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped
+     * to the provider's API. Returns the created PropertyUnit.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyUnitResponse createPropertyUnit(@Nonnull CreatePropertyUnitRequest request, @Nullable Options options) {
+        RequestOperation<CreatePropertyUnitRequest, CreatePropertyUnitResponse> operation
+              = new CreatePropertyUnit.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Create a workorder
+     * 
+     * <p>Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyWorkorder.
+     * 
+     * @return The call builder
+     */
+    public CreatePropertyWorkorderRequestBuilder createPropertyWorkorder() {
+        return new CreatePropertyWorkorderRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a workorder
+     * 
+     * <p>Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyWorkorder.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyWorkorderResponse createPropertyWorkorder(@Nonnull CreatePropertyWorkorderRequest request) {
+        return createPropertyWorkorder(request, null);
+    }
+
+    /**
+     * Create a workorder
+     * 
+     * <p>Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they
+     * are mapped to the provider's API. Returns the created PropertyWorkorder.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreatePropertyWorkorderResponse createPropertyWorkorder(@Nonnull CreatePropertyWorkorderRequest request, @Nullable Options options) {
+        RequestOperation<CreatePropertyWorkorderRequest, CreatePropertyWorkorderResponse> operation
+              = new CreatePropertyWorkorder.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Retrieve a property
      * 
      * <p>Retrieves a single AnalyticsProperty by its `id`. Obtain `id` values from the corresponding list
@@ -468,6 +1004,92 @@ public class Property {
     public GetAnalyticsPropertyResponse getAnalyticsProperty(@Nonnull GetAnalyticsPropertyRequest request, @Nullable Options options) {
         RequestOperation<GetAnalyticsPropertyRequest, GetAnalyticsPropertyResponse> operation
               = new GetAnalyticsProperty.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Retrieve a building
+     * 
+     * <p>Retrieves a single PropertyBuilding by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The call builder
+     */
+    public GetPropertyBuildingRequestBuilder getPropertyBuilding() {
+        return new GetPropertyBuildingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a building
+     * 
+     * <p>Retrieves a single PropertyBuilding by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyBuildingResponse getPropertyBuilding(@Nonnull GetPropertyBuildingRequest request) {
+        return getPropertyBuilding(request, null);
+    }
+
+    /**
+     * Retrieve a building
+     * 
+     * <p>Retrieves a single PropertyBuilding by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyBuildingResponse getPropertyBuilding(@Nonnull GetPropertyBuildingRequest request, @Nullable Options options) {
+        RequestOperation<GetPropertyBuildingRequest, GetPropertyBuildingResponse> operation
+              = new GetPropertyBuilding.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Retrieve a charge
+     * 
+     * <p>Retrieves a single PropertyCharge by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The call builder
+     */
+    public GetPropertyChargeRequestBuilder getPropertyCharge() {
+        return new GetPropertyChargeRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a charge
+     * 
+     * <p>Retrieves a single PropertyCharge by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyChargeResponse getPropertyCharge(@Nonnull GetPropertyChargeRequest request) {
+        return getPropertyCharge(request, null);
+    }
+
+    /**
+     * Retrieve a charge
+     * 
+     * <p>Retrieves a single PropertyCharge by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyChargeResponse getPropertyCharge(@Nonnull GetPropertyChargeRequest request, @Nullable Options options) {
+        RequestOperation<GetPropertyChargeRequest, GetPropertyChargeResponse> operation
+              = new GetPropertyCharge.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -558,6 +1180,49 @@ public class Property {
     }
 
     /**
+     * Retrieve a lease
+     * 
+     * <p>Retrieves a single PropertyLease by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The call builder
+     */
+    public GetPropertyLeaseRequestBuilder getPropertyLease() {
+        return new GetPropertyLeaseRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a lease
+     * 
+     * <p>Retrieves a single PropertyLease by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyLeaseResponse getPropertyLease(@Nonnull GetPropertyLeaseRequest request) {
+        return getPropertyLease(request, null);
+    }
+
+    /**
+     * Retrieve a lease
+     * 
+     * <p>Retrieves a single PropertyLease by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyLeaseResponse getPropertyLease(@Nonnull GetPropertyLeaseRequest request, @Nullable Options options) {
+        RequestOperation<GetPropertyLeaseRequest, GetPropertyLeaseResponse> operation
+              = new GetPropertyLease.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Retrieve a listing
      * 
      * <p>Retrieves a single PropertyListing by its `id`. Obtain `id` values from the corresponding list
@@ -597,6 +1262,92 @@ public class Property {
     public GetPropertyListingResponse getPropertyListing(@Nonnull GetPropertyListingRequest request, @Nullable Options options) {
         RequestOperation<GetPropertyListingRequest, GetPropertyListingResponse> operation
               = new GetPropertyListing.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Retrieve a payment
+     * 
+     * <p>Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The call builder
+     */
+    public GetPropertyPaymentRequestBuilder getPropertyPayment() {
+        return new GetPropertyPaymentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a payment
+     * 
+     * <p>Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyPaymentResponse getPropertyPayment(@Nonnull GetPropertyPaymentRequest request) {
+        return getPropertyPayment(request, null);
+    }
+
+    /**
+     * Retrieve a payment
+     * 
+     * <p>Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyPaymentResponse getPropertyPayment(@Nonnull GetPropertyPaymentRequest request, @Nullable Options options) {
+        RequestOperation<GetPropertyPaymentRequest, GetPropertyPaymentResponse> operation
+              = new GetPropertyPayment.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Retrieve a prospect
+     * 
+     * <p>Retrieves a single PropertyProspect by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The call builder
+     */
+    public GetPropertyProspectRequestBuilder getPropertyProspect() {
+        return new GetPropertyProspectRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a prospect
+     * 
+     * <p>Retrieves a single PropertyProspect by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyProspectResponse getPropertyProspect(@Nonnull GetPropertyProspectRequest request) {
+        return getPropertyProspect(request, null);
+    }
+
+    /**
+     * Retrieve a prospect
+     * 
+     * <p>Retrieves a single PropertyProspect by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyProspectResponse getPropertyProspect(@Nonnull GetPropertyProspectRequest request, @Nullable Options options) {
+        RequestOperation<GetPropertyProspectRequest, GetPropertyProspectResponse> operation
+              = new GetPropertyProspect.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -644,6 +1395,49 @@ public class Property {
     }
 
     /**
+     * Retrieve a resident
+     * 
+     * <p>Retrieves a single PropertyResident by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The call builder
+     */
+    public GetPropertyResidentRequestBuilder getPropertyResident() {
+        return new GetPropertyResidentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a resident
+     * 
+     * <p>Retrieves a single PropertyResident by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyResidentResponse getPropertyResident(@Nonnull GetPropertyResidentRequest request) {
+        return getPropertyResident(request, null);
+    }
+
+    /**
+     * Retrieve a resident
+     * 
+     * <p>Retrieves a single PropertyResident by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyResidentResponse getPropertyResident(@Nonnull GetPropertyResidentRequest request, @Nullable Options options) {
+        RequestOperation<GetPropertyResidentRequest, GetPropertyResidentResponse> operation
+              = new GetPropertyResident.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Retrieve a review
      * 
      * <p>Retrieves a single PropertyReview by its `id`. Obtain `id` values from the corresponding list
@@ -687,6 +1481,49 @@ public class Property {
     }
 
     /**
+     * Retrieve an unit
+     * 
+     * <p>Retrieves a single PropertyUnit by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The call builder
+     */
+    public GetPropertyUnitRequestBuilder getPropertyUnit() {
+        return new GetPropertyUnitRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve an unit
+     * 
+     * <p>Retrieves a single PropertyUnit by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyUnitResponse getPropertyUnit(@Nonnull GetPropertyUnitRequest request) {
+        return getPropertyUnit(request, null);
+    }
+
+    /**
+     * Retrieve an unit
+     * 
+     * <p>Retrieves a single PropertyUnit by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyUnitResponse getPropertyUnit(@Nonnull GetPropertyUnitRequest request, @Nullable Options options) {
+        RequestOperation<GetPropertyUnitRequest, GetPropertyUnitResponse> operation
+              = new GetPropertyUnit.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Retrieve an unittype
      * 
      * <p>Retrieves a single PropertyUnittype by its `id`. Obtain `id` values from the corresponding list
@@ -726,6 +1563,49 @@ public class Property {
     public GetPropertyUnittypeResponse getPropertyUnittype(@Nonnull GetPropertyUnittypeRequest request, @Nullable Options options) {
         RequestOperation<GetPropertyUnittypeRequest, GetPropertyUnittypeResponse> operation
               = new GetPropertyUnittype.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Retrieve a workorder
+     * 
+     * <p>Retrieves a single PropertyWorkorder by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The call builder
+     */
+    public GetPropertyWorkorderRequestBuilder getPropertyWorkorder() {
+        return new GetPropertyWorkorderRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a workorder
+     * 
+     * <p>Retrieves a single PropertyWorkorder by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyWorkorderResponse getPropertyWorkorder(@Nonnull GetPropertyWorkorderRequest request) {
+        return getPropertyWorkorder(request, null);
+    }
+
+    /**
+     * Retrieve a workorder
+     * 
+     * <p>Retrieves a single PropertyWorkorder by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyWorkorderResponse getPropertyWorkorder(@Nonnull GetPropertyWorkorderRequest request, @Nullable Options options) {
+        RequestOperation<GetPropertyWorkorderRequest, GetPropertyWorkorderResponse> operation
+              = new GetPropertyWorkorder.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -840,6 +1720,116 @@ public class Property {
     }
 
     /**
+     * List all buildings
+     * 
+     * <p>Returns a list of PropertyBuildings. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The call builder
+     */
+    public ListPropertyBuildingsRequestBuilder listPropertyBuildings() {
+        return new ListPropertyBuildingsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all buildings
+     * 
+     * <p>Returns a list of PropertyBuildings. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyBuildingsResponse listPropertyBuildings(@Nonnull ListPropertyBuildingsRequest request) {
+        return listPropertyBuildings(request, null);
+    }
+
+    /**
+     * List all buildings
+     * 
+     * <p>Returns a list of PropertyBuildings. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyBuildingsResponse listPropertyBuildings(@Nonnull ListPropertyBuildingsRequest request, @Nullable Options options) {
+        RequestOperation<ListPropertyBuildingsRequest, ListPropertyBuildingsResponse> operation
+              = new ListPropertyBuildings.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * List all charges
+     * 
+     * <p>Returns a list of PropertyCharges. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The call builder
+     */
+    public ListPropertyChargesRequestBuilder listPropertyCharges() {
+        return new ListPropertyChargesRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all charges
+     * 
+     * <p>Returns a list of PropertyCharges. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyChargesResponse listPropertyCharges(@Nonnull ListPropertyChargesRequest request) {
+        return listPropertyCharges(request, null);
+    }
+
+    /**
+     * List all charges
+     * 
+     * <p>Returns a list of PropertyCharges. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyChargesResponse listPropertyCharges(@Nonnull ListPropertyChargesRequest request, @Nullable Options options) {
+        RequestOperation<ListPropertyChargesRequest, ListPropertyChargesResponse> operation
+              = new ListPropertyCharges.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * List all conversations
      * 
      * <p>Returns a list of PropertyConversations. Narrow the results with the query parameters before paging,
@@ -950,6 +1940,61 @@ public class Property {
     }
 
     /**
+     * List all leases
+     * 
+     * <p>Returns a list of PropertyLeases. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The call builder
+     */
+    public ListPropertyLeasesRequestBuilder listPropertyLeases() {
+        return new ListPropertyLeasesRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all leases
+     * 
+     * <p>Returns a list of PropertyLeases. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyLeasesResponse listPropertyLeases(@Nonnull ListPropertyLeasesRequest request) {
+        return listPropertyLeases(request, null);
+    }
+
+    /**
+     * List all leases
+     * 
+     * <p>Returns a list of PropertyLeases. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyLeasesResponse listPropertyLeases(@Nonnull ListPropertyLeasesRequest request, @Nullable Options options) {
+        RequestOperation<ListPropertyLeasesRequest, ListPropertyLeasesResponse> operation
+              = new ListPropertyLeases.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * List all listings
      * 
      * <p>Returns a list of PropertyListings. Narrow the results with the query parameters before paging, then
@@ -1001,6 +2046,116 @@ public class Property {
     public ListPropertyListingsResponse listPropertyListings(@Nonnull ListPropertyListingsRequest request, @Nullable Options options) {
         RequestOperation<ListPropertyListingsRequest, ListPropertyListingsResponse> operation
               = new ListPropertyListings.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * List all payments
+     * 
+     * <p>Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The call builder
+     */
+    public ListPropertyPaymentsRequestBuilder listPropertyPayments() {
+        return new ListPropertyPaymentsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all payments
+     * 
+     * <p>Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyPaymentsResponse listPropertyPayments(@Nonnull ListPropertyPaymentsRequest request) {
+        return listPropertyPayments(request, null);
+    }
+
+    /**
+     * List all payments
+     * 
+     * <p>Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyPaymentsResponse listPropertyPayments(@Nonnull ListPropertyPaymentsRequest request, @Nullable Options options) {
+        RequestOperation<ListPropertyPaymentsRequest, ListPropertyPaymentsResponse> operation
+              = new ListPropertyPayments.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * List all prospects
+     * 
+     * <p>Returns a list of PropertyProspects. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The call builder
+     */
+    public ListPropertyProspectsRequestBuilder listPropertyProspects() {
+        return new ListPropertyProspectsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all prospects
+     * 
+     * <p>Returns a list of PropertyProspects. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyProspectsResponse listPropertyProspects(@Nonnull ListPropertyProspectsRequest request) {
+        return listPropertyProspects(request, null);
+    }
+
+    /**
+     * List all prospects
+     * 
+     * <p>Returns a list of PropertyProspects. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyProspectsResponse listPropertyProspects(@Nonnull ListPropertyProspectsRequest request, @Nullable Options options) {
+        RequestOperation<ListPropertyProspectsRequest, ListPropertyProspectsResponse> operation
+              = new ListPropertyProspects.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -1060,6 +2215,61 @@ public class Property {
     }
 
     /**
+     * List all residents
+     * 
+     * <p>Returns a list of PropertyResidents. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The call builder
+     */
+    public ListPropertyResidentsRequestBuilder listPropertyResidents() {
+        return new ListPropertyResidentsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all residents
+     * 
+     * <p>Returns a list of PropertyResidents. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyResidentsResponse listPropertyResidents(@Nonnull ListPropertyResidentsRequest request) {
+        return listPropertyResidents(request, null);
+    }
+
+    /**
+     * List all residents
+     * 
+     * <p>Returns a list of PropertyResidents. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyResidentsResponse listPropertyResidents(@Nonnull ListPropertyResidentsRequest request, @Nullable Options options) {
+        RequestOperation<ListPropertyResidentsRequest, ListPropertyResidentsResponse> operation
+              = new ListPropertyResidents.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * List all reviews
      * 
      * <p>Returns a list of PropertyReviews. Narrow the results with the query parameters before paging, then
@@ -1111,6 +2321,61 @@ public class Property {
     public ListPropertyReviewsResponse listPropertyReviews(@Nonnull ListPropertyReviewsRequest request, @Nullable Options options) {
         RequestOperation<ListPropertyReviewsRequest, ListPropertyReviewsResponse> operation
               = new ListPropertyReviews.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * List all units
+     * 
+     * <p>Returns a list of PropertyUnits. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The call builder
+     */
+    public ListPropertyUnitsRequestBuilder listPropertyUnits() {
+        return new ListPropertyUnitsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all units
+     * 
+     * <p>Returns a list of PropertyUnits. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyUnitsResponse listPropertyUnits(@Nonnull ListPropertyUnitsRequest request) {
+        return listPropertyUnits(request, null);
+    }
+
+    /**
+     * List all units
+     * 
+     * <p>Returns a list of PropertyUnits. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyUnitsResponse listPropertyUnits(@Nonnull ListPropertyUnitsRequest request, @Nullable Options options) {
+        RequestOperation<ListPropertyUnitsRequest, ListPropertyUnitsResponse> operation
+              = new ListPropertyUnits.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -1170,6 +2435,61 @@ public class Property {
     }
 
     /**
+     * List all workorders
+     * 
+     * <p>Returns a list of PropertyWorkorders. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The call builder
+     */
+    public ListPropertyWorkordersRequestBuilder listPropertyWorkorders() {
+        return new ListPropertyWorkordersRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all workorders
+     * 
+     * <p>Returns a list of PropertyWorkorders. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyWorkordersResponse listPropertyWorkorders(@Nonnull ListPropertyWorkordersRequest request) {
+        return listPropertyWorkorders(request, null);
+    }
+
+    /**
+     * List all workorders
+     * 
+     * <p>Returns a list of PropertyWorkorders. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyWorkordersResponse listPropertyWorkorders(@Nonnull ListPropertyWorkordersRequest request, @Nullable Options options) {
+        RequestOperation<ListPropertyWorkordersRequest, ListPropertyWorkordersResponse> operation
+              = new ListPropertyWorkorders.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Update a property
      * 
      * <p>Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to
@@ -1209,6 +2529,92 @@ public class Property {
     public PatchAnalyticsPropertyResponse patchAnalyticsProperty(@Nonnull PatchAnalyticsPropertyRequest request, @Nullable Options options) {
         RequestOperation<PatchAnalyticsPropertyRequest, PatchAnalyticsPropertyResponse> operation
               = new PatchAnalyticsProperty.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update a building
+     * 
+     * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
+     * change in the request body.
+     * 
+     * @return The call builder
+     */
+    public PatchPropertyBuildingRequestBuilder patchPropertyBuilding() {
+        return new PatchPropertyBuildingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a building
+     * 
+     * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyBuildingResponse patchPropertyBuilding(@Nonnull PatchPropertyBuildingRequest request) {
+        return patchPropertyBuilding(request, null);
+    }
+
+    /**
+     * Update a building
+     * 
+     * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyBuildingResponse patchPropertyBuilding(@Nonnull PatchPropertyBuildingRequest request, @Nullable Options options) {
+        RequestOperation<PatchPropertyBuildingRequest, PatchPropertyBuildingResponse> operation
+              = new PatchPropertyBuilding.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update a charge
+     * 
+     * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
+     * in the request body.
+     * 
+     * @return The call builder
+     */
+    public PatchPropertyChargeRequestBuilder patchPropertyCharge() {
+        return new PatchPropertyChargeRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a charge
+     * 
+     * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyChargeResponse patchPropertyCharge(@Nonnull PatchPropertyChargeRequest request) {
+        return patchPropertyCharge(request, null);
+    }
+
+    /**
+     * Update a charge
+     * 
+     * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyChargeResponse patchPropertyCharge(@Nonnull PatchPropertyChargeRequest request, @Nullable Options options) {
+        RequestOperation<PatchPropertyChargeRequest, PatchPropertyChargeResponse> operation
+              = new PatchPropertyCharge.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -1256,6 +2662,49 @@ public class Property {
     }
 
     /**
+     * Update a lease
+     * 
+     * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
+     * the request body.
+     * 
+     * @return The call builder
+     */
+    public PatchPropertyLeaseRequestBuilder patchPropertyLease() {
+        return new PatchPropertyLeaseRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a lease
+     * 
+     * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyLeaseResponse patchPropertyLease(@Nonnull PatchPropertyLeaseRequest request) {
+        return patchPropertyLease(request, null);
+    }
+
+    /**
+     * Update a lease
+     * 
+     * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyLeaseResponse patchPropertyLease(@Nonnull PatchPropertyLeaseRequest request, @Nullable Options options) {
+        RequestOperation<PatchPropertyLeaseRequest, PatchPropertyLeaseResponse> operation
+              = new PatchPropertyLease.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Update a listing
      * 
      * <p>Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change
@@ -1295,6 +2744,92 @@ public class Property {
     public PatchPropertyListingResponse patchPropertyListing(@Nonnull PatchPropertyListingRequest request, @Nullable Options options) {
         RequestOperation<PatchPropertyListingRequest, PatchPropertyListingResponse> operation
               = new PatchPropertyListing.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @return The call builder
+     */
+    public PatchPropertyPaymentRequestBuilder patchPropertyPayment() {
+        return new PatchPropertyPaymentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyPaymentResponse patchPropertyPayment(@Nonnull PatchPropertyPaymentRequest request) {
+        return patchPropertyPayment(request, null);
+    }
+
+    /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyPaymentResponse patchPropertyPayment(@Nonnull PatchPropertyPaymentRequest request, @Nullable Options options) {
+        RequestOperation<PatchPropertyPaymentRequest, PatchPropertyPaymentResponse> operation
+              = new PatchPropertyPayment.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update a prospect
+     * 
+     * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
+     * change in the request body.
+     * 
+     * @return The call builder
+     */
+    public PatchPropertyProspectRequestBuilder patchPropertyProspect() {
+        return new PatchPropertyProspectRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a prospect
+     * 
+     * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyProspectResponse patchPropertyProspect(@Nonnull PatchPropertyProspectRequest request) {
+        return patchPropertyProspect(request, null);
+    }
+
+    /**
+     * Update a prospect
+     * 
+     * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyProspectResponse patchPropertyProspect(@Nonnull PatchPropertyProspectRequest request, @Nullable Options options) {
+        RequestOperation<PatchPropertyProspectRequest, PatchPropertyProspectResponse> operation
+              = new PatchPropertyProspect.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -1342,6 +2877,49 @@ public class Property {
     }
 
     /**
+     * Update a resident
+     * 
+     * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
+     * change in the request body.
+     * 
+     * @return The call builder
+     */
+    public PatchPropertyResidentRequestBuilder patchPropertyResident() {
+        return new PatchPropertyResidentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a resident
+     * 
+     * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyResidentResponse patchPropertyResident(@Nonnull PatchPropertyResidentRequest request) {
+        return patchPropertyResident(request, null);
+    }
+
+    /**
+     * Update a resident
+     * 
+     * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyResidentResponse patchPropertyResident(@Nonnull PatchPropertyResidentRequest request, @Nullable Options options) {
+        RequestOperation<PatchPropertyResidentRequest, PatchPropertyResidentResponse> operation
+              = new PatchPropertyResident.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
@@ -1381,6 +2959,92 @@ public class Property {
     public PatchPropertyReviewResponse patchPropertyReview(@Nonnull PatchPropertyReviewRequest request, @Nullable Options options) {
         RequestOperation<PatchPropertyReviewRequest, PatchPropertyReviewResponse> operation
               = new PatchPropertyReview.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update an unit
+     * 
+     * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
+     * the request body.
+     * 
+     * @return The call builder
+     */
+    public PatchPropertyUnitRequestBuilder patchPropertyUnit() {
+        return new PatchPropertyUnitRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an unit
+     * 
+     * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyUnitResponse patchPropertyUnit(@Nonnull PatchPropertyUnitRequest request) {
+        return patchPropertyUnit(request, null);
+    }
+
+    /**
+     * Update an unit
+     * 
+     * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyUnitResponse patchPropertyUnit(@Nonnull PatchPropertyUnitRequest request, @Nullable Options options) {
+        RequestOperation<PatchPropertyUnitRequest, PatchPropertyUnitResponse> operation
+              = new PatchPropertyUnit.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update a workorder
+     * 
+     * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
+     * change in the request body.
+     * 
+     * @return The call builder
+     */
+    public PatchPropertyWorkorderRequestBuilder patchPropertyWorkorder() {
+        return new PatchPropertyWorkorderRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a workorder
+     * 
+     * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyWorkorderResponse patchPropertyWorkorder(@Nonnull PatchPropertyWorkorderRequest request) {
+        return patchPropertyWorkorder(request, null);
+    }
+
+    /**
+     * Update a workorder
+     * 
+     * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchPropertyWorkorderResponse patchPropertyWorkorder(@Nonnull PatchPropertyWorkorderRequest request, @Nullable Options options) {
+        RequestOperation<PatchPropertyWorkorderRequest, PatchPropertyWorkorderResponse> operation
+              = new PatchPropertyWorkorder.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -1425,6 +3089,86 @@ public class Property {
     }
 
     /**
+     * Remove a building
+     * 
+     * <p>Deletes the PropertyBuilding identified by `id`.
+     * 
+     * @return The call builder
+     */
+    public RemovePropertyBuildingRequestBuilder removePropertyBuilding() {
+        return new RemovePropertyBuildingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a building
+     * 
+     * <p>Deletes the PropertyBuilding identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyBuildingResponse removePropertyBuilding(@Nonnull RemovePropertyBuildingRequest request) {
+        return removePropertyBuilding(request, null);
+    }
+
+    /**
+     * Remove a building
+     * 
+     * <p>Deletes the PropertyBuilding identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyBuildingResponse removePropertyBuilding(@Nonnull RemovePropertyBuildingRequest request, @Nullable Options options) {
+        RequestOperation<RemovePropertyBuildingRequest, RemovePropertyBuildingResponse> operation
+              = new RemovePropertyBuilding.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Remove a charge
+     * 
+     * <p>Deletes the PropertyCharge identified by `id`.
+     * 
+     * @return The call builder
+     */
+    public RemovePropertyChargeRequestBuilder removePropertyCharge() {
+        return new RemovePropertyChargeRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a charge
+     * 
+     * <p>Deletes the PropertyCharge identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyChargeResponse removePropertyCharge(@Nonnull RemovePropertyChargeRequest request) {
+        return removePropertyCharge(request, null);
+    }
+
+    /**
+     * Remove a charge
+     * 
+     * <p>Deletes the PropertyCharge identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyChargeResponse removePropertyCharge(@Nonnull RemovePropertyChargeRequest request, @Nullable Options options) {
+        RequestOperation<RemovePropertyChargeRequest, RemovePropertyChargeResponse> operation
+              = new RemovePropertyCharge.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Remove a guest
      * 
      * <p>Deletes the PropertyGuest identified by `id`.
@@ -1461,6 +3205,46 @@ public class Property {
     public RemovePropertyGuestResponse removePropertyGuest(@Nonnull RemovePropertyGuestRequest request, @Nullable Options options) {
         RequestOperation<RemovePropertyGuestRequest, RemovePropertyGuestResponse> operation
               = new RemovePropertyGuest.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Remove a lease
+     * 
+     * <p>Deletes the PropertyLease identified by `id`.
+     * 
+     * @return The call builder
+     */
+    public RemovePropertyLeaseRequestBuilder removePropertyLease() {
+        return new RemovePropertyLeaseRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a lease
+     * 
+     * <p>Deletes the PropertyLease identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyLeaseResponse removePropertyLease(@Nonnull RemovePropertyLeaseRequest request) {
+        return removePropertyLease(request, null);
+    }
+
+    /**
+     * Remove a lease
+     * 
+     * <p>Deletes the PropertyLease identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyLeaseResponse removePropertyLease(@Nonnull RemovePropertyLeaseRequest request, @Nullable Options options) {
+        RequestOperation<RemovePropertyLeaseRequest, RemovePropertyLeaseResponse> operation
+              = new RemovePropertyLease.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -1505,6 +3289,86 @@ public class Property {
     }
 
     /**
+     * Remove a payment
+     * 
+     * <p>Deletes the PropertyPayment identified by `id`.
+     * 
+     * @return The call builder
+     */
+    public RemovePropertyPaymentRequestBuilder removePropertyPayment() {
+        return new RemovePropertyPaymentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a payment
+     * 
+     * <p>Deletes the PropertyPayment identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyPaymentResponse removePropertyPayment(@Nonnull RemovePropertyPaymentRequest request) {
+        return removePropertyPayment(request, null);
+    }
+
+    /**
+     * Remove a payment
+     * 
+     * <p>Deletes the PropertyPayment identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyPaymentResponse removePropertyPayment(@Nonnull RemovePropertyPaymentRequest request, @Nullable Options options) {
+        RequestOperation<RemovePropertyPaymentRequest, RemovePropertyPaymentResponse> operation
+              = new RemovePropertyPayment.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Remove a prospect
+     * 
+     * <p>Deletes the PropertyProspect identified by `id`.
+     * 
+     * @return The call builder
+     */
+    public RemovePropertyProspectRequestBuilder removePropertyProspect() {
+        return new RemovePropertyProspectRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a prospect
+     * 
+     * <p>Deletes the PropertyProspect identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyProspectResponse removePropertyProspect(@Nonnull RemovePropertyProspectRequest request) {
+        return removePropertyProspect(request, null);
+    }
+
+    /**
+     * Remove a prospect
+     * 
+     * <p>Deletes the PropertyProspect identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyProspectResponse removePropertyProspect(@Nonnull RemovePropertyProspectRequest request, @Nullable Options options) {
+        RequestOperation<RemovePropertyProspectRequest, RemovePropertyProspectResponse> operation
+              = new RemovePropertyProspect.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Remove a reservation
      * 
      * <p>Deletes the PropertyReservation identified by `id`.
@@ -1541,6 +3405,126 @@ public class Property {
     public RemovePropertyReservationResponse removePropertyReservation(@Nonnull RemovePropertyReservationRequest request, @Nullable Options options) {
         RequestOperation<RemovePropertyReservationRequest, RemovePropertyReservationResponse> operation
               = new RemovePropertyReservation.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Remove a resident
+     * 
+     * <p>Deletes the PropertyResident identified by `id`.
+     * 
+     * @return The call builder
+     */
+    public RemovePropertyResidentRequestBuilder removePropertyResident() {
+        return new RemovePropertyResidentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a resident
+     * 
+     * <p>Deletes the PropertyResident identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyResidentResponse removePropertyResident(@Nonnull RemovePropertyResidentRequest request) {
+        return removePropertyResident(request, null);
+    }
+
+    /**
+     * Remove a resident
+     * 
+     * <p>Deletes the PropertyResident identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyResidentResponse removePropertyResident(@Nonnull RemovePropertyResidentRequest request, @Nullable Options options) {
+        RequestOperation<RemovePropertyResidentRequest, RemovePropertyResidentResponse> operation
+              = new RemovePropertyResident.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Remove an unit
+     * 
+     * <p>Deletes the PropertyUnit identified by `id`.
+     * 
+     * @return The call builder
+     */
+    public RemovePropertyUnitRequestBuilder removePropertyUnit() {
+        return new RemovePropertyUnitRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove an unit
+     * 
+     * <p>Deletes the PropertyUnit identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyUnitResponse removePropertyUnit(@Nonnull RemovePropertyUnitRequest request) {
+        return removePropertyUnit(request, null);
+    }
+
+    /**
+     * Remove an unit
+     * 
+     * <p>Deletes the PropertyUnit identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyUnitResponse removePropertyUnit(@Nonnull RemovePropertyUnitRequest request, @Nullable Options options) {
+        RequestOperation<RemovePropertyUnitRequest, RemovePropertyUnitResponse> operation
+              = new RemovePropertyUnit.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Remove a workorder
+     * 
+     * <p>Deletes the PropertyWorkorder identified by `id`.
+     * 
+     * @return The call builder
+     */
+    public RemovePropertyWorkorderRequestBuilder removePropertyWorkorder() {
+        return new RemovePropertyWorkorderRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a workorder
+     * 
+     * <p>Deletes the PropertyWorkorder identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyWorkorderResponse removePropertyWorkorder(@Nonnull RemovePropertyWorkorderRequest request) {
+        return removePropertyWorkorder(request, null);
+    }
+
+    /**
+     * Remove a workorder
+     * 
+     * <p>Deletes the PropertyWorkorder identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemovePropertyWorkorderResponse removePropertyWorkorder(@Nonnull RemovePropertyWorkorderRequest request, @Nullable Options options) {
+        RequestOperation<RemovePropertyWorkorderRequest, RemovePropertyWorkorderResponse> operation
+              = new RemovePropertyWorkorder.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -1588,6 +3572,92 @@ public class Property {
     }
 
     /**
+     * Update a building
+     * 
+     * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
+     * change in the request body.
+     * 
+     * @return The call builder
+     */
+    public UpdatePropertyBuildingRequestBuilder updatePropertyBuilding() {
+        return new UpdatePropertyBuildingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a building
+     * 
+     * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyBuildingResponse updatePropertyBuilding(@Nonnull UpdatePropertyBuildingRequest request) {
+        return updatePropertyBuilding(request, null);
+    }
+
+    /**
+     * Update a building
+     * 
+     * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyBuildingResponse updatePropertyBuilding(@Nonnull UpdatePropertyBuildingRequest request, @Nullable Options options) {
+        RequestOperation<UpdatePropertyBuildingRequest, UpdatePropertyBuildingResponse> operation
+              = new UpdatePropertyBuilding.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update a charge
+     * 
+     * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
+     * in the request body.
+     * 
+     * @return The call builder
+     */
+    public UpdatePropertyChargeRequestBuilder updatePropertyCharge() {
+        return new UpdatePropertyChargeRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a charge
+     * 
+     * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyChargeResponse updatePropertyCharge(@Nonnull UpdatePropertyChargeRequest request) {
+        return updatePropertyCharge(request, null);
+    }
+
+    /**
+     * Update a charge
+     * 
+     * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyChargeResponse updatePropertyCharge(@Nonnull UpdatePropertyChargeRequest request, @Nullable Options options) {
+        RequestOperation<UpdatePropertyChargeRequest, UpdatePropertyChargeResponse> operation
+              = new UpdatePropertyCharge.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Update a guest
      * 
      * <p>Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in
@@ -1627,6 +3697,49 @@ public class Property {
     public UpdatePropertyGuestResponse updatePropertyGuest(@Nonnull UpdatePropertyGuestRequest request, @Nullable Options options) {
         RequestOperation<UpdatePropertyGuestRequest, UpdatePropertyGuestResponse> operation
               = new UpdatePropertyGuest.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update a lease
+     * 
+     * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
+     * the request body.
+     * 
+     * @return The call builder
+     */
+    public UpdatePropertyLeaseRequestBuilder updatePropertyLease() {
+        return new UpdatePropertyLeaseRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a lease
+     * 
+     * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyLeaseResponse updatePropertyLease(@Nonnull UpdatePropertyLeaseRequest request) {
+        return updatePropertyLease(request, null);
+    }
+
+    /**
+     * Update a lease
+     * 
+     * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyLeaseResponse updatePropertyLease(@Nonnull UpdatePropertyLeaseRequest request, @Nullable Options options) {
+        RequestOperation<UpdatePropertyLeaseRequest, UpdatePropertyLeaseResponse> operation
+              = new UpdatePropertyLease.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -1674,6 +3787,92 @@ public class Property {
     }
 
     /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @return The call builder
+     */
+    public UpdatePropertyPaymentRequestBuilder updatePropertyPayment() {
+        return new UpdatePropertyPaymentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyPaymentResponse updatePropertyPayment(@Nonnull UpdatePropertyPaymentRequest request) {
+        return updatePropertyPayment(request, null);
+    }
+
+    /**
+     * Update a payment
+     * 
+     * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
+     * in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyPaymentResponse updatePropertyPayment(@Nonnull UpdatePropertyPaymentRequest request, @Nullable Options options) {
+        RequestOperation<UpdatePropertyPaymentRequest, UpdatePropertyPaymentResponse> operation
+              = new UpdatePropertyPayment.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update a prospect
+     * 
+     * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
+     * change in the request body.
+     * 
+     * @return The call builder
+     */
+    public UpdatePropertyProspectRequestBuilder updatePropertyProspect() {
+        return new UpdatePropertyProspectRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a prospect
+     * 
+     * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyProspectResponse updatePropertyProspect(@Nonnull UpdatePropertyProspectRequest request) {
+        return updatePropertyProspect(request, null);
+    }
+
+    /**
+     * Update a prospect
+     * 
+     * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyProspectResponse updatePropertyProspect(@Nonnull UpdatePropertyProspectRequest request, @Nullable Options options) {
+        RequestOperation<UpdatePropertyProspectRequest, UpdatePropertyProspectResponse> operation
+              = new UpdatePropertyProspect.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Update a reservation
      * 
      * <p>Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields
@@ -1717,6 +3916,49 @@ public class Property {
     }
 
     /**
+     * Update a resident
+     * 
+     * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
+     * change in the request body.
+     * 
+     * @return The call builder
+     */
+    public UpdatePropertyResidentRequestBuilder updatePropertyResident() {
+        return new UpdatePropertyResidentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a resident
+     * 
+     * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyResidentResponse updatePropertyResident(@Nonnull UpdatePropertyResidentRequest request) {
+        return updatePropertyResident(request, null);
+    }
+
+    /**
+     * Update a resident
+     * 
+     * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyResidentResponse updatePropertyResident(@Nonnull UpdatePropertyResidentRequest request, @Nullable Options options) {
+        RequestOperation<UpdatePropertyResidentRequest, UpdatePropertyResidentResponse> operation
+              = new UpdatePropertyResident.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
@@ -1756,6 +3998,92 @@ public class Property {
     public UpdatePropertyReviewResponse updatePropertyReview(@Nonnull UpdatePropertyReviewRequest request, @Nullable Options options) {
         RequestOperation<UpdatePropertyReviewRequest, UpdatePropertyReviewResponse> operation
               = new UpdatePropertyReview.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update an unit
+     * 
+     * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
+     * the request body.
+     * 
+     * @return The call builder
+     */
+    public UpdatePropertyUnitRequestBuilder updatePropertyUnit() {
+        return new UpdatePropertyUnitRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an unit
+     * 
+     * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyUnitResponse updatePropertyUnit(@Nonnull UpdatePropertyUnitRequest request) {
+        return updatePropertyUnit(request, null);
+    }
+
+    /**
+     * Update an unit
+     * 
+     * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyUnitResponse updatePropertyUnit(@Nonnull UpdatePropertyUnitRequest request, @Nullable Options options) {
+        RequestOperation<UpdatePropertyUnitRequest, UpdatePropertyUnitResponse> operation
+              = new UpdatePropertyUnit.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update a workorder
+     * 
+     * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
+     * change in the request body.
+     * 
+     * @return The call builder
+     */
+    public UpdatePropertyWorkorderRequestBuilder updatePropertyWorkorder() {
+        return new UpdatePropertyWorkorderRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a workorder
+     * 
+     * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyWorkorderResponse updatePropertyWorkorder(@Nonnull UpdatePropertyWorkorderRequest request) {
+        return updatePropertyWorkorder(request, null);
+    }
+
+    /**
+     * Update a workorder
+     * 
+     * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
+     * change in the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdatePropertyWorkorderResponse updatePropertyWorkorder(@Nonnull UpdatePropertyWorkorderRequest request, @Nullable Options options) {
+        RequestOperation<UpdatePropertyWorkorderRequest, UpdatePropertyWorkorderResponse> operation
+              = new UpdatePropertyWorkorder.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

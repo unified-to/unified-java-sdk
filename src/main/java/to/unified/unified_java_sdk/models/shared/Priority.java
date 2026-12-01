@@ -18,11 +18,17 @@ import java.util.Optional;
  * without runtime errors. Instances are immutable singletons with reference equality.
  * Use {@code asEnum()} for switch expressions.
  */
+/**
+ * Priority
+ * 
+ * <p>the work order priority
+ */
 public class Priority {
 
-    public static final Priority HIGH = new Priority("HIGH");
-    public static final Priority MEDIUM = new Priority("MEDIUM");
     public static final Priority LOW = new Priority("LOW");
+    public static final Priority MEDIUM = new Priority("MEDIUM");
+    public static final Priority HIGH = new Priority("HIGH");
+    public static final Priority EMERGENCY = new Priority("EMERGENCY");
 
     // This map will grow whenever a Color gets created with a new
     // unrecognized value (a potential memory leak if the user is not
@@ -96,26 +102,29 @@ public class Priority {
 
     private static final Map<String, Priority> createValuesMap() {
         Map<String, Priority> map = new LinkedHashMap<>();
-        map.put("HIGH", HIGH);
-        map.put("MEDIUM", MEDIUM);
         map.put("LOW", LOW);
+        map.put("MEDIUM", MEDIUM);
+        map.put("HIGH", HIGH);
+        map.put("EMERGENCY", EMERGENCY);
         return map;
     }
 
     private static final Map<String, PriorityEnum> createEnumsMap() {
         Map<String, PriorityEnum> map = new HashMap<>();
-        map.put("HIGH", PriorityEnum.HIGH);
-        map.put("MEDIUM", PriorityEnum.MEDIUM);
         map.put("LOW", PriorityEnum.LOW);
+        map.put("MEDIUM", PriorityEnum.MEDIUM);
+        map.put("HIGH", PriorityEnum.HIGH);
+        map.put("EMERGENCY", PriorityEnum.EMERGENCY);
         return map;
     }
     
     
     public enum PriorityEnum {
 
-        HIGH("HIGH"),
+        LOW("LOW"),
         MEDIUM("MEDIUM"),
-        LOW("LOW"),;
+        HIGH("HIGH"),
+        EMERGENCY("EMERGENCY"),;
 
         private final String value;
 
