@@ -39,7 +39,7 @@ The samples below show how a published SDK artifact is used:
 
 Gradle:
 ```groovy
-implementation 'to.unified:unified-java-sdk:0.50.34'
+implementation 'to.unified:unified-java-sdk:0.50.35'
 ```
 
 Maven:
@@ -47,7 +47,7 @@ Maven:
 <dependency>
     <groupId>to.unified</groupId>
     <artifactId>unified-java-sdk</artifactId>
-    <version>0.50.34</version>
+    <version>0.50.35</version>
 </dependency>
 ```
 
@@ -99,7 +99,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("4738d494-fae2-4dd0-a909-85bdc8103c91")
+                    .id("2ef93f90-f827-49bf-839a-8d9ef4343c97")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -111,7 +111,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-17T07:46:50.173Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-17T13:59:47.789Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -158,7 +158,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("4738d494-fae2-4dd0-a909-85bdc8103c91")
+                    .id("2ef93f90-f827-49bf-839a-8d9ef4343c97")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -170,7 +170,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-17T07:46:50.173Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-17T13:59:47.789Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3542,7 +3542,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("4738d494-fae2-4dd0-a909-85bdc8103c91")
+                    .id("2ef93f90-f827-49bf-839a-8d9ef4343c97")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3554,7 +3554,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-17T07:46:50.173Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-17T13:59:47.789Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3602,7 +3602,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("4738d494-fae2-4dd0-a909-85bdc8103c91")
+                    .id("2ef93f90-f827-49bf-839a-8d9ef4343c97")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3614,7 +3614,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-17T07:46:50.173Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-17T13:59:47.789Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3681,7 +3681,7 @@ public class Application {
                         .currency("CAD")
                         .customerDefinedCode("6170")
                         .description("Comedo vilitas harum cupiditate animus quo iste.")
-                        .id("4738d494-fae2-4dd0-a909-85bdc8103c91")
+                        .id("2ef93f90-f827-49bf-839a-8d9ef4343c97")
                         .isPayable(false)
                         .metadata(List.of())
                         .name("Savings Account")
@@ -3693,7 +3693,7 @@ public class Application {
                                 .originalType("peccatus")
                                 .build()))
                         .type(Type.ACCOUNTS_RECEIVABLE)
-                        .updatedAt(OffsetDateTime.parse("2023-08-17T07:46:50.173Z"))
+                        .updatedAt(OffsetDateTime.parse("2023-08-17T13:59:47.789Z"))
                         .build())
                     .connectionId("<id>")
                     .build();
@@ -3848,7 +3848,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("4738d494-fae2-4dd0-a909-85bdc8103c91")
+                    .id("2ef93f90-f827-49bf-839a-8d9ef4343c97")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3860,7 +3860,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-17T07:46:50.173Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-17T13:59:47.789Z"))
                     .build())
                 .connectionId("<id>")
                 .build();

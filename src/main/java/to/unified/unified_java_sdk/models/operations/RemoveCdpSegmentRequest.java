@@ -5,6 +5,8 @@ package to.unified.unified_java_sdk.models.operations;
 
 import com.fasterxml.jackson.annotation.JsonCreator;
 import jakarta.annotation.Nonnull;
+import jakarta.annotation.Nullable;
+import java.lang.Boolean;
 import java.lang.Override;
 import java.lang.String;
 import java.util.Optional;
@@ -25,14 +27,31 @@ public class RemoveCdpSegmentRequest {
     @SpeakeasyMetadata("pathParam:style=simple,explode=false,name=id")
     private String id;
 
+    /**
+     * Whether to notify the people or systems attached to this resource (e.g. a calendar event's
+     * attendees) about its deletion. Only applies where the integration supports it; ignored otherwise.
+     * 
+     * <p>When omitted, the integration's default applies.
+     */
+    @SpeakeasyMetadata("queryParam:style=form,explode=true,name=notify")
+    private Boolean notify_;
+
     @JsonCreator
     public RemoveCdpSegmentRequest(
             @Nonnull String connectionId,
-            @Nonnull String id) {
+            @Nonnull String id,
+            @Nullable Boolean notify_) {
         this.connectionId = Optional.ofNullable(connectionId)
             .orElseThrow(() -> new IllegalArgumentException("connectionId cannot be null"));
         this.id = Optional.ofNullable(id)
             .orElseThrow(() -> new IllegalArgumentException("id cannot be null"));
+        this.notify_ = notify_;
+    }
+    
+    public RemoveCdpSegmentRequest(
+            @Nonnull String connectionId,
+            @Nonnull String id) {
+        this(connectionId, id, null);
     }
 
     /**
@@ -47,6 +66,16 @@ public class RemoveCdpSegmentRequest {
      */
     public String id() {
         return this.id;
+    }
+
+    /**
+     * Whether to notify the people or systems attached to this resource (e.g. a calendar event's
+     * attendees) about its deletion. Only applies where the integration supports it; ignored otherwise.
+     * 
+     * <p>When omitted, the integration's default applies.
+     */
+    public Optional<Boolean> notify_() {
+        return Optional.ofNullable(this.notify_);
     }
 
     public static Builder builder() {
@@ -72,6 +101,18 @@ public class RemoveCdpSegmentRequest {
     }
 
 
+    /**
+     * Whether to notify the people or systems attached to this resource (e.g. a calendar event's
+     * attendees) about its deletion. Only applies where the integration supports it; ignored otherwise.
+     * 
+     * <p>When omitted, the integration's default applies.
+     */
+    public RemoveCdpSegmentRequest withNotify(@Nullable Boolean notify_) {
+        this.notify_ = notify_;
+        return this;
+    }
+
+
     @Override
     public boolean equals(java.lang.Object o) {
         if (this == o) {
@@ -83,20 +124,22 @@ public class RemoveCdpSegmentRequest {
         RemoveCdpSegmentRequest other = (RemoveCdpSegmentRequest) o;
         return 
             Utils.enhancedDeepEquals(this.connectionId, other.connectionId) &&
-            Utils.enhancedDeepEquals(this.id, other.id);
+            Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.notify_, other.notify_);
     }
     
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            connectionId, id);
+            connectionId, id, notify_);
     }
     
     @Override
     public String toString() {
         return Utils.toString(RemoveCdpSegmentRequest.class,
                 "connectionId", connectionId,
-                "id", id);
+                "id", id,
+                "notify_", notify_);
     }
 
     @SuppressWarnings("UnusedReturnValue")
@@ -105,6 +148,8 @@ public class RemoveCdpSegmentRequest {
         private String connectionId;
 
         private String id;
+
+        private Boolean notify_;
 
         private Builder() {
           // force use of static builder() method
@@ -126,9 +171,20 @@ public class RemoveCdpSegmentRequest {
             return this;
         }
 
+        /**
+         * Whether to notify the people or systems attached to this resource (e.g. a calendar event's
+         * attendees) about its deletion. Only applies where the integration supports it; ignored otherwise.
+         * 
+         * <p>When omitted, the integration's default applies.
+         */
+        public Builder notify_(@Nullable Boolean notify_) {
+            this.notify_ = notify_;
+            return this;
+        }
+
         public RemoveCdpSegmentRequest build() {
             return new RemoveCdpSegmentRequest(
-                connectionId, id);
+                connectionId, id, notify_);
         }
 
     }
