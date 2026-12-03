@@ -189,6 +189,13 @@ public class PropertyReservation {
     private Double pets;
 
     /**
+     * Property Rateplans the booked rooms are priced with
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("rateplan_ids")
+    private List<String> rateplanIds;
+
+    /**
      * raw data from the integration
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -270,6 +277,7 @@ public class PropertyReservation {
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("paid_amount") @Nullable Double paidAmount,
             @JsonProperty("pets") @Nullable Double pets,
+            @JsonProperty("rateplan_ids") @Nullable List<String> rateplanIds,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("source") @Nullable String source,
             @JsonProperty("start_at") @Nullable OffsetDateTime startAt,
@@ -302,6 +310,7 @@ public class PropertyReservation {
         this.notes = notes;
         this.paidAmount = paidAmount;
         this.pets = pets;
+        this.rateplanIds = rateplanIds;
         this.raw = raw;
         this.source = source;
         this.startAt = startAt;
@@ -323,7 +332,7 @@ public class PropertyReservation {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -492,6 +501,13 @@ public class PropertyReservation {
      */
     public Optional<Double> pets() {
         return Optional.ofNullable(this.pets);
+    }
+
+    /**
+     * Property Rateplans the booked rooms are priced with
+     */
+    public Optional<List<String>> rateplanIds() {
+        return Optional.ofNullable(this.rateplanIds);
     }
 
     /**
@@ -772,6 +788,15 @@ public class PropertyReservation {
 
 
     /**
+     * Property Rateplans the booked rooms are priced with
+     */
+    public PropertyReservation withRateplanIds(@Nullable List<String> rateplanIds) {
+        this.rateplanIds = rateplanIds;
+        return this;
+    }
+
+
+    /**
      * raw data from the integration
      */
     public PropertyReservation withRaw(@Nullable Map<String, Object> raw) {
@@ -877,6 +902,7 @@ public class PropertyReservation {
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.paidAmount, other.paidAmount) &&
             Utils.enhancedDeepEquals(this.pets, other.pets) &&
+            Utils.enhancedDeepEquals(this.rateplanIds, other.rateplanIds) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.source, other.source) &&
             Utils.enhancedDeepEquals(this.startAt, other.startAt) &&
@@ -898,9 +924,9 @@ public class PropertyReservation {
             id, infants, lineItems,
             listingId, metadata, nights,
             notes, paidAmount, pets,
-            raw, source, startAt,
-            status, totalAmount, unittypeIds,
-            updatedAt, webUrl);
+            rateplanIds, raw, source,
+            startAt, status, totalAmount,
+            unittypeIds, updatedAt, webUrl);
     }
     
     @Override
@@ -930,6 +956,7 @@ public class PropertyReservation {
                 "notes", notes,
                 "paidAmount", paidAmount,
                 "pets", pets,
+                "rateplanIds", rateplanIds,
                 "raw", raw,
                 "source", source,
                 "startAt", startAt,
@@ -990,6 +1017,8 @@ public class PropertyReservation {
         private Double paidAmount;
 
         private Double pets;
+
+        private List<String> rateplanIds;
 
         private Map<String, Object> raw;
 
@@ -1204,6 +1233,14 @@ public class PropertyReservation {
         }
 
         /**
+         * Property Rateplans the booked rooms are priced with
+         */
+        public Builder rateplanIds(@Nullable List<String> rateplanIds) {
+            this.rateplanIds = rateplanIds;
+            return this;
+        }
+
+        /**
          * raw data from the integration
          */
         public Builder raw(@Nullable Map<String, Object> raw) {
@@ -1277,9 +1314,9 @@ public class PropertyReservation {
                 id, infants, lineItems,
                 listingId, metadata, nights,
                 notes, paidAmount, pets,
-                raw, source, startAt,
-                status, totalAmount, unittypeIds,
-                updatedAt, webUrl);
+                rateplanIds, raw, source,
+                startAt, status, totalAmount,
+                unittypeIds, updatedAt, webUrl);
         }
 
     }

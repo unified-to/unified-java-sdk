@@ -63,6 +63,13 @@ public class PropertyAvailability {
     private Double priceAmount;
 
     /**
+     * pointer to the Property Rateplan this price and stay restriction belong to
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("rateplan_id")
+    private String rateplanId;
+
+    /**
      * raw data from the integration
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -112,6 +119,7 @@ public class PropertyAvailability {
             @JsonProperty("max_nights") @Nullable Double maxNights,
             @JsonProperty("min_nights") @Nullable Double minNights,
             @JsonProperty("price_amount") @Nullable Double priceAmount,
+            @JsonProperty("rateplan_id") @Nullable String rateplanId,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("reservation_ids") @Nullable List<String> reservationIds,
             @JsonProperty("start_at") @Nullable OffsetDateTime startAt,
@@ -124,6 +132,7 @@ public class PropertyAvailability {
         this.maxNights = maxNights;
         this.minNights = minNights;
         this.priceAmount = priceAmount;
+        this.rateplanId = rateplanId;
         this.raw = raw;
         this.reservationIds = reservationIds;
         this.startAt = startAt;
@@ -136,7 +145,8 @@ public class PropertyAvailability {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -179,6 +189,13 @@ public class PropertyAvailability {
      */
     public Optional<Double> priceAmount() {
         return Optional.ofNullable(this.priceAmount);
+    }
+
+    /**
+     * pointer to the Property Rateplan this price and stay restriction belong to
+     */
+    public Optional<String> rateplanId() {
+        return Optional.ofNullable(this.rateplanId);
     }
 
     /**
@@ -283,6 +300,15 @@ public class PropertyAvailability {
 
 
     /**
+     * pointer to the Property Rateplan this price and stay restriction belong to
+     */
+    public PropertyAvailability withRateplanId(@Nullable String rateplanId) {
+        this.rateplanId = rateplanId;
+        return this;
+    }
+
+
+    /**
      * raw data from the integration
      */
     public PropertyAvailability withRaw(@Nullable Map<String, Object> raw) {
@@ -352,6 +378,7 @@ public class PropertyAvailability {
             Utils.enhancedDeepEquals(this.maxNights, other.maxNights) &&
             Utils.enhancedDeepEquals(this.minNights, other.minNights) &&
             Utils.enhancedDeepEquals(this.priceAmount, other.priceAmount) &&
+            Utils.enhancedDeepEquals(this.rateplanId, other.rateplanId) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.reservationIds, other.reservationIds) &&
             Utils.enhancedDeepEquals(this.startAt, other.startAt) &&
@@ -365,8 +392,9 @@ public class PropertyAvailability {
         return Utils.enhancedHash(
             currency, endAt, listingId,
             maxNights, minNights, priceAmount,
-            raw, reservationIds, startAt,
-            status, unitsAvailable, unittypeId);
+            rateplanId, raw, reservationIds,
+            startAt, status, unitsAvailable,
+            unittypeId);
     }
     
     @Override
@@ -378,6 +406,7 @@ public class PropertyAvailability {
                 "maxNights", maxNights,
                 "minNights", minNights,
                 "priceAmount", priceAmount,
+                "rateplanId", rateplanId,
                 "raw", raw,
                 "reservationIds", reservationIds,
                 "startAt", startAt,
@@ -400,6 +429,8 @@ public class PropertyAvailability {
         private Double minNights;
 
         private Double priceAmount;
+
+        private String rateplanId;
 
         private Map<String, Object> raw;
 
@@ -466,6 +497,14 @@ public class PropertyAvailability {
         }
 
         /**
+         * pointer to the Property Rateplan this price and stay restriction belong to
+         */
+        public Builder rateplanId(@Nullable String rateplanId) {
+            this.rateplanId = rateplanId;
+            return this;
+        }
+
+        /**
          * raw data from the integration
          */
         public Builder raw(@Nullable Map<String, Object> raw) {
@@ -517,8 +556,9 @@ public class PropertyAvailability {
             return new PropertyAvailability(
                 currency, endAt, listingId,
                 maxNights, minNights, priceAmount,
-                raw, reservationIds, startAt,
-                status, unitsAvailable, unittypeId);
+                rateplanId, raw, reservationIds,
+                startAt, status, unitsAvailable,
+                unittypeId);
         }
 
     }

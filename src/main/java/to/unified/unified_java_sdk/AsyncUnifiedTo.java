@@ -413,6 +413,8 @@ public class AsyncUnifiedTo {
 
     private final AsyncProspect prospect;
 
+    private final AsyncRateplan rateplan;
+
     private final AsyncResident resident;
 
     private final AsyncUnit unit;
@@ -1313,6 +1315,10 @@ public class AsyncUnifiedTo {
         return prospect;
     }
 
+    public AsyncRateplan rateplan() {
+        return rateplan;
+    }
+
     public AsyncResident resident() {
         return resident;
     }
@@ -1719,6 +1725,7 @@ public class AsyncUnifiedTo {
         this.lease = new AsyncLease(syncSDK.lease(), sdkConfiguration);
         this.listing = new AsyncListing(syncSDK.listing(), sdkConfiguration);
         this.prospect = new AsyncProspect(syncSDK.prospect(), sdkConfiguration);
+        this.rateplan = new AsyncRateplan(syncSDK.rateplan(), sdkConfiguration);
         this.resident = new AsyncResident(syncSDK.resident(), sdkConfiguration);
         this.unit = new AsyncUnit(syncSDK.unit(), sdkConfiguration);
         this.unittype = new AsyncUnittype(syncSDK.unittype(), sdkConfiguration);

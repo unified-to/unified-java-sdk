@@ -2060,6 +2060,11 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
 
 
     @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("property_rateplan_read")
+    private String propertyRateplanRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("property_reservation_read")
     private String propertyReservationRead;
 
@@ -4135,6 +4140,10 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
 
     public Optional<String> propertyQuoteWrite() {
         return Optional.ofNullable(this.propertyQuoteWrite);
+    }
+
+    public Optional<String> propertyRateplanRead() {
+        return Optional.ofNullable(this.propertyRateplanRead);
     }
 
     public Optional<String> propertyReservationRead() {
@@ -6946,6 +6955,12 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
     }
 
 
+    public PropertyWorkspaceIntegrationPatchOverridenScopes withPropertyRateplanRead(@Nullable String propertyRateplanRead) {
+        this.propertyRateplanRead = propertyRateplanRead;
+        return this;
+    }
+
+
     public PropertyWorkspaceIntegrationPatchOverridenScopes withPropertyReservationRead(@Nullable String propertyReservationRead) {
         this.propertyReservationRead = propertyReservationRead;
         return this;
@@ -7898,6 +7913,7 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
             Utils.enhancedDeepEquals(this.propertyProspectWrite, other.propertyProspectWrite) &&
             Utils.enhancedDeepEquals(this.propertyQuoteRead, other.propertyQuoteRead) &&
             Utils.enhancedDeepEquals(this.propertyQuoteWrite, other.propertyQuoteWrite) &&
+            Utils.enhancedDeepEquals(this.propertyRateplanRead, other.propertyRateplanRead) &&
             Utils.enhancedDeepEquals(this.propertyReservationRead, other.propertyReservationRead) &&
             Utils.enhancedDeepEquals(this.propertyReservationWrite, other.propertyReservationWrite) &&
             Utils.enhancedDeepEquals(this.propertyResidentRead, other.propertyResidentRead) &&
@@ -8128,36 +8144,36 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
             propertyLeaseWrite, propertyListingRead, propertyListingWrite,
             propertyPaymentRead, propertyPaymentWrite, propertyProspectRead,
             propertyProspectWrite, propertyQuoteRead, propertyQuoteWrite,
-            propertyReservationRead, propertyReservationWrite, propertyResidentRead,
-            propertyResidentWrite, propertyReviewRead, propertyReviewWrite,
-            propertyUnitRead, propertyUnitWrite, propertyUnittypeRead,
-            propertyWorkorderRead, propertyWorkorderWrite, qmsActionRead,
-            qmsActionWrite, qmsAuditRead, qmsAuditWrite,
-            qmsInspectionRead, qmsInspectionWrite, qmsIssueRead,
-            qmsIssueWrite, repoBranchRead, repoBranchWrite,
-            repoCommitRead, repoCommitWrite, repoOrganizationRead,
-            repoOrganizationWrite, repoPullrequestRead, repoPullrequestWrite,
-            repoRepositoryRead, repoRepositoryWrite, scimGroupsRead,
-            scimGroupsWrite, scimUsersRead, scimUsersWrite,
-            shippingCarrierRead, shippingLabelRead, shippingLabelWrite,
-            shippingRateRead, shippingRateWrite, shippingShipmentRead,
-            shippingShipmentWrite, shippingTrackingRead, signingDocumentRead,
-            signingDocumentWrite, signingSignatoryRead, signingSignatoryWrite,
-            signingTemplateRead, signingTemplateWrite, socialCommentRead,
-            socialCommentWrite, socialInsightRead, socialInsightWrite,
-            socialPostRead, socialPostWrite, socialProfileRead,
-            socialProfileWrite, socialReviewRead, socialReviewWrite,
-            storageFileRead, storageFileWrite, taskChangeRead,
-            taskCommentRead, taskCommentWrite, taskProjectRead,
-            taskProjectWrite, taskTaskRead, taskTaskWrite,
-            ticketingCategoryRead, ticketingCategoryWrite, ticketingCustomerRead,
-            ticketingCustomerWrite, ticketingNoteRead, ticketingNoteWrite,
-            ticketingTicketRead, ticketingTicketWrite, ucCallRead,
-            ucCallWrite, ucCommentRead, ucCommentWrite,
-            ucContactRead, ucContactWrite, ucFaxRead,
-            ucFaxWrite, ucRecordingRead, ucScorecardRead,
-            ucScorecardtemplateRead, verificationPackageRead, verificationRequestRead,
-            verificationRequestWrite, webhook);
+            propertyRateplanRead, propertyReservationRead, propertyReservationWrite,
+            propertyResidentRead, propertyResidentWrite, propertyReviewRead,
+            propertyReviewWrite, propertyUnitRead, propertyUnitWrite,
+            propertyUnittypeRead, propertyWorkorderRead, propertyWorkorderWrite,
+            qmsActionRead, qmsActionWrite, qmsAuditRead,
+            qmsAuditWrite, qmsInspectionRead, qmsInspectionWrite,
+            qmsIssueRead, qmsIssueWrite, repoBranchRead,
+            repoBranchWrite, repoCommitRead, repoCommitWrite,
+            repoOrganizationRead, repoOrganizationWrite, repoPullrequestRead,
+            repoPullrequestWrite, repoRepositoryRead, repoRepositoryWrite,
+            scimGroupsRead, scimGroupsWrite, scimUsersRead,
+            scimUsersWrite, shippingCarrierRead, shippingLabelRead,
+            shippingLabelWrite, shippingRateRead, shippingRateWrite,
+            shippingShipmentRead, shippingShipmentWrite, shippingTrackingRead,
+            signingDocumentRead, signingDocumentWrite, signingSignatoryRead,
+            signingSignatoryWrite, signingTemplateRead, signingTemplateWrite,
+            socialCommentRead, socialCommentWrite, socialInsightRead,
+            socialInsightWrite, socialPostRead, socialPostWrite,
+            socialProfileRead, socialProfileWrite, socialReviewRead,
+            socialReviewWrite, storageFileRead, storageFileWrite,
+            taskChangeRead, taskCommentRead, taskCommentWrite,
+            taskProjectRead, taskProjectWrite, taskTaskRead,
+            taskTaskWrite, ticketingCategoryRead, ticketingCategoryWrite,
+            ticketingCustomerRead, ticketingCustomerWrite, ticketingNoteRead,
+            ticketingNoteWrite, ticketingTicketRead, ticketingTicketWrite,
+            ucCallRead, ucCallWrite, ucCommentRead,
+            ucCommentWrite, ucContactRead, ucContactWrite,
+            ucFaxRead, ucFaxWrite, ucRecordingRead,
+            ucScorecardRead, ucScorecardtemplateRead, verificationPackageRead,
+            verificationRequestRead, verificationRequestWrite, webhook);
     }
     
     @Override
@@ -8571,6 +8587,7 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
                 "propertyProspectWrite", propertyProspectWrite,
                 "propertyQuoteRead", propertyQuoteRead,
                 "propertyQuoteWrite", propertyQuoteWrite,
+                "propertyRateplanRead", propertyRateplanRead,
                 "propertyReservationRead", propertyReservationRead,
                 "propertyReservationWrite", propertyReservationWrite,
                 "propertyResidentRead", propertyResidentRead,
@@ -9482,6 +9499,8 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
         private String propertyQuoteRead;
 
         private String propertyQuoteWrite;
+
+        private String propertyRateplanRead;
 
         private String propertyReservationRead;
 
@@ -12113,6 +12132,12 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
             return this;
         }
 
+        @JsonProperty("property_rateplan_read")
+        public Builder propertyRateplanRead(@Nullable String propertyRateplanRead) {
+            this.propertyRateplanRead = propertyRateplanRead;
+            return this;
+        }
+
         @JsonProperty("property_reservation_read")
         public Builder propertyReservationRead(@Nullable String propertyReservationRead) {
             this.propertyReservationRead = propertyReservationRead;
@@ -13056,6 +13081,7 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
             _instance.propertyProspectWrite = propertyProspectWrite;
             _instance.propertyQuoteRead = propertyQuoteRead;
             _instance.propertyQuoteWrite = propertyQuoteWrite;
+            _instance.propertyRateplanRead = propertyRateplanRead;
             _instance.propertyReservationRead = propertyReservationRead;
             _instance.propertyReservationWrite = propertyReservationWrite;
             _instance.propertyResidentRead = propertyResidentRead;

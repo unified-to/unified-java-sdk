@@ -475,6 +475,7 @@ public class PropertyWorkspaceIntegrationPatchPermissions {
     public static final PropertyWorkspaceIntegrationPatchPermissions PROPERTY_WORKORDER_WRITE = new PropertyWorkspaceIntegrationPatchPermissions("property_workorder_write");
     public static final PropertyWorkspaceIntegrationPatchPermissions PROPERTY_PROSPECT_READ = new PropertyWorkspaceIntegrationPatchPermissions("property_prospect_read");
     public static final PropertyWorkspaceIntegrationPatchPermissions PROPERTY_PROSPECT_WRITE = new PropertyWorkspaceIntegrationPatchPermissions("property_prospect_write");
+    public static final PropertyWorkspaceIntegrationPatchPermissions PROPERTY_RATEPLAN_READ = new PropertyWorkspaceIntegrationPatchPermissions("property_rateplan_read");
     public static final PropertyWorkspaceIntegrationPatchPermissions PLM_PART_READ = new PropertyWorkspaceIntegrationPatchPermissions("plm_part_read");
     public static final PropertyWorkspaceIntegrationPatchPermissions PLM_PART_WRITE = new PropertyWorkspaceIntegrationPatchPermissions("plm_part_write");
     public static final PropertyWorkspaceIntegrationPatchPermissions PLM_BOMLINE_READ = new PropertyWorkspaceIntegrationPatchPermissions("plm_bomline_read");
@@ -1045,6 +1046,7 @@ public class PropertyWorkspaceIntegrationPatchPermissions {
         map.put("property_workorder_write", PROPERTY_WORKORDER_WRITE);
         map.put("property_prospect_read", PROPERTY_PROSPECT_READ);
         map.put("property_prospect_write", PROPERTY_PROSPECT_WRITE);
+        map.put("property_rateplan_read", PROPERTY_RATEPLAN_READ);
         map.put("plm_part_read", PLM_PART_READ);
         map.put("plm_part_write", PLM_PART_WRITE);
         map.put("plm_bomline_read", PLM_BOMLINE_READ);
@@ -1547,6 +1549,7 @@ public class PropertyWorkspaceIntegrationPatchPermissions {
         map.put("property_workorder_write", PropertyWorkspaceIntegrationPatchPermissionsEnum.PROPERTY_WORKORDER_WRITE);
         map.put("property_prospect_read", PropertyWorkspaceIntegrationPatchPermissionsEnum.PROPERTY_PROSPECT_READ);
         map.put("property_prospect_write", PropertyWorkspaceIntegrationPatchPermissionsEnum.PROPERTY_PROSPECT_WRITE);
+        map.put("property_rateplan_read", PropertyWorkspaceIntegrationPatchPermissionsEnum.PROPERTY_RATEPLAN_READ);
         map.put("plm_part_read", PropertyWorkspaceIntegrationPatchPermissionsEnum.PLM_PART_READ);
         map.put("plm_part_write", PropertyWorkspaceIntegrationPatchPermissionsEnum.PLM_PART_WRITE);
         map.put("plm_bomline_read", PropertyWorkspaceIntegrationPatchPermissionsEnum.PLM_BOMLINE_READ);
@@ -2050,6 +2053,7 @@ public class PropertyWorkspaceIntegrationPatchPermissions {
         PROPERTY_WORKORDER_WRITE("property_workorder_write"),
         PROPERTY_PROSPECT_READ("property_prospect_read"),
         PROPERTY_PROSPECT_WRITE("property_prospect_write"),
+        PROPERTY_RATEPLAN_READ("property_rateplan_read"),
         PLM_PART_READ("plm_part_read"),
         PLM_PART_WRITE("plm_part_write"),
         PLM_BOMLINE_READ("plm_bomline_read"),

@@ -76,6 +76,9 @@ import to.unified.unified_java_sdk.models.operations.GetPropertyPaymentResponse;
 import to.unified.unified_java_sdk.models.operations.GetPropertyProspectRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyProspectRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetPropertyProspectResponse;
+import to.unified.unified_java_sdk.models.operations.GetPropertyRateplanRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyRateplanRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetPropertyRateplanResponse;
 import to.unified.unified_java_sdk.models.operations.GetPropertyReservationRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyReservationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetPropertyReservationResponse;
@@ -124,6 +127,9 @@ import to.unified.unified_java_sdk.models.operations.ListPropertyPaymentsRespons
 import to.unified.unified_java_sdk.models.operations.ListPropertyProspectsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyProspectsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListPropertyProspectsResponse;
+import to.unified.unified_java_sdk.models.operations.ListPropertyRateplansRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyRateplansRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListPropertyRateplansResponse;
 import to.unified.unified_java_sdk.models.operations.ListPropertyReservationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyReservationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListPropertyReservationsResponse;
@@ -279,6 +285,7 @@ import to.unified.unified_java_sdk.operations.GetPropertyLease;
 import to.unified.unified_java_sdk.operations.GetPropertyListing;
 import to.unified.unified_java_sdk.operations.GetPropertyPayment;
 import to.unified.unified_java_sdk.operations.GetPropertyProspect;
+import to.unified.unified_java_sdk.operations.GetPropertyRateplan;
 import to.unified.unified_java_sdk.operations.GetPropertyReservation;
 import to.unified.unified_java_sdk.operations.GetPropertyResident;
 import to.unified.unified_java_sdk.operations.GetPropertyReview;
@@ -295,6 +302,7 @@ import to.unified.unified_java_sdk.operations.ListPropertyLeases;
 import to.unified.unified_java_sdk.operations.ListPropertyListings;
 import to.unified.unified_java_sdk.operations.ListPropertyPayments;
 import to.unified.unified_java_sdk.operations.ListPropertyProspects;
+import to.unified.unified_java_sdk.operations.ListPropertyRateplans;
 import to.unified.unified_java_sdk.operations.ListPropertyReservations;
 import to.unified.unified_java_sdk.operations.ListPropertyResidents;
 import to.unified.unified_java_sdk.operations.ListPropertyReviews;
@@ -1352,6 +1360,49 @@ public class Property {
     }
 
     /**
+     * Retrieve a rateplan
+     * 
+     * <p>Retrieves a single PropertyRateplan by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The call builder
+     */
+    public GetPropertyRateplanRequestBuilder getPropertyRateplan() {
+        return new GetPropertyRateplanRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a rateplan
+     * 
+     * <p>Retrieves a single PropertyRateplan by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyRateplanResponse getPropertyRateplan(@Nonnull GetPropertyRateplanRequest request) {
+        return getPropertyRateplan(request, null);
+    }
+
+    /**
+     * Retrieve a rateplan
+     * 
+     * <p>Retrieves a single PropertyRateplan by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetPropertyRateplanResponse getPropertyRateplan(@Nonnull GetPropertyRateplanRequest request, @Nullable Options options) {
+        RequestOperation<GetPropertyRateplanRequest, GetPropertyRateplanResponse> operation
+              = new GetPropertyRateplan.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Retrieve a reservation
      * 
      * <p>Retrieves a single PropertyReservation by its `id`. Obtain `id` values from the corresponding list
@@ -2156,6 +2207,61 @@ public class Property {
     public ListPropertyProspectsResponse listPropertyProspects(@Nonnull ListPropertyProspectsRequest request, @Nullable Options options) {
         RequestOperation<ListPropertyProspectsRequest, ListPropertyProspectsResponse> operation
               = new ListPropertyProspects.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * List all rateplans
+     * 
+     * <p>Returns a list of PropertyRateplans. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The call builder
+     */
+    public ListPropertyRateplansRequestBuilder listPropertyRateplans() {
+        return new ListPropertyRateplansRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all rateplans
+     * 
+     * <p>Returns a list of PropertyRateplans. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyRateplansResponse listPropertyRateplans(@Nonnull ListPropertyRateplansRequest request) {
+        return listPropertyRateplans(request, null);
+    }
+
+    /**
+     * List all rateplans
+     * 
+     * <p>Returns a list of PropertyRateplans. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListPropertyRateplansResponse listPropertyRateplans(@Nonnull ListPropertyRateplansRequest request, @Nullable Options options) {
+        RequestOperation<ListPropertyRateplansRequest, ListPropertyRateplansResponse> operation
+              = new ListPropertyRateplans.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

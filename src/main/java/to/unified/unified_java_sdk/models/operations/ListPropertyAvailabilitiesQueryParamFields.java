@@ -20,6 +20,7 @@ public enum ListPropertyAvailabilitiesQueryParamFields {
     MIN_NIGHTS("min_nights"),
     MAX_NIGHTS("max_nights"),
     RESERVATION_IDS("reservation_ids"),
+    RATEPLAN_ID("rateplan_id"),
     RAW("raw");
 
     @JsonValue

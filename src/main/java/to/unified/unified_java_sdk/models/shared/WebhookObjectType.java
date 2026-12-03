@@ -270,6 +270,7 @@ public class WebhookObjectType {
     public static final WebhookObjectType PROPERTY_PAYMENT = new WebhookObjectType("property_payment");
     public static final WebhookObjectType PROPERTY_WORKORDER = new WebhookObjectType("property_workorder");
     public static final WebhookObjectType PROPERTY_PROSPECT = new WebhookObjectType("property_prospect");
+    public static final WebhookObjectType PROPERTY_RATEPLAN = new WebhookObjectType("property_rateplan");
     public static final WebhookObjectType PLM_PART = new WebhookObjectType("plm_part");
     public static final WebhookObjectType PLM_BOMLINE = new WebhookObjectType("plm_bomline");
     public static final WebhookObjectType PLM_DOCUMENT = new WebhookObjectType("plm_document");
@@ -609,6 +610,7 @@ public class WebhookObjectType {
         map.put("property_payment", PROPERTY_PAYMENT);
         map.put("property_workorder", PROPERTY_WORKORDER);
         map.put("property_prospect", PROPERTY_PROSPECT);
+        map.put("property_rateplan", PROPERTY_RATEPLAN);
         map.put("plm_part", PLM_PART);
         map.put("plm_bomline", PLM_BOMLINE);
         map.put("plm_document", PLM_DOCUMENT);
@@ -880,6 +882,7 @@ public class WebhookObjectType {
         map.put("property_payment", WebhookObjectTypeEnum.PROPERTY_PAYMENT);
         map.put("property_workorder", WebhookObjectTypeEnum.PROPERTY_WORKORDER);
         map.put("property_prospect", WebhookObjectTypeEnum.PROPERTY_PROSPECT);
+        map.put("property_rateplan", WebhookObjectTypeEnum.PROPERTY_RATEPLAN);
         map.put("plm_part", WebhookObjectTypeEnum.PLM_PART);
         map.put("plm_bomline", WebhookObjectTypeEnum.PLM_BOMLINE);
         map.put("plm_document", WebhookObjectTypeEnum.PLM_DOCUMENT);
@@ -1152,6 +1155,7 @@ public class WebhookObjectType {
         PROPERTY_PAYMENT("property_payment"),
         PROPERTY_WORKORDER("property_workorder"),
         PROPERTY_PROSPECT("property_prospect"),
+        PROPERTY_RATEPLAN("property_rateplan"),
         PLM_PART("plm_part"),
         PLM_BOMLINE("plm_bomline"),
         PLM_DOCUMENT("plm_document"),

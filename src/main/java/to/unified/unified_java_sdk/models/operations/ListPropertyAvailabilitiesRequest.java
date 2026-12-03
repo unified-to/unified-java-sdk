@@ -59,6 +59,12 @@ public class ListPropertyAvailabilitiesRequest {
     private String query;
 
     /**
+     * The property rate plan ID to filter by
+     */
+    @SpeakeasyMetadata("queryParam:style=form,explode=true,name=rateplan_id")
+    private String rateplanId;
+
+    /**
      * Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg.
      * 
      * <p>raw parameters: foo=bar&amp;zoo=bar -&gt; raw=foo%3Dbar%26zoo%3Dbar
@@ -99,6 +105,7 @@ public class ListPropertyAvailabilitiesRequest {
             @Nullable Double offset,
             @Nullable String order,
             @Nullable String query,
+            @Nullable String rateplanId,
             @Nullable String raw,
             @Nullable String sort,
             @Nullable String startGte,
@@ -113,6 +120,7 @@ public class ListPropertyAvailabilitiesRequest {
         this.offset = offset;
         this.order = order;
         this.query = query;
+        this.rateplanId = rateplanId;
         this.raw = raw;
         this.sort = sort;
         this.startGte = startGte;
@@ -126,7 +134,7 @@ public class ListPropertyAvailabilitiesRequest {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -174,6 +182,13 @@ public class ListPropertyAvailabilitiesRequest {
      */
     public Optional<String> query() {
         return Optional.ofNullable(this.query);
+    }
+
+    /**
+     * The property rate plan ID to filter by
+     */
+    public Optional<String> rateplanId() {
+        return Optional.ofNullable(this.rateplanId);
     }
 
     /**
@@ -280,6 +295,15 @@ public class ListPropertyAvailabilitiesRequest {
 
 
     /**
+     * The property rate plan ID to filter by
+     */
+    public ListPropertyAvailabilitiesRequest withRateplanId(@Nullable String rateplanId) {
+        this.rateplanId = rateplanId;
+        return this;
+    }
+
+
+    /**
      * Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg.
      * 
      * <p>raw parameters: foo=bar&amp;zoo=bar -&gt; raw=foo%3Dbar%26zoo%3Dbar
@@ -342,6 +366,7 @@ public class ListPropertyAvailabilitiesRequest {
             Utils.enhancedDeepEquals(this.offset, other.offset) &&
             Utils.enhancedDeepEquals(this.order, other.order) &&
             Utils.enhancedDeepEquals(this.query, other.query) &&
+            Utils.enhancedDeepEquals(this.rateplanId, other.rateplanId) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.sort, other.sort) &&
             Utils.enhancedDeepEquals(this.startGte, other.startGte) &&
@@ -354,9 +379,9 @@ public class ListPropertyAvailabilitiesRequest {
         return Utils.enhancedHash(
             connectionId, endLt, fields,
             limit, listingId, offset,
-            order, query, raw,
-            sort, startGte, unittypeId,
-            updatedGte);
+            order, query, rateplanId,
+            raw, sort, startGte,
+            unittypeId, updatedGte);
     }
     
     @Override
@@ -370,6 +395,7 @@ public class ListPropertyAvailabilitiesRequest {
                 "offset", offset,
                 "order", order,
                 "query", query,
+                "rateplanId", rateplanId,
                 "raw", raw,
                 "sort", sort,
                 "startGte", startGte,
@@ -395,6 +421,8 @@ public class ListPropertyAvailabilitiesRequest {
         private String order;
 
         private String query;
+
+        private String rateplanId;
 
         private String raw;
 
@@ -466,6 +494,14 @@ public class ListPropertyAvailabilitiesRequest {
         }
 
         /**
+         * The property rate plan ID to filter by
+         */
+        public Builder rateplanId(@Nullable String rateplanId) {
+            this.rateplanId = rateplanId;
+            return this;
+        }
+
+        /**
          * Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg.
          * 
          * <p>raw parameters: foo=bar&amp;zoo=bar -&gt; raw=foo%3Dbar%26zoo%3Dbar
@@ -509,9 +545,9 @@ public class ListPropertyAvailabilitiesRequest {
             return new ListPropertyAvailabilitiesRequest(
                 connectionId, endLt, fields,
                 limit, listingId, offset,
-                order, query, raw,
-                sort, startGte, unittypeId,
-                updatedGte);
+                order, query, rateplanId,
+                raw, sort, startGte,
+                unittypeId, updatedGte);
         }
 
     }

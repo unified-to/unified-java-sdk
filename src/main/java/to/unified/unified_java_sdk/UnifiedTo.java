@@ -643,6 +643,9 @@ public class UnifiedTo {
     private final Prospect prospect;
 
 
+    private final Rateplan rateplan;
+
+
     private final Resident resident;
 
 
@@ -1793,6 +1796,11 @@ public class UnifiedTo {
     }
 
 
+    public Rateplan rateplan() {
+        return rateplan;
+    }
+
+
     public Resident resident() {
         return resident;
     }
@@ -2396,6 +2404,7 @@ public class UnifiedTo {
         this.lease = new Lease(sdkConfiguration);
         this.listing = new Listing(sdkConfiguration);
         this.prospect = new Prospect(sdkConfiguration);
+        this.rateplan = new Rateplan(sdkConfiguration);
         this.resident = new Resident(sdkConfiguration);
         this.unit = new Unit(sdkConfiguration);
         this.unittype = new Unittype(sdkConfiguration);

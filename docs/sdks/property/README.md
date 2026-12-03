@@ -27,6 +27,7 @@
 * [getPropertyListing](#getpropertylisting) - Retrieve a listing
 * [getPropertyPayment](#getpropertypayment) - Retrieve a payment
 * [getPropertyProspect](#getpropertyprospect) - Retrieve a prospect
+* [getPropertyRateplan](#getpropertyrateplan) - Retrieve a rateplan
 * [getPropertyReservation](#getpropertyreservation) - Retrieve a reservation
 * [getPropertyResident](#getpropertyresident) - Retrieve a resident
 * [getPropertyReview](#getpropertyreview) - Retrieve a review
@@ -43,6 +44,7 @@
 * [listPropertyListings](#listpropertylistings) - List all listings
 * [listPropertyPayments](#listpropertypayments) - List all payments
 * [listPropertyProspects](#listpropertyprospects) - List all prospects
+* [listPropertyRateplans](#listpropertyrateplans) - List all rateplans
 * [listPropertyReservations](#listpropertyreservations) - List all reservations
 * [listPropertyResidents](#listpropertyresidents) - List all residents
 * [listPropertyReviews](#listpropertyreviews) - List all reviews
@@ -120,10 +122,10 @@ public class Application {
                 .analyticsProperty(AnalyticsProperty.builder()
                     .createdAt(OffsetDateTime.parse("2021-09-05T19:04:58.430Z"))
                     .currency("USD")
-                    .id("4ac52e7f-817b-4b9b-ad29-e1b7d442fa26")
+                    .id("3a679441-4459-48f4-b9a8-516d143d03bc")
                     .name("Graham - Glover")
                     .timezone("UTC")
-                    .updatedAt(OffsetDateTime.parse("2021-09-15T01:19:07.070Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-09-15T01:25:36.291Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -201,7 +203,7 @@ public class Application {
                             .email("Nathan_Walter@gmail.com")
                             .type(PropertyEmailType.WORK)
                             .build()))
-                    .id("ace2a5b3-005d-4377-b636-7a6b93b61457")
+                    .id("d60382e5-bc71-4c7e-8786-61734d9da73b")
                     .imageUrls(List.of(
                         "https://picsum.photos/seed/iKwTH/3933/54"))
                     .isActive(false)
@@ -217,7 +219,7 @@ public class Application {
                     .timezone("America/Los_Angeles")
                     .type(PropertyBuildingType.STUDENT)
                     .unitCount(132d)
-                    .updatedAt(OffsetDateTime.parse("2026-09-17T21:31:05.234Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-09-18T18:34:11.833Z"))
                     .yearBuilt(1963d)
                     .build())
                 .connectionId("<id>")
@@ -284,14 +286,14 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-02-13T15:06:35.052Z"))
                     .currency("USD")
                     .dueAt(OffsetDateTime.parse("2023-06-13T08:54:02.758Z"))
-                    .id("3885fe27-32f0-412c-b28b-8db354a4e563")
+                    .id("80f9edd3-252d-447e-be0a-a0f0cb6804f2")
                     .isRecurring(true)
                     .metadata(List.of())
                     .name("Rent")
                     .postedAt(OffsetDateTime.parse("2023-06-13T08:54:02.758Z"))
                     .totalAmount(2174d)
                     .type(PropertyChargeType.RENT)
-                    .updatedAt(OffsetDateTime.parse("2021-08-04T09:32:33.076Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-08-04T14:22:47.251Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -355,13 +357,13 @@ public class Application {
                 .propertyConversation(PropertyConversation.builder()
                     .createdAt(OffsetDateTime.parse("2022-06-20T00:02:46.530Z"))
                     .guestName("Maida Funk")
-                    .id("9f4e2e8a-1029-47d2-be53-83aa87063f94")
+                    .id("1acac496-1ee9-4def-84b8-571f9395c5e0")
                     .isUnread(false)
                     .messages(List.of(
                         PropertyMessage.builder()
                             .attachments(List.of())
-                            .createdAt(OffsetDateTime.parse("2025-05-13T21:26:57.449Z"))
-                            .id("2219a48a-b447-4db2-9e31-f2567f6185ab")
+                            .createdAt(OffsetDateTime.parse("2025-05-14T11:59:47.378Z"))
+                            .id("baebdf07-39a1-4647-a940-fe2222178508")
                             .isAutomatic(false)
                             .message("Sophismata admitto colo.")
                             .senderName("Maida Funk")
@@ -369,15 +371,15 @@ public class Application {
                             .build(),
                         PropertyMessage.builder()
                             .attachments(List.of())
-                            .createdAt(OffsetDateTime.parse("2026-06-03T23:55:15.526Z"))
-                            .id("afc4f808-dd3d-4d4c-b787-1ede8147c61d")
+                            .createdAt(OffsetDateTime.parse("2026-06-04T19:46:21.066Z"))
+                            .id("dc1bcf17-a67f-4b4f-914c-31869c6612bf")
                             .message("Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.")
                             .senderName("Alysson Sanford")
                             .senderType(SenderType.HOST)
                             .build()))
                     .metadata(List.of())
                     .source("Airbnb")
-                    .updatedAt(OffsetDateTime.parse("2026-06-03T23:55:15.526Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-04T19:46:21.066Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -455,7 +457,7 @@ public class Application {
                             .type(PropertyEmailType.HOME)
                             .build()))
                     .firstName("Ed")
-                    .id("b388cee0-6be8-4784-9329-56cd084811f4")
+                    .id("e5e5abe6-b3a4-487d-a8a4-1dcc00a97683")
                     .imageUrl("https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg")
                     .language("es")
                     .lastName("Pacocha")
@@ -468,7 +470,7 @@ public class Application {
                             .telephone("+14843285877")
                             .type(PropertyTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2025-07-27T21:07:39.506Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-07-28T13:35:33.721Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -534,7 +536,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-06-18T17:26:45.443Z"))
                     .currency("USD")
                     .endAt(OffsetDateTime.parse("2023-10-11T17:49:50.467Z"))
-                    .id("75e6dc97-24a0-44b5-8f24-3db1a48b0358")
+                    .id("2a6b2393-80d6-425b-a1f0-ae7bc53f4639")
                     .isMonthToMonth(true)
                     .metadata(List.of())
                     .moveInAt(OffsetDateTime.parse("2022-10-11T17:49:50.467Z"))
@@ -542,7 +544,7 @@ public class Application {
                     .rentAmount(974d)
                     .startAt(OffsetDateTime.parse("2022-10-11T17:49:50.467Z"))
                     .status(PropertyLeaseStatus.ACTIVE)
-                    .updatedAt(OffsetDateTime.parse("2024-01-23T16:58:35.707Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-01-23T20:51:06.592Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -633,7 +635,7 @@ public class Application {
                     .currency("USD")
                     .description("Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.")
                     .houseRules("No smoking. No parties or events.")
-                    .id("7cdefcb1-4d3e-45cf-a4c6-a199289eb145")
+                    .id("ef9077e7-879d-4e51-b66a-8831bdda49cb")
                     .imageUrls(List.of(
                         "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                         "https://picsum.photos/seed/nH6zsBCr/1004/2259"))
@@ -649,7 +651,7 @@ public class Application {
                     .startPriceAmount(470d)
                     .timezone("America/Los_Angeles")
                     .type(PropertyListingType.ROOM)
-                    .updatedAt(OffsetDateTime.parse("2026-10-09T01:13:27.451Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-09T23:00:10.557Z"))
                     .webUrl("https://oval-junior.info")
                     .build())
                 .connectionId("<id>")
@@ -714,14 +716,14 @@ public class Application {
                 .propertyPayment(PropertyPayment.builder()
                     .createdAt(OffsetDateTime.parse("2021-04-12T17:20:54.352Z"))
                     .currency("USD")
-                    .id("23c44937-bb03-4a0a-a16b-514e3dae012c")
+                    .id("8391b78d-5473-4567-89bd-1256d1db1479")
                     .metadata(List.of())
                     .method(Method.DEBIT_CARD)
                     .notes("Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.")
                     .paidAt(OffsetDateTime.parse("2023-12-18T07:11:07.579Z"))
                     .status(PropertyPaymentStatus.OTHER)
                     .totalAmount(4484d)
-                    .updatedAt(OffsetDateTime.parse("2021-12-21T12:28:54.044Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-12-21T15:13:26.081Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -792,7 +794,7 @@ public class Application {
                             .type(PropertyEmailType.HOME)
                             .build()))
                     .firstName("Kristian")
-                    .id("7864cd0e-09ce-4adb-9028-aa1414e97626")
+                    .id("64c4893e-8dbc-4bf7-a1f1-8878fe4e9d9d")
                     .lastName("Howe")
                     .maxRentAmount(1113d)
                     .metadata(List.of())
@@ -804,7 +806,7 @@ public class Application {
                             .telephone("+12616412510")
                             .type(PropertyTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-10-28T02:16:35.114Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-29T00:15:49.099Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -871,9 +873,9 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-12-18T19:14:11.415Z"))
                     .currency("USD")
                     .depositAmount(594.54)
-                    .endAt(OffsetDateTime.parse("2026-12-16"))
+                    .endAt(OffsetDateTime.parse("2026-12-17"))
                     .guests(2d)
-                    .id("1c6d345b-9be8-49f6-9286-8727d6555901")
+                    .id("4528d140-23ef-4800-8922-4f83260d2575")
                     .lineItems(List.of(
                         PropertyLineitem.builder()
                             .amount(1665d)
@@ -894,7 +896,7 @@ public class Application {
                             .name("Lodging tax")
                             .type(PropertyLineitemType.TAX)
                             .build()))
-                    .startAt(OffsetDateTime.parse("2026-12-07"))
+                    .startAt(OffsetDateTime.parse("2026-12-08"))
                     .totalAmount(1981.8)
                     .build())
                 .connectionId("<id>")
@@ -968,7 +970,7 @@ public class Application {
                     .guestEmail("mariam.metz@hotmail.com")
                     .guestName("Mariam Metz")
                     .guests(6d)
-                    .id("1ff74f11-5dac-4855-98d7-ac98acac3bf8")
+                    .id("f296e950-98ad-432d-a1a1-063b1a44ad45")
                     .lineItems(List.of(
                         PropertyLineitem.builder()
                             .amount(1980d)
@@ -1004,7 +1006,7 @@ public class Application {
                     .startAt(OffsetDateTime.parse("2022-09-25T17:17:08.838Z"))
                     .status(PropertyReservationStatus.PENDING)
                     .totalAmount(2181.6)
-                    .updatedAt(OffsetDateTime.parse("2022-11-19T20:36:39.690Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-11-19T22:55:10.471Z"))
                     .webUrl("https://winged-lox.name/")
                     .build())
                 .connectionId("<id>")
@@ -1076,7 +1078,7 @@ public class Application {
                             .type(PropertyEmailType.HOME)
                             .build()))
                     .firstName("Sallie")
-                    .id("ede810e2-43a9-4a7c-ba5b-aa2b8623fca1")
+                    .id("a4d1eeea-6dcb-4639-b9c7-a91eaa425f1f")
                     .lastName("Daniel")
                     .metadata(List.of())
                     .moveInAt(OffsetDateTime.parse("2022-12-15T17:17:10.101Z"))
@@ -1089,7 +1091,7 @@ public class Application {
                             .type(PropertyTelephoneType.MOBILE)
                             .build()))
                     .type(PropertyResidentType.CO_RESIDENT)
-                    .updatedAt(OffsetDateTime.parse("2021-12-27T20:34:37.776Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-12-28T01:42:27.094Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1161,7 +1163,7 @@ public class Application {
                     .currency("USD")
                     .description("Conqueror optio vix fuga voveo.")
                     .floor("2")
-                    .id("3824c332-ffe5-4fd3-a020-df4ede8ce3bf")
+                    .id("ccff92c4-b81a-44fe-9d79-64695e882d2d")
                     .imageUrls(List.of())
                     .isAvailable(false)
                     .marketRentAmount(3829d)
@@ -1169,7 +1171,7 @@ public class Application {
                     .name("1946")
                     .squareFeet(598d)
                     .status(PropertyUnitStatus.UNAVAILABLE)
-                    .updatedAt(OffsetDateTime.parse("2026-04-09T01:18:29.213Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-09T20:25:50.644Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1232,20 +1234,20 @@ public class Application {
         CreatePropertyWorkorderRequest req = CreatePropertyWorkorderRequest.builder()
                 .propertyWorkorder(PropertyWorkorder.builder()
                     .category("General")
-                    .completedAt(OffsetDateTime.parse("2021-12-10T19:04:27.231Z"))
+                    .completedAt(OffsetDateTime.parse("2021-12-11T00:57:39.689Z"))
                     .costAmount(1363d)
                     .createdAt(OffsetDateTime.parse("2020-02-29T13:01:14.602Z"))
                     .currency("USD")
                     .description("Substantia confido accommodo verumtamen valetudo numquam.")
                     .dueAt(OffsetDateTime.parse("2024-01-05T21:50:39.334Z"))
-                    .id("dd998d22-79b2-46d7-a4d9-37c1a230851f")
+                    .id("396e7819-a052-4823-bfe6-577117300074")
                     .isEntryPermitted(false)
                     .metadata(List.of())
                     .name("Broken dishwasher")
                     .priority(Priority.HIGH)
                     .scheduledAt(OffsetDateTime.parse("2024-01-02T03:43:37.840Z"))
                     .status(PropertyWorkorderStatus.COMPLETED)
-                    .updatedAt(OffsetDateTime.parse("2020-11-27T00:35:42.328Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-11-27T03:03:10.243Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1792,6 +1794,64 @@ public class Application {
 ### Response
 
 **[GetPropertyProspectResponse](../../models/operations/GetPropertyProspectResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## getPropertyRateplan
+
+Retrieves a single PropertyRateplan by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="getPropertyRateplan" method="get" path="/property/{connection_id}/rateplan/{id}" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.GetPropertyRateplanRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyRateplanResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        GetPropertyRateplanRequest req = GetPropertyRateplanRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        GetPropertyRateplanResponse res = sdk.property().getPropertyRateplan()
+                .request(req)
+                .call();
+
+        if (res.propertyRateplan().isPresent()) {
+            System.out.println(res.propertyRateplan().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                           | Type                                                                                | Required                                                                            | Description                                                                         |
+| ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| `request`                                                                           | [GetPropertyRateplanRequest](../../models/operations/GetPropertyRateplanRequest.md) | :heavy_check_mark:                                                                  | The request object to use for the request.                                          |
+
+### Response
+
+**[GetPropertyRateplanResponse](../../models/operations/GetPropertyRateplanResponse.md)**
 
 ### Errors
 
@@ -2717,6 +2777,63 @@ public class Application {
 | ---------------------- | ---------------------- | ---------------------- |
 | models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
 
+## listPropertyRateplans
+
+Returns a list of PropertyRateplans. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="listPropertyRateplans" method="get" path="/property/{connection_id}/rateplan" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.ListPropertyRateplansRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyRateplansResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        ListPropertyRateplansRequest req = ListPropertyRateplansRequest.builder()
+                .connectionId("<id>")
+                .build();
+
+        ListPropertyRateplansResponse res = sdk.property().listPropertyRateplans()
+                .request(req)
+                .call();
+
+        if (res.propertyRateplans().isPresent()) {
+            System.out.println(res.propertyRateplans().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                               | Type                                                                                    | Required                                                                                | Description                                                                             |
+| --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| `request`                                                                               | [ListPropertyRateplansRequest](../../models/operations/ListPropertyRateplansRequest.md) | :heavy_check_mark:                                                                      | The request object to use for the request.                                              |
+
+### Response
+
+**[ListPropertyRateplansResponse](../../models/operations/ListPropertyRateplansResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
 ## listPropertyReservations
 
 Returns a list of PropertyReservations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -3091,10 +3208,10 @@ public class Application {
                 .analyticsProperty(AnalyticsProperty.builder()
                     .createdAt(OffsetDateTime.parse("2021-09-05T19:04:58.430Z"))
                     .currency("USD")
-                    .id("feeb9fdd-e383-4a82-962b-6e87a045a5f0")
+                    .id("d27851ab-5967-4969-8e18-c83983e615b2")
                     .name("Graham - Glover")
                     .timezone("UTC")
-                    .updatedAt(OffsetDateTime.parse("2021-09-15T01:19:07.070Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-09-15T01:25:36.291Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3173,7 +3290,7 @@ public class Application {
                             .email("Nathan_Walter@gmail.com")
                             .type(PropertyEmailType.WORK)
                             .build()))
-                    .id("3d802290-7953-4b08-8455-192f6164d0d4")
+                    .id("4a63be2f-1b20-4b00-892c-dde9d06ab818")
                     .imageUrls(List.of(
                         "https://picsum.photos/seed/iKwTH/3933/54"))
                     .isActive(false)
@@ -3189,7 +3306,7 @@ public class Application {
                     .timezone("America/Los_Angeles")
                     .type(PropertyBuildingType.STUDENT)
                     .unitCount(132d)
-                    .updatedAt(OffsetDateTime.parse("2026-09-17T21:31:05.259Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-09-18T18:34:11.843Z"))
                     .yearBuilt(1963d)
                     .build())
                 .connectionId("<id>")
@@ -3257,14 +3374,14 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-02-13T15:06:35.052Z"))
                     .currency("USD")
                     .dueAt(OffsetDateTime.parse("2023-06-13T08:54:02.758Z"))
-                    .id("f326b063-b88d-435d-9a74-1066aba32af9")
+                    .id("17fc9167-774f-414c-aafa-c45e112f01aa")
                     .isRecurring(true)
                     .metadata(List.of())
                     .name("Rent")
                     .postedAt(OffsetDateTime.parse("2023-06-13T08:54:02.758Z"))
                     .totalAmount(2174d)
                     .type(PropertyChargeType.RENT)
-                    .updatedAt(OffsetDateTime.parse("2021-08-04T09:32:33.080Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-08-04T14:22:47.253Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3343,7 +3460,7 @@ public class Application {
                             .type(PropertyEmailType.HOME)
                             .build()))
                     .firstName("Ed")
-                    .id("a92ea607-e48c-4745-a3ff-c8b337d5faba")
+                    .id("839eb277-6172-44b5-8c9a-af1de0a5f672")
                     .imageUrl("https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg")
                     .language("es")
                     .lastName("Pacocha")
@@ -3356,7 +3473,7 @@ public class Application {
                             .telephone("+14843285877")
                             .type(PropertyTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2025-07-27T21:07:39.524Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-07-28T13:35:33.730Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3423,7 +3540,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-06-18T17:26:45.443Z"))
                     .currency("USD")
                     .endAt(OffsetDateTime.parse("2023-10-11T17:49:50.467Z"))
-                    .id("28516ec8-e925-4c1a-9cd6-5e28819839f2")
+                    .id("c708adba-82e0-4030-8827-13d3bbceeabc")
                     .isMonthToMonth(true)
                     .metadata(List.of())
                     .moveInAt(OffsetDateTime.parse("2022-10-11T17:49:50.467Z"))
@@ -3431,7 +3548,7 @@ public class Application {
                     .rentAmount(974d)
                     .startAt(OffsetDateTime.parse("2022-10-11T17:49:50.467Z"))
                     .status(PropertyLeaseStatus.ACTIVE)
-                    .updatedAt(OffsetDateTime.parse("2024-01-23T16:58:35.713Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-01-23T20:51:06.593Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3523,7 +3640,7 @@ public class Application {
                     .currency("USD")
                     .description("Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.")
                     .houseRules("No smoking. No parties or events.")
-                    .id("e6a89831-d9cb-42bb-8b8a-b94869db0bf0")
+                    .id("46a7ac1e-58ae-4e9b-8402-ef212548c34c")
                     .imageUrls(List.of(
                         "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                         "https://picsum.photos/seed/nH6zsBCr/1004/2259"))
@@ -3539,7 +3656,7 @@ public class Application {
                     .startPriceAmount(470d)
                     .timezone("America/Los_Angeles")
                     .type(PropertyListingType.ROOM)
-                    .updatedAt(OffsetDateTime.parse("2026-10-09T01:13:27.483Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-09T23:00:10.569Z"))
                     .webUrl("https://oval-junior.info")
                     .build())
                 .connectionId("<id>")
@@ -3605,14 +3722,14 @@ public class Application {
                 .propertyPayment(PropertyPayment.builder()
                     .createdAt(OffsetDateTime.parse("2021-04-12T17:20:54.352Z"))
                     .currency("USD")
-                    .id("c9839946-ee0b-4c9d-b0e6-315087bf5466")
+                    .id("e822899e-cc9d-47fb-aa9b-da85e4a355b4")
                     .metadata(List.of())
                     .method(Method.DEBIT_CARD)
                     .notes("Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.")
                     .paidAt(OffsetDateTime.parse("2023-12-18T07:11:07.579Z"))
                     .status(PropertyPaymentStatus.OTHER)
                     .totalAmount(4484d)
-                    .updatedAt(OffsetDateTime.parse("2021-12-21T12:28:54.046Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-12-21T15:13:26.082Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3684,7 +3801,7 @@ public class Application {
                             .type(PropertyEmailType.HOME)
                             .build()))
                     .firstName("Kristian")
-                    .id("0f4b042d-588e-4dc5-b232-8b8d474eefc4")
+                    .id("dd76e904-9938-4328-893a-2048e0fb6341")
                     .lastName("Howe")
                     .maxRentAmount(1113d)
                     .metadata(List.of())
@@ -3696,7 +3813,7 @@ public class Application {
                             .telephone("+12616412510")
                             .type(PropertyTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-10-28T02:16:35.134Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-29T00:15:49.106Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3770,7 +3887,7 @@ public class Application {
                     .guestEmail("mariam.metz@hotmail.com")
                     .guestName("Mariam Metz")
                     .guests(6d)
-                    .id("5909ff51-ba84-4e52-bfcf-4e02961660ca")
+                    .id("d8d4c214-4e2b-4e8f-b0dc-198fdb486cba")
                     .lineItems(List.of(
                         PropertyLineitem.builder()
                             .amount(1980d)
@@ -3806,7 +3923,7 @@ public class Application {
                     .startAt(OffsetDateTime.parse("2022-09-25T17:17:08.838Z"))
                     .status(PropertyReservationStatus.PENDING)
                     .totalAmount(2181.6)
-                    .updatedAt(OffsetDateTime.parse("2022-11-19T20:36:39.692Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-11-19T22:55:10.472Z"))
                     .webUrl("https://winged-lox.name/")
                     .build())
                 .connectionId("<id>")
@@ -3879,7 +3996,7 @@ public class Application {
                             .type(PropertyEmailType.HOME)
                             .build()))
                     .firstName("Sallie")
-                    .id("3cf1f6e2-b153-4601-8f3f-5863f5462c41")
+                    .id("23c0f57a-0368-4f67-af54-90d886db8a58")
                     .lastName("Daniel")
                     .metadata(List.of())
                     .moveInAt(OffsetDateTime.parse("2022-12-15T17:17:10.101Z"))
@@ -3892,7 +4009,7 @@ public class Application {
                             .type(PropertyTelephoneType.MOBILE)
                             .build()))
                     .type(PropertyResidentType.CO_RESIDENT)
-                    .updatedAt(OffsetDateTime.parse("2021-12-27T20:34:37.782Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-12-28T01:42:27.097Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3986,13 +4103,13 @@ public class Application {
                             .build()))
                     .content("Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.")
                     .createdAt(OffsetDateTime.parse("2022-10-17T11:17:07.682Z"))
-                    .id("a810578c-c0f7-4c2d-a42d-93bc3baec690")
+                    .id("09175424-5ff8-41a4-ab58-290e28cb4339")
                     .isPublic(true)
                     .metadata(List.of())
                     .privateFeedback("Patria stella magni.")
                     .rating(3d)
                     .source("Airbnb")
-                    .updatedAt(OffsetDateTime.parse("2026-03-17T17:01:10.852Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-03-18T11:30:47.580Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -4065,7 +4182,7 @@ public class Application {
                     .currency("USD")
                     .description("Conqueror optio vix fuga voveo.")
                     .floor("2")
-                    .id("dd782eee-c29f-4032-a9b5-a1d509e6095e")
+                    .id("05daa756-3b7f-4a55-837e-a2c9ad71c720")
                     .imageUrls(List.of())
                     .isAvailable(false)
                     .marketRentAmount(3829d)
@@ -4073,7 +4190,7 @@ public class Application {
                     .name("1946")
                     .squareFeet(598d)
                     .status(PropertyUnitStatus.UNAVAILABLE)
-                    .updatedAt(OffsetDateTime.parse("2026-04-09T01:18:29.233Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-09T20:25:50.652Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -4137,20 +4254,20 @@ public class Application {
         PatchPropertyWorkorderRequest req = PatchPropertyWorkorderRequest.builder()
                 .propertyWorkorder(PropertyWorkorder.builder()
                     .category("General")
-                    .completedAt(OffsetDateTime.parse("2021-12-10T19:04:27.237Z"))
+                    .completedAt(OffsetDateTime.parse("2021-12-11T00:57:39.691Z"))
                     .costAmount(1363d)
                     .createdAt(OffsetDateTime.parse("2020-02-29T13:01:14.602Z"))
                     .currency("USD")
                     .description("Substantia confido accommodo verumtamen valetudo numquam.")
                     .dueAt(OffsetDateTime.parse("2024-01-05T21:50:39.334Z"))
-                    .id("96ed4d4a-eb8d-44cf-8dd7-68e39338d562")
+                    .id("88473fb4-d874-4b26-82e8-b57222723bb3")
                     .isEntryPermitted(false)
                     .metadata(List.of())
                     .name("Broken dishwasher")
                     .priority(Priority.HIGH)
                     .scheduledAt(OffsetDateTime.parse("2024-01-02T03:43:37.840Z"))
                     .status(PropertyWorkorderStatus.COMPLETED)
-                    .updatedAt(OffsetDateTime.parse("2020-11-27T00:35:42.330Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-11-27T03:03:10.244Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -4887,10 +5004,10 @@ public class Application {
                 .analyticsProperty(AnalyticsProperty.builder()
                     .createdAt(OffsetDateTime.parse("2021-09-05T19:04:58.430Z"))
                     .currency("USD")
-                    .id("feeb9fdd-e383-4a82-962b-6e87a045a5f0")
+                    .id("d27851ab-5967-4969-8e18-c83983e615b2")
                     .name("Graham - Glover")
                     .timezone("UTC")
-                    .updatedAt(OffsetDateTime.parse("2021-09-15T01:19:07.070Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-09-15T01:25:36.291Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -4969,7 +5086,7 @@ public class Application {
                             .email("Nathan_Walter@gmail.com")
                             .type(PropertyEmailType.WORK)
                             .build()))
-                    .id("3d802290-7953-4b08-8455-192f6164d0d4")
+                    .id("4a63be2f-1b20-4b00-892c-dde9d06ab818")
                     .imageUrls(List.of(
                         "https://picsum.photos/seed/iKwTH/3933/54"))
                     .isActive(false)
@@ -4985,7 +5102,7 @@ public class Application {
                     .timezone("America/Los_Angeles")
                     .type(PropertyBuildingType.STUDENT)
                     .unitCount(132d)
-                    .updatedAt(OffsetDateTime.parse("2026-09-17T21:31:05.259Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-09-18T18:34:11.843Z"))
                     .yearBuilt(1963d)
                     .build())
                 .connectionId("<id>")
@@ -5053,14 +5170,14 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-02-13T15:06:35.052Z"))
                     .currency("USD")
                     .dueAt(OffsetDateTime.parse("2023-06-13T08:54:02.758Z"))
-                    .id("f326b063-b88d-435d-9a74-1066aba32af9")
+                    .id("17fc9167-774f-414c-aafa-c45e112f01aa")
                     .isRecurring(true)
                     .metadata(List.of())
                     .name("Rent")
                     .postedAt(OffsetDateTime.parse("2023-06-13T08:54:02.758Z"))
                     .totalAmount(2174d)
                     .type(PropertyChargeType.RENT)
-                    .updatedAt(OffsetDateTime.parse("2021-08-04T09:32:33.080Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-08-04T14:22:47.253Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5139,7 +5256,7 @@ public class Application {
                             .type(PropertyEmailType.HOME)
                             .build()))
                     .firstName("Ed")
-                    .id("a92ea607-e48c-4745-a3ff-c8b337d5faba")
+                    .id("839eb277-6172-44b5-8c9a-af1de0a5f672")
                     .imageUrl("https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg")
                     .language("es")
                     .lastName("Pacocha")
@@ -5152,7 +5269,7 @@ public class Application {
                             .telephone("+14843285877")
                             .type(PropertyTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2025-07-27T21:07:39.524Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-07-28T13:35:33.730Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5219,7 +5336,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-06-18T17:26:45.443Z"))
                     .currency("USD")
                     .endAt(OffsetDateTime.parse("2023-10-11T17:49:50.467Z"))
-                    .id("28516ec8-e925-4c1a-9cd6-5e28819839f2")
+                    .id("c708adba-82e0-4030-8827-13d3bbceeabc")
                     .isMonthToMonth(true)
                     .metadata(List.of())
                     .moveInAt(OffsetDateTime.parse("2022-10-11T17:49:50.467Z"))
@@ -5227,7 +5344,7 @@ public class Application {
                     .rentAmount(974d)
                     .startAt(OffsetDateTime.parse("2022-10-11T17:49:50.467Z"))
                     .status(PropertyLeaseStatus.ACTIVE)
-                    .updatedAt(OffsetDateTime.parse("2024-01-23T16:58:35.713Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-01-23T20:51:06.593Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5319,7 +5436,7 @@ public class Application {
                     .currency("USD")
                     .description("Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.")
                     .houseRules("No smoking. No parties or events.")
-                    .id("e6a89831-d9cb-42bb-8b8a-b94869db0bf0")
+                    .id("46a7ac1e-58ae-4e9b-8402-ef212548c34c")
                     .imageUrls(List.of(
                         "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                         "https://picsum.photos/seed/nH6zsBCr/1004/2259"))
@@ -5335,7 +5452,7 @@ public class Application {
                     .startPriceAmount(470d)
                     .timezone("America/Los_Angeles")
                     .type(PropertyListingType.ROOM)
-                    .updatedAt(OffsetDateTime.parse("2026-10-09T01:13:27.483Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-09T23:00:10.569Z"))
                     .webUrl("https://oval-junior.info")
                     .build())
                 .connectionId("<id>")
@@ -5401,14 +5518,14 @@ public class Application {
                 .propertyPayment(PropertyPayment.builder()
                     .createdAt(OffsetDateTime.parse("2021-04-12T17:20:54.352Z"))
                     .currency("USD")
-                    .id("c9839946-ee0b-4c9d-b0e6-315087bf5466")
+                    .id("e822899e-cc9d-47fb-aa9b-da85e4a355b4")
                     .metadata(List.of())
                     .method(Method.DEBIT_CARD)
                     .notes("Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.")
                     .paidAt(OffsetDateTime.parse("2023-12-18T07:11:07.579Z"))
                     .status(PropertyPaymentStatus.OTHER)
                     .totalAmount(4484d)
-                    .updatedAt(OffsetDateTime.parse("2021-12-21T12:28:54.046Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-12-21T15:13:26.082Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5480,7 +5597,7 @@ public class Application {
                             .type(PropertyEmailType.HOME)
                             .build()))
                     .firstName("Kristian")
-                    .id("0f4b042d-588e-4dc5-b232-8b8d474eefc4")
+                    .id("dd76e904-9938-4328-893a-2048e0fb6341")
                     .lastName("Howe")
                     .maxRentAmount(1113d)
                     .metadata(List.of())
@@ -5492,7 +5609,7 @@ public class Application {
                             .telephone("+12616412510")
                             .type(PropertyTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-10-28T02:16:35.134Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-29T00:15:49.106Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5566,7 +5683,7 @@ public class Application {
                     .guestEmail("mariam.metz@hotmail.com")
                     .guestName("Mariam Metz")
                     .guests(6d)
-                    .id("5909ff51-ba84-4e52-bfcf-4e02961660ca")
+                    .id("d8d4c214-4e2b-4e8f-b0dc-198fdb486cba")
                     .lineItems(List.of(
                         PropertyLineitem.builder()
                             .amount(1980d)
@@ -5602,7 +5719,7 @@ public class Application {
                     .startAt(OffsetDateTime.parse("2022-09-25T17:17:08.838Z"))
                     .status(PropertyReservationStatus.PENDING)
                     .totalAmount(2181.6)
-                    .updatedAt(OffsetDateTime.parse("2022-11-19T20:36:39.692Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-11-19T22:55:10.472Z"))
                     .webUrl("https://winged-lox.name/")
                     .build())
                 .connectionId("<id>")
@@ -5675,7 +5792,7 @@ public class Application {
                             .type(PropertyEmailType.HOME)
                             .build()))
                     .firstName("Sallie")
-                    .id("3cf1f6e2-b153-4601-8f3f-5863f5462c41")
+                    .id("23c0f57a-0368-4f67-af54-90d886db8a58")
                     .lastName("Daniel")
                     .metadata(List.of())
                     .moveInAt(OffsetDateTime.parse("2022-12-15T17:17:10.101Z"))
@@ -5688,7 +5805,7 @@ public class Application {
                             .type(PropertyTelephoneType.MOBILE)
                             .build()))
                     .type(PropertyResidentType.CO_RESIDENT)
-                    .updatedAt(OffsetDateTime.parse("2021-12-27T20:34:37.782Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-12-28T01:42:27.097Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5782,13 +5899,13 @@ public class Application {
                             .build()))
                     .content("Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.")
                     .createdAt(OffsetDateTime.parse("2022-10-17T11:17:07.682Z"))
-                    .id("a810578c-c0f7-4c2d-a42d-93bc3baec690")
+                    .id("09175424-5ff8-41a4-ab58-290e28cb4339")
                     .isPublic(true)
                     .metadata(List.of())
                     .privateFeedback("Patria stella magni.")
                     .rating(3d)
                     .source("Airbnb")
-                    .updatedAt(OffsetDateTime.parse("2026-03-17T17:01:10.852Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-03-18T11:30:47.580Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5861,7 +5978,7 @@ public class Application {
                     .currency("USD")
                     .description("Conqueror optio vix fuga voveo.")
                     .floor("2")
-                    .id("dd782eee-c29f-4032-a9b5-a1d509e6095e")
+                    .id("05daa756-3b7f-4a55-837e-a2c9ad71c720")
                     .imageUrls(List.of())
                     .isAvailable(false)
                     .marketRentAmount(3829d)
@@ -5869,7 +5986,7 @@ public class Application {
                     .name("1946")
                     .squareFeet(598d)
                     .status(PropertyUnitStatus.UNAVAILABLE)
-                    .updatedAt(OffsetDateTime.parse("2026-04-09T01:18:29.233Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-09T20:25:50.652Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5933,20 +6050,20 @@ public class Application {
         UpdatePropertyWorkorderRequest req = UpdatePropertyWorkorderRequest.builder()
                 .propertyWorkorder(PropertyWorkorder.builder()
                     .category("General")
-                    .completedAt(OffsetDateTime.parse("2021-12-10T19:04:27.237Z"))
+                    .completedAt(OffsetDateTime.parse("2021-12-11T00:57:39.691Z"))
                     .costAmount(1363d)
                     .createdAt(OffsetDateTime.parse("2020-02-29T13:01:14.602Z"))
                     .currency("USD")
                     .description("Substantia confido accommodo verumtamen valetudo numquam.")
                     .dueAt(OffsetDateTime.parse("2024-01-05T21:50:39.334Z"))
-                    .id("96ed4d4a-eb8d-44cf-8dd7-68e39338d562")
+                    .id("88473fb4-d874-4b26-82e8-b57222723bb3")
                     .isEntryPermitted(false)
                     .metadata(List.of())
                     .name("Broken dishwasher")
                     .priority(Priority.HIGH)
                     .scheduledAt(OffsetDateTime.parse("2024-01-02T03:43:37.840Z"))
                     .status(PropertyWorkorderStatus.COMPLETED)
-                    .updatedAt(OffsetDateTime.parse("2020-11-27T00:35:42.330Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-11-27T03:03:10.244Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

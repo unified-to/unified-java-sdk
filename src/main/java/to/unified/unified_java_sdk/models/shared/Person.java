@@ -8,6 +8,7 @@ import com.fasterxml.jackson.annotation.JsonInclude.Include;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.annotation.Nullable;
+import java.lang.Double;
 import java.lang.Override;
 import java.lang.String;
 import java.time.OffsetDateTime;
@@ -17,78 +18,162 @@ import to.unified.unified_java_sdk.utils.Utils;
 
 
 public class Person {
-    /**
-     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
-     */
+
     @JsonInclude(Include.NON_ABSENT)
-    @JsonProperty("created_at")
-    private OffsetDateTime createdAt;
+    @JsonProperty("hashes")
+    private List<String> hashes;
 
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
     private String id;
 
+    /**
+     * internal: version of the key this person was last written with; each hash also carries its own
+     * `v&lt;version&gt;:` prefix, for an emergency key rotation
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("key_version")
+    private Double keyVersion;
 
+    /**
+     * internal: last time a record with these emails was seen in the workspace's data; drives the
+     * retention TTL (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("last_seen_at")
+    private OffsetDateTime lastSeenAt;
+
+    /**
+     * internal: a merged-away person's hashes, parked here until the surviving person holds them
+     * (crash-safe merge)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("merging_hashes")
+    private List<String> mergingHashes;
+
+    /**
+     * set when this person was merged into another; clients should follow new_id to the surviving record
+     */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("new_id")
     private String newId;
 
-
+    /**
+     * ids of persons that were merged into this one; a stored id matching any of these refers to this
+     * person
+     */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("previous_ids")
     private List<String> previousIds;
 
     /**
-     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     * internal: each hash with the connection whose record carried it, so deleting the connection deletes
+     * its data
      */
     @JsonInclude(Include.NON_ABSENT)
-    @JsonProperty("updated_at")
-    private OffsetDateTime updatedAt;
+    @JsonProperty("sources")
+    private List<PersonSource> sources;
+
+    /**
+     * internal: the person's scope. The workspace whose records built it (unified_person), or the reserved
+     * GLOBAL_PERSON_SCOPE for the shared cross-workspace graph (unified_person_global). never returned by
+     * the API (reference to KmsSpace)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("workspace_id")
+    private String workspaceId;
 
     @JsonCreator
     public Person(
-            @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
+            @JsonProperty("hashes") @Nullable List<String> hashes,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("key_version") @Nullable Double keyVersion,
+            @JsonProperty("last_seen_at") @Nullable OffsetDateTime lastSeenAt,
+            @JsonProperty("merging_hashes") @Nullable List<String> mergingHashes,
             @JsonProperty("new_id") @Nullable String newId,
             @JsonProperty("previous_ids") @Nullable List<String> previousIds,
-            @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt) {
-        this.createdAt = createdAt;
+            @JsonProperty("sources") @Nullable List<PersonSource> sources,
+            @JsonProperty("workspace_id") @Nullable String workspaceId) {
+        this.hashes = hashes;
         this.id = id;
+        this.keyVersion = keyVersion;
+        this.lastSeenAt = lastSeenAt;
+        this.mergingHashes = mergingHashes;
         this.newId = newId;
         this.previousIds = previousIds;
-        this.updatedAt = updatedAt;
+        this.sources = sources;
+        this.workspaceId = workspaceId;
     }
     
     public Person() {
         this(null, null, null,
-            null, null);
+            null, null, null,
+            null, null, null);
     }
 
-    /**
-     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
-     */
-    public Optional<OffsetDateTime> createdAt() {
-        return Optional.ofNullable(this.createdAt);
+    public Optional<List<String>> hashes() {
+        return Optional.ofNullable(this.hashes);
     }
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
     }
 
+    /**
+     * internal: version of the key this person was last written with; each hash also carries its own
+     * `v&lt;version&gt;:` prefix, for an emergency key rotation
+     */
+    public Optional<Double> keyVersion() {
+        return Optional.ofNullable(this.keyVersion);
+    }
+
+    /**
+     * internal: last time a record with these emails was seen in the workspace's data; drives the
+     * retention TTL (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> lastSeenAt() {
+        return Optional.ofNullable(this.lastSeenAt);
+    }
+
+    /**
+     * internal: a merged-away person's hashes, parked here until the surviving person holds them
+     * (crash-safe merge)
+     */
+    public Optional<List<String>> mergingHashes() {
+        return Optional.ofNullable(this.mergingHashes);
+    }
+
+    /**
+     * set when this person was merged into another; clients should follow new_id to the surviving record
+     */
     public Optional<String> newId() {
         return Optional.ofNullable(this.newId);
     }
 
+    /**
+     * ids of persons that were merged into this one; a stored id matching any of these refers to this
+     * person
+     */
     public Optional<List<String>> previousIds() {
         return Optional.ofNullable(this.previousIds);
     }
 
     /**
-     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     * internal: each hash with the connection whose record carried it, so deleting the connection deletes
+     * its data
      */
-    public Optional<OffsetDateTime> updatedAt() {
-        return Optional.ofNullable(this.updatedAt);
+    public Optional<List<PersonSource>> sources() {
+        return Optional.ofNullable(this.sources);
+    }
+
+    /**
+     * internal: the person's scope. The workspace whose records built it (unified_person), or the reserved
+     * GLOBAL_PERSON_SCOPE for the shared cross-workspace graph (unified_person_global). never returned by
+     * the API (reference to KmsSpace)
+     */
+    public Optional<String> workspaceId() {
+        return Optional.ofNullable(this.workspaceId);
     }
 
     public static Builder builder() {
@@ -96,11 +181,8 @@ public class Person {
     }
 
 
-    /**
-     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
-     */
-    public Person withCreatedAt(@Nullable OffsetDateTime createdAt) {
-        this.createdAt = createdAt;
+    public Person withHashes(@Nullable List<String> hashes) {
+        this.hashes = hashes;
         return this;
     }
 
@@ -111,12 +193,49 @@ public class Person {
     }
 
 
+    /**
+     * internal: version of the key this person was last written with; each hash also carries its own
+     * `v&lt;version&gt;:` prefix, for an emergency key rotation
+     */
+    public Person withKeyVersion(@Nullable Double keyVersion) {
+        this.keyVersion = keyVersion;
+        return this;
+    }
+
+
+    /**
+     * internal: last time a record with these emails was seen in the workspace's data; drives the
+     * retention TTL (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Person withLastSeenAt(@Nullable OffsetDateTime lastSeenAt) {
+        this.lastSeenAt = lastSeenAt;
+        return this;
+    }
+
+
+    /**
+     * internal: a merged-away person's hashes, parked here until the surviving person holds them
+     * (crash-safe merge)
+     */
+    public Person withMergingHashes(@Nullable List<String> mergingHashes) {
+        this.mergingHashes = mergingHashes;
+        return this;
+    }
+
+
+    /**
+     * set when this person was merged into another; clients should follow new_id to the surviving record
+     */
     public Person withNewId(@Nullable String newId) {
         this.newId = newId;
         return this;
     }
 
 
+    /**
+     * ids of persons that were merged into this one; a stored id matching any of these refers to this
+     * person
+     */
     public Person withPreviousIds(@Nullable List<String> previousIds) {
         this.previousIds = previousIds;
         return this;
@@ -124,10 +243,22 @@ public class Person {
 
 
     /**
-     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     * internal: each hash with the connection whose record carried it, so deleting the connection deletes
+     * its data
      */
-    public Person withUpdatedAt(@Nullable OffsetDateTime updatedAt) {
-        this.updatedAt = updatedAt;
+    public Person withSources(@Nullable List<PersonSource> sources) {
+        this.sources = sources;
+        return this;
+    }
+
+
+    /**
+     * internal: the person's scope. The workspace whose records built it (unified_person), or the reserved
+     * GLOBAL_PERSON_SCOPE for the shared cross-workspace graph (unified_person_global). never returned by
+     * the API (reference to KmsSpace)
+     */
+    public Person withWorkspaceId(@Nullable String workspaceId) {
+        this.workspaceId = workspaceId;
         return this;
     }
 
@@ -142,52 +273,66 @@ public class Person {
         }
         Person other = (Person) o;
         return 
-            Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
+            Utils.enhancedDeepEquals(this.hashes, other.hashes) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.keyVersion, other.keyVersion) &&
+            Utils.enhancedDeepEquals(this.lastSeenAt, other.lastSeenAt) &&
+            Utils.enhancedDeepEquals(this.mergingHashes, other.mergingHashes) &&
             Utils.enhancedDeepEquals(this.newId, other.newId) &&
             Utils.enhancedDeepEquals(this.previousIds, other.previousIds) &&
-            Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt);
+            Utils.enhancedDeepEquals(this.sources, other.sources) &&
+            Utils.enhancedDeepEquals(this.workspaceId, other.workspaceId);
     }
     
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            createdAt, id, newId,
-            previousIds, updatedAt);
+            hashes, id, keyVersion,
+            lastSeenAt, mergingHashes, newId,
+            previousIds, sources, workspaceId);
     }
     
     @Override
     public String toString() {
         return Utils.toString(Person.class,
-                "createdAt", createdAt,
+                "hashes", hashes,
                 "id", id,
+                "keyVersion", keyVersion,
+                "lastSeenAt", lastSeenAt,
+                "mergingHashes", mergingHashes,
                 "newId", newId,
                 "previousIds", previousIds,
-                "updatedAt", updatedAt);
+                "sources", sources,
+                "workspaceId", workspaceId);
     }
 
     @SuppressWarnings("UnusedReturnValue")
     public final static class Builder {
 
-        private OffsetDateTime createdAt;
+        private List<String> hashes;
 
         private String id;
+
+        private Double keyVersion;
+
+        private OffsetDateTime lastSeenAt;
+
+        private List<String> mergingHashes;
 
         private String newId;
 
         private List<String> previousIds;
 
-        private OffsetDateTime updatedAt;
+        private List<PersonSource> sources;
+
+        private String workspaceId;
 
         private Builder() {
           // force use of static builder() method
         }
 
-        /**
-         * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
-         */
-        public Builder createdAt(@Nullable OffsetDateTime createdAt) {
-            this.createdAt = createdAt;
+        public Builder hashes(@Nullable List<String> hashes) {
+            this.hashes = hashes;
             return this;
         }
 
@@ -196,28 +341,74 @@ public class Person {
             return this;
         }
 
+        /**
+         * internal: version of the key this person was last written with; each hash also carries its own
+         * `v&lt;version&gt;:` prefix, for an emergency key rotation
+         */
+        public Builder keyVersion(@Nullable Double keyVersion) {
+            this.keyVersion = keyVersion;
+            return this;
+        }
+
+        /**
+         * internal: last time a record with these emails was seen in the workspace's data; drives the
+         * retention TTL (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder lastSeenAt(@Nullable OffsetDateTime lastSeenAt) {
+            this.lastSeenAt = lastSeenAt;
+            return this;
+        }
+
+        /**
+         * internal: a merged-away person's hashes, parked here until the surviving person holds them
+         * (crash-safe merge)
+         */
+        public Builder mergingHashes(@Nullable List<String> mergingHashes) {
+            this.mergingHashes = mergingHashes;
+            return this;
+        }
+
+        /**
+         * set when this person was merged into another; clients should follow new_id to the surviving record
+         */
         public Builder newId(@Nullable String newId) {
             this.newId = newId;
             return this;
         }
 
+        /**
+         * ids of persons that were merged into this one; a stored id matching any of these refers to this
+         * person
+         */
         public Builder previousIds(@Nullable List<String> previousIds) {
             this.previousIds = previousIds;
             return this;
         }
 
         /**
-         * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         * internal: each hash with the connection whose record carried it, so deleting the connection deletes
+         * its data
          */
-        public Builder updatedAt(@Nullable OffsetDateTime updatedAt) {
-            this.updatedAt = updatedAt;
+        public Builder sources(@Nullable List<PersonSource> sources) {
+            this.sources = sources;
+            return this;
+        }
+
+        /**
+         * internal: the person's scope. The workspace whose records built it (unified_person), or the reserved
+         * GLOBAL_PERSON_SCOPE for the shared cross-workspace graph (unified_person_global). never returned by
+         * the API (reference to KmsSpace)
+         */
+        public Builder workspaceId(@Nullable String workspaceId) {
+            this.workspaceId = workspaceId;
             return this;
         }
 
         public Person build() {
             return new Person(
-                createdAt, id, newId,
-                previousIds, updatedAt);
+                hashes, id, keyVersion,
+                lastSeenAt, mergingHashes, newId,
+                previousIds, sources, workspaceId);
         }
 
     }

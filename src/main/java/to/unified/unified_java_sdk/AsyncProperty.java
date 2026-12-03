@@ -31,6 +31,7 @@ import to.unified.unified_java_sdk.models.operations.GetPropertyLeaseRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyListingRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyPaymentRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyProspectRequest;
+import to.unified.unified_java_sdk.models.operations.GetPropertyRateplanRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyReservationRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyResidentRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyReviewRequest;
@@ -47,6 +48,7 @@ import to.unified.unified_java_sdk.models.operations.ListPropertyLeasesRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyListingsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyPaymentsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyProspectsRequest;
+import to.unified.unified_java_sdk.models.operations.ListPropertyRateplansRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyReservationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyResidentsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyReviewsRequest;
@@ -137,6 +139,8 @@ import to.unified.unified_java_sdk.models.operations.async.GetPropertyPaymentReq
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyPaymentResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyProspectRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyProspectResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyRateplanRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetPropertyRateplanResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyReservationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyReservationResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyResidentRequestBuilder;
@@ -169,6 +173,8 @@ import to.unified.unified_java_sdk.models.operations.async.ListPropertyPaymentsR
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyPaymentsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyProspectsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyProspectsResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyRateplansRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListPropertyRateplansResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyReservationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyReservationsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyResidentsRequestBuilder;
@@ -280,6 +286,7 @@ import to.unified.unified_java_sdk.operations.GetPropertyLease;
 import to.unified.unified_java_sdk.operations.GetPropertyListing;
 import to.unified.unified_java_sdk.operations.GetPropertyPayment;
 import to.unified.unified_java_sdk.operations.GetPropertyProspect;
+import to.unified.unified_java_sdk.operations.GetPropertyRateplan;
 import to.unified.unified_java_sdk.operations.GetPropertyReservation;
 import to.unified.unified_java_sdk.operations.GetPropertyResident;
 import to.unified.unified_java_sdk.operations.GetPropertyReview;
@@ -296,6 +303,7 @@ import to.unified.unified_java_sdk.operations.ListPropertyLeases;
 import to.unified.unified_java_sdk.operations.ListPropertyListings;
 import to.unified.unified_java_sdk.operations.ListPropertyPayments;
 import to.unified.unified_java_sdk.operations.ListPropertyProspects;
+import to.unified.unified_java_sdk.operations.ListPropertyRateplans;
 import to.unified.unified_java_sdk.operations.ListPropertyReservations;
 import to.unified.unified_java_sdk.operations.ListPropertyResidents;
 import to.unified.unified_java_sdk.operations.ListPropertyReviews;
@@ -1354,6 +1362,49 @@ public class AsyncProperty {
 
 
     /**
+     * Retrieve a rateplan
+     * 
+     * <p>Retrieves a single PropertyRateplan by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The async call builder
+     */
+    public GetPropertyRateplanRequestBuilder getPropertyRateplan() {
+        return new GetPropertyRateplanRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a rateplan
+     * 
+     * <p>Retrieves a single PropertyRateplan by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetPropertyRateplanResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyRateplanResponse> getPropertyRateplan(@Nonnull GetPropertyRateplanRequest request) {
+        return getPropertyRateplan(request, null);
+    }
+
+    /**
+     * Retrieve a rateplan
+     * 
+     * <p>Retrieves a single PropertyRateplan by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetPropertyRateplanResponse>} - The async response
+     */
+    public CompletableFuture<GetPropertyRateplanResponse> getPropertyRateplan(@Nonnull GetPropertyRateplanRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetPropertyRateplanRequest, GetPropertyRateplanResponse> operation
+              = new GetPropertyRateplan.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Retrieve a reservation
      * 
      * <p>Retrieves a single PropertyReservation by its `id`. Obtain `id` values from the corresponding list
@@ -2156,6 +2207,61 @@ public class AsyncProperty {
     public CompletableFuture<ListPropertyProspectsResponse> listPropertyProspects(@Nonnull ListPropertyProspectsRequest request, @Nullable Options options) {
         AsyncRequestOperation<ListPropertyProspectsRequest, ListPropertyProspectsResponse> operation
               = new ListPropertyProspects.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * List all rateplans
+     * 
+     * <p>Returns a list of PropertyRateplans. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListPropertyRateplansRequestBuilder listPropertyRateplans() {
+        return new ListPropertyRateplansRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all rateplans
+     * 
+     * <p>Returns a list of PropertyRateplans. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListPropertyRateplansResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyRateplansResponse> listPropertyRateplans(@Nonnull ListPropertyRateplansRequest request) {
+        return listPropertyRateplans(request, null);
+    }
+
+    /**
+     * List all rateplans
+     * 
+     * <p>Returns a list of PropertyRateplans. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListPropertyRateplansResponse>} - The async response
+     */
+    public CompletableFuture<ListPropertyRateplansResponse> listPropertyRateplans(@Nonnull ListPropertyRateplansRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListPropertyRateplansRequest, ListPropertyRateplansResponse> operation
+              = new ListPropertyRateplans.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

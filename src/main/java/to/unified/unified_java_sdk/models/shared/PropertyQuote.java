@@ -98,6 +98,13 @@ public class PropertyQuote {
     private String promotionCode;
 
     /**
+     * pointer to the Property Rateplan to price the stay with
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("rateplan_id")
+    private String rateplanId;
+
+    /**
      * raw data from the integration
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -138,6 +145,7 @@ public class PropertyQuote {
             @JsonProperty("line_items") @Nullable List<PropertyLineitem> lineItems,
             @JsonProperty("listing_id") @Nullable String listingId,
             @JsonProperty("promotion_code") @Nullable String promotionCode,
+            @JsonProperty("rateplan_id") @Nullable String rateplanId,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("start_at") @Nullable OffsetDateTime startAt,
             @JsonProperty("total_amount") @Nullable Double totalAmount,
@@ -153,6 +161,7 @@ public class PropertyQuote {
         this.lineItems = lineItems;
         this.listingId = listingId;
         this.promotionCode = promotionCode;
+        this.rateplanId = rateplanId;
         this.raw = raw;
         this.startAt = startAt;
         this.totalAmount = totalAmount;
@@ -164,7 +173,8 @@ public class PropertyQuote {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -242,6 +252,13 @@ public class PropertyQuote {
      */
     public Optional<String> promotionCode() {
         return Optional.ofNullable(this.promotionCode);
+    }
+
+    /**
+     * pointer to the Property Rateplan to price the stay with
+     */
+    public Optional<String> rateplanId() {
+        return Optional.ofNullable(this.rateplanId);
     }
 
     /**
@@ -377,6 +394,15 @@ public class PropertyQuote {
 
 
     /**
+     * pointer to the Property Rateplan to price the stay with
+     */
+    public PropertyQuote withRateplanId(@Nullable String rateplanId) {
+        this.rateplanId = rateplanId;
+        return this;
+    }
+
+
+    /**
      * raw data from the integration
      */
     public PropertyQuote withRaw(@Nullable Map<String, Object> raw) {
@@ -433,6 +459,7 @@ public class PropertyQuote {
             Utils.enhancedDeepEquals(this.lineItems, other.lineItems) &&
             Utils.enhancedDeepEquals(this.listingId, other.listingId) &&
             Utils.enhancedDeepEquals(this.promotionCode, other.promotionCode) &&
+            Utils.enhancedDeepEquals(this.rateplanId, other.rateplanId) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.startAt, other.startAt) &&
             Utils.enhancedDeepEquals(this.totalAmount, other.totalAmount) &&
@@ -445,8 +472,9 @@ public class PropertyQuote {
             adults, children, createdAt,
             currency, depositAmount, endAt,
             guests, id, lineItems,
-            listingId, promotionCode, raw,
-            startAt, totalAmount, unittypeId);
+            listingId, promotionCode, rateplanId,
+            raw, startAt, totalAmount,
+            unittypeId);
     }
     
     @Override
@@ -463,6 +491,7 @@ public class PropertyQuote {
                 "lineItems", lineItems,
                 "listingId", listingId,
                 "promotionCode", promotionCode,
+                "rateplanId", rateplanId,
                 "raw", raw,
                 "startAt", startAt,
                 "totalAmount", totalAmount,
@@ -493,6 +522,8 @@ public class PropertyQuote {
         private String listingId;
 
         private String promotionCode;
+
+        private String rateplanId;
 
         private Map<String, Object> raw;
 
@@ -595,6 +626,14 @@ public class PropertyQuote {
         }
 
         /**
+         * pointer to the Property Rateplan to price the stay with
+         */
+        public Builder rateplanId(@Nullable String rateplanId) {
+            this.rateplanId = rateplanId;
+            return this;
+        }
+
+        /**
          * raw data from the integration
          */
         public Builder raw(@Nullable Map<String, Object> raw) {
@@ -631,8 +670,9 @@ public class PropertyQuote {
                 adults, children, createdAt,
                 currency, depositAmount, endAt,
                 guests, id, lineItems,
-                listingId, promotionCode, raw,
-                startAt, totalAmount, unittypeId);
+                listingId, promotionCode, rateplanId,
+                raw, startAt, totalAmount,
+                unittypeId);
         }
 
     }

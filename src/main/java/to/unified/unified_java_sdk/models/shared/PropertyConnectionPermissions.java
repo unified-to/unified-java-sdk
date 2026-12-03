@@ -475,6 +475,7 @@ public class PropertyConnectionPermissions {
     public static final PropertyConnectionPermissions PROPERTY_WORKORDER_WRITE = new PropertyConnectionPermissions("property_workorder_write");
     public static final PropertyConnectionPermissions PROPERTY_PROSPECT_READ = new PropertyConnectionPermissions("property_prospect_read");
     public static final PropertyConnectionPermissions PROPERTY_PROSPECT_WRITE = new PropertyConnectionPermissions("property_prospect_write");
+    public static final PropertyConnectionPermissions PROPERTY_RATEPLAN_READ = new PropertyConnectionPermissions("property_rateplan_read");
     public static final PropertyConnectionPermissions PLM_PART_READ = new PropertyConnectionPermissions("plm_part_read");
     public static final PropertyConnectionPermissions PLM_PART_WRITE = new PropertyConnectionPermissions("plm_part_write");
     public static final PropertyConnectionPermissions PLM_BOMLINE_READ = new PropertyConnectionPermissions("plm_bomline_read");
@@ -1045,6 +1046,7 @@ public class PropertyConnectionPermissions {
         map.put("property_workorder_write", PROPERTY_WORKORDER_WRITE);
         map.put("property_prospect_read", PROPERTY_PROSPECT_READ);
         map.put("property_prospect_write", PROPERTY_PROSPECT_WRITE);
+        map.put("property_rateplan_read", PROPERTY_RATEPLAN_READ);
         map.put("plm_part_read", PLM_PART_READ);
         map.put("plm_part_write", PLM_PART_WRITE);
         map.put("plm_bomline_read", PLM_BOMLINE_READ);
@@ -1547,6 +1549,7 @@ public class PropertyConnectionPermissions {
         map.put("property_workorder_write", PropertyConnectionPermissionsEnum.PROPERTY_WORKORDER_WRITE);
         map.put("property_prospect_read", PropertyConnectionPermissionsEnum.PROPERTY_PROSPECT_READ);
         map.put("property_prospect_write", PropertyConnectionPermissionsEnum.PROPERTY_PROSPECT_WRITE);
+        map.put("property_rateplan_read", PropertyConnectionPermissionsEnum.PROPERTY_RATEPLAN_READ);
         map.put("plm_part_read", PropertyConnectionPermissionsEnum.PLM_PART_READ);
         map.put("plm_part_write", PropertyConnectionPermissionsEnum.PLM_PART_WRITE);
         map.put("plm_bomline_read", PropertyConnectionPermissionsEnum.PLM_BOMLINE_READ);
@@ -2050,6 +2053,7 @@ public class PropertyConnectionPermissions {
         PROPERTY_WORKORDER_WRITE("property_workorder_write"),
         PROPERTY_PROSPECT_READ("property_prospect_read"),
         PROPERTY_PROSPECT_WRITE("property_prospect_write"),
+        PROPERTY_RATEPLAN_READ("property_rateplan_read"),
         PLM_PART_READ("plm_part_read"),
         PLM_PART_WRITE("plm_part_write"),
         PLM_BOMLINE_READ("plm_bomline_read"),

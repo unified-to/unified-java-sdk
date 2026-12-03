@@ -39,7 +39,7 @@ The samples below show how a published SDK artifact is used:
 
 Gradle:
 ```groovy
-implementation 'to.unified:unified-java-sdk:0.50.35'
+implementation 'to.unified:unified-java-sdk:0.50.36'
 ```
 
 Maven:
@@ -47,7 +47,7 @@ Maven:
 <dependency>
     <groupId>to.unified</groupId>
     <artifactId>unified-java-sdk</artifactId>
-    <version>0.50.35</version>
+    <version>0.50.36</version>
 </dependency>
 ```
 
@@ -99,7 +99,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("2ef93f90-f827-49bf-839a-8d9ef4343c97")
+                    .id("d260f6c8-66cb-4b12-9c4e-4adc667c0621")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -111,7 +111,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-17T13:59:47.789Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-17T19:40:30.900Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -158,7 +158,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("2ef93f90-f827-49bf-839a-8d9ef4343c97")
+                    .id("d260f6c8-66cb-4b12-9c4e-4adc667c0621")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -170,7 +170,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-17T13:59:47.789Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-17T19:40:30.900Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -2597,6 +2597,7 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [getPropertyListing](docs/sdks/property/README.md#getpropertylisting) - Retrieve a listing
 * [getPropertyPayment](docs/sdks/property/README.md#getpropertypayment) - Retrieve a payment
 * [getPropertyProspect](docs/sdks/property/README.md#getpropertyprospect) - Retrieve a prospect
+* [getPropertyRateplan](docs/sdks/property/README.md#getpropertyrateplan) - Retrieve a rateplan
 * [getPropertyReservation](docs/sdks/property/README.md#getpropertyreservation) - Retrieve a reservation
 * [getPropertyResident](docs/sdks/property/README.md#getpropertyresident) - Retrieve a resident
 * [getPropertyReview](docs/sdks/property/README.md#getpropertyreview) - Retrieve a review
@@ -2613,6 +2614,7 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [listPropertyListings](docs/sdks/property/README.md#listpropertylistings) - List all listings
 * [listPropertyPayments](docs/sdks/property/README.md#listpropertypayments) - List all payments
 * [listPropertyProspects](docs/sdks/property/README.md#listpropertyprospects) - List all prospects
+* [listPropertyRateplans](docs/sdks/property/README.md#listpropertyrateplans) - List all rateplans
 * [listPropertyReservations](docs/sdks/property/README.md#listpropertyreservations) - List all reservations
 * [listPropertyResidents](docs/sdks/property/README.md#listpropertyresidents) - List all residents
 * [listPropertyReviews](docs/sdks/property/README.md#listpropertyreviews) - List all reviews
@@ -2731,6 +2733,11 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 ### [Rate](docs/sdks/rate/README.md)
 
 * [createShippingRate](docs/sdks/rate/README.md#createshippingrate) - Create a rate
+
+### [Rateplan](docs/sdks/rateplan/README.md)
+
+* [getPropertyRateplan](docs/sdks/rateplan/README.md#getpropertyrateplan) - Retrieve a rateplan
+* [listPropertyRateplans](docs/sdks/rateplan/README.md#listpropertyrateplans) - List all rateplans
 
 ### [Record](docs/sdks/record/README.md)
 
@@ -3542,7 +3549,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("2ef93f90-f827-49bf-839a-8d9ef4343c97")
+                    .id("d260f6c8-66cb-4b12-9c4e-4adc667c0621")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3554,7 +3561,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-17T13:59:47.789Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-17T19:40:30.900Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3602,7 +3609,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("2ef93f90-f827-49bf-839a-8d9ef4343c97")
+                    .id("d260f6c8-66cb-4b12-9c4e-4adc667c0621")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3614,7 +3621,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-17T13:59:47.789Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-17T19:40:30.900Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3681,7 +3688,7 @@ public class Application {
                         .currency("CAD")
                         .customerDefinedCode("6170")
                         .description("Comedo vilitas harum cupiditate animus quo iste.")
-                        .id("2ef93f90-f827-49bf-839a-8d9ef4343c97")
+                        .id("d260f6c8-66cb-4b12-9c4e-4adc667c0621")
                         .isPayable(false)
                         .metadata(List.of())
                         .name("Savings Account")
@@ -3693,7 +3700,7 @@ public class Application {
                                 .originalType("peccatus")
                                 .build()))
                         .type(Type.ACCOUNTS_RECEIVABLE)
-                        .updatedAt(OffsetDateTime.parse("2023-08-17T13:59:47.789Z"))
+                        .updatedAt(OffsetDateTime.parse("2023-08-17T19:40:30.900Z"))
                         .build())
                     .connectionId("<id>")
                     .build();
@@ -3848,7 +3855,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("2ef93f90-f827-49bf-839a-8d9ef4343c97")
+                    .id("d260f6c8-66cb-4b12-9c4e-4adc667c0621")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3860,7 +3867,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-17T13:59:47.789Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-17T19:40:30.900Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
