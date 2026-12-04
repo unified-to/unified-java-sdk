@@ -116,6 +116,14 @@ public class WorkspaceIntegrationOutput {
     private String refreshUrl;
 
     /**
+     * every permission the integration offered when `permissions` was last saved; permissions added since
+     * are new to this workspace
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("reviewed_permissions")
+    private List<PropertyWorkspaceIntegrationReviewedPermissions> reviewedPermissions;
+
+    /**
      * the ID of the SecretsManager object
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -179,6 +187,7 @@ public class WorkspaceIntegrationOutput {
             @JsonProperty("permissions") @Nullable List<PropertyWorkspaceIntegrationPermissions> permissions,
             @JsonProperty("prompt_region") @Nullable Boolean promptRegion,
             @JsonProperty("refresh_url") @Nullable String refreshUrl,
+            @JsonProperty("reviewed_permissions") @Nullable List<PropertyWorkspaceIntegrationReviewedPermissions> reviewedPermissions,
             @JsonProperty("secretsmanager_id") @Nullable String secretsmanagerId,
             @JsonProperty("secretsmanager_key") @Nullable String secretsmanagerKey,
             @JsonProperty("success_redirect") @Nullable String successRedirect,
@@ -204,6 +213,7 @@ public class WorkspaceIntegrationOutput {
         this.permissions = permissions;
         this.promptRegion = promptRegion;
         this.refreshUrl = refreshUrl;
+        this.reviewedPermissions = reviewedPermissions;
         this.secretsmanagerId = secretsmanagerId;
         this.secretsmanagerKey = secretsmanagerKey;
         this.successRedirect = successRedirect;
@@ -223,7 +233,7 @@ public class WorkspaceIntegrationOutput {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<String> apiUrl() {
@@ -310,6 +320,14 @@ public class WorkspaceIntegrationOutput {
 
     public Optional<String> refreshUrl() {
         return Optional.ofNullable(this.refreshUrl);
+    }
+
+    /**
+     * every permission the integration offered when `permissions` was last saved; permissions added since
+     * are new to this workspace
+     */
+    public Optional<List<PropertyWorkspaceIntegrationReviewedPermissions>> reviewedPermissions() {
+        return Optional.ofNullable(this.reviewedPermissions);
     }
 
     /**
@@ -480,6 +498,16 @@ public class WorkspaceIntegrationOutput {
 
 
     /**
+     * every permission the integration offered when `permissions` was last saved; permissions added since
+     * are new to this workspace
+     */
+    public WorkspaceIntegrationOutput withReviewedPermissions(@Nullable List<PropertyWorkspaceIntegrationReviewedPermissions> reviewedPermissions) {
+        this.reviewedPermissions = reviewedPermissions;
+        return this;
+    }
+
+
+    /**
      * the ID of the SecretsManager object
      */
     public WorkspaceIntegrationOutput withSecretsmanagerId(@Nullable String secretsmanagerId) {
@@ -563,6 +591,7 @@ public class WorkspaceIntegrationOutput {
             Utils.enhancedDeepEquals(this.permissions, other.permissions) &&
             Utils.enhancedDeepEquals(this.promptRegion, other.promptRegion) &&
             Utils.enhancedDeepEquals(this.refreshUrl, other.refreshUrl) &&
+            Utils.enhancedDeepEquals(this.reviewedPermissions, other.reviewedPermissions) &&
             Utils.enhancedDeepEquals(this.secretsmanagerId, other.secretsmanagerId) &&
             Utils.enhancedDeepEquals(this.secretsmanagerKey, other.secretsmanagerKey) &&
             Utils.enhancedDeepEquals(this.successRedirect, other.successRedirect) &&
@@ -580,9 +609,9 @@ public class WorkspaceIntegrationOutput {
             createdAt, environment, failureRedirect,
             id, integrationType, isActive,
             overridenScopes, permissions, promptRegion,
-            refreshUrl, secretsmanagerId, secretsmanagerKey,
-            successRedirect, tokenUrl, updatedAt,
-            useUnifiedRedirect, workspaceId);
+            refreshUrl, reviewedPermissions, secretsmanagerId,
+            secretsmanagerKey, successRedirect, tokenUrl,
+            updatedAt, useUnifiedRedirect, workspaceId);
     }
     
     @Override
@@ -604,6 +633,7 @@ public class WorkspaceIntegrationOutput {
                 "permissions", permissions,
                 "promptRegion", promptRegion,
                 "refreshUrl", refreshUrl,
+                "reviewedPermissions", reviewedPermissions,
                 "secretsmanagerId", secretsmanagerId,
                 "secretsmanagerKey", secretsmanagerKey,
                 "successRedirect", successRedirect,
@@ -647,6 +677,8 @@ public class WorkspaceIntegrationOutput {
         private Boolean promptRegion;
 
         private String refreshUrl;
+
+        private List<PropertyWorkspaceIntegrationReviewedPermissions> reviewedPermissions;
 
         private String secretsmanagerId;
 
@@ -769,6 +801,15 @@ public class WorkspaceIntegrationOutput {
         }
 
         /**
+         * every permission the integration offered when `permissions` was last saved; permissions added since
+         * are new to this workspace
+         */
+        public Builder reviewedPermissions(@Nullable List<PropertyWorkspaceIntegrationReviewedPermissions> reviewedPermissions) {
+            this.reviewedPermissions = reviewedPermissions;
+            return this;
+        }
+
+        /**
          * the ID of the SecretsManager object
          */
         public Builder secretsmanagerId(@Nullable String secretsmanagerId) {
@@ -826,9 +867,9 @@ public class WorkspaceIntegrationOutput {
                 createdAt, environment, failureRedirect,
                 id, integrationType, isActive,
                 overridenScopes, permissions, promptRegion,
-                refreshUrl, secretsmanagerId, secretsmanagerKey,
-                successRedirect, tokenUrl, updatedAt,
-                useUnifiedRedirect, workspaceId);
+                refreshUrl, reviewedPermissions, secretsmanagerId,
+                secretsmanagerKey, successRedirect, tokenUrl,
+                updatedAt, useUnifiedRedirect, workspaceId);
         }
 
 
