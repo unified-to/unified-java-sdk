@@ -28,6 +28,7 @@ public class SocialMediaType {
     public static final SocialMediaType PHOTO = new SocialMediaType("PHOTO");
     public static final SocialMediaType VIDEO = new SocialMediaType("VIDEO");
     public static final SocialMediaType GIF = new SocialMediaType("GIF");
+    public static final SocialMediaType DOCUMENT = new SocialMediaType("DOCUMENT");
     public static final SocialMediaType OTHER = new SocialMediaType("OTHER");
 
     // This map will grow whenever a Color gets created with a new
@@ -105,6 +106,7 @@ public class SocialMediaType {
         map.put("PHOTO", PHOTO);
         map.put("VIDEO", VIDEO);
         map.put("GIF", GIF);
+        map.put("DOCUMENT", DOCUMENT);
         map.put("OTHER", OTHER);
         return map;
     }
@@ -114,6 +116,7 @@ public class SocialMediaType {
         map.put("PHOTO", SocialMediaTypeEnum.PHOTO);
         map.put("VIDEO", SocialMediaTypeEnum.VIDEO);
         map.put("GIF", SocialMediaTypeEnum.GIF);
+        map.put("DOCUMENT", SocialMediaTypeEnum.DOCUMENT);
         map.put("OTHER", SocialMediaTypeEnum.OTHER);
         return map;
     }
@@ -124,6 +127,7 @@ public class SocialMediaType {
         PHOTO("PHOTO"),
         VIDEO("VIDEO"),
         GIF("GIF"),
+        DOCUMENT("DOCUMENT"),
         OTHER("OTHER"),;
 
         private final String value;

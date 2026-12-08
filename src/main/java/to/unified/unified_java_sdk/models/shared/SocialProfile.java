@@ -117,6 +117,13 @@ public class SocialProfile {
     private String phone;
 
     /**
+     * The social network the profile belongs to
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("platform")
+    private SocialProfilePlatform platform;
+
+    /**
      * Raw data from integration
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -167,6 +174,7 @@ public class SocialProfile {
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
             @JsonProperty("phone") @Nullable String phone,
+            @JsonProperty("platform") @Nullable SocialProfilePlatform platform,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt,
             @JsonProperty("url") @Nullable String url,
@@ -186,6 +194,7 @@ public class SocialProfile {
         this.name = name;
         this.parentId = parentId;
         this.phone = phone;
+        this.platform = platform;
         this.raw = raw;
         this.updatedAt = updatedAt;
         this.url = url;
@@ -200,7 +209,7 @@ public class SocialProfile {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -296,6 +305,13 @@ public class SocialProfile {
      */
     public Optional<String> phone() {
         return Optional.ofNullable(this.phone);
+    }
+
+    /**
+     * The social network the profile belongs to
+     */
+    public Optional<SocialProfilePlatform> platform() {
+        return Optional.ofNullable(this.platform);
     }
 
     /**
@@ -462,6 +478,15 @@ public class SocialProfile {
 
 
     /**
+     * The social network the profile belongs to
+     */
+    public SocialProfile withPlatform(@Nullable SocialProfilePlatform platform) {
+        this.platform = platform;
+        return this;
+    }
+
+
+    /**
      * Raw data from integration
      */
     public SocialProfile withRaw(@Nullable Map<String, Object> raw) {
@@ -530,6 +555,7 @@ public class SocialProfile {
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
             Utils.enhancedDeepEquals(this.phone, other.phone) &&
+            Utils.enhancedDeepEquals(this.platform, other.platform) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt) &&
             Utils.enhancedDeepEquals(this.url, other.url) &&
@@ -544,9 +570,9 @@ public class SocialProfile {
             createdAt, description, id,
             isPrivate, isVerified, location,
             metadata, metrics, name,
-            parentId, phone, raw,
-            updatedAt, url, username,
-            websiteUrl);
+            parentId, phone, platform,
+            raw, updatedAt, url,
+            username, websiteUrl);
     }
     
     @Override
@@ -566,6 +592,7 @@ public class SocialProfile {
                 "name", name,
                 "parentId", parentId,
                 "phone", phone,
+                "platform", platform,
                 "raw", raw,
                 "updatedAt", updatedAt,
                 "url", url,
@@ -603,6 +630,8 @@ public class SocialProfile {
         private String parentId;
 
         private String phone;
+
+        private SocialProfilePlatform platform;
 
         private Map<String, Object> raw;
 
@@ -728,6 +757,14 @@ public class SocialProfile {
         }
 
         /**
+         * The social network the profile belongs to
+         */
+        public Builder platform(@Nullable SocialProfilePlatform platform) {
+            this.platform = platform;
+            return this;
+        }
+
+        /**
          * Raw data from integration
          */
         public Builder raw(@Nullable Map<String, Object> raw) {
@@ -773,9 +810,9 @@ public class SocialProfile {
                 createdAt, description, id,
                 isPrivate, isVerified, location,
                 metadata, metrics, name,
-                parentId, phone, raw,
-                updatedAt, url, username,
-                websiteUrl);
+                parentId, phone, platform,
+                raw, updatedAt, url,
+                username, websiteUrl);
         }
 
     }

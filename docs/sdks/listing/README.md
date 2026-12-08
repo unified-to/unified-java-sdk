@@ -70,7 +70,7 @@ public class Application {
                     .currency("USD")
                     .description("Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.")
                     .houseRules("No smoking. No parties or events.")
-                    .id("a741f61c-356f-47b6-858d-327890fa71a5")
+                    .id("53ae5efa-24cc-429c-bf34-e8fbfe77eed4")
                     .imageUrls(List.of(
                         "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                         "https://picsum.photos/seed/nH6zsBCr/1004/2259"))
@@ -86,7 +86,7 @@ public class Application {
                     .startPriceAmount(470d)
                     .timezone("America/Los_Angeles")
                     .type(PropertyListingType.ROOM)
-                    .updatedAt(OffsetDateTime.parse("2026-10-11T22:50:20.927Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-14T21:00:11.376Z"))
                     .webUrl("https://oval-junior.info")
                     .build())
                 .connectionId("<id>")
@@ -293,7 +293,7 @@ public class Application {
                     .currency("USD")
                     .description("Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.")
                     .houseRules("No smoking. No parties or events.")
-                    .id("ca22e6f1-3d05-4d18-9ee6-fbff1e922e96")
+                    .id("b6390fe1-a14d-4f84-a143-b0a857cdb61e")
                     .imageUrls(List.of(
                         "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                         "https://picsum.photos/seed/nH6zsBCr/1004/2259"))
@@ -309,7 +309,7 @@ public class Application {
                     .startPriceAmount(470d)
                     .timezone("America/Los_Angeles")
                     .type(PropertyListingType.ROOM)
-                    .updatedAt(OffsetDateTime.parse("2026-10-11T22:50:20.941Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-14T21:00:11.388Z"))
                     .webUrl("https://oval-junior.info")
                     .build())
                 .connectionId("<id>")
@@ -458,7 +458,7 @@ public class Application {
                     .currency("USD")
                     .description("Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.")
                     .houseRules("No smoking. No parties or events.")
-                    .id("ca22e6f1-3d05-4d18-9ee6-fbff1e922e96")
+                    .id("b6390fe1-a14d-4f84-a143-b0a857cdb61e")
                     .imageUrls(List.of(
                         "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                         "https://picsum.photos/seed/nH6zsBCr/1004/2259"))
@@ -474,7 +474,7 @@ public class Application {
                     .startPriceAmount(470d)
                     .timezone("America/Los_Angeles")
                     .type(PropertyListingType.ROOM)
-                    .updatedAt(OffsetDateTime.parse("2026-10-11T22:50:20.941Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-14T21:00:11.388Z"))
                     .webUrl("https://oval-junior.info")
                     .build())
                 .connectionId("<id>")

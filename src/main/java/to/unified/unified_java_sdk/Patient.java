@@ -13,6 +13,9 @@ import to.unified.unified_java_sdk.models.operations.CreateHealthcarePatientResp
 import to.unified.unified_java_sdk.models.operations.GetFhirPatientRequest;
 import to.unified.unified_java_sdk.models.operations.GetFhirPatientRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetFhirPatientResponse;
+import to.unified.unified_java_sdk.models.operations.GetHealthcarePatientRecordRequest;
+import to.unified.unified_java_sdk.models.operations.GetHealthcarePatientRecordRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetHealthcarePatientRecordResponse;
 import to.unified.unified_java_sdk.models.operations.GetHealthcarePatientRequest;
 import to.unified.unified_java_sdk.models.operations.GetHealthcarePatientRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetHealthcarePatientResponse;
@@ -31,6 +34,7 @@ import to.unified.unified_java_sdk.models.operations.UpdateHealthcarePatientResp
 import to.unified.unified_java_sdk.operations.CreateHealthcarePatient;
 import to.unified.unified_java_sdk.operations.GetFhirPatient;
 import to.unified.unified_java_sdk.operations.GetHealthcarePatient;
+import to.unified.unified_java_sdk.operations.GetHealthcarePatientRecord;
 import to.unified.unified_java_sdk.operations.ListFhirPatients;
 import to.unified.unified_java_sdk.operations.ListHealthcarePatients;
 import to.unified.unified_java_sdk.operations.PatchHealthcarePatient;
@@ -184,6 +188,73 @@ public class Patient {
     public GetHealthcarePatientResponse getHealthcarePatient(@Nonnull GetHealthcarePatientRequest request, @Nullable Options options) {
         RequestOperation<GetHealthcarePatientRequest, GetHealthcarePatientResponse> operation
               = new GetHealthcarePatient.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Retrieve a patient's record
+     * 
+     * <p>Returns the patient and their encounters, conditions, allergies, medications, observations,
+     * immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one
+     * response. Each object type is read with its own list endpoint (`patient_id` filter), which is billed
+     * and logged as a separate API call; this endpoint adds no call of its own. Each object type is read
+     * up to 500 items, in at most 10 pages.
+     * 
+     * <p>An object type that the integration doesn't support, that the connection may not read, that was cut
+     * off or that failed is listed in `issues` instead of failing the request. `updated_gte`, `start_gte`
+     * and `end_lt` only filter the object types whose integration supports that filter on its list
+     * endpoint; the other object types are returned unfiltered.
+     * 
+     * @return The call builder
+     */
+    public GetHealthcarePatientRecordRequestBuilder getHealthcarePatientRecord() {
+        return new GetHealthcarePatientRecordRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a patient's record
+     * 
+     * <p>Returns the patient and their encounters, conditions, allergies, medications, observations,
+     * immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one
+     * response. Each object type is read with its own list endpoint (`patient_id` filter), which is billed
+     * and logged as a separate API call; this endpoint adds no call of its own. Each object type is read
+     * up to 500 items, in at most 10 pages.
+     * 
+     * <p>An object type that the integration doesn't support, that the connection may not read, that was cut
+     * off or that failed is listed in `issues` instead of failing the request. `updated_gte`, `start_gte`
+     * and `end_lt` only filter the object types whose integration supports that filter on its list
+     * endpoint; the other object types are returned unfiltered.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetHealthcarePatientRecordResponse getHealthcarePatientRecord(@Nonnull GetHealthcarePatientRecordRequest request) {
+        return getHealthcarePatientRecord(request, null);
+    }
+
+    /**
+     * Retrieve a patient's record
+     * 
+     * <p>Returns the patient and their encounters, conditions, allergies, medications, observations,
+     * immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one
+     * response. Each object type is read with its own list endpoint (`patient_id` filter), which is billed
+     * and logged as a separate API call; this endpoint adds no call of its own. Each object type is read
+     * up to 500 items, in at most 10 pages.
+     * 
+     * <p>An object type that the integration doesn't support, that the connection may not read, that was cut
+     * off or that failed is listed in `issues` instead of failing the request. `updated_gte`, `start_gte`
+     * and `end_lt` only filter the object types whose integration supports that filter on its list
+     * endpoint; the other object types are returned unfiltered.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetHealthcarePatientRecordResponse getHealthcarePatientRecord(@Nonnull GetHealthcarePatientRecordRequest request, @Nullable Options options) {
+        RequestOperation<GetHealthcarePatientRecordRequest, GetHealthcarePatientRecordResponse> operation
+              = new GetHealthcarePatientRecord.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

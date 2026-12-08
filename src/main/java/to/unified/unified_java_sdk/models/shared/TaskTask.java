@@ -106,6 +106,13 @@ public class TaskTask {
     @JsonProperty("notes")
     private String notes;
 
+    /**
+     * The integration's original status, e.g. a custom workflow status
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("original_status")
+    private String originalStatus;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("parent_id")
@@ -203,6 +210,7 @@ public class TaskTask {
             @JsonProperty("metadata") @Nullable List<TaskMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("notes") @Nullable String notes,
+            @JsonProperty("original_status") @Nullable String originalStatus,
             @JsonProperty("parent_id") @Nullable String parentId,
             @JsonProperty("priority") @Nullable String priority,
             @JsonProperty("progress") @Nullable Double progress,
@@ -231,6 +239,7 @@ public class TaskTask {
         this.metadata = metadata;
         this.name = name;
         this.notes = notes;
+        this.originalStatus = originalStatus;
         this.parentId = parentId;
         this.priority = priority;
         this.progress = progress;
@@ -257,7 +266,7 @@ public class TaskTask {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<List<String>> assignedUserIds() {
@@ -336,6 +345,13 @@ public class TaskTask {
 
     public Optional<String> notes() {
         return Optional.ofNullable(this.notes);
+    }
+
+    /**
+     * The integration's original status, e.g. a custom workflow status
+     */
+    public Optional<String> originalStatus() {
+        return Optional.ofNullable(this.originalStatus);
     }
 
     public Optional<String> parentId() {
@@ -521,6 +537,15 @@ public class TaskTask {
     }
 
 
+    /**
+     * The integration's original status, e.g. a custom workflow status
+     */
+    public TaskTask withOriginalStatus(@Nullable String originalStatus) {
+        this.originalStatus = originalStatus;
+        return this;
+    }
+
+
     public TaskTask withParentId(@Nullable String parentId) {
         this.parentId = parentId;
         return this;
@@ -645,6 +670,7 @@ public class TaskTask {
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
+            Utils.enhancedDeepEquals(this.originalStatus, other.originalStatus) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
             Utils.enhancedDeepEquals(this.priority, other.priority) &&
             Utils.enhancedDeepEquals(this.progress, other.progress) &&
@@ -668,12 +694,12 @@ public class TaskTask {
             createdAt, creatorUserId, dueAt,
             endAt, followerUserIds, groupIds,
             hasChildren, id, metadata,
-            name, notes, parentId,
-            priority, progress, projectId,
-            raw, startAt, status,
-            storyPoints, tags, timeSpent,
-            timeSpentUnit, type, updatedAt,
-            url);
+            name, notes, originalStatus,
+            parentId, priority, progress,
+            projectId, raw, startAt,
+            status, storyPoints, tags,
+            timeSpent, timeSpentUnit, type,
+            updatedAt, url);
     }
     
     @Override
@@ -693,6 +719,7 @@ public class TaskTask {
                 "metadata", metadata,
                 "name", name,
                 "notes", notes,
+                "originalStatus", originalStatus,
                 "parentId", parentId,
                 "priority", priority,
                 "progress", progress,
@@ -739,6 +766,8 @@ public class TaskTask {
         private String name;
 
         private String notes;
+
+        private String originalStatus;
 
         private String parentId;
 
@@ -864,6 +893,14 @@ public class TaskTask {
             return this;
         }
 
+        /**
+         * The integration's original status, e.g. a custom workflow status
+         */
+        public Builder originalStatus(@Nullable String originalStatus) {
+            this.originalStatus = originalStatus;
+            return this;
+        }
+
         public Builder parentId(@Nullable String parentId) {
             this.parentId = parentId;
             return this;
@@ -956,12 +993,12 @@ public class TaskTask {
                 createdAt, creatorUserId, dueAt,
                 endAt, followerUserIds, groupIds,
                 hasChildren, id, metadata,
-                name, notes, parentId,
-                priority, progress, projectId,
-                raw, startAt, status,
-                storyPoints, tags, timeSpent,
-                timeSpentUnit, type, updatedAt,
-                url);
+                name, notes, originalStatus,
+                parentId, priority, progress,
+                projectId, raw, startAt,
+                status, storyPoints, tags,
+                timeSpent, timeSpentUnit, type,
+                updatedAt, url);
         }
 
     }

@@ -31,7 +31,11 @@ public enum UpdateUcCallQueryParamFields {
     COST_AMOUNT("cost_amount"),
     CURRENCY("currency"),
     PARENT_ID("parent_id"),
-    INSTRUCTIONS("instructions");
+    INSTRUCTIONS("instructions"),
+    QUEUE_IDENTIFIER("queue_identifier"),
+    DISPOSITION("disposition"),
+    NOTES("notes"),
+    TAGS("tags");
 
     @JsonValue
     private final String value;

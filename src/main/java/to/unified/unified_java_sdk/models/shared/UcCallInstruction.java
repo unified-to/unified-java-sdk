@@ -77,6 +77,13 @@ public class UcCallInstruction {
     @JsonProperty("user_phone")
     private String userPhone;
 
+    /**
+     * SAY: integration voice name (e.g. Polly.Joanna, Mariana), passed to the integration as-is
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("voice")
+    private String voice;
+
     @JsonCreator
     public UcCallInstruction(
             @JsonProperty("audio_url") @Nullable String audioUrl,
@@ -87,7 +94,8 @@ public class UcCallInstruction {
             @JsonProperty("text") @Nullable String text,
             @JsonProperty("timeout_seconds") @Nullable Double timeoutSeconds,
             @JsonProperty("type") @Nonnull UcCallInstructionType type,
-            @JsonProperty("user_phone") @Nullable String userPhone) {
+            @JsonProperty("user_phone") @Nullable String userPhone,
+            @JsonProperty("voice") @Nullable String voice) {
         this.audioUrl = audioUrl;
         this.language = language;
         this.seconds = seconds;
@@ -98,13 +106,15 @@ public class UcCallInstruction {
         this.type = Optional.ofNullable(type)
             .orElseThrow(() -> new IllegalArgumentException("type cannot be null"));
         this.userPhone = userPhone;
+        this.voice = voice;
     }
     
     public UcCallInstruction(
             @Nonnull UcCallInstructionType type) {
         this(null, null, null,
             null, null, null,
-            null, type, null);
+            null, type, null,
+            null);
     }
 
     /**
@@ -165,6 +175,13 @@ public class UcCallInstruction {
      */
     public Optional<String> userPhone() {
         return Optional.ofNullable(this.userPhone);
+    }
+
+    /**
+     * SAY: integration voice name (e.g. Polly.Joanna, Mariana), passed to the integration as-is
+     */
+    public Optional<String> voice() {
+        return Optional.ofNullable(this.voice);
     }
 
     public static Builder builder() {
@@ -250,6 +267,15 @@ public class UcCallInstruction {
     }
 
 
+    /**
+     * SAY: integration voice name (e.g. Polly.Joanna, Mariana), passed to the integration as-is
+     */
+    public UcCallInstruction withVoice(@Nullable String voice) {
+        this.voice = voice;
+        return this;
+    }
+
+
     @Override
     public boolean equals(java.lang.Object o) {
         if (this == o) {
@@ -268,7 +294,8 @@ public class UcCallInstruction {
             Utils.enhancedDeepEquals(this.text, other.text) &&
             Utils.enhancedDeepEquals(this.timeoutSeconds, other.timeoutSeconds) &&
             Utils.enhancedDeepEquals(this.type, other.type) &&
-            Utils.enhancedDeepEquals(this.userPhone, other.userPhone);
+            Utils.enhancedDeepEquals(this.userPhone, other.userPhone) &&
+            Utils.enhancedDeepEquals(this.voice, other.voice);
     }
     
     @Override
@@ -276,7 +303,8 @@ public class UcCallInstruction {
         return Utils.enhancedHash(
             audioUrl, language, seconds,
             sipUri, telephone, text,
-            timeoutSeconds, type, userPhone);
+            timeoutSeconds, type, userPhone,
+            voice);
     }
     
     @Override
@@ -290,7 +318,8 @@ public class UcCallInstruction {
                 "text", text,
                 "timeoutSeconds", timeoutSeconds,
                 "type", type,
-                "userPhone", userPhone);
+                "userPhone", userPhone,
+                "voice", voice);
     }
 
     @SuppressWarnings("UnusedReturnValue")
@@ -313,6 +342,8 @@ public class UcCallInstruction {
         private UcCallInstructionType type;
 
         private String userPhone;
+
+        private String voice;
 
         private Builder() {
           // force use of static builder() method
@@ -387,11 +418,20 @@ public class UcCallInstruction {
             return this;
         }
 
+        /**
+         * SAY: integration voice name (e.g. Polly.Joanna, Mariana), passed to the integration as-is
+         */
+        public Builder voice(@Nullable String voice) {
+            this.voice = voice;
+            return this;
+        }
+
         public UcCallInstruction build() {
             return new UcCallInstruction(
                 audioUrl, language, seconds,
                 sipUri, telephone, text,
-                timeoutSeconds, type, userPhone);
+                timeoutSeconds, type, userPhone,
+                voice);
         }
 
     }

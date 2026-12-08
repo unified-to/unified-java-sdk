@@ -24,4 +24,5 @@ SocialPostStatus custom = SocialPostStatus.of("custom_value");
 | `REJECTED`   | REJECTED     |
 | `PROCESSING` | PROCESSING   |
 | `DELETED`    | DELETED      |
+| `FAILED`     | FAILED       |
 | `OTHER`      | OTHER        |

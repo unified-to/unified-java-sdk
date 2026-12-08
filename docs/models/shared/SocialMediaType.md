@@ -16,9 +16,10 @@ SocialMediaType custom = SocialMediaType.of("custom_value");
 
 ## Values
 
-| Name    | Value   |
-| ------- | ------- |
-| `PHOTO` | PHOTO   |
-| `VIDEO` | VIDEO   |
-| `GIF`   | GIF     |
-| `OTHER` | OTHER   |
+| Name       | Value      |
+| ---------- | ---------- |
+| `PHOTO`    | PHOTO      |
+| `VIDEO`    | VIDEO      |
+| `GIF`      | GIF        |
+| `DOCUMENT` | DOCUMENT   |
+| `OTHER`    | OTHER      |

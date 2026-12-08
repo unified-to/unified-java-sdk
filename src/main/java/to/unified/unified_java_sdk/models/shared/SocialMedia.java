@@ -46,6 +46,13 @@ public class SocialMedia {
     private Double position;
 
     /**
+     * Thumbnail or cover image URL for video media
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("thumbnail_url")
+    private String thumbnailUrl;
+
+    /**
      * Type of media
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -71,6 +78,7 @@ public class SocialMedia {
             @JsonProperty("height") @Nullable Double height,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("position") @Nullable Double position,
+            @JsonProperty("thumbnail_url") @Nullable String thumbnailUrl,
             @JsonProperty("type") @Nullable SocialMediaType type,
             @JsonProperty("url") @Nonnull String url,
             @JsonProperty("width") @Nullable Double width) {
@@ -78,6 +86,7 @@ public class SocialMedia {
         this.height = height;
         this.id = id;
         this.position = position;
+        this.thumbnailUrl = thumbnailUrl;
         this.type = type;
         this.url = Optional.ofNullable(url)
             .orElseThrow(() -> new IllegalArgumentException("url cannot be null"));
@@ -87,8 +96,8 @@ public class SocialMedia {
     public SocialMedia(
             @Nonnull String url) {
         this(null, null, null,
-            null, null, url,
-            null);
+            null, null, null,
+            url, null);
     }
 
     /**
@@ -117,6 +126,13 @@ public class SocialMedia {
      */
     public Optional<Double> position() {
         return Optional.ofNullable(this.position);
+    }
+
+    /**
+     * Thumbnail or cover image URL for video media
+     */
+    public Optional<String> thumbnailUrl() {
+        return Optional.ofNullable(this.thumbnailUrl);
     }
 
     /**
@@ -182,6 +198,15 @@ public class SocialMedia {
 
 
     /**
+     * Thumbnail or cover image URL for video media
+     */
+    public SocialMedia withThumbnailUrl(@Nullable String thumbnailUrl) {
+        this.thumbnailUrl = thumbnailUrl;
+        return this;
+    }
+
+
+    /**
      * Type of media
      */
     public SocialMedia withType(@Nullable SocialMediaType type) {
@@ -222,6 +247,7 @@ public class SocialMedia {
             Utils.enhancedDeepEquals(this.height, other.height) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.position, other.position) &&
+            Utils.enhancedDeepEquals(this.thumbnailUrl, other.thumbnailUrl) &&
             Utils.enhancedDeepEquals(this.type, other.type) &&
             Utils.enhancedDeepEquals(this.url, other.url) &&
             Utils.enhancedDeepEquals(this.width, other.width);
@@ -231,8 +257,8 @@ public class SocialMedia {
     public int hashCode() {
         return Utils.enhancedHash(
             alt, height, id,
-            position, type, url,
-            width);
+            position, thumbnailUrl, type,
+            url, width);
     }
     
     @Override
@@ -242,6 +268,7 @@ public class SocialMedia {
                 "height", height,
                 "id", id,
                 "position", position,
+                "thumbnailUrl", thumbnailUrl,
                 "type", type,
                 "url", url,
                 "width", width);
@@ -257,6 +284,8 @@ public class SocialMedia {
         private String id;
 
         private Double position;
+
+        private String thumbnailUrl;
 
         private SocialMediaType type;
 
@@ -301,6 +330,14 @@ public class SocialMedia {
         }
 
         /**
+         * Thumbnail or cover image URL for video media
+         */
+        public Builder thumbnailUrl(@Nullable String thumbnailUrl) {
+            this.thumbnailUrl = thumbnailUrl;
+            return this;
+        }
+
+        /**
          * Type of media
          */
         public Builder type(@Nullable SocialMediaType type) {
@@ -327,8 +364,8 @@ public class SocialMedia {
         public SocialMedia build() {
             return new SocialMedia(
                 alt, height, id,
-                position, type, url,
-                width);
+                position, thumbnailUrl, type,
+                url, width);
         }
 
     }

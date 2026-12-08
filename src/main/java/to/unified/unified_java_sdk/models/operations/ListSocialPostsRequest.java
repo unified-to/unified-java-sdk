@@ -23,6 +23,12 @@ public class ListSocialPostsRequest {
     private String connectionId;
 
     /**
+     * Posts published (or scheduled to publish) before this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @SpeakeasyMetadata("queryParam:style=form,explode=true,name=end_lt")
+    private String endLt;
+
+    /**
      * Fields to return
      */
     @SpeakeasyMetadata("queryParam:style=form,explode=true,name=fields")
@@ -65,6 +71,21 @@ public class ListSocialPostsRequest {
     private String sort;
 
     /**
+     * Posts published (or scheduled to publish) at or after this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+     * format)
+     */
+    @SpeakeasyMetadata("queryParam:style=form,explode=true,name=start_gte")
+    private String startGte;
+
+
+    @SpeakeasyMetadata("queryParam:style=form,explode=true,name=status")
+    private String status;
+
+
+    @SpeakeasyMetadata("queryParam:style=form,explode=true,name=type")
+    private String type;
+
+    /**
      * Return only results whose updated date is equal or greater to this value (ISO-8601 /
      * YYYY-MM-DDTHH:MM:SSZ format)
      */
@@ -74,6 +95,7 @@ public class ListSocialPostsRequest {
     @JsonCreator
     public ListSocialPostsRequest(
             @Nonnull String connectionId,
+            @Nullable String endLt,
             @Nullable List<ListSocialPostsQueryParamFields> fields,
             @Nullable Double limit,
             @Nullable Double offset,
@@ -82,9 +104,13 @@ public class ListSocialPostsRequest {
             @Nullable String query,
             @Nullable String raw,
             @Nullable String sort,
+            @Nullable String startGte,
+            @Nullable String status,
+            @Nullable String type,
             @Nullable String updatedGte) {
         this.connectionId = Optional.ofNullable(connectionId)
             .orElseThrow(() -> new IllegalArgumentException("connectionId cannot be null"));
+        this.endLt = endLt;
         this.fields = fields;
         this.limit = limit;
         this.offset = offset;
@@ -93,6 +119,9 @@ public class ListSocialPostsRequest {
         this.query = query;
         this.raw = raw;
         this.sort = sort;
+        this.startGte = startGte;
+        this.status = status;
+        this.type = type;
         this.updatedGte = updatedGte;
     }
     
@@ -101,7 +130,8 @@ public class ListSocialPostsRequest {
         this(connectionId, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null, null,
+            null, null);
     }
 
     /**
@@ -109,6 +139,13 @@ public class ListSocialPostsRequest {
      */
     public String connectionId() {
         return this.connectionId;
+    }
+
+    /**
+     * Posts published (or scheduled to publish) before this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<String> endLt() {
+        return Optional.ofNullable(this.endLt);
     }
 
     /**
@@ -158,6 +195,22 @@ public class ListSocialPostsRequest {
     }
 
     /**
+     * Posts published (or scheduled to publish) at or after this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+     * format)
+     */
+    public Optional<String> startGte() {
+        return Optional.ofNullable(this.startGte);
+    }
+
+    public Optional<String> status() {
+        return Optional.ofNullable(this.status);
+    }
+
+    public Optional<String> type() {
+        return Optional.ofNullable(this.type);
+    }
+
+    /**
      * Return only results whose updated date is equal or greater to this value (ISO-8601 /
      * YYYY-MM-DDTHH:MM:SSZ format)
      */
@@ -175,6 +228,15 @@ public class ListSocialPostsRequest {
      */
     public ListSocialPostsRequest withConnectionId(@Nonnull String connectionId) {
         this.connectionId = Utils.checkNotNull(connectionId, "connectionId");
+        return this;
+    }
+
+
+    /**
+     * Posts published (or scheduled to publish) before this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public ListSocialPostsRequest withEndLt(@Nullable String endLt) {
+        this.endLt = endLt;
         return this;
     }
 
@@ -242,6 +304,28 @@ public class ListSocialPostsRequest {
 
 
     /**
+     * Posts published (or scheduled to publish) at or after this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+     * format)
+     */
+    public ListSocialPostsRequest withStartGte(@Nullable String startGte) {
+        this.startGte = startGte;
+        return this;
+    }
+
+
+    public ListSocialPostsRequest withStatus(@Nullable String status) {
+        this.status = status;
+        return this;
+    }
+
+
+    public ListSocialPostsRequest withType(@Nullable String type) {
+        this.type = type;
+        return this;
+    }
+
+
+    /**
      * Return only results whose updated date is equal or greater to this value (ISO-8601 /
      * YYYY-MM-DDTHH:MM:SSZ format)
      */
@@ -262,6 +346,7 @@ public class ListSocialPostsRequest {
         ListSocialPostsRequest other = (ListSocialPostsRequest) o;
         return 
             Utils.enhancedDeepEquals(this.connectionId, other.connectionId) &&
+            Utils.enhancedDeepEquals(this.endLt, other.endLt) &&
             Utils.enhancedDeepEquals(this.fields, other.fields) &&
             Utils.enhancedDeepEquals(this.limit, other.limit) &&
             Utils.enhancedDeepEquals(this.offset, other.offset) &&
@@ -270,22 +355,27 @@ public class ListSocialPostsRequest {
             Utils.enhancedDeepEquals(this.query, other.query) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.sort, other.sort) &&
+            Utils.enhancedDeepEquals(this.startGte, other.startGte) &&
+            Utils.enhancedDeepEquals(this.status, other.status) &&
+            Utils.enhancedDeepEquals(this.type, other.type) &&
             Utils.enhancedDeepEquals(this.updatedGte, other.updatedGte);
     }
     
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            connectionId, fields, limit,
-            offset, order, profileId,
-            query, raw, sort,
-            updatedGte);
+            connectionId, endLt, fields,
+            limit, offset, order,
+            profileId, query, raw,
+            sort, startGte, status,
+            type, updatedGte);
     }
     
     @Override
     public String toString() {
         return Utils.toString(ListSocialPostsRequest.class,
                 "connectionId", connectionId,
+                "endLt", endLt,
                 "fields", fields,
                 "limit", limit,
                 "offset", offset,
@@ -294,6 +384,9 @@ public class ListSocialPostsRequest {
                 "query", query,
                 "raw", raw,
                 "sort", sort,
+                "startGte", startGte,
+                "status", status,
+                "type", type,
                 "updatedGte", updatedGte);
     }
 
@@ -301,6 +394,8 @@ public class ListSocialPostsRequest {
     public final static class Builder {
 
         private String connectionId;
+
+        private String endLt;
 
         private List<ListSocialPostsQueryParamFields> fields;
 
@@ -318,6 +413,12 @@ public class ListSocialPostsRequest {
 
         private String sort;
 
+        private String startGte;
+
+        private String status;
+
+        private String type;
+
         private String updatedGte;
 
         private Builder() {
@@ -329,6 +430,14 @@ public class ListSocialPostsRequest {
          */
         public Builder connectionId(@Nonnull String connectionId) {
             this.connectionId = Utils.checkNotNull(connectionId, "connectionId");
+            return this;
+        }
+
+        /**
+         * Posts published (or scheduled to publish) before this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder endLt(@Nullable String endLt) {
+            this.endLt = endLt;
             return this;
         }
 
@@ -387,6 +496,25 @@ public class ListSocialPostsRequest {
         }
 
         /**
+         * Posts published (or scheduled to publish) at or after this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+         * format)
+         */
+        public Builder startGte(@Nullable String startGte) {
+            this.startGte = startGte;
+            return this;
+        }
+
+        public Builder status(@Nullable String status) {
+            this.status = status;
+            return this;
+        }
+
+        public Builder type(@Nullable String type) {
+            this.type = type;
+            return this;
+        }
+
+        /**
          * Return only results whose updated date is equal or greater to this value (ISO-8601 /
          * YYYY-MM-DDTHH:MM:SSZ format)
          */
@@ -397,10 +525,11 @@ public class ListSocialPostsRequest {
 
         public ListSocialPostsRequest build() {
             return new ListSocialPostsRequest(
-                connectionId, fields, limit,
-                offset, order, profileId,
-                query, raw, sort,
-                updatedGte);
+                connectionId, endLt, fields,
+                limit, offset, order,
+                profileId, query, raw,
+                sort, startGte, status,
+                type, updatedGte);
         }
 
     }

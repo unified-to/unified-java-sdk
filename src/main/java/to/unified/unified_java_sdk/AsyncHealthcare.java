@@ -24,6 +24,7 @@ import to.unified.unified_java_sdk.models.operations.GetHealthcareImmunizationRe
 import to.unified.unified_java_sdk.models.operations.GetHealthcareLocationRequest;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareMedicationRequest;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareObservationRequest;
+import to.unified.unified_java_sdk.models.operations.GetHealthcarePatientRecordRequest;
 import to.unified.unified_java_sdk.models.operations.GetHealthcarePatientRequest;
 import to.unified.unified_java_sdk.models.operations.GetHealthcarePractitionerRequest;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareProcedureRequest;
@@ -83,6 +84,8 @@ import to.unified.unified_java_sdk.models.operations.async.GetHealthcareMedicati
 import to.unified.unified_java_sdk.models.operations.async.GetHealthcareMedicationResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetHealthcareObservationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetHealthcareObservationResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetHealthcarePatientRecordRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetHealthcarePatientRecordResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetHealthcarePatientRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetHealthcarePatientResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetHealthcarePractitionerRequestBuilder;
@@ -154,6 +157,7 @@ import to.unified.unified_java_sdk.operations.GetHealthcareLocation;
 import to.unified.unified_java_sdk.operations.GetHealthcareMedication;
 import to.unified.unified_java_sdk.operations.GetHealthcareObservation;
 import to.unified.unified_java_sdk.operations.GetHealthcarePatient;
+import to.unified.unified_java_sdk.operations.GetHealthcarePatientRecord;
 import to.unified.unified_java_sdk.operations.GetHealthcarePractitioner;
 import to.unified.unified_java_sdk.operations.GetHealthcareProcedure;
 import to.unified.unified_java_sdk.operations.GetHealthcareReport;
@@ -930,6 +934,73 @@ public class AsyncHealthcare {
     public CompletableFuture<GetHealthcarePatientResponse> getHealthcarePatient(@Nonnull GetHealthcarePatientRequest request, @Nullable Options options) {
         AsyncRequestOperation<GetHealthcarePatientRequest, GetHealthcarePatientResponse> operation
               = new GetHealthcarePatient.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Retrieve a patient's record
+     * 
+     * <p>Returns the patient and their encounters, conditions, allergies, medications, observations,
+     * immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one
+     * response. Each object type is read with its own list endpoint (`patient_id` filter), which is billed
+     * and logged as a separate API call; this endpoint adds no call of its own. Each object type is read
+     * up to 500 items, in at most 10 pages.
+     * 
+     * <p>An object type that the integration doesn't support, that the connection may not read, that was cut
+     * off or that failed is listed in `issues` instead of failing the request. `updated_gte`, `start_gte`
+     * and `end_lt` only filter the object types whose integration supports that filter on its list
+     * endpoint; the other object types are returned unfiltered.
+     * 
+     * @return The async call builder
+     */
+    public GetHealthcarePatientRecordRequestBuilder getHealthcarePatientRecord() {
+        return new GetHealthcarePatientRecordRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a patient's record
+     * 
+     * <p>Returns the patient and their encounters, conditions, allergies, medications, observations,
+     * immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one
+     * response. Each object type is read with its own list endpoint (`patient_id` filter), which is billed
+     * and logged as a separate API call; this endpoint adds no call of its own. Each object type is read
+     * up to 500 items, in at most 10 pages.
+     * 
+     * <p>An object type that the integration doesn't support, that the connection may not read, that was cut
+     * off or that failed is listed in `issues` instead of failing the request. `updated_gte`, `start_gte`
+     * and `end_lt` only filter the object types whose integration supports that filter on its list
+     * endpoint; the other object types are returned unfiltered.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetHealthcarePatientRecordResponse>} - The async response
+     */
+    public CompletableFuture<GetHealthcarePatientRecordResponse> getHealthcarePatientRecord(@Nonnull GetHealthcarePatientRecordRequest request) {
+        return getHealthcarePatientRecord(request, null);
+    }
+
+    /**
+     * Retrieve a patient's record
+     * 
+     * <p>Returns the patient and their encounters, conditions, allergies, medications, observations,
+     * immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one
+     * response. Each object type is read with its own list endpoint (`patient_id` filter), which is billed
+     * and logged as a separate API call; this endpoint adds no call of its own. Each object type is read
+     * up to 500 items, in at most 10 pages.
+     * 
+     * <p>An object type that the integration doesn't support, that the connection may not read, that was cut
+     * off or that failed is listed in `issues` instead of failing the request. `updated_gte`, `start_gte`
+     * and `end_lt` only filter the object types whose integration supports that filter on its list
+     * endpoint; the other object types are returned unfiltered.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetHealthcarePatientRecordResponse>} - The async response
+     */
+    public CompletableFuture<GetHealthcarePatientRecordResponse> getHealthcarePatientRecord(@Nonnull GetHealthcarePatientRecordRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetHealthcarePatientRecordRequest, GetHealthcarePatientRecordResponse> operation
+              = new GetHealthcarePatientRecord.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

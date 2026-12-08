@@ -31,6 +31,7 @@ public class SocialPostStatus {
     public static final SocialPostStatus REJECTED = new SocialPostStatus("REJECTED");
     public static final SocialPostStatus PROCESSING = new SocialPostStatus("PROCESSING");
     public static final SocialPostStatus DELETED = new SocialPostStatus("DELETED");
+    public static final SocialPostStatus FAILED = new SocialPostStatus("FAILED");
     public static final SocialPostStatus OTHER = new SocialPostStatus("OTHER");
 
     // This map will grow whenever a Color gets created with a new
@@ -111,6 +112,7 @@ public class SocialPostStatus {
         map.put("REJECTED", REJECTED);
         map.put("PROCESSING", PROCESSING);
         map.put("DELETED", DELETED);
+        map.put("FAILED", FAILED);
         map.put("OTHER", OTHER);
         return map;
     }
@@ -123,6 +125,7 @@ public class SocialPostStatus {
         map.put("REJECTED", SocialPostStatusEnum.REJECTED);
         map.put("PROCESSING", SocialPostStatusEnum.PROCESSING);
         map.put("DELETED", SocialPostStatusEnum.DELETED);
+        map.put("FAILED", SocialPostStatusEnum.FAILED);
         map.put("OTHER", SocialPostStatusEnum.OTHER);
         return map;
     }
@@ -136,6 +139,7 @@ public class SocialPostStatus {
         REJECTED("REJECTED"),
         PROCESSING("PROCESSING"),
         DELETED("DELETED"),
+        FAILED("FAILED"),
         OTHER("OTHER"),;
 
         private final String value;

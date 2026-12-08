@@ -10,12 +10,16 @@ import jakarta.annotation.Nullable;
 import java.util.concurrent.CompletableFuture;
 import to.unified.unified_java_sdk.models.operations.GetUnifiedApicallRequest;
 import to.unified.unified_java_sdk.models.operations.ListUnifiedApicallsRequest;
+import to.unified.unified_java_sdk.models.operations.ListUnifiedApicallusagesRequest;
 import to.unified.unified_java_sdk.models.operations.async.GetUnifiedApicallRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetUnifiedApicallResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListUnifiedApicallsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListUnifiedApicallsResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListUnifiedApicallusagesRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListUnifiedApicallusagesResponse;
 import to.unified.unified_java_sdk.operations.GetUnifiedApicall;
 import to.unified.unified_java_sdk.operations.ListUnifiedApicalls;
+import to.unified.unified_java_sdk.operations.ListUnifiedApicallusages;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
 
@@ -103,6 +107,58 @@ public class AsyncApicall {
     public CompletableFuture<ListUnifiedApicallsResponse> listUnifiedApicalls(@Nonnull ListUnifiedApicallsRequest request, @Nullable Options options) {
         AsyncRequestOperation<ListUnifiedApicallsRequest, ListUnifiedApicallsResponse> operation
               = new ListUnifiedApicalls.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
+     * 
+     * <p>Counts the API calls of your workspace between two dates, for one environment or for every
+     * environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates
+     * are counted as whole UTC days, and the response shows the days used (gte and lte).
+     * 
+     * <p>The range is limited to 92 days.
+     * 
+     * @return The async call builder
+     */
+    public ListUnifiedApicallusagesRequestBuilder listUnifiedApicallusages() {
+        return new ListUnifiedApicallusagesRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
+     * 
+     * <p>Counts the API calls of your workspace between two dates, for one environment or for every
+     * environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates
+     * are counted as whole UTC days, and the response shows the days used (gte and lte).
+     * 
+     * <p>The range is limited to 92 days.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListUnifiedApicallusagesResponse>} - The async response
+     */
+    public CompletableFuture<ListUnifiedApicallusagesResponse> listUnifiedApicallusages(@Nonnull ListUnifiedApicallusagesRequest request) {
+        return listUnifiedApicallusages(request, null);
+    }
+
+    /**
+     * Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
+     * 
+     * <p>Counts the API calls of your workspace between two dates, for one environment or for every
+     * environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates
+     * are counted as whole UTC days, and the response shows the days used (gte and lte).
+     * 
+     * <p>The range is limited to 92 days.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListUnifiedApicallusagesResponse>} - The async response
+     */
+    public CompletableFuture<ListUnifiedApicallusagesResponse> listUnifiedApicallusages(@Nonnull ListUnifiedApicallusagesRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListUnifiedApicallusagesRequest, ListUnifiedApicallusagesResponse> operation
+              = new ListUnifiedApicallusages.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

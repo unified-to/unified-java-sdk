@@ -8,6 +8,7 @@ import com.fasterxml.jackson.annotation.JsonInclude.Include;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.annotation.Nullable;
+import java.lang.Boolean;
 import java.lang.Object;
 import java.lang.Override;
 import java.lang.String;
@@ -76,6 +77,21 @@ public class HealthcareDocument {
     private String id;
 
     /**
+     * Whether the document was written by an AI or automated system rather than a person
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("is_ai_generated")
+    private Boolean isAiGenerated;
+
+    /**
+     * Whether the document is an unsigned draft awaiting clinician review and sign-off (e.g. FHIR
+     * docStatus preliminary)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("is_draft")
+    private Boolean isDraft;
+
+    /**
      * Custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -125,6 +141,14 @@ public class HealthcareDocument {
     private HealthcareDocumentStatus status;
 
     /**
+     * Plain-text content of the document; on create, may be sent instead of document_data where text notes
+     * are accepted
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("text")
+    private String text;
+
+    /**
      * Unified, normalized kind of clinical document (OTHER when unmappable)
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -148,6 +172,8 @@ public class HealthcareDocument {
             @JsonProperty("encounter_id") @Nullable String encounterId,
             @JsonProperty("filename") @Nullable String filename,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("is_ai_generated") @Nullable Boolean isAiGenerated,
+            @JsonProperty("is_draft") @Nullable Boolean isDraft,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("mime_type") @Nullable String mimeType,
             @JsonProperty("name") @Nullable String name,
@@ -155,6 +181,7 @@ public class HealthcareDocument {
             @JsonProperty("practitioner_id") @Nullable String practitionerId,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("status") @Nullable HealthcareDocumentStatus status,
+            @JsonProperty("text") @Nullable String text,
             @JsonProperty("type") @Nullable HealthcareDocumentType type,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt) {
         this.authoredAt = authoredAt;
@@ -165,6 +192,8 @@ public class HealthcareDocument {
         this.encounterId = encounterId;
         this.filename = filename;
         this.id = id;
+        this.isAiGenerated = isAiGenerated;
+        this.isDraft = isDraft;
         this.metadata = metadata;
         this.mimeType = mimeType;
         this.name = name;
@@ -172,12 +201,14 @@ public class HealthcareDocument {
         this.practitionerId = practitionerId;
         this.raw = raw;
         this.status = status;
+        this.text = text;
         this.type = type;
         this.updatedAt = updatedAt;
     }
     
     public HealthcareDocument() {
         this(null, null, null,
+            null, null, null,
             null, null, null,
             null, null, null,
             null, null, null,
@@ -242,6 +273,21 @@ public class HealthcareDocument {
     }
 
     /**
+     * Whether the document was written by an AI or automated system rather than a person
+     */
+    public Optional<Boolean> isAiGenerated() {
+        return Optional.ofNullable(this.isAiGenerated);
+    }
+
+    /**
+     * Whether the document is an unsigned draft awaiting clinician review and sign-off (e.g. FHIR
+     * docStatus preliminary)
+     */
+    public Optional<Boolean> isDraft() {
+        return Optional.ofNullable(this.isDraft);
+    }
+
+    /**
      * Custom field values
      */
     public Optional<List<HealthcareMetadata>> metadata() {
@@ -288,6 +334,14 @@ public class HealthcareDocument {
      */
     public Optional<HealthcareDocumentStatus> status() {
         return Optional.ofNullable(this.status);
+    }
+
+    /**
+     * Plain-text content of the document; on create, may be sent instead of document_data where text notes
+     * are accepted
+     */
+    public Optional<String> text() {
+        return Optional.ofNullable(this.text);
     }
 
     /**
@@ -382,6 +436,25 @@ public class HealthcareDocument {
 
 
     /**
+     * Whether the document was written by an AI or automated system rather than a person
+     */
+    public HealthcareDocument withIsAiGenerated(@Nullable Boolean isAiGenerated) {
+        this.isAiGenerated = isAiGenerated;
+        return this;
+    }
+
+
+    /**
+     * Whether the document is an unsigned draft awaiting clinician review and sign-off (e.g. FHIR
+     * docStatus preliminary)
+     */
+    public HealthcareDocument withIsDraft(@Nullable Boolean isDraft) {
+        this.isDraft = isDraft;
+        return this;
+    }
+
+
+    /**
      * Custom field values
      */
     public HealthcareDocument withMetadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -445,6 +518,16 @@ public class HealthcareDocument {
 
 
     /**
+     * Plain-text content of the document; on create, may be sent instead of document_data where text notes
+     * are accepted
+     */
+    public HealthcareDocument withText(@Nullable String text) {
+        this.text = text;
+        return this;
+    }
+
+
+    /**
      * Unified, normalized kind of clinical document (OTHER when unmappable)
      */
     public HealthcareDocument withType(@Nullable HealthcareDocumentType type) {
@@ -480,6 +563,8 @@ public class HealthcareDocument {
             Utils.enhancedDeepEquals(this.encounterId, other.encounterId) &&
             Utils.enhancedDeepEquals(this.filename, other.filename) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.isAiGenerated, other.isAiGenerated) &&
+            Utils.enhancedDeepEquals(this.isDraft, other.isDraft) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.mimeType, other.mimeType) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -487,6 +572,7 @@ public class HealthcareDocument {
             Utils.enhancedDeepEquals(this.practitionerId, other.practitionerId) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.status, other.status) &&
+            Utils.enhancedDeepEquals(this.text, other.text) &&
             Utils.enhancedDeepEquals(this.type, other.type) &&
             Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt);
     }
@@ -496,9 +582,10 @@ public class HealthcareDocument {
         return Utils.enhancedHash(
             authoredAt, codes, createdAt,
             documentData, documentUrl, encounterId,
-            filename, id, metadata,
-            mimeType, name, patientId,
-            practitionerId, raw, status,
+            filename, id, isAiGenerated,
+            isDraft, metadata, mimeType,
+            name, patientId, practitionerId,
+            raw, status, text,
             type, updatedAt);
     }
     
@@ -513,6 +600,8 @@ public class HealthcareDocument {
                 "encounterId", encounterId,
                 "filename", filename,
                 "id", id,
+                "isAiGenerated", isAiGenerated,
+                "isDraft", isDraft,
                 "metadata", metadata,
                 "mimeType", mimeType,
                 "name", name,
@@ -520,6 +609,7 @@ public class HealthcareDocument {
                 "practitionerId", practitionerId,
                 "raw", raw,
                 "status", status,
+                "text", text,
                 "type", type,
                 "updatedAt", updatedAt);
     }
@@ -543,6 +633,10 @@ public class HealthcareDocument {
 
         private String id;
 
+        private Boolean isAiGenerated;
+
+        private Boolean isDraft;
+
         private List<HealthcareMetadata> metadata;
 
         private String mimeType;
@@ -556,6 +650,8 @@ public class HealthcareDocument {
         private Map<String, Object> raw;
 
         private HealthcareDocumentStatus status;
+
+        private String text;
 
         private HealthcareDocumentType type;
 
@@ -630,6 +726,23 @@ public class HealthcareDocument {
         }
 
         /**
+         * Whether the document was written by an AI or automated system rather than a person
+         */
+        public Builder isAiGenerated(@Nullable Boolean isAiGenerated) {
+            this.isAiGenerated = isAiGenerated;
+            return this;
+        }
+
+        /**
+         * Whether the document is an unsigned draft awaiting clinician review and sign-off (e.g. FHIR
+         * docStatus preliminary)
+         */
+        public Builder isDraft(@Nullable Boolean isDraft) {
+            this.isDraft = isDraft;
+            return this;
+        }
+
+        /**
          * Custom field values
          */
         public Builder metadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -686,6 +799,15 @@ public class HealthcareDocument {
         }
 
         /**
+         * Plain-text content of the document; on create, may be sent instead of document_data where text notes
+         * are accepted
+         */
+        public Builder text(@Nullable String text) {
+            this.text = text;
+            return this;
+        }
+
+        /**
          * Unified, normalized kind of clinical document (OTHER when unmappable)
          */
         public Builder type(@Nullable HealthcareDocumentType type) {
@@ -705,9 +827,10 @@ public class HealthcareDocument {
             return new HealthcareDocument(
                 authoredAt, codes, createdAt,
                 documentData, documentUrl, encounterId,
-                filename, id, metadata,
-                mimeType, name, patientId,
-                practitionerId, raw, status,
+                filename, id, isAiGenerated,
+                isDraft, metadata, mimeType,
+                name, patientId, practitionerId,
+                raw, status, text,
                 type, updatedAt);
         }
 

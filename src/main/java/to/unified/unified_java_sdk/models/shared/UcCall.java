@@ -69,6 +69,13 @@ public class UcCall {
     private String currency;
 
     /**
+     * The vendor disposition / wrap-up code set on the call
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("disposition")
+    private String disposition;
+
+    /**
      * Call length in seconds
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -107,11 +114,25 @@ public class UcCall {
     private List<UcMetadata> metadata;
 
     /**
+     * Agent notes on the call (wrap-up or disposition notes)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("notes")
+    private String notes;
+
+    /**
      * The parent call (leg) that this call belongs to
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("parent_id")
     private String parentId;
+
+    /**
+     * The vendor queue, skill, campaign or dialing list the call was routed through or placed into
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("queue_identifier")
+    private String queueIdentifier;
 
     /**
      * The raw data returned by the integration for this call
@@ -133,6 +154,13 @@ public class UcCall {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("status")
     private UcCallStatus status;
+
+    /**
+     * Tags set on the call
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("tags")
+    private List<String> tags;
 
     /**
      * The telephone number called
@@ -179,16 +207,20 @@ public class UcCall {
             @JsonProperty("cost_amount") @Nullable Double costAmount,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("currency") @Nullable String currency,
+            @JsonProperty("disposition") @Nullable String disposition,
             @JsonProperty("duration_seconds") @Nullable Double durationSeconds,
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("instructions") @Nullable List<UcCallInstruction> instructions,
             @JsonProperty("is_private") @Nullable Boolean isPrivate,
             @JsonProperty("metadata") @Nullable List<UcMetadata> metadata,
+            @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("parent_id") @Nullable String parentId,
+            @JsonProperty("queue_identifier") @Nullable String queueIdentifier,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("start_at") @Nullable OffsetDateTime startAt,
             @JsonProperty("status") @Nullable UcCallStatus status,
+            @JsonProperty("tags") @Nullable List<String> tags,
             @JsonProperty("telephone") @Nullable PropertyUcCallTelephone telephone,
             @JsonProperty("type") @Nullable UcCallType type,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt,
@@ -202,16 +234,20 @@ public class UcCall {
         this.costAmount = costAmount;
         this.createdAt = createdAt;
         this.currency = currency;
+        this.disposition = disposition;
         this.durationSeconds = durationSeconds;
         this.endAt = endAt;
         this.id = id;
         this.instructions = instructions;
         this.isPrivate = isPrivate;
         this.metadata = metadata;
+        this.notes = notes;
         this.parentId = parentId;
+        this.queueIdentifier = queueIdentifier;
         this.raw = raw;
         this.startAt = startAt;
         this.status = status;
+        this.tags = tags;
         this.telephone = telephone;
         this.type = type;
         this.updatedAt = updatedAt;
@@ -228,7 +264,8 @@ public class UcCall {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null,
+            null, null, null);
     }
 
     /**
@@ -278,6 +315,13 @@ public class UcCall {
     }
 
     /**
+     * The vendor disposition / wrap-up code set on the call
+     */
+    public Optional<String> disposition() {
+        return Optional.ofNullable(this.disposition);
+    }
+
+    /**
      * Call length in seconds
      */
     public Optional<Double> durationSeconds() {
@@ -314,10 +358,24 @@ public class UcCall {
     }
 
     /**
+     * Agent notes on the call (wrap-up or disposition notes)
+     */
+    public Optional<String> notes() {
+        return Optional.ofNullable(this.notes);
+    }
+
+    /**
      * The parent call (leg) that this call belongs to
      */
     public Optional<String> parentId() {
         return Optional.ofNullable(this.parentId);
+    }
+
+    /**
+     * The vendor queue, skill, campaign or dialing list the call was routed through or placed into
+     */
+    public Optional<String> queueIdentifier() {
+        return Optional.ofNullable(this.queueIdentifier);
     }
 
     /**
@@ -339,6 +397,13 @@ public class UcCall {
      */
     public Optional<UcCallStatus> status() {
         return Optional.ofNullable(this.status);
+    }
+
+    /**
+     * Tags set on the call
+     */
+    public Optional<List<String>> tags() {
+        return Optional.ofNullable(this.tags);
     }
 
     /**
@@ -440,6 +505,15 @@ public class UcCall {
 
 
     /**
+     * The vendor disposition / wrap-up code set on the call
+     */
+    public UcCall withDisposition(@Nullable String disposition) {
+        this.disposition = disposition;
+        return this;
+    }
+
+
+    /**
      * Call length in seconds
      */
     public UcCall withDurationSeconds(@Nullable Double durationSeconds) {
@@ -488,10 +562,28 @@ public class UcCall {
 
 
     /**
+     * Agent notes on the call (wrap-up or disposition notes)
+     */
+    public UcCall withNotes(@Nullable String notes) {
+        this.notes = notes;
+        return this;
+    }
+
+
+    /**
      * The parent call (leg) that this call belongs to
      */
     public UcCall withParentId(@Nullable String parentId) {
         this.parentId = parentId;
+        return this;
+    }
+
+
+    /**
+     * The vendor queue, skill, campaign or dialing list the call was routed through or placed into
+     */
+    public UcCall withQueueIdentifier(@Nullable String queueIdentifier) {
+        this.queueIdentifier = queueIdentifier;
         return this;
     }
 
@@ -519,6 +611,15 @@ public class UcCall {
      */
     public UcCall withStatus(@Nullable UcCallStatus status) {
         this.status = status;
+        return this;
+    }
+
+
+    /**
+     * Tags set on the call
+     */
+    public UcCall withTags(@Nullable List<String> tags) {
+        this.tags = tags;
         return this;
     }
 
@@ -585,16 +686,20 @@ public class UcCall {
             Utils.enhancedDeepEquals(this.costAmount, other.costAmount) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
+            Utils.enhancedDeepEquals(this.disposition, other.disposition) &&
             Utils.enhancedDeepEquals(this.durationSeconds, other.durationSeconds) &&
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.instructions, other.instructions) &&
             Utils.enhancedDeepEquals(this.isPrivate, other.isPrivate) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
+            Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
+            Utils.enhancedDeepEquals(this.queueIdentifier, other.queueIdentifier) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.startAt, other.startAt) &&
             Utils.enhancedDeepEquals(this.status, other.status) &&
+            Utils.enhancedDeepEquals(this.tags, other.tags) &&
             Utils.enhancedDeepEquals(this.telephone, other.telephone) &&
             Utils.enhancedDeepEquals(this.type, other.type) &&
             Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt) &&
@@ -608,12 +713,13 @@ public class UcCall {
         return Utils.enhancedHash(
             answerAt, contactId, contacts,
             conversationIdentifier, costAmount, createdAt,
-            currency, durationSeconds, endAt,
-            id, instructions, isPrivate,
-            metadata, parentId, raw,
-            startAt, status, telephone,
-            type, updatedAt, userId,
-            userName, userPhone);
+            currency, disposition, durationSeconds,
+            endAt, id, instructions,
+            isPrivate, metadata, notes,
+            parentId, queueIdentifier, raw,
+            startAt, status, tags,
+            telephone, type, updatedAt,
+            userId, userName, userPhone);
     }
     
     @Override
@@ -626,16 +732,20 @@ public class UcCall {
                 "costAmount", costAmount,
                 "createdAt", createdAt,
                 "currency", currency,
+                "disposition", disposition,
                 "durationSeconds", durationSeconds,
                 "endAt", endAt,
                 "id", id,
                 "instructions", instructions,
                 "isPrivate", isPrivate,
                 "metadata", metadata,
+                "notes", notes,
                 "parentId", parentId,
+                "queueIdentifier", queueIdentifier,
                 "raw", raw,
                 "startAt", startAt,
                 "status", status,
+                "tags", tags,
                 "telephone", telephone,
                 "type", type,
                 "updatedAt", updatedAt,
@@ -661,6 +771,8 @@ public class UcCall {
 
         private String currency;
 
+        private String disposition;
+
         private Double durationSeconds;
 
         private OffsetDateTime endAt;
@@ -673,13 +785,19 @@ public class UcCall {
 
         private List<UcMetadata> metadata;
 
+        private String notes;
+
         private String parentId;
+
+        private String queueIdentifier;
 
         private Map<String, Object> raw;
 
         private OffsetDateTime startAt;
 
         private UcCallStatus status;
+
+        private List<String> tags;
 
         private PropertyUcCallTelephone telephone;
 
@@ -751,6 +869,14 @@ public class UcCall {
         }
 
         /**
+         * The vendor disposition / wrap-up code set on the call
+         */
+        public Builder disposition(@Nullable String disposition) {
+            this.disposition = disposition;
+            return this;
+        }
+
+        /**
          * Call length in seconds
          */
         public Builder durationSeconds(@Nullable Double durationSeconds) {
@@ -793,10 +919,26 @@ public class UcCall {
         }
 
         /**
+         * Agent notes on the call (wrap-up or disposition notes)
+         */
+        public Builder notes(@Nullable String notes) {
+            this.notes = notes;
+            return this;
+        }
+
+        /**
          * The parent call (leg) that this call belongs to
          */
         public Builder parentId(@Nullable String parentId) {
             this.parentId = parentId;
+            return this;
+        }
+
+        /**
+         * The vendor queue, skill, campaign or dialing list the call was routed through or placed into
+         */
+        public Builder queueIdentifier(@Nullable String queueIdentifier) {
+            this.queueIdentifier = queueIdentifier;
             return this;
         }
 
@@ -821,6 +963,14 @@ public class UcCall {
          */
         public Builder status(@Nullable UcCallStatus status) {
             this.status = status;
+            return this;
+        }
+
+        /**
+         * Tags set on the call
+         */
+        public Builder tags(@Nullable List<String> tags) {
+            this.tags = tags;
             return this;
         }
 
@@ -867,12 +1017,13 @@ public class UcCall {
             return new UcCall(
                 answerAt, contactId, contacts,
                 conversationIdentifier, costAmount, createdAt,
-                currency, durationSeconds, endAt,
-                id, instructions, isPrivate,
-                metadata, parentId, raw,
-                startAt, status, telephone,
-                type, updatedAt, userId,
-                userName, userPhone);
+                currency, disposition, durationSeconds,
+                endAt, id, instructions,
+                isPrivate, metadata, notes,
+                parentId, queueIdentifier, raw,
+                startAt, status, tags,
+                telephone, type, updatedAt,
+                userId, userName, userPhone);
         }
 
     }

@@ -76,6 +76,10 @@ public class ListUcCallsRequest {
     @SpeakeasyMetadata("queryParam:style=form,explode=true,name=start_gte")
     private String startGte;
 
+
+    @SpeakeasyMetadata("queryParam:style=form,explode=true,name=status")
+    private String status;
+
     /**
      * Return only results whose updated date is equal or greater to this value (ISO-8601 /
      * YYYY-MM-DDTHH:MM:SSZ format)
@@ -102,6 +106,7 @@ public class ListUcCallsRequest {
             @Nullable String raw,
             @Nullable String sort,
             @Nullable String startGte,
+            @Nullable String status,
             @Nullable String updatedGte,
             @Nullable String userId) {
         this.connectionId = Optional.ofNullable(connectionId)
@@ -116,6 +121,7 @@ public class ListUcCallsRequest {
         this.raw = raw;
         this.sort = sort;
         this.startGte = startGte;
+        this.status = status;
         this.updatedGte = updatedGte;
         this.userId = userId;
     }
@@ -126,7 +132,7 @@ public class ListUcCallsRequest {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -194,6 +200,10 @@ public class ListUcCallsRequest {
      */
     public Optional<String> startGte() {
         return Optional.ofNullable(this.startGte);
+    }
+
+    public Optional<String> status() {
+        return Optional.ofNullable(this.status);
     }
 
     /**
@@ -305,6 +315,12 @@ public class ListUcCallsRequest {
     }
 
 
+    public ListUcCallsRequest withStatus(@Nullable String status) {
+        this.status = status;
+        return this;
+    }
+
+
     /**
      * Return only results whose updated date is equal or greater to this value (ISO-8601 /
      * YYYY-MM-DDTHH:MM:SSZ format)
@@ -345,6 +361,7 @@ public class ListUcCallsRequest {
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.sort, other.sort) &&
             Utils.enhancedDeepEquals(this.startGte, other.startGte) &&
+            Utils.enhancedDeepEquals(this.status, other.status) &&
             Utils.enhancedDeepEquals(this.updatedGte, other.updatedGte) &&
             Utils.enhancedDeepEquals(this.userId, other.userId);
     }
@@ -355,8 +372,8 @@ public class ListUcCallsRequest {
             connectionId, contactId, endLt,
             fields, limit, offset,
             order, query, raw,
-            sort, startGte, updatedGte,
-            userId);
+            sort, startGte, status,
+            updatedGte, userId);
     }
     
     @Override
@@ -373,6 +390,7 @@ public class ListUcCallsRequest {
                 "raw", raw,
                 "sort", sort,
                 "startGte", startGte,
+                "status", status,
                 "updatedGte", updatedGte,
                 "userId", userId);
     }
@@ -401,6 +419,8 @@ public class ListUcCallsRequest {
         private String sort;
 
         private String startGte;
+
+        private String status;
 
         private String updatedGte;
 
@@ -488,6 +508,11 @@ public class ListUcCallsRequest {
             return this;
         }
 
+        public Builder status(@Nullable String status) {
+            this.status = status;
+            return this;
+        }
+
         /**
          * Return only results whose updated date is equal or greater to this value (ISO-8601 /
          * YYYY-MM-DDTHH:MM:SSZ format)
@@ -510,8 +535,8 @@ public class ListUcCallsRequest {
                 connectionId, contactId, endLt,
                 fields, limit, offset,
                 order, query, raw,
-                sort, startGte, updatedGte,
-                userId);
+                sort, startGte, status,
+                updatedGte, userId);
         }
 
     }

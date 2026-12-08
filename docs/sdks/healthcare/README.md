@@ -21,6 +21,7 @@
 * [getHealthcareMedication](#gethealthcaremedication) - Retrieve a medication
 * [getHealthcareObservation](#gethealthcareobservation) - Retrieve an observation
 * [getHealthcarePatient](#gethealthcarepatient) - Retrieve a patient
+* [getHealthcarePatientRecord](#gethealthcarepatientrecord) - Retrieve a patient's record
 * [getHealthcarePractitioner](#gethealthcarepractitioner) - Retrieve a practitioner
 * [getHealthcareProcedure](#gethealthcareprocedure) - Retrieve a procedure
 * [getHealthcareReport](#gethealthcarereport) - Retrieve a report
@@ -81,7 +82,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-04-11T08:16:20.874Z"))
                     .description("cubicularis caput viriliter")
                     .endAt(OffsetDateTime.parse("2023-12-12T13:04:41.451Z"))
-                    .id("8fc57b35-2f08-405a-8c63-9d3ab0dde442")
+                    .id("ba3e8175-ab0d-4b1a-b934-d7b4f2475f0f")
                     .isVirtual(true)
                     .meetingUrl("https://cautious-cannon.com/")
                     .metadata(List.of())
@@ -96,7 +97,7 @@ public class Application {
                     .slotIds(List.of())
                     .startAt(OffsetDateTime.parse("2023-12-12T12:34:41.451Z"))
                     .status(HealthcareAppointmentStatus.BOOKED)
-                    .updatedAt(OffsetDateTime.parse("2026-11-05T05:09:08.075Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-11-08T03:30:47.139Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -168,13 +169,15 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-07-16T04:00:25.853Z"))
                     .documentUrl("https://noxious-abacus.biz/")
                     .filename("quip.eot")
-                    .id("99c0692e-766c-4a91-8bcd-a7d010067482")
+                    .id("04bd3400-1152-40eb-8d1e-f0134db03be8")
+                    .isAiGenerated(false)
+                    .isDraft(false)
                     .metadata(List.of())
                     .mimeType("application/pdf")
                     .name("History and physical")
                     .status(HealthcareDocumentStatus.SUPERSEDED)
                     .type(HealthcareDocumentType.CONSULTATION_NOTE)
-                    .updatedAt(OffsetDateTime.parse("2025-01-15T17:54:19.112Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-01-17T01:51:29.259Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -264,15 +267,15 @@ public class Application {
                             .valueUnit("mm[Hg]")
                             .build()))
                     .createdAt(OffsetDateTime.parse("2022-12-06T21:34:04.293Z"))
-                    .id("298dd8b0-f82c-4fd1-a217-b03714efb01b")
+                    .id("bdc05e63-7efa-4af4-afbd-d38dd56712dc")
                     .interpretation(Interpretation.CRITICAL_HIGH)
-                    .issuedAt(OffsetDateTime.parse("2025-06-08T15:24:19.558Z"))
+                    .issuedAt(OffsetDateTime.parse("2025-06-10T12:31:25.703Z"))
                     .metadata(List.of())
                     .name("Blood pressure panel")
-                    .observedAt(OffsetDateTime.parse("2025-02-13T19:57:31.205Z"))
+                    .observedAt(OffsetDateTime.parse("2025-02-15T11:24:51.092Z"))
                     .status(HealthcareObservationStatus.CORRECTED)
                     .type(HealthcareObservationType.VITAL_SIGNS)
-                    .updatedAt(OffsetDateTime.parse("2026-05-01T13:14:21.970Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-04T02:28:55.759Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -341,7 +344,7 @@ public class Application {
                         .postalCode("99263-6004")
                         .region("New Jersey")
                         .build())
-                    .birthdate("1942-01-03")
+                    .birthdate("1942-01-06")
                     .contacts(List.of(
                         HealthcarePatientContact.builder()
                             .emails(List.of())
@@ -361,7 +364,7 @@ public class Application {
                             .build()))
                     .firstName("Monroe")
                     .gender(HealthcarePatientGender.FEMALE)
-                    .id("31dc40ca-13dd-4e48-be10-5d7978771e6f")
+                    .id("4d6900f1-ae00-47b0-b992-6c4136ae8036")
                     .identifiers(List.of(
                         HealthcareIdentifier.builder()
                             .value("51559512")
@@ -379,7 +382,7 @@ public class Application {
                             .telephone("1-555-902-3082 x9590")
                             .type(HealthcareTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-08-04T01:57:10.332Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-08-06T21:30:55.319Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1158,6 +1161,64 @@ public class Application {
 ### Response
 
 **[GetHealthcarePatientResponse](../../models/operations/GetHealthcarePatientResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## getHealthcarePatientRecord
+
+Returns the patient and their encounters, conditions, allergies, medications, observations, immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one response. Each object type is read with its own list endpoint (`patient_id` filter), which is billed and logged as a separate API call; this endpoint adds no call of its own. Each object type is read up to 500 items, in at most 10 pages. An object type that the integration doesn't support, that the connection may not read, that was cut off or that failed is listed in `issues` instead of failing the request. `updated_gte`, `start_gte` and `end_lt` only filter the object types whose integration supports that filter on its list endpoint; the other object types are returned unfiltered.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="getHealthcarePatientRecord" method="get" path="/healthcare/{connection_id}/patient/{id}/record" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.GetHealthcarePatientRecordRequest;
+import to.unified.unified_java_sdk.models.operations.GetHealthcarePatientRecordResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        GetHealthcarePatientRecordRequest req = GetHealthcarePatientRecordRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        GetHealthcarePatientRecordResponse res = sdk.healthcare().getHealthcarePatientRecord()
+                .request(req)
+                .call();
+
+        if (res.healthcarePatientRecord().isPresent()) {
+            System.out.println(res.healthcarePatientRecord().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                                         | Type                                                                                              | Required                                                                                          | Description                                                                                       |
+| ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| `request`                                                                                         | [GetHealthcarePatientRecordRequest](../../models/operations/GetHealthcarePatientRecordRequest.md) | :heavy_check_mark:                                                                                | The request object to use for the request.                                                        |
+
+### Response
+
+**[GetHealthcarePatientRecordResponse](../../models/operations/GetHealthcarePatientRecordResponse.md)**
 
 ### Errors
 
@@ -2399,7 +2460,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-04-11T08:16:20.874Z"))
                     .description("cubicularis caput viriliter")
                     .endAt(OffsetDateTime.parse("2023-12-12T13:04:41.451Z"))
-                    .id("07547c76-0ad9-4cfb-9c38-e6dca63e08eb")
+                    .id("628ffacf-666c-4da1-90fe-903ad86e9bce")
                     .isVirtual(true)
                     .meetingUrl("https://cautious-cannon.com/")
                     .metadata(List.of())
@@ -2414,7 +2475,7 @@ public class Application {
                     .slotIds(List.of())
                     .startAt(OffsetDateTime.parse("2023-12-12T12:34:41.451Z"))
                     .status(HealthcareAppointmentStatus.BOOKED)
-                    .updatedAt(OffsetDateTime.parse("2026-11-05T05:09:08.085Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-11-08T03:30:47.148Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2484,7 +2545,7 @@ public class Application {
                         .postalCode("99263-6004")
                         .region("New Jersey")
                         .build())
-                    .birthdate("1942-01-03")
+                    .birthdate("1942-01-06")
                     .contacts(List.of(
                         HealthcarePatientContact.builder()
                             .emails(List.of())
@@ -2504,7 +2565,7 @@ public class Application {
                             .build()))
                     .firstName("Monroe")
                     .gender(HealthcarePatientGender.FEMALE)
-                    .id("2ea8298e-f504-4612-b9e1-5f0b0c75718b")
+                    .id("fd9fd6f6-d380-4ba3-be85-7fec766ed007")
                     .identifiers(List.of(
                         HealthcareIdentifier.builder()
                             .value("51559512")
@@ -2522,7 +2583,7 @@ public class Application {
                             .telephone("1-555-902-3082 x9590")
                             .type(HealthcareTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-08-04T01:57:10.345Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-08-06T21:30:55.335Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2644,7 +2705,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-04-11T08:16:20.874Z"))
                     .description("cubicularis caput viriliter")
                     .endAt(OffsetDateTime.parse("2023-12-12T13:04:41.451Z"))
-                    .id("07547c76-0ad9-4cfb-9c38-e6dca63e08eb")
+                    .id("628ffacf-666c-4da1-90fe-903ad86e9bce")
                     .isVirtual(true)
                     .meetingUrl("https://cautious-cannon.com/")
                     .metadata(List.of())
@@ -2659,7 +2720,7 @@ public class Application {
                     .slotIds(List.of())
                     .startAt(OffsetDateTime.parse("2023-12-12T12:34:41.451Z"))
                     .status(HealthcareAppointmentStatus.BOOKED)
-                    .updatedAt(OffsetDateTime.parse("2026-11-05T05:09:08.085Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-11-08T03:30:47.148Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2729,7 +2790,7 @@ public class Application {
                         .postalCode("99263-6004")
                         .region("New Jersey")
                         .build())
-                    .birthdate("1942-01-03")
+                    .birthdate("1942-01-06")
                     .contacts(List.of(
                         HealthcarePatientContact.builder()
                             .emails(List.of())
@@ -2749,7 +2810,7 @@ public class Application {
                             .build()))
                     .firstName("Monroe")
                     .gender(HealthcarePatientGender.FEMALE)
-                    .id("2ea8298e-f504-4612-b9e1-5f0b0c75718b")
+                    .id("fd9fd6f6-d380-4ba3-be85-7fec766ed007")
                     .identifiers(List.of(
                         HealthcareIdentifier.builder()
                             .value("51559512")
@@ -2767,7 +2828,7 @@ public class Application {
                             .telephone("1-555-902-3082 x9590")
                             .type(HealthcareTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-08-04T01:57:10.345Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-08-06T21:30:55.335Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

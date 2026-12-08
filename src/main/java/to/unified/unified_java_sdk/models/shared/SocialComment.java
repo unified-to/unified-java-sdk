@@ -69,6 +69,20 @@ public class SocialComment {
     private String id;
 
     /**
+     * True if the comment was deleted but is still reported by the network
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("is_deleted")
+    private Boolean isDeleted;
+
+    /**
+     * True if the connected social profile wrote the comment
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("is_from_profile")
+    private Boolean isFromProfile;
+
+    /**
      * True if the comment is hidden or held for moderation
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -125,6 +139,8 @@ public class SocialComment {
             @JsonProperty("content") @Nullable String content,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("is_deleted") @Nullable Boolean isDeleted,
+            @JsonProperty("is_from_profile") @Nullable Boolean isFromProfile,
             @JsonProperty("is_hidden") @Nullable Boolean isHidden,
             @JsonProperty("metrics") @Nullable PropertySocialCommentMetrics metrics,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -139,6 +155,8 @@ public class SocialComment {
         this.content = content;
         this.createdAt = createdAt;
         this.id = id;
+        this.isDeleted = isDeleted;
+        this.isFromProfile = isFromProfile;
         this.isHidden = isHidden;
         this.metrics = metrics;
         this.parentId = parentId;
@@ -153,7 +171,8 @@ public class SocialComment {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -203,6 +222,20 @@ public class SocialComment {
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * True if the comment was deleted but is still reported by the network
+     */
+    public Optional<Boolean> isDeleted() {
+        return Optional.ofNullable(this.isDeleted);
+    }
+
+    /**
+     * True if the connected social profile wrote the comment
+     */
+    public Optional<Boolean> isFromProfile() {
+        return Optional.ofNullable(this.isFromProfile);
     }
 
     /**
@@ -321,6 +354,24 @@ public class SocialComment {
 
 
     /**
+     * True if the comment was deleted but is still reported by the network
+     */
+    public SocialComment withIsDeleted(@Nullable Boolean isDeleted) {
+        this.isDeleted = isDeleted;
+        return this;
+    }
+
+
+    /**
+     * True if the connected social profile wrote the comment
+     */
+    public SocialComment withIsFromProfile(@Nullable Boolean isFromProfile) {
+        this.isFromProfile = isFromProfile;
+        return this;
+    }
+
+
+    /**
      * True if the comment is hidden or held for moderation
      */
     public SocialComment withIsHidden(@Nullable Boolean isHidden) {
@@ -398,6 +449,8 @@ public class SocialComment {
             Utils.enhancedDeepEquals(this.content, other.content) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.isDeleted, other.isDeleted) &&
+            Utils.enhancedDeepEquals(this.isFromProfile, other.isFromProfile) &&
             Utils.enhancedDeepEquals(this.isHidden, other.isHidden) &&
             Utils.enhancedDeepEquals(this.metrics, other.metrics) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -412,9 +465,10 @@ public class SocialComment {
         return Utils.enhancedHash(
             authorAvatarUrl, authorIdentifier, authorName,
             authorUsername, content, createdAt,
-            id, isHidden, metrics,
-            parentId, postId, raw,
-            updatedAt, url);
+            id, isDeleted, isFromProfile,
+            isHidden, metrics, parentId,
+            postId, raw, updatedAt,
+            url);
     }
     
     @Override
@@ -427,6 +481,8 @@ public class SocialComment {
                 "content", content,
                 "createdAt", createdAt,
                 "id", id,
+                "isDeleted", isDeleted,
+                "isFromProfile", isFromProfile,
                 "isHidden", isHidden,
                 "metrics", metrics,
                 "parentId", parentId,
@@ -452,6 +508,10 @@ public class SocialComment {
         private OffsetDateTime createdAt;
 
         private String id;
+
+        private Boolean isDeleted;
+
+        private Boolean isFromProfile;
 
         private Boolean isHidden;
 
@@ -528,6 +588,22 @@ public class SocialComment {
         }
 
         /**
+         * True if the comment was deleted but is still reported by the network
+         */
+        public Builder isDeleted(@Nullable Boolean isDeleted) {
+            this.isDeleted = isDeleted;
+            return this;
+        }
+
+        /**
+         * True if the connected social profile wrote the comment
+         */
+        public Builder isFromProfile(@Nullable Boolean isFromProfile) {
+            this.isFromProfile = isFromProfile;
+            return this;
+        }
+
+        /**
          * True if the comment is hidden or held for moderation
          */
         public Builder isHidden(@Nullable Boolean isHidden) {
@@ -585,9 +661,10 @@ public class SocialComment {
             return new SocialComment(
                 authorAvatarUrl, authorIdentifier, authorName,
                 authorUsername, content, createdAt,
-                id, isHidden, metrics,
-                parentId, postId, raw,
-                updatedAt, url);
+                id, isDeleted, isFromProfile,
+                isHidden, metrics, parentId,
+                postId, raw, updatedAt,
+                url);
         }
 
     }

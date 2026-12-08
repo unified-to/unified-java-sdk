@@ -36,3 +36,7 @@ UpdateUcCallQueryParamFields value = UpdateUcCallQueryParamFields.ID;
 | `CURRENCY`                | currency                  |
 | `PARENT_ID`               | parent_id                 |
 | `INSTRUCTIONS`            | instructions              |
+| `QUEUE_IDENTIFIER`        | queue_identifier          |
+| `DISPOSITION`             | disposition               |
+| `NOTES`                   | notes                     |
+| `TAGS`                    | tags                      |

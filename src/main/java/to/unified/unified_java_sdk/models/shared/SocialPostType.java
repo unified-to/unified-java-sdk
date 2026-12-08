@@ -33,6 +33,9 @@ public class SocialPostType {
     public static final SocialPostType OFFER = new SocialPostType("OFFER");
     public static final SocialPostType ALERT = new SocialPostType("ALERT");
     public static final SocialPostType STORY = new SocialPostType("STORY");
+    public static final SocialPostType REEL = new SocialPostType("REEL");
+    public static final SocialPostType SHORT = new SocialPostType("SHORT");
+    public static final SocialPostType CAROUSEL = new SocialPostType("CAROUSEL");
     public static final SocialPostType OTHER = new SocialPostType("OTHER");
 
     // This map will grow whenever a Color gets created with a new
@@ -115,6 +118,9 @@ public class SocialPostType {
         map.put("OFFER", OFFER);
         map.put("ALERT", ALERT);
         map.put("STORY", STORY);
+        map.put("REEL", REEL);
+        map.put("SHORT", SHORT);
+        map.put("CAROUSEL", CAROUSEL);
         map.put("OTHER", OTHER);
         return map;
     }
@@ -129,6 +135,9 @@ public class SocialPostType {
         map.put("OFFER", SocialPostTypeEnum.OFFER);
         map.put("ALERT", SocialPostTypeEnum.ALERT);
         map.put("STORY", SocialPostTypeEnum.STORY);
+        map.put("REEL", SocialPostTypeEnum.REEL);
+        map.put("SHORT", SocialPostTypeEnum.SHORT);
+        map.put("CAROUSEL", SocialPostTypeEnum.CAROUSEL);
         map.put("OTHER", SocialPostTypeEnum.OTHER);
         return map;
     }
@@ -144,6 +153,9 @@ public class SocialPostType {
         OFFER("OFFER"),
         ALERT("ALERT"),
         STORY("STORY"),
+        REEL("REEL"),
+        SHORT("SHORT"),
+        CAROUSEL("CAROUSEL"),
         OTHER("OTHER"),;
 
         private final String value;

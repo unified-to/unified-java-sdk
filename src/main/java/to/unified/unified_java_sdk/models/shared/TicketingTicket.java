@@ -76,6 +76,13 @@ public class TicketingTicket {
     @JsonProperty("metadata")
     private List<TicketingMetadata> metadata;
 
+    /**
+     * The integration's original status, e.g. a custom workflow status
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("original_status")
+    private String originalStatus;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("priority")
@@ -147,6 +154,7 @@ public class TicketingTicket {
             @JsonProperty("due_at") @Nullable OffsetDateTime dueAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("metadata") @Nullable List<TicketingMetadata> metadata,
+            @JsonProperty("original_status") @Nullable String originalStatus,
             @JsonProperty("priority") @Nullable String priority,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("source") @Nullable String source,
@@ -166,6 +174,7 @@ public class TicketingTicket {
         this.dueAt = dueAt;
         this.id = id;
         this.metadata = metadata;
+        this.originalStatus = originalStatus;
         this.priority = priority;
         this.raw = raw;
         this.source = source;
@@ -185,7 +194,7 @@ public class TicketingTicket {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -240,6 +249,13 @@ public class TicketingTicket {
 
     public Optional<List<TicketingMetadata>> metadata() {
         return Optional.ofNullable(this.metadata);
+    }
+
+    /**
+     * The integration's original status, e.g. a custom workflow status
+     */
+    public Optional<String> originalStatus() {
+        return Optional.ofNullable(this.originalStatus);
     }
 
     public Optional<String> priority() {
@@ -374,6 +390,15 @@ public class TicketingTicket {
     }
 
 
+    /**
+     * The integration's original status, e.g. a custom workflow status
+     */
+    public TicketingTicket withOriginalStatus(@Nullable String originalStatus) {
+        this.originalStatus = originalStatus;
+        return this;
+    }
+
+
     public TicketingTicket withPriority(@Nullable String priority) {
         this.priority = priority;
         return this;
@@ -468,6 +493,7 @@ public class TicketingTicket {
             Utils.enhancedDeepEquals(this.dueAt, other.dueAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
+            Utils.enhancedDeepEquals(this.originalStatus, other.originalStatus) &&
             Utils.enhancedDeepEquals(this.priority, other.priority) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.source, other.source) &&
@@ -486,10 +512,10 @@ public class TicketingTicket {
             attachmentIds, categoryId, closedAt,
             createdAt, customerId, description,
             dueAt, id, metadata,
-            priority, raw, source,
-            sourceRef, status, subject,
-            tags, updatedAt, url,
-            userId);
+            originalStatus, priority, raw,
+            source, sourceRef, status,
+            subject, tags, updatedAt,
+            url, userId);
     }
     
     @Override
@@ -504,6 +530,7 @@ public class TicketingTicket {
                 "dueAt", dueAt,
                 "id", id,
                 "metadata", metadata,
+                "originalStatus", originalStatus,
                 "priority", priority,
                 "raw", raw,
                 "source", source,
@@ -536,6 +563,8 @@ public class TicketingTicket {
         private String id;
 
         private List<TicketingMetadata> metadata;
+
+        private String originalStatus;
 
         private String priority;
 
@@ -624,6 +653,14 @@ public class TicketingTicket {
             return this;
         }
 
+        /**
+         * The integration's original status, e.g. a custom workflow status
+         */
+        public Builder originalStatus(@Nullable String originalStatus) {
+            this.originalStatus = originalStatus;
+            return this;
+        }
+
         public Builder priority(@Nullable String priority) {
             this.priority = priority;
             return this;
@@ -694,10 +731,10 @@ public class TicketingTicket {
                 attachmentIds, categoryId, closedAt,
                 createdAt, customerId, description,
                 dueAt, id, metadata,
-                priority, raw, source,
-                sourceRef, status, subject,
-                tags, updatedAt, url,
-                userId);
+                originalStatus, priority, raw,
+                source, sourceRef, status,
+                subject, tags, updatedAt,
+                url, userId);
         }
 
     }

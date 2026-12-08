@@ -147,6 +147,13 @@ public class HrisEmployee {
     @JsonProperty("hired_at")
     private OffsetDateTime hiredAt;
 
+    /**
+     * when the employee's US Form I-9 was verified (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("i9_verified_at")
+    private OffsetDateTime i9VerifiedAt;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
@@ -158,6 +165,13 @@ public class HrisEmployee {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("image_url")
     private String imageUrl;
+
+    /**
+     * whether the employee's US Form I-9 (employment eligibility) has been verified
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("is_i9_verified")
+    private Boolean isI9Verified;
 
     /**
      * the hris_job (position) this employee holds; their primary job when they hold more than one
@@ -363,8 +377,10 @@ public class HrisEmployee {
             @JsonProperty("groups") @Nullable List<HrisGroup> groups,
             @JsonProperty("has_mfa") @Nullable Boolean hasMfa,
             @JsonProperty("hired_at") @Nullable OffsetDateTime hiredAt,
+            @JsonProperty("i9_verified_at") @Nullable OffsetDateTime i9VerifiedAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("image_url") @Nullable String imageUrl,
+            @JsonProperty("is_i9_verified") @Nullable Boolean isI9Verified,
             @JsonProperty("job_id") @Nullable String jobId,
             @JsonProperty("language_locale") @Nullable String languageLocale,
             @JsonProperty("last_name") @Nullable String lastName,
@@ -415,8 +431,10 @@ public class HrisEmployee {
         this.groups = groups;
         this.hasMfa = hasMfa;
         this.hiredAt = hiredAt;
+        this.i9VerifiedAt = i9VerifiedAt;
         this.id = id;
         this.imageUrl = imageUrl;
+        this.isI9Verified = isI9Verified;
         this.jobId = jobId;
         this.languageLocale = languageLocale;
         this.lastName = lastName;
@@ -467,7 +485,7 @@ public class HrisEmployee {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null, null);
     }
 
     /**
@@ -588,6 +606,13 @@ public class HrisEmployee {
         return Optional.ofNullable(this.hiredAt);
     }
 
+    /**
+     * when the employee's US Form I-9 was verified (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> i9VerifiedAt() {
+        return Optional.ofNullable(this.i9VerifiedAt);
+    }
+
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
     }
@@ -597,6 +622,13 @@ public class HrisEmployee {
      */
     public Optional<String> imageUrl() {
         return Optional.ofNullable(this.imageUrl);
+    }
+
+    /**
+     * whether the employee's US Form I-9 (employment eligibility) has been verified
+     */
+    public Optional<Boolean> isI9Verified() {
+        return Optional.ofNullable(this.isI9Verified);
     }
 
     /**
@@ -929,6 +961,15 @@ public class HrisEmployee {
     }
 
 
+    /**
+     * when the employee's US Form I-9 was verified (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public HrisEmployee withI9VerifiedAt(@Nullable OffsetDateTime i9VerifiedAt) {
+        this.i9VerifiedAt = i9VerifiedAt;
+        return this;
+    }
+
+
     public HrisEmployee withId(@Nullable String id) {
         this.id = id;
         return this;
@@ -940,6 +981,15 @@ public class HrisEmployee {
      */
     public HrisEmployee withImageUrl(@Nullable String imageUrl) {
         this.imageUrl = imageUrl;
+        return this;
+    }
+
+
+    /**
+     * whether the employee's US Form I-9 (employment eligibility) has been verified
+     */
+    public HrisEmployee withIsI9Verified(@Nullable Boolean isI9Verified) {
+        this.isI9Verified = isI9Verified;
         return this;
     }
 
@@ -1201,8 +1251,10 @@ public class HrisEmployee {
             Utils.enhancedDeepEquals(this.groups, other.groups) &&
             Utils.enhancedDeepEquals(this.hasMfa, other.hasMfa) &&
             Utils.enhancedDeepEquals(this.hiredAt, other.hiredAt) &&
+            Utils.enhancedDeepEquals(this.i9VerifiedAt, other.i9VerifiedAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.imageUrl, other.imageUrl) &&
+            Utils.enhancedDeepEquals(this.isI9Verified, other.isI9Verified) &&
             Utils.enhancedDeepEquals(this.jobId, other.jobId) &&
             Utils.enhancedDeepEquals(this.languageLocale, other.languageLocale) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
@@ -1244,18 +1296,18 @@ public class HrisEmployee {
             employeeNumber, employeeRoles, employmentStatus,
             employmentStatusReason, employmentType, firstName,
             flsaStatus, gender, groups,
-            hasMfa, hiredAt, id,
-            imageUrl, jobId, languageLocale,
-            lastName, leaveEndAt, leaveStartAt,
-            locations, managerId, maritalStatus,
-            metadata, name, payFrequency,
-            pronouns, raw, rehiredAt,
-            relationships, salutation, seniorityStartedAt,
-            serviceStartedAt, ssnSin, storageQuotaAllocated,
-            storageQuotaAvailable, storageQuotaUsed, telephones,
-            terminatedAt, terminationReason, timeoffDaysTotal,
-            timeoffDaysUsed, timezone, title,
-            updatedAt);
+            hasMfa, hiredAt, i9VerifiedAt,
+            id, imageUrl, isI9Verified,
+            jobId, languageLocale, lastName,
+            leaveEndAt, leaveStartAt, locations,
+            managerId, maritalStatus, metadata,
+            name, payFrequency, pronouns,
+            raw, rehiredAt, relationships,
+            salutation, seniorityStartedAt, serviceStartedAt,
+            ssnSin, storageQuotaAllocated, storageQuotaAvailable,
+            storageQuotaUsed, telephones, terminatedAt,
+            terminationReason, timeoffDaysTotal, timeoffDaysUsed,
+            timezone, title, updatedAt);
     }
     
     @Override
@@ -1281,8 +1333,10 @@ public class HrisEmployee {
                 "groups", groups,
                 "hasMfa", hasMfa,
                 "hiredAt", hiredAt,
+                "i9VerifiedAt", i9VerifiedAt,
                 "id", id,
                 "imageUrl", imageUrl,
+                "isI9Verified", isI9Verified,
                 "jobId", jobId,
                 "languageLocale", languageLocale,
                 "lastName", lastName,
@@ -1358,9 +1412,13 @@ public class HrisEmployee {
 
         private OffsetDateTime hiredAt;
 
+        private OffsetDateTime i9VerifiedAt;
+
         private String id;
 
         private String imageUrl;
+
+        private Boolean isI9Verified;
 
         private String jobId;
 
@@ -1564,6 +1622,14 @@ public class HrisEmployee {
             return this;
         }
 
+        /**
+         * when the employee's US Form I-9 was verified (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder i9VerifiedAt(@Nullable OffsetDateTime i9VerifiedAt) {
+            this.i9VerifiedAt = i9VerifiedAt;
+            return this;
+        }
+
         public Builder id(@Nullable String id) {
             this.id = id;
             return this;
@@ -1574,6 +1640,14 @@ public class HrisEmployee {
          */
         public Builder imageUrl(@Nullable String imageUrl) {
             this.imageUrl = imageUrl;
+            return this;
+        }
+
+        /**
+         * whether the employee's US Form I-9 (employment eligibility) has been verified
+         */
+        public Builder isI9Verified(@Nullable Boolean isI9Verified) {
+            this.isI9Verified = isI9Verified;
             return this;
         }
 
@@ -1782,18 +1856,18 @@ public class HrisEmployee {
                 employeeNumber, employeeRoles, employmentStatus,
                 employmentStatusReason, employmentType, firstName,
                 flsaStatus, gender, groups,
-                hasMfa, hiredAt, id,
-                imageUrl, jobId, languageLocale,
-                lastName, leaveEndAt, leaveStartAt,
-                locations, managerId, maritalStatus,
-                metadata, name, payFrequency,
-                pronouns, raw, rehiredAt,
-                relationships, salutation, seniorityStartedAt,
-                serviceStartedAt, ssnSin, storageQuotaAllocated,
-                storageQuotaAvailable, storageQuotaUsed, telephones,
-                terminatedAt, terminationReason, timeoffDaysTotal,
-                timeoffDaysUsed, timezone, title,
-                updatedAt);
+                hasMfa, hiredAt, i9VerifiedAt,
+                id, imageUrl, isI9Verified,
+                jobId, languageLocale, lastName,
+                leaveEndAt, leaveStartAt, locations,
+                managerId, maritalStatus, metadata,
+                name, payFrequency, pronouns,
+                raw, rehiredAt, relationships,
+                salutation, seniorityStartedAt, serviceStartedAt,
+                ssnSin, storageQuotaAllocated, storageQuotaAvailable,
+                storageQuotaUsed, telephones, terminatedAt,
+                terminationReason, timeoffDaysTotal, timeoffDaysUsed,
+                timezone, title, updatedAt);
         }
 
     }

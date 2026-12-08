@@ -51,6 +51,9 @@ import to.unified.unified_java_sdk.models.operations.GetUnifiedWorkspaceintegrat
 import to.unified.unified_java_sdk.models.operations.ListUnifiedApicallsRequest;
 import to.unified.unified_java_sdk.models.operations.ListUnifiedApicallsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListUnifiedApicallsResponse;
+import to.unified.unified_java_sdk.models.operations.ListUnifiedApicallusagesRequest;
+import to.unified.unified_java_sdk.models.operations.ListUnifiedApicallusagesRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListUnifiedApicallusagesResponse;
 import to.unified.unified_java_sdk.models.operations.ListUnifiedConnectionsRequest;
 import to.unified.unified_java_sdk.models.operations.ListUnifiedConnectionsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListUnifiedConnectionsResponse;
@@ -157,6 +160,7 @@ import to.unified.unified_java_sdk.operations.GetUnifiedSecretsmanager;
 import to.unified.unified_java_sdk.operations.GetUnifiedWebhook;
 import to.unified.unified_java_sdk.operations.GetUnifiedWorkspaceintegration;
 import to.unified.unified_java_sdk.operations.ListUnifiedApicalls;
+import to.unified.unified_java_sdk.operations.ListUnifiedApicallusages;
 import to.unified.unified_java_sdk.operations.ListUnifiedConnections;
 import to.unified.unified_java_sdk.operations.ListUnifiedEnvironments;
 import to.unified.unified_java_sdk.operations.ListUnifiedIntegrationWorkspaces;
@@ -765,6 +769,58 @@ public class Unified {
     public ListUnifiedApicallsResponse listUnifiedApicalls(@Nonnull ListUnifiedApicallsRequest request, @Nullable Options options) {
         RequestOperation<ListUnifiedApicallsRequest, ListUnifiedApicallsResponse> operation
               = new ListUnifiedApicalls.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
+     * 
+     * <p>Counts the API calls of your workspace between two dates, for one environment or for every
+     * environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates
+     * are counted as whole UTC days, and the response shows the days used (gte and lte).
+     * 
+     * <p>The range is limited to 92 days.
+     * 
+     * @return The call builder
+     */
+    public ListUnifiedApicallusagesRequestBuilder listUnifiedApicallusages() {
+        return new ListUnifiedApicallusagesRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
+     * 
+     * <p>Counts the API calls of your workspace between two dates, for one environment or for every
+     * environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates
+     * are counted as whole UTC days, and the response shows the days used (gte and lte).
+     * 
+     * <p>The range is limited to 92 days.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListUnifiedApicallusagesResponse listUnifiedApicallusages(@Nonnull ListUnifiedApicallusagesRequest request) {
+        return listUnifiedApicallusages(request, null);
+    }
+
+    /**
+     * Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
+     * 
+     * <p>Counts the API calls of your workspace between two dates, for one environment or for every
+     * environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates
+     * are counted as whole UTC days, and the response shows the days used (gte and lte).
+     * 
+     * <p>The range is limited to 92 days.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListUnifiedApicallusagesResponse listUnifiedApicallusages(@Nonnull ListUnifiedApicallusagesRequest request, @Nullable Options options) {
+        RequestOperation<ListUnifiedApicallusagesRequest, ListUnifiedApicallusagesResponse> operation
+              = new ListUnifiedApicallusages.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

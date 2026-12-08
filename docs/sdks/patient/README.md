@@ -7,6 +7,7 @@
 * [createHealthcarePatient](#createhealthcarepatient) - Create a patient
 * [getFhirPatient](#getfhirpatient) - Read a Patient
 * [getHealthcarePatient](#gethealthcarepatient) - Retrieve a patient
+* [getHealthcarePatientRecord](#gethealthcarepatientrecord) - Retrieve a patient's record
 * [listFhirPatients](#listfhirpatients) - Search Patient resources
 * [listHealthcarePatients](#listhealthcarepatients) - List all patients
 * [patchHealthcarePatient](#patchhealthcarepatient) - Update a patient
@@ -49,7 +50,7 @@ public class Application {
                         .postalCode("99263-6004")
                         .region("New Jersey")
                         .build())
-                    .birthdate("1942-01-03")
+                    .birthdate("1942-01-06")
                     .contacts(List.of(
                         HealthcarePatientContact.builder()
                             .emails(List.of())
@@ -69,7 +70,7 @@ public class Application {
                             .build()))
                     .firstName("Monroe")
                     .gender(HealthcarePatientGender.FEMALE)
-                    .id("31dc40ca-13dd-4e48-be10-5d7978771e6f")
+                    .id("4d6900f1-ae00-47b0-b992-6c4136ae8036")
                     .identifiers(List.of(
                         HealthcareIdentifier.builder()
                             .value("51559512")
@@ -87,7 +88,7 @@ public class Application {
                             .telephone("1-555-902-3082 x9590")
                             .type(HealthcareTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-08-04T01:57:10.332Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-08-06T21:30:55.319Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -228,6 +229,64 @@ public class Application {
 ### Response
 
 **[GetHealthcarePatientResponse](../../models/operations/GetHealthcarePatientResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## getHealthcarePatientRecord
+
+Returns the patient and their encounters, conditions, allergies, medications, observations, immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one response. Each object type is read with its own list endpoint (`patient_id` filter), which is billed and logged as a separate API call; this endpoint adds no call of its own. Each object type is read up to 500 items, in at most 10 pages. An object type that the integration doesn't support, that the connection may not read, that was cut off or that failed is listed in `issues` instead of failing the request. `updated_gte`, `start_gte` and `end_lt` only filter the object types whose integration supports that filter on its list endpoint; the other object types are returned unfiltered.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="getHealthcarePatientRecord" method="get" path="/healthcare/{connection_id}/patient/{id}/record" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.GetHealthcarePatientRecordRequest;
+import to.unified.unified_java_sdk.models.operations.GetHealthcarePatientRecordResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        GetHealthcarePatientRecordRequest req = GetHealthcarePatientRecordRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        GetHealthcarePatientRecordResponse res = sdk.patient().getHealthcarePatientRecord()
+                .request(req)
+                .call();
+
+        if (res.healthcarePatientRecord().isPresent()) {
+            System.out.println(res.healthcarePatientRecord().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                                         | Type                                                                                              | Required                                                                                          | Description                                                                                       |
+| ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| `request`                                                                                         | [GetHealthcarePatientRecordRequest](../../models/operations/GetHealthcarePatientRecordRequest.md) | :heavy_check_mark:                                                                                | The request object to use for the request.                                                        |
+
+### Response
+
+**[GetHealthcarePatientRecordResponse](../../models/operations/GetHealthcarePatientRecordResponse.md)**
 
 ### Errors
 
@@ -386,7 +445,7 @@ public class Application {
                         .postalCode("99263-6004")
                         .region("New Jersey")
                         .build())
-                    .birthdate("1942-01-03")
+                    .birthdate("1942-01-06")
                     .contacts(List.of(
                         HealthcarePatientContact.builder()
                             .emails(List.of())
@@ -406,7 +465,7 @@ public class Application {
                             .build()))
                     .firstName("Monroe")
                     .gender(HealthcarePatientGender.FEMALE)
-                    .id("2ea8298e-f504-4612-b9e1-5f0b0c75718b")
+                    .id("fd9fd6f6-d380-4ba3-be85-7fec766ed007")
                     .identifiers(List.of(
                         HealthcareIdentifier.builder()
                             .value("51559512")
@@ -424,7 +483,7 @@ public class Application {
                             .telephone("1-555-902-3082 x9590")
                             .type(HealthcareTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-08-04T01:57:10.345Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-08-06T21:30:55.335Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -494,7 +553,7 @@ public class Application {
                         .postalCode("99263-6004")
                         .region("New Jersey")
                         .build())
-                    .birthdate("1942-01-03")
+                    .birthdate("1942-01-06")
                     .contacts(List.of(
                         HealthcarePatientContact.builder()
                             .emails(List.of())
@@ -514,7 +573,7 @@ public class Application {
                             .build()))
                     .firstName("Monroe")
                     .gender(HealthcarePatientGender.FEMALE)
-                    .id("2ea8298e-f504-4612-b9e1-5f0b0c75718b")
+                    .id("fd9fd6f6-d380-4ba3-be85-7fec766ed007")
                     .identifiers(List.of(
                         HealthcareIdentifier.builder()
                             .value("51559512")
@@ -532,7 +591,7 @@ public class Application {
                             .telephone("1-555-902-3082 x9590")
                             .type(HealthcareTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-08-04T01:57:10.345Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-08-06T21:30:55.335Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

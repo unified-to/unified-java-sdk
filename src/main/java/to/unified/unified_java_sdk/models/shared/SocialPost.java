@@ -8,6 +8,7 @@ import com.fasterxml.jackson.annotation.JsonInclude.Include;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.annotation.Nullable;
+import java.lang.Boolean;
 import java.lang.Object;
 import java.lang.Override;
 import java.lang.String;
@@ -41,11 +42,32 @@ public class SocialPost {
     private OffsetDateTime createdAt;
 
     /**
+     * Why publishing failed, when status is FAILED
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("error_message")
+    private String errorMessage;
+
+    /**
+     * Comment the network posts on the post right after publishing
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("first_comment")
+    private String firstComment;
+
+    /**
      * Unique identifier for the post
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
     private String id;
+
+    /**
+     * Whether the post is labelled as AI-generated content
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("is_ai_generated")
+    private Boolean isAiGenerated;
 
     /**
      * Language code of the post content
@@ -81,11 +103,25 @@ public class SocialPost {
     private String parentId;
 
     /**
+     * The social network the post is published on
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("platform")
+    private Platform platform;
+
+    /**
      * The social profile (page/handle/listing) that owns this post
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("profile_id")
     private String profileId;
+
+    /**
+     * When the post was published on the network (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("published_at")
+    private OffsetDateTime publishedAt;
 
     /**
      * Raw data from integration
@@ -136,35 +172,53 @@ public class SocialPost {
     @JsonProperty("url")
     private String url;
 
+    /**
+     * Who can see the post
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("visibility")
+    private SocialPostVisibility visibility;
+
     @JsonCreator
     public SocialPost(
             @JsonProperty("body") @Nullable String body,
             @JsonProperty("call_to_action") @Nullable PropertySocialPostCallToAction callToAction,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
+            @JsonProperty("error_message") @Nullable String errorMessage,
+            @JsonProperty("first_comment") @Nullable String firstComment,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("is_ai_generated") @Nullable Boolean isAiGenerated,
             @JsonProperty("language") @Nullable String language,
             @JsonProperty("media") @Nullable List<SocialMedia> media,
             @JsonProperty("metadata") @Nullable List<SocialMetadata> metadata,
             @JsonProperty("metrics") @Nullable PropertySocialPostMetrics metrics,
             @JsonProperty("parent_id") @Nullable String parentId,
+            @JsonProperty("platform") @Nullable Platform platform,
             @JsonProperty("profile_id") @Nullable String profileId,
+            @JsonProperty("published_at") @Nullable OffsetDateTime publishedAt,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("scheduled_at") @Nullable OffsetDateTime scheduledAt,
             @JsonProperty("status") @Nullable SocialPostStatus status,
             @JsonProperty("title") @Nullable String title,
             @JsonProperty("type") @Nullable SocialPostType type,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt,
-            @JsonProperty("url") @Nullable String url) {
+            @JsonProperty("url") @Nullable String url,
+            @JsonProperty("visibility") @Nullable SocialPostVisibility visibility) {
         this.body = body;
         this.callToAction = callToAction;
         this.createdAt = createdAt;
+        this.errorMessage = errorMessage;
+        this.firstComment = firstComment;
         this.id = id;
+        this.isAiGenerated = isAiGenerated;
         this.language = language;
         this.media = media;
         this.metadata = metadata;
         this.metrics = metrics;
         this.parentId = parentId;
+        this.platform = platform;
         this.profileId = profileId;
+        this.publishedAt = publishedAt;
         this.raw = raw;
         this.scheduledAt = scheduledAt;
         this.status = status;
@@ -172,10 +226,13 @@ public class SocialPost {
         this.type = type;
         this.updatedAt = updatedAt;
         this.url = url;
+        this.visibility = visibility;
     }
     
     public SocialPost() {
         this(null, null, null,
+            null, null, null,
+            null, null, null,
             null, null, null,
             null, null, null,
             null, null, null,
@@ -205,10 +262,31 @@ public class SocialPost {
     }
 
     /**
+     * Why publishing failed, when status is FAILED
+     */
+    public Optional<String> errorMessage() {
+        return Optional.ofNullable(this.errorMessage);
+    }
+
+    /**
+     * Comment the network posts on the post right after publishing
+     */
+    public Optional<String> firstComment() {
+        return Optional.ofNullable(this.firstComment);
+    }
+
+    /**
      * Unique identifier for the post
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Whether the post is labelled as AI-generated content
+     */
+    public Optional<Boolean> isAiGenerated() {
+        return Optional.ofNullable(this.isAiGenerated);
     }
 
     /**
@@ -244,10 +322,24 @@ public class SocialPost {
     }
 
     /**
+     * The social network the post is published on
+     */
+    public Optional<Platform> platform() {
+        return Optional.ofNullable(this.platform);
+    }
+
+    /**
      * The social profile (page/handle/listing) that owns this post
      */
     public Optional<String> profileId() {
         return Optional.ofNullable(this.profileId);
+    }
+
+    /**
+     * When the post was published on the network (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> publishedAt() {
+        return Optional.ofNullable(this.publishedAt);
     }
 
     /**
@@ -299,6 +391,13 @@ public class SocialPost {
         return Optional.ofNullable(this.url);
     }
 
+    /**
+     * Who can see the post
+     */
+    public Optional<SocialPostVisibility> visibility() {
+        return Optional.ofNullable(this.visibility);
+    }
+
     public static Builder builder() {
         return new Builder();
     }
@@ -332,10 +431,37 @@ public class SocialPost {
 
 
     /**
+     * Why publishing failed, when status is FAILED
+     */
+    public SocialPost withErrorMessage(@Nullable String errorMessage) {
+        this.errorMessage = errorMessage;
+        return this;
+    }
+
+
+    /**
+     * Comment the network posts on the post right after publishing
+     */
+    public SocialPost withFirstComment(@Nullable String firstComment) {
+        this.firstComment = firstComment;
+        return this;
+    }
+
+
+    /**
      * Unique identifier for the post
      */
     public SocialPost withId(@Nullable String id) {
         this.id = id;
+        return this;
+    }
+
+
+    /**
+     * Whether the post is labelled as AI-generated content
+     */
+    public SocialPost withIsAiGenerated(@Nullable Boolean isAiGenerated) {
+        this.isAiGenerated = isAiGenerated;
         return this;
     }
 
@@ -383,10 +509,28 @@ public class SocialPost {
 
 
     /**
+     * The social network the post is published on
+     */
+    public SocialPost withPlatform(@Nullable Platform platform) {
+        this.platform = platform;
+        return this;
+    }
+
+
+    /**
      * The social profile (page/handle/listing) that owns this post
      */
     public SocialPost withProfileId(@Nullable String profileId) {
         this.profileId = profileId;
+        return this;
+    }
+
+
+    /**
+     * When the post was published on the network (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public SocialPost withPublishedAt(@Nullable OffsetDateTime publishedAt) {
+        this.publishedAt = publishedAt;
         return this;
     }
 
@@ -454,6 +598,15 @@ public class SocialPost {
     }
 
 
+    /**
+     * Who can see the post
+     */
+    public SocialPost withVisibility(@Nullable SocialPostVisibility visibility) {
+        this.visibility = visibility;
+        return this;
+    }
+
+
     @Override
     public boolean equals(java.lang.Object o) {
         if (this == o) {
@@ -467,31 +620,39 @@ public class SocialPost {
             Utils.enhancedDeepEquals(this.body, other.body) &&
             Utils.enhancedDeepEquals(this.callToAction, other.callToAction) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
+            Utils.enhancedDeepEquals(this.errorMessage, other.errorMessage) &&
+            Utils.enhancedDeepEquals(this.firstComment, other.firstComment) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.isAiGenerated, other.isAiGenerated) &&
             Utils.enhancedDeepEquals(this.language, other.language) &&
             Utils.enhancedDeepEquals(this.media, other.media) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.metrics, other.metrics) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
+            Utils.enhancedDeepEquals(this.platform, other.platform) &&
             Utils.enhancedDeepEquals(this.profileId, other.profileId) &&
+            Utils.enhancedDeepEquals(this.publishedAt, other.publishedAt) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.scheduledAt, other.scheduledAt) &&
             Utils.enhancedDeepEquals(this.status, other.status) &&
             Utils.enhancedDeepEquals(this.title, other.title) &&
             Utils.enhancedDeepEquals(this.type, other.type) &&
             Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt) &&
-            Utils.enhancedDeepEquals(this.url, other.url);
+            Utils.enhancedDeepEquals(this.url, other.url) &&
+            Utils.enhancedDeepEquals(this.visibility, other.visibility);
     }
     
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
             body, callToAction, createdAt,
-            id, language, media,
+            errorMessage, firstComment, id,
+            isAiGenerated, language, media,
             metadata, metrics, parentId,
-            profileId, raw, scheduledAt,
-            status, title, type,
-            updatedAt, url);
+            platform, profileId, publishedAt,
+            raw, scheduledAt, status,
+            title, type, updatedAt,
+            url, visibility);
     }
     
     @Override
@@ -500,20 +661,26 @@ public class SocialPost {
                 "body", body,
                 "callToAction", callToAction,
                 "createdAt", createdAt,
+                "errorMessage", errorMessage,
+                "firstComment", firstComment,
                 "id", id,
+                "isAiGenerated", isAiGenerated,
                 "language", language,
                 "media", media,
                 "metadata", metadata,
                 "metrics", metrics,
                 "parentId", parentId,
+                "platform", platform,
                 "profileId", profileId,
+                "publishedAt", publishedAt,
                 "raw", raw,
                 "scheduledAt", scheduledAt,
                 "status", status,
                 "title", title,
                 "type", type,
                 "updatedAt", updatedAt,
-                "url", url);
+                "url", url,
+                "visibility", visibility);
     }
 
     @SuppressWarnings("UnusedReturnValue")
@@ -525,7 +692,13 @@ public class SocialPost {
 
         private OffsetDateTime createdAt;
 
+        private String errorMessage;
+
+        private String firstComment;
+
         private String id;
+
+        private Boolean isAiGenerated;
 
         private String language;
 
@@ -537,7 +710,11 @@ public class SocialPost {
 
         private String parentId;
 
+        private Platform platform;
+
         private String profileId;
+
+        private OffsetDateTime publishedAt;
 
         private Map<String, Object> raw;
 
@@ -552,6 +729,8 @@ public class SocialPost {
         private OffsetDateTime updatedAt;
 
         private String url;
+
+        private SocialPostVisibility visibility;
 
         private Builder() {
           // force use of static builder() method
@@ -582,10 +761,34 @@ public class SocialPost {
         }
 
         /**
+         * Why publishing failed, when status is FAILED
+         */
+        public Builder errorMessage(@Nullable String errorMessage) {
+            this.errorMessage = errorMessage;
+            return this;
+        }
+
+        /**
+         * Comment the network posts on the post right after publishing
+         */
+        public Builder firstComment(@Nullable String firstComment) {
+            this.firstComment = firstComment;
+            return this;
+        }
+
+        /**
          * Unique identifier for the post
          */
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Whether the post is labelled as AI-generated content
+         */
+        public Builder isAiGenerated(@Nullable Boolean isAiGenerated) {
+            this.isAiGenerated = isAiGenerated;
             return this;
         }
 
@@ -627,10 +830,26 @@ public class SocialPost {
         }
 
         /**
+         * The social network the post is published on
+         */
+        public Builder platform(@Nullable Platform platform) {
+            this.platform = platform;
+            return this;
+        }
+
+        /**
          * The social profile (page/handle/listing) that owns this post
          */
         public Builder profileId(@Nullable String profileId) {
             this.profileId = profileId;
+            return this;
+        }
+
+        /**
+         * When the post was published on the network (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder publishedAt(@Nullable OffsetDateTime publishedAt) {
+            this.publishedAt = publishedAt;
             return this;
         }
 
@@ -690,14 +909,24 @@ public class SocialPost {
             return this;
         }
 
+        /**
+         * Who can see the post
+         */
+        public Builder visibility(@Nullable SocialPostVisibility visibility) {
+            this.visibility = visibility;
+            return this;
+        }
+
         public SocialPost build() {
             return new SocialPost(
                 body, callToAction, createdAt,
-                id, language, media,
+                errorMessage, firstComment, id,
+                isAiGenerated, language, media,
                 metadata, metrics, parentId,
-                profileId, raw, scheduledAt,
-                status, title, type,
-                updatedAt, url);
+                platform, profileId, publishedAt,
+                raw, scheduledAt, status,
+                title, type, updatedAt,
+                url, visibility);
         }
 
     }
