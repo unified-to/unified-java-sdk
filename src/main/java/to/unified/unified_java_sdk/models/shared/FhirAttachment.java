@@ -10,11 +10,47 @@ import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.annotation.Nullable;
 import java.lang.Override;
 import java.lang.String;
+import java.util.List;
 import java.util.Optional;
 import to.unified.unified_java_sdk.utils.Utils;
 
 
 public class FhirAttachment {
+    /**
+     * Mime type of the content, with charset etc.
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("contentType")
+    private String contentType;
+
+    /**
+     * Date attachment was first created
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("creation")
+    private String creation;
+
+    /**
+     * Data inline, base64ed
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("data")
+    private String data;
+
+    /**
+     * data-absent-reason when nothing is known about the content
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("extension")
+    private List<FhirExtension> extension;
+
+    /**
+     * Label to display in place of the data
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("title")
+    private String title;
+
     /**
      * Uri where the data can be found
      */
@@ -24,12 +60,58 @@ public class FhirAttachment {
 
     @JsonCreator
     public FhirAttachment(
+            @JsonProperty("contentType") @Nullable String contentType,
+            @JsonProperty("creation") @Nullable String creation,
+            @JsonProperty("data") @Nullable String data,
+            @JsonProperty("extension") @Nullable List<FhirExtension> extension,
+            @JsonProperty("title") @Nullable String title,
             @JsonProperty("url") @Nullable String url) {
+        this.contentType = contentType;
+        this.creation = creation;
+        this.data = data;
+        this.extension = extension;
+        this.title = title;
         this.url = url;
     }
     
     public FhirAttachment() {
-        this(null);
+        this(null, null, null,
+            null, null, null);
+    }
+
+    /**
+     * Mime type of the content, with charset etc.
+     */
+    public Optional<String> contentType() {
+        return Optional.ofNullable(this.contentType);
+    }
+
+    /**
+     * Date attachment was first created
+     */
+    public Optional<String> creation() {
+        return Optional.ofNullable(this.creation);
+    }
+
+    /**
+     * Data inline, base64ed
+     */
+    public Optional<String> data() {
+        return Optional.ofNullable(this.data);
+    }
+
+    /**
+     * data-absent-reason when nothing is known about the content
+     */
+    public Optional<List<FhirExtension>> extension() {
+        return Optional.ofNullable(this.extension);
+    }
+
+    /**
+     * Label to display in place of the data
+     */
+    public Optional<String> title() {
+        return Optional.ofNullable(this.title);
     }
 
     /**
@@ -41,6 +123,51 @@ public class FhirAttachment {
 
     public static Builder builder() {
         return new Builder();
+    }
+
+
+    /**
+     * Mime type of the content, with charset etc.
+     */
+    public FhirAttachment withContentType(@Nullable String contentType) {
+        this.contentType = contentType;
+        return this;
+    }
+
+
+    /**
+     * Date attachment was first created
+     */
+    public FhirAttachment withCreation(@Nullable String creation) {
+        this.creation = creation;
+        return this;
+    }
+
+
+    /**
+     * Data inline, base64ed
+     */
+    public FhirAttachment withData(@Nullable String data) {
+        this.data = data;
+        return this;
+    }
+
+
+    /**
+     * data-absent-reason when nothing is known about the content
+     */
+    public FhirAttachment withExtension(@Nullable List<FhirExtension> extension) {
+        this.extension = extension;
+        return this;
+    }
+
+
+    /**
+     * Label to display in place of the data
+     */
+    public FhirAttachment withTitle(@Nullable String title) {
+        this.title = title;
+        return this;
     }
 
 
@@ -63,28 +190,89 @@ public class FhirAttachment {
         }
         FhirAttachment other = (FhirAttachment) o;
         return 
+            Utils.enhancedDeepEquals(this.contentType, other.contentType) &&
+            Utils.enhancedDeepEquals(this.creation, other.creation) &&
+            Utils.enhancedDeepEquals(this.data, other.data) &&
+            Utils.enhancedDeepEquals(this.extension, other.extension) &&
+            Utils.enhancedDeepEquals(this.title, other.title) &&
             Utils.enhancedDeepEquals(this.url, other.url);
     }
     
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            url);
+            contentType, creation, data,
+            extension, title, url);
     }
     
     @Override
     public String toString() {
         return Utils.toString(FhirAttachment.class,
+                "contentType", contentType,
+                "creation", creation,
+                "data", data,
+                "extension", extension,
+                "title", title,
                 "url", url);
     }
 
     @SuppressWarnings("UnusedReturnValue")
     public final static class Builder {
 
+        private String contentType;
+
+        private String creation;
+
+        private String data;
+
+        private List<FhirExtension> extension;
+
+        private String title;
+
         private String url;
 
         private Builder() {
           // force use of static builder() method
+        }
+
+        /**
+         * Mime type of the content, with charset etc.
+         */
+        public Builder contentType(@Nullable String contentType) {
+            this.contentType = contentType;
+            return this;
+        }
+
+        /**
+         * Date attachment was first created
+         */
+        public Builder creation(@Nullable String creation) {
+            this.creation = creation;
+            return this;
+        }
+
+        /**
+         * Data inline, base64ed
+         */
+        public Builder data(@Nullable String data) {
+            this.data = data;
+            return this;
+        }
+
+        /**
+         * data-absent-reason when nothing is known about the content
+         */
+        public Builder extension(@Nullable List<FhirExtension> extension) {
+            this.extension = extension;
+            return this;
+        }
+
+        /**
+         * Label to display in place of the data
+         */
+        public Builder title(@Nullable String title) {
+            this.title = title;
+            return this;
         }
 
         /**
@@ -97,7 +285,8 @@ public class FhirAttachment {
 
         public FhirAttachment build() {
             return new FhirAttachment(
-                url);
+                contentType, creation, data,
+                extension, title, url);
         }
 
     }

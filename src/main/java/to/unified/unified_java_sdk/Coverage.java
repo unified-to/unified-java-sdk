@@ -7,13 +7,21 @@ import static to.unified.unified_java_sdk.operations.Operations.RequestOperation
 
 import jakarta.annotation.Nonnull;
 import jakarta.annotation.Nullable;
+import to.unified.unified_java_sdk.models.operations.GetFhirCoverageRequest;
+import to.unified.unified_java_sdk.models.operations.GetFhirCoverageRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetFhirCoverageResponse;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareCoverageRequest;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareCoverageRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareCoverageResponse;
+import to.unified.unified_java_sdk.models.operations.ListFhirCoveragesRequest;
+import to.unified.unified_java_sdk.models.operations.ListFhirCoveragesRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListFhirCoveragesResponse;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareCoveragesRequest;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareCoveragesRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareCoveragesResponse;
+import to.unified.unified_java_sdk.operations.GetFhirCoverage;
 import to.unified.unified_java_sdk.operations.GetHealthcareCoverage;
+import to.unified.unified_java_sdk.operations.ListFhirCoverages;
 import to.unified.unified_java_sdk.operations.ListHealthcareCoverages;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
@@ -36,6 +44,49 @@ public class Coverage {
      */
     public AsyncCoverage async() {
         return asyncSDK;
+    }
+
+    /**
+     * Read a Coverage
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @return The call builder
+     */
+    public GetFhirCoverageRequestBuilder getFhirCoverage() {
+        return new GetFhirCoverageRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Read a Coverage
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetFhirCoverageResponse getFhirCoverage(@Nonnull GetFhirCoverageRequest request) {
+        return getFhirCoverage(request, null);
+    }
+
+    /**
+     * Read a Coverage
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetFhirCoverageResponse getFhirCoverage(@Nonnull GetFhirCoverageRequest request, @Nullable Options options) {
+        RequestOperation<GetFhirCoverageRequest, GetFhirCoverageResponse> operation
+              = new GetFhirCoverage.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
     }
 
     /**
@@ -78,6 +129,49 @@ public class Coverage {
     public GetHealthcareCoverageResponse getHealthcareCoverage(@Nonnull GetHealthcareCoverageRequest request, @Nullable Options options) {
         RequestOperation<GetHealthcareCoverageRequest, GetHealthcareCoverageResponse> operation
               = new GetHealthcareCoverage.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Search Coverage resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @return The call builder
+     */
+    public ListFhirCoveragesRequestBuilder listFhirCoverages() {
+        return new ListFhirCoveragesRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Search Coverage resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListFhirCoveragesResponse listFhirCoverages(@Nonnull ListFhirCoveragesRequest request) {
+        return listFhirCoverages(request, null);
+    }
+
+    /**
+     * Search Coverage resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListFhirCoveragesResponse listFhirCoverages(@Nonnull ListFhirCoveragesRequest request, @Nullable Options options) {
+        RequestOperation<ListFhirCoveragesRequest, ListFhirCoveragesResponse> operation
+              = new ListFhirCoverages.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

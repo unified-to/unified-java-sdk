@@ -13,11 +13,13 @@ import to.unified.unified_java_sdk.models.operations.CreateHrisLocationRequest;
 import to.unified.unified_java_sdk.models.operations.GetCalendarLocationRequest;
 import to.unified.unified_java_sdk.models.operations.GetClubsLocationRequest;
 import to.unified.unified_java_sdk.models.operations.GetCommerceLocationRequest;
+import to.unified.unified_java_sdk.models.operations.GetFhirLocationRequest;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareLocationRequest;
 import to.unified.unified_java_sdk.models.operations.GetHrisLocationRequest;
 import to.unified.unified_java_sdk.models.operations.ListCalendarLocationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListClubsLocationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListCommerceLocationsRequest;
+import to.unified.unified_java_sdk.models.operations.ListFhirLocationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareLocationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListHrisLocationsRequest;
 import to.unified.unified_java_sdk.models.operations.PatchCommerceLocationRequest;
@@ -36,6 +38,8 @@ import to.unified.unified_java_sdk.models.operations.async.GetClubsLocationReque
 import to.unified.unified_java_sdk.models.operations.async.GetClubsLocationResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetCommerceLocationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetCommerceLocationResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetFhirLocationRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetFhirLocationResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetHealthcareLocationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetHealthcareLocationResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetHrisLocationRequestBuilder;
@@ -46,6 +50,8 @@ import to.unified.unified_java_sdk.models.operations.async.ListClubsLocationsReq
 import to.unified.unified_java_sdk.models.operations.async.ListClubsLocationsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListCommerceLocationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListCommerceLocationsResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListFhirLocationsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListFhirLocationsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListHealthcareLocationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListHealthcareLocationsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListHrisLocationsRequestBuilder;
@@ -67,11 +73,13 @@ import to.unified.unified_java_sdk.operations.CreateHrisLocation;
 import to.unified.unified_java_sdk.operations.GetCalendarLocation;
 import to.unified.unified_java_sdk.operations.GetClubsLocation;
 import to.unified.unified_java_sdk.operations.GetCommerceLocation;
+import to.unified.unified_java_sdk.operations.GetFhirLocation;
 import to.unified.unified_java_sdk.operations.GetHealthcareLocation;
 import to.unified.unified_java_sdk.operations.GetHrisLocation;
 import to.unified.unified_java_sdk.operations.ListCalendarLocations;
 import to.unified.unified_java_sdk.operations.ListClubsLocations;
 import to.unified.unified_java_sdk.operations.ListCommerceLocations;
+import to.unified.unified_java_sdk.operations.ListFhirLocations;
 import to.unified.unified_java_sdk.operations.ListHealthcareLocations;
 import to.unified.unified_java_sdk.operations.ListHrisLocations;
 import to.unified.unified_java_sdk.operations.PatchCommerceLocation;
@@ -314,6 +322,49 @@ public class AsyncLocation {
     public CompletableFuture<GetCommerceLocationResponse> getCommerceLocation(@Nonnull GetCommerceLocationRequest request, @Nullable Options options) {
         AsyncRequestOperation<GetCommerceLocationRequest, GetCommerceLocationResponse> operation
               = new GetCommerceLocation.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Read a Location
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @return The async call builder
+     */
+    public GetFhirLocationRequestBuilder getFhirLocation() {
+        return new GetFhirLocationRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Read a Location
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetFhirLocationResponse>} - The async response
+     */
+    public CompletableFuture<GetFhirLocationResponse> getFhirLocation(@Nonnull GetFhirLocationRequest request) {
+        return getFhirLocation(request, null);
+    }
+
+    /**
+     * Read a Location
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetFhirLocationResponse>} - The async response
+     */
+    public CompletableFuture<GetFhirLocationResponse> getFhirLocation(@Nonnull GetFhirLocationRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetFhirLocationRequest, GetFhirLocationResponse> operation
+              = new GetFhirLocation.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -565,6 +616,49 @@ public class AsyncLocation {
     public CompletableFuture<ListCommerceLocationsResponse> listCommerceLocations(@Nonnull ListCommerceLocationsRequest request, @Nullable Options options) {
         AsyncRequestOperation<ListCommerceLocationsRequest, ListCommerceLocationsResponse> operation
               = new ListCommerceLocations.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Search Location resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @return The async call builder
+     */
+    public ListFhirLocationsRequestBuilder listFhirLocations() {
+        return new ListFhirLocationsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Search Location resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListFhirLocationsResponse>} - The async response
+     */
+    public CompletableFuture<ListFhirLocationsResponse> listFhirLocations(@Nonnull ListFhirLocationsRequest request) {
+        return listFhirLocations(request, null);
+    }
+
+    /**
+     * Search Location resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListFhirLocationsResponse>} - The async response
+     */
+    public CompletableFuture<ListFhirLocationsResponse> listFhirLocations(@Nonnull ListFhirLocationsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListFhirLocationsRequest, ListFhirLocationsResponse> operation
+              = new ListFhirLocations.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

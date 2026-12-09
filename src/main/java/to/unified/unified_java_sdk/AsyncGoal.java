@@ -9,8 +9,10 @@ import jakarta.annotation.Nonnull;
 import jakarta.annotation.Nullable;
 import java.util.concurrent.CompletableFuture;
 import to.unified.unified_java_sdk.models.operations.CreatePerformanceGoalRequest;
+import to.unified.unified_java_sdk.models.operations.GetFhirGoalRequest;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareGoalRequest;
 import to.unified.unified_java_sdk.models.operations.GetPerformanceGoalRequest;
+import to.unified.unified_java_sdk.models.operations.ListFhirGoalsRequest;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareGoalsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPerformanceGoalsRequest;
 import to.unified.unified_java_sdk.models.operations.PatchPerformanceGoalRequest;
@@ -18,10 +20,14 @@ import to.unified.unified_java_sdk.models.operations.RemovePerformanceGoalReques
 import to.unified.unified_java_sdk.models.operations.UpdatePerformanceGoalRequest;
 import to.unified.unified_java_sdk.models.operations.async.CreatePerformanceGoalRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreatePerformanceGoalResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetFhirGoalRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetFhirGoalResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetHealthcareGoalRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetHealthcareGoalResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetPerformanceGoalRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetPerformanceGoalResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListFhirGoalsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListFhirGoalsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListHealthcareGoalsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListHealthcareGoalsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListPerformanceGoalsRequestBuilder;
@@ -33,8 +39,10 @@ import to.unified.unified_java_sdk.models.operations.async.RemovePerformanceGoal
 import to.unified.unified_java_sdk.models.operations.async.UpdatePerformanceGoalRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdatePerformanceGoalResponse;
 import to.unified.unified_java_sdk.operations.CreatePerformanceGoal;
+import to.unified.unified_java_sdk.operations.GetFhirGoal;
 import to.unified.unified_java_sdk.operations.GetHealthcareGoal;
 import to.unified.unified_java_sdk.operations.GetPerformanceGoal;
+import to.unified.unified_java_sdk.operations.ListFhirGoals;
 import to.unified.unified_java_sdk.operations.ListHealthcareGoals;
 import to.unified.unified_java_sdk.operations.ListPerformanceGoals;
 import to.unified.unified_java_sdk.operations.PatchPerformanceGoal;
@@ -102,6 +110,49 @@ public class AsyncGoal {
     public CompletableFuture<CreatePerformanceGoalResponse> createPerformanceGoal(@Nonnull CreatePerformanceGoalRequest request, @Nullable Options options) {
         AsyncRequestOperation<CreatePerformanceGoalRequest, CreatePerformanceGoalResponse> operation
               = new CreatePerformanceGoal.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Read a Goal
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @return The async call builder
+     */
+    public GetFhirGoalRequestBuilder getFhirGoal() {
+        return new GetFhirGoalRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Read a Goal
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetFhirGoalResponse>} - The async response
+     */
+    public CompletableFuture<GetFhirGoalResponse> getFhirGoal(@Nonnull GetFhirGoalRequest request) {
+        return getFhirGoal(request, null);
+    }
+
+    /**
+     * Read a Goal
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetFhirGoalResponse>} - The async response
+     */
+    public CompletableFuture<GetFhirGoalResponse> getFhirGoal(@Nonnull GetFhirGoalRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetFhirGoalRequest, GetFhirGoalResponse> operation
+              = new GetFhirGoal.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -188,6 +239,49 @@ public class AsyncGoal {
     public CompletableFuture<GetPerformanceGoalResponse> getPerformanceGoal(@Nonnull GetPerformanceGoalRequest request, @Nullable Options options) {
         AsyncRequestOperation<GetPerformanceGoalRequest, GetPerformanceGoalResponse> operation
               = new GetPerformanceGoal.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Search Goal resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @return The async call builder
+     */
+    public ListFhirGoalsRequestBuilder listFhirGoals() {
+        return new ListFhirGoalsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Search Goal resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListFhirGoalsResponse>} - The async response
+     */
+    public CompletableFuture<ListFhirGoalsResponse> listFhirGoals(@Nonnull ListFhirGoalsRequest request) {
+        return listFhirGoals(request, null);
+    }
+
+    /**
+     * Search Goal resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListFhirGoalsResponse>} - The async response
+     */
+    public CompletableFuture<ListFhirGoalsResponse> listFhirGoals(@Nonnull ListFhirGoalsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListFhirGoalsRequest, ListFhirGoalsResponse> operation
+              = new ListFhirGoals.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

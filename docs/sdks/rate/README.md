@@ -37,7 +37,7 @@ public class Application {
         CreateShippingRateRequest req = CreateShippingRateRequest.builder()
                 .shippingRate(ShippingRate.builder()
                     .currency("USD")
-                    .id("d0b9491c-8b04-4644-96f8-25568df888f7")
+                    .id("9d52d938-b83f-469d-81ed-a534d63b9fba")
                     .metadata(List.of())
                     .rates(List.of(
                         ShippingRateRate.builder()

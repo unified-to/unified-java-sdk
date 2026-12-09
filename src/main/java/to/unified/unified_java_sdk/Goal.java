@@ -10,12 +10,18 @@ import jakarta.annotation.Nullable;
 import to.unified.unified_java_sdk.models.operations.CreatePerformanceGoalRequest;
 import to.unified.unified_java_sdk.models.operations.CreatePerformanceGoalRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreatePerformanceGoalResponse;
+import to.unified.unified_java_sdk.models.operations.GetFhirGoalRequest;
+import to.unified.unified_java_sdk.models.operations.GetFhirGoalRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetFhirGoalResponse;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareGoalRequest;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareGoalRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareGoalResponse;
 import to.unified.unified_java_sdk.models.operations.GetPerformanceGoalRequest;
 import to.unified.unified_java_sdk.models.operations.GetPerformanceGoalRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetPerformanceGoalResponse;
+import to.unified.unified_java_sdk.models.operations.ListFhirGoalsRequest;
+import to.unified.unified_java_sdk.models.operations.ListFhirGoalsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListFhirGoalsResponse;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareGoalsRequest;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareGoalsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareGoalsResponse;
@@ -32,8 +38,10 @@ import to.unified.unified_java_sdk.models.operations.UpdatePerformanceGoalReques
 import to.unified.unified_java_sdk.models.operations.UpdatePerformanceGoalRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdatePerformanceGoalResponse;
 import to.unified.unified_java_sdk.operations.CreatePerformanceGoal;
+import to.unified.unified_java_sdk.operations.GetFhirGoal;
 import to.unified.unified_java_sdk.operations.GetHealthcareGoal;
 import to.unified.unified_java_sdk.operations.GetPerformanceGoal;
+import to.unified.unified_java_sdk.operations.ListFhirGoals;
 import to.unified.unified_java_sdk.operations.ListHealthcareGoals;
 import to.unified.unified_java_sdk.operations.ListPerformanceGoals;
 import to.unified.unified_java_sdk.operations.PatchPerformanceGoal;
@@ -102,6 +110,49 @@ public class Goal {
     public CreatePerformanceGoalResponse createPerformanceGoal(@Nonnull CreatePerformanceGoalRequest request, @Nullable Options options) {
         RequestOperation<CreatePerformanceGoalRequest, CreatePerformanceGoalResponse> operation
               = new CreatePerformanceGoal.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Read a Goal
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @return The call builder
+     */
+    public GetFhirGoalRequestBuilder getFhirGoal() {
+        return new GetFhirGoalRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Read a Goal
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetFhirGoalResponse getFhirGoal(@Nonnull GetFhirGoalRequest request) {
+        return getFhirGoal(request, null);
+    }
+
+    /**
+     * Read a Goal
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetFhirGoalResponse getFhirGoal(@Nonnull GetFhirGoalRequest request, @Nullable Options options) {
+        RequestOperation<GetFhirGoalRequest, GetFhirGoalResponse> operation
+              = new GetFhirGoal.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -188,6 +239,49 @@ public class Goal {
     public GetPerformanceGoalResponse getPerformanceGoal(@Nonnull GetPerformanceGoalRequest request, @Nullable Options options) {
         RequestOperation<GetPerformanceGoalRequest, GetPerformanceGoalResponse> operation
               = new GetPerformanceGoal.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Search Goal resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @return The call builder
+     */
+    public ListFhirGoalsRequestBuilder listFhirGoals() {
+        return new ListFhirGoalsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Search Goal resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListFhirGoalsResponse listFhirGoals(@Nonnull ListFhirGoalsRequest request) {
+        return listFhirGoals(request, null);
+    }
+
+    /**
+     * Search Goal resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListFhirGoalsResponse listFhirGoals(@Nonnull ListFhirGoalsRequest request, @Nullable Options options) {
+        RequestOperation<ListFhirGoalsRequest, ListFhirGoalsResponse> operation
+              = new ListFhirGoals.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

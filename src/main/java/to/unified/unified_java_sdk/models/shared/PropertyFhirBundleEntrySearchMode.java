@@ -21,11 +21,13 @@ import java.util.Optional;
 /**
  * PropertyFhirBundleEntrySearchMode
  * 
- * <p>match
+ * <p>match | include | outcome
  */
 public class PropertyFhirBundleEntrySearchMode {
 
     public static final PropertyFhirBundleEntrySearchMode MATCH = new PropertyFhirBundleEntrySearchMode("match");
+    public static final PropertyFhirBundleEntrySearchMode INCLUDE = new PropertyFhirBundleEntrySearchMode("include");
+    public static final PropertyFhirBundleEntrySearchMode OUTCOME = new PropertyFhirBundleEntrySearchMode("outcome");
 
     // This map will grow whenever a Color gets created with a new
     // unrecognized value (a potential memory leak if the user is not
@@ -100,19 +102,25 @@ public class PropertyFhirBundleEntrySearchMode {
     private static final Map<String, PropertyFhirBundleEntrySearchMode> createValuesMap() {
         Map<String, PropertyFhirBundleEntrySearchMode> map = new LinkedHashMap<>();
         map.put("match", MATCH);
+        map.put("include", INCLUDE);
+        map.put("outcome", OUTCOME);
         return map;
     }
 
     private static final Map<String, PropertyFhirBundleEntrySearchModeEnum> createEnumsMap() {
         Map<String, PropertyFhirBundleEntrySearchModeEnum> map = new HashMap<>();
         map.put("match", PropertyFhirBundleEntrySearchModeEnum.MATCH);
+        map.put("include", PropertyFhirBundleEntrySearchModeEnum.INCLUDE);
+        map.put("outcome", PropertyFhirBundleEntrySearchModeEnum.OUTCOME);
         return map;
     }
     
     
     public enum PropertyFhirBundleEntrySearchModeEnum {
 
-        MATCH("match"),;
+        MATCH("match"),
+        INCLUDE("include"),
+        OUTCOME("outcome"),;
 
         private final String value;
 

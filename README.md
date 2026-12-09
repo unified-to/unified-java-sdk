@@ -39,7 +39,7 @@ The samples below show how a published SDK artifact is used:
 
 Gradle:
 ```groovy
-implementation 'to.unified:unified-java-sdk:0.50.40'
+implementation 'to.unified:unified-java-sdk:0.50.41'
 ```
 
 Maven:
@@ -47,7 +47,7 @@ Maven:
 <dependency>
     <groupId>to.unified</groupId>
     <artifactId>unified-java-sdk</artifactId>
-    <version>0.50.40</version>
+    <version>0.50.41</version>
 </dependency>
 ```
 
@@ -99,7 +99,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("6988f45f-8046-4d12-98e5-5f1228d0237b")
+                    .id("3e9289af-87b4-4b35-856d-85ddeb410810")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -111,7 +111,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-19T02:26:30.073Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-19T08:02:57.404Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -158,7 +158,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("6988f45f-8046-4d12-98e5-5f1228d0237b")
+                    .id("3e9289af-87b4-4b35-856d-85ddeb410810")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -170,7 +170,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-19T02:26:30.073Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-19T08:02:57.404Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -502,7 +502,7 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 
 * [getUnifiedApicall](docs/sdks/apicall/README.md#getunifiedapicall) - Retrieve specific API Call by its ID
 * [listUnifiedApicalls](docs/sdks/apicall/README.md#listunifiedapicalls) - Returns API Calls
-* [listUnifiedApicallusages](docs/sdks/apicall/README.md#listunifiedapicallusages) - Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
+* [listUnifiedApicallusages](docs/sdks/apicall/README.md#listunifiedapicallusages) - Returns API call usage
 
 ### [Application](docs/sdks/application/README.md)
 
@@ -523,8 +523,10 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [createDmsAppointment](docs/sdks/appointment/README.md#createdmsappointment) - Create an appointment
 * [createHealthcareAppointment](docs/sdks/appointment/README.md#createhealthcareappointment) - Create an appointment
 * [getDmsAppointment](docs/sdks/appointment/README.md#getdmsappointment) - Retrieve an appointment
+* [getFhirAppointment](docs/sdks/appointment/README.md#getfhirappointment) - Read a Appointment
 * [getHealthcareAppointment](docs/sdks/appointment/README.md#gethealthcareappointment) - Retrieve an appointment
 * [listDmsAppointments](docs/sdks/appointment/README.md#listdmsappointments) - List all appointments
+* [listFhirAppointments](docs/sdks/appointment/README.md#listfhirappointments) - Search Appointment resources
 * [listHealthcareAppointments](docs/sdks/appointment/README.md#listhealthcareappointments) - List all appointments
 * [patchDmsAppointment](docs/sdks/appointment/README.md#patchdmsappointment) - Update an appointment
 * [patchHealthcareAppointment](docs/sdks/appointment/README.md#patchhealthcareappointment) - Update an appointment
@@ -797,7 +799,9 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 
 ### [Careplan](docs/sdks/careplan/README.md)
 
+* [getFhirCareplan](docs/sdks/careplan/README.md#getfhircareplan) - Read a CarePlan
 * [getHealthcareCareplan](docs/sdks/careplan/README.md#gethealthcarecareplan) - Retrieve a careplan
+* [listFhirCareplans](docs/sdks/careplan/README.md#listfhircareplans) - Search CarePlan resources
 * [listHealthcareCareplans](docs/sdks/careplan/README.md#listhealthcarecareplans) - List all careplans
 
 ### [Carrier](docs/sdks/carrier/README.md)
@@ -1171,7 +1175,9 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 
 ### [Coverage](docs/sdks/coverage/README.md)
 
+* [getFhirCoverage](docs/sdks/coverage/README.md#getfhircoverage) - Read a Coverage
 * [getHealthcareCoverage](docs/sdks/coverage/README.md#gethealthcarecoverage) - Retrieve a coverage
+* [listFhirCoverages](docs/sdks/coverage/README.md#listfhircoverages) - Search Coverage resources
 * [listHealthcareCoverages](docs/sdks/coverage/README.md#listhealthcarecoverages) - List all coverages
 
 ### [Creative](docs/sdks/creative/README.md)
@@ -1395,6 +1401,11 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [updatePlmDocument](docs/sdks/document/README.md#updateplmdocument) - Update a document
 * [updateSigningDocument](docs/sdks/document/README.md#updatesigningdocument) - Update a document
 
+### [Documentreference](docs/sdks/documentreference/README.md)
+
+* [getFhirDocumentreference](docs/sdks/documentreference/README.md#getfhirdocumentreference) - Read a DocumentReference
+* [listFhirDocumentreferences](docs/sdks/documentreference/README.md#listfhirdocumentreferences) - Search DocumentReference resources
+
 ### [Domain](docs/sdks/domain/README.md)
 
 * [createComputeDomain](docs/sdks/domain/README.md#createcomputedomain) - Create a domain
@@ -1521,24 +1532,39 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 ### [Fhir](docs/sdks/fhir/README.md)
 
 * [getFhirAllergyintolerance](docs/sdks/fhir/README.md#getfhirallergyintolerance) - Read a AllergyIntolerance
+* [getFhirAppointment](docs/sdks/fhir/README.md#getfhirappointment) - Read a Appointment
+* [getFhirCareplan](docs/sdks/fhir/README.md#getfhircareplan) - Read a CarePlan
 * [getFhirCondition](docs/sdks/fhir/README.md#getfhircondition) - Read a Condition
+* [getFhirCoverage](docs/sdks/fhir/README.md#getfhircoverage) - Read a Coverage
 * [getFhirDiagnosticreport](docs/sdks/fhir/README.md#getfhirdiagnosticreport) - Read a DiagnosticReport
+* [getFhirDocumentreference](docs/sdks/fhir/README.md#getfhirdocumentreference) - Read a DocumentReference
 * [getFhirEncounter](docs/sdks/fhir/README.md#getfhirencounter) - Read a Encounter
+* [getFhirGoal](docs/sdks/fhir/README.md#getfhirgoal) - Read a Goal
 * [getFhirImmunization](docs/sdks/fhir/README.md#getfhirimmunization) - Read a Immunization
+* [getFhirLocation](docs/sdks/fhir/README.md#getfhirlocation) - Read a Location
 * [getFhirMedicationrequest](docs/sdks/fhir/README.md#getfhirmedicationrequest) - Read a MedicationRequest
 * [getFhirObservation](docs/sdks/fhir/README.md#getfhirobservation) - Read a Observation
 * [getFhirPatient](docs/sdks/fhir/README.md#getfhirpatient) - Read a Patient
+* [getFhirPatientDollarEverything](docs/sdks/fhir/README.md#getfhirpatientdollareverything) - Get patient everything
 * [getFhirPractitioner](docs/sdks/fhir/README.md#getfhirpractitioner) - Read a Practitioner
+* [getFhirProcedure](docs/sdks/fhir/README.md#getfhirprocedure) - Read a Procedure
 * [listFhirAllergyintolerances](docs/sdks/fhir/README.md#listfhirallergyintolerances) - Search AllergyIntolerance resources
+* [listFhirAppointments](docs/sdks/fhir/README.md#listfhirappointments) - Search Appointment resources
+* [listFhirCareplans](docs/sdks/fhir/README.md#listfhircareplans) - Search CarePlan resources
 * [listFhirConditions](docs/sdks/fhir/README.md#listfhirconditions) - Search Condition resources
+* [listFhirCoverages](docs/sdks/fhir/README.md#listfhircoverages) - Search Coverage resources
 * [listFhirDiagnosticreports](docs/sdks/fhir/README.md#listfhirdiagnosticreports) - Search DiagnosticReport resources
+* [listFhirDocumentreferences](docs/sdks/fhir/README.md#listfhirdocumentreferences) - Search DocumentReference resources
 * [listFhirEncounters](docs/sdks/fhir/README.md#listfhirencounters) - Search Encounter resources
+* [listFhirGoals](docs/sdks/fhir/README.md#listfhirgoals) - Search Goal resources
 * [listFhirImmunizations](docs/sdks/fhir/README.md#listfhirimmunizations) - Search Immunization resources
+* [listFhirLocations](docs/sdks/fhir/README.md#listfhirlocations) - Search Location resources
 * [listFhirMedicationrequests](docs/sdks/fhir/README.md#listfhirmedicationrequests) - Search MedicationRequest resources
 * [listFhirMetadatas](docs/sdks/fhir/README.md#listfhirmetadatas) - Get the CapabilityStatement
 * [listFhirObservations](docs/sdks/fhir/README.md#listfhirobservations) - Search Observation resources
 * [listFhirPatients](docs/sdks/fhir/README.md#listfhirpatients) - Search Patient resources
 * [listFhirPractitioners](docs/sdks/fhir/README.md#listfhirpractitioners) - Search Practitioner resources
+* [listFhirProcedures](docs/sdks/fhir/README.md#listfhirprocedures) - Search Procedure resources
 
 ### [File](docs/sdks/file/README.md)
 
@@ -1609,8 +1635,10 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 ### [Goal](docs/sdks/goal/README.md)
 
 * [createPerformanceGoal](docs/sdks/goal/README.md#createperformancegoal) - Create a goal
+* [getFhirGoal](docs/sdks/goal/README.md#getfhirgoal) - Read a Goal
 * [getHealthcareGoal](docs/sdks/goal/README.md#gethealthcaregoal) - Retrieve a goal
 * [getPerformanceGoal](docs/sdks/goal/README.md#getperformancegoal) - Retrieve a goal
+* [listFhirGoals](docs/sdks/goal/README.md#listfhirgoals) - Search Goal resources
 * [listHealthcareGoals](docs/sdks/goal/README.md#listhealthcaregoals) - List all goals
 * [listPerformanceGoals](docs/sdks/goal/README.md#listperformancegoals) - List all goals
 * [patchPerformanceGoal](docs/sdks/goal/README.md#patchperformancegoal) - Update a goal
@@ -1673,7 +1701,7 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [getHealthcareMedication](docs/sdks/healthcare/README.md#gethealthcaremedication) - Retrieve a medication
 * [getHealthcareObservation](docs/sdks/healthcare/README.md#gethealthcareobservation) - Retrieve an observation
 * [getHealthcarePatient](docs/sdks/healthcare/README.md#gethealthcarepatient) - Retrieve a patient
-* [getHealthcarePatientRecord](docs/sdks/healthcare/README.md#gethealthcarepatientrecord) - Retrieve a patient's record
+* [getHealthcarePatientRecord](docs/sdks/healthcare/README.md#gethealthcarepatientrecord) - Retrieve a patient record
 * [getHealthcarePractitioner](docs/sdks/healthcare/README.md#gethealthcarepractitioner) - Retrieve a practitioner
 * [getHealthcareProcedure](docs/sdks/healthcare/README.md#gethealthcareprocedure) - Retrieve a procedure
 * [getHealthcareReport](docs/sdks/healthcare/README.md#gethealthcarereport) - Retrieve a report
@@ -2109,11 +2137,13 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [getCalendarLocation](docs/sdks/location/README.md#getcalendarlocation) - Retrieve a location
 * [getClubsLocation](docs/sdks/location/README.md#getclubslocation) - Retrieve a location
 * [getCommerceLocation](docs/sdks/location/README.md#getcommercelocation) - Retrieve a location
+* [getFhirLocation](docs/sdks/location/README.md#getfhirlocation) - Read a Location
 * [getHealthcareLocation](docs/sdks/location/README.md#gethealthcarelocation) - Retrieve a location
 * [getHrisLocation](docs/sdks/location/README.md#gethrislocation) - Retrieve a location
 * [listCalendarLocations](docs/sdks/location/README.md#listcalendarlocations) - List all locations
 * [listClubsLocations](docs/sdks/location/README.md#listclubslocations) - List all locations
 * [listCommerceLocations](docs/sdks/location/README.md#listcommercelocations) - List all locations
+* [listFhirLocations](docs/sdks/location/README.md#listfhirlocations) - Search Location resources
 * [listHealthcareLocations](docs/sdks/location/README.md#listhealthcarelocations) - List all locations
 * [listHrisLocations](docs/sdks/location/README.md#listhrislocations) - List all locations
 * [patchCommerceLocation](docs/sdks/location/README.md#patchcommercelocation) - Update a location
@@ -2357,8 +2387,9 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 
 * [createHealthcarePatient](docs/sdks/patient/README.md#createhealthcarepatient) - Create a patient
 * [getFhirPatient](docs/sdks/patient/README.md#getfhirpatient) - Read a Patient
+* [getFhirPatientDollarEverything](docs/sdks/patient/README.md#getfhirpatientdollareverything) - Get patient everything
 * [getHealthcarePatient](docs/sdks/patient/README.md#gethealthcarepatient) - Retrieve a patient
-* [getHealthcarePatientRecord](docs/sdks/patient/README.md#gethealthcarepatientrecord) - Retrieve a patient's record
+* [getHealthcarePatientRecord](docs/sdks/patient/README.md#gethealthcarepatientrecord) - Retrieve a patient record
 * [listFhirPatients](docs/sdks/patient/README.md#listfhirpatients) - Search Patient resources
 * [listHealthcarePatients](docs/sdks/patient/README.md#listhealthcarepatients) - List all patients
 * [patchHealthcarePatient](docs/sdks/patient/README.md#patchhealthcarepatient) - Update a patient
@@ -2527,7 +2558,9 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 
 ### [Procedure](docs/sdks/procedure/README.md)
 
+* [getFhirProcedure](docs/sdks/procedure/README.md#getfhirprocedure) - Read a Procedure
 * [getHealthcareProcedure](docs/sdks/procedure/README.md#gethealthcareprocedure) - Retrieve a procedure
+* [listFhirProcedures](docs/sdks/procedure/README.md#listfhirprocedures) - Search Procedure resources
 * [listHealthcareProcedures](docs/sdks/procedure/README.md#listhealthcareprocedures) - List all procedures
 
 ### [Product](docs/sdks/product/README.md)
@@ -3351,7 +3384,7 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [getUnifiedWebhook](docs/sdks/unified/README.md#getunifiedwebhook) - Retrieve webhook by its ID
 * [getUnifiedWorkspaceintegration](docs/sdks/unified/README.md#getunifiedworkspaceintegration) - Retrieve workspace integration
 * [listUnifiedApicalls](docs/sdks/unified/README.md#listunifiedapicalls) - Returns API Calls
-* [listUnifiedApicallusages](docs/sdks/unified/README.md#listunifiedapicallusages) - Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
+* [listUnifiedApicallusages](docs/sdks/unified/README.md#listunifiedapicallusages) - Returns API call usage
 * [listUnifiedConnections](docs/sdks/unified/README.md#listunifiedconnections) - List all connections
 * [listUnifiedEnvironments](docs/sdks/unified/README.md#listunifiedenvironments) - Returns all environments
 * [listUnifiedIntegrationWorkspaces](docs/sdks/unified/README.md#listunifiedintegrationworkspaces) - Returns all activated integrations in a workspace
@@ -3553,7 +3586,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("6988f45f-8046-4d12-98e5-5f1228d0237b")
+                    .id("3e9289af-87b4-4b35-856d-85ddeb410810")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3565,7 +3598,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-19T02:26:30.073Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-19T08:02:57.404Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3613,7 +3646,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("6988f45f-8046-4d12-98e5-5f1228d0237b")
+                    .id("3e9289af-87b4-4b35-856d-85ddeb410810")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3625,7 +3658,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-19T02:26:30.073Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-19T08:02:57.404Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3692,7 +3725,7 @@ public class Application {
                         .currency("CAD")
                         .customerDefinedCode("6170")
                         .description("Comedo vilitas harum cupiditate animus quo iste.")
-                        .id("6988f45f-8046-4d12-98e5-5f1228d0237b")
+                        .id("3e9289af-87b4-4b35-856d-85ddeb410810")
                         .isPayable(false)
                         .metadata(List.of())
                         .name("Savings Account")
@@ -3704,7 +3737,7 @@ public class Application {
                                 .originalType("peccatus")
                                 .build()))
                         .type(Type.ACCOUNTS_RECEIVABLE)
-                        .updatedAt(OffsetDateTime.parse("2023-08-19T02:26:30.073Z"))
+                        .updatedAt(OffsetDateTime.parse("2023-08-19T08:02:57.404Z"))
                         .build())
                     .connectionId("<id>")
                     .build();
@@ -3859,7 +3892,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("6988f45f-8046-4d12-98e5-5f1228d0237b")
+                    .id("3e9289af-87b4-4b35-856d-85ddeb410810")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3871,7 +3904,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-19T02:26:30.073Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-19T08:02:57.404Z"))
                     .build())
                 .connectionId("<id>")
                 .build();

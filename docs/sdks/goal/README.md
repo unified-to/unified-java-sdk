@@ -5,8 +5,10 @@
 ### Available Operations
 
 * [createPerformanceGoal](#createperformancegoal) - Create a goal
+* [getFhirGoal](#getfhirgoal) - Read a Goal
 * [getHealthcareGoal](#gethealthcaregoal) - Retrieve a goal
 * [getPerformanceGoal](#getperformancegoal) - Retrieve a goal
+* [listFhirGoals](#listfhirgoals) - Search Goal resources
 * [listHealthcareGoals](#listhealthcaregoals) - List all goals
 * [listPerformanceGoals](#listperformancegoals) - List all goals
 * [patchPerformanceGoal](#patchperformancegoal) - Update a goal
@@ -45,15 +47,15 @@ public class Application {
                 .performanceGoal(PerformanceGoal.builder()
                     .createdAt(OffsetDateTime.parse("2020-01-09T20:43:07.380Z"))
                     .description("Vel facere valeo vallum degero vado thymum patruus.")
-                    .dueAt(OffsetDateTime.parse("2026-09-14T03:23:40.956Z"))
-                    .id("e8dff2f6-28f9-4eb6-8214-0f94d0d0a49b")
+                    .dueAt(OffsetDateTime.parse("2026-09-15T00:42:47.461Z"))
+                    .id("409531c9-b445-4e8c-b8c3-a08ce615d5da")
                     .metadata(List.of())
                     .milestones(List.of(
                         PerformanceGoalMilestone.builder()
                             .name("Balanced system-worthy collaboration")
                             .currentValue(10d)
-                            .dueAt(OffsetDateTime.parse("2026-07-19T04:05:51.956Z"))
-                            .id("d697864e-ba33-4ed2-9ef9-2364ebd95856")
+                            .dueAt(OffsetDateTime.parse("2026-07-20T00:55:06.002Z"))
+                            .id("1e95dc86-03a3-4e72-8dc9-a8109cb8a978")
                             .isCompleted(true)
                             .targetValue(32d)
                             .unit("%")
@@ -62,8 +64,8 @@ public class Application {
                         PerformanceGoalMilestone.builder()
                             .name("Persevering zero tolerance forecast")
                             .currentValue(0d)
-                            .dueAt(OffsetDateTime.parse("2026-09-24T00:45:14.378Z"))
-                            .id("86c25487-1740-4756-ba18-2d73808f52f8")
+                            .dueAt(OffsetDateTime.parse("2026-09-24T22:09:32.048Z"))
+                            .id("ac26f57f-b75b-4cbc-8572-5d53f733f8d1")
                             .isCompleted(true)
                             .targetValue(32d)
                             .weight(5d)
@@ -72,18 +74,18 @@ public class Application {
                             .name("Networked logistical toolset")
                             .currentValue(31d)
                             .description("Adiuvo ullus magnam eos cohors.")
-                            .dueAt(OffsetDateTime.parse("2026-11-27T04:52:01.822Z"))
-                            .id("af25afa2-42d8-464d-b010-d7cfd732f7a5")
+                            .dueAt(OffsetDateTime.parse("2026-11-28T02:49:58.503Z"))
+                            .id("c9c5bdf3-70a9-43a8-99aa-d398b4decab9")
                             .isCompleted(true)
                             .targetValue(32d)
                             .weight(5d)
                             .build()))
                     .name("User-centric radical parallelism")
                     .progress(3d)
-                    .startAt(OffsetDateTime.parse("2025-08-31T13:26:33.876Z"))
+                    .startAt(OffsetDateTime.parse("2025-09-01T07:27:09.154Z"))
                     .status(PerformanceGoalStatus.CLOSED)
                     .type(PerformanceGoalSchemasType.COMPANY)
-                    .updatedAt(OffsetDateTime.parse("2022-10-01T23:59:49.568Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-10-02T08:42:10.808Z"))
                     .weight(5d)
                     .build())
                 .connectionId("<id>")
@@ -109,6 +111,64 @@ public class Application {
 ### Response
 
 **[CreatePerformanceGoalResponse](../../models/operations/CreatePerformanceGoalResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## getFhirGoal
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="getFhirGoal" method="get" path="/fhir/{connection_id}/Goal/{id}" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.GetFhirGoalRequest;
+import to.unified.unified_java_sdk.models.operations.GetFhirGoalResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        GetFhirGoalRequest req = GetFhirGoalRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        GetFhirGoalResponse res = sdk.goal().getFhirGoal()
+                .request(req)
+                .call();
+
+        if (res.fhirGoal().isPresent()) {
+            System.out.println(res.fhirGoal().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                           | Type                                                                | Required                                                            | Description                                                         |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| `request`                                                           | [GetFhirGoalRequest](../../models/operations/GetFhirGoalRequest.md) | :heavy_check_mark:                                                  | The request object to use for the request.                          |
+
+### Response
+
+**[GetFhirGoalResponse](../../models/operations/GetFhirGoalResponse.md)**
 
 ### Errors
 
@@ -225,6 +285,63 @@ public class Application {
 ### Response
 
 **[GetPerformanceGoalResponse](../../models/operations/GetPerformanceGoalResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## listFhirGoals
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="listFhirGoals" method="get" path="/fhir/{connection_id}/Goal" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.ListFhirGoalsRequest;
+import to.unified.unified_java_sdk.models.operations.ListFhirGoalsResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        ListFhirGoalsRequest req = ListFhirGoalsRequest.builder()
+                .connectionId("<id>")
+                .build();
+
+        ListFhirGoalsResponse res = sdk.goal().listFhirGoals()
+                .request(req)
+                .call();
+
+        if (res.fhirBundle().isPresent()) {
+            System.out.println(res.fhirBundle().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                               | Type                                                                    | Required                                                                | Description                                                             |
+| ----------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| `request`                                                               | [ListFhirGoalsRequest](../../models/operations/ListFhirGoalsRequest.md) | :heavy_check_mark:                                                      | The request object to use for the request.                              |
+
+### Response
+
+**[ListFhirGoalsResponse](../../models/operations/ListFhirGoalsResponse.md)**
 
 ### Errors
 
@@ -378,15 +495,15 @@ public class Application {
                 .performanceGoal(PerformanceGoal.builder()
                     .createdAt(OffsetDateTime.parse("2020-01-09T20:43:07.380Z"))
                     .description("Vel facere valeo vallum degero vado thymum patruus.")
-                    .dueAt(OffsetDateTime.parse("2026-09-14T03:23:40.966Z"))
-                    .id("1d16c1ae-f14c-433d-8508-e24f7032883d")
+                    .dueAt(OffsetDateTime.parse("2026-09-15T00:42:47.474Z"))
+                    .id("9e93ef43-5240-4af0-9c87-daa92fb4c55d")
                     .metadata(List.of())
                     .milestones(List.of(
                         PerformanceGoalMilestone.builder()
                             .name("Balanced system-worthy collaboration")
                             .currentValue(10d)
-                            .dueAt(OffsetDateTime.parse("2026-07-19T04:05:51.965Z"))
-                            .id("39ebfa27-1655-4ec9-833f-91028af210ae")
+                            .dueAt(OffsetDateTime.parse("2026-07-20T00:55:06.015Z"))
+                            .id("532f21f1-5f70-4a7b-ab1f-861fd62730f4")
                             .isCompleted(true)
                             .targetValue(32d)
                             .unit("%")
@@ -395,8 +512,8 @@ public class Application {
                         PerformanceGoalMilestone.builder()
                             .name("Persevering zero tolerance forecast")
                             .currentValue(0d)
-                            .dueAt(OffsetDateTime.parse("2026-09-24T00:45:14.388Z"))
-                            .id("f8b8afca-426d-414b-8e76-b34b697c4e89")
+                            .dueAt(OffsetDateTime.parse("2026-09-24T22:09:32.062Z"))
+                            .id("971f0361-69d1-4c9b-90ec-656d5aff411d")
                             .isCompleted(true)
                             .targetValue(32d)
                             .weight(5d)
@@ -405,18 +522,18 @@ public class Application {
                             .name("Networked logistical toolset")
                             .currentValue(31d)
                             .description("Adiuvo ullus magnam eos cohors.")
-                            .dueAt(OffsetDateTime.parse("2026-11-27T04:52:01.832Z"))
-                            .id("fa8a8be9-d19d-45ce-8d70-a9824b83bccb")
+                            .dueAt(OffsetDateTime.parse("2026-11-28T02:49:58.517Z"))
+                            .id("61448e2f-0da1-4164-9cd6-229d5df33740")
                             .isCompleted(true)
                             .targetValue(32d)
                             .weight(5d)
                             .build()))
                     .name("User-centric radical parallelism")
                     .progress(3d)
-                    .startAt(OffsetDateTime.parse("2025-08-31T13:26:33.884Z"))
+                    .startAt(OffsetDateTime.parse("2025-09-01T07:27:09.165Z"))
                     .status(PerformanceGoalStatus.CLOSED)
                     .type(PerformanceGoalSchemasType.COMPANY)
-                    .updatedAt(OffsetDateTime.parse("2022-10-01T23:59:49.572Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-10-02T08:42:10.813Z"))
                     .weight(5d)
                     .build())
                 .connectionId("<id>")
@@ -538,15 +655,15 @@ public class Application {
                 .performanceGoal(PerformanceGoal.builder()
                     .createdAt(OffsetDateTime.parse("2020-01-09T20:43:07.380Z"))
                     .description("Vel facere valeo vallum degero vado thymum patruus.")
-                    .dueAt(OffsetDateTime.parse("2026-09-14T03:23:40.966Z"))
-                    .id("1d16c1ae-f14c-433d-8508-e24f7032883d")
+                    .dueAt(OffsetDateTime.parse("2026-09-15T00:42:47.474Z"))
+                    .id("9e93ef43-5240-4af0-9c87-daa92fb4c55d")
                     .metadata(List.of())
                     .milestones(List.of(
                         PerformanceGoalMilestone.builder()
                             .name("Balanced system-worthy collaboration")
                             .currentValue(10d)
-                            .dueAt(OffsetDateTime.parse("2026-07-19T04:05:51.965Z"))
-                            .id("39ebfa27-1655-4ec9-833f-91028af210ae")
+                            .dueAt(OffsetDateTime.parse("2026-07-20T00:55:06.015Z"))
+                            .id("532f21f1-5f70-4a7b-ab1f-861fd62730f4")
                             .isCompleted(true)
                             .targetValue(32d)
                             .unit("%")
@@ -555,8 +672,8 @@ public class Application {
                         PerformanceGoalMilestone.builder()
                             .name("Persevering zero tolerance forecast")
                             .currentValue(0d)
-                            .dueAt(OffsetDateTime.parse("2026-09-24T00:45:14.388Z"))
-                            .id("f8b8afca-426d-414b-8e76-b34b697c4e89")
+                            .dueAt(OffsetDateTime.parse("2026-09-24T22:09:32.062Z"))
+                            .id("971f0361-69d1-4c9b-90ec-656d5aff411d")
                             .isCompleted(true)
                             .targetValue(32d)
                             .weight(5d)
@@ -565,18 +682,18 @@ public class Application {
                             .name("Networked logistical toolset")
                             .currentValue(31d)
                             .description("Adiuvo ullus magnam eos cohors.")
-                            .dueAt(OffsetDateTime.parse("2026-11-27T04:52:01.832Z"))
-                            .id("fa8a8be9-d19d-45ce-8d70-a9824b83bccb")
+                            .dueAt(OffsetDateTime.parse("2026-11-28T02:49:58.517Z"))
+                            .id("61448e2f-0da1-4164-9cd6-229d5df33740")
                             .isCompleted(true)
                             .targetValue(32d)
                             .weight(5d)
                             .build()))
                     .name("User-centric radical parallelism")
                     .progress(3d)
-                    .startAt(OffsetDateTime.parse("2025-08-31T13:26:33.884Z"))
+                    .startAt(OffsetDateTime.parse("2025-09-01T07:27:09.165Z"))
                     .status(PerformanceGoalStatus.CLOSED)
                     .type(PerformanceGoalSchemasType.COMPANY)
-                    .updatedAt(OffsetDateTime.parse("2022-10-01T23:59:49.572Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-10-02T08:42:10.813Z"))
                     .weight(5d)
                     .build())
                 .connectionId("<id>")

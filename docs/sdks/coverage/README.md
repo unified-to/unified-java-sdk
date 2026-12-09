@@ -4,8 +4,68 @@
 
 ### Available Operations
 
+* [getFhirCoverage](#getfhircoverage) - Read a Coverage
 * [getHealthcareCoverage](#gethealthcarecoverage) - Retrieve a coverage
+* [listFhirCoverages](#listfhircoverages) - Search Coverage resources
 * [listHealthcareCoverages](#listhealthcarecoverages) - List all coverages
+
+## getFhirCoverage
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="getFhirCoverage" method="get" path="/fhir/{connection_id}/Coverage/{id}" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.GetFhirCoverageRequest;
+import to.unified.unified_java_sdk.models.operations.GetFhirCoverageResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        GetFhirCoverageRequest req = GetFhirCoverageRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        GetFhirCoverageResponse res = sdk.coverage().getFhirCoverage()
+                .request(req)
+                .call();
+
+        if (res.fhirCoverage().isPresent()) {
+            System.out.println(res.fhirCoverage().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                   | Type                                                                        | Required                                                                    | Description                                                                 |
+| --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| `request`                                                                   | [GetFhirCoverageRequest](../../models/operations/GetFhirCoverageRequest.md) | :heavy_check_mark:                                                          | The request object to use for the request.                                  |
+
+### Response
+
+**[GetFhirCoverageResponse](../../models/operations/GetFhirCoverageResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
 
 ## getHealthcareCoverage
 
@@ -58,6 +118,63 @@ public class Application {
 ### Response
 
 **[GetHealthcareCoverageResponse](../../models/operations/GetHealthcareCoverageResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## listFhirCoverages
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="listFhirCoverages" method="get" path="/fhir/{connection_id}/Coverage" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.ListFhirCoveragesRequest;
+import to.unified.unified_java_sdk.models.operations.ListFhirCoveragesResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        ListFhirCoveragesRequest req = ListFhirCoveragesRequest.builder()
+                .connectionId("<id>")
+                .build();
+
+        ListFhirCoveragesResponse res = sdk.coverage().listFhirCoverages()
+                .request(req)
+                .call();
+
+        if (res.fhirBundle().isPresent()) {
+            System.out.println(res.fhirBundle().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                       | Type                                                                            | Required                                                                        | Description                                                                     |
+| ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| `request`                                                                       | [ListFhirCoveragesRequest](../../models/operations/ListFhirCoveragesRequest.md) | :heavy_check_mark:                                                              | The request object to use for the request.                                      |
+
+### Response
+
+**[ListFhirCoveragesResponse](../../models/operations/ListFhirCoveragesResponse.md)**
 
 ### Errors
 

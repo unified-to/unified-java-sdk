@@ -113,11 +113,12 @@ public class AsyncApicall {
 
 
     /**
-     * Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
+     * Returns API call usage
      * 
-     * <p>Counts the API calls of your workspace between two dates, for one environment or for every
-     * environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates
-     * are counted as whole UTC days, and the response shows the days used (gte and lte).
+     * <p>Counts the API calls of your workspace (billable, non-billable and total) between two dates, grouped
+     * by environment, by day or by both, for one environment or for every environment the API key can
+     * access. Use it to see, or bill for, the usage of each environment. Dates are counted as whole UTC
+     * days, and the response shows the days used (gte and lte).
      * 
      * <p>The range is limited to 92 days.
      * 
@@ -128,11 +129,12 @@ public class AsyncApicall {
     }
 
     /**
-     * Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
+     * Returns API call usage
      * 
-     * <p>Counts the API calls of your workspace between two dates, for one environment or for every
-     * environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates
-     * are counted as whole UTC days, and the response shows the days used (gte and lte).
+     * <p>Counts the API calls of your workspace (billable, non-billable and total) between two dates, grouped
+     * by environment, by day or by both, for one environment or for every environment the API key can
+     * access. Use it to see, or bill for, the usage of each environment. Dates are counted as whole UTC
+     * days, and the response shows the days used (gte and lte).
      * 
      * <p>The range is limited to 92 days.
      * 
@@ -144,11 +146,12 @@ public class AsyncApicall {
     }
 
     /**
-     * Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
+     * Returns API call usage
      * 
-     * <p>Counts the API calls of your workspace between two dates, for one environment or for every
-     * environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates
-     * are counted as whole UTC days, and the response shows the days used (gte and lte).
+     * <p>Counts the API calls of your workspace (billable, non-billable and total) between two dates, grouped
+     * by environment, by day or by both, for one environment or for every environment the API key can
+     * access. Use it to see, or bill for, the usage of each environment. Dates are counted as whole UTC
+     * days, and the response shows the days used (gte and lte).
      * 
      * <p>The range is limited to 92 days.
      * 

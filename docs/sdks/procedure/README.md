@@ -4,8 +4,68 @@
 
 ### Available Operations
 
+* [getFhirProcedure](#getfhirprocedure) - Read a Procedure
 * [getHealthcareProcedure](#gethealthcareprocedure) - Retrieve a procedure
+* [listFhirProcedures](#listfhirprocedures) - Search Procedure resources
 * [listHealthcareProcedures](#listhealthcareprocedures) - List all procedures
+
+## getFhirProcedure
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="getFhirProcedure" method="get" path="/fhir/{connection_id}/Procedure/{id}" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.GetFhirProcedureRequest;
+import to.unified.unified_java_sdk.models.operations.GetFhirProcedureResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        GetFhirProcedureRequest req = GetFhirProcedureRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        GetFhirProcedureResponse res = sdk.procedure().getFhirProcedure()
+                .request(req)
+                .call();
+
+        if (res.fhirProcedure().isPresent()) {
+            System.out.println(res.fhirProcedure().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                     | Type                                                                          | Required                                                                      | Description                                                                   |
+| ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| `request`                                                                     | [GetFhirProcedureRequest](../../models/operations/GetFhirProcedureRequest.md) | :heavy_check_mark:                                                            | The request object to use for the request.                                    |
+
+### Response
+
+**[GetFhirProcedureResponse](../../models/operations/GetFhirProcedureResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
 
 ## getHealthcareProcedure
 
@@ -58,6 +118,63 @@ public class Application {
 ### Response
 
 **[GetHealthcareProcedureResponse](../../models/operations/GetHealthcareProcedureResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## listFhirProcedures
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="listFhirProcedures" method="get" path="/fhir/{connection_id}/Procedure" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.ListFhirProceduresRequest;
+import to.unified.unified_java_sdk.models.operations.ListFhirProceduresResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        ListFhirProceduresRequest req = ListFhirProceduresRequest.builder()
+                .connectionId("<id>")
+                .build();
+
+        ListFhirProceduresResponse res = sdk.procedure().listFhirProcedures()
+                .request(req)
+                .call();
+
+        if (res.fhirBundle().isPresent()) {
+            System.out.println(res.fhirBundle().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                         | Type                                                                              | Required                                                                          | Description                                                                       |
+| --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| `request`                                                                         | [ListFhirProceduresRequest](../../models/operations/ListFhirProceduresRequest.md) | :heavy_check_mark:                                                                | The request object to use for the request.                                        |
+
+### Response
+
+**[ListFhirProceduresResponse](../../models/operations/ListFhirProceduresResponse.md)**
 
 ### Errors
 

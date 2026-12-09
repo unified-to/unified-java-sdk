@@ -37,6 +37,13 @@ public class ResourceType {
     public static final ResourceType OPERATION_OUTCOME = new ResourceType("OperationOutcome");
     public static final ResourceType CAPABILITY_STATEMENT = new ResourceType("CapabilityStatement");
     public static final ResourceType DIAGNOSTIC_REPORT = new ResourceType("DiagnosticReport");
+    public static final ResourceType DOCUMENT_REFERENCE = new ResourceType("DocumentReference");
+    public static final ResourceType PROCEDURE = new ResourceType("Procedure");
+    public static final ResourceType CARE_PLAN = new ResourceType("CarePlan");
+    public static final ResourceType GOAL = new ResourceType("Goal");
+    public static final ResourceType COVERAGE = new ResourceType("Coverage");
+    public static final ResourceType APPOINTMENT = new ResourceType("Appointment");
+    public static final ResourceType LOCATION = new ResourceType("Location");
 
     // This map will grow whenever a Color gets created with a new
     // unrecognized value (a potential memory leak if the user is not
@@ -122,6 +129,13 @@ public class ResourceType {
         map.put("OperationOutcome", OPERATION_OUTCOME);
         map.put("CapabilityStatement", CAPABILITY_STATEMENT);
         map.put("DiagnosticReport", DIAGNOSTIC_REPORT);
+        map.put("DocumentReference", DOCUMENT_REFERENCE);
+        map.put("Procedure", PROCEDURE);
+        map.put("CarePlan", CARE_PLAN);
+        map.put("Goal", GOAL);
+        map.put("Coverage", COVERAGE);
+        map.put("Appointment", APPOINTMENT);
+        map.put("Location", LOCATION);
         return map;
     }
 
@@ -139,6 +153,13 @@ public class ResourceType {
         map.put("OperationOutcome", ResourceTypeEnum.OPERATION_OUTCOME);
         map.put("CapabilityStatement", ResourceTypeEnum.CAPABILITY_STATEMENT);
         map.put("DiagnosticReport", ResourceTypeEnum.DIAGNOSTIC_REPORT);
+        map.put("DocumentReference", ResourceTypeEnum.DOCUMENT_REFERENCE);
+        map.put("Procedure", ResourceTypeEnum.PROCEDURE);
+        map.put("CarePlan", ResourceTypeEnum.CARE_PLAN);
+        map.put("Goal", ResourceTypeEnum.GOAL);
+        map.put("Coverage", ResourceTypeEnum.COVERAGE);
+        map.put("Appointment", ResourceTypeEnum.APPOINTMENT);
+        map.put("Location", ResourceTypeEnum.LOCATION);
         return map;
     }
     
@@ -156,7 +177,14 @@ public class ResourceType {
         BUNDLE("Bundle"),
         OPERATION_OUTCOME("OperationOutcome"),
         CAPABILITY_STATEMENT("CapabilityStatement"),
-        DIAGNOSTIC_REPORT("DiagnosticReport"),;
+        DIAGNOSTIC_REPORT("DiagnosticReport"),
+        DOCUMENT_REFERENCE("DocumentReference"),
+        PROCEDURE("Procedure"),
+        CARE_PLAN("CarePlan"),
+        GOAL("Goal"),
+        COVERAGE("Coverage"),
+        APPOINTMENT("Appointment"),
+        LOCATION("Location"),;
 
         private final String value;
 

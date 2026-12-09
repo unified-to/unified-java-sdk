@@ -938,7 +938,7 @@ public class Healthcare {
     }
 
     /**
-     * Retrieve a patient's record
+     * Retrieve a patient record
      * 
      * <p>Returns the patient and their encounters, conditions, allergies, medications, observations,
      * immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one
@@ -958,7 +958,7 @@ public class Healthcare {
     }
 
     /**
-     * Retrieve a patient's record
+     * Retrieve a patient record
      * 
      * <p>Returns the patient and their encounters, conditions, allergies, medications, observations,
      * immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one
@@ -980,7 +980,7 @@ public class Healthcare {
     }
 
     /**
-     * Retrieve a patient's record
+     * Retrieve a patient record
      * 
      * <p>Returns the patient and their encounters, conditions, allergies, medications, observations,
      * immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one

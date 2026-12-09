@@ -25,6 +25,13 @@ public class FhirCapabilityStatementResource {
     private List<FhirCapabilityStatementInteraction> interaction;
 
     /**
+     * Definition of a resource operation
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("operation")
+    private List<FhirCapabilityStatementOperation> operation;
+
+    /**
      * Search parameters supported by implementation
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -40,9 +47,11 @@ public class FhirCapabilityStatementResource {
     @JsonCreator
     public FhirCapabilityStatementResource(
             @JsonProperty("interaction") @Nullable List<FhirCapabilityStatementInteraction> interaction,
+            @JsonProperty("operation") @Nullable List<FhirCapabilityStatementOperation> operation,
             @JsonProperty("searchParam") @Nullable List<FhirCapabilityStatementSearchParam> searchParam,
             @JsonProperty("type") @Nonnull String type) {
         this.interaction = interaction;
+        this.operation = operation;
         this.searchParam = searchParam;
         this.type = Optional.ofNullable(type)
             .orElseThrow(() -> new IllegalArgumentException("type cannot be null"));
@@ -50,7 +59,8 @@ public class FhirCapabilityStatementResource {
     
     public FhirCapabilityStatementResource(
             @Nonnull String type) {
-        this(null, null, type);
+        this(null, null, null,
+            type);
     }
 
     /**
@@ -58,6 +68,13 @@ public class FhirCapabilityStatementResource {
      */
     public Optional<List<FhirCapabilityStatementInteraction>> interaction() {
         return Optional.ofNullable(this.interaction);
+    }
+
+    /**
+     * Definition of a resource operation
+     */
+    public Optional<List<FhirCapabilityStatementOperation>> operation() {
+        return Optional.ofNullable(this.operation);
     }
 
     /**
@@ -84,6 +101,15 @@ public class FhirCapabilityStatementResource {
      */
     public FhirCapabilityStatementResource withInteraction(@Nullable List<FhirCapabilityStatementInteraction> interaction) {
         this.interaction = interaction;
+        return this;
+    }
+
+
+    /**
+     * Definition of a resource operation
+     */
+    public FhirCapabilityStatementResource withOperation(@Nullable List<FhirCapabilityStatementOperation> operation) {
+        this.operation = operation;
         return this;
     }
 
@@ -117,6 +143,7 @@ public class FhirCapabilityStatementResource {
         FhirCapabilityStatementResource other = (FhirCapabilityStatementResource) o;
         return 
             Utils.enhancedDeepEquals(this.interaction, other.interaction) &&
+            Utils.enhancedDeepEquals(this.operation, other.operation) &&
             Utils.enhancedDeepEquals(this.searchParam, other.searchParam) &&
             Utils.enhancedDeepEquals(this.type, other.type);
     }
@@ -124,13 +151,15 @@ public class FhirCapabilityStatementResource {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            interaction, searchParam, type);
+            interaction, operation, searchParam,
+            type);
     }
     
     @Override
     public String toString() {
         return Utils.toString(FhirCapabilityStatementResource.class,
                 "interaction", interaction,
+                "operation", operation,
                 "searchParam", searchParam,
                 "type", type);
     }
@@ -139,6 +168,8 @@ public class FhirCapabilityStatementResource {
     public final static class Builder {
 
         private List<FhirCapabilityStatementInteraction> interaction;
+
+        private List<FhirCapabilityStatementOperation> operation;
 
         private List<FhirCapabilityStatementSearchParam> searchParam;
 
@@ -153,6 +184,14 @@ public class FhirCapabilityStatementResource {
          */
         public Builder interaction(@Nullable List<FhirCapabilityStatementInteraction> interaction) {
             this.interaction = interaction;
+            return this;
+        }
+
+        /**
+         * Definition of a resource operation
+         */
+        public Builder operation(@Nullable List<FhirCapabilityStatementOperation> operation) {
+            this.operation = operation;
             return this;
         }
 
@@ -174,7 +213,8 @@ public class FhirCapabilityStatementResource {
 
         public FhirCapabilityStatementResource build() {
             return new FhirCapabilityStatementResource(
-                interaction, searchParam, type);
+                interaction, operation, searchParam,
+                type);
         }
 
     }

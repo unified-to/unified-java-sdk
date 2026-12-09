@@ -11,8 +11,10 @@ import java.util.concurrent.CompletableFuture;
 import to.unified.unified_java_sdk.models.operations.CreateDmsAppointmentRequest;
 import to.unified.unified_java_sdk.models.operations.CreateHealthcareAppointmentRequest;
 import to.unified.unified_java_sdk.models.operations.GetDmsAppointmentRequest;
+import to.unified.unified_java_sdk.models.operations.GetFhirAppointmentRequest;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareAppointmentRequest;
 import to.unified.unified_java_sdk.models.operations.ListDmsAppointmentsRequest;
+import to.unified.unified_java_sdk.models.operations.ListFhirAppointmentsRequest;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareAppointmentsRequest;
 import to.unified.unified_java_sdk.models.operations.PatchDmsAppointmentRequest;
 import to.unified.unified_java_sdk.models.operations.PatchHealthcareAppointmentRequest;
@@ -26,10 +28,14 @@ import to.unified.unified_java_sdk.models.operations.async.CreateHealthcareAppoi
 import to.unified.unified_java_sdk.models.operations.async.CreateHealthcareAppointmentResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetDmsAppointmentRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetDmsAppointmentResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetFhirAppointmentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetFhirAppointmentResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetHealthcareAppointmentRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetHealthcareAppointmentResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListDmsAppointmentsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListDmsAppointmentsResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListFhirAppointmentsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListFhirAppointmentsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListHealthcareAppointmentsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListHealthcareAppointmentsResponse;
 import to.unified.unified_java_sdk.models.operations.async.PatchDmsAppointmentRequestBuilder;
@@ -47,8 +53,10 @@ import to.unified.unified_java_sdk.models.operations.async.UpdateHealthcareAppoi
 import to.unified.unified_java_sdk.operations.CreateDmsAppointment;
 import to.unified.unified_java_sdk.operations.CreateHealthcareAppointment;
 import to.unified.unified_java_sdk.operations.GetDmsAppointment;
+import to.unified.unified_java_sdk.operations.GetFhirAppointment;
 import to.unified.unified_java_sdk.operations.GetHealthcareAppointment;
 import to.unified.unified_java_sdk.operations.ListDmsAppointments;
+import to.unified.unified_java_sdk.operations.ListFhirAppointments;
 import to.unified.unified_java_sdk.operations.ListHealthcareAppointments;
 import to.unified.unified_java_sdk.operations.PatchDmsAppointment;
 import to.unified.unified_java_sdk.operations.PatchHealthcareAppointment;
@@ -210,6 +218,49 @@ public class AsyncAppointment {
 
 
     /**
+     * Read a Appointment
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @return The async call builder
+     */
+    public GetFhirAppointmentRequestBuilder getFhirAppointment() {
+        return new GetFhirAppointmentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Read a Appointment
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetFhirAppointmentResponse>} - The async response
+     */
+    public CompletableFuture<GetFhirAppointmentResponse> getFhirAppointment(@Nonnull GetFhirAppointmentRequest request) {
+        return getFhirAppointment(request, null);
+    }
+
+    /**
+     * Read a Appointment
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetFhirAppointmentResponse>} - The async response
+     */
+    public CompletableFuture<GetFhirAppointmentResponse> getFhirAppointment(@Nonnull GetFhirAppointmentRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetFhirAppointmentRequest, GetFhirAppointmentResponse> operation
+              = new GetFhirAppointment.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Retrieve an appointment
      * 
      * <p>Retrieves a single HealthcareAppointment by its `id`. Obtain `id` values from the corresponding list
@@ -302,6 +353,49 @@ public class AsyncAppointment {
     public CompletableFuture<ListDmsAppointmentsResponse> listDmsAppointments(@Nonnull ListDmsAppointmentsRequest request, @Nullable Options options) {
         AsyncRequestOperation<ListDmsAppointmentsRequest, ListDmsAppointmentsResponse> operation
               = new ListDmsAppointments.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Search Appointment resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @return The async call builder
+     */
+    public ListFhirAppointmentsRequestBuilder listFhirAppointments() {
+        return new ListFhirAppointmentsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Search Appointment resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListFhirAppointmentsResponse>} - The async response
+     */
+    public CompletableFuture<ListFhirAppointmentsResponse> listFhirAppointments(@Nonnull ListFhirAppointmentsRequest request) {
+        return listFhirAppointments(request, null);
+    }
+
+    /**
+     * Search Appointment resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListFhirAppointmentsResponse>} - The async response
+     */
+    public CompletableFuture<ListFhirAppointmentsResponse> listFhirAppointments(@Nonnull ListFhirAppointmentsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListFhirAppointmentsRequest, ListFhirAppointmentsResponse> operation
+              = new ListFhirAppointments.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

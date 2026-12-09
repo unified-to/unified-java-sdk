@@ -6,8 +6,9 @@
 
 * [createHealthcarePatient](#createhealthcarepatient) - Create a patient
 * [getFhirPatient](#getfhirpatient) - Read a Patient
+* [getFhirPatientDollarEverything](#getfhirpatientdollareverything) - Get patient everything
 * [getHealthcarePatient](#gethealthcarepatient) - Retrieve a patient
-* [getHealthcarePatientRecord](#gethealthcarepatientrecord) - Retrieve a patient's record
+* [getHealthcarePatientRecord](#gethealthcarepatientrecord) - Retrieve a patient record
 * [listFhirPatients](#listfhirpatients) - Search Patient resources
 * [listHealthcarePatients](#listhealthcarepatients) - List all patients
 * [patchHealthcarePatient](#patchhealthcarepatient) - Update a patient
@@ -50,7 +51,7 @@ public class Application {
                         .postalCode("99263-6004")
                         .region("New Jersey")
                         .build())
-                    .birthdate("1942-01-06")
+                    .birthdate("1942-01-07")
                     .contacts(List.of(
                         HealthcarePatientContact.builder()
                             .emails(List.of())
@@ -70,7 +71,7 @@ public class Application {
                             .build()))
                     .firstName("Monroe")
                     .gender(HealthcarePatientGender.FEMALE)
-                    .id("4d6900f1-ae00-47b0-b992-6c4136ae8036")
+                    .id("2cbf7503-339e-4388-86ef-4540269a8eb2")
                     .identifiers(List.of(
                         HealthcareIdentifier.builder()
                             .value("51559512")
@@ -88,7 +89,7 @@ public class Application {
                             .telephone("1-555-902-3082 x9590")
                             .type(HealthcareTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-08-06T21:30:55.319Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-08-07T18:13:30.794Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -171,6 +172,64 @@ public class Application {
 ### Response
 
 **[GetFhirPatientResponse](../../models/operations/GetFhirPatientResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## getFhirPatientDollarEverything
+
+The Patient and every resource in its compartment this connection's integration can search by patient, plus the Practitioners they reference, in one searchset Bundle (Patient: search.mode match, the rest: include). Each resource type is searched like the search route (and billed and logged as such), at most 500 resources per type. A resource type that was capped, failed or could not be filtered as asked is reported in an OperationOutcome entry (search.mode outcome) instead of failing the call. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="getFhirPatient$everything" method="get" path="/fhir/{connection_id}/Patient/{id}/$everything" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.GetFhirPatientDollarEverythingRequest;
+import to.unified.unified_java_sdk.models.operations.GetFhirPatientDollarEverythingResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        GetFhirPatientDollarEverythingRequest req = GetFhirPatientDollarEverythingRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        GetFhirPatientDollarEverythingResponse res = sdk.patient().getFhirPatientDollarEverything()
+                .request(req)
+                .call();
+
+        if (res.fhirBundle().isPresent()) {
+            System.out.println(res.fhirBundle().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                                                 | Type                                                                                                      | Required                                                                                                  | Description                                                                                               |
+| --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                 | [GetFhirPatientDollarEverythingRequest](../../models/operations/GetFhirPatientDollarEverythingRequest.md) | :heavy_check_mark:                                                                                        | The request object to use for the request.                                                                |
+
+### Response
+
+**[GetFhirPatientDollarEverythingResponse](../../models/operations/GetFhirPatientDollarEverythingResponse.md)**
 
 ### Errors
 
@@ -445,7 +504,7 @@ public class Application {
                         .postalCode("99263-6004")
                         .region("New Jersey")
                         .build())
-                    .birthdate("1942-01-06")
+                    .birthdate("1942-01-07")
                     .contacts(List.of(
                         HealthcarePatientContact.builder()
                             .emails(List.of())
@@ -465,7 +524,7 @@ public class Application {
                             .build()))
                     .firstName("Monroe")
                     .gender(HealthcarePatientGender.FEMALE)
-                    .id("fd9fd6f6-d380-4ba3-be85-7fec766ed007")
+                    .id("f7a75a1d-6023-4fcb-b059-080206f4d81f")
                     .identifiers(List.of(
                         HealthcareIdentifier.builder()
                             .value("51559512")
@@ -483,7 +542,7 @@ public class Application {
                             .telephone("1-555-902-3082 x9590")
                             .type(HealthcareTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-08-06T21:30:55.335Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-08-07T18:13:30.815Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -553,7 +612,7 @@ public class Application {
                         .postalCode("99263-6004")
                         .region("New Jersey")
                         .build())
-                    .birthdate("1942-01-06")
+                    .birthdate("1942-01-07")
                     .contacts(List.of(
                         HealthcarePatientContact.builder()
                             .emails(List.of())
@@ -573,7 +632,7 @@ public class Application {
                             .build()))
                     .firstName("Monroe")
                     .gender(HealthcarePatientGender.FEMALE)
-                    .id("fd9fd6f6-d380-4ba3-be85-7fec766ed007")
+                    .id("f7a75a1d-6023-4fcb-b059-080206f4d81f")
                     .identifiers(List.of(
                         HealthcareIdentifier.builder()
                             .value("51559512")
@@ -591,7 +650,7 @@ public class Application {
                             .telephone("1-555-902-3082 x9590")
                             .type(HealthcareTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-08-06T21:30:55.335Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-08-07T18:13:30.815Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

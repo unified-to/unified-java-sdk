@@ -16,12 +16,18 @@ import to.unified.unified_java_sdk.models.operations.CreateHealthcareAppointment
 import to.unified.unified_java_sdk.models.operations.GetDmsAppointmentRequest;
 import to.unified.unified_java_sdk.models.operations.GetDmsAppointmentRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetDmsAppointmentResponse;
+import to.unified.unified_java_sdk.models.operations.GetFhirAppointmentRequest;
+import to.unified.unified_java_sdk.models.operations.GetFhirAppointmentRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetFhirAppointmentResponse;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareAppointmentRequest;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareAppointmentRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareAppointmentResponse;
 import to.unified.unified_java_sdk.models.operations.ListDmsAppointmentsRequest;
 import to.unified.unified_java_sdk.models.operations.ListDmsAppointmentsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListDmsAppointmentsResponse;
+import to.unified.unified_java_sdk.models.operations.ListFhirAppointmentsRequest;
+import to.unified.unified_java_sdk.models.operations.ListFhirAppointmentsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListFhirAppointmentsResponse;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareAppointmentsRequest;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareAppointmentsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareAppointmentsResponse;
@@ -46,8 +52,10 @@ import to.unified.unified_java_sdk.models.operations.UpdateHealthcareAppointment
 import to.unified.unified_java_sdk.operations.CreateDmsAppointment;
 import to.unified.unified_java_sdk.operations.CreateHealthcareAppointment;
 import to.unified.unified_java_sdk.operations.GetDmsAppointment;
+import to.unified.unified_java_sdk.operations.GetFhirAppointment;
 import to.unified.unified_java_sdk.operations.GetHealthcareAppointment;
 import to.unified.unified_java_sdk.operations.ListDmsAppointments;
+import to.unified.unified_java_sdk.operations.ListFhirAppointments;
 import to.unified.unified_java_sdk.operations.ListHealthcareAppointments;
 import to.unified.unified_java_sdk.operations.PatchDmsAppointment;
 import to.unified.unified_java_sdk.operations.PatchHealthcareAppointment;
@@ -208,6 +216,49 @@ public class Appointment {
     }
 
     /**
+     * Read a Appointment
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @return The call builder
+     */
+    public GetFhirAppointmentRequestBuilder getFhirAppointment() {
+        return new GetFhirAppointmentRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Read a Appointment
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetFhirAppointmentResponse getFhirAppointment(@Nonnull GetFhirAppointmentRequest request) {
+        return getFhirAppointment(request, null);
+    }
+
+    /**
+     * Read a Appointment
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetFhirAppointmentResponse getFhirAppointment(@Nonnull GetFhirAppointmentRequest request, @Nullable Options options) {
+        RequestOperation<GetFhirAppointmentRequest, GetFhirAppointmentResponse> operation
+              = new GetFhirAppointment.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Retrieve an appointment
      * 
      * <p>Retrieves a single HealthcareAppointment by its `id`. Obtain `id` values from the corresponding list
@@ -302,6 +353,49 @@ public class Appointment {
     public ListDmsAppointmentsResponse listDmsAppointments(@Nonnull ListDmsAppointmentsRequest request, @Nullable Options options) {
         RequestOperation<ListDmsAppointmentsRequest, ListDmsAppointmentsResponse> operation
               = new ListDmsAppointments.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Search Appointment resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @return The call builder
+     */
+    public ListFhirAppointmentsRequestBuilder listFhirAppointments() {
+        return new ListFhirAppointmentsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Search Appointment resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListFhirAppointmentsResponse listFhirAppointments(@Nonnull ListFhirAppointmentsRequest request) {
+        return listFhirAppointments(request, null);
+    }
+
+    /**
+     * Search Appointment resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListFhirAppointmentsResponse listFhirAppointments(@Nonnull ListFhirAppointmentsRequest request, @Nullable Options options) {
+        RequestOperation<ListFhirAppointmentsRequest, ListFhirAppointmentsResponse> operation
+              = new ListFhirAppointments.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

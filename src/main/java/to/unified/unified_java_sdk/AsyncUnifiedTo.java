@@ -249,11 +249,19 @@ public class AsyncUnifiedTo {
 
     private final AsyncAllergyintolerance allergyintolerance;
 
+    private final AsyncCareplan careplan;
+
     private final AsyncCondition condition;
+
+    private final AsyncCoverage coverage;
 
     private final AsyncDiagnosticreport diagnosticreport;
 
+    private final AsyncDocumentreference documentreference;
+
     private final AsyncEncounter encounter;
+
+    private final AsyncGoal goal;
 
     private final AsyncImmunization immunization;
 
@@ -264,6 +272,8 @@ public class AsyncUnifiedTo {
     private final AsyncPatient patient;
 
     private final AsyncPractitioner practitioner;
+
+    private final AsyncProcedure procedure;
 
     private final AsyncMetadata metadata;
 
@@ -293,15 +303,7 @@ public class AsyncUnifiedTo {
 
     private final AsyncAllergy allergy;
 
-    private final AsyncCareplan careplan;
-
-    private final AsyncCoverage coverage;
-
-    private final AsyncGoal goal;
-
     private final AsyncMedication medication;
-
-    private final AsyncProcedure procedure;
 
     private final AsyncSlot slot;
 
@@ -987,16 +989,32 @@ public class AsyncUnifiedTo {
         return allergyintolerance;
     }
 
+    public AsyncCareplan careplan() {
+        return careplan;
+    }
+
     public AsyncCondition condition() {
         return condition;
+    }
+
+    public AsyncCoverage coverage() {
+        return coverage;
     }
 
     public AsyncDiagnosticreport diagnosticreport() {
         return diagnosticreport;
     }
 
+    public AsyncDocumentreference documentreference() {
+        return documentreference;
+    }
+
     public AsyncEncounter encounter() {
         return encounter;
+    }
+
+    public AsyncGoal goal() {
+        return goal;
     }
 
     public AsyncImmunization immunization() {
@@ -1017,6 +1035,10 @@ public class AsyncUnifiedTo {
 
     public AsyncPractitioner practitioner() {
         return practitioner;
+    }
+
+    public AsyncProcedure procedure() {
+        return procedure;
     }
 
     public AsyncMetadata metadata() {
@@ -1075,24 +1097,8 @@ public class AsyncUnifiedTo {
         return allergy;
     }
 
-    public AsyncCareplan careplan() {
-        return careplan;
-    }
-
-    public AsyncCoverage coverage() {
-        return coverage;
-    }
-
-    public AsyncGoal goal() {
-        return goal;
-    }
-
     public AsyncMedication medication() {
         return medication;
-    }
-
-    public AsyncProcedure procedure() {
-        return procedure;
     }
 
     public AsyncSlot slot() {
@@ -1643,14 +1649,19 @@ public class AsyncUnifiedTo {
         this.person = new AsyncPerson(syncSDK.person(), sdkConfiguration);
         this.fhir = new AsyncFhir(syncSDK.fhir(), sdkConfiguration);
         this.allergyintolerance = new AsyncAllergyintolerance(syncSDK.allergyintolerance(), sdkConfiguration);
+        this.careplan = new AsyncCareplan(syncSDK.careplan(), sdkConfiguration);
         this.condition = new AsyncCondition(syncSDK.condition(), sdkConfiguration);
+        this.coverage = new AsyncCoverage(syncSDK.coverage(), sdkConfiguration);
         this.diagnosticreport = new AsyncDiagnosticreport(syncSDK.diagnosticreport(), sdkConfiguration);
+        this.documentreference = new AsyncDocumentreference(syncSDK.documentreference(), sdkConfiguration);
         this.encounter = new AsyncEncounter(syncSDK.encounter(), sdkConfiguration);
+        this.goal = new AsyncGoal(syncSDK.goal(), sdkConfiguration);
         this.immunization = new AsyncImmunization(syncSDK.immunization(), sdkConfiguration);
         this.medicationrequest = new AsyncMedicationrequest(syncSDK.medicationrequest(), sdkConfiguration);
         this.observation = new AsyncObservation(syncSDK.observation(), sdkConfiguration);
         this.patient = new AsyncPatient(syncSDK.patient(), sdkConfiguration);
         this.practitioner = new AsyncPractitioner(syncSDK.practitioner(), sdkConfiguration);
+        this.procedure = new AsyncProcedure(syncSDK.procedure(), sdkConfiguration);
         this.metadata = new AsyncMetadata(syncSDK.metadata(), sdkConfiguration);
         this.forms = new AsyncForms(syncSDK.forms(), sdkConfiguration);
         this.form = new AsyncForm(syncSDK.form(), sdkConfiguration);
@@ -1665,11 +1676,7 @@ public class AsyncUnifiedTo {
         this.task = new AsyncTask(syncSDK.task(), sdkConfiguration);
         this.healthcare = new AsyncHealthcare(syncSDK.healthcare(), sdkConfiguration);
         this.allergy = new AsyncAllergy(syncSDK.allergy(), sdkConfiguration);
-        this.careplan = new AsyncCareplan(syncSDK.careplan(), sdkConfiguration);
-        this.coverage = new AsyncCoverage(syncSDK.coverage(), sdkConfiguration);
-        this.goal = new AsyncGoal(syncSDK.goal(), sdkConfiguration);
         this.medication = new AsyncMedication(syncSDK.medication(), sdkConfiguration);
-        this.procedure = new AsyncProcedure(syncSDK.procedure(), sdkConfiguration);
         this.slot = new AsyncSlot(syncSDK.slot(), sdkConfiguration);
         this.hris = new AsyncHris(syncSDK.hris(), sdkConfiguration);
         this.attendance = new AsyncAttendance(syncSDK.attendance(), sdkConfiguration);

@@ -1,0 +1,9 @@
+# FhirAppointmentParticipant
+
+
+## Fields
+
+| Field                                                                                                                | Type                                                                                                                 | Required                                                                                                             | Description                                                                                                          |
+| -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `status`                                                                                                             | [PropertyFhirAppointmentParticipantStatus](../../models/shared/PropertyFhirAppointmentParticipantStatus.md)          | :heavy_check_mark:                                                                                                   | participation status is always unknown (data-absent-reason): the unified appointment has none                        |
+| `actor`                                                                                                              | [Optional\<PropertyFhirAppointmentParticipantActor>](../../models/shared/PropertyFhirAppointmentParticipantActor.md) | :heavy_minus_sign:                                                                                                   | Person, Location or Practitioner participating in the appointment                                                    |

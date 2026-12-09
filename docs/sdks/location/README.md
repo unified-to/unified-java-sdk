@@ -9,11 +9,13 @@
 * [getCalendarLocation](#getcalendarlocation) - Retrieve a location
 * [getClubsLocation](#getclubslocation) - Retrieve a location
 * [getCommerceLocation](#getcommercelocation) - Retrieve a location
+* [getFhirLocation](#getfhirlocation) - Read a Location
 * [getHealthcareLocation](#gethealthcarelocation) - Retrieve a location
 * [getHrisLocation](#gethrislocation) - Retrieve a location
 * [listCalendarLocations](#listcalendarlocations) - List all locations
 * [listClubsLocations](#listclubslocations) - List all locations
 * [listCommerceLocations](#listcommercelocations) - List all locations
+* [listFhirLocations](#listfhirlocations) - Search Location resources
 * [listHealthcareLocations](#listhealthcarelocations) - List all locations
 * [listHrisLocations](#listhrislocations) - List all locations
 * [patchCommerceLocation](#patchcommercelocation) - Update a location
@@ -65,7 +67,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-12-29T04:15:21.195Z"))
                     .currency("WST")
                     .description("Vulgaris cruciamentum hic numquam tutamen.")
-                    .id("a3b801bd-1d61-4d64-b716-6f32b608248f")
+                    .id("6fab9a12-1959-48c7-bcf3-9a59a1bdcc22")
                     .imageUrl("https://picsum.photos/seed/3ZlSMHUYq/1895/67")
                     .isActive(false)
                     .languageLocale("cibus")
@@ -77,10 +79,10 @@ public class Application {
                             .url("https://picsum.photos/seed/TV610q/478/3686")
                             .alt("Amoveo cinis demulceo tutamen.")
                             .height(283d)
-                            .id("d25b5190-9322-4746-8cd8-e76371f57275")
+                            .id("bb18e95e-2098-4eb9-b0ef-7ce92295c559")
                             .metadata(List.of(
                                 CommerceMetadata.builder()
-                                    .id("75abbf80-c29c-41d9-9060-8d27e25b0049")
+                                    .id("5fdb6cfb-28c5-4d8b-a11a-66cc212deb3e")
                                     .slug("taedium")
                                     .value(CommerceMetadataValue.of("censura"))
                                     .build()))
@@ -102,7 +104,7 @@ public class Application {
                             .telephone("(545) 455-1236")
                             .type(CommerceTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2024-05-07T05:57:11.224Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-07T13:32:17.960Z"))
                     .webUrl("https://formal-declaration.info/")
                     .build())
                 .connectionId("<id>")
@@ -177,7 +179,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-07-18T10:32:01.414Z"))
                     .currency("ALL")
                     .description("Accendo sophismata verus.")
-                    .id("cb5fd0a4-e450-4ce2-b548-7003d48a90d7")
+                    .id("dcbb1457-941a-4b09-a4dc-32b3ed4f1516")
                     .isActive(false)
                     .isHq(true)
                     .languageLocale("it")
@@ -197,7 +199,7 @@ public class Application {
                             .type(HrisTelephoneType.HOME)
                             .build()))
                     .timezone("America/Toronto")
-                    .updatedAt(OffsetDateTime.parse("2023-07-08T15:49:26.540Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-07-08T23:53:41.793Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -396,6 +398,64 @@ public class Application {
 ### Response
 
 **[GetCommerceLocationResponse](../../models/operations/GetCommerceLocationResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## getFhirLocation
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="getFhirLocation" method="get" path="/fhir/{connection_id}/Location/{id}" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.GetFhirLocationRequest;
+import to.unified.unified_java_sdk.models.operations.GetFhirLocationResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        GetFhirLocationRequest req = GetFhirLocationRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        GetFhirLocationResponse res = sdk.location().getFhirLocation()
+                .request(req)
+                .call();
+
+        if (res.fhirLocation().isPresent()) {
+            System.out.println(res.fhirLocation().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                   | Type                                                                        | Required                                                                    | Description                                                                 |
+| --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| `request`                                                                   | [GetFhirLocationRequest](../../models/operations/GetFhirLocationRequest.md) | :heavy_check_mark:                                                          | The request object to use for the request.                                  |
+
+### Response
+
+**[GetFhirLocationResponse](../../models/operations/GetFhirLocationResponse.md)**
 
 ### Errors
 
@@ -690,6 +750,63 @@ public class Application {
 | ---------------------- | ---------------------- | ---------------------- |
 | models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
 
+## listFhirLocations
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="listFhirLocations" method="get" path="/fhir/{connection_id}/Location" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.ListFhirLocationsRequest;
+import to.unified.unified_java_sdk.models.operations.ListFhirLocationsResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        ListFhirLocationsRequest req = ListFhirLocationsRequest.builder()
+                .connectionId("<id>")
+                .build();
+
+        ListFhirLocationsResponse res = sdk.location().listFhirLocations()
+                .request(req)
+                .call();
+
+        if (res.fhirBundle().isPresent()) {
+            System.out.println(res.fhirBundle().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                       | Type                                                                            | Required                                                                        | Description                                                                     |
+| ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| `request`                                                                       | [ListFhirLocationsRequest](../../models/operations/ListFhirLocationsRequest.md) | :heavy_check_mark:                                                              | The request object to use for the request.                                      |
+
+### Response
+
+**[ListFhirLocationsResponse](../../models/operations/ListFhirLocationsResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
 ## listHealthcareLocations
 
 Returns a list of HealthcareLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -846,7 +963,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-12-29T04:15:21.195Z"))
                     .currency("WST")
                     .description("Vulgaris cruciamentum hic numquam tutamen.")
-                    .id("75f6c961-ce9b-4c06-8581-cb5a66449068")
+                    .id("a459ef67-3705-4b7d-b38d-aa77a08ec2b3")
                     .imageUrl("https://picsum.photos/seed/3ZlSMHUYq/1895/67")
                     .isActive(false)
                     .languageLocale("cibus")
@@ -858,10 +975,10 @@ public class Application {
                             .url("https://picsum.photos/seed/TV610q/478/3686")
                             .alt("Amoveo cinis demulceo tutamen.")
                             .height(283d)
-                            .id("09851494-8989-4504-8eae-077a6ffef09b")
+                            .id("34222846-db77-4cc5-a97d-c4805e87e34a")
                             .metadata(List.of(
                                 CommerceMetadata.builder()
-                                    .id("ba91f110-42d0-4db8-89f5-be5b7d7bc909")
+                                    .id("8b0aa7e2-3734-4ad8-8eed-56d22a517ce6")
                                     .slug("taedium")
                                     .value(CommerceMetadataValue.of("censura"))
                                     .build()))
@@ -883,7 +1000,7 @@ public class Application {
                             .telephone("(545) 455-1236")
                             .type(CommerceTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2024-05-07T05:57:11.229Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-07T13:32:17.966Z"))
                     .webUrl("https://formal-declaration.info/")
                     .build())
                 .connectionId("<id>")
@@ -959,7 +1076,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-07-18T10:32:01.414Z"))
                     .currency("ALL")
                     .description("Accendo sophismata verus.")
-                    .id("1ff3543b-ff8c-4aa9-8144-bfd709dbc732")
+                    .id("63c87af2-637e-4774-a980-f2d95dbf42c2")
                     .isActive(false)
                     .isHq(true)
                     .languageLocale("it")
@@ -979,7 +1096,7 @@ public class Application {
                             .type(HrisTelephoneType.HOME)
                             .build()))
                     .timezone("America/Toronto")
-                    .updatedAt(OffsetDateTime.parse("2023-07-08T15:49:26.543Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-07-08T23:53:41.798Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1166,7 +1283,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-12-29T04:15:21.195Z"))
                     .currency("WST")
                     .description("Vulgaris cruciamentum hic numquam tutamen.")
-                    .id("75f6c961-ce9b-4c06-8581-cb5a66449068")
+                    .id("a459ef67-3705-4b7d-b38d-aa77a08ec2b3")
                     .imageUrl("https://picsum.photos/seed/3ZlSMHUYq/1895/67")
                     .isActive(false)
                     .languageLocale("cibus")
@@ -1178,10 +1295,10 @@ public class Application {
                             .url("https://picsum.photos/seed/TV610q/478/3686")
                             .alt("Amoveo cinis demulceo tutamen.")
                             .height(283d)
-                            .id("09851494-8989-4504-8eae-077a6ffef09b")
+                            .id("34222846-db77-4cc5-a97d-c4805e87e34a")
                             .metadata(List.of(
                                 CommerceMetadata.builder()
-                                    .id("ba91f110-42d0-4db8-89f5-be5b7d7bc909")
+                                    .id("8b0aa7e2-3734-4ad8-8eed-56d22a517ce6")
                                     .slug("taedium")
                                     .value(CommerceMetadataValue.of("censura"))
                                     .build()))
@@ -1203,7 +1320,7 @@ public class Application {
                             .telephone("(545) 455-1236")
                             .type(CommerceTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2024-05-07T05:57:11.229Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-07T13:32:17.966Z"))
                     .webUrl("https://formal-declaration.info/")
                     .build())
                 .connectionId("<id>")
@@ -1279,7 +1396,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-07-18T10:32:01.414Z"))
                     .currency("ALL")
                     .description("Accendo sophismata verus.")
-                    .id("1ff3543b-ff8c-4aa9-8144-bfd709dbc732")
+                    .id("63c87af2-637e-4774-a980-f2d95dbf42c2")
                     .isActive(false)
                     .isHq(true)
                     .languageLocale("it")
@@ -1299,7 +1416,7 @@ public class Application {
                             .type(HrisTelephoneType.HOME)
                             .build()))
                     .timezone("America/Toronto")
-                    .updatedAt(OffsetDateTime.parse("2023-07-08T15:49:26.543Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-07-08T23:53:41.798Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

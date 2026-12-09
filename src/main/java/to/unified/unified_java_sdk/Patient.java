@@ -10,6 +10,9 @@ import jakarta.annotation.Nullable;
 import to.unified.unified_java_sdk.models.operations.CreateHealthcarePatientRequest;
 import to.unified.unified_java_sdk.models.operations.CreateHealthcarePatientRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreateHealthcarePatientResponse;
+import to.unified.unified_java_sdk.models.operations.GetFhirPatientDollarEverythingRequest;
+import to.unified.unified_java_sdk.models.operations.GetFhirPatientDollarEverythingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetFhirPatientDollarEverythingResponse;
 import to.unified.unified_java_sdk.models.operations.GetFhirPatientRequest;
 import to.unified.unified_java_sdk.models.operations.GetFhirPatientRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetFhirPatientResponse;
@@ -33,6 +36,7 @@ import to.unified.unified_java_sdk.models.operations.UpdateHealthcarePatientRequ
 import to.unified.unified_java_sdk.models.operations.UpdateHealthcarePatientResponse;
 import to.unified.unified_java_sdk.operations.CreateHealthcarePatient;
 import to.unified.unified_java_sdk.operations.GetFhirPatient;
+import to.unified.unified_java_sdk.operations.GetFhirPatientDollarEverything;
 import to.unified.unified_java_sdk.operations.GetHealthcarePatient;
 import to.unified.unified_java_sdk.operations.GetHealthcarePatientRecord;
 import to.unified.unified_java_sdk.operations.ListFhirPatients;
@@ -149,6 +153,70 @@ public class Patient {
     }
 
     /**
+     * Get patient everything
+     * 
+     * <p>The Patient and every resource in its compartment this connection's integration can search by
+     * patient, plus the Practitioners they reference, in one searchset Bundle (Patient: search.mode match,
+     * the rest: include). Each resource type is searched like the search route (and billed and logged as
+     * such), at most 500 resources per type. A resource type that was capped, failed or could not be
+     * filtered as asked is reported in an OperationOutcome entry (search.mode outcome) instead of failing
+     * the call.
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @return The call builder
+     */
+    public GetFhirPatientDollarEverythingRequestBuilder getFhirPatientDollarEverything() {
+        return new GetFhirPatientDollarEverythingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Get patient everything
+     * 
+     * <p>The Patient and every resource in its compartment this connection's integration can search by
+     * patient, plus the Practitioners they reference, in one searchset Bundle (Patient: search.mode match,
+     * the rest: include). Each resource type is searched like the search route (and billed and logged as
+     * such), at most 500 resources per type. A resource type that was capped, failed or could not be
+     * filtered as asked is reported in an OperationOutcome entry (search.mode outcome) instead of failing
+     * the call.
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetFhirPatientDollarEverythingResponse getFhirPatientDollarEverything(@Nonnull GetFhirPatientDollarEverythingRequest request) {
+        return getFhirPatientDollarEverything(request, null);
+    }
+
+    /**
+     * Get patient everything
+     * 
+     * <p>The Patient and every resource in its compartment this connection's integration can search by
+     * patient, plus the Practitioners they reference, in one searchset Bundle (Patient: search.mode match,
+     * the rest: include). Each resource type is searched like the search route (and billed and logged as
+     * such), at most 500 resources per type. A resource type that was capped, failed or could not be
+     * filtered as asked is reported in an OperationOutcome entry (search.mode outcome) instead of failing
+     * the call.
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetFhirPatientDollarEverythingResponse getFhirPatientDollarEverything(@Nonnull GetFhirPatientDollarEverythingRequest request, @Nullable Options options) {
+        RequestOperation<GetFhirPatientDollarEverythingRequest, GetFhirPatientDollarEverythingResponse> operation
+              = new GetFhirPatientDollarEverything.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Retrieve a patient
      * 
      * <p>Retrieves a single HealthcarePatient by its `id`. Obtain `id` values from the corresponding list
@@ -192,7 +260,7 @@ public class Patient {
     }
 
     /**
-     * Retrieve a patient's record
+     * Retrieve a patient record
      * 
      * <p>Returns the patient and their encounters, conditions, allergies, medications, observations,
      * immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one
@@ -212,7 +280,7 @@ public class Patient {
     }
 
     /**
-     * Retrieve a patient's record
+     * Retrieve a patient record
      * 
      * <p>Returns the patient and their encounters, conditions, allergies, medications, observations,
      * immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one
@@ -234,7 +302,7 @@ public class Patient {
     }
 
     /**
-     * Retrieve a patient's record
+     * Retrieve a patient record
      * 
      * <p>Returns the patient and their encounters, conditions, allergies, medications, observations,
      * immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one

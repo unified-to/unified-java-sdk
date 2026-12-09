@@ -37,6 +37,13 @@ public class FhirPractitionerResourceType {
     public static final FhirPractitionerResourceType OPERATION_OUTCOME = new FhirPractitionerResourceType("OperationOutcome");
     public static final FhirPractitionerResourceType CAPABILITY_STATEMENT = new FhirPractitionerResourceType("CapabilityStatement");
     public static final FhirPractitionerResourceType DIAGNOSTIC_REPORT = new FhirPractitionerResourceType("DiagnosticReport");
+    public static final FhirPractitionerResourceType DOCUMENT_REFERENCE = new FhirPractitionerResourceType("DocumentReference");
+    public static final FhirPractitionerResourceType PROCEDURE = new FhirPractitionerResourceType("Procedure");
+    public static final FhirPractitionerResourceType CARE_PLAN = new FhirPractitionerResourceType("CarePlan");
+    public static final FhirPractitionerResourceType GOAL = new FhirPractitionerResourceType("Goal");
+    public static final FhirPractitionerResourceType COVERAGE = new FhirPractitionerResourceType("Coverage");
+    public static final FhirPractitionerResourceType APPOINTMENT = new FhirPractitionerResourceType("Appointment");
+    public static final FhirPractitionerResourceType LOCATION = new FhirPractitionerResourceType("Location");
 
     // This map will grow whenever a Color gets created with a new
     // unrecognized value (a potential memory leak if the user is not
@@ -122,6 +129,13 @@ public class FhirPractitionerResourceType {
         map.put("OperationOutcome", OPERATION_OUTCOME);
         map.put("CapabilityStatement", CAPABILITY_STATEMENT);
         map.put("DiagnosticReport", DIAGNOSTIC_REPORT);
+        map.put("DocumentReference", DOCUMENT_REFERENCE);
+        map.put("Procedure", PROCEDURE);
+        map.put("CarePlan", CARE_PLAN);
+        map.put("Goal", GOAL);
+        map.put("Coverage", COVERAGE);
+        map.put("Appointment", APPOINTMENT);
+        map.put("Location", LOCATION);
         return map;
     }
 
@@ -139,6 +153,13 @@ public class FhirPractitionerResourceType {
         map.put("OperationOutcome", FhirPractitionerResourceTypeEnum.OPERATION_OUTCOME);
         map.put("CapabilityStatement", FhirPractitionerResourceTypeEnum.CAPABILITY_STATEMENT);
         map.put("DiagnosticReport", FhirPractitionerResourceTypeEnum.DIAGNOSTIC_REPORT);
+        map.put("DocumentReference", FhirPractitionerResourceTypeEnum.DOCUMENT_REFERENCE);
+        map.put("Procedure", FhirPractitionerResourceTypeEnum.PROCEDURE);
+        map.put("CarePlan", FhirPractitionerResourceTypeEnum.CARE_PLAN);
+        map.put("Goal", FhirPractitionerResourceTypeEnum.GOAL);
+        map.put("Coverage", FhirPractitionerResourceTypeEnum.COVERAGE);
+        map.put("Appointment", FhirPractitionerResourceTypeEnum.APPOINTMENT);
+        map.put("Location", FhirPractitionerResourceTypeEnum.LOCATION);
         return map;
     }
     
@@ -156,7 +177,14 @@ public class FhirPractitionerResourceType {
         BUNDLE("Bundle"),
         OPERATION_OUTCOME("OperationOutcome"),
         CAPABILITY_STATEMENT("CapabilityStatement"),
-        DIAGNOSTIC_REPORT("DiagnosticReport"),;
+        DIAGNOSTIC_REPORT("DiagnosticReport"),
+        DOCUMENT_REFERENCE("DocumentReference"),
+        PROCEDURE("Procedure"),
+        CARE_PLAN("CarePlan"),
+        GOAL("Goal"),
+        COVERAGE("Coverage"),
+        APPOINTMENT("Appointment"),
+        LOCATION("Location"),;
 
         private final String value;
 

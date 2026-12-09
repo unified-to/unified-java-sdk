@@ -20,7 +20,7 @@ import to.unified.unified_java_sdk.utils.Utils;
  */
 public class PropertyFhirBundleEntrySearch {
     /**
-     * match
+     * match | include | outcome
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("mode")
@@ -37,7 +37,7 @@ public class PropertyFhirBundleEntrySearch {
     }
 
     /**
-     * match
+     * match | include | outcome
      */
     public Optional<PropertyFhirBundleEntrySearchMode> mode() {
         return Optional.ofNullable(this.mode);
@@ -49,7 +49,7 @@ public class PropertyFhirBundleEntrySearch {
 
 
     /**
-     * match
+     * match | include | outcome
      */
     public PropertyFhirBundleEntrySearch withMode(@Nullable PropertyFhirBundleEntrySearchMode mode) {
         this.mode = mode;
@@ -92,7 +92,7 @@ public class PropertyFhirBundleEntrySearch {
         }
 
         /**
-         * match
+         * match | include | outcome
          */
         public Builder mode(@Nullable PropertyFhirBundleEntrySearchMode mode) {
             this.mode = mode;

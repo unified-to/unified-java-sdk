@@ -30,3 +30,10 @@ FhirPractitionerResourceType custom = FhirPractitionerResourceType.of("custom_va
 | `OPERATION_OUTCOME`    | OperationOutcome       |
 | `CAPABILITY_STATEMENT` | CapabilityStatement    |
 | `DIAGNOSTIC_REPORT`    | DiagnosticReport       |
+| `DOCUMENT_REFERENCE`   | DocumentReference      |
+| `PROCEDURE`            | Procedure              |
+| `CARE_PLAN`            | CarePlan               |
+| `GOAL`                 | Goal                   |
+| `COVERAGE`             | Coverage               |
+| `APPOINTMENT`          | Appointment            |
+| `LOCATION`             | Location               |

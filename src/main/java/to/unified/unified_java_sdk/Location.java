@@ -22,6 +22,9 @@ import to.unified.unified_java_sdk.models.operations.GetClubsLocationResponse;
 import to.unified.unified_java_sdk.models.operations.GetCommerceLocationRequest;
 import to.unified.unified_java_sdk.models.operations.GetCommerceLocationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetCommerceLocationResponse;
+import to.unified.unified_java_sdk.models.operations.GetFhirLocationRequest;
+import to.unified.unified_java_sdk.models.operations.GetFhirLocationRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetFhirLocationResponse;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareLocationRequest;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareLocationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareLocationResponse;
@@ -37,6 +40,9 @@ import to.unified.unified_java_sdk.models.operations.ListClubsLocationsResponse;
 import to.unified.unified_java_sdk.models.operations.ListCommerceLocationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListCommerceLocationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListCommerceLocationsResponse;
+import to.unified.unified_java_sdk.models.operations.ListFhirLocationsRequest;
+import to.unified.unified_java_sdk.models.operations.ListFhirLocationsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListFhirLocationsResponse;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareLocationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareLocationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareLocationsResponse;
@@ -66,11 +72,13 @@ import to.unified.unified_java_sdk.operations.CreateHrisLocation;
 import to.unified.unified_java_sdk.operations.GetCalendarLocation;
 import to.unified.unified_java_sdk.operations.GetClubsLocation;
 import to.unified.unified_java_sdk.operations.GetCommerceLocation;
+import to.unified.unified_java_sdk.operations.GetFhirLocation;
 import to.unified.unified_java_sdk.operations.GetHealthcareLocation;
 import to.unified.unified_java_sdk.operations.GetHrisLocation;
 import to.unified.unified_java_sdk.operations.ListCalendarLocations;
 import to.unified.unified_java_sdk.operations.ListClubsLocations;
 import to.unified.unified_java_sdk.operations.ListCommerceLocations;
+import to.unified.unified_java_sdk.operations.ListFhirLocations;
 import to.unified.unified_java_sdk.operations.ListHealthcareLocations;
 import to.unified.unified_java_sdk.operations.ListHrisLocations;
 import to.unified.unified_java_sdk.operations.PatchCommerceLocation;
@@ -314,6 +322,49 @@ public class Location {
     public GetCommerceLocationResponse getCommerceLocation(@Nonnull GetCommerceLocationRequest request, @Nullable Options options) {
         RequestOperation<GetCommerceLocationRequest, GetCommerceLocationResponse> operation
               = new GetCommerceLocation.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Read a Location
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @return The call builder
+     */
+    public GetFhirLocationRequestBuilder getFhirLocation() {
+        return new GetFhirLocationRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Read a Location
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetFhirLocationResponse getFhirLocation(@Nonnull GetFhirLocationRequest request) {
+        return getFhirLocation(request, null);
+    }
+
+    /**
+     * Read a Location
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetFhirLocationResponse getFhirLocation(@Nonnull GetFhirLocationRequest request, @Nullable Options options) {
+        RequestOperation<GetFhirLocationRequest, GetFhirLocationResponse> operation
+              = new GetFhirLocation.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -565,6 +616,49 @@ public class Location {
     public ListCommerceLocationsResponse listCommerceLocations(@Nonnull ListCommerceLocationsRequest request, @Nullable Options options) {
         RequestOperation<ListCommerceLocationsRequest, ListCommerceLocationsResponse> operation
               = new ListCommerceLocations.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Search Location resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @return The call builder
+     */
+    public ListFhirLocationsRequestBuilder listFhirLocations() {
+        return new ListFhirLocationsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Search Location resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListFhirLocationsResponse listFhirLocations(@Nonnull ListFhirLocationsRequest request) {
+        return listFhirLocations(request, null);
+    }
+
+    /**
+     * Search Location resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListFhirLocationsResponse listFhirLocations(@Nonnull ListFhirLocationsRequest request, @Nullable Options options) {
+        RequestOperation<ListFhirLocationsRequest, ListFhirLocationsResponse> operation
+              = new ListFhirLocations.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

@@ -8,13 +8,21 @@ import static to.unified.unified_java_sdk.operations.Operations.AsyncRequestOper
 import jakarta.annotation.Nonnull;
 import jakarta.annotation.Nullable;
 import java.util.concurrent.CompletableFuture;
+import to.unified.unified_java_sdk.models.operations.GetFhirCareplanRequest;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareCareplanRequest;
+import to.unified.unified_java_sdk.models.operations.ListFhirCareplansRequest;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareCareplansRequest;
+import to.unified.unified_java_sdk.models.operations.async.GetFhirCareplanRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetFhirCareplanResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetHealthcareCareplanRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetHealthcareCareplanResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListFhirCareplansRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListFhirCareplansResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListHealthcareCareplansRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListHealthcareCareplansResponse;
+import to.unified.unified_java_sdk.operations.GetFhirCareplan;
 import to.unified.unified_java_sdk.operations.GetHealthcareCareplan;
+import to.unified.unified_java_sdk.operations.ListFhirCareplans;
 import to.unified.unified_java_sdk.operations.ListHealthcareCareplans;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
@@ -37,6 +45,49 @@ public class AsyncCareplan {
      */
     public Careplan sync() {
         return syncSDK;
+    }
+
+
+    /**
+     * Read a CarePlan
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @return The async call builder
+     */
+    public GetFhirCareplanRequestBuilder getFhirCareplan() {
+        return new GetFhirCareplanRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Read a CarePlan
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetFhirCareplanResponse>} - The async response
+     */
+    public CompletableFuture<GetFhirCareplanResponse> getFhirCareplan(@Nonnull GetFhirCareplanRequest request) {
+        return getFhirCareplan(request, null);
+    }
+
+    /**
+     * Read a CarePlan
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetFhirCareplanResponse>} - The async response
+     */
+    public CompletableFuture<GetFhirCareplanResponse> getFhirCareplan(@Nonnull GetFhirCareplanRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetFhirCareplanRequest, GetFhirCareplanResponse> operation
+              = new GetFhirCareplan.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
     }
 
 
@@ -78,6 +129,49 @@ public class AsyncCareplan {
     public CompletableFuture<GetHealthcareCareplanResponse> getHealthcareCareplan(@Nonnull GetHealthcareCareplanRequest request, @Nullable Options options) {
         AsyncRequestOperation<GetHealthcareCareplanRequest, GetHealthcareCareplanResponse> operation
               = new GetHealthcareCareplan.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Search CarePlan resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @return The async call builder
+     */
+    public ListFhirCareplansRequestBuilder listFhirCareplans() {
+        return new ListFhirCareplansRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Search CarePlan resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListFhirCareplansResponse>} - The async response
+     */
+    public CompletableFuture<ListFhirCareplansResponse> listFhirCareplans(@Nonnull ListFhirCareplansRequest request) {
+        return listFhirCareplans(request, null);
+    }
+
+    /**
+     * Search CarePlan resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListFhirCareplansResponse>} - The async response
+     */
+    public CompletableFuture<ListFhirCareplansResponse> listFhirCareplans(@Nonnull ListFhirCareplansRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListFhirCareplansRequest, ListFhirCareplansResponse> operation
+              = new ListFhirCareplans.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

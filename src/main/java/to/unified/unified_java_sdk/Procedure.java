@@ -7,13 +7,21 @@ import static to.unified.unified_java_sdk.operations.Operations.RequestOperation
 
 import jakarta.annotation.Nonnull;
 import jakarta.annotation.Nullable;
+import to.unified.unified_java_sdk.models.operations.GetFhirProcedureRequest;
+import to.unified.unified_java_sdk.models.operations.GetFhirProcedureRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetFhirProcedureResponse;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareProcedureRequest;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareProcedureRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareProcedureResponse;
+import to.unified.unified_java_sdk.models.operations.ListFhirProceduresRequest;
+import to.unified.unified_java_sdk.models.operations.ListFhirProceduresRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListFhirProceduresResponse;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareProceduresRequest;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareProceduresRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareProceduresResponse;
+import to.unified.unified_java_sdk.operations.GetFhirProcedure;
 import to.unified.unified_java_sdk.operations.GetHealthcareProcedure;
+import to.unified.unified_java_sdk.operations.ListFhirProcedures;
 import to.unified.unified_java_sdk.operations.ListHealthcareProcedures;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
@@ -36,6 +44,49 @@ public class Procedure {
      */
     public AsyncProcedure async() {
         return asyncSDK;
+    }
+
+    /**
+     * Read a Procedure
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @return The call builder
+     */
+    public GetFhirProcedureRequestBuilder getFhirProcedure() {
+        return new GetFhirProcedureRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Read a Procedure
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetFhirProcedureResponse getFhirProcedure(@Nonnull GetFhirProcedureRequest request) {
+        return getFhirProcedure(request, null);
+    }
+
+    /**
+     * Read a Procedure
+     * 
+     * <p>Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only
+     * (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetFhirProcedureResponse getFhirProcedure(@Nonnull GetFhirProcedureRequest request, @Nullable Options options) {
+        RequestOperation<GetFhirProcedureRequest, GetFhirProcedureResponse> operation
+              = new GetFhirProcedure.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
     }
 
     /**
@@ -78,6 +129,49 @@ public class Procedure {
     public GetHealthcareProcedureResponse getHealthcareProcedure(@Nonnull GetHealthcareProcedureRequest request, @Nullable Options options) {
         RequestOperation<GetHealthcareProcedureRequest, GetHealthcareProcedureResponse> operation
               = new GetHealthcareProcedure.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Search Procedure resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @return The call builder
+     */
+    public ListFhirProceduresRequestBuilder listFhirProcedures() {
+        return new ListFhirProceduresRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Search Procedure resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListFhirProceduresResponse listFhirProcedures(@Nonnull ListFhirProceduresRequest request) {
+        return listFhirProcedures(request, null);
+    }
+
+    /**
+     * Search Procedure resources
+     * 
+     * <p>Returns a searchset Bundle; follow its next link for more pages. Responses use the
+     * application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListFhirProceduresResponse listFhirProcedures(@Nonnull ListFhirProceduresRequest request, @Nullable Options options) {
+        RequestOperation<ListFhirProceduresRequest, ListFhirProceduresResponse> operation
+              = new ListFhirProcedures.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

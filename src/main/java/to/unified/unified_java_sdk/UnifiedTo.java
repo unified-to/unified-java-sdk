@@ -397,13 +397,25 @@ public class UnifiedTo {
     private final Allergyintolerance allergyintolerance;
 
 
+    private final Careplan careplan;
+
+
     private final Condition condition;
+
+
+    private final Coverage coverage;
 
 
     private final Diagnosticreport diagnosticreport;
 
 
+    private final Documentreference documentreference;
+
+
     private final Encounter encounter;
+
+
+    private final Goal goal;
 
 
     private final Immunization immunization;
@@ -419,6 +431,9 @@ public class UnifiedTo {
 
 
     private final Practitioner practitioner;
+
+
+    private final Procedure procedure;
 
 
     private final Metadata metadata;
@@ -463,19 +478,7 @@ public class UnifiedTo {
     private final Allergy allergy;
 
 
-    private final Careplan careplan;
-
-
-    private final Coverage coverage;
-
-
-    private final Goal goal;
-
-
     private final Medication medication;
-
-
-    private final Procedure procedure;
 
 
     private final Slot slot;
@@ -1386,8 +1389,18 @@ public class UnifiedTo {
     }
 
 
+    public Careplan careplan() {
+        return careplan;
+    }
+
+
     public Condition condition() {
         return condition;
+    }
+
+
+    public Coverage coverage() {
+        return coverage;
     }
 
 
@@ -1396,8 +1409,18 @@ public class UnifiedTo {
     }
 
 
+    public Documentreference documentreference() {
+        return documentreference;
+    }
+
+
     public Encounter encounter() {
         return encounter;
+    }
+
+
+    public Goal goal() {
+        return goal;
     }
 
 
@@ -1423,6 +1446,11 @@ public class UnifiedTo {
 
     public Practitioner practitioner() {
         return practitioner;
+    }
+
+
+    public Procedure procedure() {
+        return procedure;
     }
 
 
@@ -1496,28 +1524,8 @@ public class UnifiedTo {
     }
 
 
-    public Careplan careplan() {
-        return careplan;
-    }
-
-
-    public Coverage coverage() {
-        return coverage;
-    }
-
-
-    public Goal goal() {
-        return goal;
-    }
-
-
     public Medication medication() {
         return medication;
-    }
-
-
-    public Procedure procedure() {
-        return procedure;
     }
 
 
@@ -2322,14 +2330,19 @@ public class UnifiedTo {
         this.person = new Person(sdkConfiguration);
         this.fhir = new Fhir(sdkConfiguration);
         this.allergyintolerance = new Allergyintolerance(sdkConfiguration);
+        this.careplan = new Careplan(sdkConfiguration);
         this.condition = new Condition(sdkConfiguration);
+        this.coverage = new Coverage(sdkConfiguration);
         this.diagnosticreport = new Diagnosticreport(sdkConfiguration);
+        this.documentreference = new Documentreference(sdkConfiguration);
         this.encounter = new Encounter(sdkConfiguration);
+        this.goal = new Goal(sdkConfiguration);
         this.immunization = new Immunization(sdkConfiguration);
         this.medicationrequest = new Medicationrequest(sdkConfiguration);
         this.observation = new Observation(sdkConfiguration);
         this.patient = new Patient(sdkConfiguration);
         this.practitioner = new Practitioner(sdkConfiguration);
+        this.procedure = new Procedure(sdkConfiguration);
         this.metadata = new Metadata(sdkConfiguration);
         this.forms = new Forms(sdkConfiguration);
         this.form = new Form(sdkConfiguration);
@@ -2344,11 +2357,7 @@ public class UnifiedTo {
         this.task = new Task(sdkConfiguration);
         this.healthcare = new Healthcare(sdkConfiguration);
         this.allergy = new Allergy(sdkConfiguration);
-        this.careplan = new Careplan(sdkConfiguration);
-        this.coverage = new Coverage(sdkConfiguration);
-        this.goal = new Goal(sdkConfiguration);
         this.medication = new Medication(sdkConfiguration);
-        this.procedure = new Procedure(sdkConfiguration);
         this.slot = new Slot(sdkConfiguration);
         this.hris = new Hris(sdkConfiguration);
         this.attendance = new Attendance(sdkConfiguration);
