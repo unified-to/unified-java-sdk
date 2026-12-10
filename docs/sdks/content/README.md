@@ -47,7 +47,7 @@ public class Application {
                     .description("Adflicto despecto suppellex socius cresco.")
                     .difficulty("Beginner")
                     .durationMinutes(19d)
-                    .id("1dddc594-46f8-4838-b9e8-c992d92e3ad3")
+                    .id("ded2ce47-4a41-4c56-9b41-15dd3cb8f736")
                     .instructors(List.of())
                     .isActive(true)
                     .languages(List.of(
@@ -101,7 +101,7 @@ public class Application {
                     .metadata(List.of())
                     .name("laboriosam")
                     .providerName("Mraz - Keeling")
-                    .publishedAt(OffsetDateTime.parse("2022-09-18T11:05:37.597Z"))
+                    .publishedAt(OffsetDateTime.parse("2022-09-18T18:05:02.537Z"))
                     .shortDescription("Videlicet pauci.")
                     .skills(List.of(
                         "soleo"))
@@ -113,7 +113,7 @@ public class Application {
                             .build()))
                     .tags(List.of(
                         "audio"))
-                    .updatedAt(OffsetDateTime.parse("2022-10-20T01:56:56.677Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-10-20T09:15:25.631Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -296,7 +296,7 @@ public class Application {
                     .description("Adflicto despecto suppellex socius cresco.")
                     .difficulty("Beginner")
                     .durationMinutes(19d)
-                    .id("24f10738-05ee-4f46-80cb-6100b73b0ac9")
+                    .id("1292ed34-7665-48c2-8e69-4307a2da1474")
                     .instructors(List.of())
                     .isActive(true)
                     .languages(List.of(
@@ -350,7 +350,7 @@ public class Application {
                     .metadata(List.of())
                     .name("laboriosam")
                     .providerName("Mraz - Keeling")
-                    .publishedAt(OffsetDateTime.parse("2022-09-18T11:05:37.602Z"))
+                    .publishedAt(OffsetDateTime.parse("2022-09-18T18:05:02.541Z"))
                     .shortDescription("Videlicet pauci.")
                     .skills(List.of(
                         "soleo"))
@@ -362,7 +362,7 @@ public class Application {
                             .build()))
                     .tags(List.of(
                         "audio"))
-                    .updatedAt(OffsetDateTime.parse("2022-10-20T01:56:56.682Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-10-20T09:15:25.635Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -487,7 +487,7 @@ public class Application {
                     .description("Adflicto despecto suppellex socius cresco.")
                     .difficulty("Beginner")
                     .durationMinutes(19d)
-                    .id("24f10738-05ee-4f46-80cb-6100b73b0ac9")
+                    .id("1292ed34-7665-48c2-8e69-4307a2da1474")
                     .instructors(List.of())
                     .isActive(true)
                     .languages(List.of(
@@ -541,7 +541,7 @@ public class Application {
                     .metadata(List.of())
                     .name("laboriosam")
                     .providerName("Mraz - Keeling")
-                    .publishedAt(OffsetDateTime.parse("2022-09-18T11:05:37.602Z"))
+                    .publishedAt(OffsetDateTime.parse("2022-09-18T18:05:02.541Z"))
                     .shortDescription("Videlicet pauci.")
                     .skills(List.of(
                         "soleo"))
@@ -553,7 +553,7 @@ public class Application {
                             .build()))
                     .tags(List.of(
                         "audio"))
-                    .updatedAt(OffsetDateTime.parse("2022-10-20T01:56:56.682Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-10-20T09:15:25.635Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

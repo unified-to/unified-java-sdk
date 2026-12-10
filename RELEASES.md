@@ -3535,3 +3535,13 @@ Based on:
 - [java v0.50.41] .
 ### Releases
 - [Maven Central v0.50.41] https://central.sonatype.com/artifact/to.unified/unified-java-sdk/0.50.41 - .
+
+## 2026-12-10 00:28:04
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.2 (2.970.2) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [java v0.50.42] .
+### Releases
+- [Maven Central v0.50.42] https://central.sonatype.com/artifact/to.unified/unified-java-sdk/0.50.42 - .

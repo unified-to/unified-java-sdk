@@ -355,6 +355,13 @@ public class HrisEmployee {
     @JsonProperty("updated_at")
     private OffsetDateTime updatedAt;
 
+    /**
+     * the employee's visas and work permits
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("visas")
+    private List<HrisVisa> visas;
+
     @JsonCreator
     public HrisEmployee(
             @JsonProperty("__unified_person_ids") @Nullable List<String> unifiedPersonIds,
@@ -410,7 +417,8 @@ public class HrisEmployee {
             @JsonProperty("timeoff_days_used") @Nullable Double timeoffDaysUsed,
             @JsonProperty("timezone") @Nullable String timezone,
             @JsonProperty("title") @Nullable String title,
-            @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt) {
+            @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt,
+            @JsonProperty("visas") @Nullable List<HrisVisa> visas) {
         this.unifiedPersonIds = unifiedPersonIds;
         this.address = address;
         this.bio = bio;
@@ -465,6 +473,7 @@ public class HrisEmployee {
         this.timezone = timezone;
         this.title = title;
         this.updatedAt = updatedAt;
+        this.visas = visas;
     }
     
     public HrisEmployee() {
@@ -485,7 +494,8 @@ public class HrisEmployee {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -796,6 +806,13 @@ public class HrisEmployee {
      */
     public Optional<OffsetDateTime> updatedAt() {
         return Optional.ofNullable(this.updatedAt);
+    }
+
+    /**
+     * the employee's visas and work permits
+     */
+    public Optional<List<HrisVisa>> visas() {
+        return Optional.ofNullable(this.visas);
     }
 
     public static Builder builder() {
@@ -1221,6 +1238,15 @@ public class HrisEmployee {
     }
 
 
+    /**
+     * the employee's visas and work permits
+     */
+    public HrisEmployee withVisas(@Nullable List<HrisVisa> visas) {
+        this.visas = visas;
+        return this;
+    }
+
+
     @Override
     public boolean equals(java.lang.Object o) {
         if (this == o) {
@@ -1284,7 +1310,8 @@ public class HrisEmployee {
             Utils.enhancedDeepEquals(this.timeoffDaysUsed, other.timeoffDaysUsed) &&
             Utils.enhancedDeepEquals(this.timezone, other.timezone) &&
             Utils.enhancedDeepEquals(this.title, other.title) &&
-            Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt);
+            Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt) &&
+            Utils.enhancedDeepEquals(this.visas, other.visas);
     }
     
     @Override
@@ -1307,7 +1334,8 @@ public class HrisEmployee {
             ssnSin, storageQuotaAllocated, storageQuotaAvailable,
             storageQuotaUsed, telephones, terminatedAt,
             terminationReason, timeoffDaysTotal, timeoffDaysUsed,
-            timezone, title, updatedAt);
+            timezone, title, updatedAt,
+            visas);
     }
     
     @Override
@@ -1366,7 +1394,8 @@ public class HrisEmployee {
                 "timeoffDaysUsed", timeoffDaysUsed,
                 "timezone", timezone,
                 "title", title,
-                "updatedAt", updatedAt);
+                "updatedAt", updatedAt,
+                "visas", visas);
     }
 
     @SuppressWarnings("UnusedReturnValue")
@@ -1479,6 +1508,8 @@ public class HrisEmployee {
         private String title;
 
         private OffsetDateTime updatedAt;
+
+        private List<HrisVisa> visas;
 
         private Builder() {
           // force use of static builder() method
@@ -1848,6 +1879,14 @@ public class HrisEmployee {
             return this;
         }
 
+        /**
+         * the employee's visas and work permits
+         */
+        public Builder visas(@Nullable List<HrisVisa> visas) {
+            this.visas = visas;
+            return this;
+        }
+
         public HrisEmployee build() {
             return new HrisEmployee(
                 unifiedPersonIds, address, bio,
@@ -1867,7 +1906,8 @@ public class HrisEmployee {
                 ssnSin, storageQuotaAllocated, storageQuotaAvailable,
                 storageQuotaUsed, telephones, terminatedAt,
                 terminationReason, timeoffDaysTotal, timeoffDaysUsed,
-                timezone, title, updatedAt);
+                timezone, title, updatedAt,
+                visas);
         }
 
     }
