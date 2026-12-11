@@ -30,4 +30,5 @@ GetAccountingOrganizationQueryParamFields value = GetAccountingOrganizationQuery
 | `IS_ELIMINATION`        | is_elimination          |
 | `BOOKS_CLOSE_AT`        | books_close_at          |
 | `METADATA`              | metadata                |
+| `REGISTRATION_NUMBER`   | registration_number     |
 | `RAW`                   | raw                     |

@@ -381,6 +381,11 @@ public class IntegrationSupport {
 
 
     @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_partner_id")
+    private ListPartnerId listPartnerId;
+
+
+    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("list_patient_id")
     private ListPatientId listPatientId;
 
@@ -418,6 +423,11 @@ public class IntegrationSupport {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("list_profile_id")
     private ListProfileId listProfileId;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_program_id")
+    private ListProgramId listProgramId;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -1289,6 +1299,7 @@ public class IntegrationSupport {
             @JsonProperty("list_page_id") @Nullable ListPageId listPageId,
             @JsonProperty("list_parent_id") @Nullable ListParentId listParentId,
             @JsonProperty("list_part_id") @Nullable ListPartId listPartId,
+            @JsonProperty("list_partner_id") @Nullable ListPartnerId listPartnerId,
             @JsonProperty("list_patient_id") @Nullable ListPatientId listPatientId,
             @JsonProperty("list_payment_id") @Nullable ListPaymentId listPaymentId,
             @JsonProperty("list_payslip_id") @Nullable ListPayslipId listPayslipId,
@@ -1297,6 +1308,7 @@ public class IntegrationSupport {
             @JsonProperty("list_practicearea_id") @Nullable ListPracticeareaId listPracticeareaId,
             @JsonProperty("list_practitioner_id") @Nullable ListPractitionerId listPractitionerId,
             @JsonProperty("list_profile_id") @Nullable ListProfileId listProfileId,
+            @JsonProperty("list_program_id") @Nullable ListProgramId listProgramId,
             @JsonProperty("list_project_id") @Nullable ListProjectId listProjectId,
             @JsonProperty("list_property_id") @Nullable ListPropertyId listPropertyId,
             @JsonProperty("list_query") @Nullable ListQuery listQuery,
@@ -1528,6 +1540,7 @@ public class IntegrationSupport {
         this.listPageId = listPageId;
         this.listParentId = listParentId;
         this.listPartId = listPartId;
+        this.listPartnerId = listPartnerId;
         this.listPatientId = listPatientId;
         this.listPaymentId = listPaymentId;
         this.listPayslipId = listPayslipId;
@@ -1536,6 +1549,7 @@ public class IntegrationSupport {
         this.listPracticeareaId = listPracticeareaId;
         this.listPractitionerId = listPractitionerId;
         this.listProfileId = listProfileId;
+        this.listProgramId = listProgramId;
         this.listProjectId = listProjectId;
         this.listPropertyId = listPropertyId;
         this.listQuery = listQuery;
@@ -1749,7 +1763,7 @@ public class IntegrationSupport {
             null, null, null,
             null, null, null,
             null, null, null,
-            rawObjects, null, null,
+            null, null, rawObjects,
             null, null, null,
             null, null, null,
             null, null, null,
@@ -1779,7 +1793,8 @@ public class IntegrationSupport {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<FromWebhook> fromWebhook() {
@@ -2070,6 +2085,10 @@ public class IntegrationSupport {
         return Optional.ofNullable(this.listPartId);
     }
 
+    public Optional<ListPartnerId> listPartnerId() {
+        return Optional.ofNullable(this.listPartnerId);
+    }
+
     public Optional<ListPatientId> listPatientId() {
         return Optional.ofNullable(this.listPatientId);
     }
@@ -2100,6 +2119,10 @@ public class IntegrationSupport {
 
     public Optional<ListProfileId> listProfileId() {
         return Optional.ofNullable(this.listProfileId);
+    }
+
+    public Optional<ListProgramId> listProgramId() {
+        return Optional.ofNullable(this.listProgramId);
     }
 
     public Optional<ListProjectId> listProjectId() {
@@ -3178,6 +3201,12 @@ public class IntegrationSupport {
     }
 
 
+    public IntegrationSupport withListPartnerId(@Nullable ListPartnerId listPartnerId) {
+        this.listPartnerId = listPartnerId;
+        return this;
+    }
+
+
     public IntegrationSupport withListPatientId(@Nullable ListPatientId listPatientId) {
         this.listPatientId = listPatientId;
         return this;
@@ -3222,6 +3251,12 @@ public class IntegrationSupport {
 
     public IntegrationSupport withListProfileId(@Nullable ListProfileId listProfileId) {
         this.listProfileId = listProfileId;
+        return this;
+    }
+
+
+    public IntegrationSupport withListProgramId(@Nullable ListProgramId listProgramId) {
+        this.listProgramId = listProgramId;
         return this;
     }
 
@@ -4265,6 +4300,7 @@ public class IntegrationSupport {
             Utils.enhancedDeepEquals(this.listPageId, other.listPageId) &&
             Utils.enhancedDeepEquals(this.listParentId, other.listParentId) &&
             Utils.enhancedDeepEquals(this.listPartId, other.listPartId) &&
+            Utils.enhancedDeepEquals(this.listPartnerId, other.listPartnerId) &&
             Utils.enhancedDeepEquals(this.listPatientId, other.listPatientId) &&
             Utils.enhancedDeepEquals(this.listPaymentId, other.listPaymentId) &&
             Utils.enhancedDeepEquals(this.listPayslipId, other.listPayslipId) &&
@@ -4273,6 +4309,7 @@ public class IntegrationSupport {
             Utils.enhancedDeepEquals(this.listPracticeareaId, other.listPracticeareaId) &&
             Utils.enhancedDeepEquals(this.listPractitionerId, other.listPractitionerId) &&
             Utils.enhancedDeepEquals(this.listProfileId, other.listProfileId) &&
+            Utils.enhancedDeepEquals(this.listProgramId, other.listProgramId) &&
             Utils.enhancedDeepEquals(this.listProjectId, other.listProjectId) &&
             Utils.enhancedDeepEquals(this.listPropertyId, other.listPropertyId) &&
             Utils.enhancedDeepEquals(this.listQuery, other.listQuery) &&
@@ -4461,62 +4498,63 @@ public class IntegrationSupport {
             listMemberId, listOffset, listOrder,
             listOrderId, listOrgId, listPackageId,
             listPageId, listParentId, listPartId,
-            listPatientId, listPaymentId, listPayslipId,
-            listPipelineId, listPostId, listPracticeareaId,
-            listPractitionerId, listProfileId, listProjectId,
-            listPropertyId, listQuery, listRateplanId,
-            listRawFields, listReference, listRegionId,
-            listRepoId, listReservationId, listResidentId,
-            listRoleId, listRoomId, listRootId,
-            listSaleschannelId, listSegmentId, listServiceId,
-            listSessionId, listShipmentId, listSize,
-            listSortByCreatedAt, listSortByName, listSortByUpdatedAt,
-            listSource, listSpaceId, listStartGte,
-            listStatus, listStudentId, listTableId,
-            listTaskId, listTeacherId, listTemplateId,
-            listTicketId, listType, listUnitId,
-            listUnittypeId, listUpdatedGte, listUserId,
-            listUserMentionedId, listVehicleId, listVisitorId,
-            methods, nativeWebhookCalendarId, nativeWebhookCarrierId,
-            nativeWebhookChannelId, nativeWebhookCompanyId, nativeWebhookCourseId,
-            nativeWebhookDatabaseId, nativeWebhookEventId, nativeWebhookFormId,
-            nativeWebhookIoId, nativeWebhookLabelId, nativeWebhookListId,
-            nativeWebhookMemberId, nativeWebhookOrderId, nativeWebhookParentId,
-            nativeWebhookProjectId, nativeWebhookPropertyId, nativeWebhookSessionId,
-            nativeWebhookShipmentId, nativeWebhookStudentId, nativeWebhookTableId,
-            nativeWebhookTaskId, nativeWebhookTemplateId, nativeWebhookType,
-            nativeWebhookUpdatedGte, nativeWebhookVisitorId, outboundFields,
-            rawObjects, searchDomain, searchEmail,
-            searchLinkedinurl, searchName, searchTwitter,
-            slowFields, virtualWebhookAccountId, virtualWebhookAdId,
-            virtualWebhookApplicationId, virtualWebhookApproverUserId, virtualWebhookAssignedUserId,
-            virtualWebhookBankfeedaccountId, virtualWebhookBenefitId, virtualWebhookBillId,
-            virtualWebhookBranchId, virtualWebhookBuildingId, virtualWebhookCalendarId,
-            virtualWebhookCallId, virtualWebhookCampaignId, virtualWebhookCandidateId,
-            virtualWebhookCarrierId, virtualWebhookChannelId, virtualWebhookCollectionId,
-            virtualWebhookCompanyId, virtualWebhookContactId, virtualWebhookCourseId,
-            virtualWebhookCustomerId, virtualWebhookCycleId, virtualWebhookDatabaseId,
-            virtualWebhookDealId, virtualWebhookEffectiveStatus, virtualWebhookEndLt,
-            virtualWebhookEventId, virtualWebhookExpand, virtualWebhookFields,
-            virtualWebhookFormId, virtualWebhookGroupId, virtualWebhookGuestId,
-            virtualWebhookInvoiceId, virtualWebhookIoId, virtualWebhookIssueId,
-            virtualWebhookItemId, virtualWebhookItemVariantId, virtualWebhookJobId,
-            virtualWebhookLabelId, virtualWebhookLeadId, virtualWebhookLeaseId,
-            virtualWebhookLimit, virtualWebhookLinkId, virtualWebhookListId,
-            virtualWebhookListingId, virtualWebhookLocationId, virtualWebhookMatterId,
-            virtualWebhookMemberId, virtualWebhookOrderId, virtualWebhookOrgId,
-            virtualWebhookPageId, virtualWebhookParentId, virtualWebhookPartId,
-            virtualWebhookPatientId, virtualWebhookPaymentId, virtualWebhookPipelineId,
-            virtualWebhookPostId, virtualWebhookPracticeareaId, virtualWebhookPractitionerId,
-            virtualWebhookProfileId, virtualWebhookProjectId, virtualWebhookPropertyId,
-            virtualWebhookReference, virtualWebhookRepoId, virtualWebhookReservationId,
-            virtualWebhookResidentId, virtualWebhookSaleschannelId, virtualWebhookSessionId,
-            virtualWebhookShipmentId, virtualWebhookSpaceId, virtualWebhookStartGte,
-            virtualWebhookStatus, virtualWebhookStudentId, virtualWebhookTableId,
-            virtualWebhookTaskId, virtualWebhookTemplateId, virtualWebhookTicketId,
-            virtualWebhookType, virtualWebhookUnitId, virtualWebhookUpdatedGte,
-            virtualWebhookUserId, virtualWebhookUserMentionedId, virtualWebhookVehicleId,
-            virtualWebhookVisitorId, webhookEvents);
+            listPartnerId, listPatientId, listPaymentId,
+            listPayslipId, listPipelineId, listPostId,
+            listPracticeareaId, listPractitionerId, listProfileId,
+            listProgramId, listProjectId, listPropertyId,
+            listQuery, listRateplanId, listRawFields,
+            listReference, listRegionId, listRepoId,
+            listReservationId, listResidentId, listRoleId,
+            listRoomId, listRootId, listSaleschannelId,
+            listSegmentId, listServiceId, listSessionId,
+            listShipmentId, listSize, listSortByCreatedAt,
+            listSortByName, listSortByUpdatedAt, listSource,
+            listSpaceId, listStartGte, listStatus,
+            listStudentId, listTableId, listTaskId,
+            listTeacherId, listTemplateId, listTicketId,
+            listType, listUnitId, listUnittypeId,
+            listUpdatedGte, listUserId, listUserMentionedId,
+            listVehicleId, listVisitorId, methods,
+            nativeWebhookCalendarId, nativeWebhookCarrierId, nativeWebhookChannelId,
+            nativeWebhookCompanyId, nativeWebhookCourseId, nativeWebhookDatabaseId,
+            nativeWebhookEventId, nativeWebhookFormId, nativeWebhookIoId,
+            nativeWebhookLabelId, nativeWebhookListId, nativeWebhookMemberId,
+            nativeWebhookOrderId, nativeWebhookParentId, nativeWebhookProjectId,
+            nativeWebhookPropertyId, nativeWebhookSessionId, nativeWebhookShipmentId,
+            nativeWebhookStudentId, nativeWebhookTableId, nativeWebhookTaskId,
+            nativeWebhookTemplateId, nativeWebhookType, nativeWebhookUpdatedGte,
+            nativeWebhookVisitorId, outboundFields, rawObjects,
+            searchDomain, searchEmail, searchLinkedinurl,
+            searchName, searchTwitter, slowFields,
+            virtualWebhookAccountId, virtualWebhookAdId, virtualWebhookApplicationId,
+            virtualWebhookApproverUserId, virtualWebhookAssignedUserId, virtualWebhookBankfeedaccountId,
+            virtualWebhookBenefitId, virtualWebhookBillId, virtualWebhookBranchId,
+            virtualWebhookBuildingId, virtualWebhookCalendarId, virtualWebhookCallId,
+            virtualWebhookCampaignId, virtualWebhookCandidateId, virtualWebhookCarrierId,
+            virtualWebhookChannelId, virtualWebhookCollectionId, virtualWebhookCompanyId,
+            virtualWebhookContactId, virtualWebhookCourseId, virtualWebhookCustomerId,
+            virtualWebhookCycleId, virtualWebhookDatabaseId, virtualWebhookDealId,
+            virtualWebhookEffectiveStatus, virtualWebhookEndLt, virtualWebhookEventId,
+            virtualWebhookExpand, virtualWebhookFields, virtualWebhookFormId,
+            virtualWebhookGroupId, virtualWebhookGuestId, virtualWebhookInvoiceId,
+            virtualWebhookIoId, virtualWebhookIssueId, virtualWebhookItemId,
+            virtualWebhookItemVariantId, virtualWebhookJobId, virtualWebhookLabelId,
+            virtualWebhookLeadId, virtualWebhookLeaseId, virtualWebhookLimit,
+            virtualWebhookLinkId, virtualWebhookListId, virtualWebhookListingId,
+            virtualWebhookLocationId, virtualWebhookMatterId, virtualWebhookMemberId,
+            virtualWebhookOrderId, virtualWebhookOrgId, virtualWebhookPageId,
+            virtualWebhookParentId, virtualWebhookPartId, virtualWebhookPatientId,
+            virtualWebhookPaymentId, virtualWebhookPipelineId, virtualWebhookPostId,
+            virtualWebhookPracticeareaId, virtualWebhookPractitionerId, virtualWebhookProfileId,
+            virtualWebhookProjectId, virtualWebhookPropertyId, virtualWebhookReference,
+            virtualWebhookRepoId, virtualWebhookReservationId, virtualWebhookResidentId,
+            virtualWebhookSaleschannelId, virtualWebhookSessionId, virtualWebhookShipmentId,
+            virtualWebhookSpaceId, virtualWebhookStartGte, virtualWebhookStatus,
+            virtualWebhookStudentId, virtualWebhookTableId, virtualWebhookTaskId,
+            virtualWebhookTemplateId, virtualWebhookTicketId, virtualWebhookType,
+            virtualWebhookUnitId, virtualWebhookUpdatedGte, virtualWebhookUserId,
+            virtualWebhookUserMentionedId, virtualWebhookVehicleId, virtualWebhookVisitorId,
+            webhookEvents);
     }
     
     @Override
@@ -4594,6 +4632,7 @@ public class IntegrationSupport {
                 "listPageId", listPageId,
                 "listParentId", listParentId,
                 "listPartId", listPartId,
+                "listPartnerId", listPartnerId,
                 "listPatientId", listPatientId,
                 "listPaymentId", listPaymentId,
                 "listPayslipId", listPayslipId,
@@ -4602,6 +4641,7 @@ public class IntegrationSupport {
                 "listPracticeareaId", listPracticeareaId,
                 "listPractitionerId", listPractitionerId,
                 "listProfileId", listProfileId,
+                "listProgramId", listProgramId,
                 "listProjectId", listProjectId,
                 "listPropertyId", listPropertyId,
                 "listQuery", listQuery,
@@ -4910,6 +4950,8 @@ public class IntegrationSupport {
 
         private ListPartId listPartId;
 
+        private ListPartnerId listPartnerId;
+
         private ListPatientId listPatientId;
 
         private ListPaymentId listPaymentId;
@@ -4925,6 +4967,8 @@ public class IntegrationSupport {
         private ListPractitionerId listPractitionerId;
 
         private ListProfileId listProfileId;
+
+        private ListProgramId listProgramId;
 
         private ListProjectId listProjectId;
 
@@ -5608,6 +5652,11 @@ public class IntegrationSupport {
             return this;
         }
 
+        public Builder listPartnerId(@Nullable ListPartnerId listPartnerId) {
+            this.listPartnerId = listPartnerId;
+            return this;
+        }
+
         public Builder listPatientId(@Nullable ListPatientId listPatientId) {
             this.listPatientId = listPatientId;
             return this;
@@ -5645,6 +5694,11 @@ public class IntegrationSupport {
 
         public Builder listProfileId(@Nullable ListProfileId listProfileId) {
             this.listProfileId = listProfileId;
+            return this;
+        }
+
+        public Builder listProgramId(@Nullable ListProgramId listProgramId) {
+            this.listProgramId = listProgramId;
             return this;
         }
 
@@ -6472,62 +6526,63 @@ public class IntegrationSupport {
                 listMemberId, listOffset, listOrder,
                 listOrderId, listOrgId, listPackageId,
                 listPageId, listParentId, listPartId,
-                listPatientId, listPaymentId, listPayslipId,
-                listPipelineId, listPostId, listPracticeareaId,
-                listPractitionerId, listProfileId, listProjectId,
-                listPropertyId, listQuery, listRateplanId,
-                listRawFields, listReference, listRegionId,
-                listRepoId, listReservationId, listResidentId,
-                listRoleId, listRoomId, listRootId,
-                listSaleschannelId, listSegmentId, listServiceId,
-                listSessionId, listShipmentId, listSize,
-                listSortByCreatedAt, listSortByName, listSortByUpdatedAt,
-                listSource, listSpaceId, listStartGte,
-                listStatus, listStudentId, listTableId,
-                listTaskId, listTeacherId, listTemplateId,
-                listTicketId, listType, listUnitId,
-                listUnittypeId, listUpdatedGte, listUserId,
-                listUserMentionedId, listVehicleId, listVisitorId,
-                methods, nativeWebhookCalendarId, nativeWebhookCarrierId,
-                nativeWebhookChannelId, nativeWebhookCompanyId, nativeWebhookCourseId,
-                nativeWebhookDatabaseId, nativeWebhookEventId, nativeWebhookFormId,
-                nativeWebhookIoId, nativeWebhookLabelId, nativeWebhookListId,
-                nativeWebhookMemberId, nativeWebhookOrderId, nativeWebhookParentId,
-                nativeWebhookProjectId, nativeWebhookPropertyId, nativeWebhookSessionId,
-                nativeWebhookShipmentId, nativeWebhookStudentId, nativeWebhookTableId,
-                nativeWebhookTaskId, nativeWebhookTemplateId, nativeWebhookType,
-                nativeWebhookUpdatedGte, nativeWebhookVisitorId, outboundFields,
-                rawObjects, searchDomain, searchEmail,
-                searchLinkedinurl, searchName, searchTwitter,
-                slowFields, virtualWebhookAccountId, virtualWebhookAdId,
-                virtualWebhookApplicationId, virtualWebhookApproverUserId, virtualWebhookAssignedUserId,
-                virtualWebhookBankfeedaccountId, virtualWebhookBenefitId, virtualWebhookBillId,
-                virtualWebhookBranchId, virtualWebhookBuildingId, virtualWebhookCalendarId,
-                virtualWebhookCallId, virtualWebhookCampaignId, virtualWebhookCandidateId,
-                virtualWebhookCarrierId, virtualWebhookChannelId, virtualWebhookCollectionId,
-                virtualWebhookCompanyId, virtualWebhookContactId, virtualWebhookCourseId,
-                virtualWebhookCustomerId, virtualWebhookCycleId, virtualWebhookDatabaseId,
-                virtualWebhookDealId, virtualWebhookEffectiveStatus, virtualWebhookEndLt,
-                virtualWebhookEventId, virtualWebhookExpand, virtualWebhookFields,
-                virtualWebhookFormId, virtualWebhookGroupId, virtualWebhookGuestId,
-                virtualWebhookInvoiceId, virtualWebhookIoId, virtualWebhookIssueId,
-                virtualWebhookItemId, virtualWebhookItemVariantId, virtualWebhookJobId,
-                virtualWebhookLabelId, virtualWebhookLeadId, virtualWebhookLeaseId,
-                virtualWebhookLimit, virtualWebhookLinkId, virtualWebhookListId,
-                virtualWebhookListingId, virtualWebhookLocationId, virtualWebhookMatterId,
-                virtualWebhookMemberId, virtualWebhookOrderId, virtualWebhookOrgId,
-                virtualWebhookPageId, virtualWebhookParentId, virtualWebhookPartId,
-                virtualWebhookPatientId, virtualWebhookPaymentId, virtualWebhookPipelineId,
-                virtualWebhookPostId, virtualWebhookPracticeareaId, virtualWebhookPractitionerId,
-                virtualWebhookProfileId, virtualWebhookProjectId, virtualWebhookPropertyId,
-                virtualWebhookReference, virtualWebhookRepoId, virtualWebhookReservationId,
-                virtualWebhookResidentId, virtualWebhookSaleschannelId, virtualWebhookSessionId,
-                virtualWebhookShipmentId, virtualWebhookSpaceId, virtualWebhookStartGte,
-                virtualWebhookStatus, virtualWebhookStudentId, virtualWebhookTableId,
-                virtualWebhookTaskId, virtualWebhookTemplateId, virtualWebhookTicketId,
-                virtualWebhookType, virtualWebhookUnitId, virtualWebhookUpdatedGte,
-                virtualWebhookUserId, virtualWebhookUserMentionedId, virtualWebhookVehicleId,
-                virtualWebhookVisitorId, webhookEvents);
+                listPartnerId, listPatientId, listPaymentId,
+                listPayslipId, listPipelineId, listPostId,
+                listPracticeareaId, listPractitionerId, listProfileId,
+                listProgramId, listProjectId, listPropertyId,
+                listQuery, listRateplanId, listRawFields,
+                listReference, listRegionId, listRepoId,
+                listReservationId, listResidentId, listRoleId,
+                listRoomId, listRootId, listSaleschannelId,
+                listSegmentId, listServiceId, listSessionId,
+                listShipmentId, listSize, listSortByCreatedAt,
+                listSortByName, listSortByUpdatedAt, listSource,
+                listSpaceId, listStartGte, listStatus,
+                listStudentId, listTableId, listTaskId,
+                listTeacherId, listTemplateId, listTicketId,
+                listType, listUnitId, listUnittypeId,
+                listUpdatedGte, listUserId, listUserMentionedId,
+                listVehicleId, listVisitorId, methods,
+                nativeWebhookCalendarId, nativeWebhookCarrierId, nativeWebhookChannelId,
+                nativeWebhookCompanyId, nativeWebhookCourseId, nativeWebhookDatabaseId,
+                nativeWebhookEventId, nativeWebhookFormId, nativeWebhookIoId,
+                nativeWebhookLabelId, nativeWebhookListId, nativeWebhookMemberId,
+                nativeWebhookOrderId, nativeWebhookParentId, nativeWebhookProjectId,
+                nativeWebhookPropertyId, nativeWebhookSessionId, nativeWebhookShipmentId,
+                nativeWebhookStudentId, nativeWebhookTableId, nativeWebhookTaskId,
+                nativeWebhookTemplateId, nativeWebhookType, nativeWebhookUpdatedGte,
+                nativeWebhookVisitorId, outboundFields, rawObjects,
+                searchDomain, searchEmail, searchLinkedinurl,
+                searchName, searchTwitter, slowFields,
+                virtualWebhookAccountId, virtualWebhookAdId, virtualWebhookApplicationId,
+                virtualWebhookApproverUserId, virtualWebhookAssignedUserId, virtualWebhookBankfeedaccountId,
+                virtualWebhookBenefitId, virtualWebhookBillId, virtualWebhookBranchId,
+                virtualWebhookBuildingId, virtualWebhookCalendarId, virtualWebhookCallId,
+                virtualWebhookCampaignId, virtualWebhookCandidateId, virtualWebhookCarrierId,
+                virtualWebhookChannelId, virtualWebhookCollectionId, virtualWebhookCompanyId,
+                virtualWebhookContactId, virtualWebhookCourseId, virtualWebhookCustomerId,
+                virtualWebhookCycleId, virtualWebhookDatabaseId, virtualWebhookDealId,
+                virtualWebhookEffectiveStatus, virtualWebhookEndLt, virtualWebhookEventId,
+                virtualWebhookExpand, virtualWebhookFields, virtualWebhookFormId,
+                virtualWebhookGroupId, virtualWebhookGuestId, virtualWebhookInvoiceId,
+                virtualWebhookIoId, virtualWebhookIssueId, virtualWebhookItemId,
+                virtualWebhookItemVariantId, virtualWebhookJobId, virtualWebhookLabelId,
+                virtualWebhookLeadId, virtualWebhookLeaseId, virtualWebhookLimit,
+                virtualWebhookLinkId, virtualWebhookListId, virtualWebhookListingId,
+                virtualWebhookLocationId, virtualWebhookMatterId, virtualWebhookMemberId,
+                virtualWebhookOrderId, virtualWebhookOrgId, virtualWebhookPageId,
+                virtualWebhookParentId, virtualWebhookPartId, virtualWebhookPatientId,
+                virtualWebhookPaymentId, virtualWebhookPipelineId, virtualWebhookPostId,
+                virtualWebhookPracticeareaId, virtualWebhookPractitionerId, virtualWebhookProfileId,
+                virtualWebhookProjectId, virtualWebhookPropertyId, virtualWebhookReference,
+                virtualWebhookRepoId, virtualWebhookReservationId, virtualWebhookResidentId,
+                virtualWebhookSaleschannelId, virtualWebhookSessionId, virtualWebhookShipmentId,
+                virtualWebhookSpaceId, virtualWebhookStartGte, virtualWebhookStatus,
+                virtualWebhookStudentId, virtualWebhookTableId, virtualWebhookTaskId,
+                virtualWebhookTemplateId, virtualWebhookTicketId, virtualWebhookType,
+                virtualWebhookUnitId, virtualWebhookUpdatedGte, virtualWebhookUserId,
+                virtualWebhookUserMentionedId, virtualWebhookVehicleId, virtualWebhookVisitorId,
+                webhookEvents);
         }
 
     }

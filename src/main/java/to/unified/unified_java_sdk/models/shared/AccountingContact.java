@@ -159,6 +159,14 @@ public class AccountingContact {
     @JsonProperty("raw")
     private Map<String, Object> raw;
 
+    /**
+     * Company number in the national business register, e.g. SIREN or SIRET (France) or Companies House
+     * number (UK). The VAT / tax ID stays in tax_number
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("registration_number")
+    private String registrationNumber;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("shipping_address")
@@ -220,6 +228,7 @@ public class AccountingContact {
             @JsonProperty("paymentterm_id") @Nullable String paymenttermId,
             @JsonProperty("portal_url") @Nullable String portalUrl,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
+            @JsonProperty("registration_number") @Nullable String registrationNumber,
             @JsonProperty("shipping_address") @Nullable PropertyAccountingContactShippingAddress shippingAddress,
             @JsonProperty("tax_exemption") @Nullable TaxExemption taxExemption,
             @JsonProperty("tax_number") @Nullable String taxNumber,
@@ -251,6 +260,7 @@ public class AccountingContact {
         this.paymenttermId = paymenttermId;
         this.portalUrl = portalUrl;
         this.raw = raw;
+        this.registrationNumber = registrationNumber;
         this.shippingAddress = shippingAddress;
         this.taxExemption = taxExemption;
         this.taxNumber = taxNumber;
@@ -269,7 +279,8 @@ public class AccountingContact {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -389,6 +400,14 @@ public class AccountingContact {
 
     public Optional<Map<String, Object>> raw() {
         return Optional.ofNullable(this.raw);
+    }
+
+    /**
+     * Company number in the national business register, e.g. SIREN or SIRET (France) or Companies House
+     * number (UK). The VAT / tax ID stays in tax_number
+     */
+    public Optional<String> registrationNumber() {
+        return Optional.ofNullable(this.registrationNumber);
     }
 
     public Optional<PropertyAccountingContactShippingAddress> shippingAddress() {
@@ -594,6 +613,16 @@ public class AccountingContact {
     }
 
 
+    /**
+     * Company number in the national business register, e.g. SIREN or SIRET (France) or Companies House
+     * number (UK). The VAT / tax ID stays in tax_number
+     */
+    public AccountingContact withRegistrationNumber(@Nullable String registrationNumber) {
+        this.registrationNumber = registrationNumber;
+        return this;
+    }
+
+
     public AccountingContact withShippingAddress(@Nullable PropertyAccountingContactShippingAddress shippingAddress) {
         this.shippingAddress = shippingAddress;
         return this;
@@ -671,6 +700,7 @@ public class AccountingContact {
             Utils.enhancedDeepEquals(this.paymenttermId, other.paymenttermId) &&
             Utils.enhancedDeepEquals(this.portalUrl, other.portalUrl) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
+            Utils.enhancedDeepEquals(this.registrationNumber, other.registrationNumber) &&
             Utils.enhancedDeepEquals(this.shippingAddress, other.shippingAddress) &&
             Utils.enhancedDeepEquals(this.taxExemption, other.taxExemption) &&
             Utils.enhancedDeepEquals(this.taxNumber, other.taxNumber) &&
@@ -690,8 +720,9 @@ public class AccountingContact {
             metadata, name, notes,
             organizationId, paymentMethods, paymentTerms,
             paymenttermId, portalUrl, raw,
-            shippingAddress, taxExemption, taxNumber,
-            telephones, updatedAt, website);
+            registrationNumber, shippingAddress, taxExemption,
+            taxNumber, telephones, updatedAt,
+            website);
     }
     
     @Override
@@ -721,6 +752,7 @@ public class AccountingContact {
                 "paymenttermId", paymenttermId,
                 "portalUrl", portalUrl,
                 "raw", raw,
+                "registrationNumber", registrationNumber,
                 "shippingAddress", shippingAddress,
                 "taxExemption", taxExemption,
                 "taxNumber", taxNumber,
@@ -779,6 +811,8 @@ public class AccountingContact {
         private String portalUrl;
 
         private Map<String, Object> raw;
+
+        private String registrationNumber;
 
         private PropertyAccountingContactShippingAddress shippingAddress;
 
@@ -939,6 +973,15 @@ public class AccountingContact {
             return this;
         }
 
+        /**
+         * Company number in the national business register, e.g. SIREN or SIRET (France) or Companies House
+         * number (UK). The VAT / tax ID stays in tax_number
+         */
+        public Builder registrationNumber(@Nullable String registrationNumber) {
+            this.registrationNumber = registrationNumber;
+            return this;
+        }
+
         public Builder shippingAddress(@Nullable PropertyAccountingContactShippingAddress shippingAddress) {
             this.shippingAddress = shippingAddress;
             return this;
@@ -986,8 +1029,9 @@ public class AccountingContact {
                 metadata, name, notes,
                 organizationId, paymentMethods, paymentTerms,
                 paymenttermId, portalUrl, raw,
-                shippingAddress, taxExemption, taxNumber,
-                telephones, updatedAt, website);
+                registrationNumber, shippingAddress, taxExemption,
+                taxNumber, telephones, updatedAt,
+                website);
         }
 
 

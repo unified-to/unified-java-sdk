@@ -385,6 +385,46 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
 
 
     @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("affiliate_conversion_read")
+    private String affiliateConversionRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("affiliate_conversion_write")
+    private String affiliateConversionWrite;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("affiliate_partner_read")
+    private String affiliatePartnerRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("affiliate_partner_write")
+    private String affiliatePartnerWrite;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("affiliate_program_read")
+    private String affiliateProgramRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("affiliate_program_write")
+    private String affiliateProgramWrite;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("affiliate_report_read")
+    private String affiliateReportRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("affiliate_report_write")
+    private String affiliateReportWrite;
+
+
+    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("analytics_event_read")
     private String analyticsEventRead;
 
@@ -2802,6 +2842,38 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
         return Optional.ofNullable(this.adsTargetRead);
     }
 
+    public Optional<String> affiliateConversionRead() {
+        return Optional.ofNullable(this.affiliateConversionRead);
+    }
+
+    public Optional<String> affiliateConversionWrite() {
+        return Optional.ofNullable(this.affiliateConversionWrite);
+    }
+
+    public Optional<String> affiliatePartnerRead() {
+        return Optional.ofNullable(this.affiliatePartnerRead);
+    }
+
+    public Optional<String> affiliatePartnerWrite() {
+        return Optional.ofNullable(this.affiliatePartnerWrite);
+    }
+
+    public Optional<String> affiliateProgramRead() {
+        return Optional.ofNullable(this.affiliateProgramRead);
+    }
+
+    public Optional<String> affiliateProgramWrite() {
+        return Optional.ofNullable(this.affiliateProgramWrite);
+    }
+
+    public Optional<String> affiliateReportRead() {
+        return Optional.ofNullable(this.affiliateReportRead);
+    }
+
+    public Optional<String> affiliateReportWrite() {
+        return Optional.ofNullable(this.affiliateReportWrite);
+    }
+
     public Optional<String> analyticsEventRead() {
         return Optional.ofNullable(this.analyticsEventRead);
     }
@@ -4941,6 +5013,54 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
 
     public PropertyWorkspaceIntegrationOverridenScopes withAdsTargetRead(@Nullable String adsTargetRead) {
         this.adsTargetRead = adsTargetRead;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withAffiliateConversionRead(@Nullable String affiliateConversionRead) {
+        this.affiliateConversionRead = affiliateConversionRead;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withAffiliateConversionWrite(@Nullable String affiliateConversionWrite) {
+        this.affiliateConversionWrite = affiliateConversionWrite;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withAffiliatePartnerRead(@Nullable String affiliatePartnerRead) {
+        this.affiliatePartnerRead = affiliatePartnerRead;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withAffiliatePartnerWrite(@Nullable String affiliatePartnerWrite) {
+        this.affiliatePartnerWrite = affiliatePartnerWrite;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withAffiliateProgramRead(@Nullable String affiliateProgramRead) {
+        this.affiliateProgramRead = affiliateProgramRead;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withAffiliateProgramWrite(@Nullable String affiliateProgramWrite) {
+        this.affiliateProgramWrite = affiliateProgramWrite;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withAffiliateReportRead(@Nullable String affiliateReportRead) {
+        this.affiliateReportRead = affiliateReportRead;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationOverridenScopes withAffiliateReportWrite(@Nullable String affiliateReportWrite) {
+        this.affiliateReportWrite = affiliateReportWrite;
         return this;
     }
 
@@ -7578,6 +7698,14 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
             Utils.enhancedDeepEquals(this.adsPromotedRead, other.adsPromotedRead) &&
             Utils.enhancedDeepEquals(this.adsReportRead, other.adsReportRead) &&
             Utils.enhancedDeepEquals(this.adsTargetRead, other.adsTargetRead) &&
+            Utils.enhancedDeepEquals(this.affiliateConversionRead, other.affiliateConversionRead) &&
+            Utils.enhancedDeepEquals(this.affiliateConversionWrite, other.affiliateConversionWrite) &&
+            Utils.enhancedDeepEquals(this.affiliatePartnerRead, other.affiliatePartnerRead) &&
+            Utils.enhancedDeepEquals(this.affiliatePartnerWrite, other.affiliatePartnerWrite) &&
+            Utils.enhancedDeepEquals(this.affiliateProgramRead, other.affiliateProgramRead) &&
+            Utils.enhancedDeepEquals(this.affiliateProgramWrite, other.affiliateProgramWrite) &&
+            Utils.enhancedDeepEquals(this.affiliateReportRead, other.affiliateReportRead) &&
+            Utils.enhancedDeepEquals(this.affiliateReportWrite, other.affiliateReportWrite) &&
             Utils.enhancedDeepEquals(this.analyticsEventRead, other.analyticsEventRead) &&
             Utils.enhancedDeepEquals(this.analyticsEventWrite, other.analyticsEventWrite) &&
             Utils.enhancedDeepEquals(this.analyticsPropertyRead, other.analyticsPropertyRead) &&
@@ -8032,148 +8160,151 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
             adsGroupRead, adsGroupWrite, adsInsertionorderRead,
             adsInsertionorderWrite, adsInventoryRead, adsOrganizationRead,
             adsOrganizationWrite, adsPromotedRead, adsReportRead,
-            adsTargetRead, analyticsEventRead, analyticsEventWrite,
-            analyticsPropertyRead, analyticsPropertyWrite, analyticsReportRead,
-            analyticsSessionRead, analyticsVisitorRead, analyticsVisitorWrite,
-            assessmentOrderWrite, assessmentPackageRead, assessmentPackageWrite,
-            atsActivityRead, atsActivityWrite, atsApplicationRead,
-            atsApplicationWrite, atsApplicationstatusRead, atsCandidateRead,
-            atsCandidateWrite, atsCompanyRead, atsCompanyWrite,
-            atsDocumentRead, atsDocumentWrite, atsInterviewRead,
-            atsInterviewWrite, atsJobRead, atsJobWrite,
-            atsScorecardRead, atsScorecardWrite, calendarBotRead,
-            calendarBotWrite, calendarBoteventRead, calendarBusyRead,
-            calendarCalendarRead, calendarCalendarWrite, calendarEventRead,
-            calendarEventWrite, calendarLinkRead, calendarLinkWrite,
-            calendarLocationRead, calendarRecordingRead, calendarRecordingWrite,
-            calendarRoomRead, calendarWebinarRead, calendarWebinarWrite,
-            cdpActivationRead, cdpActivationWrite, cdpDestinationRead,
-            cdpDestinationWrite, cdpEventRead, cdpEventWrite,
-            cdpProfileRead, cdpProfileWrite, cdpSegmentRead,
-            cdpSegmentWrite, cdpSourceRead, cdpSourceWrite,
-            clubsActivityRead, clubsActivityWrite, clubsEventRead,
-            clubsEventWrite, clubsGroupRead, clubsGroupWrite,
-            clubsLocationRead, clubsLocationWrite, clubsMemberRead,
-            clubsMemberWrite, commerceAvailabilityRead, commerceAvailabilityWrite,
-            commerceCollectionRead, commerceCollectionWrite, commerceInventoryRead,
-            commerceInventoryWrite, commerceItemRead, commerceItemWrite,
-            commerceItemvariantRead, commerceItemvariantWrite, commerceLocationRead,
-            commerceLocationWrite, commerceReservationRead, commerceReservationWrite,
-            commerceReturnRead, commerceReturnWrite, commerceReviewRead,
-            commerceReviewWrite, commerceSaleschannelRead, commerceSaleschannelWrite,
-            commerceTableRead, commerceTableWrite, computeDeploymentRead,
-            computeDeploymentWrite, computeDomainRead, computeDomainWrite,
-            computeEnvvarRead, computeEnvvarWrite, computeGputypeRead,
-            computeInstanceRead, computeInstanceWrite, computeKeyRead,
-            computeKeyWrite, computeRegionRead, computeServiceRead,
-            computeServiceWrite, computeSnapshotRead, computeSnapshotWrite,
-            computeTemplateRead, computeTemplateWrite, computeUsageRead,
-            computeVolumeRead, computeVolumeWrite, crmCompanyRead,
-            crmCompanyWrite, crmContactRead, crmContactWrite,
-            crmDealRead, crmDealWrite, crmEventRead,
-            crmEventWrite, crmLeadRead, crmLeadWrite,
-            crmPipelineRead, crmPipelineWrite, crmTaxonomyRead,
-            datastoreDatabaseRead, datastoreDatabaseWrite, datastoreQueryRead,
-            datastoreQueryWrite, datastoreRecordRead, datastoreRecordWrite,
-            datastoreTableRead, datastoreTableWrite, dmsAppointmentRead,
-            dmsAppointmentWrite, dmsOpcodeRead, dmsOpcodeWrite,
-            dmsPartRead, dmsPartWrite, dmsPartsaleRead,
-            dmsPartsaleWrite, dmsRepairorderRead, dmsRepairorderWrite,
-            dmsVehicleRead, dmsVehicleWrite, dmsVehiclesaleRead,
-            dmsVehiclesaleWrite, enrichCompanyRead, enrichPersonRead,
-            formsFormRead, formsFormWrite, formsSubmissionRead,
-            formsSubmissionWrite, genaiAgentRead, genaiAgentWrite,
-            genaiEmbeddingRead, genaiEmbeddingWrite, genaiMemoryRead,
-            genaiMemoryWrite, genaiModelRead, genaiOrganizationRead,
-            genaiOrganizationWrite, genaiPromptRead, genaiPromptWrite,
-            genaiSkillRead, genaiSkillWrite, genaiTaskRead,
-            genaiTaskWrite, healthcareAllergyRead, healthcareAllergyWrite,
-            healthcareAppointmentRead, healthcareAppointmentWrite, healthcareCareplanRead,
-            healthcareCareplanWrite, healthcareConditionRead, healthcareConditionWrite,
-            healthcareCoverageRead, healthcareCoverageWrite, healthcareDocumentRead,
-            healthcareDocumentWrite, healthcareEncounterRead, healthcareEncounterWrite,
-            healthcareGoalRead, healthcareGoalWrite, healthcareImmunizationRead,
-            healthcareImmunizationWrite, healthcareLocationRead, healthcareLocationWrite,
-            healthcareMedicationRead, healthcareMedicationWrite, healthcareObservationRead,
-            healthcareObservationWrite, healthcarePatientRead, healthcarePatientWrite,
-            healthcarePractitionerRead, healthcarePractitionerWrite, healthcareProcedureRead,
-            healthcareProcedureWrite, healthcareReportRead, healthcareReportWrite,
-            healthcareSlotRead, healthcareSlotWrite, hrisAttendanceRead,
-            hrisAttendanceWrite, hrisBankaccountRead, hrisBankaccountWrite,
-            hrisBenefitRead, hrisBenefitWrite, hrisCompanyRead,
-            hrisCompanyWrite, hrisDeductionRead, hrisDeductionWrite,
-            hrisDeviceRead, hrisDeviceWrite, hrisDocumentRead,
-            hrisDocumentWrite, hrisEarningRead, hrisEarningWrite,
-            hrisEmployeeRead, hrisEmployeeWrite, hrisGroupRead,
-            hrisGroupWrite, hrisJobRead, hrisJobWrite,
-            hrisLocationRead, hrisLocationWrite, hrisPaycodeRead,
-            hrisPaycodeWrite, hrisPayrollRead, hrisPayrollWrite,
-            hrisPayslipRead, hrisPayslipWrite, hrisTaxonomyRead,
-            hrisTaxonomyWrite, hrisTaxwithholdingRead, hrisTaxwithholdingWrite,
-            hrisTimeoffRead, hrisTimeoffWrite, hrisTimeshiftRead,
-            hrisTimeshiftWrite, kmsCommentRead, kmsCommentWrite,
-            kmsPageRead, kmsPageWrite, kmsSpaceRead,
-            kmsSpaceWrite, legalExpenseRead, legalExpenseWrite,
-            legalMatterRead, legalMatterWrite, legalPracticeareaRead,
-            legalPracticeareaWrite, legalTimeentryRead, legalTimeentryWrite,
-            lmsActivityRead, lmsActivityWrite, lmsClassRead,
-            lmsClassWrite, lmsCollectionRead, lmsCollectionWrite,
-            lmsContentRead, lmsContentWrite, lmsCourseRead,
-            lmsCourseWrite, lmsInstructorRead, lmsInstructorWrite,
-            lmsStudentRead, lmsStudentWrite, martechCampaignRead,
-            martechCampaignWrite, martechListRead, martechListWrite,
-            martechMemberRead, martechMemberWrite, martechReportRead,
-            martechReportWrite, messagingChannelRead, messagingChannelWrite,
-            messagingEventRead, messagingEventWrite, messagingMessageRead,
-            messagingMessageWrite, metadataMetadataRead, metadataMetadataWrite,
-            paymentLinkRead, paymentLinkWrite, paymentPaymentRead,
-            paymentPaymentWrite, paymentPayoutRead, paymentRefundRead,
-            paymentSubscriptionRead, paymentSubscriptionWrite, performanceCycleRead,
-            performanceFeedbackRead, performanceFeedbackWrite, performanceGoalRead,
-            performanceGoalWrite, performanceReviewRead, performanceReviewWrite,
-            plmBomlineRead, plmBomlineWrite, plmCategoryRead,
-            plmCategoryWrite, plmChangeRead, plmChangeWrite,
-            plmDocumentRead, plmDocumentWrite, plmPartRead,
-            plmPartWrite, printingFileRead, printingFileWrite,
-            printingOrderRead, printingOrderWrite, printingProductRead,
-            printingProductWrite, printingQuoteRead, printingQuoteWrite,
-            printingTemplateRead, printingTemplateWrite, propertyAvailabilityRead,
-            propertyBuildingRead, propertyBuildingWrite, propertyChargeRead,
-            propertyChargeWrite, propertyConversationRead, propertyConversationWrite,
-            propertyGuestRead, propertyGuestWrite, propertyLeaseRead,
-            propertyLeaseWrite, propertyListingRead, propertyListingWrite,
-            propertyPaymentRead, propertyPaymentWrite, propertyProspectRead,
-            propertyProspectWrite, propertyQuoteRead, propertyQuoteWrite,
-            propertyRateplanRead, propertyReservationRead, propertyReservationWrite,
-            propertyResidentRead, propertyResidentWrite, propertyReviewRead,
-            propertyReviewWrite, propertyUnitRead, propertyUnitWrite,
-            propertyUnittypeRead, propertyWorkorderRead, propertyWorkorderWrite,
-            qmsActionRead, qmsActionWrite, qmsAuditRead,
-            qmsAuditWrite, qmsInspectionRead, qmsInspectionWrite,
-            qmsIssueRead, qmsIssueWrite, repoBranchRead,
-            repoBranchWrite, repoCommitRead, repoCommitWrite,
-            repoOrganizationRead, repoOrganizationWrite, repoPullrequestRead,
-            repoPullrequestWrite, repoRepositoryRead, repoRepositoryWrite,
-            scimGroupsRead, scimGroupsWrite, scimUsersRead,
-            scimUsersWrite, shippingCarrierRead, shippingLabelRead,
-            shippingLabelWrite, shippingRateRead, shippingRateWrite,
-            shippingShipmentRead, shippingShipmentWrite, shippingTrackingRead,
-            signingDocumentRead, signingDocumentWrite, signingSignatoryRead,
-            signingSignatoryWrite, signingTemplateRead, signingTemplateWrite,
-            socialCommentRead, socialCommentWrite, socialInsightRead,
-            socialInsightWrite, socialPostRead, socialPostWrite,
-            socialProfileRead, socialProfileWrite, socialReviewRead,
-            socialReviewWrite, storageFileRead, storageFileWrite,
-            taskChangeRead, taskCommentRead, taskCommentWrite,
-            taskProjectRead, taskProjectWrite, taskTaskRead,
-            taskTaskWrite, ticketingCategoryRead, ticketingCategoryWrite,
-            ticketingCustomerRead, ticketingCustomerWrite, ticketingNoteRead,
-            ticketingNoteWrite, ticketingTicketRead, ticketingTicketWrite,
-            ucCallRead, ucCallWrite, ucCommentRead,
-            ucCommentWrite, ucContactRead, ucContactWrite,
-            ucFaxRead, ucFaxWrite, ucRecordingRead,
-            ucScorecardRead, ucScorecardtemplateRead, verificationPackageRead,
-            verificationRequestRead, verificationRequestWrite, webhook);
+            adsTargetRead, affiliateConversionRead, affiliateConversionWrite,
+            affiliatePartnerRead, affiliatePartnerWrite, affiliateProgramRead,
+            affiliateProgramWrite, affiliateReportRead, affiliateReportWrite,
+            analyticsEventRead, analyticsEventWrite, analyticsPropertyRead,
+            analyticsPropertyWrite, analyticsReportRead, analyticsSessionRead,
+            analyticsVisitorRead, analyticsVisitorWrite, assessmentOrderWrite,
+            assessmentPackageRead, assessmentPackageWrite, atsActivityRead,
+            atsActivityWrite, atsApplicationRead, atsApplicationWrite,
+            atsApplicationstatusRead, atsCandidateRead, atsCandidateWrite,
+            atsCompanyRead, atsCompanyWrite, atsDocumentRead,
+            atsDocumentWrite, atsInterviewRead, atsInterviewWrite,
+            atsJobRead, atsJobWrite, atsScorecardRead,
+            atsScorecardWrite, calendarBotRead, calendarBotWrite,
+            calendarBoteventRead, calendarBusyRead, calendarCalendarRead,
+            calendarCalendarWrite, calendarEventRead, calendarEventWrite,
+            calendarLinkRead, calendarLinkWrite, calendarLocationRead,
+            calendarRecordingRead, calendarRecordingWrite, calendarRoomRead,
+            calendarWebinarRead, calendarWebinarWrite, cdpActivationRead,
+            cdpActivationWrite, cdpDestinationRead, cdpDestinationWrite,
+            cdpEventRead, cdpEventWrite, cdpProfileRead,
+            cdpProfileWrite, cdpSegmentRead, cdpSegmentWrite,
+            cdpSourceRead, cdpSourceWrite, clubsActivityRead,
+            clubsActivityWrite, clubsEventRead, clubsEventWrite,
+            clubsGroupRead, clubsGroupWrite, clubsLocationRead,
+            clubsLocationWrite, clubsMemberRead, clubsMemberWrite,
+            commerceAvailabilityRead, commerceAvailabilityWrite, commerceCollectionRead,
+            commerceCollectionWrite, commerceInventoryRead, commerceInventoryWrite,
+            commerceItemRead, commerceItemWrite, commerceItemvariantRead,
+            commerceItemvariantWrite, commerceLocationRead, commerceLocationWrite,
+            commerceReservationRead, commerceReservationWrite, commerceReturnRead,
+            commerceReturnWrite, commerceReviewRead, commerceReviewWrite,
+            commerceSaleschannelRead, commerceSaleschannelWrite, commerceTableRead,
+            commerceTableWrite, computeDeploymentRead, computeDeploymentWrite,
+            computeDomainRead, computeDomainWrite, computeEnvvarRead,
+            computeEnvvarWrite, computeGputypeRead, computeInstanceRead,
+            computeInstanceWrite, computeKeyRead, computeKeyWrite,
+            computeRegionRead, computeServiceRead, computeServiceWrite,
+            computeSnapshotRead, computeSnapshotWrite, computeTemplateRead,
+            computeTemplateWrite, computeUsageRead, computeVolumeRead,
+            computeVolumeWrite, crmCompanyRead, crmCompanyWrite,
+            crmContactRead, crmContactWrite, crmDealRead,
+            crmDealWrite, crmEventRead, crmEventWrite,
+            crmLeadRead, crmLeadWrite, crmPipelineRead,
+            crmPipelineWrite, crmTaxonomyRead, datastoreDatabaseRead,
+            datastoreDatabaseWrite, datastoreQueryRead, datastoreQueryWrite,
+            datastoreRecordRead, datastoreRecordWrite, datastoreTableRead,
+            datastoreTableWrite, dmsAppointmentRead, dmsAppointmentWrite,
+            dmsOpcodeRead, dmsOpcodeWrite, dmsPartRead,
+            dmsPartWrite, dmsPartsaleRead, dmsPartsaleWrite,
+            dmsRepairorderRead, dmsRepairorderWrite, dmsVehicleRead,
+            dmsVehicleWrite, dmsVehiclesaleRead, dmsVehiclesaleWrite,
+            enrichCompanyRead, enrichPersonRead, formsFormRead,
+            formsFormWrite, formsSubmissionRead, formsSubmissionWrite,
+            genaiAgentRead, genaiAgentWrite, genaiEmbeddingRead,
+            genaiEmbeddingWrite, genaiMemoryRead, genaiMemoryWrite,
+            genaiModelRead, genaiOrganizationRead, genaiOrganizationWrite,
+            genaiPromptRead, genaiPromptWrite, genaiSkillRead,
+            genaiSkillWrite, genaiTaskRead, genaiTaskWrite,
+            healthcareAllergyRead, healthcareAllergyWrite, healthcareAppointmentRead,
+            healthcareAppointmentWrite, healthcareCareplanRead, healthcareCareplanWrite,
+            healthcareConditionRead, healthcareConditionWrite, healthcareCoverageRead,
+            healthcareCoverageWrite, healthcareDocumentRead, healthcareDocumentWrite,
+            healthcareEncounterRead, healthcareEncounterWrite, healthcareGoalRead,
+            healthcareGoalWrite, healthcareImmunizationRead, healthcareImmunizationWrite,
+            healthcareLocationRead, healthcareLocationWrite, healthcareMedicationRead,
+            healthcareMedicationWrite, healthcareObservationRead, healthcareObservationWrite,
+            healthcarePatientRead, healthcarePatientWrite, healthcarePractitionerRead,
+            healthcarePractitionerWrite, healthcareProcedureRead, healthcareProcedureWrite,
+            healthcareReportRead, healthcareReportWrite, healthcareSlotRead,
+            healthcareSlotWrite, hrisAttendanceRead, hrisAttendanceWrite,
+            hrisBankaccountRead, hrisBankaccountWrite, hrisBenefitRead,
+            hrisBenefitWrite, hrisCompanyRead, hrisCompanyWrite,
+            hrisDeductionRead, hrisDeductionWrite, hrisDeviceRead,
+            hrisDeviceWrite, hrisDocumentRead, hrisDocumentWrite,
+            hrisEarningRead, hrisEarningWrite, hrisEmployeeRead,
+            hrisEmployeeWrite, hrisGroupRead, hrisGroupWrite,
+            hrisJobRead, hrisJobWrite, hrisLocationRead,
+            hrisLocationWrite, hrisPaycodeRead, hrisPaycodeWrite,
+            hrisPayrollRead, hrisPayrollWrite, hrisPayslipRead,
+            hrisPayslipWrite, hrisTaxonomyRead, hrisTaxonomyWrite,
+            hrisTaxwithholdingRead, hrisTaxwithholdingWrite, hrisTimeoffRead,
+            hrisTimeoffWrite, hrisTimeshiftRead, hrisTimeshiftWrite,
+            kmsCommentRead, kmsCommentWrite, kmsPageRead,
+            kmsPageWrite, kmsSpaceRead, kmsSpaceWrite,
+            legalExpenseRead, legalExpenseWrite, legalMatterRead,
+            legalMatterWrite, legalPracticeareaRead, legalPracticeareaWrite,
+            legalTimeentryRead, legalTimeentryWrite, lmsActivityRead,
+            lmsActivityWrite, lmsClassRead, lmsClassWrite,
+            lmsCollectionRead, lmsCollectionWrite, lmsContentRead,
+            lmsContentWrite, lmsCourseRead, lmsCourseWrite,
+            lmsInstructorRead, lmsInstructorWrite, lmsStudentRead,
+            lmsStudentWrite, martechCampaignRead, martechCampaignWrite,
+            martechListRead, martechListWrite, martechMemberRead,
+            martechMemberWrite, martechReportRead, martechReportWrite,
+            messagingChannelRead, messagingChannelWrite, messagingEventRead,
+            messagingEventWrite, messagingMessageRead, messagingMessageWrite,
+            metadataMetadataRead, metadataMetadataWrite, paymentLinkRead,
+            paymentLinkWrite, paymentPaymentRead, paymentPaymentWrite,
+            paymentPayoutRead, paymentRefundRead, paymentSubscriptionRead,
+            paymentSubscriptionWrite, performanceCycleRead, performanceFeedbackRead,
+            performanceFeedbackWrite, performanceGoalRead, performanceGoalWrite,
+            performanceReviewRead, performanceReviewWrite, plmBomlineRead,
+            plmBomlineWrite, plmCategoryRead, plmCategoryWrite,
+            plmChangeRead, plmChangeWrite, plmDocumentRead,
+            plmDocumentWrite, plmPartRead, plmPartWrite,
+            printingFileRead, printingFileWrite, printingOrderRead,
+            printingOrderWrite, printingProductRead, printingProductWrite,
+            printingQuoteRead, printingQuoteWrite, printingTemplateRead,
+            printingTemplateWrite, propertyAvailabilityRead, propertyBuildingRead,
+            propertyBuildingWrite, propertyChargeRead, propertyChargeWrite,
+            propertyConversationRead, propertyConversationWrite, propertyGuestRead,
+            propertyGuestWrite, propertyLeaseRead, propertyLeaseWrite,
+            propertyListingRead, propertyListingWrite, propertyPaymentRead,
+            propertyPaymentWrite, propertyProspectRead, propertyProspectWrite,
+            propertyQuoteRead, propertyQuoteWrite, propertyRateplanRead,
+            propertyReservationRead, propertyReservationWrite, propertyResidentRead,
+            propertyResidentWrite, propertyReviewRead, propertyReviewWrite,
+            propertyUnitRead, propertyUnitWrite, propertyUnittypeRead,
+            propertyWorkorderRead, propertyWorkorderWrite, qmsActionRead,
+            qmsActionWrite, qmsAuditRead, qmsAuditWrite,
+            qmsInspectionRead, qmsInspectionWrite, qmsIssueRead,
+            qmsIssueWrite, repoBranchRead, repoBranchWrite,
+            repoCommitRead, repoCommitWrite, repoOrganizationRead,
+            repoOrganizationWrite, repoPullrequestRead, repoPullrequestWrite,
+            repoRepositoryRead, repoRepositoryWrite, scimGroupsRead,
+            scimGroupsWrite, scimUsersRead, scimUsersWrite,
+            shippingCarrierRead, shippingLabelRead, shippingLabelWrite,
+            shippingRateRead, shippingRateWrite, shippingShipmentRead,
+            shippingShipmentWrite, shippingTrackingRead, signingDocumentRead,
+            signingDocumentWrite, signingSignatoryRead, signingSignatoryWrite,
+            signingTemplateRead, signingTemplateWrite, socialCommentRead,
+            socialCommentWrite, socialInsightRead, socialInsightWrite,
+            socialPostRead, socialPostWrite, socialProfileRead,
+            socialProfileWrite, socialReviewRead, socialReviewWrite,
+            storageFileRead, storageFileWrite, taskChangeRead,
+            taskCommentRead, taskCommentWrite, taskProjectRead,
+            taskProjectWrite, taskTaskRead, taskTaskWrite,
+            ticketingCategoryRead, ticketingCategoryWrite, ticketingCustomerRead,
+            ticketingCustomerWrite, ticketingNoteRead, ticketingNoteWrite,
+            ticketingTicketRead, ticketingTicketWrite, ucCallRead,
+            ucCallWrite, ucCommentRead, ucCommentWrite,
+            ucContactRead, ucContactWrite, ucFaxRead,
+            ucFaxWrite, ucRecordingRead, ucScorecardRead,
+            ucScorecardtemplateRead, verificationPackageRead, verificationRequestRead,
+            verificationRequestWrite, webhook);
     }
     
     @Override
@@ -8252,6 +8383,14 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
                 "adsPromotedRead", adsPromotedRead,
                 "adsReportRead", adsReportRead,
                 "adsTargetRead", adsTargetRead,
+                "affiliateConversionRead", affiliateConversionRead,
+                "affiliateConversionWrite", affiliateConversionWrite,
+                "affiliatePartnerRead", affiliatePartnerRead,
+                "affiliatePartnerWrite", affiliatePartnerWrite,
+                "affiliateProgramRead", affiliateProgramRead,
+                "affiliateProgramWrite", affiliateProgramWrite,
+                "affiliateReportRead", affiliateReportRead,
+                "affiliateReportWrite", affiliateReportWrite,
                 "analyticsEventRead", analyticsEventRead,
                 "analyticsEventWrite", analyticsEventWrite,
                 "analyticsPropertyRead", analyticsPropertyRead,
@@ -8829,6 +8968,22 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
         private String adsReportRead;
 
         private String adsTargetRead;
+
+        private String affiliateConversionRead;
+
+        private String affiliateConversionWrite;
+
+        private String affiliatePartnerRead;
+
+        private String affiliatePartnerWrite;
+
+        private String affiliateProgramRead;
+
+        private String affiliateProgramWrite;
+
+        private String affiliateReportRead;
+
+        private String affiliateReportWrite;
 
         private String analyticsEventRead;
 
@@ -10119,6 +10274,54 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
         @JsonProperty("ads_target_read")
         public Builder adsTargetRead(@Nullable String adsTargetRead) {
             this.adsTargetRead = adsTargetRead;
+            return this;
+        }
+
+        @JsonProperty("affiliate_conversion_read")
+        public Builder affiliateConversionRead(@Nullable String affiliateConversionRead) {
+            this.affiliateConversionRead = affiliateConversionRead;
+            return this;
+        }
+
+        @JsonProperty("affiliate_conversion_write")
+        public Builder affiliateConversionWrite(@Nullable String affiliateConversionWrite) {
+            this.affiliateConversionWrite = affiliateConversionWrite;
+            return this;
+        }
+
+        @JsonProperty("affiliate_partner_read")
+        public Builder affiliatePartnerRead(@Nullable String affiliatePartnerRead) {
+            this.affiliatePartnerRead = affiliatePartnerRead;
+            return this;
+        }
+
+        @JsonProperty("affiliate_partner_write")
+        public Builder affiliatePartnerWrite(@Nullable String affiliatePartnerWrite) {
+            this.affiliatePartnerWrite = affiliatePartnerWrite;
+            return this;
+        }
+
+        @JsonProperty("affiliate_program_read")
+        public Builder affiliateProgramRead(@Nullable String affiliateProgramRead) {
+            this.affiliateProgramRead = affiliateProgramRead;
+            return this;
+        }
+
+        @JsonProperty("affiliate_program_write")
+        public Builder affiliateProgramWrite(@Nullable String affiliateProgramWrite) {
+            this.affiliateProgramWrite = affiliateProgramWrite;
+            return this;
+        }
+
+        @JsonProperty("affiliate_report_read")
+        public Builder affiliateReportRead(@Nullable String affiliateReportRead) {
+            this.affiliateReportRead = affiliateReportRead;
+            return this;
+        }
+
+        @JsonProperty("affiliate_report_write")
+        public Builder affiliateReportWrite(@Nullable String affiliateReportWrite) {
+            this.affiliateReportWrite = affiliateReportWrite;
             return this;
         }
 
@@ -12746,6 +12949,14 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
             _instance.adsPromotedRead = adsPromotedRead;
             _instance.adsReportRead = adsReportRead;
             _instance.adsTargetRead = adsTargetRead;
+            _instance.affiliateConversionRead = affiliateConversionRead;
+            _instance.affiliateConversionWrite = affiliateConversionWrite;
+            _instance.affiliatePartnerRead = affiliatePartnerRead;
+            _instance.affiliatePartnerWrite = affiliatePartnerWrite;
+            _instance.affiliateProgramRead = affiliateProgramRead;
+            _instance.affiliateProgramWrite = affiliateProgramWrite;
+            _instance.affiliateReportRead = affiliateReportRead;
+            _instance.affiliateReportWrite = affiliateReportWrite;
             _instance.analyticsEventRead = analyticsEventRead;
             _instance.analyticsEventWrite = analyticsEventWrite;
             _instance.analyticsPropertyRead = analyticsPropertyRead;

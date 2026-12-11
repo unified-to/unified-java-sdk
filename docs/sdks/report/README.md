@@ -6,6 +6,7 @@
 
 * [getHealthcareReport](#gethealthcarereport) - Retrieve a report
 * [listAdsReports](#listadsreports) - List all reports
+* [listAffiliateReports](#listaffiliatereports) - List all reports
 * [listAnalyticsReports](#listanalyticsreports) - List all reports
 * [listHealthcareReports](#listhealthcarereports) - List all reports
 * [listMartechReports](#listmartechreports) - List all reports
@@ -118,6 +119,63 @@ public class Application {
 ### Response
 
 **[ListAdsReportsResponse](../../models/operations/ListAdsReportsResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## listAffiliateReports
+
+Returns a list of AffiliateReports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="listAffiliateReports" method="get" path="/affiliate/{connection_id}/report" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.ListAffiliateReportsRequest;
+import to.unified.unified_java_sdk.models.operations.ListAffiliateReportsResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        ListAffiliateReportsRequest req = ListAffiliateReportsRequest.builder()
+                .connectionId("<id>")
+                .build();
+
+        ListAffiliateReportsResponse res = sdk.report().listAffiliateReports()
+                .request(req)
+                .call();
+
+        if (res.affiliateReports().isPresent()) {
+            System.out.println(res.affiliateReports().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                             | Type                                                                                  | Required                                                                              | Description                                                                           |
+| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| `request`                                                                             | [ListAffiliateReportsRequest](../../models/operations/ListAffiliateReportsRequest.md) | :heavy_check_mark:                                                                    | The request object to use for the request.                                            |
+
+### Response
+
+**[ListAffiliateReportsResponse](../../models/operations/ListAffiliateReportsResponse.md)**
 
 ### Errors
 

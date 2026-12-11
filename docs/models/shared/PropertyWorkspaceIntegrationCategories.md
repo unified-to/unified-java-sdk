@@ -60,3 +60,4 @@ PropertyWorkspaceIntegrationCategories custom = PropertyWorkspaceIntegrationCate
 | `DMS`          | dms            |
 | `FHIR`         | fhir           |
 | `PRINTING`     | printing       |
+| `AFFILIATE`    | affiliate      |

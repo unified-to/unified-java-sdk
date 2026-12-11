@@ -52,7 +52,8 @@ public enum Categories {
     QMS("qms"),
     DMS("dms"),
     FHIR("fhir"),
-    PRINTING("printing");
+    PRINTING("printing"),
+    AFFILIATE("affiliate");
 
     @JsonValue
     private final String value;

@@ -39,7 +39,7 @@ The samples below show how a published SDK artifact is used:
 
 Gradle:
 ```groovy
-implementation 'to.unified:unified-java-sdk:0.50.42'
+implementation 'to.unified:unified-java-sdk:0.50.43'
 ```
 
 Maven:
@@ -47,7 +47,7 @@ Maven:
 <dependency>
     <groupId>to.unified</groupId>
     <artifactId>unified-java-sdk</artifactId>
-    <version>0.50.42</version>
+    <version>0.50.43</version>
 </dependency>
 ```
 
@@ -99,7 +99,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("8804bff4-5e66-4742-9f9d-8fae274fe7c4")
+                    .id("d3a91ff7-9b98-47c3-ae61-c5f7b96eb699")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -111,7 +111,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-19T13:46:00.628Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-19T20:51:51.629Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -158,7 +158,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("8804bff4-5e66-4742-9f9d-8fae274fe7c4")
+                    .id("d3a91ff7-9b98-47c3-ae61-c5f7b96eb699")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -170,7 +170,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-19T13:46:00.628Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-19T20:51:51.629Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -447,6 +447,24 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [updateAdsGroup](docs/sdks/ads/README.md#updateadsgroup) - Update a group
 * [updateAdsInsertionorder](docs/sdks/ads/README.md#updateadsinsertionorder) - Update an insertionorder
 * [updateAdsOrganization](docs/sdks/ads/README.md#updateadsorganization) - Update an organization
+
+### [Affiliate](docs/sdks/affiliate/README.md)
+
+* [createAffiliatePartner](docs/sdks/affiliate/README.md#createaffiliatepartner) - Create a partner
+* [createAffiliateProgram](docs/sdks/affiliate/README.md#createaffiliateprogram) - Create a program
+* [getAffiliateConversion](docs/sdks/affiliate/README.md#getaffiliateconversion) - Retrieve a conversion
+* [getAffiliatePartner](docs/sdks/affiliate/README.md#getaffiliatepartner) - Retrieve a partner
+* [getAffiliateProgram](docs/sdks/affiliate/README.md#getaffiliateprogram) - Retrieve a program
+* [listAffiliateConversions](docs/sdks/affiliate/README.md#listaffiliateconversions) - List all conversions
+* [listAffiliatePartners](docs/sdks/affiliate/README.md#listaffiliatepartners) - List all partners
+* [listAffiliatePrograms](docs/sdks/affiliate/README.md#listaffiliateprograms) - List all programs
+* [listAffiliateReports](docs/sdks/affiliate/README.md#listaffiliatereports) - List all reports
+* [patchAffiliatePartner](docs/sdks/affiliate/README.md#patchaffiliatepartner) - Update a partner
+* [patchAffiliateProgram](docs/sdks/affiliate/README.md#patchaffiliateprogram) - Update a program
+* [removeAffiliatePartner](docs/sdks/affiliate/README.md#removeaffiliatepartner) - Remove a partner
+* [removeAffiliateProgram](docs/sdks/affiliate/README.md#removeaffiliateprogram) - Remove a program
+* [updateAffiliatePartner](docs/sdks/affiliate/README.md#updateaffiliatepartner) - Update a partner
+* [updateAffiliateProgram](docs/sdks/affiliate/README.md#updateaffiliateprogram) - Update a program
 
 ### [Agedpayable](docs/sdks/agedpayable/README.md)
 
@@ -1163,6 +1181,11 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [createPropertyConversation](docs/sdks/conversation/README.md#createpropertyconversation) - Create a conversation
 * [getPropertyConversation](docs/sdks/conversation/README.md#getpropertyconversation) - Retrieve a conversation
 * [listPropertyConversations](docs/sdks/conversation/README.md#listpropertyconversations) - List all conversations
+
+### [Conversion](docs/sdks/conversion/README.md)
+
+* [getAffiliateConversion](docs/sdks/conversion/README.md#getaffiliateconversion) - Retrieve a conversion
+* [listAffiliateConversions](docs/sdks/conversion/README.md#listaffiliateconversions) - List all conversions
 
 ### [Course](docs/sdks/course/README.md)
 
@@ -2364,6 +2387,15 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [updateDmsPart](docs/sdks/part/README.md#updatedmspart) - Update a part
 * [updatePlmPart](docs/sdks/part/README.md#updateplmpart) - Update a part
 
+### [Partner](docs/sdks/partner/README.md)
+
+* [createAffiliatePartner](docs/sdks/partner/README.md#createaffiliatepartner) - Create a partner
+* [getAffiliatePartner](docs/sdks/partner/README.md#getaffiliatepartner) - Retrieve a partner
+* [listAffiliatePartners](docs/sdks/partner/README.md#listaffiliatepartners) - List all partners
+* [patchAffiliatePartner](docs/sdks/partner/README.md#patchaffiliatepartner) - Update a partner
+* [removeAffiliatePartner](docs/sdks/partner/README.md#removeaffiliatepartner) - Remove a partner
+* [updateAffiliatePartner](docs/sdks/partner/README.md#updateaffiliatepartner) - Update a partner
+
 ### [Partsale](docs/sdks/partsale/README.md)
 
 * [createDmsPartsale](docs/sdks/partsale/README.md#createdmspartsale) - Create a partsale
@@ -2583,6 +2615,15 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 
 * [getAccountingProfitloss](docs/sdks/profitloss/README.md#getaccountingprofitloss) - Retrieve a profitloss
 * [listAccountingProfitlosses](docs/sdks/profitloss/README.md#listaccountingprofitlosses) - List all profitlosses
+
+### [Program](docs/sdks/program/README.md)
+
+* [createAffiliateProgram](docs/sdks/program/README.md#createaffiliateprogram) - Create a program
+* [getAffiliateProgram](docs/sdks/program/README.md#getaffiliateprogram) - Retrieve a program
+* [listAffiliatePrograms](docs/sdks/program/README.md#listaffiliateprograms) - List all programs
+* [patchAffiliateProgram](docs/sdks/program/README.md#patchaffiliateprogram) - Update a program
+* [removeAffiliateProgram](docs/sdks/program/README.md#removeaffiliateprogram) - Remove a program
+* [updateAffiliateProgram](docs/sdks/program/README.md#updateaffiliateprogram) - Update a program
 
 ### [Project](docs/sdks/project/README.md)
 
@@ -2850,6 +2891,7 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 
 * [getHealthcareReport](docs/sdks/report/README.md#gethealthcarereport) - Retrieve a report
 * [listAdsReports](docs/sdks/report/README.md#listadsreports) - List all reports
+* [listAffiliateReports](docs/sdks/report/README.md#listaffiliatereports) - List all reports
 * [listAnalyticsReports](docs/sdks/report/README.md#listanalyticsreports) - List all reports
 * [listHealthcareReports](docs/sdks/report/README.md#listhealthcarereports) - List all reports
 * [listMartechReports](docs/sdks/report/README.md#listmartechreports) - List all reports
@@ -3586,7 +3628,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("8804bff4-5e66-4742-9f9d-8fae274fe7c4")
+                    .id("d3a91ff7-9b98-47c3-ae61-c5f7b96eb699")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3598,7 +3640,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-19T13:46:00.628Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-19T20:51:51.629Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3646,7 +3688,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("8804bff4-5e66-4742-9f9d-8fae274fe7c4")
+                    .id("d3a91ff7-9b98-47c3-ae61-c5f7b96eb699")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3658,7 +3700,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-19T13:46:00.628Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-19T20:51:51.629Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3725,7 +3767,7 @@ public class Application {
                         .currency("CAD")
                         .customerDefinedCode("6170")
                         .description("Comedo vilitas harum cupiditate animus quo iste.")
-                        .id("8804bff4-5e66-4742-9f9d-8fae274fe7c4")
+                        .id("d3a91ff7-9b98-47c3-ae61-c5f7b96eb699")
                         .isPayable(false)
                         .metadata(List.of())
                         .name("Savings Account")
@@ -3737,7 +3779,7 @@ public class Application {
                                 .originalType("peccatus")
                                 .build()))
                         .type(Type.ACCOUNTS_RECEIVABLE)
-                        .updatedAt(OffsetDateTime.parse("2023-08-19T13:46:00.628Z"))
+                        .updatedAt(OffsetDateTime.parse("2023-08-19T20:51:51.629Z"))
                         .build())
                     .connectionId("<id>")
                     .build();
@@ -3892,7 +3934,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("8804bff4-5e66-4742-9f9d-8fae274fe7c4")
+                    .id("d3a91ff7-9b98-47c3-ae61-c5f7b96eb699")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3904,7 +3946,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-19T13:46:00.628Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-19T20:51:51.629Z"))
                     .build())
                 .connectionId("<id>")
                 .build();

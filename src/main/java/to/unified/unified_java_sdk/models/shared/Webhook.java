@@ -28,6 +28,15 @@ import to.unified.unified_java_sdk.utils.Utils;
  */
 public class Webhook {
     /**
+     * Read-only. For native webhooks the integration has no API to register: the URL to paste into the
+     * integration's webhook settings. It carries a per-connection security token; deliveries to the plain
+     * URL are rejected.
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("callback_url")
+    private String callbackUrl;
+
+    /**
      * Read-only. The time Unified.to last recorded a check on this webhook. Behaviour varies by webhook
      * implementation, so don't use this field to tell whether a webhook is still running.
      * 
@@ -191,6 +200,7 @@ public class Webhook {
 
     @JsonCreator
     public Webhook(
+            @JsonProperty("callback_url") @Nullable String callbackUrl,
             @JsonProperty("checked_at") @Nullable OffsetDateTime checkedAt,
             @JsonProperty("connection_id") @Nonnull String connectionId,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
@@ -215,6 +225,7 @@ public class Webhook {
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt,
             @JsonProperty("webhook_type") @Nullable WebhookType webhookType,
             @JsonProperty("workspace_id") @Nullable String workspaceId) {
+        this.callbackUrl = callbackUrl;
         this.checkedAt = checkedAt;
         this.connectionId = Optional.ofNullable(connectionId)
             .orElseThrow(() -> new IllegalArgumentException("connectionId cannot be null"));
@@ -249,14 +260,24 @@ public class Webhook {
             @Nonnull String connectionId,
             @Nonnull WebhookEvent event,
             @Nonnull WebhookObjectType objectType) {
-        this(null, connectionId, null,
-            null, null, null,
-            null, null, event,
+        this(null, null, connectionId,
             null, null, null,
             null, null, null,
+            event, null, null,
             null, null, null,
-            objectType, null, null,
-            null, null, null);
+            null, null, null,
+            null, objectType, null,
+            null, null, null,
+            null);
+    }
+
+    /**
+     * Read-only. For native webhooks the integration has no API to register: the URL to paste into the
+     * integration's webhook settings. It carries a per-connection security token; deliveries to the plain
+     * URL are rejected.
+     */
+    public Optional<String> callbackUrl() {
+        return Optional.ofNullable(this.callbackUrl);
     }
 
     /**
@@ -414,6 +435,17 @@ public class Webhook {
 
     public static Builder builder() {
         return new Builder();
+    }
+
+
+    /**
+     * Read-only. For native webhooks the integration has no API to register: the URL to paste into the
+     * integration's webhook settings. It carries a per-connection security token; deliveries to the plain
+     * URL are rejected.
+     */
+    public Webhook withCallbackUrl(@Nullable String callbackUrl) {
+        this.callbackUrl = callbackUrl;
+        return this;
     }
 
 
@@ -628,6 +660,7 @@ public class Webhook {
         }
         Webhook other = (Webhook) o;
         return 
+            Utils.enhancedDeepEquals(this.callbackUrl, other.callbackUrl) &&
             Utils.enhancedDeepEquals(this.checkedAt, other.checkedAt) &&
             Utils.enhancedDeepEquals(this.connectionId, other.connectionId) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
@@ -657,19 +690,21 @@ public class Webhook {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            checkedAt, connectionId, createdAt,
-            dbNamePrefix, dbSchema, dbType,
-            dbUrl, environment, event,
-            fields, filters, hookUrl,
-            id, integrationType, interval,
-            isBeta, isHealthy, isPaused,
-            objectType, pageMaxLimit, runs,
-            updatedAt, webhookType, workspaceId);
+            callbackUrl, checkedAt, connectionId,
+            createdAt, dbNamePrefix, dbSchema,
+            dbType, dbUrl, environment,
+            event, fields, filters,
+            hookUrl, id, integrationType,
+            interval, isBeta, isHealthy,
+            isPaused, objectType, pageMaxLimit,
+            runs, updatedAt, webhookType,
+            workspaceId);
     }
     
     @Override
     public String toString() {
         return Utils.toString(Webhook.class,
+                "callbackUrl", callbackUrl,
                 "checkedAt", checkedAt,
                 "connectionId", connectionId,
                 "createdAt", createdAt,
@@ -698,6 +733,8 @@ public class Webhook {
 
     @SuppressWarnings("UnusedReturnValue")
     public final static class Builder {
+
+        private String callbackUrl;
 
         private OffsetDateTime checkedAt;
 
@@ -749,6 +786,16 @@ public class Webhook {
 
         private Builder() {
           // force use of static builder() method
+        }
+
+        /**
+         * Read-only. For native webhooks the integration has no API to register: the URL to paste into the
+         * integration's webhook settings. It carries a per-connection security token; deliveries to the plain
+         * URL are rejected.
+         */
+        public Builder callbackUrl(@Nullable String callbackUrl) {
+            this.callbackUrl = callbackUrl;
+            return this;
         }
 
         /**
@@ -930,14 +977,15 @@ public class Webhook {
 
         public Webhook build() {
             return new Webhook(
-                checkedAt, connectionId, createdAt,
-                dbNamePrefix, dbSchema, dbType,
-                dbUrl, environment, event,
-                fields, filters, hookUrl,
-                id, integrationType, interval,
-                isBeta, isHealthy, isPaused,
-                objectType, pageMaxLimit, runs,
-                updatedAt, webhookType, workspaceId);
+                callbackUrl, checkedAt, connectionId,
+                createdAt, dbNamePrefix, dbSchema,
+                dbType, dbUrl, environment,
+                event, fields, filters,
+                hookUrl, id, integrationType,
+                interval, isBeta, isHealthy,
+                isPaused, objectType, pageMaxLimit,
+                runs, updatedAt, webhookType,
+                workspaceId);
         }
 
 

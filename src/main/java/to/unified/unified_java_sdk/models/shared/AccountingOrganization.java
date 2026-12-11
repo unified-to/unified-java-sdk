@@ -101,6 +101,14 @@ public class AccountingOrganization {
     private Map<String, Object> raw;
 
     /**
+     * Company number in the national business register, e.g. SIREN or SIRET (France) or Companies House
+     * number (UK). The VAT / tax ID stays in tax_number
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("registration_number")
+    private String registrationNumber;
+
+    /**
      * Organization's tax number. For example, in the U.S., this is an Employer Identification Number
      * (EIN).
      */
@@ -147,6 +155,7 @@ public class AccountingOrganization {
             @JsonProperty("organization_code") @Nullable String organizationCode,
             @JsonProperty("parent_id") @Nullable String parentId,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
+            @JsonProperty("registration_number") @Nullable String registrationNumber,
             @JsonProperty("tax_number") @Nullable String taxNumber,
             @JsonProperty("timezone") @Nullable String timezone,
             @JsonProperty("type") @Nullable AccountingOrganizationType type,
@@ -165,6 +174,7 @@ public class AccountingOrganization {
         this.organizationCode = organizationCode;
         this.parentId = parentId;
         this.raw = raw;
+        this.registrationNumber = registrationNumber;
         this.taxNumber = taxNumber;
         this.timezone = timezone;
         this.type = type;
@@ -178,7 +188,8 @@ public class AccountingOrganization {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<PropertyAccountingOrganizationAddress> address() {
@@ -251,6 +262,14 @@ public class AccountingOrganization {
 
     public Optional<Map<String, Object>> raw() {
         return Optional.ofNullable(this.raw);
+    }
+
+    /**
+     * Company number in the national business register, e.g. SIREN or SIRET (France) or Companies House
+     * number (UK). The VAT / tax ID stays in tax_number
+     */
+    public Optional<String> registrationNumber() {
+        return Optional.ofNullable(this.registrationNumber);
     }
 
     /**
@@ -387,6 +406,16 @@ public class AccountingOrganization {
 
 
     /**
+     * Company number in the national business register, e.g. SIREN or SIRET (France) or Companies House
+     * number (UK). The VAT / tax ID stays in tax_number
+     */
+    public AccountingOrganization withRegistrationNumber(@Nullable String registrationNumber) {
+        this.registrationNumber = registrationNumber;
+        return this;
+    }
+
+
+    /**
      * Organization's tax number. For example, in the U.S., this is an Employer Identification Number
      * (EIN).
      */
@@ -449,6 +478,7 @@ public class AccountingOrganization {
             Utils.enhancedDeepEquals(this.organizationCode, other.organizationCode) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
+            Utils.enhancedDeepEquals(this.registrationNumber, other.registrationNumber) &&
             Utils.enhancedDeepEquals(this.taxNumber, other.taxNumber) &&
             Utils.enhancedDeepEquals(this.timezone, other.timezone) &&
             Utils.enhancedDeepEquals(this.type, other.type) &&
@@ -463,8 +493,9 @@ public class AccountingOrganization {
             currency, fiscalYearEndMonth, id,
             isElimination, legalName, metadata,
             name, organizationCode, parentId,
-            raw, taxNumber, timezone,
-            type, updatedAt, website);
+            raw, registrationNumber, taxNumber,
+            timezone, type, updatedAt,
+            website);
     }
     
     @Override
@@ -483,6 +514,7 @@ public class AccountingOrganization {
                 "organizationCode", organizationCode,
                 "parentId", parentId,
                 "raw", raw,
+                "registrationNumber", registrationNumber,
                 "taxNumber", taxNumber,
                 "timezone", timezone,
                 "type", type,
@@ -518,6 +550,8 @@ public class AccountingOrganization {
         private String parentId;
 
         private Map<String, Object> raw;
+
+        private String registrationNumber;
 
         private String taxNumber;
 
@@ -619,6 +653,15 @@ public class AccountingOrganization {
         }
 
         /**
+         * Company number in the national business register, e.g. SIREN or SIRET (France) or Companies House
+         * number (UK). The VAT / tax ID stays in tax_number
+         */
+        public Builder registrationNumber(@Nullable String registrationNumber) {
+            this.registrationNumber = registrationNumber;
+            return this;
+        }
+
+        /**
          * Organization's tax number. For example, in the U.S., this is an Employer Identification Number
          * (EIN).
          */
@@ -659,8 +702,9 @@ public class AccountingOrganization {
                 currency, fiscalYearEndMonth, id,
                 isElimination, legalName, metadata,
                 name, organizationCode, parentId,
-                raw, taxNumber, timezone,
-                type, updatedAt, website);
+                raw, registrationNumber, taxNumber,
+                timezone, type, updatedAt,
+                website);
         }
 
     }

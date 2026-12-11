@@ -18,11 +18,16 @@ import java.util.Optional;
  * without runtime errors. Instances are immutable singletons with reference equality.
  * Use {@code asEnum()} for switch expressions.
  */
+/**
+ * ContentType
+ * 
+ * <p>The content that drove the sale
+ */
 public class ContentType {
 
-    public static final ContentType HTML = new ContentType("HTML");
-    public static final ContentType MARKDOWN = new ContentType("MARKDOWN");
-    public static final ContentType TEXT = new ContentType("TEXT");
+    public static final ContentType VIDEO = new ContentType("VIDEO");
+    public static final ContentType LIVE = new ContentType("LIVE");
+    public static final ContentType SHOWCASE = new ContentType("SHOWCASE");
     public static final ContentType OTHER = new ContentType("OTHER");
 
     // This map will grow whenever a Color gets created with a new
@@ -97,18 +102,18 @@ public class ContentType {
 
     private static final Map<String, ContentType> createValuesMap() {
         Map<String, ContentType> map = new LinkedHashMap<>();
-        map.put("HTML", HTML);
-        map.put("MARKDOWN", MARKDOWN);
-        map.put("TEXT", TEXT);
+        map.put("VIDEO", VIDEO);
+        map.put("LIVE", LIVE);
+        map.put("SHOWCASE", SHOWCASE);
         map.put("OTHER", OTHER);
         return map;
     }
 
     private static final Map<String, ContentTypeEnum> createEnumsMap() {
         Map<String, ContentTypeEnum> map = new HashMap<>();
-        map.put("HTML", ContentTypeEnum.HTML);
-        map.put("MARKDOWN", ContentTypeEnum.MARKDOWN);
-        map.put("TEXT", ContentTypeEnum.TEXT);
+        map.put("VIDEO", ContentTypeEnum.VIDEO);
+        map.put("LIVE", ContentTypeEnum.LIVE);
+        map.put("SHOWCASE", ContentTypeEnum.SHOWCASE);
         map.put("OTHER", ContentTypeEnum.OTHER);
         return map;
     }
@@ -116,9 +121,9 @@ public class ContentType {
     
     public enum ContentTypeEnum {
 
-        HTML("HTML"),
-        MARKDOWN("MARKDOWN"),
-        TEXT("TEXT"),
+        VIDEO("VIDEO"),
+        LIVE("LIVE"),
+        SHOWCASE("SHOWCASE"),
         OTHER("OTHER"),;
 
         private final String value;

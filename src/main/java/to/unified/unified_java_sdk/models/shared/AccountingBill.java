@@ -69,6 +69,14 @@ public class AccountingBill {
     @JsonProperty("currency")
     private String currency;
 
+    /**
+     * Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+     * format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("delivered_at")
+    private OffsetDateTime deliveredAt;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("discount_amount")
@@ -97,6 +105,14 @@ public class AccountingBill {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
     private String id;
+
+    /**
+     * Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 /
+     * YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("issued_at")
+    private OffsetDateTime issuedAt;
 
     /**
      * The bill's line items: what is billed, with the quantity, price and amount of each
@@ -206,6 +222,20 @@ public class AccountingBill {
     @JsonProperty("send")
     private Boolean send;
 
+    /**
+     * End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("service_end_at")
+    private OffsetDateTime serviceEndAt;
+
+    /**
+     * Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("service_start_at")
+    private OffsetDateTime serviceStartAt;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("status")
@@ -259,11 +289,13 @@ public class AccountingBill {
             @JsonProperty("contact_id") @Nullable String contactId,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("currency") @Nullable String currency,
+            @JsonProperty("delivered_at") @Nullable OffsetDateTime deliveredAt,
             @JsonProperty("discount_amount") @Nullable Double discountAmount,
             @JsonProperty("due_at") @Nullable OffsetDateTime dueAt,
             @JsonProperty("exchange_rate") @Nullable Double exchangeRate,
             @JsonProperty("extended_notes") @Nullable List<AccountingExtendedNote> extendedNotes,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("issued_at") @Nullable OffsetDateTime issuedAt,
             @JsonProperty("lineitems") @Nullable List<AccountingLineitem> lineitems,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
@@ -282,6 +314,8 @@ public class AccountingBill {
             @JsonProperty("refund_reason") @Nullable String refundReason,
             @JsonProperty("refunded_at") @Nullable OffsetDateTime refundedAt,
             @JsonProperty("send") @Nullable Boolean send,
+            @JsonProperty("service_end_at") @Nullable OffsetDateTime serviceEndAt,
+            @JsonProperty("service_start_at") @Nullable OffsetDateTime serviceStartAt,
             @JsonProperty("status") @Nullable AccountingBillStatus status,
             @JsonProperty("sub_total_amount") @Nullable Double subTotalAmount,
             @JsonProperty("tax_amount") @Nullable Double taxAmount,
@@ -297,11 +331,13 @@ public class AccountingBill {
         this.contactId = contactId;
         this.createdAt = createdAt;
         this.currency = currency;
+        this.deliveredAt = deliveredAt;
         this.discountAmount = discountAmount;
         this.dueAt = dueAt;
         this.exchangeRate = exchangeRate;
         this.extendedNotes = extendedNotes;
         this.id = id;
+        this.issuedAt = issuedAt;
         this.lineitems = lineitems;
         this.metadata = metadata;
         this.notes = notes;
@@ -320,6 +356,8 @@ public class AccountingBill {
         this.refundReason = refundReason;
         this.refundedAt = refundedAt;
         this.send = send;
+        this.serviceEndAt = serviceEndAt;
+        this.serviceStartAt = serviceStartAt;
         this.status = status;
         this.subTotalAmount = subTotalAmount;
         this.taxAmount = taxAmount;
@@ -342,7 +380,8 @@ public class AccountingBill {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null,
+            null, null, null);
     }
 
     public Optional<List<AccountingAttachment>> attachments() {
@@ -389,6 +428,14 @@ public class AccountingBill {
         return Optional.ofNullable(this.currency);
     }
 
+    /**
+     * Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+     * format)
+     */
+    public Optional<OffsetDateTime> deliveredAt() {
+        return Optional.ofNullable(this.deliveredAt);
+    }
+
     public Optional<Double> discountAmount() {
         return Optional.ofNullable(this.discountAmount);
     }
@@ -413,6 +460,14 @@ public class AccountingBill {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 /
+     * YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> issuedAt() {
+        return Optional.ofNullable(this.issuedAt);
     }
 
     /**
@@ -511,6 +566,20 @@ public class AccountingBill {
 
     public Optional<Boolean> send() {
         return Optional.ofNullable(this.send);
+    }
+
+    /**
+     * End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> serviceEndAt() {
+        return Optional.ofNullable(this.serviceEndAt);
+    }
+
+    /**
+     * Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> serviceStartAt() {
+        return Optional.ofNullable(this.serviceStartAt);
     }
 
     public Optional<AccountingBillStatus> status() {
@@ -618,6 +687,16 @@ public class AccountingBill {
     }
 
 
+    /**
+     * Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+     * format)
+     */
+    public AccountingBill withDeliveredAt(@Nullable OffsetDateTime deliveredAt) {
+        this.deliveredAt = deliveredAt;
+        return this;
+    }
+
+
     public AccountingBill withDiscountAmount(@Nullable Double discountAmount) {
         this.discountAmount = discountAmount;
         return this;
@@ -650,6 +729,16 @@ public class AccountingBill {
 
     public AccountingBill withId(@Nullable String id) {
         this.id = id;
+        return this;
+    }
+
+
+    /**
+     * Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 /
+     * YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public AccountingBill withIssuedAt(@Nullable OffsetDateTime issuedAt) {
+        this.issuedAt = issuedAt;
         return this;
     }
 
@@ -788,6 +877,24 @@ public class AccountingBill {
     }
 
 
+    /**
+     * End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public AccountingBill withServiceEndAt(@Nullable OffsetDateTime serviceEndAt) {
+        this.serviceEndAt = serviceEndAt;
+        return this;
+    }
+
+
+    /**
+     * Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public AccountingBill withServiceStartAt(@Nullable OffsetDateTime serviceStartAt) {
+        this.serviceStartAt = serviceStartAt;
+        return this;
+    }
+
+
     public AccountingBill withStatus(@Nullable AccountingBillStatus status) {
         this.status = status;
         return this;
@@ -860,11 +967,13 @@ public class AccountingBill {
             Utils.enhancedDeepEquals(this.contactId, other.contactId) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
+            Utils.enhancedDeepEquals(this.deliveredAt, other.deliveredAt) &&
             Utils.enhancedDeepEquals(this.discountAmount, other.discountAmount) &&
             Utils.enhancedDeepEquals(this.dueAt, other.dueAt) &&
             Utils.enhancedDeepEquals(this.exchangeRate, other.exchangeRate) &&
             Utils.enhancedDeepEquals(this.extendedNotes, other.extendedNotes) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.issuedAt, other.issuedAt) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -883,6 +992,8 @@ public class AccountingBill {
             Utils.enhancedDeepEquals(this.refundReason, other.refundReason) &&
             Utils.enhancedDeepEquals(this.refundedAt, other.refundedAt) &&
             Utils.enhancedDeepEquals(this.send, other.send) &&
+            Utils.enhancedDeepEquals(this.serviceEndAt, other.serviceEndAt) &&
+            Utils.enhancedDeepEquals(this.serviceStartAt, other.serviceStartAt) &&
             Utils.enhancedDeepEquals(this.status, other.status) &&
             Utils.enhancedDeepEquals(this.subTotalAmount, other.subTotalAmount) &&
             Utils.enhancedDeepEquals(this.taxAmount, other.taxAmount) &&
@@ -897,17 +1008,18 @@ public class AccountingBill {
         return Utils.enhancedHash(
             attachments, balanceAmount, billNumber,
             cancelledAt, categoryIds, contactId,
-            createdAt, currency, discountAmount,
-            dueAt, exchangeRate, extendedNotes,
-            id, lineitems, metadata,
-            notes, organizationId, paidAmount,
-            paidAt, paymentCollectionMethod, paymentTerms,
-            payments, paymenttermId, postedAt,
-            projectId, purchaseorderIds, raw,
-            refundAmount, refundReason, refundedAt,
-            send, status, subTotalAmount,
-            taxAmount, term, totalAmount,
-            updatedAt, url);
+            createdAt, currency, deliveredAt,
+            discountAmount, dueAt, exchangeRate,
+            extendedNotes, id, issuedAt,
+            lineitems, metadata, notes,
+            organizationId, paidAmount, paidAt,
+            paymentCollectionMethod, paymentTerms, payments,
+            paymenttermId, postedAt, projectId,
+            purchaseorderIds, raw, refundAmount,
+            refundReason, refundedAt, send,
+            serviceEndAt, serviceStartAt, status,
+            subTotalAmount, taxAmount, term,
+            totalAmount, updatedAt, url);
     }
     
     @Override
@@ -921,11 +1033,13 @@ public class AccountingBill {
                 "contactId", contactId,
                 "createdAt", createdAt,
                 "currency", currency,
+                "deliveredAt", deliveredAt,
                 "discountAmount", discountAmount,
                 "dueAt", dueAt,
                 "exchangeRate", exchangeRate,
                 "extendedNotes", extendedNotes,
                 "id", id,
+                "issuedAt", issuedAt,
                 "lineitems", lineitems,
                 "metadata", metadata,
                 "notes", notes,
@@ -944,6 +1058,8 @@ public class AccountingBill {
                 "refundReason", refundReason,
                 "refundedAt", refundedAt,
                 "send", send,
+                "serviceEndAt", serviceEndAt,
+                "serviceStartAt", serviceStartAt,
                 "status", status,
                 "subTotalAmount", subTotalAmount,
                 "taxAmount", taxAmount,
@@ -972,6 +1088,8 @@ public class AccountingBill {
 
         private String currency;
 
+        private OffsetDateTime deliveredAt;
+
         private Double discountAmount;
 
         private OffsetDateTime dueAt;
@@ -981,6 +1099,8 @@ public class AccountingBill {
         private List<AccountingExtendedNote> extendedNotes;
 
         private String id;
+
+        private OffsetDateTime issuedAt;
 
         private List<AccountingLineitem> lineitems;
 
@@ -1017,6 +1137,10 @@ public class AccountingBill {
         private OffsetDateTime refundedAt;
 
         private Boolean send;
+
+        private OffsetDateTime serviceEndAt;
+
+        private OffsetDateTime serviceStartAt;
 
         private AccountingBillStatus status;
 
@@ -1088,6 +1212,15 @@ public class AccountingBill {
             return this;
         }
 
+        /**
+         * Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+         * format)
+         */
+        public Builder deliveredAt(@Nullable OffsetDateTime deliveredAt) {
+            this.deliveredAt = deliveredAt;
+            return this;
+        }
+
         public Builder discountAmount(@Nullable Double discountAmount) {
             this.discountAmount = discountAmount;
             return this;
@@ -1116,6 +1249,15 @@ public class AccountingBill {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 /
+         * YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder issuedAt(@Nullable OffsetDateTime issuedAt) {
+            this.issuedAt = issuedAt;
             return this;
         }
 
@@ -1235,6 +1377,22 @@ public class AccountingBill {
             return this;
         }
 
+        /**
+         * End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder serviceEndAt(@Nullable OffsetDateTime serviceEndAt) {
+            this.serviceEndAt = serviceEndAt;
+            return this;
+        }
+
+        /**
+         * Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder serviceStartAt(@Nullable OffsetDateTime serviceStartAt) {
+            this.serviceStartAt = serviceStartAt;
+            return this;
+        }
+
         public Builder status(@Nullable AccountingBillStatus status) {
             this.status = status;
             return this;
@@ -1286,17 +1444,18 @@ public class AccountingBill {
             return new AccountingBill(
                 attachments, balanceAmount, billNumber,
                 cancelledAt, categoryIds, contactId,
-                createdAt, currency, discountAmount,
-                dueAt, exchangeRate, extendedNotes,
-                id, lineitems, metadata,
-                notes, organizationId, paidAmount,
-                paidAt, paymentCollectionMethod, paymentTerms,
-                payments, paymenttermId, postedAt,
-                projectId, purchaseorderIds, raw,
-                refundAmount, refundReason, refundedAt,
-                send, status, subTotalAmount,
-                taxAmount, term, totalAmount,
-                updatedAt, url);
+                createdAt, currency, deliveredAt,
+                discountAmount, dueAt, exchangeRate,
+                extendedNotes, id, issuedAt,
+                lineitems, metadata, notes,
+                organizationId, paidAmount, paidAt,
+                paymentCollectionMethod, paymentTerms, payments,
+                paymenttermId, postedAt, projectId,
+                purchaseorderIds, raw, refundAmount,
+                refundReason, refundedAt, send,
+                serviceEndAt, serviceStartAt, status,
+                subTotalAmount, taxAmount, term,
+                totalAmount, updatedAt, url);
         }
 
     }

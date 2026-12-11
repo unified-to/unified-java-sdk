@@ -105,6 +105,14 @@ public class PropertyWorkspaceIntegrationPatchPermissions {
     public static final PropertyWorkspaceIntegrationPatchPermissions COMMERCE_RETURN_WRITE = new PropertyWorkspaceIntegrationPatchPermissions("commerce_return_write");
     public static final PropertyWorkspaceIntegrationPatchPermissions COMMERCE_AVAILABILITY_READ = new PropertyWorkspaceIntegrationPatchPermissions("commerce_availability_read");
     public static final PropertyWorkspaceIntegrationPatchPermissions COMMERCE_AVAILABILITY_WRITE = new PropertyWorkspaceIntegrationPatchPermissions("commerce_availability_write");
+    public static final PropertyWorkspaceIntegrationPatchPermissions AFFILIATE_PARTNER_READ = new PropertyWorkspaceIntegrationPatchPermissions("affiliate_partner_read");
+    public static final PropertyWorkspaceIntegrationPatchPermissions AFFILIATE_PARTNER_WRITE = new PropertyWorkspaceIntegrationPatchPermissions("affiliate_partner_write");
+    public static final PropertyWorkspaceIntegrationPatchPermissions AFFILIATE_PROGRAM_READ = new PropertyWorkspaceIntegrationPatchPermissions("affiliate_program_read");
+    public static final PropertyWorkspaceIntegrationPatchPermissions AFFILIATE_PROGRAM_WRITE = new PropertyWorkspaceIntegrationPatchPermissions("affiliate_program_write");
+    public static final PropertyWorkspaceIntegrationPatchPermissions AFFILIATE_CONVERSION_READ = new PropertyWorkspaceIntegrationPatchPermissions("affiliate_conversion_read");
+    public static final PropertyWorkspaceIntegrationPatchPermissions AFFILIATE_CONVERSION_WRITE = new PropertyWorkspaceIntegrationPatchPermissions("affiliate_conversion_write");
+    public static final PropertyWorkspaceIntegrationPatchPermissions AFFILIATE_REPORT_READ = new PropertyWorkspaceIntegrationPatchPermissions("affiliate_report_read");
+    public static final PropertyWorkspaceIntegrationPatchPermissions AFFILIATE_REPORT_WRITE = new PropertyWorkspaceIntegrationPatchPermissions("affiliate_report_write");
     public static final PropertyWorkspaceIntegrationPatchPermissions VERIFICATION_PACKAGE_READ = new PropertyWorkspaceIntegrationPatchPermissions("verification_package_read");
     public static final PropertyWorkspaceIntegrationPatchPermissions VERIFICATION_REQUEST_READ = new PropertyWorkspaceIntegrationPatchPermissions("verification_request_read");
     public static final PropertyWorkspaceIntegrationPatchPermissions VERIFICATION_REQUEST_WRITE = new PropertyWorkspaceIntegrationPatchPermissions("verification_request_write");
@@ -676,6 +684,14 @@ public class PropertyWorkspaceIntegrationPatchPermissions {
         map.put("commerce_return_write", COMMERCE_RETURN_WRITE);
         map.put("commerce_availability_read", COMMERCE_AVAILABILITY_READ);
         map.put("commerce_availability_write", COMMERCE_AVAILABILITY_WRITE);
+        map.put("affiliate_partner_read", AFFILIATE_PARTNER_READ);
+        map.put("affiliate_partner_write", AFFILIATE_PARTNER_WRITE);
+        map.put("affiliate_program_read", AFFILIATE_PROGRAM_READ);
+        map.put("affiliate_program_write", AFFILIATE_PROGRAM_WRITE);
+        map.put("affiliate_conversion_read", AFFILIATE_CONVERSION_READ);
+        map.put("affiliate_conversion_write", AFFILIATE_CONVERSION_WRITE);
+        map.put("affiliate_report_read", AFFILIATE_REPORT_READ);
+        map.put("affiliate_report_write", AFFILIATE_REPORT_WRITE);
         map.put("verification_package_read", VERIFICATION_PACKAGE_READ);
         map.put("verification_request_read", VERIFICATION_REQUEST_READ);
         map.put("verification_request_write", VERIFICATION_REQUEST_WRITE);
@@ -1179,6 +1195,14 @@ public class PropertyWorkspaceIntegrationPatchPermissions {
         map.put("commerce_return_write", PropertyWorkspaceIntegrationPatchPermissionsEnum.COMMERCE_RETURN_WRITE);
         map.put("commerce_availability_read", PropertyWorkspaceIntegrationPatchPermissionsEnum.COMMERCE_AVAILABILITY_READ);
         map.put("commerce_availability_write", PropertyWorkspaceIntegrationPatchPermissionsEnum.COMMERCE_AVAILABILITY_WRITE);
+        map.put("affiliate_partner_read", PropertyWorkspaceIntegrationPatchPermissionsEnum.AFFILIATE_PARTNER_READ);
+        map.put("affiliate_partner_write", PropertyWorkspaceIntegrationPatchPermissionsEnum.AFFILIATE_PARTNER_WRITE);
+        map.put("affiliate_program_read", PropertyWorkspaceIntegrationPatchPermissionsEnum.AFFILIATE_PROGRAM_READ);
+        map.put("affiliate_program_write", PropertyWorkspaceIntegrationPatchPermissionsEnum.AFFILIATE_PROGRAM_WRITE);
+        map.put("affiliate_conversion_read", PropertyWorkspaceIntegrationPatchPermissionsEnum.AFFILIATE_CONVERSION_READ);
+        map.put("affiliate_conversion_write", PropertyWorkspaceIntegrationPatchPermissionsEnum.AFFILIATE_CONVERSION_WRITE);
+        map.put("affiliate_report_read", PropertyWorkspaceIntegrationPatchPermissionsEnum.AFFILIATE_REPORT_READ);
+        map.put("affiliate_report_write", PropertyWorkspaceIntegrationPatchPermissionsEnum.AFFILIATE_REPORT_WRITE);
         map.put("verification_package_read", PropertyWorkspaceIntegrationPatchPermissionsEnum.VERIFICATION_PACKAGE_READ);
         map.put("verification_request_read", PropertyWorkspaceIntegrationPatchPermissionsEnum.VERIFICATION_REQUEST_READ);
         map.put("verification_request_write", PropertyWorkspaceIntegrationPatchPermissionsEnum.VERIFICATION_REQUEST_WRITE);
@@ -1683,6 +1707,14 @@ public class PropertyWorkspaceIntegrationPatchPermissions {
         COMMERCE_RETURN_WRITE("commerce_return_write"),
         COMMERCE_AVAILABILITY_READ("commerce_availability_read"),
         COMMERCE_AVAILABILITY_WRITE("commerce_availability_write"),
+        AFFILIATE_PARTNER_READ("affiliate_partner_read"),
+        AFFILIATE_PARTNER_WRITE("affiliate_partner_write"),
+        AFFILIATE_PROGRAM_READ("affiliate_program_read"),
+        AFFILIATE_PROGRAM_WRITE("affiliate_program_write"),
+        AFFILIATE_CONVERSION_READ("affiliate_conversion_read"),
+        AFFILIATE_CONVERSION_WRITE("affiliate_conversion_write"),
+        AFFILIATE_REPORT_READ("affiliate_report_read"),
+        AFFILIATE_REPORT_WRITE("affiliate_report_write"),
         VERIFICATION_PACKAGE_READ("verification_package_read"),
         VERIFICATION_REQUEST_READ("verification_request_read"),
         VERIFICATION_REQUEST_WRITE("verification_request_write"),

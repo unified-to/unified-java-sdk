@@ -64,6 +64,7 @@ public class PropertyConnectionCategories {
     public static final PropertyConnectionCategories DMS = new PropertyConnectionCategories("dms");
     public static final PropertyConnectionCategories FHIR = new PropertyConnectionCategories("fhir");
     public static final PropertyConnectionCategories PRINTING = new PropertyConnectionCategories("printing");
+    public static final PropertyConnectionCategories AFFILIATE = new PropertyConnectionCategories("affiliate");
 
     // This map will grow whenever a Color gets created with a new
     // unrecognized value (a potential memory leak if the user is not
@@ -181,6 +182,7 @@ public class PropertyConnectionCategories {
         map.put("dms", DMS);
         map.put("fhir", FHIR);
         map.put("printing", PRINTING);
+        map.put("affiliate", AFFILIATE);
         return map;
     }
 
@@ -230,6 +232,7 @@ public class PropertyConnectionCategories {
         map.put("dms", PropertyConnectionCategoriesEnum.DMS);
         map.put("fhir", PropertyConnectionCategoriesEnum.FHIR);
         map.put("printing", PropertyConnectionCategoriesEnum.PRINTING);
+        map.put("affiliate", PropertyConnectionCategoriesEnum.AFFILIATE);
         return map;
     }
     
@@ -279,7 +282,8 @@ public class PropertyConnectionCategories {
         QMS("qms"),
         DMS("dms"),
         FHIR("fhir"),
-        PRINTING("printing"),;
+        PRINTING("printing"),
+        AFFILIATE("affiliate"),;
 
         private final String value;
 

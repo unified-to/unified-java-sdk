@@ -10,6 +10,7 @@ import jakarta.annotation.Nullable;
 import java.util.concurrent.CompletableFuture;
 import to.unified.unified_java_sdk.models.operations.GetHealthcareReportRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsReportsRequest;
+import to.unified.unified_java_sdk.models.operations.ListAffiliateReportsRequest;
 import to.unified.unified_java_sdk.models.operations.ListAnalyticsReportsRequest;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareReportsRequest;
 import to.unified.unified_java_sdk.models.operations.ListMartechReportsRequest;
@@ -17,6 +18,8 @@ import to.unified.unified_java_sdk.models.operations.async.GetHealthcareReportRe
 import to.unified.unified_java_sdk.models.operations.async.GetHealthcareReportResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsReportsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsReportsResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListAffiliateReportsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListAffiliateReportsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListAnalyticsReportsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListAnalyticsReportsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListHealthcareReportsRequestBuilder;
@@ -25,6 +28,7 @@ import to.unified.unified_java_sdk.models.operations.async.ListMartechReportsReq
 import to.unified.unified_java_sdk.models.operations.async.ListMartechReportsResponse;
 import to.unified.unified_java_sdk.operations.GetHealthcareReport;
 import to.unified.unified_java_sdk.operations.ListAdsReports;
+import to.unified.unified_java_sdk.operations.ListAffiliateReports;
 import to.unified.unified_java_sdk.operations.ListAnalyticsReports;
 import to.unified.unified_java_sdk.operations.ListHealthcareReports;
 import to.unified.unified_java_sdk.operations.ListMartechReports;
@@ -145,6 +149,61 @@ public class AsyncReport {
     public CompletableFuture<ListAdsReportsResponse> listAdsReports(@Nonnull ListAdsReportsRequest request, @Nullable Options options) {
         AsyncRequestOperation<ListAdsReportsRequest, ListAdsReportsResponse> operation
               = new ListAdsReports.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * List all reports
+     * 
+     * <p>Returns a list of AffiliateReports. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListAffiliateReportsRequestBuilder listAffiliateReports() {
+        return new ListAffiliateReportsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all reports
+     * 
+     * <p>Returns a list of AffiliateReports. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListAffiliateReportsResponse>} - The async response
+     */
+    public CompletableFuture<ListAffiliateReportsResponse> listAffiliateReports(@Nonnull ListAffiliateReportsRequest request) {
+        return listAffiliateReports(request, null);
+    }
+
+    /**
+     * List all reports
+     * 
+     * <p>Returns a list of AffiliateReports. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListAffiliateReportsResponse>} - The async response
+     */
+    public CompletableFuture<ListAffiliateReportsResponse> listAffiliateReports(@Nonnull ListAffiliateReportsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListAffiliateReportsRequest, ListAffiliateReportsResponse> operation
+              = new ListAffiliateReports.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

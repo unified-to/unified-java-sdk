@@ -64,6 +64,7 @@ public class PropertyWorkspaceIntegrationCategories {
     public static final PropertyWorkspaceIntegrationCategories DMS = new PropertyWorkspaceIntegrationCategories("dms");
     public static final PropertyWorkspaceIntegrationCategories FHIR = new PropertyWorkspaceIntegrationCategories("fhir");
     public static final PropertyWorkspaceIntegrationCategories PRINTING = new PropertyWorkspaceIntegrationCategories("printing");
+    public static final PropertyWorkspaceIntegrationCategories AFFILIATE = new PropertyWorkspaceIntegrationCategories("affiliate");
 
     // This map will grow whenever a Color gets created with a new
     // unrecognized value (a potential memory leak if the user is not
@@ -181,6 +182,7 @@ public class PropertyWorkspaceIntegrationCategories {
         map.put("dms", DMS);
         map.put("fhir", FHIR);
         map.put("printing", PRINTING);
+        map.put("affiliate", AFFILIATE);
         return map;
     }
 
@@ -230,6 +232,7 @@ public class PropertyWorkspaceIntegrationCategories {
         map.put("dms", PropertyWorkspaceIntegrationCategoriesEnum.DMS);
         map.put("fhir", PropertyWorkspaceIntegrationCategoriesEnum.FHIR);
         map.put("printing", PropertyWorkspaceIntegrationCategoriesEnum.PRINTING);
+        map.put("affiliate", PropertyWorkspaceIntegrationCategoriesEnum.AFFILIATE);
         return map;
     }
     
@@ -279,7 +282,8 @@ public class PropertyWorkspaceIntegrationCategories {
         QMS("qms"),
         DMS("dms"),
         FHIR("fhir"),
-        PRINTING("printing"),;
+        PRINTING("printing"),
+        AFFILIATE("affiliate"),;
 
         private final String value;
 

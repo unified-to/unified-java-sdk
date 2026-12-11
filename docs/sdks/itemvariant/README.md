@@ -46,7 +46,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-01-20T13:49:12.968Z"))
                     .description("Our dog-friendly Bacon ensures pessimistic comfort for your pets")
                     .height(54d)
-                    .id("e4847c98-3914-4f77-9595-eb81283fefcf")
+                    .id("5566c031-5851-4c39-a795-0b514dafc4fb")
                     .isActive(true)
                     .isFeatured(false)
                     .isVisible(false)
@@ -56,10 +56,10 @@ public class Application {
                             .url("https://picsum.photos/seed/u0YdHqlRu/3208/3394")
                             .alt("Calcar delibero cursim summisse.")
                             .height(961d)
-                            .id("494019f4-7bec-44d8-b4d7-d19ebf7cf81e")
+                            .id("cfa1c732-f885-4061-bc37-bfe5cc88fc8a")
                             .metadata(List.of(
                                 CommerceMetadata.builder()
-                                    .id("70e7b544-d301-4358-abfb-22240887f640")
+                                    .id("376f77dd-b28a-481d-bba9-dab757b83b30")
                                     .slug("illo")
                                     .value(CommerceMetadataValue.of("quia"))
                                     .build()))
@@ -72,7 +72,7 @@ public class Application {
                             .extraData(CommerceMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CommerceMetadataFormat.TEXT)
-                            .id("4de1228f-0b96-4c42-a95a-75493b8e7556")
+                            .id("f08f7f2b-26ad-4539-843d-7bd0483f8004")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CommerceMetadataValue.of("colligo"))
@@ -83,14 +83,14 @@ public class Application {
                             .name("Color")
                             .values(List.of(
                                 "purple"))
-                            .id("b222528a-9eb6-4c18-ad65-ca4d6a33f681")
+                            .id("984a724e-817c-4d17-ac7f-3cc31b401351")
                             .position(1d)
                             .build(),
                         CommerceItemOption.builder()
                             .name("Size")
                             .values(List.of(
                                 "S"))
-                            .id("f9aefc45-cd7b-4a0d-a6d9-ac3f836eb5a8")
+                            .id("6abaed04-f6f5-45a9-a9f4-1387c107fa37")
                             .position(2d)
                             .build()))
                     .prices(List.of(
@@ -106,7 +106,7 @@ public class Application {
                     .tags(List.of(
                         "labore"))
                     .totalStock(436d)
-                    .updatedAt(OffsetDateTime.parse("2026-04-22T01:11:27.975Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-23T01:29:06.045Z"))
                     .weight(46d)
                     .weightUnit(CommerceItemvariantWeightUnit.OZ)
                     .width(40d)
@@ -291,7 +291,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-01-20T13:49:12.968Z"))
                     .description("Our dog-friendly Bacon ensures pessimistic comfort for your pets")
                     .height(54d)
-                    .id("a87e6adf-163b-4c50-92be-7003e47b2fb5")
+                    .id("7f588652-90be-438c-af16-6dad8ddcdc57")
                     .isActive(true)
                     .isFeatured(false)
                     .isVisible(false)
@@ -301,10 +301,10 @@ public class Application {
                             .url("https://picsum.photos/seed/u0YdHqlRu/3208/3394")
                             .alt("Calcar delibero cursim summisse.")
                             .height(961d)
-                            .id("a0583178-3c49-4d0e-be52-3be685066a05")
+                            .id("350f3145-d2ed-4ac1-adf8-4ce33ceff4f6")
                             .metadata(List.of(
                                 CommerceMetadata.builder()
-                                    .id("6635ae7f-0005-4135-8e6f-de2da945eb46")
+                                    .id("ded57e9f-1db6-4d11-b00e-9fa3541e21ad")
                                     .slug("illo")
                                     .value(CommerceMetadataValue.of("quia"))
                                     .build()))
@@ -317,7 +317,7 @@ public class Application {
                             .extraData(CommerceMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CommerceMetadataFormat.TEXT)
-                            .id("7d7073fc-8fe8-4275-8f11-825d428de866")
+                            .id("dfb9abb6-0b85-46e3-8ca4-ccd55b950c17")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CommerceMetadataValue.of("colligo"))
@@ -328,14 +328,14 @@ public class Application {
                             .name("Color")
                             .values(List.of(
                                 "purple"))
-                            .id("b7dd0b0f-8019-48a8-b94f-547b415a06db")
+                            .id("f631b589-ad1b-428b-a4cc-906923726521")
                             .position(1d)
                             .build(),
                         CommerceItemOption.builder()
                             .name("Size")
                             .values(List.of(
                                 "S"))
-                            .id("25c65236-9654-42ef-8175-96fa8db28590")
+                            .id("a4ab420e-f6e4-4196-94fd-59be259858e3")
                             .position(2d)
                             .build()))
                     .prices(List.of(
@@ -351,7 +351,7 @@ public class Application {
                     .tags(List.of(
                         "labore"))
                     .totalStock(436d)
-                    .updatedAt(OffsetDateTime.parse("2026-04-22T01:11:27.987Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-23T01:29:06.058Z"))
                     .weight(46d)
                     .weightUnit(CommerceItemvariantWeightUnit.OZ)
                     .width(40d)
@@ -478,7 +478,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-01-20T13:49:12.968Z"))
                     .description("Our dog-friendly Bacon ensures pessimistic comfort for your pets")
                     .height(54d)
-                    .id("a87e6adf-163b-4c50-92be-7003e47b2fb5")
+                    .id("7f588652-90be-438c-af16-6dad8ddcdc57")
                     .isActive(true)
                     .isFeatured(false)
                     .isVisible(false)
@@ -488,10 +488,10 @@ public class Application {
                             .url("https://picsum.photos/seed/u0YdHqlRu/3208/3394")
                             .alt("Calcar delibero cursim summisse.")
                             .height(961d)
-                            .id("a0583178-3c49-4d0e-be52-3be685066a05")
+                            .id("350f3145-d2ed-4ac1-adf8-4ce33ceff4f6")
                             .metadata(List.of(
                                 CommerceMetadata.builder()
-                                    .id("6635ae7f-0005-4135-8e6f-de2da945eb46")
+                                    .id("ded57e9f-1db6-4d11-b00e-9fa3541e21ad")
                                     .slug("illo")
                                     .value(CommerceMetadataValue.of("quia"))
                                     .build()))
@@ -504,7 +504,7 @@ public class Application {
                             .extraData(CommerceMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CommerceMetadataFormat.TEXT)
-                            .id("7d7073fc-8fe8-4275-8f11-825d428de866")
+                            .id("dfb9abb6-0b85-46e3-8ca4-ccd55b950c17")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CommerceMetadataValue.of("colligo"))
@@ -515,14 +515,14 @@ public class Application {
                             .name("Color")
                             .values(List.of(
                                 "purple"))
-                            .id("b7dd0b0f-8019-48a8-b94f-547b415a06db")
+                            .id("f631b589-ad1b-428b-a4cc-906923726521")
                             .position(1d)
                             .build(),
                         CommerceItemOption.builder()
                             .name("Size")
                             .values(List.of(
                                 "S"))
-                            .id("25c65236-9654-42ef-8175-96fa8db28590")
+                            .id("a4ab420e-f6e4-4196-94fd-59be259858e3")
                             .position(2d)
                             .build()))
                     .prices(List.of(
@@ -538,7 +538,7 @@ public class Application {
                     .tags(List.of(
                         "labore"))
                     .totalStock(436d)
-                    .updatedAt(OffsetDateTime.parse("2026-04-22T01:11:27.987Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-23T01:29:06.058Z"))
                     .weight(46d)
                     .weightUnit(CommerceItemvariantWeightUnit.OZ)
                     .width(40d)

@@ -166,6 +166,18 @@ public class UnifiedTo {
     private final Target target;
 
 
+    private final Affiliate affiliate;
+
+
+    private final Conversion conversion;
+
+
+    private final Partner partner;
+
+
+    private final Program program;
+
+
     private final Analytics analytics;
 
 
@@ -1001,6 +1013,26 @@ public class UnifiedTo {
 
     public Target target() {
         return target;
+    }
+
+
+    public Affiliate affiliate() {
+        return affiliate;
+    }
+
+
+    public Conversion conversion() {
+        return conversion;
+    }
+
+
+    public Partner partner() {
+        return partner;
+    }
+
+
+    public Program program() {
+        return program;
     }
 
 
@@ -2253,6 +2285,10 @@ public class UnifiedTo {
         this.promoted = new Promoted(sdkConfiguration);
         this.report = new Report(sdkConfiguration);
         this.target = new Target(sdkConfiguration);
+        this.affiliate = new Affiliate(sdkConfiguration);
+        this.conversion = new Conversion(sdkConfiguration);
+        this.partner = new Partner(sdkConfiguration);
+        this.program = new Program(sdkConfiguration);
         this.analytics = new Analytics(sdkConfiguration);
         this.event = new Event(sdkConfiguration);
         this.property = new Property(sdkConfiguration);

@@ -76,6 +76,14 @@ public class AccountingCreditmemo {
     @JsonProperty("currency")
     private String currency;
 
+    /**
+     * Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+     * format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("delivered_at")
+    private OffsetDateTime deliveredAt;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("discount_amount")
@@ -99,6 +107,14 @@ public class AccountingCreditmemo {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("invoice_id")
     private String invoiceId;
+
+    /**
+     * Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 /
+     * YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("issued_at")
+    private OffsetDateTime issuedAt;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -175,6 +191,20 @@ public class AccountingCreditmemo {
     @JsonProperty("send")
     private Boolean send;
 
+    /**
+     * End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("service_end_at")
+    private OffsetDateTime serviceEndAt;
+
+    /**
+     * Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("service_start_at")
+    private OffsetDateTime serviceStartAt;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("status")
@@ -215,10 +245,12 @@ public class AccountingCreditmemo {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("creditmemo_number") @Nullable String creditmemoNumber,
             @JsonProperty("currency") @Nullable String currency,
+            @JsonProperty("delivered_at") @Nullable OffsetDateTime deliveredAt,
             @JsonProperty("discount_amount") @Nullable Double discountAmount,
             @JsonProperty("due_at") @Nullable OffsetDateTime dueAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("invoice_id") @Nullable String invoiceId,
+            @JsonProperty("issued_at") @Nullable OffsetDateTime issuedAt,
             @JsonProperty("lineitems") @Nullable List<AccountingLineitem> lineitems,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
@@ -232,6 +264,8 @@ public class AccountingCreditmemo {
             @JsonProperty("refund_reason") @Nullable String refundReason,
             @JsonProperty("refunded_at") @Nullable OffsetDateTime refundedAt,
             @JsonProperty("send") @Nullable Boolean send,
+            @JsonProperty("service_end_at") @Nullable OffsetDateTime serviceEndAt,
+            @JsonProperty("service_start_at") @Nullable OffsetDateTime serviceStartAt,
             @JsonProperty("status") @Nullable AccountingCreditmemoStatus status,
             @JsonProperty("tax_amount") @Nullable Double taxAmount,
             @JsonProperty("total_amount") @Nullable Double totalAmount,
@@ -246,10 +280,12 @@ public class AccountingCreditmemo {
         this.createdAt = createdAt;
         this.creditmemoNumber = creditmemoNumber;
         this.currency = currency;
+        this.deliveredAt = deliveredAt;
         this.discountAmount = discountAmount;
         this.dueAt = dueAt;
         this.id = id;
         this.invoiceId = invoiceId;
+        this.issuedAt = issuedAt;
         this.lineitems = lineitems;
         this.metadata = metadata;
         this.notes = notes;
@@ -263,6 +299,8 @@ public class AccountingCreditmemo {
         this.refundReason = refundReason;
         this.refundedAt = refundedAt;
         this.send = send;
+        this.serviceEndAt = serviceEndAt;
+        this.serviceStartAt = serviceStartAt;
         this.status = status;
         this.taxAmount = taxAmount;
         this.totalAmount = totalAmount;
@@ -281,7 +319,8 @@ public class AccountingCreditmemo {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null, null,
+            null, null);
     }
 
     /**
@@ -335,6 +374,14 @@ public class AccountingCreditmemo {
         return Optional.ofNullable(this.currency);
     }
 
+    /**
+     * Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+     * format)
+     */
+    public Optional<OffsetDateTime> deliveredAt() {
+        return Optional.ofNullable(this.deliveredAt);
+    }
+
     public Optional<Double> discountAmount() {
         return Optional.ofNullable(this.discountAmount);
     }
@@ -355,6 +402,14 @@ public class AccountingCreditmemo {
      */
     public Optional<String> invoiceId() {
         return Optional.ofNullable(this.invoiceId);
+    }
+
+    /**
+     * Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 /
+     * YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> issuedAt() {
+        return Optional.ofNullable(this.issuedAt);
     }
 
     public Optional<List<AccountingLineitem>> lineitems() {
@@ -421,6 +476,20 @@ public class AccountingCreditmemo {
 
     public Optional<Boolean> send() {
         return Optional.ofNullable(this.send);
+    }
+
+    /**
+     * End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> serviceEndAt() {
+        return Optional.ofNullable(this.serviceEndAt);
+    }
+
+    /**
+     * Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> serviceStartAt() {
+        return Optional.ofNullable(this.serviceStartAt);
     }
 
     public Optional<AccountingCreditmemoStatus> status() {
@@ -523,6 +592,16 @@ public class AccountingCreditmemo {
     }
 
 
+    /**
+     * Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+     * format)
+     */
+    public AccountingCreditmemo withDeliveredAt(@Nullable OffsetDateTime deliveredAt) {
+        this.deliveredAt = deliveredAt;
+        return this;
+    }
+
+
     public AccountingCreditmemo withDiscountAmount(@Nullable Double discountAmount) {
         this.discountAmount = discountAmount;
         return this;
@@ -549,6 +628,16 @@ public class AccountingCreditmemo {
      */
     public AccountingCreditmemo withInvoiceId(@Nullable String invoiceId) {
         this.invoiceId = invoiceId;
+        return this;
+    }
+
+
+    /**
+     * Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 /
+     * YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public AccountingCreditmemo withIssuedAt(@Nullable OffsetDateTime issuedAt) {
+        this.issuedAt = issuedAt;
         return this;
     }
 
@@ -645,6 +734,24 @@ public class AccountingCreditmemo {
     }
 
 
+    /**
+     * End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public AccountingCreditmemo withServiceEndAt(@Nullable OffsetDateTime serviceEndAt) {
+        this.serviceEndAt = serviceEndAt;
+        return this;
+    }
+
+
+    /**
+     * Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public AccountingCreditmemo withServiceStartAt(@Nullable OffsetDateTime serviceStartAt) {
+        this.serviceStartAt = serviceStartAt;
+        return this;
+    }
+
+
     public AccountingCreditmemo withStatus(@Nullable AccountingCreditmemoStatus status) {
         this.status = status;
         return this;
@@ -700,10 +807,12 @@ public class AccountingCreditmemo {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.creditmemoNumber, other.creditmemoNumber) &&
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
+            Utils.enhancedDeepEquals(this.deliveredAt, other.deliveredAt) &&
             Utils.enhancedDeepEquals(this.discountAmount, other.discountAmount) &&
             Utils.enhancedDeepEquals(this.dueAt, other.dueAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.invoiceId, other.invoiceId) &&
+            Utils.enhancedDeepEquals(this.issuedAt, other.issuedAt) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -717,6 +826,8 @@ public class AccountingCreditmemo {
             Utils.enhancedDeepEquals(this.refundReason, other.refundReason) &&
             Utils.enhancedDeepEquals(this.refundedAt, other.refundedAt) &&
             Utils.enhancedDeepEquals(this.send, other.send) &&
+            Utils.enhancedDeepEquals(this.serviceEndAt, other.serviceEndAt) &&
+            Utils.enhancedDeepEquals(this.serviceStartAt, other.serviceStartAt) &&
             Utils.enhancedDeepEquals(this.status, other.status) &&
             Utils.enhancedDeepEquals(this.taxAmount, other.taxAmount) &&
             Utils.enhancedDeepEquals(this.totalAmount, other.totalAmount) &&
@@ -730,14 +841,15 @@ public class AccountingCreditmemo {
             applications, applyAmount, attachments,
             balanceAmount, cancelledAt, contactId,
             createdAt, creditmemoNumber, currency,
-            discountAmount, dueAt, id,
-            invoiceId, lineitems, metadata,
-            notes, organizationId, paidAmount,
-            paidAt, paymentCollectionMethod, postedAt,
-            raw, refundAmount, refundReason,
-            refundedAt, send, status,
-            taxAmount, totalAmount, updatedAt,
-            url);
+            deliveredAt, discountAmount, dueAt,
+            id, invoiceId, issuedAt,
+            lineitems, metadata, notes,
+            organizationId, paidAmount, paidAt,
+            paymentCollectionMethod, postedAt, raw,
+            refundAmount, refundReason, refundedAt,
+            send, serviceEndAt, serviceStartAt,
+            status, taxAmount, totalAmount,
+            updatedAt, url);
     }
     
     @Override
@@ -752,10 +864,12 @@ public class AccountingCreditmemo {
                 "createdAt", createdAt,
                 "creditmemoNumber", creditmemoNumber,
                 "currency", currency,
+                "deliveredAt", deliveredAt,
                 "discountAmount", discountAmount,
                 "dueAt", dueAt,
                 "id", id,
                 "invoiceId", invoiceId,
+                "issuedAt", issuedAt,
                 "lineitems", lineitems,
                 "metadata", metadata,
                 "notes", notes,
@@ -769,6 +883,8 @@ public class AccountingCreditmemo {
                 "refundReason", refundReason,
                 "refundedAt", refundedAt,
                 "send", send,
+                "serviceEndAt", serviceEndAt,
+                "serviceStartAt", serviceStartAt,
                 "status", status,
                 "taxAmount", taxAmount,
                 "totalAmount", totalAmount,
@@ -797,6 +913,8 @@ public class AccountingCreditmemo {
 
         private String currency;
 
+        private OffsetDateTime deliveredAt;
+
         private Double discountAmount;
 
         private OffsetDateTime dueAt;
@@ -804,6 +922,8 @@ public class AccountingCreditmemo {
         private String id;
 
         private String invoiceId;
+
+        private OffsetDateTime issuedAt;
 
         private List<AccountingLineitem> lineitems;
 
@@ -830,6 +950,10 @@ public class AccountingCreditmemo {
         private OffsetDateTime refundedAt;
 
         private Boolean send;
+
+        private OffsetDateTime serviceEndAt;
+
+        private OffsetDateTime serviceStartAt;
 
         private AccountingCreditmemoStatus status;
 
@@ -905,6 +1029,15 @@ public class AccountingCreditmemo {
             return this;
         }
 
+        /**
+         * Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+         * format)
+         */
+        public Builder deliveredAt(@Nullable OffsetDateTime deliveredAt) {
+            this.deliveredAt = deliveredAt;
+            return this;
+        }
+
         public Builder discountAmount(@Nullable Double discountAmount) {
             this.discountAmount = discountAmount;
             return this;
@@ -928,6 +1061,15 @@ public class AccountingCreditmemo {
          */
         public Builder invoiceId(@Nullable String invoiceId) {
             this.invoiceId = invoiceId;
+            return this;
+        }
+
+        /**
+         * Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 /
+         * YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder issuedAt(@Nullable OffsetDateTime issuedAt) {
+            this.issuedAt = issuedAt;
             return this;
         }
 
@@ -1010,6 +1152,22 @@ public class AccountingCreditmemo {
             return this;
         }
 
+        /**
+         * End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder serviceEndAt(@Nullable OffsetDateTime serviceEndAt) {
+            this.serviceEndAt = serviceEndAt;
+            return this;
+        }
+
+        /**
+         * Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder serviceStartAt(@Nullable OffsetDateTime serviceStartAt) {
+            this.serviceStartAt = serviceStartAt;
+            return this;
+        }
+
         public Builder status(@Nullable AccountingCreditmemoStatus status) {
             this.status = status;
             return this;
@@ -1046,14 +1204,15 @@ public class AccountingCreditmemo {
                 applications, applyAmount, attachments,
                 balanceAmount, cancelledAt, contactId,
                 createdAt, creditmemoNumber, currency,
-                discountAmount, dueAt, id,
-                invoiceId, lineitems, metadata,
-                notes, organizationId, paidAmount,
-                paidAt, paymentCollectionMethod, postedAt,
-                raw, refundAmount, refundReason,
-                refundedAt, send, status,
-                taxAmount, totalAmount, updatedAt,
-                url);
+                deliveredAt, discountAmount, dueAt,
+                id, invoiceId, issuedAt,
+                lineitems, metadata, notes,
+                organizationId, paidAmount, paidAt,
+                paymentCollectionMethod, postedAt, raw,
+                refundAmount, refundReason, refundedAt,
+                send, serviceEndAt, serviceStartAt,
+                status, taxAmount, totalAmount,
+                updatedAt, url);
         }
 
     }

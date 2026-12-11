@@ -105,6 +105,14 @@ public class PropertyConnectionPermissions {
     public static final PropertyConnectionPermissions COMMERCE_RETURN_WRITE = new PropertyConnectionPermissions("commerce_return_write");
     public static final PropertyConnectionPermissions COMMERCE_AVAILABILITY_READ = new PropertyConnectionPermissions("commerce_availability_read");
     public static final PropertyConnectionPermissions COMMERCE_AVAILABILITY_WRITE = new PropertyConnectionPermissions("commerce_availability_write");
+    public static final PropertyConnectionPermissions AFFILIATE_PARTNER_READ = new PropertyConnectionPermissions("affiliate_partner_read");
+    public static final PropertyConnectionPermissions AFFILIATE_PARTNER_WRITE = new PropertyConnectionPermissions("affiliate_partner_write");
+    public static final PropertyConnectionPermissions AFFILIATE_PROGRAM_READ = new PropertyConnectionPermissions("affiliate_program_read");
+    public static final PropertyConnectionPermissions AFFILIATE_PROGRAM_WRITE = new PropertyConnectionPermissions("affiliate_program_write");
+    public static final PropertyConnectionPermissions AFFILIATE_CONVERSION_READ = new PropertyConnectionPermissions("affiliate_conversion_read");
+    public static final PropertyConnectionPermissions AFFILIATE_CONVERSION_WRITE = new PropertyConnectionPermissions("affiliate_conversion_write");
+    public static final PropertyConnectionPermissions AFFILIATE_REPORT_READ = new PropertyConnectionPermissions("affiliate_report_read");
+    public static final PropertyConnectionPermissions AFFILIATE_REPORT_WRITE = new PropertyConnectionPermissions("affiliate_report_write");
     public static final PropertyConnectionPermissions VERIFICATION_PACKAGE_READ = new PropertyConnectionPermissions("verification_package_read");
     public static final PropertyConnectionPermissions VERIFICATION_REQUEST_READ = new PropertyConnectionPermissions("verification_request_read");
     public static final PropertyConnectionPermissions VERIFICATION_REQUEST_WRITE = new PropertyConnectionPermissions("verification_request_write");
@@ -676,6 +684,14 @@ public class PropertyConnectionPermissions {
         map.put("commerce_return_write", COMMERCE_RETURN_WRITE);
         map.put("commerce_availability_read", COMMERCE_AVAILABILITY_READ);
         map.put("commerce_availability_write", COMMERCE_AVAILABILITY_WRITE);
+        map.put("affiliate_partner_read", AFFILIATE_PARTNER_READ);
+        map.put("affiliate_partner_write", AFFILIATE_PARTNER_WRITE);
+        map.put("affiliate_program_read", AFFILIATE_PROGRAM_READ);
+        map.put("affiliate_program_write", AFFILIATE_PROGRAM_WRITE);
+        map.put("affiliate_conversion_read", AFFILIATE_CONVERSION_READ);
+        map.put("affiliate_conversion_write", AFFILIATE_CONVERSION_WRITE);
+        map.put("affiliate_report_read", AFFILIATE_REPORT_READ);
+        map.put("affiliate_report_write", AFFILIATE_REPORT_WRITE);
         map.put("verification_package_read", VERIFICATION_PACKAGE_READ);
         map.put("verification_request_read", VERIFICATION_REQUEST_READ);
         map.put("verification_request_write", VERIFICATION_REQUEST_WRITE);
@@ -1179,6 +1195,14 @@ public class PropertyConnectionPermissions {
         map.put("commerce_return_write", PropertyConnectionPermissionsEnum.COMMERCE_RETURN_WRITE);
         map.put("commerce_availability_read", PropertyConnectionPermissionsEnum.COMMERCE_AVAILABILITY_READ);
         map.put("commerce_availability_write", PropertyConnectionPermissionsEnum.COMMERCE_AVAILABILITY_WRITE);
+        map.put("affiliate_partner_read", PropertyConnectionPermissionsEnum.AFFILIATE_PARTNER_READ);
+        map.put("affiliate_partner_write", PropertyConnectionPermissionsEnum.AFFILIATE_PARTNER_WRITE);
+        map.put("affiliate_program_read", PropertyConnectionPermissionsEnum.AFFILIATE_PROGRAM_READ);
+        map.put("affiliate_program_write", PropertyConnectionPermissionsEnum.AFFILIATE_PROGRAM_WRITE);
+        map.put("affiliate_conversion_read", PropertyConnectionPermissionsEnum.AFFILIATE_CONVERSION_READ);
+        map.put("affiliate_conversion_write", PropertyConnectionPermissionsEnum.AFFILIATE_CONVERSION_WRITE);
+        map.put("affiliate_report_read", PropertyConnectionPermissionsEnum.AFFILIATE_REPORT_READ);
+        map.put("affiliate_report_write", PropertyConnectionPermissionsEnum.AFFILIATE_REPORT_WRITE);
         map.put("verification_package_read", PropertyConnectionPermissionsEnum.VERIFICATION_PACKAGE_READ);
         map.put("verification_request_read", PropertyConnectionPermissionsEnum.VERIFICATION_REQUEST_READ);
         map.put("verification_request_write", PropertyConnectionPermissionsEnum.VERIFICATION_REQUEST_WRITE);
@@ -1683,6 +1707,14 @@ public class PropertyConnectionPermissions {
         COMMERCE_RETURN_WRITE("commerce_return_write"),
         COMMERCE_AVAILABILITY_READ("commerce_availability_read"),
         COMMERCE_AVAILABILITY_WRITE("commerce_availability_write"),
+        AFFILIATE_PARTNER_READ("affiliate_partner_read"),
+        AFFILIATE_PARTNER_WRITE("affiliate_partner_write"),
+        AFFILIATE_PROGRAM_READ("affiliate_program_read"),
+        AFFILIATE_PROGRAM_WRITE("affiliate_program_write"),
+        AFFILIATE_CONVERSION_READ("affiliate_conversion_read"),
+        AFFILIATE_CONVERSION_WRITE("affiliate_conversion_write"),
+        AFFILIATE_REPORT_READ("affiliate_report_read"),
+        AFFILIATE_REPORT_WRITE("affiliate_report_write"),
         VERIFICATION_PACKAGE_READ("verification_package_read"),
         VERIFICATION_REQUEST_READ("verification_request_read"),
         VERIFICATION_REQUEST_WRITE("verification_request_write"),

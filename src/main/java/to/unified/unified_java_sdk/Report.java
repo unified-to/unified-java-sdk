@@ -13,6 +13,9 @@ import to.unified.unified_java_sdk.models.operations.GetHealthcareReportResponse
 import to.unified.unified_java_sdk.models.operations.ListAdsReportsRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsReportsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListAdsReportsResponse;
+import to.unified.unified_java_sdk.models.operations.ListAffiliateReportsRequest;
+import to.unified.unified_java_sdk.models.operations.ListAffiliateReportsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListAffiliateReportsResponse;
 import to.unified.unified_java_sdk.models.operations.ListAnalyticsReportsRequest;
 import to.unified.unified_java_sdk.models.operations.ListAnalyticsReportsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListAnalyticsReportsResponse;
@@ -24,6 +27,7 @@ import to.unified.unified_java_sdk.models.operations.ListMartechReportsRequestBu
 import to.unified.unified_java_sdk.models.operations.ListMartechReportsResponse;
 import to.unified.unified_java_sdk.operations.GetHealthcareReport;
 import to.unified.unified_java_sdk.operations.ListAdsReports;
+import to.unified.unified_java_sdk.operations.ListAffiliateReports;
 import to.unified.unified_java_sdk.operations.ListAnalyticsReports;
 import to.unified.unified_java_sdk.operations.ListHealthcareReports;
 import to.unified.unified_java_sdk.operations.ListMartechReports;
@@ -145,6 +149,61 @@ public class Report {
     public ListAdsReportsResponse listAdsReports(@Nonnull ListAdsReportsRequest request, @Nullable Options options) {
         RequestOperation<ListAdsReportsRequest, ListAdsReportsResponse> operation
               = new ListAdsReports.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * List all reports
+     * 
+     * <p>Returns a list of AffiliateReports. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The call builder
+     */
+    public ListAffiliateReportsRequestBuilder listAffiliateReports() {
+        return new ListAffiliateReportsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all reports
+     * 
+     * <p>Returns a list of AffiliateReports. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListAffiliateReportsResponse listAffiliateReports(@Nonnull ListAffiliateReportsRequest request) {
+        return listAffiliateReports(request, null);
+    }
+
+    /**
+     * List all reports
+     * 
+     * <p>Returns a list of AffiliateReports. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListAffiliateReportsResponse listAffiliateReports(@Nonnull ListAffiliateReportsRequest request, @Nullable Options options) {
+        RequestOperation<ListAffiliateReportsRequest, ListAffiliateReportsResponse> operation
+              = new ListAffiliateReports.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

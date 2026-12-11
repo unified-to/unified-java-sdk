@@ -95,6 +95,14 @@ public class AsyncUnifiedTo {
 
     private final AsyncTarget target;
 
+    private final AsyncAffiliate affiliate;
+
+    private final AsyncConversion conversion;
+
+    private final AsyncPartner partner;
+
+    private final AsyncProgram program;
+
     private final AsyncAnalytics analytics;
 
     private final AsyncEvent event;
@@ -679,6 +687,22 @@ public class AsyncUnifiedTo {
 
     public AsyncTarget target() {
         return target;
+    }
+
+    public AsyncAffiliate affiliate() {
+        return affiliate;
+    }
+
+    public AsyncConversion conversion() {
+        return conversion;
+    }
+
+    public AsyncPartner partner() {
+        return partner;
+    }
+
+    public AsyncProgram program() {
+        return program;
     }
 
     public AsyncAnalytics analytics() {
@@ -1572,6 +1596,10 @@ public class AsyncUnifiedTo {
         this.promoted = new AsyncPromoted(syncSDK.promoted(), sdkConfiguration);
         this.report = new AsyncReport(syncSDK.report(), sdkConfiguration);
         this.target = new AsyncTarget(syncSDK.target(), sdkConfiguration);
+        this.affiliate = new AsyncAffiliate(syncSDK.affiliate(), sdkConfiguration);
+        this.conversion = new AsyncConversion(syncSDK.conversion(), sdkConfiguration);
+        this.partner = new AsyncPartner(syncSDK.partner(), sdkConfiguration);
+        this.program = new AsyncProgram(syncSDK.program(), sdkConfiguration);
         this.analytics = new AsyncAnalytics(syncSDK.analytics(), sdkConfiguration);
         this.event = new AsyncEvent(syncSDK.event(), sdkConfiguration);
         this.property = new AsyncProperty(syncSDK.property(), sdkConfiguration);

@@ -69,6 +69,14 @@ public class AccountingVendorcredit {
     private String currency;
 
     /**
+     * Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+     * format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("delivered_at")
+    private OffsetDateTime deliveredAt;
+
+    /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -79,6 +87,14 @@ public class AccountingVendorcredit {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
     private String id;
+
+    /**
+     * Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 /
+     * YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("issued_at")
+    private OffsetDateTime issuedAt;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -112,6 +128,20 @@ public class AccountingVendorcredit {
     @JsonProperty("raw")
     private Map<String, Object> raw;
 
+    /**
+     * End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("service_end_at")
+    private OffsetDateTime serviceEndAt;
+
+    /**
+     * Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("service_start_at")
+    private OffsetDateTime serviceStartAt;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("status")
@@ -139,14 +169,18 @@ public class AccountingVendorcredit {
             @JsonProperty("contact_id") @Nullable String contactId,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("currency") @Nullable String currency,
+            @JsonProperty("delivered_at") @Nullable OffsetDateTime deliveredAt,
             @JsonProperty("due_at") @Nullable OffsetDateTime dueAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("issued_at") @Nullable OffsetDateTime issuedAt,
             @JsonProperty("lineitems") @Nullable List<AccountingLineitem> lineitems,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("organization_id") @Nullable String organizationId,
             @JsonProperty("posted_at") @Nullable OffsetDateTime postedAt,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
+            @JsonProperty("service_end_at") @Nullable OffsetDateTime serviceEndAt,
+            @JsonProperty("service_start_at") @Nullable OffsetDateTime serviceStartAt,
             @JsonProperty("status") @Nullable AccountingVendorcreditStatus status,
             @JsonProperty("total_amount") @Nullable Double totalAmount,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt) {
@@ -158,14 +192,18 @@ public class AccountingVendorcredit {
         this.contactId = contactId;
         this.createdAt = createdAt;
         this.currency = currency;
+        this.deliveredAt = deliveredAt;
         this.dueAt = dueAt;
         this.id = id;
+        this.issuedAt = issuedAt;
         this.lineitems = lineitems;
         this.metadata = metadata;
         this.notes = notes;
         this.organizationId = organizationId;
         this.postedAt = postedAt;
         this.raw = raw;
+        this.serviceEndAt = serviceEndAt;
+        this.serviceStartAt = serviceStartAt;
         this.status = status;
         this.totalAmount = totalAmount;
         this.updatedAt = updatedAt;
@@ -178,7 +216,8 @@ public class AccountingVendorcredit {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null, null,
+            null, null);
     }
 
     /**
@@ -226,6 +265,14 @@ public class AccountingVendorcredit {
     }
 
     /**
+     * Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+     * format)
+     */
+    public Optional<OffsetDateTime> deliveredAt() {
+        return Optional.ofNullable(this.deliveredAt);
+    }
+
+    /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
     public Optional<OffsetDateTime> dueAt() {
@@ -234,6 +281,14 @@ public class AccountingVendorcredit {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 /
+     * YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> issuedAt() {
+        return Optional.ofNullable(this.issuedAt);
     }
 
     public Optional<List<AccountingLineitem>> lineitems() {
@@ -261,6 +316,20 @@ public class AccountingVendorcredit {
 
     public Optional<Map<String, Object>> raw() {
         return Optional.ofNullable(this.raw);
+    }
+
+    /**
+     * End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> serviceEndAt() {
+        return Optional.ofNullable(this.serviceEndAt);
+    }
+
+    /**
+     * Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> serviceStartAt() {
+        return Optional.ofNullable(this.serviceStartAt);
     }
 
     public Optional<AccountingVendorcreditStatus> status() {
@@ -344,6 +413,16 @@ public class AccountingVendorcredit {
 
 
     /**
+     * Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+     * format)
+     */
+    public AccountingVendorcredit withDeliveredAt(@Nullable OffsetDateTime deliveredAt) {
+        this.deliveredAt = deliveredAt;
+        return this;
+    }
+
+
+    /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
     public AccountingVendorcredit withDueAt(@Nullable OffsetDateTime dueAt) {
@@ -354,6 +433,16 @@ public class AccountingVendorcredit {
 
     public AccountingVendorcredit withId(@Nullable String id) {
         this.id = id;
+        return this;
+    }
+
+
+    /**
+     * Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 /
+     * YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public AccountingVendorcredit withIssuedAt(@Nullable OffsetDateTime issuedAt) {
+        this.issuedAt = issuedAt;
         return this;
     }
 
@@ -397,6 +486,24 @@ public class AccountingVendorcredit {
     }
 
 
+    /**
+     * End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public AccountingVendorcredit withServiceEndAt(@Nullable OffsetDateTime serviceEndAt) {
+        this.serviceEndAt = serviceEndAt;
+        return this;
+    }
+
+
+    /**
+     * Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public AccountingVendorcredit withServiceStartAt(@Nullable OffsetDateTime serviceStartAt) {
+        this.serviceStartAt = serviceStartAt;
+        return this;
+    }
+
+
     public AccountingVendorcredit withStatus(@Nullable AccountingVendorcreditStatus status) {
         this.status = status;
         return this;
@@ -436,14 +543,18 @@ public class AccountingVendorcredit {
             Utils.enhancedDeepEquals(this.contactId, other.contactId) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
+            Utils.enhancedDeepEquals(this.deliveredAt, other.deliveredAt) &&
             Utils.enhancedDeepEquals(this.dueAt, other.dueAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.issuedAt, other.issuedAt) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
             Utils.enhancedDeepEquals(this.postedAt, other.postedAt) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
+            Utils.enhancedDeepEquals(this.serviceEndAt, other.serviceEndAt) &&
+            Utils.enhancedDeepEquals(this.serviceStartAt, other.serviceStartAt) &&
             Utils.enhancedDeepEquals(this.status, other.status) &&
             Utils.enhancedDeepEquals(this.totalAmount, other.totalAmount) &&
             Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt);
@@ -454,11 +565,12 @@ public class AccountingVendorcredit {
         return Utils.enhancedHash(
             accountId, applications, applyAmount,
             balanceAmount, billId, contactId,
-            createdAt, currency, dueAt,
-            id, lineitems, metadata,
-            notes, organizationId, postedAt,
-            raw, status, totalAmount,
-            updatedAt);
+            createdAt, currency, deliveredAt,
+            dueAt, id, issuedAt,
+            lineitems, metadata, notes,
+            organizationId, postedAt, raw,
+            serviceEndAt, serviceStartAt, status,
+            totalAmount, updatedAt);
     }
     
     @Override
@@ -472,14 +584,18 @@ public class AccountingVendorcredit {
                 "contactId", contactId,
                 "createdAt", createdAt,
                 "currency", currency,
+                "deliveredAt", deliveredAt,
                 "dueAt", dueAt,
                 "id", id,
+                "issuedAt", issuedAt,
                 "lineitems", lineitems,
                 "metadata", metadata,
                 "notes", notes,
                 "organizationId", organizationId,
                 "postedAt", postedAt,
                 "raw", raw,
+                "serviceEndAt", serviceEndAt,
+                "serviceStartAt", serviceStartAt,
                 "status", status,
                 "totalAmount", totalAmount,
                 "updatedAt", updatedAt);
@@ -504,9 +620,13 @@ public class AccountingVendorcredit {
 
         private String currency;
 
+        private OffsetDateTime deliveredAt;
+
         private OffsetDateTime dueAt;
 
         private String id;
+
+        private OffsetDateTime issuedAt;
 
         private List<AccountingLineitem> lineitems;
 
@@ -519,6 +639,10 @@ public class AccountingVendorcredit {
         private OffsetDateTime postedAt;
 
         private Map<String, Object> raw;
+
+        private OffsetDateTime serviceEndAt;
+
+        private OffsetDateTime serviceStartAt;
 
         private AccountingVendorcreditStatus status;
 
@@ -583,6 +707,15 @@ public class AccountingVendorcredit {
         }
 
         /**
+         * Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+         * format)
+         */
+        public Builder deliveredAt(@Nullable OffsetDateTime deliveredAt) {
+            this.deliveredAt = deliveredAt;
+            return this;
+        }
+
+        /**
          * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
          */
         public Builder dueAt(@Nullable OffsetDateTime dueAt) {
@@ -592,6 +725,15 @@ public class AccountingVendorcredit {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 /
+         * YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder issuedAt(@Nullable OffsetDateTime issuedAt) {
+            this.issuedAt = issuedAt;
             return this;
         }
 
@@ -628,6 +770,22 @@ public class AccountingVendorcredit {
             return this;
         }
 
+        /**
+         * End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder serviceEndAt(@Nullable OffsetDateTime serviceEndAt) {
+            this.serviceEndAt = serviceEndAt;
+            return this;
+        }
+
+        /**
+         * Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder serviceStartAt(@Nullable OffsetDateTime serviceStartAt) {
+            this.serviceStartAt = serviceStartAt;
+            return this;
+        }
+
         public Builder status(@Nullable AccountingVendorcreditStatus status) {
             this.status = status;
             return this;
@@ -650,11 +808,12 @@ public class AccountingVendorcredit {
             return new AccountingVendorcredit(
                 accountId, applications, applyAmount,
                 balanceAmount, billId, contactId,
-                createdAt, currency, dueAt,
-                id, lineitems, metadata,
-                notes, organizationId, postedAt,
-                raw, status, totalAmount,
-                updatedAt);
+                createdAt, currency, deliveredAt,
+                dueAt, id, issuedAt,
+                lineitems, metadata, notes,
+                organizationId, postedAt, raw,
+                serviceEndAt, serviceStartAt, status,
+                totalAmount, updatedAt);
         }
 
     }

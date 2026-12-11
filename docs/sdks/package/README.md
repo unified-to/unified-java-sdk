@@ -50,7 +50,7 @@ public class Application {
                     .description("Urbs tergiversatio admitto summa accusator.")
                     .hasRedirectUrl(true)
                     .hasTargetUrl(false)
-                    .id("fdee9cfb-235c-4d1b-b797-4bd31a065fdb")
+                    .id("7b26d4f1-05fd-4416-affb-53cb673cb6f4")
                     .infoUrl("https://unkempt-habit.net")
                     .integrationTypes(List.of(
                         "tabesco"))
@@ -62,7 +62,7 @@ public class Application {
                     .regions(List.of())
                     .tags(List.of(
                         "eos"))
-                    .updatedAt(OffsetDateTime.parse("2023-10-06T04:38:38.521Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-06T10:41:54.850Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -361,7 +361,7 @@ public class Application {
                     .description("Urbs tergiversatio admitto summa accusator.")
                     .hasRedirectUrl(true)
                     .hasTargetUrl(false)
-                    .id("db39dcf6-900f-4bb2-ab84-10f3336f2c81")
+                    .id("cd241690-8663-4c97-a02a-33fe2718baa5")
                     .infoUrl("https://unkempt-habit.net")
                     .integrationTypes(List.of(
                         "tabesco"))
@@ -373,7 +373,7 @@ public class Application {
                     .regions(List.of())
                     .tags(List.of(
                         "eos"))
-                    .updatedAt(OffsetDateTime.parse("2023-10-06T04:38:38.523Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-06T10:41:54.852Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -499,7 +499,7 @@ public class Application {
                     .description("Urbs tergiversatio admitto summa accusator.")
                     .hasRedirectUrl(true)
                     .hasTargetUrl(false)
-                    .id("db39dcf6-900f-4bb2-ab84-10f3336f2c81")
+                    .id("cd241690-8663-4c97-a02a-33fe2718baa5")
                     .infoUrl("https://unkempt-habit.net")
                     .integrationTypes(List.of(
                         "tabesco"))
@@ -511,7 +511,7 @@ public class Application {
                     .regions(List.of())
                     .tags(List.of(
                         "eos"))
-                    .updatedAt(OffsetDateTime.parse("2023-10-06T04:38:38.523Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-06T10:41:54.852Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

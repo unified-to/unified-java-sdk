@@ -130,6 +130,27 @@ public class AccountingLineitem {
     @JsonProperty("refunded_at")
     private OffsetDateTime refundedAt;
 
+    /**
+     * End of the period this line covers (EN 16931 BT-135) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("service_end_at")
+    private OffsetDateTime serviceEndAt;
+
+    /**
+     * Start of the period this line covers (EN 16931 BT-134) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("service_start_at")
+    private OffsetDateTime serviceStartAt;
+
+    /**
+     * Line amount before tax, after the line discount
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("sub_total_amount")
+    private Double subTotalAmount;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("tax_amount")
@@ -185,6 +206,9 @@ public class AccountingLineitem {
             @JsonProperty("project_id") @Nullable String projectId,
             @JsonProperty("refund_amount") @Nullable Double refundAmount,
             @JsonProperty("refunded_at") @Nullable OffsetDateTime refundedAt,
+            @JsonProperty("service_end_at") @Nullable OffsetDateTime serviceEndAt,
+            @JsonProperty("service_start_at") @Nullable OffsetDateTime serviceStartAt,
+            @JsonProperty("sub_total_amount") @Nullable Double subTotalAmount,
             @JsonProperty("tax_amount") @Nullable Double taxAmount,
             @JsonProperty("taxrate_id") @Nullable String taxrateId,
             @JsonProperty("total_amount") @Nullable Double totalAmount,
@@ -210,6 +234,9 @@ public class AccountingLineitem {
         this.projectId = projectId;
         this.refundAmount = refundAmount;
         this.refundedAt = refundedAt;
+        this.serviceEndAt = serviceEndAt;
+        this.serviceStartAt = serviceStartAt;
+        this.subTotalAmount = subTotalAmount;
         this.taxAmount = taxAmount;
         this.taxrateId = taxrateId;
         this.totalAmount = totalAmount;
@@ -220,6 +247,7 @@ public class AccountingLineitem {
     
     public AccountingLineitem() {
         this(null, null, null,
+            null, null, null,
             null, null, null,
             null, null, null,
             null, null, null,
@@ -328,6 +356,27 @@ public class AccountingLineitem {
      */
     public Optional<OffsetDateTime> refundedAt() {
         return Optional.ofNullable(this.refundedAt);
+    }
+
+    /**
+     * End of the period this line covers (EN 16931 BT-135) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> serviceEndAt() {
+        return Optional.ofNullable(this.serviceEndAt);
+    }
+
+    /**
+     * Start of the period this line covers (EN 16931 BT-134) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> serviceStartAt() {
+        return Optional.ofNullable(this.serviceStartAt);
+    }
+
+    /**
+     * Line amount before tax, after the line discount
+     */
+    public Optional<Double> subTotalAmount() {
+        return Optional.ofNullable(this.subTotalAmount);
     }
 
     public Optional<Double> taxAmount() {
@@ -503,6 +552,33 @@ public class AccountingLineitem {
     }
 
 
+    /**
+     * End of the period this line covers (EN 16931 BT-135) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public AccountingLineitem withServiceEndAt(@Nullable OffsetDateTime serviceEndAt) {
+        this.serviceEndAt = serviceEndAt;
+        return this;
+    }
+
+
+    /**
+     * Start of the period this line covers (EN 16931 BT-134) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public AccountingLineitem withServiceStartAt(@Nullable OffsetDateTime serviceStartAt) {
+        this.serviceStartAt = serviceStartAt;
+        return this;
+    }
+
+
+    /**
+     * Line amount before tax, after the line discount
+     */
+    public AccountingLineitem withSubTotalAmount(@Nullable Double subTotalAmount) {
+        this.subTotalAmount = subTotalAmount;
+        return this;
+    }
+
+
     public AccountingLineitem withTaxAmount(@Nullable Double taxAmount) {
         this.taxAmount = taxAmount;
         return this;
@@ -574,6 +650,9 @@ public class AccountingLineitem {
             Utils.enhancedDeepEquals(this.projectId, other.projectId) &&
             Utils.enhancedDeepEquals(this.refundAmount, other.refundAmount) &&
             Utils.enhancedDeepEquals(this.refundedAt, other.refundedAt) &&
+            Utils.enhancedDeepEquals(this.serviceEndAt, other.serviceEndAt) &&
+            Utils.enhancedDeepEquals(this.serviceStartAt, other.serviceStartAt) &&
+            Utils.enhancedDeepEquals(this.subTotalAmount, other.subTotalAmount) &&
             Utils.enhancedDeepEquals(this.taxAmount, other.taxAmount) &&
             Utils.enhancedDeepEquals(this.taxrateId, other.taxrateId) &&
             Utils.enhancedDeepEquals(this.totalAmount, other.totalAmount) &&
@@ -591,7 +670,8 @@ public class AccountingLineitem {
             itemDescription, itemId, itemName,
             itemSku, itemVariants, locations,
             notes, projectId, refundAmount,
-            refundedAt, taxAmount, taxrateId,
+            refundedAt, serviceEndAt, serviceStartAt,
+            subTotalAmount, taxAmount, taxrateId,
             totalAmount, unitAmount, unitQuantity,
             updatedAt);
     }
@@ -618,6 +698,9 @@ public class AccountingLineitem {
                 "projectId", projectId,
                 "refundAmount", refundAmount,
                 "refundedAt", refundedAt,
+                "serviceEndAt", serviceEndAt,
+                "serviceStartAt", serviceStartAt,
+                "subTotalAmount", subTotalAmount,
                 "taxAmount", taxAmount,
                 "taxrateId", taxrateId,
                 "totalAmount", totalAmount,
@@ -666,6 +749,12 @@ public class AccountingLineitem {
         private Double refundAmount;
 
         private OffsetDateTime refundedAt;
+
+        private OffsetDateTime serviceEndAt;
+
+        private OffsetDateTime serviceStartAt;
+
+        private Double subTotalAmount;
 
         private Double taxAmount;
 
@@ -802,6 +891,30 @@ public class AccountingLineitem {
             return this;
         }
 
+        /**
+         * End of the period this line covers (EN 16931 BT-135) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder serviceEndAt(@Nullable OffsetDateTime serviceEndAt) {
+            this.serviceEndAt = serviceEndAt;
+            return this;
+        }
+
+        /**
+         * Start of the period this line covers (EN 16931 BT-134) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder serviceStartAt(@Nullable OffsetDateTime serviceStartAt) {
+            this.serviceStartAt = serviceStartAt;
+            return this;
+        }
+
+        /**
+         * Line amount before tax, after the line discount
+         */
+        public Builder subTotalAmount(@Nullable Double subTotalAmount) {
+            this.subTotalAmount = subTotalAmount;
+            return this;
+        }
+
         public Builder taxAmount(@Nullable Double taxAmount) {
             this.taxAmount = taxAmount;
             return this;
@@ -846,7 +959,8 @@ public class AccountingLineitem {
                 itemDescription, itemId, itemName,
                 itemSku, itemVariants, locations,
                 notes, projectId, refundAmount,
-                refundedAt, taxAmount, taxrateId,
+                refundedAt, serviceEndAt, serviceStartAt,
+                subTotalAmount, taxAmount, taxrateId,
                 totalAmount, unitAmount, unitQuantity,
                 updatedAt);
         }

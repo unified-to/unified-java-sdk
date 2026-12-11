@@ -60,3 +60,4 @@ PropertyConnectionCategories custom = PropertyConnectionCategories.of("custom_va
 | `DMS`          | dms            |
 | `FHIR`         | fhir           |
 | `PRINTING`     | printing       |
+| `AFFILIATE`    | affiliate      |

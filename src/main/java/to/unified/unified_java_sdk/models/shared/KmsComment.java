@@ -27,7 +27,7 @@ public class KmsComment {
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("content_type")
-    private ContentType contentType;
+    private KmsCommentContentType contentType;
 
     /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -85,7 +85,7 @@ public class KmsComment {
     @JsonCreator
     public KmsComment(
             @JsonProperty("content") @Nullable String content,
-            @JsonProperty("content_type") @Nullable ContentType contentType,
+            @JsonProperty("content_type") @Nullable KmsCommentContentType contentType,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("metadata") @Nullable List<KmsPageMetadata> metadata,
@@ -119,7 +119,7 @@ public class KmsComment {
         return Optional.ofNullable(this.content);
     }
 
-    public Optional<ContentType> contentType() {
+    public Optional<KmsCommentContentType> contentType() {
         return Optional.ofNullable(this.contentType);
     }
 
@@ -182,7 +182,7 @@ public class KmsComment {
     }
 
 
-    public KmsComment withContentType(@Nullable ContentType contentType) {
+    public KmsComment withContentType(@Nullable KmsCommentContentType contentType) {
         this.contentType = contentType;
         return this;
     }
@@ -307,7 +307,7 @@ public class KmsComment {
 
         private String content;
 
-        private ContentType contentType;
+        private KmsCommentContentType contentType;
 
         private OffsetDateTime createdAt;
 
@@ -336,7 +336,7 @@ public class KmsComment {
             return this;
         }
 
-        public Builder contentType(@Nullable ContentType contentType) {
+        public Builder contentType(@Nullable KmsCommentContentType contentType) {
             this.contentType = contentType;
             return this;
         }

@@ -64,6 +64,7 @@ public class PropertyIntegrationCategories {
     public static final PropertyIntegrationCategories DMS = new PropertyIntegrationCategories("dms");
     public static final PropertyIntegrationCategories FHIR = new PropertyIntegrationCategories("fhir");
     public static final PropertyIntegrationCategories PRINTING = new PropertyIntegrationCategories("printing");
+    public static final PropertyIntegrationCategories AFFILIATE = new PropertyIntegrationCategories("affiliate");
 
     // This map will grow whenever a Color gets created with a new
     // unrecognized value (a potential memory leak if the user is not
@@ -181,6 +182,7 @@ public class PropertyIntegrationCategories {
         map.put("dms", DMS);
         map.put("fhir", FHIR);
         map.put("printing", PRINTING);
+        map.put("affiliate", AFFILIATE);
         return map;
     }
 
@@ -230,6 +232,7 @@ public class PropertyIntegrationCategories {
         map.put("dms", PropertyIntegrationCategoriesEnum.DMS);
         map.put("fhir", PropertyIntegrationCategoriesEnum.FHIR);
         map.put("printing", PropertyIntegrationCategoriesEnum.PRINTING);
+        map.put("affiliate", PropertyIntegrationCategoriesEnum.AFFILIATE);
         return map;
     }
     
@@ -279,7 +282,8 @@ public class PropertyIntegrationCategories {
         QMS("qms"),
         DMS("dms"),
         FHIR("fhir"),
-        PRINTING("printing"),;
+        PRINTING("printing"),
+        AFFILIATE("affiliate"),;
 
         private final String value;
 

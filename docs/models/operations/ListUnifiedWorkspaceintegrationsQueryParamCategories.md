@@ -57,3 +57,4 @@ ListUnifiedWorkspaceintegrationsQueryParamCategories value = ListUnifiedWorkspac
 | `DMS`          | dms            |
 | `FHIR`         | fhir           |
 | `PRINTING`     | printing       |
+| `AFFILIATE`    | affiliate      |

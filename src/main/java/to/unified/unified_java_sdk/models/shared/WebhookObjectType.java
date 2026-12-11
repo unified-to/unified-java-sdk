@@ -70,6 +70,10 @@ public class WebhookObjectType {
     public static final WebhookObjectType COMMERCE_TABLE = new WebhookObjectType("commerce_table");
     public static final WebhookObjectType COMMERCE_RETURN = new WebhookObjectType("commerce_return");
     public static final WebhookObjectType COMMERCE_AVAILABILITY = new WebhookObjectType("commerce_availability");
+    public static final WebhookObjectType AFFILIATE_PARTNER = new WebhookObjectType("affiliate_partner");
+    public static final WebhookObjectType AFFILIATE_PROGRAM = new WebhookObjectType("affiliate_program");
+    public static final WebhookObjectType AFFILIATE_CONVERSION = new WebhookObjectType("affiliate_conversion");
+    public static final WebhookObjectType AFFILIATE_REPORT = new WebhookObjectType("affiliate_report");
     public static final WebhookObjectType VERIFICATION_PACKAGE = new WebhookObjectType("verification_package");
     public static final WebhookObjectType VERIFICATION_REQUEST = new WebhookObjectType("verification_request");
     public static final WebhookObjectType ASSESSMENT_PACKAGE = new WebhookObjectType("assessment_package");
@@ -410,6 +414,10 @@ public class WebhookObjectType {
         map.put("commerce_table", COMMERCE_TABLE);
         map.put("commerce_return", COMMERCE_RETURN);
         map.put("commerce_availability", COMMERCE_AVAILABILITY);
+        map.put("affiliate_partner", AFFILIATE_PARTNER);
+        map.put("affiliate_program", AFFILIATE_PROGRAM);
+        map.put("affiliate_conversion", AFFILIATE_CONVERSION);
+        map.put("affiliate_report", AFFILIATE_REPORT);
         map.put("verification_package", VERIFICATION_PACKAGE);
         map.put("verification_request", VERIFICATION_REQUEST);
         map.put("assessment_package", ASSESSMENT_PACKAGE);
@@ -682,6 +690,10 @@ public class WebhookObjectType {
         map.put("commerce_table", WebhookObjectTypeEnum.COMMERCE_TABLE);
         map.put("commerce_return", WebhookObjectTypeEnum.COMMERCE_RETURN);
         map.put("commerce_availability", WebhookObjectTypeEnum.COMMERCE_AVAILABILITY);
+        map.put("affiliate_partner", WebhookObjectTypeEnum.AFFILIATE_PARTNER);
+        map.put("affiliate_program", WebhookObjectTypeEnum.AFFILIATE_PROGRAM);
+        map.put("affiliate_conversion", WebhookObjectTypeEnum.AFFILIATE_CONVERSION);
+        map.put("affiliate_report", WebhookObjectTypeEnum.AFFILIATE_REPORT);
         map.put("verification_package", WebhookObjectTypeEnum.VERIFICATION_PACKAGE);
         map.put("verification_request", WebhookObjectTypeEnum.VERIFICATION_REQUEST);
         map.put("assessment_package", WebhookObjectTypeEnum.ASSESSMENT_PACKAGE);
@@ -955,6 +967,10 @@ public class WebhookObjectType {
         COMMERCE_TABLE("commerce_table"),
         COMMERCE_RETURN("commerce_return"),
         COMMERCE_AVAILABILITY("commerce_availability"),
+        AFFILIATE_PARTNER("affiliate_partner"),
+        AFFILIATE_PROGRAM("affiliate_program"),
+        AFFILIATE_CONVERSION("affiliate_conversion"),
+        AFFILIATE_REPORT("affiliate_report"),
         VERIFICATION_PACKAGE("verification_package"),
         VERIFICATION_REQUEST("verification_request"),
         ASSESSMENT_PACKAGE("assessment_package"),

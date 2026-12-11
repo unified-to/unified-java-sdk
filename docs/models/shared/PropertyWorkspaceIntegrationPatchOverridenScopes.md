@@ -78,6 +78,14 @@
 | `adsPromotedRead`                    | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `adsReportRead`                      | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `adsTargetRead`                      | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `affiliateConversionRead`            | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `affiliateConversionWrite`           | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `affiliatePartnerRead`               | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `affiliatePartnerWrite`              | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `affiliateProgramRead`               | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `affiliateProgramWrite`              | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `affiliateReportRead`                | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `affiliateReportWrite`               | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `analyticsEventRead`                 | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `analyticsEventWrite`                | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `analyticsPropertyRead`              | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |

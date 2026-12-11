@@ -60,3 +60,4 @@ PropertyIntegrationCategories custom = PropertyIntegrationCategories.of("custom_
 | `DMS`          | dms            |
 | `FHIR`         | fhir           |
 | `PRINTING`     | printing       |
+| `AFFILIATE`    | affiliate      |
