@@ -45,3 +45,5 @@ PatchAdsCreativeQueryParamFields value = PatchAdsCreativeQueryParamFields.ID;
 | `LABELS`                       | labels                         |
 | `METADATA`                     | metadata                       |
 | `RAW`                          | raw                            |
+| `HEADLINES`                    | headlines                      |
+| `DESCRIPTIONS`                 | descriptions                   |

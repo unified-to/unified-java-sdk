@@ -180,6 +180,13 @@ public class HrisEmployee {
     @JsonProperty("job_id")
     private String jobId;
 
+    /**
+     * the job level or seniority, as the integration names it (eg. Junior, Senior, L3)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("job_level")
+    private String jobLevel;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("language_locale")
@@ -389,6 +396,7 @@ public class HrisEmployee {
             @JsonProperty("image_url") @Nullable String imageUrl,
             @JsonProperty("is_i9_verified") @Nullable Boolean isI9Verified,
             @JsonProperty("job_id") @Nullable String jobId,
+            @JsonProperty("job_level") @Nullable String jobLevel,
             @JsonProperty("language_locale") @Nullable String languageLocale,
             @JsonProperty("last_name") @Nullable String lastName,
             @JsonProperty("leave_end_at") @Nullable OffsetDateTime leaveEndAt,
@@ -444,6 +452,7 @@ public class HrisEmployee {
         this.imageUrl = imageUrl;
         this.isI9Verified = isI9Verified;
         this.jobId = jobId;
+        this.jobLevel = jobLevel;
         this.languageLocale = languageLocale;
         this.lastName = lastName;
         this.leaveEndAt = leaveEndAt;
@@ -495,7 +504,7 @@ public class HrisEmployee {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -646,6 +655,13 @@ public class HrisEmployee {
      */
     public Optional<String> jobId() {
         return Optional.ofNullable(this.jobId);
+    }
+
+    /**
+     * the job level or seniority, as the integration names it (eg. Junior, Senior, L3)
+     */
+    public Optional<String> jobLevel() {
+        return Optional.ofNullable(this.jobLevel);
     }
 
     public Optional<String> languageLocale() {
@@ -1020,6 +1036,15 @@ public class HrisEmployee {
     }
 
 
+    /**
+     * the job level or seniority, as the integration names it (eg. Junior, Senior, L3)
+     */
+    public HrisEmployee withJobLevel(@Nullable String jobLevel) {
+        this.jobLevel = jobLevel;
+        return this;
+    }
+
+
     public HrisEmployee withLanguageLocale(@Nullable String languageLocale) {
         this.languageLocale = languageLocale;
         return this;
@@ -1282,6 +1307,7 @@ public class HrisEmployee {
             Utils.enhancedDeepEquals(this.imageUrl, other.imageUrl) &&
             Utils.enhancedDeepEquals(this.isI9Verified, other.isI9Verified) &&
             Utils.enhancedDeepEquals(this.jobId, other.jobId) &&
+            Utils.enhancedDeepEquals(this.jobLevel, other.jobLevel) &&
             Utils.enhancedDeepEquals(this.languageLocale, other.languageLocale) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
             Utils.enhancedDeepEquals(this.leaveEndAt, other.leaveEndAt) &&
@@ -1325,17 +1351,17 @@ public class HrisEmployee {
             flsaStatus, gender, groups,
             hasMfa, hiredAt, i9VerifiedAt,
             id, imageUrl, isI9Verified,
-            jobId, languageLocale, lastName,
-            leaveEndAt, leaveStartAt, locations,
-            managerId, maritalStatus, metadata,
-            name, payFrequency, pronouns,
-            raw, rehiredAt, relationships,
-            salutation, seniorityStartedAt, serviceStartedAt,
-            ssnSin, storageQuotaAllocated, storageQuotaAvailable,
-            storageQuotaUsed, telephones, terminatedAt,
-            terminationReason, timeoffDaysTotal, timeoffDaysUsed,
-            timezone, title, updatedAt,
-            visas);
+            jobId, jobLevel, languageLocale,
+            lastName, leaveEndAt, leaveStartAt,
+            locations, managerId, maritalStatus,
+            metadata, name, payFrequency,
+            pronouns, raw, rehiredAt,
+            relationships, salutation, seniorityStartedAt,
+            serviceStartedAt, ssnSin, storageQuotaAllocated,
+            storageQuotaAvailable, storageQuotaUsed, telephones,
+            terminatedAt, terminationReason, timeoffDaysTotal,
+            timeoffDaysUsed, timezone, title,
+            updatedAt, visas);
     }
     
     @Override
@@ -1366,6 +1392,7 @@ public class HrisEmployee {
                 "imageUrl", imageUrl,
                 "isI9Verified", isI9Verified,
                 "jobId", jobId,
+                "jobLevel", jobLevel,
                 "languageLocale", languageLocale,
                 "lastName", lastName,
                 "leaveEndAt", leaveEndAt,
@@ -1450,6 +1477,8 @@ public class HrisEmployee {
         private Boolean isI9Verified;
 
         private String jobId;
+
+        private String jobLevel;
 
         private String languageLocale;
 
@@ -1690,6 +1719,14 @@ public class HrisEmployee {
             return this;
         }
 
+        /**
+         * the job level or seniority, as the integration names it (eg. Junior, Senior, L3)
+         */
+        public Builder jobLevel(@Nullable String jobLevel) {
+            this.jobLevel = jobLevel;
+            return this;
+        }
+
         public Builder languageLocale(@Nullable String languageLocale) {
             this.languageLocale = languageLocale;
             return this;
@@ -1897,17 +1934,17 @@ public class HrisEmployee {
                 flsaStatus, gender, groups,
                 hasMfa, hiredAt, i9VerifiedAt,
                 id, imageUrl, isI9Verified,
-                jobId, languageLocale, lastName,
-                leaveEndAt, leaveStartAt, locations,
-                managerId, maritalStatus, metadata,
-                name, payFrequency, pronouns,
-                raw, rehiredAt, relationships,
-                salutation, seniorityStartedAt, serviceStartedAt,
-                ssnSin, storageQuotaAllocated, storageQuotaAvailable,
-                storageQuotaUsed, telephones, terminatedAt,
-                terminationReason, timeoffDaysTotal, timeoffDaysUsed,
-                timezone, title, updatedAt,
-                visas);
+                jobId, jobLevel, languageLocale,
+                lastName, leaveEndAt, leaveStartAt,
+                locations, managerId, maritalStatus,
+                metadata, name, payFrequency,
+                pronouns, raw, rehiredAt,
+                relationships, salutation, seniorityStartedAt,
+                serviceStartedAt, ssnSin, storageQuotaAllocated,
+                storageQuotaAvailable, storageQuotaUsed, telephones,
+                terminatedAt, terminationReason, timeoffDaysTotal,
+                timeoffDaysUsed, timezone, title,
+                updatedAt, visas);
         }
 
     }

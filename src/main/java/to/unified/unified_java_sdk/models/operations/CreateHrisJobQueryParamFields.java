@@ -24,6 +24,7 @@ public enum CreateHrisJobQueryParamFields {
     USERS("users"),
     COMPENSATION("compensation"),
     METADATA("metadata"),
+    JOB_LEVEL("job_level"),
     RAW("raw");
 
     @JsonValue

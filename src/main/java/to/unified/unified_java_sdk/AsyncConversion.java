@@ -8,14 +8,38 @@ import static to.unified.unified_java_sdk.operations.Operations.AsyncRequestOper
 import jakarta.annotation.Nonnull;
 import jakarta.annotation.Nullable;
 import java.util.concurrent.CompletableFuture;
+import to.unified.unified_java_sdk.models.operations.CreateAdsConversionRequest;
+import to.unified.unified_java_sdk.models.operations.GetAdsConversionRequest;
 import to.unified.unified_java_sdk.models.operations.GetAffiliateConversionRequest;
+import to.unified.unified_java_sdk.models.operations.ListAdsConversionsRequest;
 import to.unified.unified_java_sdk.models.operations.ListAffiliateConversionsRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsConversionRequest;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsConversionRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsConversionRequest;
+import to.unified.unified_java_sdk.models.operations.async.CreateAdsConversionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreateAdsConversionResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetAdsConversionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetAdsConversionResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetAffiliateConversionRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetAffiliateConversionResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListAdsConversionsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListAdsConversionsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListAffiliateConversionsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListAffiliateConversionsResponse;
+import to.unified.unified_java_sdk.models.operations.async.PatchAdsConversionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.PatchAdsConversionResponse;
+import to.unified.unified_java_sdk.models.operations.async.RemoveAdsConversionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.RemoveAdsConversionResponse;
+import to.unified.unified_java_sdk.models.operations.async.UpdateAdsConversionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.UpdateAdsConversionResponse;
+import to.unified.unified_java_sdk.operations.CreateAdsConversion;
+import to.unified.unified_java_sdk.operations.GetAdsConversion;
 import to.unified.unified_java_sdk.operations.GetAffiliateConversion;
+import to.unified.unified_java_sdk.operations.ListAdsConversions;
 import to.unified.unified_java_sdk.operations.ListAffiliateConversions;
+import to.unified.unified_java_sdk.operations.PatchAdsConversion;
+import to.unified.unified_java_sdk.operations.RemoveAdsConversion;
+import to.unified.unified_java_sdk.operations.UpdateAdsConversion;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
 
@@ -37,6 +61,92 @@ public class AsyncConversion {
      */
     public Conversion sync() {
         return syncSDK;
+    }
+
+
+    /**
+     * Create a conversion
+     * 
+     * <p>Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are
+     * mapped to the provider's API. Returns the created AdsConversion.
+     * 
+     * @return The async call builder
+     */
+    public CreateAdsConversionRequestBuilder createAdsConversion() {
+        return new CreateAdsConversionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a conversion
+     * 
+     * <p>Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are
+     * mapped to the provider's API. Returns the created AdsConversion.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreateAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<CreateAdsConversionResponse> createAdsConversion(@Nonnull CreateAdsConversionRequest request) {
+        return createAdsConversion(request, null);
+    }
+
+    /**
+     * Create a conversion
+     * 
+     * <p>Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are
+     * mapped to the provider's API. Returns the created AdsConversion.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreateAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<CreateAdsConversionResponse> createAdsConversion(@Nonnull CreateAdsConversionRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreateAdsConversionRequest, CreateAdsConversionResponse> operation
+              = new CreateAdsConversion.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Retrieve a conversion
+     * 
+     * <p>Retrieves a single AdsConversion by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The async call builder
+     */
+    public GetAdsConversionRequestBuilder getAdsConversion() {
+        return new GetAdsConversionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a conversion
+     * 
+     * <p>Retrieves a single AdsConversion by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<GetAdsConversionResponse> getAdsConversion(@Nonnull GetAdsConversionRequest request) {
+        return getAdsConversion(request, null);
+    }
+
+    /**
+     * Retrieve a conversion
+     * 
+     * <p>Retrieves a single AdsConversion by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<GetAdsConversionResponse> getAdsConversion(@Nonnull GetAdsConversionRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetAdsConversionRequest, GetAdsConversionResponse> operation
+              = new GetAdsConversion.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
     }
 
 
@@ -78,6 +188,61 @@ public class AsyncConversion {
     public CompletableFuture<GetAffiliateConversionResponse> getAffiliateConversion(@Nonnull GetAffiliateConversionRequest request, @Nullable Options options) {
         AsyncRequestOperation<GetAffiliateConversionRequest, GetAffiliateConversionResponse> operation
               = new GetAffiliateConversion.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * List all conversions
+     * 
+     * <p>Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListAdsConversionsRequestBuilder listAdsConversions() {
+        return new ListAdsConversionsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all conversions
+     * 
+     * <p>Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListAdsConversionsResponse>} - The async response
+     */
+    public CompletableFuture<ListAdsConversionsResponse> listAdsConversions(@Nonnull ListAdsConversionsRequest request) {
+        return listAdsConversions(request, null);
+    }
+
+    /**
+     * List all conversions
+     * 
+     * <p>Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListAdsConversionsResponse>} - The async response
+     */
+    public CompletableFuture<ListAdsConversionsResponse> listAdsConversions(@Nonnull ListAdsConversionsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListAdsConversionsRequest, ListAdsConversionsResponse> operation
+              = new ListAdsConversions.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -133,6 +298,132 @@ public class AsyncConversion {
     public CompletableFuture<ListAffiliateConversionsResponse> listAffiliateConversions(@Nonnull ListAffiliateConversionsRequest request, @Nullable Options options) {
         AsyncRequestOperation<ListAffiliateConversionsRequest, ListAffiliateConversionsResponse> operation
               = new ListAffiliateConversions.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @return The async call builder
+     */
+    public PatchAdsConversionRequestBuilder patchAdsConversion() {
+        return new PatchAdsConversionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<PatchAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<PatchAdsConversionResponse> patchAdsConversion(@Nonnull PatchAdsConversionRequest request) {
+        return patchAdsConversion(request, null);
+    }
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<PatchAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<PatchAdsConversionResponse> patchAdsConversion(@Nonnull PatchAdsConversionRequest request, @Nullable Options options) {
+        AsyncRequestOperation<PatchAdsConversionRequest, PatchAdsConversionResponse> operation
+              = new PatchAdsConversion.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Remove a conversion
+     * 
+     * <p>Deletes the AdsConversion identified by `id`.
+     * 
+     * @return The async call builder
+     */
+    public RemoveAdsConversionRequestBuilder removeAdsConversion() {
+        return new RemoveAdsConversionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a conversion
+     * 
+     * <p>Deletes the AdsConversion identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<RemoveAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<RemoveAdsConversionResponse> removeAdsConversion(@Nonnull RemoveAdsConversionRequest request) {
+        return removeAdsConversion(request, null);
+    }
+
+    /**
+     * Remove a conversion
+     * 
+     * <p>Deletes the AdsConversion identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<RemoveAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<RemoveAdsConversionResponse> removeAdsConversion(@Nonnull RemoveAdsConversionRequest request, @Nullable Options options) {
+        AsyncRequestOperation<RemoveAdsConversionRequest, RemoveAdsConversionResponse> operation
+              = new RemoveAdsConversion.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @return The async call builder
+     */
+    public UpdateAdsConversionRequestBuilder updateAdsConversion() {
+        return new UpdateAdsConversionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<UpdateAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<UpdateAdsConversionResponse> updateAdsConversion(@Nonnull UpdateAdsConversionRequest request) {
+        return updateAdsConversion(request, null);
+    }
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<UpdateAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<UpdateAdsConversionResponse> updateAdsConversion(@Nonnull UpdateAdsConversionRequest request, @Nullable Options options) {
+        AsyncRequestOperation<UpdateAdsConversionRequest, UpdateAdsConversionResponse> operation
+              = new UpdateAdsConversion.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

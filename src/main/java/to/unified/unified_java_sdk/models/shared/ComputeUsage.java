@@ -100,7 +100,7 @@ public class ComputeUsage {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("unit")
-    private Unit unit;
+    private ComputeUsageUnit unit;
 
     /**
      * When the usage record was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -122,7 +122,7 @@ public class ComputeUsage {
             @JsonProperty("quantity") @Nullable Double quantity,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("start_at") @Nullable OffsetDateTime startAt,
-            @JsonProperty("unit") @Nullable Unit unit,
+            @JsonProperty("unit") @Nullable ComputeUsageUnit unit,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt) {
         this.category = category;
         this.costAmount = costAmount;
@@ -224,7 +224,7 @@ public class ComputeUsage {
     /**
      * Unit of quantity
      */
-    public Optional<Unit> unit() {
+    public Optional<ComputeUsageUnit> unit() {
         return Optional.ofNullable(this.unit);
     }
 
@@ -339,7 +339,7 @@ public class ComputeUsage {
     /**
      * Unit of quantity
      */
-    public ComputeUsage withUnit(@Nullable Unit unit) {
+    public ComputeUsage withUnit(@Nullable ComputeUsageUnit unit) {
         this.unit = unit;
         return this;
     }
@@ -432,7 +432,7 @@ public class ComputeUsage {
 
         private OffsetDateTime startAt;
 
-        private Unit unit;
+        private ComputeUsageUnit unit;
 
         private OffsetDateTime updatedAt;
 
@@ -528,7 +528,7 @@ public class ComputeUsage {
         /**
          * Unit of quantity
          */
-        public Builder unit(@Nullable Unit unit) {
+        public Builder unit(@Nullable ComputeUsageUnit unit) {
             this.unit = unit;
             return this;
         }

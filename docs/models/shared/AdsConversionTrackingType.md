@@ -19,4 +19,5 @@ AdsConversionTrackingType custom = AdsConversionTrackingType.of("custom_value");
 | `FLOODLIGHT_ACTIVITY` | FLOODLIGHT_ACTIVITY   |
 | `CONVERSION_TAG`      | CONVERSION_TAG        |
 | `PIXEL`               | PIXEL                 |
+| `CONVERSION_ACTION`   | CONVERSION_ACTION     |
 | `OTHER`               | OTHER                 |

@@ -11,15 +11,23 @@ import java.util.concurrent.CompletableFuture;
 import to.unified.unified_java_sdk.models.operations.CreateAdsAssetRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsAssetRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsAssetsRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAssetRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAssetRequest;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsAssetRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsAssetResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsAssetRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsAssetResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsAssetsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsAssetsResponse;
+import to.unified.unified_java_sdk.models.operations.async.PatchAdsAssetRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.PatchAdsAssetResponse;
+import to.unified.unified_java_sdk.models.operations.async.UpdateAdsAssetRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.UpdateAdsAssetResponse;
 import to.unified.unified_java_sdk.operations.CreateAdsAsset;
 import to.unified.unified_java_sdk.operations.GetAdsAsset;
 import to.unified.unified_java_sdk.operations.ListAdsAssets;
+import to.unified.unified_java_sdk.operations.PatchAdsAsset;
+import to.unified.unified_java_sdk.operations.UpdateAdsAsset;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
 
@@ -180,6 +188,92 @@ public class AsyncAsset {
     public CompletableFuture<ListAdsAssetsResponse> listAdsAssets(@Nonnull ListAdsAssetsRequest request, @Nullable Options options) {
         AsyncRequestOperation<ListAdsAssetsRequest, ListAdsAssetsResponse> operation
               = new ListAdsAssets.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @return The async call builder
+     */
+    public PatchAdsAssetRequestBuilder patchAdsAsset() {
+        return new PatchAdsAssetRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<PatchAdsAssetResponse>} - The async response
+     */
+    public CompletableFuture<PatchAdsAssetResponse> patchAdsAsset(@Nonnull PatchAdsAssetRequest request) {
+        return patchAdsAsset(request, null);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<PatchAdsAssetResponse>} - The async response
+     */
+    public CompletableFuture<PatchAdsAssetResponse> patchAdsAsset(@Nonnull PatchAdsAssetRequest request, @Nullable Options options) {
+        AsyncRequestOperation<PatchAdsAssetRequest, PatchAdsAssetResponse> operation
+              = new PatchAdsAsset.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @return The async call builder
+     */
+    public UpdateAdsAssetRequestBuilder updateAdsAsset() {
+        return new UpdateAdsAssetRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<UpdateAdsAssetResponse>} - The async response
+     */
+    public CompletableFuture<UpdateAdsAssetResponse> updateAdsAsset(@Nonnull UpdateAdsAssetRequest request) {
+        return updateAdsAsset(request, null);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<UpdateAdsAssetResponse>} - The async response
+     */
+    public CompletableFuture<UpdateAdsAssetResponse> updateAdsAsset(@Nonnull UpdateAdsAssetRequest request, @Nullable Options options) {
+        AsyncRequestOperation<UpdateAdsAssetRequest, UpdateAdsAssetResponse> operation
+              = new UpdateAdsAsset.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

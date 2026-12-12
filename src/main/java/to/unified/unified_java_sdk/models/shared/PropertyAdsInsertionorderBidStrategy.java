@@ -32,10 +32,25 @@ public class PropertyAdsInsertionorderBidStrategy {
     @JsonProperty("fixed_bid_amount")
     private Double fixedBidAmount;
 
+    /**
+     * Portfolio (shared) bid strategy the campaign uses (Google Ads bidding_strategy id); unset for a
+     * campaign's own strategy
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("id")
+    private String id;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("max_average_cpm_bid_amount")
     private Double maxAverageCpmBidAmount;
+
+    /**
+     * Bid ceiling for automated strategies
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("max_cpc_bid_amount")
+    private Double maxCpcBidAmount;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -51,6 +66,23 @@ public class PropertyAdsInsertionorderBidStrategy {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("raise_bid_for_deals")
     private Boolean raiseBidForDeals;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("target_cpa_amount")
+    private Double targetCpaAmount;
+
+    /**
+     * 0-1
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("target_impression_share")
+    private Double targetImpressionShare;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("target_impression_share_location")
+    private PropertyAdsInsertionorderBidStrategyTargetImpressionShareLocation targetImpressionShareLocation;
 
     /**
      * Target ROAS e.g. 2.5 = 250% (Google)
@@ -77,20 +109,30 @@ public class PropertyAdsInsertionorderBidStrategy {
     public PropertyAdsInsertionorderBidStrategy(
             @JsonProperty("custom_bidding_algorithm_id") @Nullable String customBiddingAlgorithmId,
             @JsonProperty("fixed_bid_amount") @Nullable Double fixedBidAmount,
+            @JsonProperty("id") @Nullable String id,
             @JsonProperty("max_average_cpm_bid_amount") @Nullable Double maxAverageCpmBidAmount,
+            @JsonProperty("max_cpc_bid_amount") @Nullable Double maxCpcBidAmount,
             @JsonProperty("performance_goal_amount") @Nullable Double performanceGoalAmount,
             @JsonProperty("performance_goal_type") @Nullable PropertyAdsInsertionorderBidStrategyPerformanceGoalType performanceGoalType,
             @JsonProperty("raise_bid_for_deals") @Nullable Boolean raiseBidForDeals,
+            @JsonProperty("target_cpa_amount") @Nullable Double targetCpaAmount,
+            @JsonProperty("target_impression_share") @Nullable Double targetImpressionShare,
+            @JsonProperty("target_impression_share_location") @Nullable PropertyAdsInsertionorderBidStrategyTargetImpressionShareLocation targetImpressionShareLocation,
             @JsonProperty("target_roas") @Nullable Double targetRoas,
             @JsonProperty("type") @Nonnull PropertyAdsInsertionorderBidStrategyType type,
             @JsonProperty("youtube_and_partners_type") @Nullable PropertyAdsInsertionorderBidStrategyYoutubeAndPartnersType youtubeAndPartnersType,
             @JsonProperty("youtube_and_partners_value") @Nullable String youtubeAndPartnersValue) {
         this.customBiddingAlgorithmId = customBiddingAlgorithmId;
         this.fixedBidAmount = fixedBidAmount;
+        this.id = id;
         this.maxAverageCpmBidAmount = maxAverageCpmBidAmount;
+        this.maxCpcBidAmount = maxCpcBidAmount;
         this.performanceGoalAmount = performanceGoalAmount;
         this.performanceGoalType = performanceGoalType;
         this.raiseBidForDeals = raiseBidForDeals;
+        this.targetCpaAmount = targetCpaAmount;
+        this.targetImpressionShare = targetImpressionShare;
+        this.targetImpressionShareLocation = targetImpressionShareLocation;
         this.targetRoas = targetRoas;
         this.type = Optional.ofNullable(type)
             .orElseThrow(() -> new IllegalArgumentException("type cannot be null"));
@@ -102,8 +144,9 @@ public class PropertyAdsInsertionorderBidStrategy {
             @Nonnull PropertyAdsInsertionorderBidStrategyType type) {
         this(null, null, null,
             null, null, null,
-            null, type, null,
-            null);
+            null, null, null,
+            null, null, null,
+            type, null, null);
     }
 
     public Optional<String> customBiddingAlgorithmId() {
@@ -114,8 +157,23 @@ public class PropertyAdsInsertionorderBidStrategy {
         return Optional.ofNullable(this.fixedBidAmount);
     }
 
+    /**
+     * Portfolio (shared) bid strategy the campaign uses (Google Ads bidding_strategy id); unset for a
+     * campaign's own strategy
+     */
+    public Optional<String> id() {
+        return Optional.ofNullable(this.id);
+    }
+
     public Optional<Double> maxAverageCpmBidAmount() {
         return Optional.ofNullable(this.maxAverageCpmBidAmount);
+    }
+
+    /**
+     * Bid ceiling for automated strategies
+     */
+    public Optional<Double> maxCpcBidAmount() {
+        return Optional.ofNullable(this.maxCpcBidAmount);
     }
 
     public Optional<Double> performanceGoalAmount() {
@@ -128,6 +186,21 @@ public class PropertyAdsInsertionorderBidStrategy {
 
     public Optional<Boolean> raiseBidForDeals() {
         return Optional.ofNullable(this.raiseBidForDeals);
+    }
+
+    public Optional<Double> targetCpaAmount() {
+        return Optional.ofNullable(this.targetCpaAmount);
+    }
+
+    /**
+     * 0-1
+     */
+    public Optional<Double> targetImpressionShare() {
+        return Optional.ofNullable(this.targetImpressionShare);
+    }
+
+    public Optional<PropertyAdsInsertionorderBidStrategyTargetImpressionShareLocation> targetImpressionShareLocation() {
+        return Optional.ofNullable(this.targetImpressionShareLocation);
     }
 
     /**
@@ -166,8 +239,27 @@ public class PropertyAdsInsertionorderBidStrategy {
     }
 
 
+    /**
+     * Portfolio (shared) bid strategy the campaign uses (Google Ads bidding_strategy id); unset for a
+     * campaign's own strategy
+     */
+    public PropertyAdsInsertionorderBidStrategy withId(@Nullable String id) {
+        this.id = id;
+        return this;
+    }
+
+
     public PropertyAdsInsertionorderBidStrategy withMaxAverageCpmBidAmount(@Nullable Double maxAverageCpmBidAmount) {
         this.maxAverageCpmBidAmount = maxAverageCpmBidAmount;
+        return this;
+    }
+
+
+    /**
+     * Bid ceiling for automated strategies
+     */
+    public PropertyAdsInsertionorderBidStrategy withMaxCpcBidAmount(@Nullable Double maxCpcBidAmount) {
+        this.maxCpcBidAmount = maxCpcBidAmount;
         return this;
     }
 
@@ -186,6 +278,27 @@ public class PropertyAdsInsertionorderBidStrategy {
 
     public PropertyAdsInsertionorderBidStrategy withRaiseBidForDeals(@Nullable Boolean raiseBidForDeals) {
         this.raiseBidForDeals = raiseBidForDeals;
+        return this;
+    }
+
+
+    public PropertyAdsInsertionorderBidStrategy withTargetCpaAmount(@Nullable Double targetCpaAmount) {
+        this.targetCpaAmount = targetCpaAmount;
+        return this;
+    }
+
+
+    /**
+     * 0-1
+     */
+    public PropertyAdsInsertionorderBidStrategy withTargetImpressionShare(@Nullable Double targetImpressionShare) {
+        this.targetImpressionShare = targetImpressionShare;
+        return this;
+    }
+
+
+    public PropertyAdsInsertionorderBidStrategy withTargetImpressionShareLocation(@Nullable PropertyAdsInsertionorderBidStrategyTargetImpressionShareLocation targetImpressionShareLocation) {
+        this.targetImpressionShareLocation = targetImpressionShareLocation;
         return this;
     }
 
@@ -229,10 +342,15 @@ public class PropertyAdsInsertionorderBidStrategy {
         return 
             Utils.enhancedDeepEquals(this.customBiddingAlgorithmId, other.customBiddingAlgorithmId) &&
             Utils.enhancedDeepEquals(this.fixedBidAmount, other.fixedBidAmount) &&
+            Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.maxAverageCpmBidAmount, other.maxAverageCpmBidAmount) &&
+            Utils.enhancedDeepEquals(this.maxCpcBidAmount, other.maxCpcBidAmount) &&
             Utils.enhancedDeepEquals(this.performanceGoalAmount, other.performanceGoalAmount) &&
             Utils.enhancedDeepEquals(this.performanceGoalType, other.performanceGoalType) &&
             Utils.enhancedDeepEquals(this.raiseBidForDeals, other.raiseBidForDeals) &&
+            Utils.enhancedDeepEquals(this.targetCpaAmount, other.targetCpaAmount) &&
+            Utils.enhancedDeepEquals(this.targetImpressionShare, other.targetImpressionShare) &&
+            Utils.enhancedDeepEquals(this.targetImpressionShareLocation, other.targetImpressionShareLocation) &&
             Utils.enhancedDeepEquals(this.targetRoas, other.targetRoas) &&
             Utils.enhancedDeepEquals(this.type, other.type) &&
             Utils.enhancedDeepEquals(this.youtubeAndPartnersType, other.youtubeAndPartnersType) &&
@@ -242,10 +360,11 @@ public class PropertyAdsInsertionorderBidStrategy {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            customBiddingAlgorithmId, fixedBidAmount, maxAverageCpmBidAmount,
-            performanceGoalAmount, performanceGoalType, raiseBidForDeals,
-            targetRoas, type, youtubeAndPartnersType,
-            youtubeAndPartnersValue);
+            customBiddingAlgorithmId, fixedBidAmount, id,
+            maxAverageCpmBidAmount, maxCpcBidAmount, performanceGoalAmount,
+            performanceGoalType, raiseBidForDeals, targetCpaAmount,
+            targetImpressionShare, targetImpressionShareLocation, targetRoas,
+            type, youtubeAndPartnersType, youtubeAndPartnersValue);
     }
     
     @Override
@@ -253,10 +372,15 @@ public class PropertyAdsInsertionorderBidStrategy {
         return Utils.toString(PropertyAdsInsertionorderBidStrategy.class,
                 "customBiddingAlgorithmId", customBiddingAlgorithmId,
                 "fixedBidAmount", fixedBidAmount,
+                "id", id,
                 "maxAverageCpmBidAmount", maxAverageCpmBidAmount,
+                "maxCpcBidAmount", maxCpcBidAmount,
                 "performanceGoalAmount", performanceGoalAmount,
                 "performanceGoalType", performanceGoalType,
                 "raiseBidForDeals", raiseBidForDeals,
+                "targetCpaAmount", targetCpaAmount,
+                "targetImpressionShare", targetImpressionShare,
+                "targetImpressionShareLocation", targetImpressionShareLocation,
                 "targetRoas", targetRoas,
                 "type", type,
                 "youtubeAndPartnersType", youtubeAndPartnersType,
@@ -270,13 +394,23 @@ public class PropertyAdsInsertionorderBidStrategy {
 
         private Double fixedBidAmount;
 
+        private String id;
+
         private Double maxAverageCpmBidAmount;
+
+        private Double maxCpcBidAmount;
 
         private Double performanceGoalAmount;
 
         private PropertyAdsInsertionorderBidStrategyPerformanceGoalType performanceGoalType;
 
         private Boolean raiseBidForDeals;
+
+        private Double targetCpaAmount;
+
+        private Double targetImpressionShare;
+
+        private PropertyAdsInsertionorderBidStrategyTargetImpressionShareLocation targetImpressionShareLocation;
 
         private Double targetRoas;
 
@@ -300,8 +434,25 @@ public class PropertyAdsInsertionorderBidStrategy {
             return this;
         }
 
+        /**
+         * Portfolio (shared) bid strategy the campaign uses (Google Ads bidding_strategy id); unset for a
+         * campaign's own strategy
+         */
+        public Builder id(@Nullable String id) {
+            this.id = id;
+            return this;
+        }
+
         public Builder maxAverageCpmBidAmount(@Nullable Double maxAverageCpmBidAmount) {
             this.maxAverageCpmBidAmount = maxAverageCpmBidAmount;
+            return this;
+        }
+
+        /**
+         * Bid ceiling for automated strategies
+         */
+        public Builder maxCpcBidAmount(@Nullable Double maxCpcBidAmount) {
+            this.maxCpcBidAmount = maxCpcBidAmount;
             return this;
         }
 
@@ -317,6 +468,24 @@ public class PropertyAdsInsertionorderBidStrategy {
 
         public Builder raiseBidForDeals(@Nullable Boolean raiseBidForDeals) {
             this.raiseBidForDeals = raiseBidForDeals;
+            return this;
+        }
+
+        public Builder targetCpaAmount(@Nullable Double targetCpaAmount) {
+            this.targetCpaAmount = targetCpaAmount;
+            return this;
+        }
+
+        /**
+         * 0-1
+         */
+        public Builder targetImpressionShare(@Nullable Double targetImpressionShare) {
+            this.targetImpressionShare = targetImpressionShare;
+            return this;
+        }
+
+        public Builder targetImpressionShareLocation(@Nullable PropertyAdsInsertionorderBidStrategyTargetImpressionShareLocation targetImpressionShareLocation) {
+            this.targetImpressionShareLocation = targetImpressionShareLocation;
             return this;
         }
 
@@ -345,10 +514,11 @@ public class PropertyAdsInsertionorderBidStrategy {
 
         public PropertyAdsInsertionorderBidStrategy build() {
             return new PropertyAdsInsertionorderBidStrategy(
-                customBiddingAlgorithmId, fixedBidAmount, maxAverageCpmBidAmount,
-                performanceGoalAmount, performanceGoalType, raiseBidForDeals,
-                targetRoas, type, youtubeAndPartnersType,
-                youtubeAndPartnersValue);
+                customBiddingAlgorithmId, fixedBidAmount, id,
+                maxAverageCpmBidAmount, maxCpcBidAmount, performanceGoalAmount,
+                performanceGoalType, raiseBidForDeals, targetCpaAmount,
+                targetImpressionShare, targetImpressionShareLocation, targetRoas,
+                type, youtubeAndPartnersType, youtubeAndPartnersValue);
         }
 
     }

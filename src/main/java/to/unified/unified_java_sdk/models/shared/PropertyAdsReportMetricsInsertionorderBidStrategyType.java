@@ -24,6 +24,15 @@ public class PropertyAdsReportMetricsInsertionorderBidStrategyType {
     public static final PropertyAdsReportMetricsInsertionorderBidStrategyType MAXIMIZE_SPEND = new PropertyAdsReportMetricsInsertionorderBidStrategyType("MAXIMIZE_SPEND");
     public static final PropertyAdsReportMetricsInsertionorderBidStrategyType PERFORMANCE_GOAL = new PropertyAdsReportMetricsInsertionorderBidStrategyType("PERFORMANCE_GOAL");
     public static final PropertyAdsReportMetricsInsertionorderBidStrategyType YOUTUBE_AND_PARTNERS = new PropertyAdsReportMetricsInsertionorderBidStrategyType("YOUTUBE_AND_PARTNERS");
+    public static final PropertyAdsReportMetricsInsertionorderBidStrategyType MANUAL_CPC = new PropertyAdsReportMetricsInsertionorderBidStrategyType("MANUAL_CPC");
+    public static final PropertyAdsReportMetricsInsertionorderBidStrategyType MANUAL_CPM = new PropertyAdsReportMetricsInsertionorderBidStrategyType("MANUAL_CPM");
+    public static final PropertyAdsReportMetricsInsertionorderBidStrategyType MANUAL_CPV = new PropertyAdsReportMetricsInsertionorderBidStrategyType("MANUAL_CPV");
+    public static final PropertyAdsReportMetricsInsertionorderBidStrategyType MAXIMIZE_CLICKS = new PropertyAdsReportMetricsInsertionorderBidStrategyType("MAXIMIZE_CLICKS");
+    public static final PropertyAdsReportMetricsInsertionorderBidStrategyType MAXIMIZE_CONVERSIONS = new PropertyAdsReportMetricsInsertionorderBidStrategyType("MAXIMIZE_CONVERSIONS");
+    public static final PropertyAdsReportMetricsInsertionorderBidStrategyType MAXIMIZE_CONVERSION_VALUE = new PropertyAdsReportMetricsInsertionorderBidStrategyType("MAXIMIZE_CONVERSION_VALUE");
+    public static final PropertyAdsReportMetricsInsertionorderBidStrategyType TARGET_CPA = new PropertyAdsReportMetricsInsertionorderBidStrategyType("TARGET_CPA");
+    public static final PropertyAdsReportMetricsInsertionorderBidStrategyType TARGET_ROAS = new PropertyAdsReportMetricsInsertionorderBidStrategyType("TARGET_ROAS");
+    public static final PropertyAdsReportMetricsInsertionorderBidStrategyType TARGET_IMPRESSION_SHARE = new PropertyAdsReportMetricsInsertionorderBidStrategyType("TARGET_IMPRESSION_SHARE");
 
     // This map will grow whenever a Color gets created with a new
     // unrecognized value (a potential memory leak if the user is not
@@ -101,6 +110,15 @@ public class PropertyAdsReportMetricsInsertionorderBidStrategyType {
         map.put("MAXIMIZE_SPEND", MAXIMIZE_SPEND);
         map.put("PERFORMANCE_GOAL", PERFORMANCE_GOAL);
         map.put("YOUTUBE_AND_PARTNERS", YOUTUBE_AND_PARTNERS);
+        map.put("MANUAL_CPC", MANUAL_CPC);
+        map.put("MANUAL_CPM", MANUAL_CPM);
+        map.put("MANUAL_CPV", MANUAL_CPV);
+        map.put("MAXIMIZE_CLICKS", MAXIMIZE_CLICKS);
+        map.put("MAXIMIZE_CONVERSIONS", MAXIMIZE_CONVERSIONS);
+        map.put("MAXIMIZE_CONVERSION_VALUE", MAXIMIZE_CONVERSION_VALUE);
+        map.put("TARGET_CPA", TARGET_CPA);
+        map.put("TARGET_ROAS", TARGET_ROAS);
+        map.put("TARGET_IMPRESSION_SHARE", TARGET_IMPRESSION_SHARE);
         return map;
     }
 
@@ -110,6 +128,15 @@ public class PropertyAdsReportMetricsInsertionorderBidStrategyType {
         map.put("MAXIMIZE_SPEND", PropertyAdsReportMetricsInsertionorderBidStrategyTypeEnum.MAXIMIZE_SPEND);
         map.put("PERFORMANCE_GOAL", PropertyAdsReportMetricsInsertionorderBidStrategyTypeEnum.PERFORMANCE_GOAL);
         map.put("YOUTUBE_AND_PARTNERS", PropertyAdsReportMetricsInsertionorderBidStrategyTypeEnum.YOUTUBE_AND_PARTNERS);
+        map.put("MANUAL_CPC", PropertyAdsReportMetricsInsertionorderBidStrategyTypeEnum.MANUAL_CPC);
+        map.put("MANUAL_CPM", PropertyAdsReportMetricsInsertionorderBidStrategyTypeEnum.MANUAL_CPM);
+        map.put("MANUAL_CPV", PropertyAdsReportMetricsInsertionorderBidStrategyTypeEnum.MANUAL_CPV);
+        map.put("MAXIMIZE_CLICKS", PropertyAdsReportMetricsInsertionorderBidStrategyTypeEnum.MAXIMIZE_CLICKS);
+        map.put("MAXIMIZE_CONVERSIONS", PropertyAdsReportMetricsInsertionorderBidStrategyTypeEnum.MAXIMIZE_CONVERSIONS);
+        map.put("MAXIMIZE_CONVERSION_VALUE", PropertyAdsReportMetricsInsertionorderBidStrategyTypeEnum.MAXIMIZE_CONVERSION_VALUE);
+        map.put("TARGET_CPA", PropertyAdsReportMetricsInsertionorderBidStrategyTypeEnum.TARGET_CPA);
+        map.put("TARGET_ROAS", PropertyAdsReportMetricsInsertionorderBidStrategyTypeEnum.TARGET_ROAS);
+        map.put("TARGET_IMPRESSION_SHARE", PropertyAdsReportMetricsInsertionorderBidStrategyTypeEnum.TARGET_IMPRESSION_SHARE);
         return map;
     }
     
@@ -119,7 +146,16 @@ public class PropertyAdsReportMetricsInsertionorderBidStrategyType {
         FIXED_BID("FIXED_BID"),
         MAXIMIZE_SPEND("MAXIMIZE_SPEND"),
         PERFORMANCE_GOAL("PERFORMANCE_GOAL"),
-        YOUTUBE_AND_PARTNERS("YOUTUBE_AND_PARTNERS"),;
+        YOUTUBE_AND_PARTNERS("YOUTUBE_AND_PARTNERS"),
+        MANUAL_CPC("MANUAL_CPC"),
+        MANUAL_CPM("MANUAL_CPM"),
+        MANUAL_CPV("MANUAL_CPV"),
+        MAXIMIZE_CLICKS("MAXIMIZE_CLICKS"),
+        MAXIMIZE_CONVERSIONS("MAXIMIZE_CONVERSIONS"),
+        MAXIMIZE_CONVERSION_VALUE("MAXIMIZE_CONVERSION_VALUE"),
+        TARGET_CPA("TARGET_CPA"),
+        TARGET_ROAS("TARGET_ROAS"),
+        TARGET_IMPRESSION_SHARE("TARGET_IMPRESSION_SHARE"),;
 
         private final String value;
 

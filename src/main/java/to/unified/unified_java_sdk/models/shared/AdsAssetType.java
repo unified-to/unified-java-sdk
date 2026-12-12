@@ -25,6 +25,14 @@ public class AdsAssetType {
     public static final AdsAssetType YOUTUBE_VIDEO = new AdsAssetType("YOUTUBE_VIDEO");
     public static final AdsAssetType MEDIA_BUNDLE = new AdsAssetType("MEDIA_BUNDLE");
     public static final AdsAssetType TEXT = new AdsAssetType("TEXT");
+    public static final AdsAssetType SITELINK = new AdsAssetType("SITELINK");
+    public static final AdsAssetType CALLOUT = new AdsAssetType("CALLOUT");
+    public static final AdsAssetType STRUCTURED_SNIPPET = new AdsAssetType("STRUCTURED_SNIPPET");
+    public static final AdsAssetType CALL = new AdsAssetType("CALL");
+    public static final AdsAssetType PRICE = new AdsAssetType("PRICE");
+    public static final AdsAssetType PROMOTION = new AdsAssetType("PROMOTION");
+    public static final AdsAssetType LEAD_FORM = new AdsAssetType("LEAD_FORM");
+    public static final AdsAssetType LOCATION = new AdsAssetType("LOCATION");
 
     // This map will grow whenever a Color gets created with a new
     // unrecognized value (a potential memory leak if the user is not
@@ -103,6 +111,14 @@ public class AdsAssetType {
         map.put("YOUTUBE_VIDEO", YOUTUBE_VIDEO);
         map.put("MEDIA_BUNDLE", MEDIA_BUNDLE);
         map.put("TEXT", TEXT);
+        map.put("SITELINK", SITELINK);
+        map.put("CALLOUT", CALLOUT);
+        map.put("STRUCTURED_SNIPPET", STRUCTURED_SNIPPET);
+        map.put("CALL", CALL);
+        map.put("PRICE", PRICE);
+        map.put("PROMOTION", PROMOTION);
+        map.put("LEAD_FORM", LEAD_FORM);
+        map.put("LOCATION", LOCATION);
         return map;
     }
 
@@ -113,6 +129,14 @@ public class AdsAssetType {
         map.put("YOUTUBE_VIDEO", AdsAssetTypeEnum.YOUTUBE_VIDEO);
         map.put("MEDIA_BUNDLE", AdsAssetTypeEnum.MEDIA_BUNDLE);
         map.put("TEXT", AdsAssetTypeEnum.TEXT);
+        map.put("SITELINK", AdsAssetTypeEnum.SITELINK);
+        map.put("CALLOUT", AdsAssetTypeEnum.CALLOUT);
+        map.put("STRUCTURED_SNIPPET", AdsAssetTypeEnum.STRUCTURED_SNIPPET);
+        map.put("CALL", AdsAssetTypeEnum.CALL);
+        map.put("PRICE", AdsAssetTypeEnum.PRICE);
+        map.put("PROMOTION", AdsAssetTypeEnum.PROMOTION);
+        map.put("LEAD_FORM", AdsAssetTypeEnum.LEAD_FORM);
+        map.put("LOCATION", AdsAssetTypeEnum.LOCATION);
         return map;
     }
     
@@ -123,7 +147,15 @@ public class AdsAssetType {
         VIDEO("VIDEO"),
         YOUTUBE_VIDEO("YOUTUBE_VIDEO"),
         MEDIA_BUNDLE("MEDIA_BUNDLE"),
-        TEXT("TEXT"),;
+        TEXT("TEXT"),
+        SITELINK("SITELINK"),
+        CALLOUT("CALLOUT"),
+        STRUCTURED_SNIPPET("STRUCTURED_SNIPPET"),
+        CALL("CALL"),
+        PRICE("PRICE"),
+        PROMOTION("PROMOTION"),
+        LEAD_FORM("LEAD_FORM"),
+        LOCATION("LOCATION"),;
 
         private final String value;
 

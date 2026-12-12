@@ -8,6 +8,7 @@ import com.fasterxml.jackson.annotation.JsonInclude.Include;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.annotation.Nullable;
+import java.lang.Boolean;
 import java.lang.Double;
 import java.lang.Object;
 import java.lang.Override;
@@ -21,11 +22,25 @@ import to.unified.unified_java_sdk.utils.Utils;
 
 public class AdsAsset {
     /**
+     * Campaigns the asset is attached to
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("campaign_ids")
+    private List<String> campaignIds;
+
+    /**
      * inbound create-only: base64-encoded image/media bytes to upload
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("content")
     private String content;
+
+    /**
+     * CALL: ISO 3166-1 alpha-2 country of the phone number
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("country")
+    private String country;
 
     /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -34,10 +49,45 @@ public class AdsAsset {
     @JsonProperty("created_at")
     private OffsetDateTime createdAt;
 
+    /**
+     * PRICE, PROMOTION: ISO 4217 currency of the amounts
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("currency")
+    private String currency;
+
+    /**
+     * SITELINK description lines
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("descriptions")
+    private List<String> descriptions;
+
+    /**
+     * Last day the asset may serve (SITELINK, CALLOUT, PROMOTION) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("end_at")
+    private OffsetDateTime endAt;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("file_size")
     private Double fileSize;
+
+    /**
+     * Landing page (SITELINK, PROMOTION)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("final_url")
+    private String finalUrl;
+
+    /**
+     * Ad groups the asset is attached to
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("group_ids")
+    private List<String> groupIds;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -51,6 +101,27 @@ public class AdsAsset {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
     private String id;
+
+    /**
+     * Attached to the whole account
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("is_organization_level")
+    private Boolean isOrganizationLevel;
+
+    /**
+     * The discount is "up to" the percent or amount
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("is_promotion_up_to")
+    private Boolean isPromotionUpTo;
+
+    /**
+     * PRICE, PROMOTION: BCP 47 language tag
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("language")
+    private String language;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -74,8 +145,99 @@ public class AdsAsset {
 
 
     @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("price_offerings")
+    private List<AdsAssetPriceOffering> priceOfferings;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("price_qualifier")
+    private PriceQualifier priceQualifier;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("price_type")
+    private PriceType priceType;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("promotion_code")
+    private String promotionCode;
+
+    /**
+     * Money off; set this or promotion_percent_off
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("promotion_discount_amount")
+    private Double promotionDiscountAmount;
+
+    /**
+     * Minimum order total to qualify
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("promotion_min_order_amount")
+    private Double promotionMinOrderAmount;
+
+    /**
+     * Platform occasion value (e.g. BLACK_FRIDAY)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("promotion_occasion")
+    private String promotionOccasion;
+
+    /**
+     * 0-100; set this or promotion_discount_amount
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("promotion_percent_off")
+    private Double promotionPercentOff;
+
+    /**
+     * What the promotion is for (e.g. "Summer shoes")
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("promotion_target")
+    private String promotionTarget;
+
+
+    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("raw")
     private Map<String, Object> raw;
+
+    /**
+     * STRUCTURED_SNIPPET: header from the platform's predefined list (e.g. Brands, Services)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("snippet_header")
+    private String snippetHeader;
+
+    /**
+     * STRUCTURED_SNIPPET values
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("snippet_values")
+    private List<String> snippetValues;
+
+    /**
+     * First day the asset may serve (SITELINK, CALLOUT, PROMOTION) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+     * format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("start_at")
+    private OffsetDateTime startAt;
+
+    /**
+     * CALL: phone number
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("telephone")
+    private String telephone;
+
+    /**
+     * TEXT asset text, SITELINK link text, CALLOUT text
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("text")
+    private String text;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -104,30 +266,78 @@ public class AdsAsset {
 
     @JsonCreator
     public AdsAsset(
+            @JsonProperty("campaign_ids") @Nullable List<String> campaignIds,
             @JsonProperty("content") @Nullable String content,
+            @JsonProperty("country") @Nullable String country,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
+            @JsonProperty("currency") @Nullable String currency,
+            @JsonProperty("descriptions") @Nullable List<String> descriptions,
+            @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("file_size") @Nullable Double fileSize,
+            @JsonProperty("final_url") @Nullable String finalUrl,
+            @JsonProperty("group_ids") @Nullable List<String> groupIds,
             @JsonProperty("height") @Nullable Double height,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("is_organization_level") @Nullable Boolean isOrganizationLevel,
+            @JsonProperty("is_promotion_up_to") @Nullable Boolean isPromotionUpTo,
+            @JsonProperty("language") @Nullable String language,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("mime_type") @Nullable String mimeType,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("organization_id") @Nullable String organizationId,
+            @JsonProperty("price_offerings") @Nullable List<AdsAssetPriceOffering> priceOfferings,
+            @JsonProperty("price_qualifier") @Nullable PriceQualifier priceQualifier,
+            @JsonProperty("price_type") @Nullable PriceType priceType,
+            @JsonProperty("promotion_code") @Nullable String promotionCode,
+            @JsonProperty("promotion_discount_amount") @Nullable Double promotionDiscountAmount,
+            @JsonProperty("promotion_min_order_amount") @Nullable Double promotionMinOrderAmount,
+            @JsonProperty("promotion_occasion") @Nullable String promotionOccasion,
+            @JsonProperty("promotion_percent_off") @Nullable Double promotionPercentOff,
+            @JsonProperty("promotion_target") @Nullable String promotionTarget,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
+            @JsonProperty("snippet_header") @Nullable String snippetHeader,
+            @JsonProperty("snippet_values") @Nullable List<String> snippetValues,
+            @JsonProperty("start_at") @Nullable OffsetDateTime startAt,
+            @JsonProperty("telephone") @Nullable String telephone,
+            @JsonProperty("text") @Nullable String text,
             @JsonProperty("type") @Nullable AdsAssetType type,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt,
             @JsonProperty("url") @Nullable String url,
             @JsonProperty("width") @Nullable Double width) {
+        this.campaignIds = campaignIds;
         this.content = content;
+        this.country = country;
         this.createdAt = createdAt;
+        this.currency = currency;
+        this.descriptions = descriptions;
+        this.endAt = endAt;
         this.fileSize = fileSize;
+        this.finalUrl = finalUrl;
+        this.groupIds = groupIds;
         this.height = height;
         this.id = id;
+        this.isOrganizationLevel = isOrganizationLevel;
+        this.isPromotionUpTo = isPromotionUpTo;
+        this.language = language;
         this.metadata = metadata;
         this.mimeType = mimeType;
         this.name = name;
         this.organizationId = organizationId;
+        this.priceOfferings = priceOfferings;
+        this.priceQualifier = priceQualifier;
+        this.priceType = priceType;
+        this.promotionCode = promotionCode;
+        this.promotionDiscountAmount = promotionDiscountAmount;
+        this.promotionMinOrderAmount = promotionMinOrderAmount;
+        this.promotionOccasion = promotionOccasion;
+        this.promotionPercentOff = promotionPercentOff;
+        this.promotionTarget = promotionTarget;
         this.raw = raw;
+        this.snippetHeader = snippetHeader;
+        this.snippetValues = snippetValues;
+        this.startAt = startAt;
+        this.telephone = telephone;
+        this.text = text;
         this.type = type;
         this.updatedAt = updatedAt;
         this.url = url;
@@ -139,7 +349,22 @@ public class AdsAsset {
             null, null, null,
             null, null, null,
             null, null, null,
+            null, null, null,
+            null, null, null,
+            null, null, null,
+            null, null, null,
+            null, null, null,
+            null, null, null,
+            null, null, null,
+            null, null, null,
             null, null);
+    }
+
+    /**
+     * Campaigns the asset is attached to
+     */
+    public Optional<List<String>> campaignIds() {
+        return Optional.ofNullable(this.campaignIds);
     }
 
     /**
@@ -150,14 +375,56 @@ public class AdsAsset {
     }
 
     /**
+     * CALL: ISO 3166-1 alpha-2 country of the phone number
+     */
+    public Optional<String> country() {
+        return Optional.ofNullable(this.country);
+    }
+
+    /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
     public Optional<OffsetDateTime> createdAt() {
         return Optional.ofNullable(this.createdAt);
     }
 
+    /**
+     * PRICE, PROMOTION: ISO 4217 currency of the amounts
+     */
+    public Optional<String> currency() {
+        return Optional.ofNullable(this.currency);
+    }
+
+    /**
+     * SITELINK description lines
+     */
+    public Optional<List<String>> descriptions() {
+        return Optional.ofNullable(this.descriptions);
+    }
+
+    /**
+     * Last day the asset may serve (SITELINK, CALLOUT, PROMOTION) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> endAt() {
+        return Optional.ofNullable(this.endAt);
+    }
+
     public Optional<Double> fileSize() {
         return Optional.ofNullable(this.fileSize);
+    }
+
+    /**
+     * Landing page (SITELINK, PROMOTION)
+     */
+    public Optional<String> finalUrl() {
+        return Optional.ofNullable(this.finalUrl);
+    }
+
+    /**
+     * Ad groups the asset is attached to
+     */
+    public Optional<List<String>> groupIds() {
+        return Optional.ofNullable(this.groupIds);
     }
 
     public Optional<Double> height() {
@@ -170,6 +437,27 @@ public class AdsAsset {
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Attached to the whole account
+     */
+    public Optional<Boolean> isOrganizationLevel() {
+        return Optional.ofNullable(this.isOrganizationLevel);
+    }
+
+    /**
+     * The discount is "up to" the percent or amount
+     */
+    public Optional<Boolean> isPromotionUpTo() {
+        return Optional.ofNullable(this.isPromotionUpTo);
+    }
+
+    /**
+     * PRICE, PROMOTION: BCP 47 language tag
+     */
+    public Optional<String> language() {
+        return Optional.ofNullable(this.language);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -188,8 +476,95 @@ public class AdsAsset {
         return Optional.ofNullable(this.organizationId);
     }
 
+    public Optional<List<AdsAssetPriceOffering>> priceOfferings() {
+        return Optional.ofNullable(this.priceOfferings);
+    }
+
+    public Optional<PriceQualifier> priceQualifier() {
+        return Optional.ofNullable(this.priceQualifier);
+    }
+
+    public Optional<PriceType> priceType() {
+        return Optional.ofNullable(this.priceType);
+    }
+
+    public Optional<String> promotionCode() {
+        return Optional.ofNullable(this.promotionCode);
+    }
+
+    /**
+     * Money off; set this or promotion_percent_off
+     */
+    public Optional<Double> promotionDiscountAmount() {
+        return Optional.ofNullable(this.promotionDiscountAmount);
+    }
+
+    /**
+     * Minimum order total to qualify
+     */
+    public Optional<Double> promotionMinOrderAmount() {
+        return Optional.ofNullable(this.promotionMinOrderAmount);
+    }
+
+    /**
+     * Platform occasion value (e.g. BLACK_FRIDAY)
+     */
+    public Optional<String> promotionOccasion() {
+        return Optional.ofNullable(this.promotionOccasion);
+    }
+
+    /**
+     * 0-100; set this or promotion_discount_amount
+     */
+    public Optional<Double> promotionPercentOff() {
+        return Optional.ofNullable(this.promotionPercentOff);
+    }
+
+    /**
+     * What the promotion is for (e.g. "Summer shoes")
+     */
+    public Optional<String> promotionTarget() {
+        return Optional.ofNullable(this.promotionTarget);
+    }
+
     public Optional<Map<String, Object>> raw() {
         return Optional.ofNullable(this.raw);
+    }
+
+    /**
+     * STRUCTURED_SNIPPET: header from the platform's predefined list (e.g. Brands, Services)
+     */
+    public Optional<String> snippetHeader() {
+        return Optional.ofNullable(this.snippetHeader);
+    }
+
+    /**
+     * STRUCTURED_SNIPPET values
+     */
+    public Optional<List<String>> snippetValues() {
+        return Optional.ofNullable(this.snippetValues);
+    }
+
+    /**
+     * First day the asset may serve (SITELINK, CALLOUT, PROMOTION) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+     * format)
+     */
+    public Optional<OffsetDateTime> startAt() {
+        return Optional.ofNullable(this.startAt);
+    }
+
+    /**
+     * CALL: phone number
+     */
+    public Optional<String> telephone() {
+        return Optional.ofNullable(this.telephone);
+    }
+
+    /**
+     * TEXT asset text, SITELINK link text, CALLOUT text
+     */
+    public Optional<String> text() {
+        return Optional.ofNullable(this.text);
     }
 
     public Optional<AdsAssetType> type() {
@@ -221,10 +596,28 @@ public class AdsAsset {
 
 
     /**
+     * Campaigns the asset is attached to
+     */
+    public AdsAsset withCampaignIds(@Nullable List<String> campaignIds) {
+        this.campaignIds = campaignIds;
+        return this;
+    }
+
+
+    /**
      * inbound create-only: base64-encoded image/media bytes to upload
      */
     public AdsAsset withContent(@Nullable String content) {
         this.content = content;
+        return this;
+    }
+
+
+    /**
+     * CALL: ISO 3166-1 alpha-2 country of the phone number
+     */
+    public AdsAsset withCountry(@Nullable String country) {
+        this.country = country;
         return this;
     }
 
@@ -238,8 +631,53 @@ public class AdsAsset {
     }
 
 
+    /**
+     * PRICE, PROMOTION: ISO 4217 currency of the amounts
+     */
+    public AdsAsset withCurrency(@Nullable String currency) {
+        this.currency = currency;
+        return this;
+    }
+
+
+    /**
+     * SITELINK description lines
+     */
+    public AdsAsset withDescriptions(@Nullable List<String> descriptions) {
+        this.descriptions = descriptions;
+        return this;
+    }
+
+
+    /**
+     * Last day the asset may serve (SITELINK, CALLOUT, PROMOTION) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public AdsAsset withEndAt(@Nullable OffsetDateTime endAt) {
+        this.endAt = endAt;
+        return this;
+    }
+
+
     public AdsAsset withFileSize(@Nullable Double fileSize) {
         this.fileSize = fileSize;
+        return this;
+    }
+
+
+    /**
+     * Landing page (SITELINK, PROMOTION)
+     */
+    public AdsAsset withFinalUrl(@Nullable String finalUrl) {
+        this.finalUrl = finalUrl;
+        return this;
+    }
+
+
+    /**
+     * Ad groups the asset is attached to
+     */
+    public AdsAsset withGroupIds(@Nullable List<String> groupIds) {
+        this.groupIds = groupIds;
         return this;
     }
 
@@ -256,6 +694,33 @@ public class AdsAsset {
      */
     public AdsAsset withId(@Nullable String id) {
         this.id = id;
+        return this;
+    }
+
+
+    /**
+     * Attached to the whole account
+     */
+    public AdsAsset withIsOrganizationLevel(@Nullable Boolean isOrganizationLevel) {
+        this.isOrganizationLevel = isOrganizationLevel;
+        return this;
+    }
+
+
+    /**
+     * The discount is "up to" the percent or amount
+     */
+    public AdsAsset withIsPromotionUpTo(@Nullable Boolean isPromotionUpTo) {
+        this.isPromotionUpTo = isPromotionUpTo;
+        return this;
+    }
+
+
+    /**
+     * PRICE, PROMOTION: BCP 47 language tag
+     */
+    public AdsAsset withLanguage(@Nullable String language) {
+        this.language = language;
         return this;
     }
 
@@ -284,8 +749,123 @@ public class AdsAsset {
     }
 
 
+    public AdsAsset withPriceOfferings(@Nullable List<AdsAssetPriceOffering> priceOfferings) {
+        this.priceOfferings = priceOfferings;
+        return this;
+    }
+
+
+    public AdsAsset withPriceQualifier(@Nullable PriceQualifier priceQualifier) {
+        this.priceQualifier = priceQualifier;
+        return this;
+    }
+
+
+    public AdsAsset withPriceType(@Nullable PriceType priceType) {
+        this.priceType = priceType;
+        return this;
+    }
+
+
+    public AdsAsset withPromotionCode(@Nullable String promotionCode) {
+        this.promotionCode = promotionCode;
+        return this;
+    }
+
+
+    /**
+     * Money off; set this or promotion_percent_off
+     */
+    public AdsAsset withPromotionDiscountAmount(@Nullable Double promotionDiscountAmount) {
+        this.promotionDiscountAmount = promotionDiscountAmount;
+        return this;
+    }
+
+
+    /**
+     * Minimum order total to qualify
+     */
+    public AdsAsset withPromotionMinOrderAmount(@Nullable Double promotionMinOrderAmount) {
+        this.promotionMinOrderAmount = promotionMinOrderAmount;
+        return this;
+    }
+
+
+    /**
+     * Platform occasion value (e.g. BLACK_FRIDAY)
+     */
+    public AdsAsset withPromotionOccasion(@Nullable String promotionOccasion) {
+        this.promotionOccasion = promotionOccasion;
+        return this;
+    }
+
+
+    /**
+     * 0-100; set this or promotion_discount_amount
+     */
+    public AdsAsset withPromotionPercentOff(@Nullable Double promotionPercentOff) {
+        this.promotionPercentOff = promotionPercentOff;
+        return this;
+    }
+
+
+    /**
+     * What the promotion is for (e.g. "Summer shoes")
+     */
+    public AdsAsset withPromotionTarget(@Nullable String promotionTarget) {
+        this.promotionTarget = promotionTarget;
+        return this;
+    }
+
+
     public AdsAsset withRaw(@Nullable Map<String, Object> raw) {
         this.raw = raw;
+        return this;
+    }
+
+
+    /**
+     * STRUCTURED_SNIPPET: header from the platform's predefined list (e.g. Brands, Services)
+     */
+    public AdsAsset withSnippetHeader(@Nullable String snippetHeader) {
+        this.snippetHeader = snippetHeader;
+        return this;
+    }
+
+
+    /**
+     * STRUCTURED_SNIPPET values
+     */
+    public AdsAsset withSnippetValues(@Nullable List<String> snippetValues) {
+        this.snippetValues = snippetValues;
+        return this;
+    }
+
+
+    /**
+     * First day the asset may serve (SITELINK, CALLOUT, PROMOTION) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+     * format)
+     */
+    public AdsAsset withStartAt(@Nullable OffsetDateTime startAt) {
+        this.startAt = startAt;
+        return this;
+    }
+
+
+    /**
+     * CALL: phone number
+     */
+    public AdsAsset withTelephone(@Nullable String telephone) {
+        this.telephone = telephone;
+        return this;
+    }
+
+
+    /**
+     * TEXT asset text, SITELINK link text, CALLOUT text
+     */
+    public AdsAsset withText(@Nullable String text) {
+        this.text = text;
         return this;
     }
 
@@ -331,16 +911,40 @@ public class AdsAsset {
         }
         AdsAsset other = (AdsAsset) o;
         return 
+            Utils.enhancedDeepEquals(this.campaignIds, other.campaignIds) &&
             Utils.enhancedDeepEquals(this.content, other.content) &&
+            Utils.enhancedDeepEquals(this.country, other.country) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
+            Utils.enhancedDeepEquals(this.currency, other.currency) &&
+            Utils.enhancedDeepEquals(this.descriptions, other.descriptions) &&
+            Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.fileSize, other.fileSize) &&
+            Utils.enhancedDeepEquals(this.finalUrl, other.finalUrl) &&
+            Utils.enhancedDeepEquals(this.groupIds, other.groupIds) &&
             Utils.enhancedDeepEquals(this.height, other.height) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.isOrganizationLevel, other.isOrganizationLevel) &&
+            Utils.enhancedDeepEquals(this.isPromotionUpTo, other.isPromotionUpTo) &&
+            Utils.enhancedDeepEquals(this.language, other.language) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.mimeType, other.mimeType) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
+            Utils.enhancedDeepEquals(this.priceOfferings, other.priceOfferings) &&
+            Utils.enhancedDeepEquals(this.priceQualifier, other.priceQualifier) &&
+            Utils.enhancedDeepEquals(this.priceType, other.priceType) &&
+            Utils.enhancedDeepEquals(this.promotionCode, other.promotionCode) &&
+            Utils.enhancedDeepEquals(this.promotionDiscountAmount, other.promotionDiscountAmount) &&
+            Utils.enhancedDeepEquals(this.promotionMinOrderAmount, other.promotionMinOrderAmount) &&
+            Utils.enhancedDeepEquals(this.promotionOccasion, other.promotionOccasion) &&
+            Utils.enhancedDeepEquals(this.promotionPercentOff, other.promotionPercentOff) &&
+            Utils.enhancedDeepEquals(this.promotionTarget, other.promotionTarget) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
+            Utils.enhancedDeepEquals(this.snippetHeader, other.snippetHeader) &&
+            Utils.enhancedDeepEquals(this.snippetValues, other.snippetValues) &&
+            Utils.enhancedDeepEquals(this.startAt, other.startAt) &&
+            Utils.enhancedDeepEquals(this.telephone, other.telephone) &&
+            Utils.enhancedDeepEquals(this.text, other.text) &&
             Utils.enhancedDeepEquals(this.type, other.type) &&
             Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt) &&
             Utils.enhancedDeepEquals(this.url, other.url) &&
@@ -350,26 +954,58 @@ public class AdsAsset {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            content, createdAt, fileSize,
-            height, id, metadata,
-            mimeType, name, organizationId,
-            raw, type, updatedAt,
+            campaignIds, content, country,
+            createdAt, currency, descriptions,
+            endAt, fileSize, finalUrl,
+            groupIds, height, id,
+            isOrganizationLevel, isPromotionUpTo, language,
+            metadata, mimeType, name,
+            organizationId, priceOfferings, priceQualifier,
+            priceType, promotionCode, promotionDiscountAmount,
+            promotionMinOrderAmount, promotionOccasion, promotionPercentOff,
+            promotionTarget, raw, snippetHeader,
+            snippetValues, startAt, telephone,
+            text, type, updatedAt,
             url, width);
     }
     
     @Override
     public String toString() {
         return Utils.toString(AdsAsset.class,
+                "campaignIds", campaignIds,
                 "content", content,
+                "country", country,
                 "createdAt", createdAt,
+                "currency", currency,
+                "descriptions", descriptions,
+                "endAt", endAt,
                 "fileSize", fileSize,
+                "finalUrl", finalUrl,
+                "groupIds", groupIds,
                 "height", height,
                 "id", id,
+                "isOrganizationLevel", isOrganizationLevel,
+                "isPromotionUpTo", isPromotionUpTo,
+                "language", language,
                 "metadata", metadata,
                 "mimeType", mimeType,
                 "name", name,
                 "organizationId", organizationId,
+                "priceOfferings", priceOfferings,
+                "priceQualifier", priceQualifier,
+                "priceType", priceType,
+                "promotionCode", promotionCode,
+                "promotionDiscountAmount", promotionDiscountAmount,
+                "promotionMinOrderAmount", promotionMinOrderAmount,
+                "promotionOccasion", promotionOccasion,
+                "promotionPercentOff", promotionPercentOff,
+                "promotionTarget", promotionTarget,
                 "raw", raw,
+                "snippetHeader", snippetHeader,
+                "snippetValues", snippetValues,
+                "startAt", startAt,
+                "telephone", telephone,
+                "text", text,
                 "type", type,
                 "updatedAt", updatedAt,
                 "url", url,
@@ -379,15 +1015,35 @@ public class AdsAsset {
     @SuppressWarnings("UnusedReturnValue")
     public final static class Builder {
 
+        private List<String> campaignIds;
+
         private String content;
+
+        private String country;
 
         private OffsetDateTime createdAt;
 
+        private String currency;
+
+        private List<String> descriptions;
+
+        private OffsetDateTime endAt;
+
         private Double fileSize;
+
+        private String finalUrl;
+
+        private List<String> groupIds;
 
         private Double height;
 
         private String id;
+
+        private Boolean isOrganizationLevel;
+
+        private Boolean isPromotionUpTo;
+
+        private String language;
 
         private List<AdsMetadata> metadata;
 
@@ -397,7 +1053,35 @@ public class AdsAsset {
 
         private String organizationId;
 
+        private List<AdsAssetPriceOffering> priceOfferings;
+
+        private PriceQualifier priceQualifier;
+
+        private PriceType priceType;
+
+        private String promotionCode;
+
+        private Double promotionDiscountAmount;
+
+        private Double promotionMinOrderAmount;
+
+        private String promotionOccasion;
+
+        private Double promotionPercentOff;
+
+        private String promotionTarget;
+
         private Map<String, Object> raw;
+
+        private String snippetHeader;
+
+        private List<String> snippetValues;
+
+        private OffsetDateTime startAt;
+
+        private String telephone;
+
+        private String text;
 
         private AdsAssetType type;
 
@@ -412,10 +1096,26 @@ public class AdsAsset {
         }
 
         /**
+         * Campaigns the asset is attached to
+         */
+        public Builder campaignIds(@Nullable List<String> campaignIds) {
+            this.campaignIds = campaignIds;
+            return this;
+        }
+
+        /**
          * inbound create-only: base64-encoded image/media bytes to upload
          */
         public Builder content(@Nullable String content) {
             this.content = content;
+            return this;
+        }
+
+        /**
+         * CALL: ISO 3166-1 alpha-2 country of the phone number
+         */
+        public Builder country(@Nullable String country) {
+            this.country = country;
             return this;
         }
 
@@ -427,8 +1127,48 @@ public class AdsAsset {
             return this;
         }
 
+        /**
+         * PRICE, PROMOTION: ISO 4217 currency of the amounts
+         */
+        public Builder currency(@Nullable String currency) {
+            this.currency = currency;
+            return this;
+        }
+
+        /**
+         * SITELINK description lines
+         */
+        public Builder descriptions(@Nullable List<String> descriptions) {
+            this.descriptions = descriptions;
+            return this;
+        }
+
+        /**
+         * Last day the asset may serve (SITELINK, CALLOUT, PROMOTION) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder endAt(@Nullable OffsetDateTime endAt) {
+            this.endAt = endAt;
+            return this;
+        }
+
         public Builder fileSize(@Nullable Double fileSize) {
             this.fileSize = fileSize;
+            return this;
+        }
+
+        /**
+         * Landing page (SITELINK, PROMOTION)
+         */
+        public Builder finalUrl(@Nullable String finalUrl) {
+            this.finalUrl = finalUrl;
+            return this;
+        }
+
+        /**
+         * Ad groups the asset is attached to
+         */
+        public Builder groupIds(@Nullable List<String> groupIds) {
+            this.groupIds = groupIds;
             return this;
         }
 
@@ -443,6 +1183,30 @@ public class AdsAsset {
          */
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Attached to the whole account
+         */
+        public Builder isOrganizationLevel(@Nullable Boolean isOrganizationLevel) {
+            this.isOrganizationLevel = isOrganizationLevel;
+            return this;
+        }
+
+        /**
+         * The discount is "up to" the percent or amount
+         */
+        public Builder isPromotionUpTo(@Nullable Boolean isPromotionUpTo) {
+            this.isPromotionUpTo = isPromotionUpTo;
+            return this;
+        }
+
+        /**
+         * PRICE, PROMOTION: BCP 47 language tag
+         */
+        public Builder language(@Nullable String language) {
+            this.language = language;
             return this;
         }
 
@@ -466,8 +1230,109 @@ public class AdsAsset {
             return this;
         }
 
+        public Builder priceOfferings(@Nullable List<AdsAssetPriceOffering> priceOfferings) {
+            this.priceOfferings = priceOfferings;
+            return this;
+        }
+
+        public Builder priceQualifier(@Nullable PriceQualifier priceQualifier) {
+            this.priceQualifier = priceQualifier;
+            return this;
+        }
+
+        public Builder priceType(@Nullable PriceType priceType) {
+            this.priceType = priceType;
+            return this;
+        }
+
+        public Builder promotionCode(@Nullable String promotionCode) {
+            this.promotionCode = promotionCode;
+            return this;
+        }
+
+        /**
+         * Money off; set this or promotion_percent_off
+         */
+        public Builder promotionDiscountAmount(@Nullable Double promotionDiscountAmount) {
+            this.promotionDiscountAmount = promotionDiscountAmount;
+            return this;
+        }
+
+        /**
+         * Minimum order total to qualify
+         */
+        public Builder promotionMinOrderAmount(@Nullable Double promotionMinOrderAmount) {
+            this.promotionMinOrderAmount = promotionMinOrderAmount;
+            return this;
+        }
+
+        /**
+         * Platform occasion value (e.g. BLACK_FRIDAY)
+         */
+        public Builder promotionOccasion(@Nullable String promotionOccasion) {
+            this.promotionOccasion = promotionOccasion;
+            return this;
+        }
+
+        /**
+         * 0-100; set this or promotion_discount_amount
+         */
+        public Builder promotionPercentOff(@Nullable Double promotionPercentOff) {
+            this.promotionPercentOff = promotionPercentOff;
+            return this;
+        }
+
+        /**
+         * What the promotion is for (e.g. "Summer shoes")
+         */
+        public Builder promotionTarget(@Nullable String promotionTarget) {
+            this.promotionTarget = promotionTarget;
+            return this;
+        }
+
         public Builder raw(@Nullable Map<String, Object> raw) {
             this.raw = raw;
+            return this;
+        }
+
+        /**
+         * STRUCTURED_SNIPPET: header from the platform's predefined list (e.g. Brands, Services)
+         */
+        public Builder snippetHeader(@Nullable String snippetHeader) {
+            this.snippetHeader = snippetHeader;
+            return this;
+        }
+
+        /**
+         * STRUCTURED_SNIPPET values
+         */
+        public Builder snippetValues(@Nullable List<String> snippetValues) {
+            this.snippetValues = snippetValues;
+            return this;
+        }
+
+        /**
+         * First day the asset may serve (SITELINK, CALLOUT, PROMOTION) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ
+         * format)
+         */
+        public Builder startAt(@Nullable OffsetDateTime startAt) {
+            this.startAt = startAt;
+            return this;
+        }
+
+        /**
+         * CALL: phone number
+         */
+        public Builder telephone(@Nullable String telephone) {
+            this.telephone = telephone;
+            return this;
+        }
+
+        /**
+         * TEXT asset text, SITELINK link text, CALLOUT text
+         */
+        public Builder text(@Nullable String text) {
+            this.text = text;
             return this;
         }
 
@@ -500,10 +1365,18 @@ public class AdsAsset {
 
         public AdsAsset build() {
             return new AdsAsset(
-                content, createdAt, fileSize,
-                height, id, metadata,
-                mimeType, name, organizationId,
-                raw, type, updatedAt,
+                campaignIds, content, country,
+                createdAt, currency, descriptions,
+                endAt, fileSize, finalUrl,
+                groupIds, height, id,
+                isOrganizationLevel, isPromotionUpTo, language,
+                metadata, mimeType, name,
+                organizationId, priceOfferings, priceQualifier,
+                priceType, promotionCode, promotionDiscountAmount,
+                promotionMinOrderAmount, promotionOccasion, promotionPercentOff,
+                promotionTarget, raw, snippetHeader,
+                snippetValues, startAt, telephone,
+                text, type, updatedAt,
                 url, width);
         }
 

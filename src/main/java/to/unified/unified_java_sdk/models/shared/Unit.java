@@ -18,20 +18,14 @@ import java.util.Optional;
  * without runtime errors. Instances are immutable singletons with reference equality.
  * Use {@code asEnum()} for switch expressions.
  */
-/**
- * Unit
- * 
- * <p>Unit of quantity
- */
 public class Unit {
 
-    public static final Unit GPU_HOUR = new Unit("GPU_HOUR");
-    public static final Unit VCPU_SECOND = new Unit("VCPU_SECOND");
-    public static final Unit GB_SECOND = new Unit("GB_SECOND");
-    public static final Unit GB_MONTH = new Unit("GB_MONTH");
-    public static final Unit BYTE = new Unit("BYTE");
-    public static final Unit SECOND = new Unit("SECOND");
-    public static final Unit OTHER = new Unit("OTHER");
+    public static final Unit PER_HOUR = new Unit("PER_HOUR");
+    public static final Unit PER_DAY = new Unit("PER_DAY");
+    public static final Unit PER_WEEK = new Unit("PER_WEEK");
+    public static final Unit PER_MONTH = new Unit("PER_MONTH");
+    public static final Unit PER_YEAR = new Unit("PER_YEAR");
+    public static final Unit PER_NIGHT = new Unit("PER_NIGHT");
 
     // This map will grow whenever a Color gets created with a new
     // unrecognized value (a potential memory leak if the user is not
@@ -105,38 +99,35 @@ public class Unit {
 
     private static final Map<String, Unit> createValuesMap() {
         Map<String, Unit> map = new LinkedHashMap<>();
-        map.put("GPU_HOUR", GPU_HOUR);
-        map.put("VCPU_SECOND", VCPU_SECOND);
-        map.put("GB_SECOND", GB_SECOND);
-        map.put("GB_MONTH", GB_MONTH);
-        map.put("BYTE", BYTE);
-        map.put("SECOND", SECOND);
-        map.put("OTHER", OTHER);
+        map.put("PER_HOUR", PER_HOUR);
+        map.put("PER_DAY", PER_DAY);
+        map.put("PER_WEEK", PER_WEEK);
+        map.put("PER_MONTH", PER_MONTH);
+        map.put("PER_YEAR", PER_YEAR);
+        map.put("PER_NIGHT", PER_NIGHT);
         return map;
     }
 
     private static final Map<String, UnitEnum> createEnumsMap() {
         Map<String, UnitEnum> map = new HashMap<>();
-        map.put("GPU_HOUR", UnitEnum.GPU_HOUR);
-        map.put("VCPU_SECOND", UnitEnum.VCPU_SECOND);
-        map.put("GB_SECOND", UnitEnum.GB_SECOND);
-        map.put("GB_MONTH", UnitEnum.GB_MONTH);
-        map.put("BYTE", UnitEnum.BYTE);
-        map.put("SECOND", UnitEnum.SECOND);
-        map.put("OTHER", UnitEnum.OTHER);
+        map.put("PER_HOUR", UnitEnum.PER_HOUR);
+        map.put("PER_DAY", UnitEnum.PER_DAY);
+        map.put("PER_WEEK", UnitEnum.PER_WEEK);
+        map.put("PER_MONTH", UnitEnum.PER_MONTH);
+        map.put("PER_YEAR", UnitEnum.PER_YEAR);
+        map.put("PER_NIGHT", UnitEnum.PER_NIGHT);
         return map;
     }
     
     
     public enum UnitEnum {
 
-        GPU_HOUR("GPU_HOUR"),
-        VCPU_SECOND("VCPU_SECOND"),
-        GB_SECOND("GB_SECOND"),
-        GB_MONTH("GB_MONTH"),
-        BYTE("BYTE"),
-        SECOND("SECOND"),
-        OTHER("OTHER"),;
+        PER_HOUR("PER_HOUR"),
+        PER_DAY("PER_DAY"),
+        PER_WEEK("PER_WEEK"),
+        PER_MONTH("PER_MONTH"),
+        PER_YEAR("PER_YEAR"),
+        PER_NIGHT("PER_NIGHT"),;
 
         private final String value;
 

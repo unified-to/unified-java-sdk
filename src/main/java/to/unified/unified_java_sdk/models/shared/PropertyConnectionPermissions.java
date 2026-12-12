@@ -312,6 +312,16 @@ public class PropertyConnectionPermissions {
     public static final PropertyConnectionPermissions ADS_CREATIVE_WRITE = new PropertyConnectionPermissions("ads_creative_write");
     public static final PropertyConnectionPermissions ADS_ASSET_READ = new PropertyConnectionPermissions("ads_asset_read");
     public static final PropertyConnectionPermissions ADS_ASSET_WRITE = new PropertyConnectionPermissions("ads_asset_write");
+    public static final PropertyConnectionPermissions ADS_CONVERSION_READ = new PropertyConnectionPermissions("ads_conversion_read");
+    public static final PropertyConnectionPermissions ADS_CONVERSION_WRITE = new PropertyConnectionPermissions("ads_conversion_write");
+    public static final PropertyConnectionPermissions ADS_CONVERSIONEVENT_READ = new PropertyConnectionPermissions("ads_conversionevent_read");
+    public static final PropertyConnectionPermissions ADS_CONVERSIONEVENT_WRITE = new PropertyConnectionPermissions("ads_conversionevent_write");
+    public static final PropertyConnectionPermissions ADS_AUDIENCE_READ = new PropertyConnectionPermissions("ads_audience_read");
+    public static final PropertyConnectionPermissions ADS_AUDIENCE_WRITE = new PropertyConnectionPermissions("ads_audience_write");
+    public static final PropertyConnectionPermissions ADS_AUDIENCEMEMBER_READ = new PropertyConnectionPermissions("ads_audiencemember_read");
+    public static final PropertyConnectionPermissions ADS_AUDIENCEMEMBER_WRITE = new PropertyConnectionPermissions("ads_audiencemember_write");
+    public static final PropertyConnectionPermissions ADS_KEYWORD_READ = new PropertyConnectionPermissions("ads_keyword_read");
+    public static final PropertyConnectionPermissions ADS_KEYWORD_WRITE = new PropertyConnectionPermissions("ads_keyword_write");
     public static final PropertyConnectionPermissions ADS_INSERTIONORDER_READ = new PropertyConnectionPermissions("ads_insertionorder_read");
     public static final PropertyConnectionPermissions ADS_INSERTIONORDER_WRITE = new PropertyConnectionPermissions("ads_insertionorder_write");
     public static final PropertyConnectionPermissions ADS_TARGET_READ = new PropertyConnectionPermissions("ads_target_read");
@@ -891,6 +901,16 @@ public class PropertyConnectionPermissions {
         map.put("ads_creative_write", ADS_CREATIVE_WRITE);
         map.put("ads_asset_read", ADS_ASSET_READ);
         map.put("ads_asset_write", ADS_ASSET_WRITE);
+        map.put("ads_conversion_read", ADS_CONVERSION_READ);
+        map.put("ads_conversion_write", ADS_CONVERSION_WRITE);
+        map.put("ads_conversionevent_read", ADS_CONVERSIONEVENT_READ);
+        map.put("ads_conversionevent_write", ADS_CONVERSIONEVENT_WRITE);
+        map.put("ads_audience_read", ADS_AUDIENCE_READ);
+        map.put("ads_audience_write", ADS_AUDIENCE_WRITE);
+        map.put("ads_audiencemember_read", ADS_AUDIENCEMEMBER_READ);
+        map.put("ads_audiencemember_write", ADS_AUDIENCEMEMBER_WRITE);
+        map.put("ads_keyword_read", ADS_KEYWORD_READ);
+        map.put("ads_keyword_write", ADS_KEYWORD_WRITE);
         map.put("ads_insertionorder_read", ADS_INSERTIONORDER_READ);
         map.put("ads_insertionorder_write", ADS_INSERTIONORDER_WRITE);
         map.put("ads_target_read", ADS_TARGET_READ);
@@ -1402,6 +1422,16 @@ public class PropertyConnectionPermissions {
         map.put("ads_creative_write", PropertyConnectionPermissionsEnum.ADS_CREATIVE_WRITE);
         map.put("ads_asset_read", PropertyConnectionPermissionsEnum.ADS_ASSET_READ);
         map.put("ads_asset_write", PropertyConnectionPermissionsEnum.ADS_ASSET_WRITE);
+        map.put("ads_conversion_read", PropertyConnectionPermissionsEnum.ADS_CONVERSION_READ);
+        map.put("ads_conversion_write", PropertyConnectionPermissionsEnum.ADS_CONVERSION_WRITE);
+        map.put("ads_conversionevent_read", PropertyConnectionPermissionsEnum.ADS_CONVERSIONEVENT_READ);
+        map.put("ads_conversionevent_write", PropertyConnectionPermissionsEnum.ADS_CONVERSIONEVENT_WRITE);
+        map.put("ads_audience_read", PropertyConnectionPermissionsEnum.ADS_AUDIENCE_READ);
+        map.put("ads_audience_write", PropertyConnectionPermissionsEnum.ADS_AUDIENCE_WRITE);
+        map.put("ads_audiencemember_read", PropertyConnectionPermissionsEnum.ADS_AUDIENCEMEMBER_READ);
+        map.put("ads_audiencemember_write", PropertyConnectionPermissionsEnum.ADS_AUDIENCEMEMBER_WRITE);
+        map.put("ads_keyword_read", PropertyConnectionPermissionsEnum.ADS_KEYWORD_READ);
+        map.put("ads_keyword_write", PropertyConnectionPermissionsEnum.ADS_KEYWORD_WRITE);
         map.put("ads_insertionorder_read", PropertyConnectionPermissionsEnum.ADS_INSERTIONORDER_READ);
         map.put("ads_insertionorder_write", PropertyConnectionPermissionsEnum.ADS_INSERTIONORDER_WRITE);
         map.put("ads_target_read", PropertyConnectionPermissionsEnum.ADS_TARGET_READ);
@@ -1914,6 +1944,16 @@ public class PropertyConnectionPermissions {
         ADS_CREATIVE_WRITE("ads_creative_write"),
         ADS_ASSET_READ("ads_asset_read"),
         ADS_ASSET_WRITE("ads_asset_write"),
+        ADS_CONVERSION_READ("ads_conversion_read"),
+        ADS_CONVERSION_WRITE("ads_conversion_write"),
+        ADS_CONVERSIONEVENT_READ("ads_conversionevent_read"),
+        ADS_CONVERSIONEVENT_WRITE("ads_conversionevent_write"),
+        ADS_AUDIENCE_READ("ads_audience_read"),
+        ADS_AUDIENCE_WRITE("ads_audience_write"),
+        ADS_AUDIENCEMEMBER_READ("ads_audiencemember_read"),
+        ADS_AUDIENCEMEMBER_WRITE("ads_audiencemember_write"),
+        ADS_KEYWORD_READ("ads_keyword_read"),
+        ADS_KEYWORD_WRITE("ads_keyword_write"),
         ADS_INSERTIONORDER_READ("ads_insertionorder_read"),
         ADS_INSERTIONORDER_WRITE("ads_insertionorder_write"),
         ADS_TARGET_READ("ads_target_read"),

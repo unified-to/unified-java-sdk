@@ -21,12 +21,18 @@ import java.util.Optional;
 /**
  * Source
  * 
- * <p>Whether a part is made in-house or bought
+ * <p>Where the conversion happened (Meta action_source)
  */
 public class Source {
 
-    public static final Source MAKE = new Source("MAKE");
-    public static final Source BUY = new Source("BUY");
+    public static final Source WEBSITE = new Source("WEBSITE");
+    public static final Source APP = new Source("APP");
+    public static final Source EMAIL = new Source("EMAIL");
+    public static final Source PHONE_CALL = new Source("PHONE_CALL");
+    public static final Source CHAT = new Source("CHAT");
+    public static final Source PHYSICAL_STORE = new Source("PHYSICAL_STORE");
+    public static final Source BUSINESS_MESSAGING = new Source("BUSINESS_MESSAGING");
+    public static final Source SYSTEM_GENERATED = new Source("SYSTEM_GENERATED");
     public static final Source OTHER = new Source("OTHER");
 
     // This map will grow whenever a Color gets created with a new
@@ -101,16 +107,28 @@ public class Source {
 
     private static final Map<String, Source> createValuesMap() {
         Map<String, Source> map = new LinkedHashMap<>();
-        map.put("MAKE", MAKE);
-        map.put("BUY", BUY);
+        map.put("WEBSITE", WEBSITE);
+        map.put("APP", APP);
+        map.put("EMAIL", EMAIL);
+        map.put("PHONE_CALL", PHONE_CALL);
+        map.put("CHAT", CHAT);
+        map.put("PHYSICAL_STORE", PHYSICAL_STORE);
+        map.put("BUSINESS_MESSAGING", BUSINESS_MESSAGING);
+        map.put("SYSTEM_GENERATED", SYSTEM_GENERATED);
         map.put("OTHER", OTHER);
         return map;
     }
 
     private static final Map<String, SourceEnum> createEnumsMap() {
         Map<String, SourceEnum> map = new HashMap<>();
-        map.put("MAKE", SourceEnum.MAKE);
-        map.put("BUY", SourceEnum.BUY);
+        map.put("WEBSITE", SourceEnum.WEBSITE);
+        map.put("APP", SourceEnum.APP);
+        map.put("EMAIL", SourceEnum.EMAIL);
+        map.put("PHONE_CALL", SourceEnum.PHONE_CALL);
+        map.put("CHAT", SourceEnum.CHAT);
+        map.put("PHYSICAL_STORE", SourceEnum.PHYSICAL_STORE);
+        map.put("BUSINESS_MESSAGING", SourceEnum.BUSINESS_MESSAGING);
+        map.put("SYSTEM_GENERATED", SourceEnum.SYSTEM_GENERATED);
         map.put("OTHER", SourceEnum.OTHER);
         return map;
     }
@@ -118,8 +136,14 @@ public class Source {
     
     public enum SourceEnum {
 
-        MAKE("MAKE"),
-        BUY("BUY"),
+        WEBSITE("WEBSITE"),
+        APP("APP"),
+        EMAIL("EMAIL"),
+        PHONE_CALL("PHONE_CALL"),
+        CHAT("CHAT"),
+        PHYSICAL_STORE("PHYSICAL_STORE"),
+        BUSINESS_MESSAGING("BUSINESS_MESSAGING"),
+        SYSTEM_GENERATED("SYSTEM_GENERATED"),
         OTHER("OTHER"),;
 
         private final String value;

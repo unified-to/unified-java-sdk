@@ -312,6 +312,16 @@ public class PropertyWorkspaceIntegrationPatchReviewedPermissions {
     public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_CREATIVE_WRITE = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_creative_write");
     public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_ASSET_READ = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_asset_read");
     public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_ASSET_WRITE = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_asset_write");
+    public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_CONVERSION_READ = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_conversion_read");
+    public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_CONVERSION_WRITE = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_conversion_write");
+    public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_CONVERSIONEVENT_READ = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_conversionevent_read");
+    public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_CONVERSIONEVENT_WRITE = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_conversionevent_write");
+    public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_AUDIENCE_READ = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_audience_read");
+    public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_AUDIENCE_WRITE = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_audience_write");
+    public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_AUDIENCEMEMBER_READ = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_audiencemember_read");
+    public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_AUDIENCEMEMBER_WRITE = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_audiencemember_write");
+    public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_KEYWORD_READ = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_keyword_read");
+    public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_KEYWORD_WRITE = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_keyword_write");
     public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_INSERTIONORDER_READ = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_insertionorder_read");
     public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_INSERTIONORDER_WRITE = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_insertionorder_write");
     public static final PropertyWorkspaceIntegrationPatchReviewedPermissions ADS_TARGET_READ = new PropertyWorkspaceIntegrationPatchReviewedPermissions("ads_target_read");
@@ -891,6 +901,16 @@ public class PropertyWorkspaceIntegrationPatchReviewedPermissions {
         map.put("ads_creative_write", ADS_CREATIVE_WRITE);
         map.put("ads_asset_read", ADS_ASSET_READ);
         map.put("ads_asset_write", ADS_ASSET_WRITE);
+        map.put("ads_conversion_read", ADS_CONVERSION_READ);
+        map.put("ads_conversion_write", ADS_CONVERSION_WRITE);
+        map.put("ads_conversionevent_read", ADS_CONVERSIONEVENT_READ);
+        map.put("ads_conversionevent_write", ADS_CONVERSIONEVENT_WRITE);
+        map.put("ads_audience_read", ADS_AUDIENCE_READ);
+        map.put("ads_audience_write", ADS_AUDIENCE_WRITE);
+        map.put("ads_audiencemember_read", ADS_AUDIENCEMEMBER_READ);
+        map.put("ads_audiencemember_write", ADS_AUDIENCEMEMBER_WRITE);
+        map.put("ads_keyword_read", ADS_KEYWORD_READ);
+        map.put("ads_keyword_write", ADS_KEYWORD_WRITE);
         map.put("ads_insertionorder_read", ADS_INSERTIONORDER_READ);
         map.put("ads_insertionorder_write", ADS_INSERTIONORDER_WRITE);
         map.put("ads_target_read", ADS_TARGET_READ);
@@ -1402,6 +1422,16 @@ public class PropertyWorkspaceIntegrationPatchReviewedPermissions {
         map.put("ads_creative_write", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_CREATIVE_WRITE);
         map.put("ads_asset_read", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_ASSET_READ);
         map.put("ads_asset_write", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_ASSET_WRITE);
+        map.put("ads_conversion_read", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_CONVERSION_READ);
+        map.put("ads_conversion_write", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_CONVERSION_WRITE);
+        map.put("ads_conversionevent_read", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_CONVERSIONEVENT_READ);
+        map.put("ads_conversionevent_write", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_CONVERSIONEVENT_WRITE);
+        map.put("ads_audience_read", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_AUDIENCE_READ);
+        map.put("ads_audience_write", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_AUDIENCE_WRITE);
+        map.put("ads_audiencemember_read", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_AUDIENCEMEMBER_READ);
+        map.put("ads_audiencemember_write", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_AUDIENCEMEMBER_WRITE);
+        map.put("ads_keyword_read", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_KEYWORD_READ);
+        map.put("ads_keyword_write", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_KEYWORD_WRITE);
         map.put("ads_insertionorder_read", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_INSERTIONORDER_READ);
         map.put("ads_insertionorder_write", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_INSERTIONORDER_WRITE);
         map.put("ads_target_read", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.ADS_TARGET_READ);
@@ -1914,6 +1944,16 @@ public class PropertyWorkspaceIntegrationPatchReviewedPermissions {
         ADS_CREATIVE_WRITE("ads_creative_write"),
         ADS_ASSET_READ("ads_asset_read"),
         ADS_ASSET_WRITE("ads_asset_write"),
+        ADS_CONVERSION_READ("ads_conversion_read"),
+        ADS_CONVERSION_WRITE("ads_conversion_write"),
+        ADS_CONVERSIONEVENT_READ("ads_conversionevent_read"),
+        ADS_CONVERSIONEVENT_WRITE("ads_conversionevent_write"),
+        ADS_AUDIENCE_READ("ads_audience_read"),
+        ADS_AUDIENCE_WRITE("ads_audience_write"),
+        ADS_AUDIENCEMEMBER_READ("ads_audiencemember_read"),
+        ADS_AUDIENCEMEMBER_WRITE("ads_audiencemember_write"),
+        ADS_KEYWORD_READ("ads_keyword_read"),
+        ADS_KEYWORD_WRITE("ads_keyword_write"),
         ADS_INSERTIONORDER_READ("ads_insertionorder_read"),
         ADS_INSERTIONORDER_WRITE("ads_insertionorder_write"),
         ADS_TARGET_READ("ads_target_read"),

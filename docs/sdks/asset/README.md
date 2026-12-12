@@ -7,6 +7,8 @@
 * [createAdsAsset](#createadsasset) - Create an asset
 * [getAdsAsset](#getadsasset) - Retrieve an asset
 * [listAdsAssets](#listadsassets) - List all assets
+* [patchAdsAsset](#patchadsasset) - Update an asset
+* [updateAdsAsset](#updateadsasset) - Update an asset
 
 ## createAdsAsset
 
@@ -39,15 +41,17 @@ public class Application {
         CreateAdsAssetRequest req = CreateAdsAssetRequest.builder()
                 .adsAsset(AdsAsset.builder()
                     .createdAt(OffsetDateTime.parse("2020-03-27T20:14:38.603Z"))
-                    .height(400d)
-                    .id("84a0e527-8873-4a91-9a4d-32e331a957af")
+                    .descriptions(List.of(
+                        "incidunt terga nobis",
+                        "talus coma alienus"))
+                    .finalUrl("https://distant-rosemary.org/")
+                    .id("30115d77-04de-4250-9951-9676317c1a19")
+                    .isOrganizationLevel(false)
                     .metadata(List.of())
-                    .mimeType("IMAGE_PNG")
                     .name("Gibson and Sons")
-                    .type(AdsAssetType.IMAGE)
-                    .updatedAt(OffsetDateTime.parse("2022-04-09T15:56:09.831Z"))
-                    .url("https://soulful-mom.net")
-                    .width(600d)
+                    .text("Shop now")
+                    .type(AdsAssetType.SITELINK)
+                    .updatedAt(OffsetDateTime.parse("2020-07-11T05:48:59.315Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -187,6 +191,154 @@ public class Application {
 ### Response
 
 **[ListAdsAssetsResponse](../../models/operations/ListAdsAssetsResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## patchAdsAsset
+
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="patchAdsAsset" method="patch" path="/ads/{connection_id}/asset/{id}" example="ads_asset" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAssetRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAssetResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        PatchAdsAssetRequest req = PatchAdsAssetRequest.builder()
+                .adsAsset(AdsAsset.builder()
+                    .createdAt(OffsetDateTime.parse("2020-03-27T20:14:38.603Z"))
+                    .descriptions(List.of(
+                        "incidunt terga nobis",
+                        "talus coma alienus"))
+                    .finalUrl("https://distant-rosemary.org/")
+                    .id("ae1c636f-cb30-4a37-9446-dd3f641b9048")
+                    .isOrganizationLevel(false)
+                    .metadata(List.of())
+                    .name("Gibson and Sons")
+                    .text("Shop now")
+                    .type(AdsAssetType.SITELINK)
+                    .updatedAt(OffsetDateTime.parse("2020-07-11T05:48:59.315Z"))
+                    .build())
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        PatchAdsAssetResponse res = sdk.asset().patchAdsAsset()
+                .request(req)
+                .call();
+
+        if (res.adsAsset().isPresent()) {
+            System.out.println(res.adsAsset().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                               | Type                                                                    | Required                                                                | Description                                                             |
+| ----------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| `request`                                                               | [PatchAdsAssetRequest](../../models/operations/PatchAdsAssetRequest.md) | :heavy_check_mark:                                                      | The request object to use for the request.                              |
+
+### Response
+
+**[PatchAdsAssetResponse](../../models/operations/PatchAdsAssetResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## updateAdsAsset
+
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="updateAdsAsset" method="put" path="/ads/{connection_id}/asset/{id}" example="ads_asset" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAssetRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAssetResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        UpdateAdsAssetRequest req = UpdateAdsAssetRequest.builder()
+                .adsAsset(AdsAsset.builder()
+                    .createdAt(OffsetDateTime.parse("2020-03-27T20:14:38.603Z"))
+                    .descriptions(List.of(
+                        "incidunt terga nobis",
+                        "talus coma alienus"))
+                    .finalUrl("https://distant-rosemary.org/")
+                    .id("ae1c636f-cb30-4a37-9446-dd3f641b9048")
+                    .isOrganizationLevel(false)
+                    .metadata(List.of())
+                    .name("Gibson and Sons")
+                    .text("Shop now")
+                    .type(AdsAssetType.SITELINK)
+                    .updatedAt(OffsetDateTime.parse("2020-07-11T05:48:59.315Z"))
+                    .build())
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        UpdateAdsAssetResponse res = sdk.asset().updateAdsAsset()
+                .request(req)
+                .call();
+
+        if (res.adsAsset().isPresent()) {
+            System.out.println(res.adsAsset().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                 | Type                                                                      | Required                                                                  | Description                                                               |
+| ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| `request`                                                                 | [UpdateAdsAssetRequest](../../models/operations/UpdateAdsAssetRequest.md) | :heavy_check_mark:                                                        | The request object to use for the request.                                |
+
+### Response
+
+**[UpdateAdsAssetResponse](../../models/operations/UpdateAdsAssetResponse.md)**
 
 ### Errors
 

@@ -10,70 +10,106 @@ import jakarta.annotation.Nullable;
 import java.util.concurrent.CompletableFuture;
 import to.unified.unified_java_sdk.models.operations.CreateAdsAdRequest;
 import to.unified.unified_java_sdk.models.operations.CreateAdsAssetRequest;
+import to.unified.unified_java_sdk.models.operations.CreateAdsAudienceRequest;
+import to.unified.unified_java_sdk.models.operations.CreateAdsAudiencememberRequest;
 import to.unified.unified_java_sdk.models.operations.CreateAdsCampaignRequest;
+import to.unified.unified_java_sdk.models.operations.CreateAdsConversionRequest;
+import to.unified.unified_java_sdk.models.operations.CreateAdsConversioneventRequest;
 import to.unified.unified_java_sdk.models.operations.CreateAdsCreativeRequest;
 import to.unified.unified_java_sdk.models.operations.CreateAdsGroupRequest;
 import to.unified.unified_java_sdk.models.operations.CreateAdsInsertionorderRequest;
+import to.unified.unified_java_sdk.models.operations.CreateAdsKeywordRequest;
 import to.unified.unified_java_sdk.models.operations.CreateAdsOrganizationRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsAdRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsAssetRequest;
+import to.unified.unified_java_sdk.models.operations.GetAdsAudienceRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsCampaignRequest;
+import to.unified.unified_java_sdk.models.operations.GetAdsConversionRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsCreativeRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsGroupRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsInsertionorderRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsInventoryRequest;
+import to.unified.unified_java_sdk.models.operations.GetAdsKeywordRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsOrganizationRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsPromotedRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsTargetRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsAdsRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsAssetsRequest;
+import to.unified.unified_java_sdk.models.operations.ListAdsAudiencesRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsCampaignsRequest;
+import to.unified.unified_java_sdk.models.operations.ListAdsConversionsRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsCreativesRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsGroupsRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsInsertionordersRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsInventoriesRequest;
+import to.unified.unified_java_sdk.models.operations.ListAdsKeywordsRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsOrganizationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsPromotedsRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsReportsRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsTargetsRequest;
 import to.unified.unified_java_sdk.models.operations.PatchAdsAdRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAssetRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAudienceRequest;
 import to.unified.unified_java_sdk.models.operations.PatchAdsCampaignRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsConversionRequest;
 import to.unified.unified_java_sdk.models.operations.PatchAdsCreativeRequest;
 import to.unified.unified_java_sdk.models.operations.PatchAdsGroupRequest;
 import to.unified.unified_java_sdk.models.operations.PatchAdsInsertionorderRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsKeywordRequest;
 import to.unified.unified_java_sdk.models.operations.PatchAdsOrganizationRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsAdRequest;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsAudienceRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsCampaignRequest;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsConversionRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsCreativeRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsGroupRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsInsertionorderRequest;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsKeywordRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsOrganizationRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsAdRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAssetRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAudienceRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsCampaignRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsConversionRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsCreativeRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsGroupRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsInsertionorderRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsKeywordRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsOrganizationRequest;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsAdRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsAdResponse;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsAssetRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsAssetResponse;
+import to.unified.unified_java_sdk.models.operations.async.CreateAdsAudienceRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreateAdsAudienceResponse;
+import to.unified.unified_java_sdk.models.operations.async.CreateAdsAudiencememberRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreateAdsAudiencememberResponse;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsCampaignRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsCampaignResponse;
+import to.unified.unified_java_sdk.models.operations.async.CreateAdsConversionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreateAdsConversionResponse;
+import to.unified.unified_java_sdk.models.operations.async.CreateAdsConversioneventRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreateAdsConversioneventResponse;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsCreativeRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsCreativeResponse;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsGroupRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsGroupResponse;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsInsertionorderRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsInsertionorderResponse;
+import to.unified.unified_java_sdk.models.operations.async.CreateAdsKeywordRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreateAdsKeywordResponse;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsOrganizationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreateAdsOrganizationResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsAdRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsAdResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsAssetRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsAssetResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetAdsAudienceRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetAdsAudienceResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsCampaignRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsCampaignResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetAdsConversionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetAdsConversionResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsCreativeRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsCreativeResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsGroupRequestBuilder;
@@ -82,6 +118,8 @@ import to.unified.unified_java_sdk.models.operations.async.GetAdsInsertionorderR
 import to.unified.unified_java_sdk.models.operations.async.GetAdsInsertionorderResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsInventoryRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsInventoryResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetAdsKeywordRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetAdsKeywordResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsOrganizationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsOrganizationResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetAdsPromotedRequestBuilder;
@@ -92,8 +130,12 @@ import to.unified.unified_java_sdk.models.operations.async.ListAdsAdsRequestBuil
 import to.unified.unified_java_sdk.models.operations.async.ListAdsAdsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsAssetsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsAssetsResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListAdsAudiencesRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListAdsAudiencesResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsCampaignsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsCampaignsResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListAdsConversionsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListAdsConversionsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsCreativesRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsCreativesResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsGroupsRequestBuilder;
@@ -102,6 +144,8 @@ import to.unified.unified_java_sdk.models.operations.async.ListAdsInsertionorder
 import to.unified.unified_java_sdk.models.operations.async.ListAdsInsertionordersResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsInventoriesRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsInventoriesResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListAdsKeywordsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListAdsKeywordsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsOrganizationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsOrganizationsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListAdsPromotedsRequestBuilder;
@@ -112,85 +156,129 @@ import to.unified.unified_java_sdk.models.operations.async.ListAdsTargetsRequest
 import to.unified.unified_java_sdk.models.operations.async.ListAdsTargetsResponse;
 import to.unified.unified_java_sdk.models.operations.async.PatchAdsAdRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.PatchAdsAdResponse;
+import to.unified.unified_java_sdk.models.operations.async.PatchAdsAssetRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.PatchAdsAssetResponse;
+import to.unified.unified_java_sdk.models.operations.async.PatchAdsAudienceRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.PatchAdsAudienceResponse;
 import to.unified.unified_java_sdk.models.operations.async.PatchAdsCampaignRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.PatchAdsCampaignResponse;
+import to.unified.unified_java_sdk.models.operations.async.PatchAdsConversionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.PatchAdsConversionResponse;
 import to.unified.unified_java_sdk.models.operations.async.PatchAdsCreativeRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.PatchAdsCreativeResponse;
 import to.unified.unified_java_sdk.models.operations.async.PatchAdsGroupRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.PatchAdsGroupResponse;
 import to.unified.unified_java_sdk.models.operations.async.PatchAdsInsertionorderRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.PatchAdsInsertionorderResponse;
+import to.unified.unified_java_sdk.models.operations.async.PatchAdsKeywordRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.PatchAdsKeywordResponse;
 import to.unified.unified_java_sdk.models.operations.async.PatchAdsOrganizationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.PatchAdsOrganizationResponse;
 import to.unified.unified_java_sdk.models.operations.async.RemoveAdsAdRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.RemoveAdsAdResponse;
+import to.unified.unified_java_sdk.models.operations.async.RemoveAdsAudienceRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.RemoveAdsAudienceResponse;
 import to.unified.unified_java_sdk.models.operations.async.RemoveAdsCampaignRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.RemoveAdsCampaignResponse;
+import to.unified.unified_java_sdk.models.operations.async.RemoveAdsConversionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.RemoveAdsConversionResponse;
 import to.unified.unified_java_sdk.models.operations.async.RemoveAdsCreativeRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.RemoveAdsCreativeResponse;
 import to.unified.unified_java_sdk.models.operations.async.RemoveAdsGroupRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.RemoveAdsGroupResponse;
 import to.unified.unified_java_sdk.models.operations.async.RemoveAdsInsertionorderRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.RemoveAdsInsertionorderResponse;
+import to.unified.unified_java_sdk.models.operations.async.RemoveAdsKeywordRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.RemoveAdsKeywordResponse;
 import to.unified.unified_java_sdk.models.operations.async.RemoveAdsOrganizationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.RemoveAdsOrganizationResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAdsAdRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAdsAdResponse;
+import to.unified.unified_java_sdk.models.operations.async.UpdateAdsAssetRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.UpdateAdsAssetResponse;
+import to.unified.unified_java_sdk.models.operations.async.UpdateAdsAudienceRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.UpdateAdsAudienceResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAdsCampaignRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAdsCampaignResponse;
+import to.unified.unified_java_sdk.models.operations.async.UpdateAdsConversionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.UpdateAdsConversionResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAdsCreativeRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAdsCreativeResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAdsGroupRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAdsGroupResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAdsInsertionorderRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAdsInsertionorderResponse;
+import to.unified.unified_java_sdk.models.operations.async.UpdateAdsKeywordRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.UpdateAdsKeywordResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAdsOrganizationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAdsOrganizationResponse;
 import to.unified.unified_java_sdk.operations.CreateAdsAd;
 import to.unified.unified_java_sdk.operations.CreateAdsAsset;
+import to.unified.unified_java_sdk.operations.CreateAdsAudience;
+import to.unified.unified_java_sdk.operations.CreateAdsAudiencemember;
 import to.unified.unified_java_sdk.operations.CreateAdsCampaign;
+import to.unified.unified_java_sdk.operations.CreateAdsConversion;
+import to.unified.unified_java_sdk.operations.CreateAdsConversionevent;
 import to.unified.unified_java_sdk.operations.CreateAdsCreative;
 import to.unified.unified_java_sdk.operations.CreateAdsGroup;
 import to.unified.unified_java_sdk.operations.CreateAdsInsertionorder;
+import to.unified.unified_java_sdk.operations.CreateAdsKeyword;
 import to.unified.unified_java_sdk.operations.CreateAdsOrganization;
 import to.unified.unified_java_sdk.operations.GetAdsAd;
 import to.unified.unified_java_sdk.operations.GetAdsAsset;
+import to.unified.unified_java_sdk.operations.GetAdsAudience;
 import to.unified.unified_java_sdk.operations.GetAdsCampaign;
+import to.unified.unified_java_sdk.operations.GetAdsConversion;
 import to.unified.unified_java_sdk.operations.GetAdsCreative;
 import to.unified.unified_java_sdk.operations.GetAdsGroup;
 import to.unified.unified_java_sdk.operations.GetAdsInsertionorder;
 import to.unified.unified_java_sdk.operations.GetAdsInventory;
+import to.unified.unified_java_sdk.operations.GetAdsKeyword;
 import to.unified.unified_java_sdk.operations.GetAdsOrganization;
 import to.unified.unified_java_sdk.operations.GetAdsPromoted;
 import to.unified.unified_java_sdk.operations.GetAdsTarget;
 import to.unified.unified_java_sdk.operations.ListAdsAds;
 import to.unified.unified_java_sdk.operations.ListAdsAssets;
+import to.unified.unified_java_sdk.operations.ListAdsAudiences;
 import to.unified.unified_java_sdk.operations.ListAdsCampaigns;
+import to.unified.unified_java_sdk.operations.ListAdsConversions;
 import to.unified.unified_java_sdk.operations.ListAdsCreatives;
 import to.unified.unified_java_sdk.operations.ListAdsGroups;
 import to.unified.unified_java_sdk.operations.ListAdsInsertionorders;
 import to.unified.unified_java_sdk.operations.ListAdsInventories;
+import to.unified.unified_java_sdk.operations.ListAdsKeywords;
 import to.unified.unified_java_sdk.operations.ListAdsOrganizations;
 import to.unified.unified_java_sdk.operations.ListAdsPromoteds;
 import to.unified.unified_java_sdk.operations.ListAdsReports;
 import to.unified.unified_java_sdk.operations.ListAdsTargets;
 import to.unified.unified_java_sdk.operations.PatchAdsAd;
+import to.unified.unified_java_sdk.operations.PatchAdsAsset;
+import to.unified.unified_java_sdk.operations.PatchAdsAudience;
 import to.unified.unified_java_sdk.operations.PatchAdsCampaign;
+import to.unified.unified_java_sdk.operations.PatchAdsConversion;
 import to.unified.unified_java_sdk.operations.PatchAdsCreative;
 import to.unified.unified_java_sdk.operations.PatchAdsGroup;
 import to.unified.unified_java_sdk.operations.PatchAdsInsertionorder;
+import to.unified.unified_java_sdk.operations.PatchAdsKeyword;
 import to.unified.unified_java_sdk.operations.PatchAdsOrganization;
 import to.unified.unified_java_sdk.operations.RemoveAdsAd;
+import to.unified.unified_java_sdk.operations.RemoveAdsAudience;
 import to.unified.unified_java_sdk.operations.RemoveAdsCampaign;
+import to.unified.unified_java_sdk.operations.RemoveAdsConversion;
 import to.unified.unified_java_sdk.operations.RemoveAdsCreative;
 import to.unified.unified_java_sdk.operations.RemoveAdsGroup;
 import to.unified.unified_java_sdk.operations.RemoveAdsInsertionorder;
+import to.unified.unified_java_sdk.operations.RemoveAdsKeyword;
 import to.unified.unified_java_sdk.operations.RemoveAdsOrganization;
 import to.unified.unified_java_sdk.operations.UpdateAdsAd;
+import to.unified.unified_java_sdk.operations.UpdateAdsAsset;
+import to.unified.unified_java_sdk.operations.UpdateAdsAudience;
 import to.unified.unified_java_sdk.operations.UpdateAdsCampaign;
+import to.unified.unified_java_sdk.operations.UpdateAdsConversion;
 import to.unified.unified_java_sdk.operations.UpdateAdsCreative;
 import to.unified.unified_java_sdk.operations.UpdateAdsGroup;
 import to.unified.unified_java_sdk.operations.UpdateAdsInsertionorder;
+import to.unified.unified_java_sdk.operations.UpdateAdsKeyword;
 import to.unified.unified_java_sdk.operations.UpdateAdsOrganization;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
@@ -303,6 +391,92 @@ public class AsyncAds {
 
 
     /**
+     * Create an audience
+     * 
+     * <p>Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped
+     * to the provider's API. Returns the created AdsAudience.
+     * 
+     * @return The async call builder
+     */
+    public CreateAdsAudienceRequestBuilder createAdsAudience() {
+        return new CreateAdsAudienceRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create an audience
+     * 
+     * <p>Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped
+     * to the provider's API. Returns the created AdsAudience.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreateAdsAudienceResponse>} - The async response
+     */
+    public CompletableFuture<CreateAdsAudienceResponse> createAdsAudience(@Nonnull CreateAdsAudienceRequest request) {
+        return createAdsAudience(request, null);
+    }
+
+    /**
+     * Create an audience
+     * 
+     * <p>Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped
+     * to the provider's API. Returns the created AdsAudience.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreateAdsAudienceResponse>} - The async response
+     */
+    public CompletableFuture<CreateAdsAudienceResponse> createAdsAudience(@Nonnull CreateAdsAudienceRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreateAdsAudienceRequest, CreateAdsAudienceResponse> operation
+              = new CreateAdsAudience.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Create an audiencemember
+     * 
+     * <p>Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they
+     * are mapped to the provider's API. Returns the created AdsAudiencemember.
+     * 
+     * @return The async call builder
+     */
+    public CreateAdsAudiencememberRequestBuilder createAdsAudiencemember() {
+        return new CreateAdsAudiencememberRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create an audiencemember
+     * 
+     * <p>Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they
+     * are mapped to the provider's API. Returns the created AdsAudiencemember.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreateAdsAudiencememberResponse>} - The async response
+     */
+    public CompletableFuture<CreateAdsAudiencememberResponse> createAdsAudiencemember(@Nonnull CreateAdsAudiencememberRequest request) {
+        return createAdsAudiencemember(request, null);
+    }
+
+    /**
+     * Create an audiencemember
+     * 
+     * <p>Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they
+     * are mapped to the provider's API. Returns the created AdsAudiencemember.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreateAdsAudiencememberResponse>} - The async response
+     */
+    public CompletableFuture<CreateAdsAudiencememberResponse> createAdsAudiencemember(@Nonnull CreateAdsAudiencememberRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreateAdsAudiencememberRequest, CreateAdsAudiencememberResponse> operation
+              = new CreateAdsAudiencemember.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Create a campaign
      * 
      * <p>Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped
@@ -340,6 +514,92 @@ public class AsyncAds {
     public CompletableFuture<CreateAdsCampaignResponse> createAdsCampaign(@Nonnull CreateAdsCampaignRequest request, @Nullable Options options) {
         AsyncRequestOperation<CreateAdsCampaignRequest, CreateAdsCampaignResponse> operation
               = new CreateAdsCampaign.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Create a conversion
+     * 
+     * <p>Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are
+     * mapped to the provider's API. Returns the created AdsConversion.
+     * 
+     * @return The async call builder
+     */
+    public CreateAdsConversionRequestBuilder createAdsConversion() {
+        return new CreateAdsConversionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a conversion
+     * 
+     * <p>Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are
+     * mapped to the provider's API. Returns the created AdsConversion.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreateAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<CreateAdsConversionResponse> createAdsConversion(@Nonnull CreateAdsConversionRequest request) {
+        return createAdsConversion(request, null);
+    }
+
+    /**
+     * Create a conversion
+     * 
+     * <p>Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are
+     * mapped to the provider's API. Returns the created AdsConversion.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreateAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<CreateAdsConversionResponse> createAdsConversion(@Nonnull CreateAdsConversionRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreateAdsConversionRequest, CreateAdsConversionResponse> operation
+              = new CreateAdsConversion.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Create a conversionevent
+     * 
+     * <p>Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body;
+     * they are mapped to the provider's API. Returns the created AdsConversionevent.
+     * 
+     * @return The async call builder
+     */
+    public CreateAdsConversioneventRequestBuilder createAdsConversionevent() {
+        return new CreateAdsConversioneventRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a conversionevent
+     * 
+     * <p>Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body;
+     * they are mapped to the provider's API. Returns the created AdsConversionevent.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreateAdsConversioneventResponse>} - The async response
+     */
+    public CompletableFuture<CreateAdsConversioneventResponse> createAdsConversionevent(@Nonnull CreateAdsConversioneventRequest request) {
+        return createAdsConversionevent(request, null);
+    }
+
+    /**
+     * Create a conversionevent
+     * 
+     * <p>Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body;
+     * they are mapped to the provider's API. Returns the created AdsConversionevent.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreateAdsConversioneventResponse>} - The async response
+     */
+    public CompletableFuture<CreateAdsConversioneventResponse> createAdsConversionevent(@Nonnull CreateAdsConversioneventRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreateAdsConversioneventRequest, CreateAdsConversioneventResponse> operation
+              = new CreateAdsConversionevent.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -475,6 +735,49 @@ public class AsyncAds {
 
 
     /**
+     * Create a keyword
+     * 
+     * <p>Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to
+     * the provider's API. Returns the created AdsKeyword.
+     * 
+     * @return The async call builder
+     */
+    public CreateAdsKeywordRequestBuilder createAdsKeyword() {
+        return new CreateAdsKeywordRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a keyword
+     * 
+     * <p>Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to
+     * the provider's API. Returns the created AdsKeyword.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreateAdsKeywordResponse>} - The async response
+     */
+    public CompletableFuture<CreateAdsKeywordResponse> createAdsKeyword(@Nonnull CreateAdsKeywordRequest request) {
+        return createAdsKeyword(request, null);
+    }
+
+    /**
+     * Create a keyword
+     * 
+     * <p>Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to
+     * the provider's API. Returns the created AdsKeyword.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreateAdsKeywordResponse>} - The async response
+     */
+    public CompletableFuture<CreateAdsKeywordResponse> createAdsKeyword(@Nonnull CreateAdsKeywordRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreateAdsKeywordRequest, CreateAdsKeywordResponse> operation
+              = new CreateAdsKeyword.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Create an organization
      * 
      * <p>Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are
@@ -604,6 +907,49 @@ public class AsyncAds {
 
 
     /**
+     * Retrieve an audience
+     * 
+     * <p>Retrieves a single AdsAudience by its `id`. Obtain `id` values from the corresponding list endpoint.
+     * Use `fields` to return only the fields you need.
+     * 
+     * @return The async call builder
+     */
+    public GetAdsAudienceRequestBuilder getAdsAudience() {
+        return new GetAdsAudienceRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve an audience
+     * 
+     * <p>Retrieves a single AdsAudience by its `id`. Obtain `id` values from the corresponding list endpoint.
+     * Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetAdsAudienceResponse>} - The async response
+     */
+    public CompletableFuture<GetAdsAudienceResponse> getAdsAudience(@Nonnull GetAdsAudienceRequest request) {
+        return getAdsAudience(request, null);
+    }
+
+    /**
+     * Retrieve an audience
+     * 
+     * <p>Retrieves a single AdsAudience by its `id`. Obtain `id` values from the corresponding list endpoint.
+     * Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetAdsAudienceResponse>} - The async response
+     */
+    public CompletableFuture<GetAdsAudienceResponse> getAdsAudience(@Nonnull GetAdsAudienceRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetAdsAudienceRequest, GetAdsAudienceResponse> operation
+              = new GetAdsAudience.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Retrieve a campaign
      * 
      * <p>Retrieves a single AdsCampaign by its `id`. Obtain `id` values from the corresponding list endpoint.
@@ -641,6 +987,49 @@ public class AsyncAds {
     public CompletableFuture<GetAdsCampaignResponse> getAdsCampaign(@Nonnull GetAdsCampaignRequest request, @Nullable Options options) {
         AsyncRequestOperation<GetAdsCampaignRequest, GetAdsCampaignResponse> operation
               = new GetAdsCampaign.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Retrieve a conversion
+     * 
+     * <p>Retrieves a single AdsConversion by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The async call builder
+     */
+    public GetAdsConversionRequestBuilder getAdsConversion() {
+        return new GetAdsConversionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a conversion
+     * 
+     * <p>Retrieves a single AdsConversion by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<GetAdsConversionResponse> getAdsConversion(@Nonnull GetAdsConversionRequest request) {
+        return getAdsConversion(request, null);
+    }
+
+    /**
+     * Retrieve a conversion
+     * 
+     * <p>Retrieves a single AdsConversion by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<GetAdsConversionResponse> getAdsConversion(@Nonnull GetAdsConversionRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetAdsConversionRequest, GetAdsConversionResponse> operation
+              = new GetAdsConversion.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -813,6 +1202,49 @@ public class AsyncAds {
     public CompletableFuture<GetAdsInventoryResponse> getAdsInventory(@Nonnull GetAdsInventoryRequest request, @Nullable Options options) {
         AsyncRequestOperation<GetAdsInventoryRequest, GetAdsInventoryResponse> operation
               = new GetAdsInventory.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Retrieve a keyword
+     * 
+     * <p>Retrieves a single AdsKeyword by its `id`. Obtain `id` values from the corresponding list endpoint.
+     * Use `fields` to return only the fields you need.
+     * 
+     * @return The async call builder
+     */
+    public GetAdsKeywordRequestBuilder getAdsKeyword() {
+        return new GetAdsKeywordRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a keyword
+     * 
+     * <p>Retrieves a single AdsKeyword by its `id`. Obtain `id` values from the corresponding list endpoint.
+     * Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetAdsKeywordResponse>} - The async response
+     */
+    public CompletableFuture<GetAdsKeywordResponse> getAdsKeyword(@Nonnull GetAdsKeywordRequest request) {
+        return getAdsKeyword(request, null);
+    }
+
+    /**
+     * Retrieve a keyword
+     * 
+     * <p>Retrieves a single AdsKeyword by its `id`. Obtain `id` values from the corresponding list endpoint.
+     * Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetAdsKeywordResponse>} - The async response
+     */
+    public CompletableFuture<GetAdsKeywordResponse> getAdsKeyword(@Nonnull GetAdsKeywordRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetAdsKeywordRequest, GetAdsKeywordResponse> operation
+              = new GetAdsKeyword.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -1058,6 +1490,61 @@ public class AsyncAds {
 
 
     /**
+     * List all audiences
+     * 
+     * <p>Returns a list of AdsAudiences. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListAdsAudiencesRequestBuilder listAdsAudiences() {
+        return new ListAdsAudiencesRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all audiences
+     * 
+     * <p>Returns a list of AdsAudiences. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListAdsAudiencesResponse>} - The async response
+     */
+    public CompletableFuture<ListAdsAudiencesResponse> listAdsAudiences(@Nonnull ListAdsAudiencesRequest request) {
+        return listAdsAudiences(request, null);
+    }
+
+    /**
+     * List all audiences
+     * 
+     * <p>Returns a list of AdsAudiences. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListAdsAudiencesResponse>} - The async response
+     */
+    public CompletableFuture<ListAdsAudiencesResponse> listAdsAudiences(@Nonnull ListAdsAudiencesRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListAdsAudiencesRequest, ListAdsAudiencesResponse> operation
+              = new ListAdsAudiences.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * List all campaigns
      * 
      * <p>Returns a list of AdsCampaigns. Narrow the results with the query parameters before paging, then
@@ -1107,6 +1594,61 @@ public class AsyncAds {
     public CompletableFuture<ListAdsCampaignsResponse> listAdsCampaigns(@Nonnull ListAdsCampaignsRequest request, @Nullable Options options) {
         AsyncRequestOperation<ListAdsCampaignsRequest, ListAdsCampaignsResponse> operation
               = new ListAdsCampaigns.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * List all conversions
+     * 
+     * <p>Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListAdsConversionsRequestBuilder listAdsConversions() {
+        return new ListAdsConversionsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all conversions
+     * 
+     * <p>Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListAdsConversionsResponse>} - The async response
+     */
+    public CompletableFuture<ListAdsConversionsResponse> listAdsConversions(@Nonnull ListAdsConversionsRequest request) {
+        return listAdsConversions(request, null);
+    }
+
+    /**
+     * List all conversions
+     * 
+     * <p>Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListAdsConversionsResponse>} - The async response
+     */
+    public CompletableFuture<ListAdsConversionsResponse> listAdsConversions(@Nonnull ListAdsConversionsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListAdsConversionsRequest, ListAdsConversionsResponse> operation
+              = new ListAdsConversions.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -1327,6 +1869,61 @@ public class AsyncAds {
     public CompletableFuture<ListAdsInventoriesResponse> listAdsInventories(@Nonnull ListAdsInventoriesRequest request, @Nullable Options options) {
         AsyncRequestOperation<ListAdsInventoriesRequest, ListAdsInventoriesResponse> operation
               = new ListAdsInventories.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * List all keywords
+     * 
+     * <p>Returns a list of AdsKeywords. Narrow the results with the query parameters before paging, then page
+     * through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListAdsKeywordsRequestBuilder listAdsKeywords() {
+        return new ListAdsKeywordsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all keywords
+     * 
+     * <p>Returns a list of AdsKeywords. Narrow the results with the query parameters before paging, then page
+     * through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListAdsKeywordsResponse>} - The async response
+     */
+    public CompletableFuture<ListAdsKeywordsResponse> listAdsKeywords(@Nonnull ListAdsKeywordsRequest request) {
+        return listAdsKeywords(request, null);
+    }
+
+    /**
+     * List all keywords
+     * 
+     * <p>Returns a list of AdsKeywords. Narrow the results with the query parameters before paging, then page
+     * through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListAdsKeywordsResponse>} - The async response
+     */
+    public CompletableFuture<ListAdsKeywordsResponse> listAdsKeywords(@Nonnull ListAdsKeywordsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListAdsKeywordsRequest, ListAdsKeywordsResponse> operation
+              = new ListAdsKeywords.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -1596,6 +2193,92 @@ public class AsyncAds {
 
 
     /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @return The async call builder
+     */
+    public PatchAdsAssetRequestBuilder patchAdsAsset() {
+        return new PatchAdsAssetRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<PatchAdsAssetResponse>} - The async response
+     */
+    public CompletableFuture<PatchAdsAssetResponse> patchAdsAsset(@Nonnull PatchAdsAssetRequest request) {
+        return patchAdsAsset(request, null);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<PatchAdsAssetResponse>} - The async response
+     */
+    public CompletableFuture<PatchAdsAssetResponse> patchAdsAsset(@Nonnull PatchAdsAssetRequest request, @Nullable Options options) {
+        AsyncRequestOperation<PatchAdsAssetRequest, PatchAdsAssetResponse> operation
+              = new PatchAdsAsset.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update an audience
+     * 
+     * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
+     * request body.
+     * 
+     * @return The async call builder
+     */
+    public PatchAdsAudienceRequestBuilder patchAdsAudience() {
+        return new PatchAdsAudienceRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an audience
+     * 
+     * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<PatchAdsAudienceResponse>} - The async response
+     */
+    public CompletableFuture<PatchAdsAudienceResponse> patchAdsAudience(@Nonnull PatchAdsAudienceRequest request) {
+        return patchAdsAudience(request, null);
+    }
+
+    /**
+     * Update an audience
+     * 
+     * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<PatchAdsAudienceResponse>} - The async response
+     */
+    public CompletableFuture<PatchAdsAudienceResponse> patchAdsAudience(@Nonnull PatchAdsAudienceRequest request, @Nullable Options options) {
+        AsyncRequestOperation<PatchAdsAudienceRequest, PatchAdsAudienceResponse> operation
+              = new PatchAdsAudience.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
@@ -1633,6 +2316,49 @@ public class AsyncAds {
     public CompletableFuture<PatchAdsCampaignResponse> patchAdsCampaign(@Nonnull PatchAdsCampaignRequest request, @Nullable Options options) {
         AsyncRequestOperation<PatchAdsCampaignRequest, PatchAdsCampaignResponse> operation
               = new PatchAdsCampaign.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @return The async call builder
+     */
+    public PatchAdsConversionRequestBuilder patchAdsConversion() {
+        return new PatchAdsConversionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<PatchAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<PatchAdsConversionResponse> patchAdsConversion(@Nonnull PatchAdsConversionRequest request) {
+        return patchAdsConversion(request, null);
+    }
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<PatchAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<PatchAdsConversionResponse> patchAdsConversion(@Nonnull PatchAdsConversionRequest request, @Nullable Options options) {
+        AsyncRequestOperation<PatchAdsConversionRequest, PatchAdsConversionResponse> operation
+              = new PatchAdsConversion.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -1768,6 +2494,49 @@ public class AsyncAds {
 
 
     /**
+     * Update a keyword
+     * 
+     * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
+     * request body.
+     * 
+     * @return The async call builder
+     */
+    public PatchAdsKeywordRequestBuilder patchAdsKeyword() {
+        return new PatchAdsKeywordRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a keyword
+     * 
+     * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<PatchAdsKeywordResponse>} - The async response
+     */
+    public CompletableFuture<PatchAdsKeywordResponse> patchAdsKeyword(@Nonnull PatchAdsKeywordRequest request) {
+        return patchAdsKeyword(request, null);
+    }
+
+    /**
+     * Update a keyword
+     * 
+     * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<PatchAdsKeywordResponse>} - The async response
+     */
+    public CompletableFuture<PatchAdsKeywordResponse> patchAdsKeyword(@Nonnull PatchAdsKeywordRequest request, @Nullable Options options) {
+        AsyncRequestOperation<PatchAdsKeywordRequest, PatchAdsKeywordResponse> operation
+              = new PatchAdsKeyword.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Update an organization
      * 
      * <p>Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change
@@ -1851,6 +2620,46 @@ public class AsyncAds {
 
 
     /**
+     * Remove an audience
+     * 
+     * <p>Deletes the AdsAudience identified by `id`.
+     * 
+     * @return The async call builder
+     */
+    public RemoveAdsAudienceRequestBuilder removeAdsAudience() {
+        return new RemoveAdsAudienceRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove an audience
+     * 
+     * <p>Deletes the AdsAudience identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<RemoveAdsAudienceResponse>} - The async response
+     */
+    public CompletableFuture<RemoveAdsAudienceResponse> removeAdsAudience(@Nonnull RemoveAdsAudienceRequest request) {
+        return removeAdsAudience(request, null);
+    }
+
+    /**
+     * Remove an audience
+     * 
+     * <p>Deletes the AdsAudience identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<RemoveAdsAudienceResponse>} - The async response
+     */
+    public CompletableFuture<RemoveAdsAudienceResponse> removeAdsAudience(@Nonnull RemoveAdsAudienceRequest request, @Nullable Options options) {
+        AsyncRequestOperation<RemoveAdsAudienceRequest, RemoveAdsAudienceResponse> operation
+              = new RemoveAdsAudience.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Remove a campaign
      * 
      * <p>Deletes the AdsCampaign identified by `id`.
@@ -1885,6 +2694,46 @@ public class AsyncAds {
     public CompletableFuture<RemoveAdsCampaignResponse> removeAdsCampaign(@Nonnull RemoveAdsCampaignRequest request, @Nullable Options options) {
         AsyncRequestOperation<RemoveAdsCampaignRequest, RemoveAdsCampaignResponse> operation
               = new RemoveAdsCampaign.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Remove a conversion
+     * 
+     * <p>Deletes the AdsConversion identified by `id`.
+     * 
+     * @return The async call builder
+     */
+    public RemoveAdsConversionRequestBuilder removeAdsConversion() {
+        return new RemoveAdsConversionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a conversion
+     * 
+     * <p>Deletes the AdsConversion identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<RemoveAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<RemoveAdsConversionResponse> removeAdsConversion(@Nonnull RemoveAdsConversionRequest request) {
+        return removeAdsConversion(request, null);
+    }
+
+    /**
+     * Remove a conversion
+     * 
+     * <p>Deletes the AdsConversion identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<RemoveAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<RemoveAdsConversionResponse> removeAdsConversion(@Nonnull RemoveAdsConversionRequest request, @Nullable Options options) {
+        AsyncRequestOperation<RemoveAdsConversionRequest, RemoveAdsConversionResponse> operation
+              = new RemoveAdsConversion.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -2011,6 +2860,46 @@ public class AsyncAds {
 
 
     /**
+     * Remove a keyword
+     * 
+     * <p>Deletes the AdsKeyword identified by `id`.
+     * 
+     * @return The async call builder
+     */
+    public RemoveAdsKeywordRequestBuilder removeAdsKeyword() {
+        return new RemoveAdsKeywordRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a keyword
+     * 
+     * <p>Deletes the AdsKeyword identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<RemoveAdsKeywordResponse>} - The async response
+     */
+    public CompletableFuture<RemoveAdsKeywordResponse> removeAdsKeyword(@Nonnull RemoveAdsKeywordRequest request) {
+        return removeAdsKeyword(request, null);
+    }
+
+    /**
+     * Remove a keyword
+     * 
+     * <p>Deletes the AdsKeyword identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<RemoveAdsKeywordResponse>} - The async response
+     */
+    public CompletableFuture<RemoveAdsKeywordResponse> removeAdsKeyword(@Nonnull RemoveAdsKeywordRequest request, @Nullable Options options) {
+        AsyncRequestOperation<RemoveAdsKeywordRequest, RemoveAdsKeywordResponse> operation
+              = new RemoveAdsKeyword.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Remove an organization
      * 
      * <p>Deletes the AdsOrganization identified by `id`.
@@ -2094,6 +2983,92 @@ public class AsyncAds {
 
 
     /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @return The async call builder
+     */
+    public UpdateAdsAssetRequestBuilder updateAdsAsset() {
+        return new UpdateAdsAssetRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<UpdateAdsAssetResponse>} - The async response
+     */
+    public CompletableFuture<UpdateAdsAssetResponse> updateAdsAsset(@Nonnull UpdateAdsAssetRequest request) {
+        return updateAdsAsset(request, null);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<UpdateAdsAssetResponse>} - The async response
+     */
+    public CompletableFuture<UpdateAdsAssetResponse> updateAdsAsset(@Nonnull UpdateAdsAssetRequest request, @Nullable Options options) {
+        AsyncRequestOperation<UpdateAdsAssetRequest, UpdateAdsAssetResponse> operation
+              = new UpdateAdsAsset.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update an audience
+     * 
+     * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
+     * request body.
+     * 
+     * @return The async call builder
+     */
+    public UpdateAdsAudienceRequestBuilder updateAdsAudience() {
+        return new UpdateAdsAudienceRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an audience
+     * 
+     * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<UpdateAdsAudienceResponse>} - The async response
+     */
+    public CompletableFuture<UpdateAdsAudienceResponse> updateAdsAudience(@Nonnull UpdateAdsAudienceRequest request) {
+        return updateAdsAudience(request, null);
+    }
+
+    /**
+     * Update an audience
+     * 
+     * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<UpdateAdsAudienceResponse>} - The async response
+     */
+    public CompletableFuture<UpdateAdsAudienceResponse> updateAdsAudience(@Nonnull UpdateAdsAudienceRequest request, @Nullable Options options) {
+        AsyncRequestOperation<UpdateAdsAudienceRequest, UpdateAdsAudienceResponse> operation
+              = new UpdateAdsAudience.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
@@ -2131,6 +3106,49 @@ public class AsyncAds {
     public CompletableFuture<UpdateAdsCampaignResponse> updateAdsCampaign(@Nonnull UpdateAdsCampaignRequest request, @Nullable Options options) {
         AsyncRequestOperation<UpdateAdsCampaignRequest, UpdateAdsCampaignResponse> operation
               = new UpdateAdsCampaign.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @return The async call builder
+     */
+    public UpdateAdsConversionRequestBuilder updateAdsConversion() {
+        return new UpdateAdsConversionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<UpdateAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<UpdateAdsConversionResponse> updateAdsConversion(@Nonnull UpdateAdsConversionRequest request) {
+        return updateAdsConversion(request, null);
+    }
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<UpdateAdsConversionResponse>} - The async response
+     */
+    public CompletableFuture<UpdateAdsConversionResponse> updateAdsConversion(@Nonnull UpdateAdsConversionRequest request, @Nullable Options options) {
+        AsyncRequestOperation<UpdateAdsConversionRequest, UpdateAdsConversionResponse> operation
+              = new UpdateAdsConversion.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }
@@ -2260,6 +3278,49 @@ public class AsyncAds {
     public CompletableFuture<UpdateAdsInsertionorderResponse> updateAdsInsertionorder(@Nonnull UpdateAdsInsertionorderRequest request, @Nullable Options options) {
         AsyncRequestOperation<UpdateAdsInsertionorderRequest, UpdateAdsInsertionorderResponse> operation
               = new UpdateAdsInsertionorder.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Update a keyword
+     * 
+     * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
+     * request body.
+     * 
+     * @return The async call builder
+     */
+    public UpdateAdsKeywordRequestBuilder updateAdsKeyword() {
+        return new UpdateAdsKeywordRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a keyword
+     * 
+     * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<UpdateAdsKeywordResponse>} - The async response
+     */
+    public CompletableFuture<UpdateAdsKeywordResponse> updateAdsKeyword(@Nonnull UpdateAdsKeywordRequest request) {
+        return updateAdsKeyword(request, null);
+    }
+
+    /**
+     * Update a keyword
+     * 
+     * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<UpdateAdsKeywordResponse>} - The async response
+     */
+    public CompletableFuture<UpdateAdsKeywordResponse> updateAdsKeyword(@Nonnull UpdateAdsKeywordRequest request, @Nullable Options options) {
+        AsyncRequestOperation<UpdateAdsKeywordRequest, UpdateAdsKeywordResponse> operation
+              = new UpdateAdsKeyword.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

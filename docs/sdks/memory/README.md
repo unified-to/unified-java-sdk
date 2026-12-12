@@ -44,7 +44,7 @@ public class Application {
                 .genaiMemory(GenaiMemory.builder()
                     .content("Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.")
                     .createdAt(OffsetDateTime.parse("2021-10-22T04:14:41.668Z"))
-                    .id("747e5557-bd07-4421-bb55-88817e3a1596")
+                    .id("222943ce-37bd-4a3d-82ca-64d666d1c446")
                     .metadata(List.of(
                         GenaiMetadata.builder()
                             .extraData(GenaiMetadataExtraData.of(Map.ofEntries(
@@ -57,7 +57,7 @@ public class Application {
                             .build()))
                     .name("tabella.md")
                     .type(GenaiMemoryType.MEMORY)
-                    .updatedAt(OffsetDateTime.parse("2023-05-11T06:55:42.297Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-05-11T13:51:23.754Z"))
                     .userIdentifier("70613433-847d-4db6-a8ea-96a2d7513dad")
                     .build())
                 .connectionId("<id>")
@@ -238,7 +238,7 @@ public class Application {
                 .genaiMemory(GenaiMemory.builder()
                     .content("Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.")
                     .createdAt(OffsetDateTime.parse("2021-10-22T04:14:41.668Z"))
-                    .id("d4d198ca-4a49-4f21-aed1-4389389da96d")
+                    .id("338f42be-8c8e-44c7-8e7b-9fe9d550a6ec")
                     .metadata(List.of(
                         GenaiMetadata.builder()
                             .extraData(GenaiMetadataExtraData.of(Map.ofEntries(
@@ -251,7 +251,7 @@ public class Application {
                             .build()))
                     .name("tabella.md")
                     .type(GenaiMemoryType.MEMORY)
-                    .updatedAt(OffsetDateTime.parse("2023-05-11T06:55:42.298Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-05-11T13:51:23.754Z"))
                     .userIdentifier("70613433-847d-4db6-a8ea-96a2d7513dad")
                     .build())
                 .connectionId("<id>")
@@ -374,7 +374,7 @@ public class Application {
                 .genaiMemory(GenaiMemory.builder()
                     .content("Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.")
                     .createdAt(OffsetDateTime.parse("2021-10-22T04:14:41.668Z"))
-                    .id("d4d198ca-4a49-4f21-aed1-4389389da96d")
+                    .id("338f42be-8c8e-44c7-8e7b-9fe9d550a6ec")
                     .metadata(List.of(
                         GenaiMetadata.builder()
                             .extraData(GenaiMetadataExtraData.of(Map.ofEntries(
@@ -387,7 +387,7 @@ public class Application {
                             .build()))
                     .name("tabella.md")
                     .type(GenaiMemoryType.MEMORY)
-                    .updatedAt(OffsetDateTime.parse("2023-05-11T06:55:42.298Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-05-11T13:51:23.754Z"))
                     .userIdentifier("70613433-847d-4db6-a8ea-96a2d7513dad")
                     .build())
                 .connectionId("<id>")

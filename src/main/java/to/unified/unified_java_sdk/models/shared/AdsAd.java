@@ -24,6 +24,13 @@ public class AdsAd {
     @JsonProperty("ad_copy")
     private String adCopy;
 
+    /**
+     * read-only
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("ad_strength")
+    private AdStrength adStrength;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("ad_type")
@@ -33,6 +40,25 @@ public class AdsAd {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("advertiser_name")
     private String advertiserName;
+
+    /**
+     * read-only; provider policy review outcome
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("approval_status")
+    private ApprovalStatus approvalStatus;
+
+    /**
+     * AdsAsset IDs used by the ad (images, logos, videos)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("asset_ids")
+    private List<String> assetIds;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("business_name")
+    private String businessName;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -66,10 +92,24 @@ public class AdsAd {
     @JsonProperty("description")
     private String description;
 
+    /**
+     * All descriptions of a multi-description ad
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("descriptions")
+    private List<AdsAdText> descriptions;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("display_url")
     private String displayUrl;
+
+    /**
+     * read-only; whether / why the ad can serve, like the campaign and group effective_status
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("effective_status")
+    private EffectiveStatus effectiveStatus;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -88,6 +128,13 @@ public class AdsAd {
     @JsonProperty("headline")
     private String headline;
 
+    /**
+     * All headlines of a multi-headline ad (e.g. Google responsive search / display ads)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("headlines")
+    private List<AdsAdText> headlines;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
@@ -97,6 +144,11 @@ public class AdsAd {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("logo_creative_id")
     private String logoCreativeId;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("long_headline")
+    private String longHeadline;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -125,6 +177,13 @@ public class AdsAd {
     @JsonProperty("path2")
     private String path2;
 
+    /**
+     * read-only; policy topics flagged during review
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("policy_issues")
+    private List<String> policyIssues;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("promoted")
@@ -150,49 +209,67 @@ public class AdsAd {
     @JsonCreator
     public AdsAd(
             @JsonProperty("ad_copy") @Nullable String adCopy,
+            @JsonProperty("ad_strength") @Nullable AdStrength adStrength,
             @JsonProperty("ad_type") @Nullable AdType adType,
             @JsonProperty("advertiser_name") @Nullable String advertiserName,
+            @JsonProperty("approval_status") @Nullable ApprovalStatus approvalStatus,
+            @JsonProperty("asset_ids") @Nullable List<String> assetIds,
+            @JsonProperty("business_name") @Nullable String businessName,
             @JsonProperty("campaign_id") @Nullable String campaignId,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("creative_asset_url") @Nullable String creativeAssetUrl,
             @JsonProperty("creative_ids") @Nullable List<String> creativeIds,
             @JsonProperty("cta") @Nullable String cta,
             @JsonProperty("description") @Nullable String description,
+            @JsonProperty("descriptions") @Nullable List<AdsAdText> descriptions,
             @JsonProperty("display_url") @Nullable String displayUrl,
+            @JsonProperty("effective_status") @Nullable EffectiveStatus effectiveStatus,
             @JsonProperty("final_url") @Nullable String finalUrl,
             @JsonProperty("group_id") @Nullable String groupId,
             @JsonProperty("headline") @Nullable String headline,
+            @JsonProperty("headlines") @Nullable List<AdsAdText> headlines,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("logo_creative_id") @Nullable String logoCreativeId,
+            @JsonProperty("long_headline") @Nullable String longHeadline,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("organization_id") @Nullable String organizationId,
             @JsonProperty("path1") @Nullable String path1,
             @JsonProperty("path2") @Nullable String path2,
+            @JsonProperty("policy_issues") @Nullable List<String> policyIssues,
             @JsonProperty("promoted") @Nullable List<AdsPromoted> promoted,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("status") @Nullable AdsAdStatus status,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt) {
         this.adCopy = adCopy;
+        this.adStrength = adStrength;
         this.adType = adType;
         this.advertiserName = advertiserName;
+        this.approvalStatus = approvalStatus;
+        this.assetIds = assetIds;
+        this.businessName = businessName;
         this.campaignId = campaignId;
         this.createdAt = createdAt;
         this.creativeAssetUrl = creativeAssetUrl;
         this.creativeIds = creativeIds;
         this.cta = cta;
         this.description = description;
+        this.descriptions = descriptions;
         this.displayUrl = displayUrl;
+        this.effectiveStatus = effectiveStatus;
         this.finalUrl = finalUrl;
         this.groupId = groupId;
         this.headline = headline;
+        this.headlines = headlines;
         this.id = id;
         this.logoCreativeId = logoCreativeId;
+        this.longHeadline = longHeadline;
         this.metadata = metadata;
         this.name = name;
         this.organizationId = organizationId;
         this.path1 = path1;
         this.path2 = path2;
+        this.policyIssues = policyIssues;
         this.promoted = promoted;
         this.raw = raw;
         this.status = status;
@@ -207,11 +284,21 @@ public class AdsAd {
             null, null, null,
             null, null, null,
             null, null, null,
+            null, null, null,
+            null, null, null,
+            null, null, null,
             null, null, null);
     }
 
     public Optional<String> adCopy() {
         return Optional.ofNullable(this.adCopy);
+    }
+
+    /**
+     * read-only
+     */
+    public Optional<AdStrength> adStrength() {
+        return Optional.ofNullable(this.adStrength);
     }
 
     public Optional<AdType> adType() {
@@ -220,6 +307,24 @@ public class AdsAd {
 
     public Optional<String> advertiserName() {
         return Optional.ofNullable(this.advertiserName);
+    }
+
+    /**
+     * read-only; provider policy review outcome
+     */
+    public Optional<ApprovalStatus> approvalStatus() {
+        return Optional.ofNullable(this.approvalStatus);
+    }
+
+    /**
+     * AdsAsset IDs used by the ad (images, logos, videos)
+     */
+    public Optional<List<String>> assetIds() {
+        return Optional.ofNullable(this.assetIds);
+    }
+
+    public Optional<String> businessName() {
+        return Optional.ofNullable(this.businessName);
     }
 
     public Optional<String> campaignId() {
@@ -249,8 +354,22 @@ public class AdsAd {
         return Optional.ofNullable(this.description);
     }
 
+    /**
+     * All descriptions of a multi-description ad
+     */
+    public Optional<List<AdsAdText>> descriptions() {
+        return Optional.ofNullable(this.descriptions);
+    }
+
     public Optional<String> displayUrl() {
         return Optional.ofNullable(this.displayUrl);
+    }
+
+    /**
+     * read-only; whether / why the ad can serve, like the campaign and group effective_status
+     */
+    public Optional<EffectiveStatus> effectiveStatus() {
+        return Optional.ofNullable(this.effectiveStatus);
     }
 
     public Optional<String> finalUrl() {
@@ -268,12 +387,23 @@ public class AdsAd {
         return Optional.ofNullable(this.headline);
     }
 
+    /**
+     * All headlines of a multi-headline ad (e.g. Google responsive search / display ads)
+     */
+    public Optional<List<AdsAdText>> headlines() {
+        return Optional.ofNullable(this.headlines);
+    }
+
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
     }
 
     public Optional<String> logoCreativeId() {
         return Optional.ofNullable(this.logoCreativeId);
+    }
+
+    public Optional<String> longHeadline() {
+        return Optional.ofNullable(this.longHeadline);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -297,6 +427,13 @@ public class AdsAd {
 
     public Optional<String> path2() {
         return Optional.ofNullable(this.path2);
+    }
+
+    /**
+     * read-only; policy topics flagged during review
+     */
+    public Optional<List<String>> policyIssues() {
+        return Optional.ofNullable(this.policyIssues);
     }
 
     public Optional<List<AdsPromoted>> promoted() {
@@ -329,6 +466,15 @@ public class AdsAd {
     }
 
 
+    /**
+     * read-only
+     */
+    public AdsAd withAdStrength(@Nullable AdStrength adStrength) {
+        this.adStrength = adStrength;
+        return this;
+    }
+
+
     public AdsAd withAdType(@Nullable AdType adType) {
         this.adType = adType;
         return this;
@@ -337,6 +483,30 @@ public class AdsAd {
 
     public AdsAd withAdvertiserName(@Nullable String advertiserName) {
         this.advertiserName = advertiserName;
+        return this;
+    }
+
+
+    /**
+     * read-only; provider policy review outcome
+     */
+    public AdsAd withApprovalStatus(@Nullable ApprovalStatus approvalStatus) {
+        this.approvalStatus = approvalStatus;
+        return this;
+    }
+
+
+    /**
+     * AdsAsset IDs used by the ad (images, logos, videos)
+     */
+    public AdsAd withAssetIds(@Nullable List<String> assetIds) {
+        this.assetIds = assetIds;
+        return this;
+    }
+
+
+    public AdsAd withBusinessName(@Nullable String businessName) {
+        this.businessName = businessName;
         return this;
     }
 
@@ -380,8 +550,26 @@ public class AdsAd {
     }
 
 
+    /**
+     * All descriptions of a multi-description ad
+     */
+    public AdsAd withDescriptions(@Nullable List<AdsAdText> descriptions) {
+        this.descriptions = descriptions;
+        return this;
+    }
+
+
     public AdsAd withDisplayUrl(@Nullable String displayUrl) {
         this.displayUrl = displayUrl;
+        return this;
+    }
+
+
+    /**
+     * read-only; whether / why the ad can serve, like the campaign and group effective_status
+     */
+    public AdsAd withEffectiveStatus(@Nullable EffectiveStatus effectiveStatus) {
+        this.effectiveStatus = effectiveStatus;
         return this;
     }
 
@@ -407,6 +595,15 @@ public class AdsAd {
     }
 
 
+    /**
+     * All headlines of a multi-headline ad (e.g. Google responsive search / display ads)
+     */
+    public AdsAd withHeadlines(@Nullable List<AdsAdText> headlines) {
+        this.headlines = headlines;
+        return this;
+    }
+
+
     public AdsAd withId(@Nullable String id) {
         this.id = id;
         return this;
@@ -415,6 +612,12 @@ public class AdsAd {
 
     public AdsAd withLogoCreativeId(@Nullable String logoCreativeId) {
         this.logoCreativeId = logoCreativeId;
+        return this;
+    }
+
+
+    public AdsAd withLongHeadline(@Nullable String longHeadline) {
+        this.longHeadline = longHeadline;
         return this;
     }
 
@@ -448,6 +651,15 @@ public class AdsAd {
 
     public AdsAd withPath2(@Nullable String path2) {
         this.path2 = path2;
+        return this;
+    }
+
+
+    /**
+     * read-only; policy topics flagged during review
+     */
+    public AdsAd withPolicyIssues(@Nullable List<String> policyIssues) {
+        this.policyIssues = policyIssues;
         return this;
     }
 
@@ -490,25 +702,34 @@ public class AdsAd {
         AdsAd other = (AdsAd) o;
         return 
             Utils.enhancedDeepEquals(this.adCopy, other.adCopy) &&
+            Utils.enhancedDeepEquals(this.adStrength, other.adStrength) &&
             Utils.enhancedDeepEquals(this.adType, other.adType) &&
             Utils.enhancedDeepEquals(this.advertiserName, other.advertiserName) &&
+            Utils.enhancedDeepEquals(this.approvalStatus, other.approvalStatus) &&
+            Utils.enhancedDeepEquals(this.assetIds, other.assetIds) &&
+            Utils.enhancedDeepEquals(this.businessName, other.businessName) &&
             Utils.enhancedDeepEquals(this.campaignId, other.campaignId) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.creativeAssetUrl, other.creativeAssetUrl) &&
             Utils.enhancedDeepEquals(this.creativeIds, other.creativeIds) &&
             Utils.enhancedDeepEquals(this.cta, other.cta) &&
             Utils.enhancedDeepEquals(this.description, other.description) &&
+            Utils.enhancedDeepEquals(this.descriptions, other.descriptions) &&
             Utils.enhancedDeepEquals(this.displayUrl, other.displayUrl) &&
+            Utils.enhancedDeepEquals(this.effectiveStatus, other.effectiveStatus) &&
             Utils.enhancedDeepEquals(this.finalUrl, other.finalUrl) &&
             Utils.enhancedDeepEquals(this.groupId, other.groupId) &&
             Utils.enhancedDeepEquals(this.headline, other.headline) &&
+            Utils.enhancedDeepEquals(this.headlines, other.headlines) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.logoCreativeId, other.logoCreativeId) &&
+            Utils.enhancedDeepEquals(this.longHeadline, other.longHeadline) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
             Utils.enhancedDeepEquals(this.path1, other.path1) &&
             Utils.enhancedDeepEquals(this.path2, other.path2) &&
+            Utils.enhancedDeepEquals(this.policyIssues, other.policyIssues) &&
             Utils.enhancedDeepEquals(this.promoted, other.promoted) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.status, other.status) &&
@@ -518,13 +739,16 @@ public class AdsAd {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            adCopy, adType, advertiserName,
-            campaignId, createdAt, creativeAssetUrl,
-            creativeIds, cta, description,
-            displayUrl, finalUrl, groupId,
-            headline, id, logoCreativeId,
-            metadata, name, organizationId,
-            path1, path2, promoted,
+            adCopy, adStrength, adType,
+            advertiserName, approvalStatus, assetIds,
+            businessName, campaignId, createdAt,
+            creativeAssetUrl, creativeIds, cta,
+            description, descriptions, displayUrl,
+            effectiveStatus, finalUrl, groupId,
+            headline, headlines, id,
+            logoCreativeId, longHeadline, metadata,
+            name, organizationId, path1,
+            path2, policyIssues, promoted,
             raw, status, updatedAt);
     }
     
@@ -532,25 +756,34 @@ public class AdsAd {
     public String toString() {
         return Utils.toString(AdsAd.class,
                 "adCopy", adCopy,
+                "adStrength", adStrength,
                 "adType", adType,
                 "advertiserName", advertiserName,
+                "approvalStatus", approvalStatus,
+                "assetIds", assetIds,
+                "businessName", businessName,
                 "campaignId", campaignId,
                 "createdAt", createdAt,
                 "creativeAssetUrl", creativeAssetUrl,
                 "creativeIds", creativeIds,
                 "cta", cta,
                 "description", description,
+                "descriptions", descriptions,
                 "displayUrl", displayUrl,
+                "effectiveStatus", effectiveStatus,
                 "finalUrl", finalUrl,
                 "groupId", groupId,
                 "headline", headline,
+                "headlines", headlines,
                 "id", id,
                 "logoCreativeId", logoCreativeId,
+                "longHeadline", longHeadline,
                 "metadata", metadata,
                 "name", name,
                 "organizationId", organizationId,
                 "path1", path1,
                 "path2", path2,
+                "policyIssues", policyIssues,
                 "promoted", promoted,
                 "raw", raw,
                 "status", status,
@@ -562,9 +795,17 @@ public class AdsAd {
 
         private String adCopy;
 
+        private AdStrength adStrength;
+
         private AdType adType;
 
         private String advertiserName;
+
+        private ApprovalStatus approvalStatus;
+
+        private List<String> assetIds;
+
+        private String businessName;
 
         private String campaignId;
 
@@ -578,7 +819,11 @@ public class AdsAd {
 
         private String description;
 
+        private List<AdsAdText> descriptions;
+
         private String displayUrl;
+
+        private EffectiveStatus effectiveStatus;
 
         private String finalUrl;
 
@@ -586,9 +831,13 @@ public class AdsAd {
 
         private String headline;
 
+        private List<AdsAdText> headlines;
+
         private String id;
 
         private String logoCreativeId;
+
+        private String longHeadline;
 
         private List<AdsMetadata> metadata;
 
@@ -599,6 +848,8 @@ public class AdsAd {
         private String path1;
 
         private String path2;
+
+        private List<String> policyIssues;
 
         private List<AdsPromoted> promoted;
 
@@ -617,6 +868,14 @@ public class AdsAd {
             return this;
         }
 
+        /**
+         * read-only
+         */
+        public Builder adStrength(@Nullable AdStrength adStrength) {
+            this.adStrength = adStrength;
+            return this;
+        }
+
         public Builder adType(@Nullable AdType adType) {
             this.adType = adType;
             return this;
@@ -624,6 +883,27 @@ public class AdsAd {
 
         public Builder advertiserName(@Nullable String advertiserName) {
             this.advertiserName = advertiserName;
+            return this;
+        }
+
+        /**
+         * read-only; provider policy review outcome
+         */
+        public Builder approvalStatus(@Nullable ApprovalStatus approvalStatus) {
+            this.approvalStatus = approvalStatus;
+            return this;
+        }
+
+        /**
+         * AdsAsset IDs used by the ad (images, logos, videos)
+         */
+        public Builder assetIds(@Nullable List<String> assetIds) {
+            this.assetIds = assetIds;
+            return this;
+        }
+
+        public Builder businessName(@Nullable String businessName) {
+            this.businessName = businessName;
             return this;
         }
 
@@ -660,8 +940,24 @@ public class AdsAd {
             return this;
         }
 
+        /**
+         * All descriptions of a multi-description ad
+         */
+        public Builder descriptions(@Nullable List<AdsAdText> descriptions) {
+            this.descriptions = descriptions;
+            return this;
+        }
+
         public Builder displayUrl(@Nullable String displayUrl) {
             this.displayUrl = displayUrl;
+            return this;
+        }
+
+        /**
+         * read-only; whether / why the ad can serve, like the campaign and group effective_status
+         */
+        public Builder effectiveStatus(@Nullable EffectiveStatus effectiveStatus) {
+            this.effectiveStatus = effectiveStatus;
             return this;
         }
 
@@ -683,6 +979,14 @@ public class AdsAd {
             return this;
         }
 
+        /**
+         * All headlines of a multi-headline ad (e.g. Google responsive search / display ads)
+         */
+        public Builder headlines(@Nullable List<AdsAdText> headlines) {
+            this.headlines = headlines;
+            return this;
+        }
+
         public Builder id(@Nullable String id) {
             this.id = id;
             return this;
@@ -690,6 +994,11 @@ public class AdsAd {
 
         public Builder logoCreativeId(@Nullable String logoCreativeId) {
             this.logoCreativeId = logoCreativeId;
+            return this;
+        }
+
+        public Builder longHeadline(@Nullable String longHeadline) {
+            this.longHeadline = longHeadline;
             return this;
         }
 
@@ -721,6 +1030,14 @@ public class AdsAd {
             return this;
         }
 
+        /**
+         * read-only; policy topics flagged during review
+         */
+        public Builder policyIssues(@Nullable List<String> policyIssues) {
+            this.policyIssues = policyIssues;
+            return this;
+        }
+
         public Builder promoted(@Nullable List<AdsPromoted> promoted) {
             this.promoted = promoted;
             return this;
@@ -746,13 +1063,16 @@ public class AdsAd {
 
         public AdsAd build() {
             return new AdsAd(
-                adCopy, adType, advertiserName,
-                campaignId, createdAt, creativeAssetUrl,
-                creativeIds, cta, description,
-                displayUrl, finalUrl, groupId,
-                headline, id, logoCreativeId,
-                metadata, name, organizationId,
-                path1, path2, promoted,
+                adCopy, adStrength, adType,
+                advertiserName, approvalStatus, assetIds,
+                businessName, campaignId, createdAt,
+                creativeAssetUrl, creativeIds, cta,
+                description, descriptions, displayUrl,
+                effectiveStatus, finalUrl, groupId,
+                headline, headlines, id,
+                logoCreativeId, longHeadline, metadata,
+                name, organizationId, path1,
+                path2, policyIssues, promoted,
                 raw, status, updatedAt);
         }
 

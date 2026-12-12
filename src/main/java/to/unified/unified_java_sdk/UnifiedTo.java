@@ -142,7 +142,19 @@ public class UnifiedTo {
     private final Asset asset;
 
 
+    private final Audience audience;
+
+
+    private final Audiencemember audiencemember;
+
+
     private final Campaign campaign;
+
+
+    private final Conversion conversion;
+
+
+    private final Conversionevent conversionevent;
 
 
     private final Creative creative;
@@ -157,6 +169,9 @@ public class UnifiedTo {
     private final Inventory inventory;
 
 
+    private final Keyword keyword;
+
+
     private final Promoted promoted;
 
 
@@ -167,9 +182,6 @@ public class UnifiedTo {
 
 
     private final Affiliate affiliate;
-
-
-    private final Conversion conversion;
 
 
     private final Partner partner;
@@ -976,8 +988,28 @@ public class UnifiedTo {
     }
 
 
+    public Audience audience() {
+        return audience;
+    }
+
+
+    public Audiencemember audiencemember() {
+        return audiencemember;
+    }
+
+
     public Campaign campaign() {
         return campaign;
+    }
+
+
+    public Conversion conversion() {
+        return conversion;
+    }
+
+
+    public Conversionevent conversionevent() {
+        return conversionevent;
     }
 
 
@@ -1001,6 +1033,11 @@ public class UnifiedTo {
     }
 
 
+    public Keyword keyword() {
+        return keyword;
+    }
+
+
     public Promoted promoted() {
         return promoted;
     }
@@ -1018,11 +1055,6 @@ public class UnifiedTo {
 
     public Affiliate affiliate() {
         return affiliate;
-    }
-
-
-    public Conversion conversion() {
-        return conversion;
     }
 
 
@@ -2277,16 +2309,20 @@ public class UnifiedTo {
         this.ads = new Ads(sdkConfiguration);
         this.ad = new Ad(sdkConfiguration);
         this.asset = new Asset(sdkConfiguration);
+        this.audience = new Audience(sdkConfiguration);
+        this.audiencemember = new Audiencemember(sdkConfiguration);
         this.campaign = new Campaign(sdkConfiguration);
+        this.conversion = new Conversion(sdkConfiguration);
+        this.conversionevent = new Conversionevent(sdkConfiguration);
         this.creative = new Creative(sdkConfiguration);
         this.group = new Group(sdkConfiguration);
         this.insertionorder = new Insertionorder(sdkConfiguration);
         this.inventory = new Inventory(sdkConfiguration);
+        this.keyword = new Keyword(sdkConfiguration);
         this.promoted = new Promoted(sdkConfiguration);
         this.report = new Report(sdkConfiguration);
         this.target = new Target(sdkConfiguration);
         this.affiliate = new Affiliate(sdkConfiguration);
-        this.conversion = new Conversion(sdkConfiguration);
         this.partner = new Partner(sdkConfiguration);
         this.program = new Program(sdkConfiguration);
         this.analytics = new Analytics(sdkConfiguration);

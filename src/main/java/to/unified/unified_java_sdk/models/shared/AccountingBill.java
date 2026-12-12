@@ -90,7 +90,8 @@ public class AccountingBill {
     private OffsetDateTime dueAt;
 
     /**
-     * Exchange rate to the base/home currency at the document date
+     * Exchange rate to the base/home currency at the document date; base/home-currency units per 1 unit of
+     * the record currency (e.g. 0.92 for USD when the base currency is EUR)
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("exchange_rate")
@@ -448,7 +449,8 @@ public class AccountingBill {
     }
 
     /**
-     * Exchange rate to the base/home currency at the document date
+     * Exchange rate to the base/home currency at the document date; base/home-currency units per 1 unit of
+     * the record currency (e.g. 0.92 for USD when the base currency is EUR)
      */
     public Optional<Double> exchangeRate() {
         return Optional.ofNullable(this.exchangeRate);
@@ -713,7 +715,8 @@ public class AccountingBill {
 
 
     /**
-     * Exchange rate to the base/home currency at the document date
+     * Exchange rate to the base/home currency at the document date; base/home-currency units per 1 unit of
+     * the record currency (e.g. 0.92 for USD when the base currency is EUR)
      */
     public AccountingBill withExchangeRate(@Nullable Double exchangeRate) {
         this.exchangeRate = exchangeRate;
@@ -1235,7 +1238,8 @@ public class AccountingBill {
         }
 
         /**
-         * Exchange rate to the base/home currency at the document date
+         * Exchange rate to the base/home currency at the document date; base/home-currency units per 1 unit of
+         * the record currency (e.g. 0.92 for USD when the base currency is EUR)
          */
         public Builder exchangeRate(@Nullable Double exchangeRate) {
             this.exchangeRate = exchangeRate;

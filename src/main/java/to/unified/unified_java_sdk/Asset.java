@@ -16,9 +16,17 @@ import to.unified.unified_java_sdk.models.operations.GetAdsAssetResponse;
 import to.unified.unified_java_sdk.models.operations.ListAdsAssetsRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsAssetsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListAdsAssetsResponse;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAssetRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAssetRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAssetResponse;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAssetRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAssetRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAssetResponse;
 import to.unified.unified_java_sdk.operations.CreateAdsAsset;
 import to.unified.unified_java_sdk.operations.GetAdsAsset;
 import to.unified.unified_java_sdk.operations.ListAdsAssets;
+import to.unified.unified_java_sdk.operations.PatchAdsAsset;
+import to.unified.unified_java_sdk.operations.UpdateAdsAsset;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
 
@@ -180,6 +188,92 @@ public class Asset {
     public ListAdsAssetsResponse listAdsAssets(@Nonnull ListAdsAssetsRequest request, @Nullable Options options) {
         RequestOperation<ListAdsAssetsRequest, ListAdsAssetsResponse> operation
               = new ListAdsAssets.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @return The call builder
+     */
+    public PatchAdsAssetRequestBuilder patchAdsAsset() {
+        return new PatchAdsAssetRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchAdsAssetResponse patchAdsAsset(@Nonnull PatchAdsAssetRequest request) {
+        return patchAdsAsset(request, null);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchAdsAssetResponse patchAdsAsset(@Nonnull PatchAdsAssetRequest request, @Nullable Options options) {
+        RequestOperation<PatchAdsAssetRequest, PatchAdsAssetResponse> operation
+              = new PatchAdsAsset.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @return The call builder
+     */
+    public UpdateAdsAssetRequestBuilder updateAdsAsset() {
+        return new UpdateAdsAssetRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdateAdsAssetResponse updateAdsAsset(@Nonnull UpdateAdsAssetRequest request) {
+        return updateAdsAsset(request, null);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdateAdsAssetResponse updateAdsAsset(@Nonnull UpdateAdsAssetRequest request, @Nullable Options options) {
+        RequestOperation<UpdateAdsAssetRequest, UpdateAdsAssetResponse> operation
+              = new UpdateAdsAsset.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

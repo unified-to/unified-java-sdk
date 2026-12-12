@@ -23,6 +23,7 @@ public class AdsConversionTrackingType {
     public static final AdsConversionTrackingType FLOODLIGHT_ACTIVITY = new AdsConversionTrackingType("FLOODLIGHT_ACTIVITY");
     public static final AdsConversionTrackingType CONVERSION_TAG = new AdsConversionTrackingType("CONVERSION_TAG");
     public static final AdsConversionTrackingType PIXEL = new AdsConversionTrackingType("PIXEL");
+    public static final AdsConversionTrackingType CONVERSION_ACTION = new AdsConversionTrackingType("CONVERSION_ACTION");
     public static final AdsConversionTrackingType OTHER = new AdsConversionTrackingType("OTHER");
 
     // This map will grow whenever a Color gets created with a new
@@ -100,6 +101,7 @@ public class AdsConversionTrackingType {
         map.put("FLOODLIGHT_ACTIVITY", FLOODLIGHT_ACTIVITY);
         map.put("CONVERSION_TAG", CONVERSION_TAG);
         map.put("PIXEL", PIXEL);
+        map.put("CONVERSION_ACTION", CONVERSION_ACTION);
         map.put("OTHER", OTHER);
         return map;
     }
@@ -109,6 +111,7 @@ public class AdsConversionTrackingType {
         map.put("FLOODLIGHT_ACTIVITY", AdsConversionTrackingTypeEnum.FLOODLIGHT_ACTIVITY);
         map.put("CONVERSION_TAG", AdsConversionTrackingTypeEnum.CONVERSION_TAG);
         map.put("PIXEL", AdsConversionTrackingTypeEnum.PIXEL);
+        map.put("CONVERSION_ACTION", AdsConversionTrackingTypeEnum.CONVERSION_ACTION);
         map.put("OTHER", AdsConversionTrackingTypeEnum.OTHER);
         return map;
     }
@@ -119,6 +122,7 @@ public class AdsConversionTrackingType {
         FLOODLIGHT_ACTIVITY("FLOODLIGHT_ACTIVITY"),
         CONVERSION_TAG("CONVERSION_TAG"),
         PIXEL("PIXEL"),
+        CONVERSION_ACTION("CONVERSION_ACTION"),
         OTHER("OTHER"),;
 
         private final String value;

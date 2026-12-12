@@ -9,46 +9,257 @@ import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.annotation.Nonnull;
 import jakarta.annotation.Nullable;
+import java.lang.Boolean;
+import java.lang.Double;
+import java.lang.Object;
 import java.lang.Override;
 import java.lang.String;
+import java.time.OffsetDateTime;
+import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 import to.unified.unified_java_sdk.utils.Utils;
 
 /**
  * AdsKeyword
  * 
- * <p>Content targeting (keywords, topics, placements, video)
+ * <p>A search keyword: a targeting entry ({ text, match_type }) or an ads_keyword object
  */
 public class AdsKeyword {
 
     @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("approval_status")
+    private AdsKeywordApprovalStatus approvalStatus;
+
+    /**
+     * Max cost-per-click bid for this keyword, overriding the ad group's bid
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("bid_amount")
+    private Double bidAmount;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("campaign_id")
+    private String campaignId;
+
+    /**
+     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("created_at")
+    private OffsetDateTime createdAt;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("effective_status")
+    private AdsKeywordEffectiveStatus effectiveStatus;
+
+    /**
+     * Landing page for this keyword, overriding the ad's
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("final_url")
+    private String finalUrl;
+
+    /**
+     * Unset for campaign-level (negative) keywords (reference to AdsGroup)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("group_id")
+    private String groupId;
+
+    /**
+     * Set when the keyword is an ads_keyword object; targeting entries leave the fields below unset
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("id")
+    private String id;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("is_negative")
+    private Boolean isNegative;
+
+
+    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("match_type")
-    private MatchType matchType;
+    private AdsKeywordMatchType matchType;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("metadata")
+    private List<AdsMetadata> metadata;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("organization_id")
+    private String organizationId;
+
+    /**
+     * Platform quality score (Google: 1-10)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("quality_score")
+    private Double qualityScore;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("raw")
+    private Map<String, Object> raw;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("status")
+    private AdsKeywordStatus status;
 
 
     @JsonProperty("text")
     private String text;
 
+    /**
+     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("updated_at")
+    private OffsetDateTime updatedAt;
+
     @JsonCreator
     public AdsKeyword(
-            @JsonProperty("match_type") @Nullable MatchType matchType,
-            @JsonProperty("text") @Nonnull String text) {
+            @JsonProperty("approval_status") @Nullable AdsKeywordApprovalStatus approvalStatus,
+            @JsonProperty("bid_amount") @Nullable Double bidAmount,
+            @JsonProperty("campaign_id") @Nullable String campaignId,
+            @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
+            @JsonProperty("effective_status") @Nullable AdsKeywordEffectiveStatus effectiveStatus,
+            @JsonProperty("final_url") @Nullable String finalUrl,
+            @JsonProperty("group_id") @Nullable String groupId,
+            @JsonProperty("id") @Nullable String id,
+            @JsonProperty("is_negative") @Nullable Boolean isNegative,
+            @JsonProperty("match_type") @Nullable AdsKeywordMatchType matchType,
+            @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
+            @JsonProperty("organization_id") @Nullable String organizationId,
+            @JsonProperty("quality_score") @Nullable Double qualityScore,
+            @JsonProperty("raw") @Nullable Map<String, Object> raw,
+            @JsonProperty("status") @Nullable AdsKeywordStatus status,
+            @JsonProperty("text") @Nonnull String text,
+            @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt) {
+        this.approvalStatus = approvalStatus;
+        this.bidAmount = bidAmount;
+        this.campaignId = campaignId;
+        this.createdAt = createdAt;
+        this.effectiveStatus = effectiveStatus;
+        this.finalUrl = finalUrl;
+        this.groupId = groupId;
+        this.id = id;
+        this.isNegative = isNegative;
         this.matchType = matchType;
+        this.metadata = metadata;
+        this.organizationId = organizationId;
+        this.qualityScore = qualityScore;
+        this.raw = raw;
+        this.status = status;
         this.text = Optional.ofNullable(text)
             .orElseThrow(() -> new IllegalArgumentException("text cannot be null"));
+        this.updatedAt = updatedAt;
     }
     
     public AdsKeyword(
             @Nonnull String text) {
-        this(null, text);
+        this(null, null, null,
+            null, null, null,
+            null, null, null,
+            null, null, null,
+            null, null, null,
+            text, null);
     }
 
-    public Optional<MatchType> matchType() {
+    public Optional<AdsKeywordApprovalStatus> approvalStatus() {
+        return Optional.ofNullable(this.approvalStatus);
+    }
+
+    /**
+     * Max cost-per-click bid for this keyword, overriding the ad group's bid
+     */
+    public Optional<Double> bidAmount() {
+        return Optional.ofNullable(this.bidAmount);
+    }
+
+    public Optional<String> campaignId() {
+        return Optional.ofNullable(this.campaignId);
+    }
+
+    /**
+     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> createdAt() {
+        return Optional.ofNullable(this.createdAt);
+    }
+
+    public Optional<AdsKeywordEffectiveStatus> effectiveStatus() {
+        return Optional.ofNullable(this.effectiveStatus);
+    }
+
+    /**
+     * Landing page for this keyword, overriding the ad's
+     */
+    public Optional<String> finalUrl() {
+        return Optional.ofNullable(this.finalUrl);
+    }
+
+    /**
+     * Unset for campaign-level (negative) keywords (reference to AdsGroup)
+     */
+    public Optional<String> groupId() {
+        return Optional.ofNullable(this.groupId);
+    }
+
+    /**
+     * Set when the keyword is an ads_keyword object; targeting entries leave the fields below unset
+     */
+    public Optional<String> id() {
+        return Optional.ofNullable(this.id);
+    }
+
+    public Optional<Boolean> isNegative() {
+        return Optional.ofNullable(this.isNegative);
+    }
+
+    public Optional<AdsKeywordMatchType> matchType() {
         return Optional.ofNullable(this.matchType);
+    }
+
+    public Optional<List<AdsMetadata>> metadata() {
+        return Optional.ofNullable(this.metadata);
+    }
+
+    public Optional<String> organizationId() {
+        return Optional.ofNullable(this.organizationId);
+    }
+
+    /**
+     * Platform quality score (Google: 1-10)
+     */
+    public Optional<Double> qualityScore() {
+        return Optional.ofNullable(this.qualityScore);
+    }
+
+    public Optional<Map<String, Object>> raw() {
+        return Optional.ofNullable(this.raw);
+    }
+
+    public Optional<AdsKeywordStatus> status() {
+        return Optional.ofNullable(this.status);
     }
 
     public String text() {
         return this.text;
+    }
+
+    /**
+     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> updatedAt() {
+        return Optional.ofNullable(this.updatedAt);
     }
 
     public static Builder builder() {
@@ -56,14 +267,125 @@ public class AdsKeyword {
     }
 
 
-    public AdsKeyword withMatchType(@Nullable MatchType matchType) {
+    public AdsKeyword withApprovalStatus(@Nullable AdsKeywordApprovalStatus approvalStatus) {
+        this.approvalStatus = approvalStatus;
+        return this;
+    }
+
+
+    /**
+     * Max cost-per-click bid for this keyword, overriding the ad group's bid
+     */
+    public AdsKeyword withBidAmount(@Nullable Double bidAmount) {
+        this.bidAmount = bidAmount;
+        return this;
+    }
+
+
+    public AdsKeyword withCampaignId(@Nullable String campaignId) {
+        this.campaignId = campaignId;
+        return this;
+    }
+
+
+    /**
+     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public AdsKeyword withCreatedAt(@Nullable OffsetDateTime createdAt) {
+        this.createdAt = createdAt;
+        return this;
+    }
+
+
+    public AdsKeyword withEffectiveStatus(@Nullable AdsKeywordEffectiveStatus effectiveStatus) {
+        this.effectiveStatus = effectiveStatus;
+        return this;
+    }
+
+
+    /**
+     * Landing page for this keyword, overriding the ad's
+     */
+    public AdsKeyword withFinalUrl(@Nullable String finalUrl) {
+        this.finalUrl = finalUrl;
+        return this;
+    }
+
+
+    /**
+     * Unset for campaign-level (negative) keywords (reference to AdsGroup)
+     */
+    public AdsKeyword withGroupId(@Nullable String groupId) {
+        this.groupId = groupId;
+        return this;
+    }
+
+
+    /**
+     * Set when the keyword is an ads_keyword object; targeting entries leave the fields below unset
+     */
+    public AdsKeyword withId(@Nullable String id) {
+        this.id = id;
+        return this;
+    }
+
+
+    public AdsKeyword withIsNegative(@Nullable Boolean isNegative) {
+        this.isNegative = isNegative;
+        return this;
+    }
+
+
+    public AdsKeyword withMatchType(@Nullable AdsKeywordMatchType matchType) {
         this.matchType = matchType;
+        return this;
+    }
+
+
+    public AdsKeyword withMetadata(@Nullable List<AdsMetadata> metadata) {
+        this.metadata = metadata;
+        return this;
+    }
+
+
+    public AdsKeyword withOrganizationId(@Nullable String organizationId) {
+        this.organizationId = organizationId;
+        return this;
+    }
+
+
+    /**
+     * Platform quality score (Google: 1-10)
+     */
+    public AdsKeyword withQualityScore(@Nullable Double qualityScore) {
+        this.qualityScore = qualityScore;
+        return this;
+    }
+
+
+    public AdsKeyword withRaw(@Nullable Map<String, Object> raw) {
+        this.raw = raw;
+        return this;
+    }
+
+
+    public AdsKeyword withStatus(@Nullable AdsKeywordStatus status) {
+        this.status = status;
         return this;
     }
 
 
     public AdsKeyword withText(@Nonnull String text) {
         this.text = Utils.checkNotNull(text, "text");
+        return this;
+    }
+
+
+    /**
+     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public AdsKeyword withUpdatedAt(@Nullable OffsetDateTime updatedAt) {
+        this.updatedAt = updatedAt;
         return this;
     }
 
@@ -78,36 +400,189 @@ public class AdsKeyword {
         }
         AdsKeyword other = (AdsKeyword) o;
         return 
+            Utils.enhancedDeepEquals(this.approvalStatus, other.approvalStatus) &&
+            Utils.enhancedDeepEquals(this.bidAmount, other.bidAmount) &&
+            Utils.enhancedDeepEquals(this.campaignId, other.campaignId) &&
+            Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
+            Utils.enhancedDeepEquals(this.effectiveStatus, other.effectiveStatus) &&
+            Utils.enhancedDeepEquals(this.finalUrl, other.finalUrl) &&
+            Utils.enhancedDeepEquals(this.groupId, other.groupId) &&
+            Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.isNegative, other.isNegative) &&
             Utils.enhancedDeepEquals(this.matchType, other.matchType) &&
-            Utils.enhancedDeepEquals(this.text, other.text);
+            Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
+            Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
+            Utils.enhancedDeepEquals(this.qualityScore, other.qualityScore) &&
+            Utils.enhancedDeepEquals(this.raw, other.raw) &&
+            Utils.enhancedDeepEquals(this.status, other.status) &&
+            Utils.enhancedDeepEquals(this.text, other.text) &&
+            Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt);
     }
     
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            matchType, text);
+            approvalStatus, bidAmount, campaignId,
+            createdAt, effectiveStatus, finalUrl,
+            groupId, id, isNegative,
+            matchType, metadata, organizationId,
+            qualityScore, raw, status,
+            text, updatedAt);
     }
     
     @Override
     public String toString() {
         return Utils.toString(AdsKeyword.class,
+                "approvalStatus", approvalStatus,
+                "bidAmount", bidAmount,
+                "campaignId", campaignId,
+                "createdAt", createdAt,
+                "effectiveStatus", effectiveStatus,
+                "finalUrl", finalUrl,
+                "groupId", groupId,
+                "id", id,
+                "isNegative", isNegative,
                 "matchType", matchType,
-                "text", text);
+                "metadata", metadata,
+                "organizationId", organizationId,
+                "qualityScore", qualityScore,
+                "raw", raw,
+                "status", status,
+                "text", text,
+                "updatedAt", updatedAt);
     }
 
     @SuppressWarnings("UnusedReturnValue")
     public final static class Builder {
 
-        private MatchType matchType;
+        private AdsKeywordApprovalStatus approvalStatus;
+
+        private Double bidAmount;
+
+        private String campaignId;
+
+        private OffsetDateTime createdAt;
+
+        private AdsKeywordEffectiveStatus effectiveStatus;
+
+        private String finalUrl;
+
+        private String groupId;
+
+        private String id;
+
+        private Boolean isNegative;
+
+        private AdsKeywordMatchType matchType;
+
+        private List<AdsMetadata> metadata;
+
+        private String organizationId;
+
+        private Double qualityScore;
+
+        private Map<String, Object> raw;
+
+        private AdsKeywordStatus status;
 
         private String text;
+
+        private OffsetDateTime updatedAt;
 
         private Builder() {
           // force use of static builder() method
         }
 
-        public Builder matchType(@Nullable MatchType matchType) {
+        public Builder approvalStatus(@Nullable AdsKeywordApprovalStatus approvalStatus) {
+            this.approvalStatus = approvalStatus;
+            return this;
+        }
+
+        /**
+         * Max cost-per-click bid for this keyword, overriding the ad group's bid
+         */
+        public Builder bidAmount(@Nullable Double bidAmount) {
+            this.bidAmount = bidAmount;
+            return this;
+        }
+
+        public Builder campaignId(@Nullable String campaignId) {
+            this.campaignId = campaignId;
+            return this;
+        }
+
+        /**
+         * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder createdAt(@Nullable OffsetDateTime createdAt) {
+            this.createdAt = createdAt;
+            return this;
+        }
+
+        public Builder effectiveStatus(@Nullable AdsKeywordEffectiveStatus effectiveStatus) {
+            this.effectiveStatus = effectiveStatus;
+            return this;
+        }
+
+        /**
+         * Landing page for this keyword, overriding the ad's
+         */
+        public Builder finalUrl(@Nullable String finalUrl) {
+            this.finalUrl = finalUrl;
+            return this;
+        }
+
+        /**
+         * Unset for campaign-level (negative) keywords (reference to AdsGroup)
+         */
+        public Builder groupId(@Nullable String groupId) {
+            this.groupId = groupId;
+            return this;
+        }
+
+        /**
+         * Set when the keyword is an ads_keyword object; targeting entries leave the fields below unset
+         */
+        public Builder id(@Nullable String id) {
+            this.id = id;
+            return this;
+        }
+
+        public Builder isNegative(@Nullable Boolean isNegative) {
+            this.isNegative = isNegative;
+            return this;
+        }
+
+        public Builder matchType(@Nullable AdsKeywordMatchType matchType) {
             this.matchType = matchType;
+            return this;
+        }
+
+        public Builder metadata(@Nullable List<AdsMetadata> metadata) {
+            this.metadata = metadata;
+            return this;
+        }
+
+        public Builder organizationId(@Nullable String organizationId) {
+            this.organizationId = organizationId;
+            return this;
+        }
+
+        /**
+         * Platform quality score (Google: 1-10)
+         */
+        public Builder qualityScore(@Nullable Double qualityScore) {
+            this.qualityScore = qualityScore;
+            return this;
+        }
+
+        public Builder raw(@Nullable Map<String, Object> raw) {
+            this.raw = raw;
+            return this;
+        }
+
+        public Builder status(@Nullable AdsKeywordStatus status) {
+            this.status = status;
             return this;
         }
 
@@ -116,9 +591,22 @@ public class AdsKeyword {
             return this;
         }
 
+        /**
+         * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder updatedAt(@Nullable OffsetDateTime updatedAt) {
+            this.updatedAt = updatedAt;
+            return this;
+        }
+
         public AdsKeyword build() {
             return new AdsKeyword(
-                matchType, text);
+                approvalStatus, bidAmount, campaignId,
+                createdAt, effectiveStatus, finalUrl,
+                groupId, id, isNegative,
+                matchType, metadata, organizationId,
+                qualityScore, raw, status,
+                text, updatedAt);
         }
 
     }

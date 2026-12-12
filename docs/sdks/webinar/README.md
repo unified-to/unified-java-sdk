@@ -43,10 +43,10 @@ public class Application {
                 .calendarWebinar(CalendarWebinar.builder()
                     .conference(List.of())
                     .createdAt(OffsetDateTime.parse("2022-07-06T11:45:14.631Z"))
-                    .endAt(OffsetDateTime.parse("2025-12-07T02:30:51.495Z"))
+                    .endAt(OffsetDateTime.parse("2025-12-07T20:14:19.040Z"))
                     .hasPolls(false)
                     .hasRecording(false)
-                    .id("4d7d03aa-1ba8-481d-a401-a88c875a8826")
+                    .id("5f85244e-c995-4747-bd0b-e11207246f6a")
                     .isAutoApprove(false)
                     .isEnabled(true)
                     .isWebcast(false)
@@ -56,12 +56,12 @@ public class Application {
                     .recurrence(List.of(
                         CalendarEventRecurrence.builder()
                             .count(10d)
-                            .endAt(OffsetDateTime.parse("2023-09-14T07:41:38.907Z"))
+                            .endAt(OffsetDateTime.parse("2023-09-14T13:51:42.136Z"))
                             .excludedDates(List.of(
-                                "2025-03-16T00:29:54.133Z"))
+                                "2025-03-16T14:26:54.961Z"))
                             .frequency(CalendarEventRecurrenceFrequency.MONTHLY)
                             .includedDates(List.of(
-                                "2024-05-19T19:37:40.915Z"))
+                                "2024-05-20T05:19:12.852Z"))
                             .interval(8d)
                             .onDays(List.of(
                                 PropertyCalendarEventRecurrenceOnDays.SU,
@@ -446,15 +446,15 @@ public class Application {
                             .build(),
                         CalendarEventRecurrence.builder()
                             .count(3d)
-                            .endAt(OffsetDateTime.parse("2022-10-03T11:32:10.758Z"))
+                            .endAt(OffsetDateTime.parse("2022-10-03T12:47:54.791Z"))
                             .excludedDates(List.of(
-                                "2024-09-27T09:42:49.427Z",
-                                "2024-09-11T08:36:35.947Z"))
+                                "2024-09-27T21:15:29.360Z",
+                                "2024-09-11T19:55:36.544Z"))
                             .frequency(CalendarEventRecurrenceFrequency.DAILY)
                             .includedDates(List.of(
-                                "2024-04-14T14:24:21.313Z",
-                                "2026-02-24T06:43:09.803Z",
-                                "2023-08-27T09:42:26.975Z"))
+                                "2024-04-14T23:35:54.977Z",
+                                "2026-02-25T01:34:00.174Z",
+                                "2023-08-27T15:37:15.376Z"))
                             .interval(1d)
                             .onDays(List.of(
                                 PropertyCalendarEventRecurrenceOnDays.WE,
@@ -592,15 +592,15 @@ public class Application {
                             .build(),
                         CalendarEventRecurrence.builder()
                             .count(8d)
-                            .endAt(OffsetDateTime.parse("2026-09-12T17:28:11.562Z"))
+                            .endAt(OffsetDateTime.parse("2026-09-13T15:09:37.157Z"))
                             .excludedDates(List.of(
-                                "2023-06-29T21:34:33.827Z",
-                                "2023-06-18T13:51:15.125Z"))
+                                "2023-06-30T02:39:34.835Z",
+                                "2023-06-18T18:46:38.025Z"))
                             .frequency(CalendarEventRecurrenceFrequency.WEEKLY)
                             .includedDates(List.of(
-                                "2024-04-22T21:33:14.192Z",
-                                "2023-09-02T09:40:17.856Z",
-                                "2024-10-23T10:10:32.673Z"))
+                                "2024-04-23T06:51:51.558Z",
+                                "2023-09-02T15:40:12.551Z",
+                                "2024-10-23T22:05:21.196Z"))
                             .interval(8d)
                             .onDays(List.of(
                                 PropertyCalendarEventRecurrenceOnDays.SU,
@@ -746,11 +746,11 @@ public class Application {
                     .registrantPassword("0W7J6Dhk")
                     .requireAddress(false)
                     .requireJobTitle(false)
-                    .startAt(OffsetDateTime.parse("2025-06-03T01:29:45.857Z"))
+                    .startAt(OffsetDateTime.parse("2025-06-03T16:34:02.686Z"))
                     .status(CalendarWebinarStatus.TENTATIVE)
                     .subject("Ex cubo ancilla cresco textor.")
                     .timezone("Pacific/Pohnpei")
-                    .updatedAt(OffsetDateTime.parse("2026-11-19T20:15:34.477Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-11-20T18:54:58.208Z"))
                     .webUrl("https://nervous-perp.name/")
                     .build())
                 .connectionId("<id>")
@@ -930,10 +930,10 @@ public class Application {
                 .calendarWebinar(CalendarWebinar.builder()
                     .conference(List.of())
                     .createdAt(OffsetDateTime.parse("2022-07-06T11:45:14.631Z"))
-                    .endAt(OffsetDateTime.parse("2025-12-07T02:30:51.514Z"))
+                    .endAt(OffsetDateTime.parse("2025-12-07T20:14:19.049Z"))
                     .hasPolls(false)
                     .hasRecording(false)
-                    .id("e320c41e-1c4b-460c-82ac-21063b22994d")
+                    .id("e342e6b5-74a6-4b5a-a41c-23b1cdd2041b")
                     .isAutoApprove(false)
                     .isEnabled(true)
                     .isWebcast(false)
@@ -943,12 +943,12 @@ public class Application {
                     .recurrence(List.of(
                         CalendarEventRecurrence.builder()
                             .count(10d)
-                            .endAt(OffsetDateTime.parse("2023-09-14T07:41:38.914Z"))
+                            .endAt(OffsetDateTime.parse("2023-09-14T13:51:42.140Z"))
                             .excludedDates(List.of(
-                                "2025-03-16T00:29:54.148Z"))
+                                "2025-03-16T14:26:54.968Z"))
                             .frequency(CalendarEventRecurrenceFrequency.MONTHLY)
                             .includedDates(List.of(
-                                "2024-05-19T19:37:40.926Z"))
+                                "2024-05-20T05:19:12.857Z"))
                             .interval(8d)
                             .onDays(List.of(
                                 PropertyCalendarEventRecurrenceOnDays.SU,
@@ -1333,15 +1333,15 @@ public class Application {
                             .build(),
                         CalendarEventRecurrence.builder()
                             .count(3d)
-                            .endAt(OffsetDateTime.parse("2022-10-03T11:32:10.759Z"))
+                            .endAt(OffsetDateTime.parse("2022-10-03T12:47:54.792Z"))
                             .excludedDates(List.of(
-                                "2024-09-27T09:42:49.439Z",
-                                "2024-09-11T08:36:35.959Z"))
+                                "2024-09-27T21:15:29.366Z",
+                                "2024-09-11T19:55:36.550Z"))
                             .frequency(CalendarEventRecurrenceFrequency.DAILY)
                             .includedDates(List.of(
-                                "2024-04-14T14:24:21.323Z",
-                                "2026-02-24T06:43:09.824Z",
-                                "2023-08-27T09:42:26.981Z"))
+                                "2024-04-14T23:35:54.982Z",
+                                "2026-02-25T01:34:00.184Z",
+                                "2023-08-27T15:37:15.379Z"))
                             .interval(1d)
                             .onDays(List.of(
                                 PropertyCalendarEventRecurrenceOnDays.WE,
@@ -1479,15 +1479,15 @@ public class Application {
                             .build(),
                         CalendarEventRecurrence.builder()
                             .count(8d)
-                            .endAt(OffsetDateTime.parse("2026-09-12T17:28:11.585Z"))
+                            .endAt(OffsetDateTime.parse("2026-09-13T15:09:37.169Z"))
                             .excludedDates(List.of(
-                                "2023-06-29T21:34:33.832Z",
-                                "2023-06-18T13:51:15.130Z"))
+                                "2023-06-30T02:39:34.838Z",
+                                "2023-06-18T18:46:38.027Z"))
                             .frequency(CalendarEventRecurrenceFrequency.WEEKLY)
                             .includedDates(List.of(
-                                "2024-04-22T21:33:14.202Z",
-                                "2023-09-02T09:40:17.862Z",
-                                "2024-10-23T10:10:32.686Z"))
+                                "2024-04-23T06:51:51.563Z",
+                                "2023-09-02T15:40:12.554Z",
+                                "2024-10-23T22:05:21.202Z"))
                             .interval(8d)
                             .onDays(List.of(
                                 PropertyCalendarEventRecurrenceOnDays.SU,
@@ -1633,11 +1633,11 @@ public class Application {
                     .registrantPassword("0W7J6Dhk")
                     .requireAddress(false)
                     .requireJobTitle(false)
-                    .startAt(OffsetDateTime.parse("2025-06-03T01:29:45.873Z"))
+                    .startAt(OffsetDateTime.parse("2025-06-03T16:34:02.694Z"))
                     .status(CalendarWebinarStatus.TENTATIVE)
                     .subject("Ex cubo ancilla cresco textor.")
                     .timezone("Pacific/Pohnpei")
-                    .updatedAt(OffsetDateTime.parse("2026-11-19T20:15:34.501Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-11-20T18:54:58.220Z"))
                     .webUrl("https://nervous-perp.name/")
                     .build())
                 .connectionId("<id>")
@@ -1759,10 +1759,10 @@ public class Application {
                 .calendarWebinar(CalendarWebinar.builder()
                     .conference(List.of())
                     .createdAt(OffsetDateTime.parse("2022-07-06T11:45:14.631Z"))
-                    .endAt(OffsetDateTime.parse("2025-12-07T02:30:51.514Z"))
+                    .endAt(OffsetDateTime.parse("2025-12-07T20:14:19.049Z"))
                     .hasPolls(false)
                     .hasRecording(false)
-                    .id("e320c41e-1c4b-460c-82ac-21063b22994d")
+                    .id("e342e6b5-74a6-4b5a-a41c-23b1cdd2041b")
                     .isAutoApprove(false)
                     .isEnabled(true)
                     .isWebcast(false)
@@ -1772,12 +1772,12 @@ public class Application {
                     .recurrence(List.of(
                         CalendarEventRecurrence.builder()
                             .count(10d)
-                            .endAt(OffsetDateTime.parse("2023-09-14T07:41:38.914Z"))
+                            .endAt(OffsetDateTime.parse("2023-09-14T13:51:42.140Z"))
                             .excludedDates(List.of(
-                                "2025-03-16T00:29:54.148Z"))
+                                "2025-03-16T14:26:54.968Z"))
                             .frequency(CalendarEventRecurrenceFrequency.MONTHLY)
                             .includedDates(List.of(
-                                "2024-05-19T19:37:40.926Z"))
+                                "2024-05-20T05:19:12.857Z"))
                             .interval(8d)
                             .onDays(List.of(
                                 PropertyCalendarEventRecurrenceOnDays.SU,
@@ -2162,15 +2162,15 @@ public class Application {
                             .build(),
                         CalendarEventRecurrence.builder()
                             .count(3d)
-                            .endAt(OffsetDateTime.parse("2022-10-03T11:32:10.759Z"))
+                            .endAt(OffsetDateTime.parse("2022-10-03T12:47:54.792Z"))
                             .excludedDates(List.of(
-                                "2024-09-27T09:42:49.439Z",
-                                "2024-09-11T08:36:35.959Z"))
+                                "2024-09-27T21:15:29.366Z",
+                                "2024-09-11T19:55:36.550Z"))
                             .frequency(CalendarEventRecurrenceFrequency.DAILY)
                             .includedDates(List.of(
-                                "2024-04-14T14:24:21.323Z",
-                                "2026-02-24T06:43:09.824Z",
-                                "2023-08-27T09:42:26.981Z"))
+                                "2024-04-14T23:35:54.982Z",
+                                "2026-02-25T01:34:00.184Z",
+                                "2023-08-27T15:37:15.379Z"))
                             .interval(1d)
                             .onDays(List.of(
                                 PropertyCalendarEventRecurrenceOnDays.WE,
@@ -2308,15 +2308,15 @@ public class Application {
                             .build(),
                         CalendarEventRecurrence.builder()
                             .count(8d)
-                            .endAt(OffsetDateTime.parse("2026-09-12T17:28:11.585Z"))
+                            .endAt(OffsetDateTime.parse("2026-09-13T15:09:37.169Z"))
                             .excludedDates(List.of(
-                                "2023-06-29T21:34:33.832Z",
-                                "2023-06-18T13:51:15.130Z"))
+                                "2023-06-30T02:39:34.838Z",
+                                "2023-06-18T18:46:38.027Z"))
                             .frequency(CalendarEventRecurrenceFrequency.WEEKLY)
                             .includedDates(List.of(
-                                "2024-04-22T21:33:14.202Z",
-                                "2023-09-02T09:40:17.862Z",
-                                "2024-10-23T10:10:32.686Z"))
+                                "2024-04-23T06:51:51.563Z",
+                                "2023-09-02T15:40:12.554Z",
+                                "2024-10-23T22:05:21.202Z"))
                             .interval(8d)
                             .onDays(List.of(
                                 PropertyCalendarEventRecurrenceOnDays.SU,
@@ -2462,11 +2462,11 @@ public class Application {
                     .registrantPassword("0W7J6Dhk")
                     .requireAddress(false)
                     .requireJobTitle(false)
-                    .startAt(OffsetDateTime.parse("2025-06-03T01:29:45.873Z"))
+                    .startAt(OffsetDateTime.parse("2025-06-03T16:34:02.694Z"))
                     .status(CalendarWebinarStatus.TENTATIVE)
                     .subject("Ex cubo ancilla cresco textor.")
                     .timezone("Pacific/Pohnpei")
-                    .updatedAt(OffsetDateTime.parse("2026-11-19T20:15:34.501Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-11-20T18:54:58.220Z"))
                     .webUrl("https://nervous-perp.name/")
                     .build())
                 .connectionId("<id>")

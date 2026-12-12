@@ -20,9 +20,9 @@ import java.util.Optional;
  */
 public class MatchType {
 
-    public static final MatchType BROAD = new MatchType("BROAD");
-    public static final MatchType PHRASE = new MatchType("PHRASE");
-    public static final MatchType EXACT = new MatchType("EXACT");
+    public static final MatchType CONTAINS = new MatchType("CONTAINS");
+    public static final MatchType EQUALS = new MatchType("EQUALS");
+    public static final MatchType STARTS_WITH = new MatchType("STARTS_WITH");
 
     // This map will grow whenever a Color gets created with a new
     // unrecognized value (a potential memory leak if the user is not
@@ -96,26 +96,26 @@ public class MatchType {
 
     private static final Map<String, MatchType> createValuesMap() {
         Map<String, MatchType> map = new LinkedHashMap<>();
-        map.put("BROAD", BROAD);
-        map.put("PHRASE", PHRASE);
-        map.put("EXACT", EXACT);
+        map.put("CONTAINS", CONTAINS);
+        map.put("EQUALS", EQUALS);
+        map.put("STARTS_WITH", STARTS_WITH);
         return map;
     }
 
     private static final Map<String, MatchTypeEnum> createEnumsMap() {
         Map<String, MatchTypeEnum> map = new HashMap<>();
-        map.put("BROAD", MatchTypeEnum.BROAD);
-        map.put("PHRASE", MatchTypeEnum.PHRASE);
-        map.put("EXACT", MatchTypeEnum.EXACT);
+        map.put("CONTAINS", MatchTypeEnum.CONTAINS);
+        map.put("EQUALS", MatchTypeEnum.EQUALS);
+        map.put("STARTS_WITH", MatchTypeEnum.STARTS_WITH);
         return map;
     }
     
     
     public enum MatchTypeEnum {
 
-        BROAD("BROAD"),
-        PHRASE("PHRASE"),
-        EXACT("EXACT"),;
+        CONTAINS("CONTAINS"),
+        EQUALS("EQUALS"),
+        STARTS_WITH("STARTS_WITH"),;
 
         private final String value;
 

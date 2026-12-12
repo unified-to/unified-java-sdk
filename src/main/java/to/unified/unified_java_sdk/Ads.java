@@ -13,9 +13,21 @@ import to.unified.unified_java_sdk.models.operations.CreateAdsAdResponse;
 import to.unified.unified_java_sdk.models.operations.CreateAdsAssetRequest;
 import to.unified.unified_java_sdk.models.operations.CreateAdsAssetRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreateAdsAssetResponse;
+import to.unified.unified_java_sdk.models.operations.CreateAdsAudienceRequest;
+import to.unified.unified_java_sdk.models.operations.CreateAdsAudienceRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.CreateAdsAudienceResponse;
+import to.unified.unified_java_sdk.models.operations.CreateAdsAudiencememberRequest;
+import to.unified.unified_java_sdk.models.operations.CreateAdsAudiencememberRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.CreateAdsAudiencememberResponse;
 import to.unified.unified_java_sdk.models.operations.CreateAdsCampaignRequest;
 import to.unified.unified_java_sdk.models.operations.CreateAdsCampaignRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreateAdsCampaignResponse;
+import to.unified.unified_java_sdk.models.operations.CreateAdsConversionRequest;
+import to.unified.unified_java_sdk.models.operations.CreateAdsConversionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.CreateAdsConversionResponse;
+import to.unified.unified_java_sdk.models.operations.CreateAdsConversioneventRequest;
+import to.unified.unified_java_sdk.models.operations.CreateAdsConversioneventRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.CreateAdsConversioneventResponse;
 import to.unified.unified_java_sdk.models.operations.CreateAdsCreativeRequest;
 import to.unified.unified_java_sdk.models.operations.CreateAdsCreativeRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreateAdsCreativeResponse;
@@ -25,6 +37,9 @@ import to.unified.unified_java_sdk.models.operations.CreateAdsGroupResponse;
 import to.unified.unified_java_sdk.models.operations.CreateAdsInsertionorderRequest;
 import to.unified.unified_java_sdk.models.operations.CreateAdsInsertionorderRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreateAdsInsertionorderResponse;
+import to.unified.unified_java_sdk.models.operations.CreateAdsKeywordRequest;
+import to.unified.unified_java_sdk.models.operations.CreateAdsKeywordRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.CreateAdsKeywordResponse;
 import to.unified.unified_java_sdk.models.operations.CreateAdsOrganizationRequest;
 import to.unified.unified_java_sdk.models.operations.CreateAdsOrganizationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreateAdsOrganizationResponse;
@@ -34,9 +49,15 @@ import to.unified.unified_java_sdk.models.operations.GetAdsAdResponse;
 import to.unified.unified_java_sdk.models.operations.GetAdsAssetRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsAssetRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetAdsAssetResponse;
+import to.unified.unified_java_sdk.models.operations.GetAdsAudienceRequest;
+import to.unified.unified_java_sdk.models.operations.GetAdsAudienceRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetAdsAudienceResponse;
 import to.unified.unified_java_sdk.models.operations.GetAdsCampaignRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsCampaignRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetAdsCampaignResponse;
+import to.unified.unified_java_sdk.models.operations.GetAdsConversionRequest;
+import to.unified.unified_java_sdk.models.operations.GetAdsConversionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetAdsConversionResponse;
 import to.unified.unified_java_sdk.models.operations.GetAdsCreativeRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsCreativeRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetAdsCreativeResponse;
@@ -49,6 +70,9 @@ import to.unified.unified_java_sdk.models.operations.GetAdsInsertionorderRespons
 import to.unified.unified_java_sdk.models.operations.GetAdsInventoryRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsInventoryRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetAdsInventoryResponse;
+import to.unified.unified_java_sdk.models.operations.GetAdsKeywordRequest;
+import to.unified.unified_java_sdk.models.operations.GetAdsKeywordRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetAdsKeywordResponse;
 import to.unified.unified_java_sdk.models.operations.GetAdsOrganizationRequest;
 import to.unified.unified_java_sdk.models.operations.GetAdsOrganizationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetAdsOrganizationResponse;
@@ -64,9 +88,15 @@ import to.unified.unified_java_sdk.models.operations.ListAdsAdsResponse;
 import to.unified.unified_java_sdk.models.operations.ListAdsAssetsRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsAssetsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListAdsAssetsResponse;
+import to.unified.unified_java_sdk.models.operations.ListAdsAudiencesRequest;
+import to.unified.unified_java_sdk.models.operations.ListAdsAudiencesRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListAdsAudiencesResponse;
 import to.unified.unified_java_sdk.models.operations.ListAdsCampaignsRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsCampaignsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListAdsCampaignsResponse;
+import to.unified.unified_java_sdk.models.operations.ListAdsConversionsRequest;
+import to.unified.unified_java_sdk.models.operations.ListAdsConversionsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListAdsConversionsResponse;
 import to.unified.unified_java_sdk.models.operations.ListAdsCreativesRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsCreativesRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListAdsCreativesResponse;
@@ -79,6 +109,9 @@ import to.unified.unified_java_sdk.models.operations.ListAdsInsertionordersRespo
 import to.unified.unified_java_sdk.models.operations.ListAdsInventoriesRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsInventoriesRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListAdsInventoriesResponse;
+import to.unified.unified_java_sdk.models.operations.ListAdsKeywordsRequest;
+import to.unified.unified_java_sdk.models.operations.ListAdsKeywordsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListAdsKeywordsResponse;
 import to.unified.unified_java_sdk.models.operations.ListAdsOrganizationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListAdsOrganizationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListAdsOrganizationsResponse;
@@ -94,9 +127,18 @@ import to.unified.unified_java_sdk.models.operations.ListAdsTargetsResponse;
 import to.unified.unified_java_sdk.models.operations.PatchAdsAdRequest;
 import to.unified.unified_java_sdk.models.operations.PatchAdsAdRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.PatchAdsAdResponse;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAssetRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAssetRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAssetResponse;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAudienceRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAudienceRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAudienceResponse;
 import to.unified.unified_java_sdk.models.operations.PatchAdsCampaignRequest;
 import to.unified.unified_java_sdk.models.operations.PatchAdsCampaignRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.PatchAdsCampaignResponse;
+import to.unified.unified_java_sdk.models.operations.PatchAdsConversionRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsConversionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.PatchAdsConversionResponse;
 import to.unified.unified_java_sdk.models.operations.PatchAdsCreativeRequest;
 import to.unified.unified_java_sdk.models.operations.PatchAdsCreativeRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.PatchAdsCreativeResponse;
@@ -106,15 +148,24 @@ import to.unified.unified_java_sdk.models.operations.PatchAdsGroupResponse;
 import to.unified.unified_java_sdk.models.operations.PatchAdsInsertionorderRequest;
 import to.unified.unified_java_sdk.models.operations.PatchAdsInsertionorderRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.PatchAdsInsertionorderResponse;
+import to.unified.unified_java_sdk.models.operations.PatchAdsKeywordRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsKeywordRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.PatchAdsKeywordResponse;
 import to.unified.unified_java_sdk.models.operations.PatchAdsOrganizationRequest;
 import to.unified.unified_java_sdk.models.operations.PatchAdsOrganizationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.PatchAdsOrganizationResponse;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsAdRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsAdRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsAdResponse;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsAudienceRequest;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsAudienceRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsAudienceResponse;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsCampaignRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsCampaignRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsCampaignResponse;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsConversionRequest;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsConversionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsConversionResponse;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsCreativeRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsCreativeRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsCreativeResponse;
@@ -124,15 +175,27 @@ import to.unified.unified_java_sdk.models.operations.RemoveAdsGroupResponse;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsInsertionorderRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsInsertionorderRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsInsertionorderResponse;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsKeywordRequest;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsKeywordRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsKeywordResponse;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsOrganizationRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsOrganizationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.RemoveAdsOrganizationResponse;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsAdRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsAdRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsAdResponse;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAssetRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAssetRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAssetResponse;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAudienceRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAudienceRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAudienceResponse;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsCampaignRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsCampaignRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsCampaignResponse;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsConversionRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsConversionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsConversionResponse;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsCreativeRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsCreativeRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsCreativeResponse;
@@ -142,54 +205,79 @@ import to.unified.unified_java_sdk.models.operations.UpdateAdsGroupResponse;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsInsertionorderRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsInsertionorderRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsInsertionorderResponse;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsKeywordRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsKeywordRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsKeywordResponse;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsOrganizationRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsOrganizationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdateAdsOrganizationResponse;
 import to.unified.unified_java_sdk.operations.CreateAdsAd;
 import to.unified.unified_java_sdk.operations.CreateAdsAsset;
+import to.unified.unified_java_sdk.operations.CreateAdsAudience;
+import to.unified.unified_java_sdk.operations.CreateAdsAudiencemember;
 import to.unified.unified_java_sdk.operations.CreateAdsCampaign;
+import to.unified.unified_java_sdk.operations.CreateAdsConversion;
+import to.unified.unified_java_sdk.operations.CreateAdsConversionevent;
 import to.unified.unified_java_sdk.operations.CreateAdsCreative;
 import to.unified.unified_java_sdk.operations.CreateAdsGroup;
 import to.unified.unified_java_sdk.operations.CreateAdsInsertionorder;
+import to.unified.unified_java_sdk.operations.CreateAdsKeyword;
 import to.unified.unified_java_sdk.operations.CreateAdsOrganization;
 import to.unified.unified_java_sdk.operations.GetAdsAd;
 import to.unified.unified_java_sdk.operations.GetAdsAsset;
+import to.unified.unified_java_sdk.operations.GetAdsAudience;
 import to.unified.unified_java_sdk.operations.GetAdsCampaign;
+import to.unified.unified_java_sdk.operations.GetAdsConversion;
 import to.unified.unified_java_sdk.operations.GetAdsCreative;
 import to.unified.unified_java_sdk.operations.GetAdsGroup;
 import to.unified.unified_java_sdk.operations.GetAdsInsertionorder;
 import to.unified.unified_java_sdk.operations.GetAdsInventory;
+import to.unified.unified_java_sdk.operations.GetAdsKeyword;
 import to.unified.unified_java_sdk.operations.GetAdsOrganization;
 import to.unified.unified_java_sdk.operations.GetAdsPromoted;
 import to.unified.unified_java_sdk.operations.GetAdsTarget;
 import to.unified.unified_java_sdk.operations.ListAdsAds;
 import to.unified.unified_java_sdk.operations.ListAdsAssets;
+import to.unified.unified_java_sdk.operations.ListAdsAudiences;
 import to.unified.unified_java_sdk.operations.ListAdsCampaigns;
+import to.unified.unified_java_sdk.operations.ListAdsConversions;
 import to.unified.unified_java_sdk.operations.ListAdsCreatives;
 import to.unified.unified_java_sdk.operations.ListAdsGroups;
 import to.unified.unified_java_sdk.operations.ListAdsInsertionorders;
 import to.unified.unified_java_sdk.operations.ListAdsInventories;
+import to.unified.unified_java_sdk.operations.ListAdsKeywords;
 import to.unified.unified_java_sdk.operations.ListAdsOrganizations;
 import to.unified.unified_java_sdk.operations.ListAdsPromoteds;
 import to.unified.unified_java_sdk.operations.ListAdsReports;
 import to.unified.unified_java_sdk.operations.ListAdsTargets;
 import to.unified.unified_java_sdk.operations.PatchAdsAd;
+import to.unified.unified_java_sdk.operations.PatchAdsAsset;
+import to.unified.unified_java_sdk.operations.PatchAdsAudience;
 import to.unified.unified_java_sdk.operations.PatchAdsCampaign;
+import to.unified.unified_java_sdk.operations.PatchAdsConversion;
 import to.unified.unified_java_sdk.operations.PatchAdsCreative;
 import to.unified.unified_java_sdk.operations.PatchAdsGroup;
 import to.unified.unified_java_sdk.operations.PatchAdsInsertionorder;
+import to.unified.unified_java_sdk.operations.PatchAdsKeyword;
 import to.unified.unified_java_sdk.operations.PatchAdsOrganization;
 import to.unified.unified_java_sdk.operations.RemoveAdsAd;
+import to.unified.unified_java_sdk.operations.RemoveAdsAudience;
 import to.unified.unified_java_sdk.operations.RemoveAdsCampaign;
+import to.unified.unified_java_sdk.operations.RemoveAdsConversion;
 import to.unified.unified_java_sdk.operations.RemoveAdsCreative;
 import to.unified.unified_java_sdk.operations.RemoveAdsGroup;
 import to.unified.unified_java_sdk.operations.RemoveAdsInsertionorder;
+import to.unified.unified_java_sdk.operations.RemoveAdsKeyword;
 import to.unified.unified_java_sdk.operations.RemoveAdsOrganization;
 import to.unified.unified_java_sdk.operations.UpdateAdsAd;
+import to.unified.unified_java_sdk.operations.UpdateAdsAsset;
+import to.unified.unified_java_sdk.operations.UpdateAdsAudience;
 import to.unified.unified_java_sdk.operations.UpdateAdsCampaign;
+import to.unified.unified_java_sdk.operations.UpdateAdsConversion;
 import to.unified.unified_java_sdk.operations.UpdateAdsCreative;
 import to.unified.unified_java_sdk.operations.UpdateAdsGroup;
 import to.unified.unified_java_sdk.operations.UpdateAdsInsertionorder;
+import to.unified.unified_java_sdk.operations.UpdateAdsKeyword;
 import to.unified.unified_java_sdk.operations.UpdateAdsOrganization;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
@@ -301,6 +389,92 @@ public class Ads {
     }
 
     /**
+     * Create an audience
+     * 
+     * <p>Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped
+     * to the provider's API. Returns the created AdsAudience.
+     * 
+     * @return The call builder
+     */
+    public CreateAdsAudienceRequestBuilder createAdsAudience() {
+        return new CreateAdsAudienceRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create an audience
+     * 
+     * <p>Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped
+     * to the provider's API. Returns the created AdsAudience.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreateAdsAudienceResponse createAdsAudience(@Nonnull CreateAdsAudienceRequest request) {
+        return createAdsAudience(request, null);
+    }
+
+    /**
+     * Create an audience
+     * 
+     * <p>Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped
+     * to the provider's API. Returns the created AdsAudience.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreateAdsAudienceResponse createAdsAudience(@Nonnull CreateAdsAudienceRequest request, @Nullable Options options) {
+        RequestOperation<CreateAdsAudienceRequest, CreateAdsAudienceResponse> operation
+              = new CreateAdsAudience.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Create an audiencemember
+     * 
+     * <p>Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they
+     * are mapped to the provider's API. Returns the created AdsAudiencemember.
+     * 
+     * @return The call builder
+     */
+    public CreateAdsAudiencememberRequestBuilder createAdsAudiencemember() {
+        return new CreateAdsAudiencememberRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create an audiencemember
+     * 
+     * <p>Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they
+     * are mapped to the provider's API. Returns the created AdsAudiencemember.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreateAdsAudiencememberResponse createAdsAudiencemember(@Nonnull CreateAdsAudiencememberRequest request) {
+        return createAdsAudiencemember(request, null);
+    }
+
+    /**
+     * Create an audiencemember
+     * 
+     * <p>Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they
+     * are mapped to the provider's API. Returns the created AdsAudiencemember.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreateAdsAudiencememberResponse createAdsAudiencemember(@Nonnull CreateAdsAudiencememberRequest request, @Nullable Options options) {
+        RequestOperation<CreateAdsAudiencememberRequest, CreateAdsAudiencememberResponse> operation
+              = new CreateAdsAudiencemember.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Create a campaign
      * 
      * <p>Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped
@@ -340,6 +514,92 @@ public class Ads {
     public CreateAdsCampaignResponse createAdsCampaign(@Nonnull CreateAdsCampaignRequest request, @Nullable Options options) {
         RequestOperation<CreateAdsCampaignRequest, CreateAdsCampaignResponse> operation
               = new CreateAdsCampaign.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Create a conversion
+     * 
+     * <p>Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are
+     * mapped to the provider's API. Returns the created AdsConversion.
+     * 
+     * @return The call builder
+     */
+    public CreateAdsConversionRequestBuilder createAdsConversion() {
+        return new CreateAdsConversionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a conversion
+     * 
+     * <p>Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are
+     * mapped to the provider's API. Returns the created AdsConversion.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreateAdsConversionResponse createAdsConversion(@Nonnull CreateAdsConversionRequest request) {
+        return createAdsConversion(request, null);
+    }
+
+    /**
+     * Create a conversion
+     * 
+     * <p>Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are
+     * mapped to the provider's API. Returns the created AdsConversion.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreateAdsConversionResponse createAdsConversion(@Nonnull CreateAdsConversionRequest request, @Nullable Options options) {
+        RequestOperation<CreateAdsConversionRequest, CreateAdsConversionResponse> operation
+              = new CreateAdsConversion.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Create a conversionevent
+     * 
+     * <p>Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body;
+     * they are mapped to the provider's API. Returns the created AdsConversionevent.
+     * 
+     * @return The call builder
+     */
+    public CreateAdsConversioneventRequestBuilder createAdsConversionevent() {
+        return new CreateAdsConversioneventRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a conversionevent
+     * 
+     * <p>Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body;
+     * they are mapped to the provider's API. Returns the created AdsConversionevent.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreateAdsConversioneventResponse createAdsConversionevent(@Nonnull CreateAdsConversioneventRequest request) {
+        return createAdsConversionevent(request, null);
+    }
+
+    /**
+     * Create a conversionevent
+     * 
+     * <p>Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body;
+     * they are mapped to the provider's API. Returns the created AdsConversionevent.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreateAdsConversioneventResponse createAdsConversionevent(@Nonnull CreateAdsConversioneventRequest request, @Nullable Options options) {
+        RequestOperation<CreateAdsConversioneventRequest, CreateAdsConversioneventResponse> operation
+              = new CreateAdsConversionevent.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -473,6 +733,49 @@ public class Ads {
     }
 
     /**
+     * Create a keyword
+     * 
+     * <p>Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to
+     * the provider's API. Returns the created AdsKeyword.
+     * 
+     * @return The call builder
+     */
+    public CreateAdsKeywordRequestBuilder createAdsKeyword() {
+        return new CreateAdsKeywordRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a keyword
+     * 
+     * <p>Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to
+     * the provider's API. Returns the created AdsKeyword.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreateAdsKeywordResponse createAdsKeyword(@Nonnull CreateAdsKeywordRequest request) {
+        return createAdsKeyword(request, null);
+    }
+
+    /**
+     * Create a keyword
+     * 
+     * <p>Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to
+     * the provider's API. Returns the created AdsKeyword.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreateAdsKeywordResponse createAdsKeyword(@Nonnull CreateAdsKeywordRequest request, @Nullable Options options) {
+        RequestOperation<CreateAdsKeywordRequest, CreateAdsKeywordResponse> operation
+              = new CreateAdsKeyword.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Create an organization
      * 
      * <p>Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are
@@ -602,6 +905,49 @@ public class Ads {
     }
 
     /**
+     * Retrieve an audience
+     * 
+     * <p>Retrieves a single AdsAudience by its `id`. Obtain `id` values from the corresponding list endpoint.
+     * Use `fields` to return only the fields you need.
+     * 
+     * @return The call builder
+     */
+    public GetAdsAudienceRequestBuilder getAdsAudience() {
+        return new GetAdsAudienceRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve an audience
+     * 
+     * <p>Retrieves a single AdsAudience by its `id`. Obtain `id` values from the corresponding list endpoint.
+     * Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetAdsAudienceResponse getAdsAudience(@Nonnull GetAdsAudienceRequest request) {
+        return getAdsAudience(request, null);
+    }
+
+    /**
+     * Retrieve an audience
+     * 
+     * <p>Retrieves a single AdsAudience by its `id`. Obtain `id` values from the corresponding list endpoint.
+     * Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetAdsAudienceResponse getAdsAudience(@Nonnull GetAdsAudienceRequest request, @Nullable Options options) {
+        RequestOperation<GetAdsAudienceRequest, GetAdsAudienceResponse> operation
+              = new GetAdsAudience.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Retrieve a campaign
      * 
      * <p>Retrieves a single AdsCampaign by its `id`. Obtain `id` values from the corresponding list endpoint.
@@ -641,6 +987,49 @@ public class Ads {
     public GetAdsCampaignResponse getAdsCampaign(@Nonnull GetAdsCampaignRequest request, @Nullable Options options) {
         RequestOperation<GetAdsCampaignRequest, GetAdsCampaignResponse> operation
               = new GetAdsCampaign.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Retrieve a conversion
+     * 
+     * <p>Retrieves a single AdsConversion by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The call builder
+     */
+    public GetAdsConversionRequestBuilder getAdsConversion() {
+        return new GetAdsConversionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a conversion
+     * 
+     * <p>Retrieves a single AdsConversion by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetAdsConversionResponse getAdsConversion(@Nonnull GetAdsConversionRequest request) {
+        return getAdsConversion(request, null);
+    }
+
+    /**
+     * Retrieve a conversion
+     * 
+     * <p>Retrieves a single AdsConversion by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetAdsConversionResponse getAdsConversion(@Nonnull GetAdsConversionRequest request, @Nullable Options options) {
+        RequestOperation<GetAdsConversionRequest, GetAdsConversionResponse> operation
+              = new GetAdsConversion.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -813,6 +1202,49 @@ public class Ads {
     public GetAdsInventoryResponse getAdsInventory(@Nonnull GetAdsInventoryRequest request, @Nullable Options options) {
         RequestOperation<GetAdsInventoryRequest, GetAdsInventoryResponse> operation
               = new GetAdsInventory.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Retrieve a keyword
+     * 
+     * <p>Retrieves a single AdsKeyword by its `id`. Obtain `id` values from the corresponding list endpoint.
+     * Use `fields` to return only the fields you need.
+     * 
+     * @return The call builder
+     */
+    public GetAdsKeywordRequestBuilder getAdsKeyword() {
+        return new GetAdsKeywordRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a keyword
+     * 
+     * <p>Retrieves a single AdsKeyword by its `id`. Obtain `id` values from the corresponding list endpoint.
+     * Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetAdsKeywordResponse getAdsKeyword(@Nonnull GetAdsKeywordRequest request) {
+        return getAdsKeyword(request, null);
+    }
+
+    /**
+     * Retrieve a keyword
+     * 
+     * <p>Retrieves a single AdsKeyword by its `id`. Obtain `id` values from the corresponding list endpoint.
+     * Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetAdsKeywordResponse getAdsKeyword(@Nonnull GetAdsKeywordRequest request, @Nullable Options options) {
+        RequestOperation<GetAdsKeywordRequest, GetAdsKeywordResponse> operation
+              = new GetAdsKeyword.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -1056,6 +1488,61 @@ public class Ads {
     }
 
     /**
+     * List all audiences
+     * 
+     * <p>Returns a list of AdsAudiences. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The call builder
+     */
+    public ListAdsAudiencesRequestBuilder listAdsAudiences() {
+        return new ListAdsAudiencesRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all audiences
+     * 
+     * <p>Returns a list of AdsAudiences. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListAdsAudiencesResponse listAdsAudiences(@Nonnull ListAdsAudiencesRequest request) {
+        return listAdsAudiences(request, null);
+    }
+
+    /**
+     * List all audiences
+     * 
+     * <p>Returns a list of AdsAudiences. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListAdsAudiencesResponse listAdsAudiences(@Nonnull ListAdsAudiencesRequest request, @Nullable Options options) {
+        RequestOperation<ListAdsAudiencesRequest, ListAdsAudiencesResponse> operation
+              = new ListAdsAudiences.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * List all campaigns
      * 
      * <p>Returns a list of AdsCampaigns. Narrow the results with the query parameters before paging, then
@@ -1107,6 +1594,61 @@ public class Ads {
     public ListAdsCampaignsResponse listAdsCampaigns(@Nonnull ListAdsCampaignsRequest request, @Nullable Options options) {
         RequestOperation<ListAdsCampaignsRequest, ListAdsCampaignsResponse> operation
               = new ListAdsCampaigns.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * List all conversions
+     * 
+     * <p>Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The call builder
+     */
+    public ListAdsConversionsRequestBuilder listAdsConversions() {
+        return new ListAdsConversionsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all conversions
+     * 
+     * <p>Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListAdsConversionsResponse listAdsConversions(@Nonnull ListAdsConversionsRequest request) {
+        return listAdsConversions(request, null);
+    }
+
+    /**
+     * List all conversions
+     * 
+     * <p>Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then
+     * page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListAdsConversionsResponse listAdsConversions(@Nonnull ListAdsConversionsRequest request, @Nullable Options options) {
+        RequestOperation<ListAdsConversionsRequest, ListAdsConversionsResponse> operation
+              = new ListAdsConversions.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -1327,6 +1869,61 @@ public class Ads {
     public ListAdsInventoriesResponse listAdsInventories(@Nonnull ListAdsInventoriesRequest request, @Nullable Options options) {
         RequestOperation<ListAdsInventoriesRequest, ListAdsInventoriesResponse> operation
               = new ListAdsInventories.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * List all keywords
+     * 
+     * <p>Returns a list of AdsKeywords. Narrow the results with the query parameters before paging, then page
+     * through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The call builder
+     */
+    public ListAdsKeywordsRequestBuilder listAdsKeywords() {
+        return new ListAdsKeywordsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all keywords
+     * 
+     * <p>Returns a list of AdsKeywords. Narrow the results with the query parameters before paging, then page
+     * through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListAdsKeywordsResponse listAdsKeywords(@Nonnull ListAdsKeywordsRequest request) {
+        return listAdsKeywords(request, null);
+    }
+
+    /**
+     * List all keywords
+     * 
+     * <p>Returns a list of AdsKeywords. Narrow the results with the query parameters before paging, then page
+     * through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListAdsKeywordsResponse listAdsKeywords(@Nonnull ListAdsKeywordsRequest request, @Nullable Options options) {
+        RequestOperation<ListAdsKeywordsRequest, ListAdsKeywordsResponse> operation
+              = new ListAdsKeywords.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -1594,6 +2191,92 @@ public class Ads {
     }
 
     /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @return The call builder
+     */
+    public PatchAdsAssetRequestBuilder patchAdsAsset() {
+        return new PatchAdsAssetRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchAdsAssetResponse patchAdsAsset(@Nonnull PatchAdsAssetRequest request) {
+        return patchAdsAsset(request, null);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchAdsAssetResponse patchAdsAsset(@Nonnull PatchAdsAssetRequest request, @Nullable Options options) {
+        RequestOperation<PatchAdsAssetRequest, PatchAdsAssetResponse> operation
+              = new PatchAdsAsset.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update an audience
+     * 
+     * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
+     * request body.
+     * 
+     * @return The call builder
+     */
+    public PatchAdsAudienceRequestBuilder patchAdsAudience() {
+        return new PatchAdsAudienceRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an audience
+     * 
+     * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchAdsAudienceResponse patchAdsAudience(@Nonnull PatchAdsAudienceRequest request) {
+        return patchAdsAudience(request, null);
+    }
+
+    /**
+     * Update an audience
+     * 
+     * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchAdsAudienceResponse patchAdsAudience(@Nonnull PatchAdsAudienceRequest request, @Nullable Options options) {
+        RequestOperation<PatchAdsAudienceRequest, PatchAdsAudienceResponse> operation
+              = new PatchAdsAudience.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
@@ -1633,6 +2316,49 @@ public class Ads {
     public PatchAdsCampaignResponse patchAdsCampaign(@Nonnull PatchAdsCampaignRequest request, @Nullable Options options) {
         RequestOperation<PatchAdsCampaignRequest, PatchAdsCampaignResponse> operation
               = new PatchAdsCampaign.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @return The call builder
+     */
+    public PatchAdsConversionRequestBuilder patchAdsConversion() {
+        return new PatchAdsConversionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchAdsConversionResponse patchAdsConversion(@Nonnull PatchAdsConversionRequest request) {
+        return patchAdsConversion(request, null);
+    }
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchAdsConversionResponse patchAdsConversion(@Nonnull PatchAdsConversionRequest request, @Nullable Options options) {
+        RequestOperation<PatchAdsConversionRequest, PatchAdsConversionResponse> operation
+              = new PatchAdsConversion.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -1766,6 +2492,49 @@ public class Ads {
     }
 
     /**
+     * Update a keyword
+     * 
+     * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
+     * request body.
+     * 
+     * @return The call builder
+     */
+    public PatchAdsKeywordRequestBuilder patchAdsKeyword() {
+        return new PatchAdsKeywordRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a keyword
+     * 
+     * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchAdsKeywordResponse patchAdsKeyword(@Nonnull PatchAdsKeywordRequest request) {
+        return patchAdsKeyword(request, null);
+    }
+
+    /**
+     * Update a keyword
+     * 
+     * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchAdsKeywordResponse patchAdsKeyword(@Nonnull PatchAdsKeywordRequest request, @Nullable Options options) {
+        RequestOperation<PatchAdsKeywordRequest, PatchAdsKeywordResponse> operation
+              = new PatchAdsKeyword.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Update an organization
      * 
      * <p>Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change
@@ -1849,6 +2618,46 @@ public class Ads {
     }
 
     /**
+     * Remove an audience
+     * 
+     * <p>Deletes the AdsAudience identified by `id`.
+     * 
+     * @return The call builder
+     */
+    public RemoveAdsAudienceRequestBuilder removeAdsAudience() {
+        return new RemoveAdsAudienceRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove an audience
+     * 
+     * <p>Deletes the AdsAudience identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemoveAdsAudienceResponse removeAdsAudience(@Nonnull RemoveAdsAudienceRequest request) {
+        return removeAdsAudience(request, null);
+    }
+
+    /**
+     * Remove an audience
+     * 
+     * <p>Deletes the AdsAudience identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemoveAdsAudienceResponse removeAdsAudience(@Nonnull RemoveAdsAudienceRequest request, @Nullable Options options) {
+        RequestOperation<RemoveAdsAudienceRequest, RemoveAdsAudienceResponse> operation
+              = new RemoveAdsAudience.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Remove a campaign
      * 
      * <p>Deletes the AdsCampaign identified by `id`.
@@ -1885,6 +2694,46 @@ public class Ads {
     public RemoveAdsCampaignResponse removeAdsCampaign(@Nonnull RemoveAdsCampaignRequest request, @Nullable Options options) {
         RequestOperation<RemoveAdsCampaignRequest, RemoveAdsCampaignResponse> operation
               = new RemoveAdsCampaign.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Remove a conversion
+     * 
+     * <p>Deletes the AdsConversion identified by `id`.
+     * 
+     * @return The call builder
+     */
+    public RemoveAdsConversionRequestBuilder removeAdsConversion() {
+        return new RemoveAdsConversionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a conversion
+     * 
+     * <p>Deletes the AdsConversion identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemoveAdsConversionResponse removeAdsConversion(@Nonnull RemoveAdsConversionRequest request) {
+        return removeAdsConversion(request, null);
+    }
+
+    /**
+     * Remove a conversion
+     * 
+     * <p>Deletes the AdsConversion identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemoveAdsConversionResponse removeAdsConversion(@Nonnull RemoveAdsConversionRequest request, @Nullable Options options) {
+        RequestOperation<RemoveAdsConversionRequest, RemoveAdsConversionResponse> operation
+              = new RemoveAdsConversion.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -2009,6 +2858,46 @@ public class Ads {
     }
 
     /**
+     * Remove a keyword
+     * 
+     * <p>Deletes the AdsKeyword identified by `id`.
+     * 
+     * @return The call builder
+     */
+    public RemoveAdsKeywordRequestBuilder removeAdsKeyword() {
+        return new RemoveAdsKeywordRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove a keyword
+     * 
+     * <p>Deletes the AdsKeyword identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemoveAdsKeywordResponse removeAdsKeyword(@Nonnull RemoveAdsKeywordRequest request) {
+        return removeAdsKeyword(request, null);
+    }
+
+    /**
+     * Remove a keyword
+     * 
+     * <p>Deletes the AdsKeyword identified by `id`.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemoveAdsKeywordResponse removeAdsKeyword(@Nonnull RemoveAdsKeywordRequest request, @Nullable Options options) {
+        RequestOperation<RemoveAdsKeywordRequest, RemoveAdsKeywordResponse> operation
+              = new RemoveAdsKeyword.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Remove an organization
      * 
      * <p>Deletes the AdsOrganization identified by `id`.
@@ -2092,6 +2981,92 @@ public class Ads {
     }
 
     /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @return The call builder
+     */
+    public UpdateAdsAssetRequestBuilder updateAdsAsset() {
+        return new UpdateAdsAssetRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdateAdsAssetResponse updateAdsAsset(@Nonnull UpdateAdsAssetRequest request) {
+        return updateAdsAsset(request, null);
+    }
+
+    /**
+     * Update an asset
+     * 
+     * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdateAdsAssetResponse updateAdsAsset(@Nonnull UpdateAdsAssetRequest request, @Nullable Options options) {
+        RequestOperation<UpdateAdsAssetRequest, UpdateAdsAssetResponse> operation
+              = new UpdateAdsAsset.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update an audience
+     * 
+     * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
+     * request body.
+     * 
+     * @return The call builder
+     */
+    public UpdateAdsAudienceRequestBuilder updateAdsAudience() {
+        return new UpdateAdsAudienceRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update an audience
+     * 
+     * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdateAdsAudienceResponse updateAdsAudience(@Nonnull UpdateAdsAudienceRequest request) {
+        return updateAdsAudience(request, null);
+    }
+
+    /**
+     * Update an audience
+     * 
+     * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdateAdsAudienceResponse updateAdsAudience(@Nonnull UpdateAdsAudienceRequest request, @Nullable Options options) {
+        RequestOperation<UpdateAdsAudienceRequest, UpdateAdsAudienceResponse> operation
+              = new UpdateAdsAudience.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
@@ -2131,6 +3106,49 @@ public class Ads {
     public UpdateAdsCampaignResponse updateAdsCampaign(@Nonnull UpdateAdsCampaignRequest request, @Nullable Options options) {
         RequestOperation<UpdateAdsCampaignRequest, UpdateAdsCampaignResponse> operation
               = new UpdateAdsCampaign.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @return The call builder
+     */
+    public UpdateAdsConversionRequestBuilder updateAdsConversion() {
+        return new UpdateAdsConversionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdateAdsConversionResponse updateAdsConversion(@Nonnull UpdateAdsConversionRequest request) {
+        return updateAdsConversion(request, null);
+    }
+
+    /**
+     * Update a conversion
+     * 
+     * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
+     * the request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdateAdsConversionResponse updateAdsConversion(@Nonnull UpdateAdsConversionRequest request, @Nullable Options options) {
+        RequestOperation<UpdateAdsConversionRequest, UpdateAdsConversionResponse> operation
+              = new UpdateAdsConversion.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -2260,6 +3278,49 @@ public class Ads {
     public UpdateAdsInsertionorderResponse updateAdsInsertionorder(@Nonnull UpdateAdsInsertionorderRequest request, @Nullable Options options) {
         RequestOperation<UpdateAdsInsertionorderRequest, UpdateAdsInsertionorderResponse> operation
               = new UpdateAdsInsertionorder.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update a keyword
+     * 
+     * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
+     * request body.
+     * 
+     * @return The call builder
+     */
+    public UpdateAdsKeywordRequestBuilder updateAdsKeyword() {
+        return new UpdateAdsKeywordRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update a keyword
+     * 
+     * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdateAdsKeywordResponse updateAdsKeyword(@Nonnull UpdateAdsKeywordRequest request) {
+        return updateAdsKeyword(request, null);
+    }
+
+    /**
+     * Update a keyword
+     * 
+     * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
+     * request body.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdateAdsKeywordResponse updateAdsKeyword(@Nonnull UpdateAdsKeywordRequest request, @Nullable Options options) {
+        RequestOperation<UpdateAdsKeywordRequest, UpdateAdsKeywordResponse> operation
+              = new UpdateAdsKeyword.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

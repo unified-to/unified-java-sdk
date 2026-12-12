@@ -182,6 +182,11 @@ public class WebhookObjectType {
     public static final WebhookObjectType ADS_GROUP = new WebhookObjectType("ads_group");
     public static final WebhookObjectType ADS_CREATIVE = new WebhookObjectType("ads_creative");
     public static final WebhookObjectType ADS_ASSET = new WebhookObjectType("ads_asset");
+    public static final WebhookObjectType ADS_CONVERSION = new WebhookObjectType("ads_conversion");
+    public static final WebhookObjectType ADS_CONVERSIONEVENT = new WebhookObjectType("ads_conversionevent");
+    public static final WebhookObjectType ADS_AUDIENCE = new WebhookObjectType("ads_audience");
+    public static final WebhookObjectType ADS_AUDIENCEMEMBER = new WebhookObjectType("ads_audiencemember");
+    public static final WebhookObjectType ADS_KEYWORD = new WebhookObjectType("ads_keyword");
     public static final WebhookObjectType ADS_INSERTIONORDER = new WebhookObjectType("ads_insertionorder");
     public static final WebhookObjectType ADS_TARGET = new WebhookObjectType("ads_target");
     public static final WebhookObjectType ADS_PROMOTED = new WebhookObjectType("ads_promoted");
@@ -526,6 +531,11 @@ public class WebhookObjectType {
         map.put("ads_group", ADS_GROUP);
         map.put("ads_creative", ADS_CREATIVE);
         map.put("ads_asset", ADS_ASSET);
+        map.put("ads_conversion", ADS_CONVERSION);
+        map.put("ads_conversionevent", ADS_CONVERSIONEVENT);
+        map.put("ads_audience", ADS_AUDIENCE);
+        map.put("ads_audiencemember", ADS_AUDIENCEMEMBER);
+        map.put("ads_keyword", ADS_KEYWORD);
         map.put("ads_insertionorder", ADS_INSERTIONORDER);
         map.put("ads_target", ADS_TARGET);
         map.put("ads_promoted", ADS_PROMOTED);
@@ -802,6 +812,11 @@ public class WebhookObjectType {
         map.put("ads_group", WebhookObjectTypeEnum.ADS_GROUP);
         map.put("ads_creative", WebhookObjectTypeEnum.ADS_CREATIVE);
         map.put("ads_asset", WebhookObjectTypeEnum.ADS_ASSET);
+        map.put("ads_conversion", WebhookObjectTypeEnum.ADS_CONVERSION);
+        map.put("ads_conversionevent", WebhookObjectTypeEnum.ADS_CONVERSIONEVENT);
+        map.put("ads_audience", WebhookObjectTypeEnum.ADS_AUDIENCE);
+        map.put("ads_audiencemember", WebhookObjectTypeEnum.ADS_AUDIENCEMEMBER);
+        map.put("ads_keyword", WebhookObjectTypeEnum.ADS_KEYWORD);
         map.put("ads_insertionorder", WebhookObjectTypeEnum.ADS_INSERTIONORDER);
         map.put("ads_target", WebhookObjectTypeEnum.ADS_TARGET);
         map.put("ads_promoted", WebhookObjectTypeEnum.ADS_PROMOTED);
@@ -1079,6 +1094,11 @@ public class WebhookObjectType {
         ADS_GROUP("ads_group"),
         ADS_CREATIVE("ads_creative"),
         ADS_ASSET("ads_asset"),
+        ADS_CONVERSION("ads_conversion"),
+        ADS_CONVERSIONEVENT("ads_conversionevent"),
+        ADS_AUDIENCE("ads_audience"),
+        ADS_AUDIENCEMEMBER("ads_audiencemember"),
+        ADS_KEYWORD("ads_keyword"),
         ADS_INSERTIONORDER("ads_insertionorder"),
         ADS_TARGET("ads_target"),
         ADS_PROMOTED("ads_promoted"),

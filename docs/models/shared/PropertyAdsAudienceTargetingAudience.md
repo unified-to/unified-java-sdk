@@ -1,0 +1,15 @@
+# PropertyAdsAudienceTargetingAudience
+
+
+## Fields
+
+| Field                                                                    | Type                                                                     | Required                                                                 | Description                                                              |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
+| `behaviors`                                                              | List\<[TargetRef](../../models/shared/TargetRef.md)>                     | :heavy_minus_sign:                                                       | N/A                                                                      |
+| `combinationSpec`                                                        | List\<[AudienceCombination](../../models/shared/AudienceCombination.md)> | :heavy_minus_sign:                                                       | N/A                                                                      |
+| `customAudiences`                                                        | List\<[TargetRef](../../models/shared/TargetRef.md)>                     | :heavy_minus_sign:                                                       | N/A                                                                      |
+| `excludedBehaviors`                                                      | List\<[TargetRef](../../models/shared/TargetRef.md)>                     | :heavy_minus_sign:                                                       | N/A                                                                      |
+| `excludedCustomAudiences`                                                | List\<[TargetRef](../../models/shared/TargetRef.md)>                     | :heavy_minus_sign:                                                       | N/A                                                                      |
+| `excludedInterests`                                                      | List\<[TargetRef](../../models/shared/TargetRef.md)>                     | :heavy_minus_sign:                                                       | N/A                                                                      |
+| `interests`                                                              | List\<[TargetRef](../../models/shared/TargetRef.md)>                     | :heavy_minus_sign:                                                       | N/A                                                                      |
+| `lookalikeAudiences`                                                     | List\<[LookalikeAudience](../../models/shared/LookalikeAudience.md)>     | :heavy_minus_sign:                                                       | N/A                                                                      |

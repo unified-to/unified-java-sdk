@@ -64,7 +64,7 @@ public class PropertyAdsCampaignTargetingGeographic {
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("presence_type")
-    private PresenceType presenceType;
+    private PropertyAdsCampaignTargetingGeographicPresenceType presenceType;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -87,7 +87,7 @@ public class PropertyAdsCampaignTargetingGeographic {
             @JsonProperty("excluded_us_dmas") @Nullable List<TargetRef> excludedUsDmas,
             @JsonProperty("location_types") @Nullable List<PropertyAdsCampaignTargetingGeographicLocationTypes> locationTypes,
             @JsonProperty("postal_codes") @Nullable List<TargetRef> postalCodes,
-            @JsonProperty("presence_type") @Nullable PresenceType presenceType,
+            @JsonProperty("presence_type") @Nullable PropertyAdsCampaignTargetingGeographicPresenceType presenceType,
             @JsonProperty("regions") @Nullable List<TargetRef> regions,
             @JsonProperty("us_dmas") @Nullable List<TargetRef> usDmas) {
         this.cities = cities;
@@ -147,7 +147,7 @@ public class PropertyAdsCampaignTargetingGeographic {
         return Optional.ofNullable(this.postalCodes);
     }
 
-    public Optional<PresenceType> presenceType() {
+    public Optional<PropertyAdsCampaignTargetingGeographicPresenceType> presenceType() {
         return Optional.ofNullable(this.presenceType);
     }
 
@@ -218,7 +218,7 @@ public class PropertyAdsCampaignTargetingGeographic {
     }
 
 
-    public PropertyAdsCampaignTargetingGeographic withPresenceType(@Nullable PresenceType presenceType) {
+    public PropertyAdsCampaignTargetingGeographic withPresenceType(@Nullable PropertyAdsCampaignTargetingGeographicPresenceType presenceType) {
         this.presenceType = presenceType;
         return this;
     }
@@ -307,7 +307,7 @@ public class PropertyAdsCampaignTargetingGeographic {
 
         private List<TargetRef> postalCodes;
 
-        private PresenceType presenceType;
+        private PropertyAdsCampaignTargetingGeographicPresenceType presenceType;
 
         private List<TargetRef> regions;
 
@@ -362,7 +362,7 @@ public class PropertyAdsCampaignTargetingGeographic {
             return this;
         }
 
-        public Builder presenceType(@Nullable PresenceType presenceType) {
+        public Builder presenceType(@Nullable PropertyAdsCampaignTargetingGeographicPresenceType presenceType) {
             this.presenceType = presenceType;
             return this;
         }

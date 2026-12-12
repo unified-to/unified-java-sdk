@@ -79,7 +79,15 @@ public class AsyncUnifiedTo {
 
     private final AsyncAsset asset;
 
+    private final AsyncAudience audience;
+
+    private final AsyncAudiencemember audiencemember;
+
     private final AsyncCampaign campaign;
+
+    private final AsyncConversion conversion;
+
+    private final AsyncConversionevent conversionevent;
 
     private final AsyncCreative creative;
 
@@ -89,6 +97,8 @@ public class AsyncUnifiedTo {
 
     private final AsyncInventory inventory;
 
+    private final AsyncKeyword keyword;
+
     private final AsyncPromoted promoted;
 
     private final AsyncReport report;
@@ -96,8 +106,6 @@ public class AsyncUnifiedTo {
     private final AsyncTarget target;
 
     private final AsyncAffiliate affiliate;
-
-    private final AsyncConversion conversion;
 
     private final AsyncPartner partner;
 
@@ -657,8 +665,24 @@ public class AsyncUnifiedTo {
         return asset;
     }
 
+    public AsyncAudience audience() {
+        return audience;
+    }
+
+    public AsyncAudiencemember audiencemember() {
+        return audiencemember;
+    }
+
     public AsyncCampaign campaign() {
         return campaign;
+    }
+
+    public AsyncConversion conversion() {
+        return conversion;
+    }
+
+    public AsyncConversionevent conversionevent() {
+        return conversionevent;
     }
 
     public AsyncCreative creative() {
@@ -677,6 +701,10 @@ public class AsyncUnifiedTo {
         return inventory;
     }
 
+    public AsyncKeyword keyword() {
+        return keyword;
+    }
+
     public AsyncPromoted promoted() {
         return promoted;
     }
@@ -691,10 +719,6 @@ public class AsyncUnifiedTo {
 
     public AsyncAffiliate affiliate() {
         return affiliate;
-    }
-
-    public AsyncConversion conversion() {
-        return conversion;
     }
 
     public AsyncPartner partner() {
@@ -1588,16 +1612,20 @@ public class AsyncUnifiedTo {
         this.ads = new AsyncAds(syncSDK.ads(), sdkConfiguration);
         this.ad = new AsyncAd(syncSDK.ad(), sdkConfiguration);
         this.asset = new AsyncAsset(syncSDK.asset(), sdkConfiguration);
+        this.audience = new AsyncAudience(syncSDK.audience(), sdkConfiguration);
+        this.audiencemember = new AsyncAudiencemember(syncSDK.audiencemember(), sdkConfiguration);
         this.campaign = new AsyncCampaign(syncSDK.campaign(), sdkConfiguration);
+        this.conversion = new AsyncConversion(syncSDK.conversion(), sdkConfiguration);
+        this.conversionevent = new AsyncConversionevent(syncSDK.conversionevent(), sdkConfiguration);
         this.creative = new AsyncCreative(syncSDK.creative(), sdkConfiguration);
         this.group = new AsyncGroup(syncSDK.group(), sdkConfiguration);
         this.insertionorder = new AsyncInsertionorder(syncSDK.insertionorder(), sdkConfiguration);
         this.inventory = new AsyncInventory(syncSDK.inventory(), sdkConfiguration);
+        this.keyword = new AsyncKeyword(syncSDK.keyword(), sdkConfiguration);
         this.promoted = new AsyncPromoted(syncSDK.promoted(), sdkConfiguration);
         this.report = new AsyncReport(syncSDK.report(), sdkConfiguration);
         this.target = new AsyncTarget(syncSDK.target(), sdkConfiguration);
         this.affiliate = new AsyncAffiliate(syncSDK.affiliate(), sdkConfiguration);
-        this.conversion = new AsyncConversion(syncSDK.conversion(), sdkConfiguration);
         this.partner = new AsyncPartner(syncSDK.partner(), sdkConfiguration);
         this.program = new AsyncProgram(syncSDK.program(), sdkConfiguration);
         this.analytics = new AsyncAnalytics(syncSDK.analytics(), sdkConfiguration);

@@ -67,7 +67,10 @@ public class AccountingSalesreceipt {
     @JsonProperty("discount_amount")
     private Double discountAmount;
 
-
+    /**
+     * Exchange rate to the base/home currency; base/home-currency units per 1 unit of the record currency
+     * (e.g. 0.92 for USD when the base currency is EUR)
+     */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("exchange_rate")
     private Double exchangeRate;
@@ -279,6 +282,10 @@ public class AccountingSalesreceipt {
         return Optional.ofNullable(this.discountAmount);
     }
 
+    /**
+     * Exchange rate to the base/home currency; base/home-currency units per 1 unit of the record currency
+     * (e.g. 0.92 for USD when the base currency is EUR)
+     */
     public Optional<Double> exchangeRate() {
         return Optional.ofNullable(this.exchangeRate);
     }
@@ -426,6 +433,10 @@ public class AccountingSalesreceipt {
     }
 
 
+    /**
+     * Exchange rate to the base/home currency; base/home-currency units per 1 unit of the record currency
+     * (e.g. 0.92 for USD when the base currency is EUR)
+     */
     public AccountingSalesreceipt withExchangeRate(@Nullable Double exchangeRate) {
         this.exchangeRate = exchangeRate;
         return this;
@@ -744,6 +755,10 @@ public class AccountingSalesreceipt {
             return this;
         }
 
+        /**
+         * Exchange rate to the base/home currency; base/home-currency units per 1 unit of the record currency
+         * (e.g. 0.92 for USD when the base currency is EUR)
+         */
         public Builder exchangeRate(@Nullable Double exchangeRate) {
             this.exchangeRate = exchangeRate;
             return this;

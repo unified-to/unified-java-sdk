@@ -147,6 +147,26 @@ public class AdsReportMetricsType {
     public static final AdsReportMetricsType THIRTY_DCLICK = new AdsReportMetricsType("30D_CLICK");
     public static final AdsReportMetricsType VISITS = new AdsReportMetricsType("VISITS");
     public static final AdsReportMetricsType AUDIO_MUTES = new AdsReportMetricsType("AUDIO_MUTES");
+    public static final AdsReportMetricsType SEARCH_IMPRESSION_SHARE = new AdsReportMetricsType("SEARCH_IMPRESSION_SHARE");
+    public static final AdsReportMetricsType SEARCH_BUDGET_LOST_IMPRESSION_SHARE = new AdsReportMetricsType("SEARCH_BUDGET_LOST_IMPRESSION_SHARE");
+    public static final AdsReportMetricsType SEARCH_RANK_LOST_IMPRESSION_SHARE = new AdsReportMetricsType("SEARCH_RANK_LOST_IMPRESSION_SHARE");
+    public static final AdsReportMetricsType PHONE_CALLS = new AdsReportMetricsType("PHONE_CALLS");
+    public static final AdsReportMetricsType INVALID_CLICKS = new AdsReportMetricsType("INVALID_CLICKS");
+    public static final AdsReportMetricsType FREQUENCY = new AdsReportMetricsType("FREQUENCY");
+    public static final AdsReportMetricsType OUTBOUND_CLICKS = new AdsReportMetricsType("OUTBOUND_CLICKS");
+    public static final AdsReportMetricsType LANDING_PAGE_VIEWS = new AdsReportMetricsType("LANDING_PAGE_VIEWS");
+    public static final AdsReportMetricsType PURCHASES = new AdsReportMetricsType("PURCHASES");
+    public static final AdsReportMetricsType PURCHASE_VALUE = new AdsReportMetricsType("PURCHASE_VALUE");
+    public static final AdsReportMetricsType ADD_TO_CARTS = new AdsReportMetricsType("ADD_TO_CARTS");
+    public static final AdsReportMetricsType CHECKOUTS = new AdsReportMetricsType("CHECKOUTS");
+    public static final AdsReportMetricsType REGISTRATIONS = new AdsReportMetricsType("REGISTRATIONS");
+    public static final AdsReportMetricsType APP_INSTALLS = new AdsReportMetricsType("APP_INSTALLS");
+    public static final AdsReportMetricsType QUALIFIED_LEADS = new AdsReportMetricsType("QUALIFIED_LEADS");
+    public static final AdsReportMetricsType SENDS = new AdsReportMetricsType("SENDS");
+    public static final AdsReportMetricsType JOB_APPLICATIONS = new AdsReportMetricsType("JOB_APPLICATIONS");
+    public static final AdsReportMetricsType DOCUMENT_COMPLETIONS = new AdsReportMetricsType("DOCUMENT_COMPLETIONS");
+    public static final AdsReportMetricsType AUDIENCE_PENETRATION = new AdsReportMetricsType("AUDIENCE_PENETRATION");
+    public static final AdsReportMetricsType AVG_DWELL_TIME = new AdsReportMetricsType("AVG_DWELL_TIME");
 
     // This map will grow whenever a Color gets created with a new
     // unrecognized value (a potential memory leak if the user is not
@@ -347,6 +367,26 @@ public class AdsReportMetricsType {
         map.put("30D_CLICK", THIRTY_DCLICK);
         map.put("VISITS", VISITS);
         map.put("AUDIO_MUTES", AUDIO_MUTES);
+        map.put("SEARCH_IMPRESSION_SHARE", SEARCH_IMPRESSION_SHARE);
+        map.put("SEARCH_BUDGET_LOST_IMPRESSION_SHARE", SEARCH_BUDGET_LOST_IMPRESSION_SHARE);
+        map.put("SEARCH_RANK_LOST_IMPRESSION_SHARE", SEARCH_RANK_LOST_IMPRESSION_SHARE);
+        map.put("PHONE_CALLS", PHONE_CALLS);
+        map.put("INVALID_CLICKS", INVALID_CLICKS);
+        map.put("FREQUENCY", FREQUENCY);
+        map.put("OUTBOUND_CLICKS", OUTBOUND_CLICKS);
+        map.put("LANDING_PAGE_VIEWS", LANDING_PAGE_VIEWS);
+        map.put("PURCHASES", PURCHASES);
+        map.put("PURCHASE_VALUE", PURCHASE_VALUE);
+        map.put("ADD_TO_CARTS", ADD_TO_CARTS);
+        map.put("CHECKOUTS", CHECKOUTS);
+        map.put("REGISTRATIONS", REGISTRATIONS);
+        map.put("APP_INSTALLS", APP_INSTALLS);
+        map.put("QUALIFIED_LEADS", QUALIFIED_LEADS);
+        map.put("SENDS", SENDS);
+        map.put("JOB_APPLICATIONS", JOB_APPLICATIONS);
+        map.put("DOCUMENT_COMPLETIONS", DOCUMENT_COMPLETIONS);
+        map.put("AUDIENCE_PENETRATION", AUDIENCE_PENETRATION);
+        map.put("AVG_DWELL_TIME", AVG_DWELL_TIME);
         return map;
     }
 
@@ -479,6 +519,26 @@ public class AdsReportMetricsType {
         map.put("30D_CLICK", AdsReportMetricsTypeEnum.THIRTY_DCLICK);
         map.put("VISITS", AdsReportMetricsTypeEnum.VISITS);
         map.put("AUDIO_MUTES", AdsReportMetricsTypeEnum.AUDIO_MUTES);
+        map.put("SEARCH_IMPRESSION_SHARE", AdsReportMetricsTypeEnum.SEARCH_IMPRESSION_SHARE);
+        map.put("SEARCH_BUDGET_LOST_IMPRESSION_SHARE", AdsReportMetricsTypeEnum.SEARCH_BUDGET_LOST_IMPRESSION_SHARE);
+        map.put("SEARCH_RANK_LOST_IMPRESSION_SHARE", AdsReportMetricsTypeEnum.SEARCH_RANK_LOST_IMPRESSION_SHARE);
+        map.put("PHONE_CALLS", AdsReportMetricsTypeEnum.PHONE_CALLS);
+        map.put("INVALID_CLICKS", AdsReportMetricsTypeEnum.INVALID_CLICKS);
+        map.put("FREQUENCY", AdsReportMetricsTypeEnum.FREQUENCY);
+        map.put("OUTBOUND_CLICKS", AdsReportMetricsTypeEnum.OUTBOUND_CLICKS);
+        map.put("LANDING_PAGE_VIEWS", AdsReportMetricsTypeEnum.LANDING_PAGE_VIEWS);
+        map.put("PURCHASES", AdsReportMetricsTypeEnum.PURCHASES);
+        map.put("PURCHASE_VALUE", AdsReportMetricsTypeEnum.PURCHASE_VALUE);
+        map.put("ADD_TO_CARTS", AdsReportMetricsTypeEnum.ADD_TO_CARTS);
+        map.put("CHECKOUTS", AdsReportMetricsTypeEnum.CHECKOUTS);
+        map.put("REGISTRATIONS", AdsReportMetricsTypeEnum.REGISTRATIONS);
+        map.put("APP_INSTALLS", AdsReportMetricsTypeEnum.APP_INSTALLS);
+        map.put("QUALIFIED_LEADS", AdsReportMetricsTypeEnum.QUALIFIED_LEADS);
+        map.put("SENDS", AdsReportMetricsTypeEnum.SENDS);
+        map.put("JOB_APPLICATIONS", AdsReportMetricsTypeEnum.JOB_APPLICATIONS);
+        map.put("DOCUMENT_COMPLETIONS", AdsReportMetricsTypeEnum.DOCUMENT_COMPLETIONS);
+        map.put("AUDIENCE_PENETRATION", AdsReportMetricsTypeEnum.AUDIENCE_PENETRATION);
+        map.put("AVG_DWELL_TIME", AdsReportMetricsTypeEnum.AVG_DWELL_TIME);
         return map;
     }
     
@@ -611,7 +671,27 @@ public class AdsReportMetricsType {
         TWENTY_EIGHT_DCLICK("28D_CLICK"),
         THIRTY_DCLICK("30D_CLICK"),
         VISITS("VISITS"),
-        AUDIO_MUTES("AUDIO_MUTES"),;
+        AUDIO_MUTES("AUDIO_MUTES"),
+        SEARCH_IMPRESSION_SHARE("SEARCH_IMPRESSION_SHARE"),
+        SEARCH_BUDGET_LOST_IMPRESSION_SHARE("SEARCH_BUDGET_LOST_IMPRESSION_SHARE"),
+        SEARCH_RANK_LOST_IMPRESSION_SHARE("SEARCH_RANK_LOST_IMPRESSION_SHARE"),
+        PHONE_CALLS("PHONE_CALLS"),
+        INVALID_CLICKS("INVALID_CLICKS"),
+        FREQUENCY("FREQUENCY"),
+        OUTBOUND_CLICKS("OUTBOUND_CLICKS"),
+        LANDING_PAGE_VIEWS("LANDING_PAGE_VIEWS"),
+        PURCHASES("PURCHASES"),
+        PURCHASE_VALUE("PURCHASE_VALUE"),
+        ADD_TO_CARTS("ADD_TO_CARTS"),
+        CHECKOUTS("CHECKOUTS"),
+        REGISTRATIONS("REGISTRATIONS"),
+        APP_INSTALLS("APP_INSTALLS"),
+        QUALIFIED_LEADS("QUALIFIED_LEADS"),
+        SENDS("SENDS"),
+        JOB_APPLICATIONS("JOB_APPLICATIONS"),
+        DOCUMENT_COMPLETIONS("DOCUMENT_COMPLETIONS"),
+        AUDIENCE_PENETRATION("AUDIENCE_PENETRATION"),
+        AVG_DWELL_TIME("AVG_DWELL_TIME"),;
 
         private final String value;
 

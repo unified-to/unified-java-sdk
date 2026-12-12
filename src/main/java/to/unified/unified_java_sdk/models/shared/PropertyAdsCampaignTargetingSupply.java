@@ -25,7 +25,7 @@ public class PropertyAdsCampaignTargetingSupply {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("authorized_seller_status")
-    private AuthorizedSellerStatus authorizedSellerStatus;
+    private PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus authorizedSellerStatus;
 
     /**
      * Groups of deals (ads_target type DEAL_GROUP)
@@ -50,7 +50,7 @@ public class PropertyAdsCampaignTargetingSupply {
 
     @JsonCreator
     public PropertyAdsCampaignTargetingSupply(
-            @JsonProperty("authorized_seller_status") @Nullable AuthorizedSellerStatus authorizedSellerStatus,
+            @JsonProperty("authorized_seller_status") @Nullable PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus authorizedSellerStatus,
             @JsonProperty("deal_groups") @Nullable List<TargetRef> dealGroups,
             @JsonProperty("deals") @Nullable List<TargetRef> deals,
             @JsonProperty("exchanges") @Nullable List<TargetRef> exchanges) {
@@ -68,7 +68,7 @@ public class PropertyAdsCampaignTargetingSupply {
     /**
      * ads.txt seller authorization to buy from
      */
-    public Optional<AuthorizedSellerStatus> authorizedSellerStatus() {
+    public Optional<PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus> authorizedSellerStatus() {
         return Optional.ofNullable(this.authorizedSellerStatus);
     }
 
@@ -101,7 +101,7 @@ public class PropertyAdsCampaignTargetingSupply {
     /**
      * ads.txt seller authorization to buy from
      */
-    public PropertyAdsCampaignTargetingSupply withAuthorizedSellerStatus(@Nullable AuthorizedSellerStatus authorizedSellerStatus) {
+    public PropertyAdsCampaignTargetingSupply withAuthorizedSellerStatus(@Nullable PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus authorizedSellerStatus) {
         this.authorizedSellerStatus = authorizedSellerStatus;
         return this;
     }
@@ -169,7 +169,7 @@ public class PropertyAdsCampaignTargetingSupply {
     @SuppressWarnings("UnusedReturnValue")
     public final static class Builder {
 
-        private AuthorizedSellerStatus authorizedSellerStatus;
+        private PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus authorizedSellerStatus;
 
         private List<TargetRef> dealGroups;
 
@@ -184,7 +184,7 @@ public class PropertyAdsCampaignTargetingSupply {
         /**
          * ads.txt seller authorization to buy from
          */
-        public Builder authorizedSellerStatus(@Nullable AuthorizedSellerStatus authorizedSellerStatus) {
+        public Builder authorizedSellerStatus(@Nullable PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus authorizedSellerStatus) {
             this.authorizedSellerStatus = authorizedSellerStatus;
             return this;
         }

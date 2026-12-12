@@ -64,8 +64,16 @@
 | `adsAdWrite`                         | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `adsAssetRead`                       | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `adsAssetWrite`                      | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `adsAudienceRead`                    | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `adsAudienceWrite`                   | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `adsAudiencememberRead`              | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `adsAudiencememberWrite`             | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `adsCampaignRead`                    | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `adsCampaignWrite`                   | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `adsConversionRead`                  | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `adsConversionWrite`                 | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `adsConversioneventRead`             | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `adsConversioneventWrite`            | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `adsCreativeRead`                    | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `adsCreativeWrite`                   | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `adsGroupRead`                       | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
@@ -73,6 +81,8 @@
 | `adsInsertionorderRead`              | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `adsInsertionorderWrite`             | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `adsInventoryRead`                   | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `adsKeywordRead`                     | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `adsKeywordWrite`                    | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `adsOrganizationRead`                | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `adsOrganizationWrite`               | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `adsPromotedRead`                    | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |

@@ -66,6 +66,13 @@ public class AdsCreative {
     @JsonProperty("data")
     private String data;
 
+    /**
+     * Body text options the platform rotates (Meta asset_feed_spec bodies)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("descriptions")
+    private List<AdsAdText> descriptions;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("external_ad_reference")
@@ -87,6 +94,13 @@ public class AdsCreative {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("group_id")
     private String groupId;
+
+    /**
+     * Text options the platform rotates (Meta asset_feed_spec titles); same shape as AdsAd headlines
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("headlines")
+    private List<AdsAdText> headlines;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -213,10 +227,12 @@ public class AdsCreative {
             @JsonProperty("creative_type") @Nullable CreativeType creativeType,
             @JsonProperty("cta") @Nullable String cta,
             @JsonProperty("data") @Nullable String data,
+            @JsonProperty("descriptions") @Nullable List<AdsAdText> descriptions,
             @JsonProperty("external_ad_reference") @Nullable String externalAdReference,
             @JsonProperty("external_creative_reference") @Nullable String externalCreativeReference,
             @JsonProperty("external_placement_reference") @Nullable String externalPlacementReference,
             @JsonProperty("group_id") @Nullable String groupId,
+            @JsonProperty("headlines") @Nullable List<AdsAdText> headlines,
             @JsonProperty("height") @Nullable Double height,
             @JsonProperty("hosting_source") @Nullable HostingSource hostingSource,
             @JsonProperty("id") @Nullable String id,
@@ -245,10 +261,12 @@ public class AdsCreative {
         this.creativeType = creativeType;
         this.cta = cta;
         this.data = data;
+        this.descriptions = descriptions;
         this.externalAdReference = externalAdReference;
         this.externalCreativeReference = externalCreativeReference;
         this.externalPlacementReference = externalPlacementReference;
         this.groupId = groupId;
+        this.headlines = headlines;
         this.height = height;
         this.hostingSource = hostingSource;
         this.id = id;
@@ -282,7 +300,8 @@ public class AdsCreative {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -326,6 +345,13 @@ public class AdsCreative {
         return Optional.ofNullable(this.data);
     }
 
+    /**
+     * Body text options the platform rotates (Meta asset_feed_spec bodies)
+     */
+    public Optional<List<AdsAdText>> descriptions() {
+        return Optional.ofNullable(this.descriptions);
+    }
+
     public Optional<String> externalAdReference() {
         return Optional.ofNullable(this.externalAdReference);
     }
@@ -343,6 +369,13 @@ public class AdsCreative {
      */
     public Optional<String> groupId() {
         return Optional.ofNullable(this.groupId);
+    }
+
+    /**
+     * Text options the platform rotates (Meta asset_feed_spec titles); same shape as AdsAd headlines
+     */
+    public Optional<List<AdsAdText>> headlines() {
+        return Optional.ofNullable(this.headlines);
     }
 
     public Optional<Double> height() {
@@ -509,6 +542,15 @@ public class AdsCreative {
     }
 
 
+    /**
+     * Body text options the platform rotates (Meta asset_feed_spec bodies)
+     */
+    public AdsCreative withDescriptions(@Nullable List<AdsAdText> descriptions) {
+        this.descriptions = descriptions;
+        return this;
+    }
+
+
     public AdsCreative withExternalAdReference(@Nullable String externalAdReference) {
         this.externalAdReference = externalAdReference;
         return this;
@@ -532,6 +574,15 @@ public class AdsCreative {
      */
     public AdsCreative withGroupId(@Nullable String groupId) {
         this.groupId = groupId;
+        return this;
+    }
+
+
+    /**
+     * Text options the platform rotates (Meta asset_feed_spec titles); same shape as AdsAd headlines
+     */
+    public AdsCreative withHeadlines(@Nullable List<AdsAdText> headlines) {
+        this.headlines = headlines;
         return this;
     }
 
@@ -696,10 +747,12 @@ public class AdsCreative {
             Utils.enhancedDeepEquals(this.creativeType, other.creativeType) &&
             Utils.enhancedDeepEquals(this.cta, other.cta) &&
             Utils.enhancedDeepEquals(this.data, other.data) &&
+            Utils.enhancedDeepEquals(this.descriptions, other.descriptions) &&
             Utils.enhancedDeepEquals(this.externalAdReference, other.externalAdReference) &&
             Utils.enhancedDeepEquals(this.externalCreativeReference, other.externalCreativeReference) &&
             Utils.enhancedDeepEquals(this.externalPlacementReference, other.externalPlacementReference) &&
             Utils.enhancedDeepEquals(this.groupId, other.groupId) &&
+            Utils.enhancedDeepEquals(this.headlines, other.headlines) &&
             Utils.enhancedDeepEquals(this.height, other.height) &&
             Utils.enhancedDeepEquals(this.hostingSource, other.hostingSource) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
@@ -727,15 +780,16 @@ public class AdsCreative {
         return Utils.enhancedHash(
             assetUrls, body, campaignId,
             cards, createdAt, creativeType,
-            cta, data, externalAdReference,
-            externalCreativeReference, externalPlacementReference, groupId,
-            height, hostingSource, id,
-            itemId, labels, linkUrl,
-            metadata, name, organizationId,
-            path1, path2, promoted,
-            raw, status, thirdPartyTag,
-            title, updatedAt, urlTags,
-            vastTagUrl, width);
+            cta, data, descriptions,
+            externalAdReference, externalCreativeReference, externalPlacementReference,
+            groupId, headlines, height,
+            hostingSource, id, itemId,
+            labels, linkUrl, metadata,
+            name, organizationId, path1,
+            path2, promoted, raw,
+            status, thirdPartyTag, title,
+            updatedAt, urlTags, vastTagUrl,
+            width);
     }
     
     @Override
@@ -749,10 +803,12 @@ public class AdsCreative {
                 "creativeType", creativeType,
                 "cta", cta,
                 "data", data,
+                "descriptions", descriptions,
                 "externalAdReference", externalAdReference,
                 "externalCreativeReference", externalCreativeReference,
                 "externalPlacementReference", externalPlacementReference,
                 "groupId", groupId,
+                "headlines", headlines,
                 "height", height,
                 "hostingSource", hostingSource,
                 "id", id,
@@ -794,6 +850,8 @@ public class AdsCreative {
 
         private String data;
 
+        private List<AdsAdText> descriptions;
+
         private String externalAdReference;
 
         private String externalCreativeReference;
@@ -801,6 +859,8 @@ public class AdsCreative {
         private String externalPlacementReference;
 
         private String groupId;
+
+        private List<AdsAdText> headlines;
 
         private Double height;
 
@@ -895,6 +955,14 @@ public class AdsCreative {
             return this;
         }
 
+        /**
+         * Body text options the platform rotates (Meta asset_feed_spec bodies)
+         */
+        public Builder descriptions(@Nullable List<AdsAdText> descriptions) {
+            this.descriptions = descriptions;
+            return this;
+        }
+
         public Builder externalAdReference(@Nullable String externalAdReference) {
             this.externalAdReference = externalAdReference;
             return this;
@@ -915,6 +983,14 @@ public class AdsCreative {
          */
         public Builder groupId(@Nullable String groupId) {
             this.groupId = groupId;
+            return this;
+        }
+
+        /**
+         * Text options the platform rotates (Meta asset_feed_spec titles); same shape as AdsAd headlines
+         */
+        public Builder headlines(@Nullable List<AdsAdText> headlines) {
+            this.headlines = headlines;
             return this;
         }
 
@@ -1044,15 +1120,16 @@ public class AdsCreative {
             return new AdsCreative(
                 assetUrls, body, campaignId,
                 cards, createdAt, creativeType,
-                cta, data, externalAdReference,
-                externalCreativeReference, externalPlacementReference, groupId,
-                height, hostingSource, id,
-                itemId, labels, linkUrl,
-                metadata, name, organizationId,
-                path1, path2, promoted,
-                raw, status, thirdPartyTag,
-                title, updatedAt, urlTags,
-                vastTagUrl, width);
+                cta, data, descriptions,
+                externalAdReference, externalCreativeReference, externalPlacementReference,
+                groupId, headlines, height,
+                hostingSource, id, itemId,
+                labels, linkUrl, metadata,
+                name, organizationId, path1,
+                path2, promoted, raw,
+                status, thirdPartyTag, title,
+                updatedAt, urlTags, vastTagUrl,
+                width);
         }
 
     }

@@ -45,3 +45,5 @@ ListAdsCreativesQueryParamFields value = ListAdsCreativesQueryParamFields.ID;
 | `LABELS`                       | labels                         |
 | `METADATA`                     | metadata                       |
 | `RAW`                          | raw                            |
+| `HEADLINES`                    | headlines                      |
+| `DESCRIPTIONS`                 | descriptions                   |

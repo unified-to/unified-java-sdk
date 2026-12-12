@@ -24,6 +24,24 @@ public class Dimension {
     public static final Dimension PLATFORM = new Dimension("PLATFORM");
     public static final Dimension PLATFORM_POSITION = new Dimension("PLATFORM_POSITION");
     public static final Dimension DEVICE = new Dimension("DEVICE");
+    public static final Dimension HOUR = new Dimension("HOUR");
+    public static final Dimension DAY_OF_WEEK = new Dimension("DAY_OF_WEEK");
+    public static final Dimension WEEK = new Dimension("WEEK");
+    public static final Dimension MONTH = new Dimension("MONTH");
+    public static final Dimension AGE = new Dimension("AGE");
+    public static final Dimension GENDER = new Dimension("GENDER");
+    public static final Dimension COUNTRY = new Dimension("COUNTRY");
+    public static final Dimension REGION = new Dimension("REGION");
+    public static final Dimension CONVERSION_ACTION = new Dimension("CONVERSION_ACTION");
+    public static final Dimension SEARCH_TERM = new Dimension("SEARCH_TERM");
+    public static final Dimension LANDING_PAGE = new Dimension("LANDING_PAGE");
+    public static final Dimension KEYWORD = new Dimension("KEYWORD");
+    public static final Dimension COMPANY = new Dimension("COMPANY");
+    public static final Dimension COMPANY_SIZE = new Dimension("COMPANY_SIZE");
+    public static final Dimension INDUSTRY = new Dimension("INDUSTRY");
+    public static final Dimension SENIORITY = new Dimension("SENIORITY");
+    public static final Dimension JOB_TITLE = new Dimension("JOB_TITLE");
+    public static final Dimension JOB_FUNCTION = new Dimension("JOB_FUNCTION");
 
     // This map will grow whenever a Color gets created with a new
     // unrecognized value (a potential memory leak if the user is not
@@ -101,6 +119,24 @@ public class Dimension {
         map.put("PLATFORM", PLATFORM);
         map.put("PLATFORM_POSITION", PLATFORM_POSITION);
         map.put("DEVICE", DEVICE);
+        map.put("HOUR", HOUR);
+        map.put("DAY_OF_WEEK", DAY_OF_WEEK);
+        map.put("WEEK", WEEK);
+        map.put("MONTH", MONTH);
+        map.put("AGE", AGE);
+        map.put("GENDER", GENDER);
+        map.put("COUNTRY", COUNTRY);
+        map.put("REGION", REGION);
+        map.put("CONVERSION_ACTION", CONVERSION_ACTION);
+        map.put("SEARCH_TERM", SEARCH_TERM);
+        map.put("LANDING_PAGE", LANDING_PAGE);
+        map.put("KEYWORD", KEYWORD);
+        map.put("COMPANY", COMPANY);
+        map.put("COMPANY_SIZE", COMPANY_SIZE);
+        map.put("INDUSTRY", INDUSTRY);
+        map.put("SENIORITY", SENIORITY);
+        map.put("JOB_TITLE", JOB_TITLE);
+        map.put("JOB_FUNCTION", JOB_FUNCTION);
         return map;
     }
 
@@ -110,6 +146,24 @@ public class Dimension {
         map.put("PLATFORM", DimensionEnum.PLATFORM);
         map.put("PLATFORM_POSITION", DimensionEnum.PLATFORM_POSITION);
         map.put("DEVICE", DimensionEnum.DEVICE);
+        map.put("HOUR", DimensionEnum.HOUR);
+        map.put("DAY_OF_WEEK", DimensionEnum.DAY_OF_WEEK);
+        map.put("WEEK", DimensionEnum.WEEK);
+        map.put("MONTH", DimensionEnum.MONTH);
+        map.put("AGE", DimensionEnum.AGE);
+        map.put("GENDER", DimensionEnum.GENDER);
+        map.put("COUNTRY", DimensionEnum.COUNTRY);
+        map.put("REGION", DimensionEnum.REGION);
+        map.put("CONVERSION_ACTION", DimensionEnum.CONVERSION_ACTION);
+        map.put("SEARCH_TERM", DimensionEnum.SEARCH_TERM);
+        map.put("LANDING_PAGE", DimensionEnum.LANDING_PAGE);
+        map.put("KEYWORD", DimensionEnum.KEYWORD);
+        map.put("COMPANY", DimensionEnum.COMPANY);
+        map.put("COMPANY_SIZE", DimensionEnum.COMPANY_SIZE);
+        map.put("INDUSTRY", DimensionEnum.INDUSTRY);
+        map.put("SENIORITY", DimensionEnum.SENIORITY);
+        map.put("JOB_TITLE", DimensionEnum.JOB_TITLE);
+        map.put("JOB_FUNCTION", DimensionEnum.JOB_FUNCTION);
         return map;
     }
     
@@ -119,7 +173,25 @@ public class Dimension {
         DATE("DATE"),
         PLATFORM("PLATFORM"),
         PLATFORM_POSITION("PLATFORM_POSITION"),
-        DEVICE("DEVICE"),;
+        DEVICE("DEVICE"),
+        HOUR("HOUR"),
+        DAY_OF_WEEK("DAY_OF_WEEK"),
+        WEEK("WEEK"),
+        MONTH("MONTH"),
+        AGE("AGE"),
+        GENDER("GENDER"),
+        COUNTRY("COUNTRY"),
+        REGION("REGION"),
+        CONVERSION_ACTION("CONVERSION_ACTION"),
+        SEARCH_TERM("SEARCH_TERM"),
+        LANDING_PAGE("LANDING_PAGE"),
+        KEYWORD("KEYWORD"),
+        COMPANY("COMPANY"),
+        COMPANY_SIZE("COMPANY_SIZE"),
+        INDUSTRY("INDUSTRY"),
+        SENIORITY("SENIORITY"),
+        JOB_TITLE("JOB_TITLE"),
+        JOB_FUNCTION("JOB_FUNCTION"),;
 
         private final String value;
 

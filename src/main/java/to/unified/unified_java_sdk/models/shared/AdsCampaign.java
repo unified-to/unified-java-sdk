@@ -26,6 +26,13 @@ public class AdsCampaign {
     @JsonProperty("advertising_channel_type")
     private AdvertisingChannelType advertisingChannelType;
 
+    /**
+     * YOUTUBE_AND_PARTNERS
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("bid_strategy")
+    private PropertyAdsCampaignBidStrategy bidStrategy;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("budget_amount")
@@ -73,7 +80,7 @@ public class AdsCampaign {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("effective_status")
-    private EffectiveStatus effectiveStatus;
+    private AdsCampaignEffectiveStatus effectiveStatus;
 
     /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -81,6 +88,11 @@ public class AdsCampaign {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("end_at")
     private OffsetDateTime endAt;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("final_url_suffix")
+    private String finalUrlSuffix;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -124,6 +136,18 @@ public class AdsCampaign {
     @JsonProperty("name")
     private String name;
 
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("networks")
+    private List<PropertyAdsCampaignNetworks> networks;
+
+    /**
+     * read-only; 0-1
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("optimization_score")
+    private Double optimizationScore;
+
     /**
      * The ID of the ad account the campaign belongs to (an AdsOrganization ID)
      */
@@ -163,6 +187,11 @@ public class AdsCampaign {
     @JsonProperty("total_spend_amount")
     private Double totalSpendAmount;
 
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("tracking_url_template")
+    private String trackingUrlTemplate;
+
     /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
@@ -170,9 +199,15 @@ public class AdsCampaign {
     @JsonProperty("updated_at")
     private OffsetDateTime updatedAt;
 
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("url_custom_parameters")
+    private List<AdsUrlParameter> urlCustomParameters;
+
     @JsonCreator
     public AdsCampaign(
             @JsonProperty("advertising_channel_type") @Nullable AdvertisingChannelType advertisingChannelType,
+            @JsonProperty("bid_strategy") @Nullable PropertyAdsCampaignBidStrategy bidStrategy,
             @JsonProperty("budget_amount") @Nullable Double budgetAmount,
             @JsonProperty("budget_period") @Nullable BudgetPeriod budgetPeriod,
             @JsonProperty("budget_unit") @Nullable BudgetUnit budgetUnit,
@@ -180,8 +215,9 @@ public class AdsCampaign {
             @JsonProperty("category") @Nullable String category,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("currency") @Nullable String currency,
-            @JsonProperty("effective_status") @Nullable EffectiveStatus effectiveStatus,
+            @JsonProperty("effective_status") @Nullable AdsCampaignEffectiveStatus effectiveStatus,
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
+            @JsonProperty("final_url_suffix") @Nullable String finalUrlSuffix,
             @JsonProperty("frequency_cap") @Nullable PropertyAdsCampaignFrequencyCap frequencyCap,
             @JsonProperty("goal") @Nullable Goal goal,
             @JsonProperty("has_eu_political_ads") @Nullable Boolean hasEuPoliticalAds,
@@ -190,6 +226,8 @@ public class AdsCampaign {
             @JsonProperty("labels") @Nullable List<String> labels,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
+            @JsonProperty("networks") @Nullable List<PropertyAdsCampaignNetworks> networks,
+            @JsonProperty("optimization_score") @Nullable Double optimizationScore,
             @JsonProperty("organization_id") @Nullable String organizationId,
             @JsonProperty("planned_spend_amount") @Nullable Double plannedSpendAmount,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -197,8 +235,11 @@ public class AdsCampaign {
             @JsonProperty("status") @Nullable AdsCampaignStatus status,
             @JsonProperty("targeting") @Nullable PropertyAdsCampaignTargeting targeting,
             @JsonProperty("total_spend_amount") @Nullable Double totalSpendAmount,
-            @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt) {
+            @JsonProperty("tracking_url_template") @Nullable String trackingUrlTemplate,
+            @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt,
+            @JsonProperty("url_custom_parameters") @Nullable List<AdsUrlParameter> urlCustomParameters) {
         this.advertisingChannelType = advertisingChannelType;
+        this.bidStrategy = bidStrategy;
         this.budgetAmount = budgetAmount;
         this.budgetPeriod = budgetPeriod;
         this.budgetUnit = budgetUnit;
@@ -208,6 +249,7 @@ public class AdsCampaign {
         this.currency = currency;
         this.effectiveStatus = effectiveStatus;
         this.endAt = endAt;
+        this.finalUrlSuffix = finalUrlSuffix;
         this.frequencyCap = frequencyCap;
         this.goal = goal;
         this.hasEuPoliticalAds = hasEuPoliticalAds;
@@ -216,6 +258,8 @@ public class AdsCampaign {
         this.labels = labels;
         this.metadata = metadata;
         this.name = name;
+        this.networks = networks;
+        this.optimizationScore = optimizationScore;
         this.organizationId = organizationId;
         this.plannedSpendAmount = plannedSpendAmount;
         this.raw = raw;
@@ -223,11 +267,15 @@ public class AdsCampaign {
         this.status = status;
         this.targeting = targeting;
         this.totalSpendAmount = totalSpendAmount;
+        this.trackingUrlTemplate = trackingUrlTemplate;
         this.updatedAt = updatedAt;
+        this.urlCustomParameters = urlCustomParameters;
     }
     
     public AdsCampaign() {
         this(null, null, null,
+            null, null, null,
+            null, null, null,
             null, null, null,
             null, null, null,
             null, null, null,
@@ -240,6 +288,13 @@ public class AdsCampaign {
 
     public Optional<AdvertisingChannelType> advertisingChannelType() {
         return Optional.ofNullable(this.advertisingChannelType);
+    }
+
+    /**
+     * YOUTUBE_AND_PARTNERS
+     */
+    public Optional<PropertyAdsCampaignBidStrategy> bidStrategy() {
+        return Optional.ofNullable(this.bidStrategy);
     }
 
     public Optional<Double> budgetAmount() {
@@ -283,7 +338,7 @@ public class AdsCampaign {
      * read-only; controlled by the provider (whether/why the campaign can serve), unlike the user-managed
      * status
      */
-    public Optional<EffectiveStatus> effectiveStatus() {
+    public Optional<AdsCampaignEffectiveStatus> effectiveStatus() {
         return Optional.ofNullable(this.effectiveStatus);
     }
 
@@ -292,6 +347,10 @@ public class AdsCampaign {
      */
     public Optional<OffsetDateTime> endAt() {
         return Optional.ofNullable(this.endAt);
+    }
+
+    public Optional<String> finalUrlSuffix() {
+        return Optional.ofNullable(this.finalUrlSuffix);
     }
 
     public Optional<PropertyAdsCampaignFrequencyCap> frequencyCap() {
@@ -329,6 +388,17 @@ public class AdsCampaign {
         return Optional.ofNullable(this.name);
     }
 
+    public Optional<List<PropertyAdsCampaignNetworks>> networks() {
+        return Optional.ofNullable(this.networks);
+    }
+
+    /**
+     * read-only; 0-1
+     */
+    public Optional<Double> optimizationScore() {
+        return Optional.ofNullable(this.optimizationScore);
+    }
+
     /**
      * The ID of the ad account the campaign belongs to (an AdsOrganization ID)
      */
@@ -363,11 +433,19 @@ public class AdsCampaign {
         return Optional.ofNullable(this.totalSpendAmount);
     }
 
+    public Optional<String> trackingUrlTemplate() {
+        return Optional.ofNullable(this.trackingUrlTemplate);
+    }
+
     /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
     public Optional<OffsetDateTime> updatedAt() {
         return Optional.ofNullable(this.updatedAt);
+    }
+
+    public Optional<List<AdsUrlParameter>> urlCustomParameters() {
+        return Optional.ofNullable(this.urlCustomParameters);
     }
 
     public static Builder builder() {
@@ -377,6 +455,15 @@ public class AdsCampaign {
 
     public AdsCampaign withAdvertisingChannelType(@Nullable AdvertisingChannelType advertisingChannelType) {
         this.advertisingChannelType = advertisingChannelType;
+        return this;
+    }
+
+
+    /**
+     * YOUTUBE_AND_PARTNERS
+     */
+    public AdsCampaign withBidStrategy(@Nullable PropertyAdsCampaignBidStrategy bidStrategy) {
+        this.bidStrategy = bidStrategy;
         return this;
     }
 
@@ -436,7 +523,7 @@ public class AdsCampaign {
      * read-only; controlled by the provider (whether/why the campaign can serve), unlike the user-managed
      * status
      */
-    public AdsCampaign withEffectiveStatus(@Nullable EffectiveStatus effectiveStatus) {
+    public AdsCampaign withEffectiveStatus(@Nullable AdsCampaignEffectiveStatus effectiveStatus) {
         this.effectiveStatus = effectiveStatus;
         return this;
     }
@@ -447,6 +534,12 @@ public class AdsCampaign {
      */
     public AdsCampaign withEndAt(@Nullable OffsetDateTime endAt) {
         this.endAt = endAt;
+        return this;
+    }
+
+
+    public AdsCampaign withFinalUrlSuffix(@Nullable String finalUrlSuffix) {
+        this.finalUrlSuffix = finalUrlSuffix;
         return this;
     }
 
@@ -502,6 +595,21 @@ public class AdsCampaign {
     }
 
 
+    public AdsCampaign withNetworks(@Nullable List<PropertyAdsCampaignNetworks> networks) {
+        this.networks = networks;
+        return this;
+    }
+
+
+    /**
+     * read-only; 0-1
+     */
+    public AdsCampaign withOptimizationScore(@Nullable Double optimizationScore) {
+        this.optimizationScore = optimizationScore;
+        return this;
+    }
+
+
     /**
      * The ID of the ad account the campaign belongs to (an AdsOrganization ID)
      */
@@ -550,11 +658,23 @@ public class AdsCampaign {
     }
 
 
+    public AdsCampaign withTrackingUrlTemplate(@Nullable String trackingUrlTemplate) {
+        this.trackingUrlTemplate = trackingUrlTemplate;
+        return this;
+    }
+
+
     /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
     public AdsCampaign withUpdatedAt(@Nullable OffsetDateTime updatedAt) {
         this.updatedAt = updatedAt;
+        return this;
+    }
+
+
+    public AdsCampaign withUrlCustomParameters(@Nullable List<AdsUrlParameter> urlCustomParameters) {
+        this.urlCustomParameters = urlCustomParameters;
         return this;
     }
 
@@ -570,6 +690,7 @@ public class AdsCampaign {
         AdsCampaign other = (AdsCampaign) o;
         return 
             Utils.enhancedDeepEquals(this.advertisingChannelType, other.advertisingChannelType) &&
+            Utils.enhancedDeepEquals(this.bidStrategy, other.bidStrategy) &&
             Utils.enhancedDeepEquals(this.budgetAmount, other.budgetAmount) &&
             Utils.enhancedDeepEquals(this.budgetPeriod, other.budgetPeriod) &&
             Utils.enhancedDeepEquals(this.budgetUnit, other.budgetUnit) &&
@@ -579,6 +700,7 @@ public class AdsCampaign {
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
             Utils.enhancedDeepEquals(this.effectiveStatus, other.effectiveStatus) &&
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
+            Utils.enhancedDeepEquals(this.finalUrlSuffix, other.finalUrlSuffix) &&
             Utils.enhancedDeepEquals(this.frequencyCap, other.frequencyCap) &&
             Utils.enhancedDeepEquals(this.goal, other.goal) &&
             Utils.enhancedDeepEquals(this.hasEuPoliticalAds, other.hasEuPoliticalAds) &&
@@ -587,6 +709,8 @@ public class AdsCampaign {
             Utils.enhancedDeepEquals(this.labels, other.labels) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
+            Utils.enhancedDeepEquals(this.networks, other.networks) &&
+            Utils.enhancedDeepEquals(this.optimizationScore, other.optimizationScore) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
             Utils.enhancedDeepEquals(this.plannedSpendAmount, other.plannedSpendAmount) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -594,27 +718,32 @@ public class AdsCampaign {
             Utils.enhancedDeepEquals(this.status, other.status) &&
             Utils.enhancedDeepEquals(this.targeting, other.targeting) &&
             Utils.enhancedDeepEquals(this.totalSpendAmount, other.totalSpendAmount) &&
-            Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt);
+            Utils.enhancedDeepEquals(this.trackingUrlTemplate, other.trackingUrlTemplate) &&
+            Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt) &&
+            Utils.enhancedDeepEquals(this.urlCustomParameters, other.urlCustomParameters);
     }
     
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            advertisingChannelType, budgetAmount, budgetPeriod,
-            budgetUnit, campaignBudgetIdentifier, category,
-            createdAt, currency, effectiveStatus,
-            endAt, frequencyCap, goal,
-            hasEuPoliticalAds, id, kpi,
-            labels, metadata, name,
-            organizationId, plannedSpendAmount, raw,
-            startAt, status, targeting,
-            totalSpendAmount, updatedAt);
+            advertisingChannelType, bidStrategy, budgetAmount,
+            budgetPeriod, budgetUnit, campaignBudgetIdentifier,
+            category, createdAt, currency,
+            effectiveStatus, endAt, finalUrlSuffix,
+            frequencyCap, goal, hasEuPoliticalAds,
+            id, kpi, labels,
+            metadata, name, networks,
+            optimizationScore, organizationId, plannedSpendAmount,
+            raw, startAt, status,
+            targeting, totalSpendAmount, trackingUrlTemplate,
+            updatedAt, urlCustomParameters);
     }
     
     @Override
     public String toString() {
         return Utils.toString(AdsCampaign.class,
                 "advertisingChannelType", advertisingChannelType,
+                "bidStrategy", bidStrategy,
                 "budgetAmount", budgetAmount,
                 "budgetPeriod", budgetPeriod,
                 "budgetUnit", budgetUnit,
@@ -624,6 +753,7 @@ public class AdsCampaign {
                 "currency", currency,
                 "effectiveStatus", effectiveStatus,
                 "endAt", endAt,
+                "finalUrlSuffix", finalUrlSuffix,
                 "frequencyCap", frequencyCap,
                 "goal", goal,
                 "hasEuPoliticalAds", hasEuPoliticalAds,
@@ -632,6 +762,8 @@ public class AdsCampaign {
                 "labels", labels,
                 "metadata", metadata,
                 "name", name,
+                "networks", networks,
+                "optimizationScore", optimizationScore,
                 "organizationId", organizationId,
                 "plannedSpendAmount", plannedSpendAmount,
                 "raw", raw,
@@ -639,13 +771,17 @@ public class AdsCampaign {
                 "status", status,
                 "targeting", targeting,
                 "totalSpendAmount", totalSpendAmount,
-                "updatedAt", updatedAt);
+                "trackingUrlTemplate", trackingUrlTemplate,
+                "updatedAt", updatedAt,
+                "urlCustomParameters", urlCustomParameters);
     }
 
     @SuppressWarnings("UnusedReturnValue")
     public final static class Builder {
 
         private AdvertisingChannelType advertisingChannelType;
+
+        private PropertyAdsCampaignBidStrategy bidStrategy;
 
         private Double budgetAmount;
 
@@ -661,9 +797,11 @@ public class AdsCampaign {
 
         private String currency;
 
-        private EffectiveStatus effectiveStatus;
+        private AdsCampaignEffectiveStatus effectiveStatus;
 
         private OffsetDateTime endAt;
+
+        private String finalUrlSuffix;
 
         private PropertyAdsCampaignFrequencyCap frequencyCap;
 
@@ -681,6 +819,10 @@ public class AdsCampaign {
 
         private String name;
 
+        private List<PropertyAdsCampaignNetworks> networks;
+
+        private Double optimizationScore;
+
         private String organizationId;
 
         private Double plannedSpendAmount;
@@ -695,7 +837,11 @@ public class AdsCampaign {
 
         private Double totalSpendAmount;
 
+        private String trackingUrlTemplate;
+
         private OffsetDateTime updatedAt;
+
+        private List<AdsUrlParameter> urlCustomParameters;
 
         private Builder() {
           // force use of static builder() method
@@ -703,6 +849,14 @@ public class AdsCampaign {
 
         public Builder advertisingChannelType(@Nullable AdvertisingChannelType advertisingChannelType) {
             this.advertisingChannelType = advertisingChannelType;
+            return this;
+        }
+
+        /**
+         * YOUTUBE_AND_PARTNERS
+         */
+        public Builder bidStrategy(@Nullable PropertyAdsCampaignBidStrategy bidStrategy) {
+            this.bidStrategy = bidStrategy;
             return this;
         }
 
@@ -754,7 +908,7 @@ public class AdsCampaign {
          * read-only; controlled by the provider (whether/why the campaign can serve), unlike the user-managed
          * status
          */
-        public Builder effectiveStatus(@Nullable EffectiveStatus effectiveStatus) {
+        public Builder effectiveStatus(@Nullable AdsCampaignEffectiveStatus effectiveStatus) {
             this.effectiveStatus = effectiveStatus;
             return this;
         }
@@ -764,6 +918,11 @@ public class AdsCampaign {
          */
         public Builder endAt(@Nullable OffsetDateTime endAt) {
             this.endAt = endAt;
+            return this;
+        }
+
+        public Builder finalUrlSuffix(@Nullable String finalUrlSuffix) {
+            this.finalUrlSuffix = finalUrlSuffix;
             return this;
         }
 
@@ -810,6 +969,19 @@ public class AdsCampaign {
             return this;
         }
 
+        public Builder networks(@Nullable List<PropertyAdsCampaignNetworks> networks) {
+            this.networks = networks;
+            return this;
+        }
+
+        /**
+         * read-only; 0-1
+         */
+        public Builder optimizationScore(@Nullable Double optimizationScore) {
+            this.optimizationScore = optimizationScore;
+            return this;
+        }
+
         /**
          * The ID of the ad account the campaign belongs to (an AdsOrganization ID)
          */
@@ -851,6 +1023,11 @@ public class AdsCampaign {
             return this;
         }
 
+        public Builder trackingUrlTemplate(@Nullable String trackingUrlTemplate) {
+            this.trackingUrlTemplate = trackingUrlTemplate;
+            return this;
+        }
+
         /**
          * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
          */
@@ -859,17 +1036,24 @@ public class AdsCampaign {
             return this;
         }
 
+        public Builder urlCustomParameters(@Nullable List<AdsUrlParameter> urlCustomParameters) {
+            this.urlCustomParameters = urlCustomParameters;
+            return this;
+        }
+
         public AdsCampaign build() {
             return new AdsCampaign(
-                advertisingChannelType, budgetAmount, budgetPeriod,
-                budgetUnit, campaignBudgetIdentifier, category,
-                createdAt, currency, effectiveStatus,
-                endAt, frequencyCap, goal,
-                hasEuPoliticalAds, id, kpi,
-                labels, metadata, name,
-                organizationId, plannedSpendAmount, raw,
-                startAt, status, targeting,
-                totalSpendAmount, updatedAt);
+                advertisingChannelType, bidStrategy, budgetAmount,
+                budgetPeriod, budgetUnit, campaignBudgetIdentifier,
+                category, createdAt, currency,
+                effectiveStatus, endAt, finalUrlSuffix,
+                frequencyCap, goal, hasEuPoliticalAds,
+                id, kpi, labels,
+                metadata, name, networks,
+                optimizationScore, organizationId, plannedSpendAmount,
+                raw, startAt, status,
+                targeting, totalSpendAmount, trackingUrlTemplate,
+                updatedAt, urlCustomParameters);
         }
 
     }

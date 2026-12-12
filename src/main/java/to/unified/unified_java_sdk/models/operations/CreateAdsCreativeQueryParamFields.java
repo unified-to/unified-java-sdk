@@ -40,7 +40,9 @@ public enum CreateAdsCreativeQueryParamFields {
     DATA("data"),
     LABELS("labels"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    HEADLINES("headlines"),
+    DESCRIPTIONS("descriptions");
 
     @JsonValue
     private final String value;

@@ -51,7 +51,8 @@ public class AccountingLineitem {
     private Double discountAmount;
 
     /**
-     * The exchange rate applied to this line, for multi-currency documents
+     * The exchange rate applied to this line, for multi-currency documents; base/home-currency units per 1
+     * unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("exchange_rate")
@@ -288,7 +289,8 @@ public class AccountingLineitem {
     }
 
     /**
-     * The exchange rate applied to this line, for multi-currency documents
+     * The exchange rate applied to this line, for multi-currency documents; base/home-currency units per 1
+     * unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)
      */
     public Optional<Double> exchangeRate() {
         return Optional.ofNullable(this.exchangeRate);
@@ -454,7 +456,8 @@ public class AccountingLineitem {
 
 
     /**
-     * The exchange rate applied to this line, for multi-currency documents
+     * The exchange rate applied to this line, for multi-currency documents; base/home-currency units per 1
+     * unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)
      */
     public AccountingLineitem withExchangeRate(@Nullable Double exchangeRate) {
         this.exchangeRate = exchangeRate;
@@ -807,7 +810,8 @@ public class AccountingLineitem {
         }
 
         /**
-         * The exchange rate applied to this line, for multi-currency documents
+         * The exchange rate applied to this line, for multi-currency documents; base/home-currency units per 1
+         * unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)
          */
         public Builder exchangeRate(@Nullable Double exchangeRate) {
             this.exchangeRate = exchangeRate;

@@ -40,6 +40,8 @@ public class AdsPromotedType {
     public static final AdsPromotedType PRODUCT_ID = new AdsPromotedType("PRODUCT_ID");
     public static final AdsPromotedType TWEET_ID = new AdsPromotedType("TWEET_ID");
     public static final AdsPromotedType AD_GROUP_TYPE = new AdsPromotedType("AD_GROUP_TYPE");
+    public static final AdsPromotedType INSTAGRAM_ACCOUNT_ID = new AdsPromotedType("INSTAGRAM_ACCOUNT_ID");
+    public static final AdsPromotedType POST_ID = new AdsPromotedType("POST_ID");
 
     // This map will grow whenever a Color gets created with a new
     // unrecognized value (a potential memory leak if the user is not
@@ -128,6 +130,8 @@ public class AdsPromotedType {
         map.put("PRODUCT_ID", PRODUCT_ID);
         map.put("TWEET_ID", TWEET_ID);
         map.put("AD_GROUP_TYPE", AD_GROUP_TYPE);
+        map.put("INSTAGRAM_ACCOUNT_ID", INSTAGRAM_ACCOUNT_ID);
+        map.put("POST_ID", POST_ID);
         return map;
     }
 
@@ -148,6 +152,8 @@ public class AdsPromotedType {
         map.put("PRODUCT_ID", AdsPromotedTypeEnum.PRODUCT_ID);
         map.put("TWEET_ID", AdsPromotedTypeEnum.TWEET_ID);
         map.put("AD_GROUP_TYPE", AdsPromotedTypeEnum.AD_GROUP_TYPE);
+        map.put("INSTAGRAM_ACCOUNT_ID", AdsPromotedTypeEnum.INSTAGRAM_ACCOUNT_ID);
+        map.put("POST_ID", AdsPromotedTypeEnum.POST_ID);
         return map;
     }
     
@@ -168,7 +174,9 @@ public class AdsPromotedType {
         MESSAGING_CHANNEL_ID("MESSAGING_CHANNEL_ID"),
         PRODUCT_ID("PRODUCT_ID"),
         TWEET_ID("TWEET_ID"),
-        AD_GROUP_TYPE("AD_GROUP_TYPE"),;
+        AD_GROUP_TYPE("AD_GROUP_TYPE"),
+        INSTAGRAM_ACCOUNT_ID("INSTAGRAM_ACCOUNT_ID"),
+        POST_ID("POST_ID"),;
 
         private final String value;
 

@@ -77,6 +77,13 @@ public class HrisJob {
     private Boolean isActive;
 
     /**
+     * the job level or seniority, as the integration names it (eg. Junior, Senior, L3)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("job_level")
+    private String jobLevel;
+
+    /**
      * where this job is worked. May not have all of the Location fields present, but should have id and
      * name
      */
@@ -134,6 +141,7 @@ public class HrisJob {
             @JsonProperty("groups") @Nullable List<HrisGroup> groups,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("job_level") @Nullable String jobLevel,
             @JsonProperty("locations") @Nullable List<HrisLocation> locations,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -150,6 +158,7 @@ public class HrisJob {
         this.groups = groups;
         this.id = id;
         this.isActive = isActive;
+        this.jobLevel = jobLevel;
         this.locations = locations;
         this.metadata = metadata;
         this.name = name;
@@ -165,7 +174,7 @@ public class HrisJob {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -218,6 +227,13 @@ public class HrisJob {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * the job level or seniority, as the integration names it (eg. Junior, Senior, L3)
+     */
+    public Optional<String> jobLevel() {
+        return Optional.ofNullable(this.jobLevel);
     }
 
     /**
@@ -341,6 +357,15 @@ public class HrisJob {
 
 
     /**
+     * the job level or seniority, as the integration names it (eg. Junior, Senior, L3)
+     */
+    public HrisJob withJobLevel(@Nullable String jobLevel) {
+        this.jobLevel = jobLevel;
+        return this;
+    }
+
+
+    /**
      * where this job is worked. May not have all of the Location fields present, but should have id and
      * name
      */
@@ -418,6 +443,7 @@ public class HrisJob {
             Utils.enhancedDeepEquals(this.groups, other.groups) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.jobLevel, other.jobLevel) &&
             Utils.enhancedDeepEquals(this.locations, other.locations) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -433,9 +459,9 @@ public class HrisJob {
             code, companyId, compensation,
             createdAt, description, employmentType,
             groups, id, isActive,
-            locations, metadata, name,
-            parentId, raw, updatedAt,
-            users);
+            jobLevel, locations, metadata,
+            name, parentId, raw,
+            updatedAt, users);
     }
     
     @Override
@@ -450,6 +476,7 @@ public class HrisJob {
                 "groups", groups,
                 "id", id,
                 "isActive", isActive,
+                "jobLevel", jobLevel,
                 "locations", locations,
                 "metadata", metadata,
                 "name", name,
@@ -479,6 +506,8 @@ public class HrisJob {
         private String id;
 
         private Boolean isActive;
+
+        private String jobLevel;
 
         private List<HrisLocation> locations;
 
@@ -560,6 +589,14 @@ public class HrisJob {
         }
 
         /**
+         * the job level or seniority, as the integration names it (eg. Junior, Senior, L3)
+         */
+        public Builder jobLevel(@Nullable String jobLevel) {
+            this.jobLevel = jobLevel;
+            return this;
+        }
+
+        /**
          * where this job is worked. May not have all of the Location fields present, but should have id and
          * name
          */
@@ -616,9 +653,9 @@ public class HrisJob {
                 code, companyId, compensation,
                 createdAt, description, employmentType,
                 groups, id, isActive,
-                locations, metadata, name,
-                parentId, raw, updatedAt,
-                users);
+                jobLevel, locations, metadata,
+                name, parentId, raw,
+                updatedAt, users);
         }
 
     }

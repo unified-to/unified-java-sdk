@@ -129,7 +129,7 @@ public class PlmPart {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("source")
-    private Source source;
+    private PlmPartSource source;
 
     /**
      * Normalized lifecycle status
@@ -188,7 +188,7 @@ public class PlmPart {
             @JsonProperty("original_type") @Nullable String originalType,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("revision") @Nullable String revision,
-            @JsonProperty("source") @Nullable Source source,
+            @JsonProperty("source") @Nullable PlmPartSource source,
             @JsonProperty("status") @Nullable PlmPartStatus status,
             @JsonProperty("type") @Nullable PlmPartType type,
             @JsonProperty("unit_of_measure") @Nullable String unitOfMeasure,
@@ -330,7 +330,7 @@ public class PlmPart {
     /**
      * Whether a part is made in-house or bought
      */
-    public Optional<Source> source() {
+    public Optional<PlmPartSource> source() {
         return Optional.ofNullable(this.source);
     }
 
@@ -508,7 +508,7 @@ public class PlmPart {
     /**
      * Whether a part is made in-house or bought
      */
-    public PlmPart withSource(@Nullable Source source) {
+    public PlmPart withSource(@Nullable PlmPartSource source) {
         this.source = source;
         return this;
     }
@@ -672,7 +672,7 @@ public class PlmPart {
 
         private String revision;
 
-        private Source source;
+        private PlmPartSource source;
 
         private PlmPartStatus status;
 
@@ -805,7 +805,7 @@ public class PlmPart {
         /**
          * Whether a part is made in-house or bought
          */
-        public Builder source(@Nullable Source source) {
+        public Builder source(@Nullable PlmPartSource source) {
             this.source = source;
             return this;
         }

@@ -6,49 +6,71 @@
 
 * [createAdsAd](#createadsad) - Create an ad
 * [createAdsAsset](#createadsasset) - Create an asset
+* [createAdsAudience](#createadsaudience) - Create an audience
+* [createAdsAudiencemember](#createadsaudiencemember) - Create an audiencemember
 * [createAdsCampaign](#createadscampaign) - Create a campaign
+* [createAdsConversion](#createadsconversion) - Create a conversion
+* [createAdsConversionevent](#createadsconversionevent) - Create a conversionevent
 * [createAdsCreative](#createadscreative) - Create a creative
 * [createAdsGroup](#createadsgroup) - Create a group
 * [createAdsInsertionorder](#createadsinsertionorder) - Create an insertionorder
+* [createAdsKeyword](#createadskeyword) - Create a keyword
 * [createAdsOrganization](#createadsorganization) - Create an organization
 * [getAdsAd](#getadsad) - Retrieve an ad
 * [getAdsAsset](#getadsasset) - Retrieve an asset
+* [getAdsAudience](#getadsaudience) - Retrieve an audience
 * [getAdsCampaign](#getadscampaign) - Retrieve a campaign
+* [getAdsConversion](#getadsconversion) - Retrieve a conversion
 * [getAdsCreative](#getadscreative) - Retrieve a creative
 * [getAdsGroup](#getadsgroup) - Retrieve a group
 * [getAdsInsertionorder](#getadsinsertionorder) - Retrieve an insertionorder
 * [getAdsInventory](#getadsinventory) - Retrieve an inventory
+* [getAdsKeyword](#getadskeyword) - Retrieve a keyword
 * [getAdsOrganization](#getadsorganization) - Retrieve an organization
 * [getAdsPromoted](#getadspromoted) - Retrieve a promoted
 * [getAdsTarget](#getadstarget) - Retrieve a target
 * [listAdsAds](#listadsads) - List all ads
 * [listAdsAssets](#listadsassets) - List all assets
+* [listAdsAudiences](#listadsaudiences) - List all audiences
 * [listAdsCampaigns](#listadscampaigns) - List all campaigns
+* [listAdsConversions](#listadsconversions) - List all conversions
 * [listAdsCreatives](#listadscreatives) - List all creatives
 * [listAdsGroups](#listadsgroups) - List all groups
 * [listAdsInsertionorders](#listadsinsertionorders) - List all insertionorders
 * [listAdsInventories](#listadsinventories) - List all inventories
+* [listAdsKeywords](#listadskeywords) - List all keywords
 * [listAdsOrganizations](#listadsorganizations) - List all organizations
 * [listAdsPromoteds](#listadspromoteds) - List all promoteds
 * [listAdsReports](#listadsreports) - List all reports
 * [listAdsTargets](#listadstargets) - List all targets
 * [patchAdsAd](#patchadsad) - Update an ad
+* [patchAdsAsset](#patchadsasset) - Update an asset
+* [patchAdsAudience](#patchadsaudience) - Update an audience
 * [patchAdsCampaign](#patchadscampaign) - Update a campaign
+* [patchAdsConversion](#patchadsconversion) - Update a conversion
 * [patchAdsCreative](#patchadscreative) - Update a creative
 * [patchAdsGroup](#patchadsgroup) - Update a group
 * [patchAdsInsertionorder](#patchadsinsertionorder) - Update an insertionorder
+* [patchAdsKeyword](#patchadskeyword) - Update a keyword
 * [patchAdsOrganization](#patchadsorganization) - Update an organization
 * [removeAdsAd](#removeadsad) - Remove an ad
+* [removeAdsAudience](#removeadsaudience) - Remove an audience
 * [removeAdsCampaign](#removeadscampaign) - Remove a campaign
+* [removeAdsConversion](#removeadsconversion) - Remove a conversion
 * [removeAdsCreative](#removeadscreative) - Remove a creative
 * [removeAdsGroup](#removeadsgroup) - Remove a group
 * [removeAdsInsertionorder](#removeadsinsertionorder) - Remove an insertionorder
+* [removeAdsKeyword](#removeadskeyword) - Remove a keyword
 * [removeAdsOrganization](#removeadsorganization) - Remove an organization
 * [updateAdsAd](#updateadsad) - Update an ad
+* [updateAdsAsset](#updateadsasset) - Update an asset
+* [updateAdsAudience](#updateadsaudience) - Update an audience
 * [updateAdsCampaign](#updateadscampaign) - Update a campaign
+* [updateAdsConversion](#updateadsconversion) - Update a conversion
 * [updateAdsCreative](#updateadscreative) - Update a creative
 * [updateAdsGroup](#updateadsgroup) - Update a group
 * [updateAdsInsertionorder](#updateadsinsertionorder) - Update an insertionorder
+* [updateAdsKeyword](#updateadskeyword) - Update a keyword
 * [updateAdsOrganization](#updateadsorganization) - Update an organization
 
 ## createAdsAd
@@ -87,12 +109,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-11-08T03:38:20.978Z"))
                     .creativeAssetUrl("https://picsum.photos/seed/RjqoANMizQ/2569/2440")
                     .description("Adulescens cursim clam vorago fugiat amitto tardus bibo.")
+                    .effectiveStatus(EffectiveStatus.REMOVED)
                     .finalUrl("https://tight-horde.biz")
-                    .id("df473df4-a4bf-48ad-9a74-eba4347b96a1")
+                    .id("34d1599c-bdef-4537-b224-813ad3378e72")
                     .metadata(List.of())
                     .name("Rau, Runolfsson and Leannon")
                     .status(AdsAdStatus.ARCHIVED)
-                    .updatedAt(OffsetDateTime.parse("2024-07-09T08:53:54.987Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-07-09T18:15:38.744Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -155,15 +178,17 @@ public class Application {
         CreateAdsAssetRequest req = CreateAdsAssetRequest.builder()
                 .adsAsset(AdsAsset.builder()
                     .createdAt(OffsetDateTime.parse("2020-03-27T20:14:38.603Z"))
-                    .height(400d)
-                    .id("84a0e527-8873-4a91-9a4d-32e331a957af")
+                    .descriptions(List.of(
+                        "incidunt terga nobis",
+                        "talus coma alienus"))
+                    .finalUrl("https://distant-rosemary.org/")
+                    .id("30115d77-04de-4250-9951-9676317c1a19")
+                    .isOrganizationLevel(false)
                     .metadata(List.of())
-                    .mimeType("IMAGE_PNG")
                     .name("Gibson and Sons")
-                    .type(AdsAssetType.IMAGE)
-                    .updatedAt(OffsetDateTime.parse("2022-04-09T15:56:09.831Z"))
-                    .url("https://soulful-mom.net")
-                    .width(600d)
+                    .text("Shop now")
+                    .type(AdsAssetType.SITELINK)
+                    .updatedAt(OffsetDateTime.parse("2020-07-11T05:48:59.315Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -188,6 +213,154 @@ public class Application {
 ### Response
 
 **[CreateAdsAssetResponse](../../models/operations/CreateAdsAssetResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## createAdsAudience
+
+Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Returns the created AdsAudience.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="createAdsAudience" method="post" path="/ads/{connection_id}/audience" example="ads_audience" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.CreateAdsAudienceRequest;
+import to.unified.unified_java_sdk.models.operations.CreateAdsAudienceResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        CreateAdsAudienceRequest req = CreateAdsAudienceRequest.builder()
+                .adsAudience(AdsAudience.builder()
+                    .createdAt(OffsetDateTime.parse("2023-11-10T10:18:59.315Z"))
+                    .id("bf50701f-7844-44bd-9cd8-5e6ed8725517")
+                    .isReadOnly(false)
+                    .matchRatePercent(32d)
+                    .membershipDurationDays(30d)
+                    .metadata(List.of())
+                    .name("Customers")
+                    .size(352652d)
+                    .status(AdsAudienceStatus.ACTIVE)
+                    .type(AdsAudienceType.LOOKALIKE)
+                    .updatedAt(OffsetDateTime.parse("2024-09-18T22:45:56.516Z"))
+                    .build())
+                .connectionId("<id>")
+                .build();
+
+        CreateAdsAudienceResponse res = sdk.ads().createAdsAudience()
+                .request(req)
+                .call();
+
+        if (res.adsAudience().isPresent()) {
+            System.out.println(res.adsAudience().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                       | Type                                                                            | Required                                                                        | Description                                                                     |
+| ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| `request`                                                                       | [CreateAdsAudienceRequest](../../models/operations/CreateAdsAudienceRequest.md) | :heavy_check_mark:                                                              | The request object to use for the request.                                      |
+
+### Response
+
+**[CreateAdsAudienceResponse](../../models/operations/CreateAdsAudienceResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## createAdsAudiencemember
+
+Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Returns the created AdsAudiencemember.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="createAdsAudiencemember" method="post" path="/ads/{connection_id}/audiencemember" example="ads_audiencemember" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.CreateAdsAudiencememberRequest;
+import to.unified.unified_java_sdk.models.operations.CreateAdsAudiencememberResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        CreateAdsAudiencememberRequest req = CreateAdsAudiencememberRequest.builder()
+                .adsAudiencemember(AdsAudiencemember.builder()
+                    .action(Action.ADD)
+                    .adPersonalizationConsent(AdPersonalizationConsent.GRANTED)
+                    .adUserDataConsent(AdUserDataConsent.GRANTED)
+                    .companyName("Crist, Moen and Shanahan")
+                    .country("US")
+                    .createdAt(OffsetDateTime.parse("2021-05-06T13:32:24.653Z"))
+                    .emails(List.of(
+                        "Dolly.Johnson30@gmail.com"))
+                    .firstName("Amber")
+                    .id("c3707ad2-093d-42c4-8128-74269d38841e")
+                    .jobTitle("Chief Assurance Administrator")
+                    .lastName("O'Reilly")
+                    .metadata(List.of())
+                    .postalCode("92677")
+                    .updatedAt(OffsetDateTime.parse("2025-09-06T05:24:24.416Z"))
+                    .build())
+                .connectionId("<id>")
+                .build();
+
+        CreateAdsAudiencememberResponse res = sdk.ads().createAdsAudiencemember()
+                .request(req)
+                .call();
+
+        if (res.adsAudiencemember().isPresent()) {
+            System.out.println(res.adsAudiencemember().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                                   | Type                                                                                        | Required                                                                                    | Description                                                                                 |
+| ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| `request`                                                                                   | [CreateAdsAudiencememberRequest](../../models/operations/CreateAdsAudiencememberRequest.md) | :heavy_check_mark:                                                                          | The request object to use for the request.                                                  |
+
+### Response
+
+**[CreateAdsAudiencememberResponse](../../models/operations/CreateAdsAudiencememberResponse.md)**
 
 ### Errors
 
@@ -230,19 +403,19 @@ public class Application {
                     .category("CREDIT")
                     .createdAt(OffsetDateTime.parse("2022-05-21T08:51:41.868Z"))
                     .currency("USD")
-                    .effectiveStatus(EffectiveStatus.NOT_ELIGIBLE)
-                    .endAt(OffsetDateTime.parse("2025-07-05T23:01:49.184Z"))
-                    .id("f491a604-b941-4dbc-9586-c1b442386ea2")
+                    .effectiveStatus(AdsCampaignEffectiveStatus.NOT_ELIGIBLE)
+                    .endAt(OffsetDateTime.parse("2025-07-06T14:46:25.723Z"))
+                    .id("8c09213e-1575-4343-88bd-86d2442d4767")
                     .labels(List.of(
                         "adsuesco"))
                     .metadata(List.of())
                     .name("Davis-Ziemann - Gerhold")
-                    .startAt(OffsetDateTime.parse("2022-07-23T09:10:44.720Z"))
+                    .startAt(OffsetDateTime.parse("2022-07-23T10:02:53.138Z"))
                     .status(AdsCampaignStatus.PROCESSING_FAILED)
                     .targeting(PropertyAdsCampaignTargeting.builder()
                         .build())
                     .totalSpendAmount(2349.8642875347286)
-                    .updatedAt(OffsetDateTime.parse("2026-02-12T08:27:59.328Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-02-13T03:15:47.375Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -267,6 +440,171 @@ public class Application {
 ### Response
 
 **[CreateAdsCampaignResponse](../../models/operations/CreateAdsCampaignResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## createAdsConversion
+
+Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Returns the created AdsConversion.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="createAdsConversion" method="post" path="/ads/{connection_id}/conversion" example="ads_conversion" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.CreateAdsConversionRequest;
+import to.unified.unified_java_sdk.models.operations.CreateAdsConversionResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        CreateAdsConversionRequest req = CreateAdsConversionRequest.builder()
+                .adsConversion(AdsConversion.builder()
+                    .category(AdsConversionCategory.DOWNLOAD)
+                    .countType(CountType.ONE)
+                    .createdAt(OffsetDateTime.parse("2023-01-11T01:33:27.791Z"))
+                    .currency("USD")
+                    .defaultValueAmount(61.52031909348443)
+                    .id("28366d30-bb36-4633-992d-a3cd2f813c43")
+                    .metadata(List.of())
+                    .name("Phone call")
+                    .postClickWindowDays(30d)
+                    .postViewWindowDays(1d)
+                    .status(AdsConversionStatus.ACTIVE)
+                    .type(AdsConversionType.OTHER)
+                    .updatedAt(OffsetDateTime.parse("2026-10-18T01:09:56.093Z"))
+                    .urlRules(List.of(
+                        AdsConversionUrlRule.builder()
+                            .matchType(MatchType.CONTAINS)
+                            .value("thank-you")
+                            .build()))
+                    .build())
+                .connectionId("<id>")
+                .build();
+
+        CreateAdsConversionResponse res = sdk.ads().createAdsConversion()
+                .request(req)
+                .call();
+
+        if (res.adsConversion().isPresent()) {
+            System.out.println(res.adsConversion().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                           | Type                                                                                | Required                                                                            | Description                                                                         |
+| ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| `request`                                                                           | [CreateAdsConversionRequest](../../models/operations/CreateAdsConversionRequest.md) | :heavy_check_mark:                                                                  | The request object to use for the request.                                          |
+
+### Response
+
+**[CreateAdsConversionResponse](../../models/operations/CreateAdsConversionResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## createAdsConversionevent
+
+Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Returns the created AdsConversionevent.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="createAdsConversionevent" method="post" path="/ads/{connection_id}/conversionevent" example="ads_conversionevent" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.CreateAdsConversioneventRequest;
+import to.unified.unified_java_sdk.models.operations.CreateAdsConversioneventResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        CreateAdsConversioneventRequest req = CreateAdsConversioneventRequest.builder()
+                .adsConversionevent(AdsConversionevent.builder()
+                    .adUserDataConsent(AdsConversioneventAdUserDataConsent.GRANTED)
+                    .category(AdsConversioneventCategory.PURCHASE)
+                    .clickIdentifier("zP0SnlEAm31SxzqDwKN64seOZNbVauqmHxJ92aed")
+                    .clickIdentifierType(ClickIdentifierType.GCLID)
+                    .createdAt(OffsetDateTime.parse("2022-10-25T23:05:38.574Z"))
+                    .currency("USD")
+                    .emails(List.of(
+                        "Giuseppe71@gmail.com"))
+                    .eventIdentifier("43af85e4-db0e-4351-968f-8df92f480f7e")
+                    .id("6521cea2-eb41-4bef-8379-da9c8cad406a")
+                    .items(List.of(
+                        AdsConversioneventItem.builder()
+                            .identifier("uVc1e9Ay")
+                            .priceAmount(59.20555452397093)
+                            .quantity(1d)
+                            .build()))
+                    .metadata(List.of())
+                    .occurredAt(OffsetDateTime.parse("2022-10-25T23:05:38.574Z"))
+                    .orderIdentifier("mkjGTPiZL0HX")
+                    .source(Source.WEBSITE)
+                    .sourceUrl("https://circular-mixture.name/")
+                    .type(AdsConversioneventType.CONVERSION)
+                    .updatedAt(OffsetDateTime.parse("2024-10-13T06:17:39.087Z"))
+                    .userAgent("Mozilla/5.0 (compatible; MSIE 8.0; Windows NT 5.1; Trident/4.0)")
+                    .valueAmount(23.588218060322106)
+                    .build())
+                .connectionId("<id>")
+                .build();
+
+        CreateAdsConversioneventResponse res = sdk.ads().createAdsConversionevent()
+                .request(req)
+                .call();
+
+        if (res.adsConversionevent().isPresent()) {
+            System.out.println(res.adsConversionevent().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                                     | Type                                                                                          | Required                                                                                      | Description                                                                                   |
+| --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| `request`                                                                                     | [CreateAdsConversioneventRequest](../../models/operations/CreateAdsConversioneventRequest.md) | :heavy_check_mark:                                                                            | The request object to use for the request.                                                    |
+
+### Response
+
+**[CreateAdsConversioneventResponse](../../models/operations/CreateAdsConversioneventResponse.md)**
 
 ### Errors
 
@@ -305,7 +643,7 @@ public class Application {
         CreateAdsCreativeRequest req = CreateAdsCreativeRequest.builder()
                 .adsCreative(AdsCreative.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-17T11:24:51.093Z"))
-                    .id("bf528396-3bad-45d9-a3bc-ac15fa09e77f")
+                    .id("956f89f5-3e10-4ae6-a31d-4559b44330e2")
                     .labels(List.of(
                         "ventosus",
                         "in",
@@ -313,7 +651,7 @@ public class Application {
                     .metadata(List.of())
                     .name("Sauer, Stiedemann and Bauch")
                     .status(AdsCreativeStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2021-07-08T03:32:11.019Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-08T08:12:37.563Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -375,22 +713,24 @@ public class Application {
 
         CreateAdsGroupRequest req = CreateAdsGroupRequest.builder()
                 .adsGroup(AdsGroup.builder()
+                    .beneficiaryName("Wiza, Pollich-Wiegand and Frami")
                     .bidAmount(26.16030164062977)
                     .budgetAmount(5099.175239447504)
                     .budgetPeriod(AdsGroupBudgetPeriod.MONTHLY)
                     .createdAt(OffsetDateTime.parse("2019-08-29T17:59:41.045Z"))
                     .currency("USD")
                     .effectiveStatus(AdsGroupEffectiveStatus.PAUSED)
-                    .endAt(OffsetDateTime.parse("2026-08-12T18:25:07.217Z"))
-                    .id("1c05d38d-f49e-4ce4-998e-dadc9d0da065")
+                    .endAt(OffsetDateTime.parse("2026-08-13T16:20:15.904Z"))
+                    .finalUrl("https://extra-large-fort.info")
+                    .id("6f477cd6-2500-4658-a446-fa0c1981f0d6")
                     .languageLocale("fr-FR")
                     .metadata(List.of())
                     .name("Shanahan, Schumm and Emard")
-                    .startAt(OffsetDateTime.parse("2026-02-23T17:24:33.434Z"))
+                    .startAt(OffsetDateTime.parse("2026-02-24T13:51:39.561Z"))
                     .status(AdsGroupStatus.PROCESSING)
                     .targeting(PropertyAdsGroupTargeting.builder()
                         .build())
-                    .updatedAt(OffsetDateTime.parse("2022-01-30T15:26:03.017Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-01-30T23:04:13.286Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -453,11 +793,11 @@ public class Application {
         CreateAdsInsertionorderRequest req = CreateAdsInsertionorderRequest.builder()
                 .adsInsertionorder(AdsInsertionorder.builder()
                     .createdAt(OffsetDateTime.parse("2021-04-10T06:57:36.611Z"))
-                    .id("14a287a6-cc8a-4341-a374-d8ea281dac64")
+                    .id("333e2a07-4164-4f49-a8c9-261ebd7caf70")
                     .metadata(List.of())
                     .name("Barton, Gorczany and Marks")
                     .status(AdsInsertionorderStatus.UNSPECIFIED)
-                    .updatedAt(OffsetDateTime.parse("2021-04-29T07:01:32.261Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-29T07:14:10.677Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -482,6 +822,79 @@ public class Application {
 ### Response
 
 **[CreateAdsInsertionorderResponse](../../models/operations/CreateAdsInsertionorderResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## createAdsKeyword
+
+Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Returns the created AdsKeyword.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="createAdsKeyword" method="post" path="/ads/{connection_id}/keyword" example="ads_keyword" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.CreateAdsKeywordRequest;
+import to.unified.unified_java_sdk.models.operations.CreateAdsKeywordResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        CreateAdsKeywordRequest req = CreateAdsKeywordRequest.builder()
+                .adsKeyword(AdsKeyword.builder()
+                    .text("trail running shoes")
+                    .approvalStatus(AdsKeywordApprovalStatus.APPROVED_LIMITED)
+                    .bidAmount(1.4326869390904902)
+                    .createdAt(OffsetDateTime.parse("2019-02-09T06:31:13.682Z"))
+                    .finalUrl("https://focused-utilization.info/")
+                    .id("39d6713c-fc0a-4e0a-9b5a-521e6977326c")
+                    .isNegative(false)
+                    .matchType(AdsKeywordMatchType.PHRASE)
+                    .metadata(List.of())
+                    .qualityScore(10d)
+                    .status(AdsKeywordStatus.PAUSED)
+                    .updatedAt(OffsetDateTime.parse("2020-12-15T11:16:08.144Z"))
+                    .build())
+                .connectionId("<id>")
+                .build();
+
+        CreateAdsKeywordResponse res = sdk.ads().createAdsKeyword()
+                .request(req)
+                .call();
+
+        if (res.adsKeyword().isPresent()) {
+            System.out.println(res.adsKeyword().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                     | Type                                                                          | Required                                                                      | Description                                                                   |
+| ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| `request`                                                                     | [CreateAdsKeywordRequest](../../models/operations/CreateAdsKeywordRequest.md) | :heavy_check_mark:                                                            | The request object to use for the request.                                    |
+
+### Response
+
+**[CreateAdsKeywordResponse](../../models/operations/CreateAdsKeywordResponse.md)**
 
 ### Errors
 
@@ -522,13 +935,13 @@ public class Application {
                     .accountNumber("TgWQyrQXzW")
                     .createdAt(OffsetDateTime.parse("2020-07-23T21:47:11.440Z"))
                     .currency("USD")
-                    .id("0bd82294-a863-4df0-b325-8df29f9e0cc2")
+                    .id("87ee0b82-dd09-4d67-8047-396305d56a80")
                     .managers(List.of())
                     .metadata(List.of())
                     .name("Ullrich, Collier and Metz")
                     .status(AdsOrganizationStatus.PROCESSING)
                     .timezone("Pacific/Kanton")
-                    .updatedAt(OffsetDateTime.parse("2026-05-14T12:43:02.794Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-15T09:36:04.868Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -676,6 +1089,64 @@ public class Application {
 | ---------------------- | ---------------------- | ---------------------- |
 | models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
 
+## getAdsAudience
+
+Retrieves a single AdsAudience by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="getAdsAudience" method="get" path="/ads/{connection_id}/audience/{id}" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.GetAdsAudienceRequest;
+import to.unified.unified_java_sdk.models.operations.GetAdsAudienceResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        GetAdsAudienceRequest req = GetAdsAudienceRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        GetAdsAudienceResponse res = sdk.ads().getAdsAudience()
+                .request(req)
+                .call();
+
+        if (res.adsAudience().isPresent()) {
+            System.out.println(res.adsAudience().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                 | Type                                                                      | Required                                                                  | Description                                                               |
+| ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| `request`                                                                 | [GetAdsAudienceRequest](../../models/operations/GetAdsAudienceRequest.md) | :heavy_check_mark:                                                        | The request object to use for the request.                                |
+
+### Response
+
+**[GetAdsAudienceResponse](../../models/operations/GetAdsAudienceResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
 ## getAdsCampaign
 
 Retrieves a single AdsCampaign by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
@@ -727,6 +1198,64 @@ public class Application {
 ### Response
 
 **[GetAdsCampaignResponse](../../models/operations/GetAdsCampaignResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## getAdsConversion
+
+Retrieves a single AdsConversion by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="getAdsConversion" method="get" path="/ads/{connection_id}/conversion/{id}" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.GetAdsConversionRequest;
+import to.unified.unified_java_sdk.models.operations.GetAdsConversionResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        GetAdsConversionRequest req = GetAdsConversionRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        GetAdsConversionResponse res = sdk.ads().getAdsConversion()
+                .request(req)
+                .call();
+
+        if (res.adsConversion().isPresent()) {
+            System.out.println(res.adsConversion().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                     | Type                                                                          | Required                                                                      | Description                                                                   |
+| ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| `request`                                                                     | [GetAdsConversionRequest](../../models/operations/GetAdsConversionRequest.md) | :heavy_check_mark:                                                            | The request object to use for the request.                                    |
+
+### Response
+
+**[GetAdsConversionResponse](../../models/operations/GetAdsConversionResponse.md)**
 
 ### Errors
 
@@ -959,6 +1488,64 @@ public class Application {
 ### Response
 
 **[GetAdsInventoryResponse](../../models/operations/GetAdsInventoryResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## getAdsKeyword
+
+Retrieves a single AdsKeyword by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="getAdsKeyword" method="get" path="/ads/{connection_id}/keyword/{id}" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.GetAdsKeywordRequest;
+import to.unified.unified_java_sdk.models.operations.GetAdsKeywordResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        GetAdsKeywordRequest req = GetAdsKeywordRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        GetAdsKeywordResponse res = sdk.ads().getAdsKeyword()
+                .request(req)
+                .call();
+
+        if (res.adsKeyword().isPresent()) {
+            System.out.println(res.adsKeyword().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                               | Type                                                                    | Required                                                                | Description                                                             |
+| ----------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| `request`                                                               | [GetAdsKeywordRequest](../../models/operations/GetAdsKeywordRequest.md) | :heavy_check_mark:                                                      | The request object to use for the request.                              |
+
+### Response
+
+**[GetAdsKeywordResponse](../../models/operations/GetAdsKeywordResponse.md)**
 
 ### Errors
 
@@ -1254,6 +1841,63 @@ public class Application {
 | ---------------------- | ---------------------- | ---------------------- |
 | models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
 
+## listAdsAudiences
+
+Returns a list of AdsAudiences. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="listAdsAudiences" method="get" path="/ads/{connection_id}/audience" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.ListAdsAudiencesRequest;
+import to.unified.unified_java_sdk.models.operations.ListAdsAudiencesResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        ListAdsAudiencesRequest req = ListAdsAudiencesRequest.builder()
+                .connectionId("<id>")
+                .build();
+
+        ListAdsAudiencesResponse res = sdk.ads().listAdsAudiences()
+                .request(req)
+                .call();
+
+        if (res.adsAudiences().isPresent()) {
+            System.out.println(res.adsAudiences().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                     | Type                                                                          | Required                                                                      | Description                                                                   |
+| ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| `request`                                                                     | [ListAdsAudiencesRequest](../../models/operations/ListAdsAudiencesRequest.md) | :heavy_check_mark:                                                            | The request object to use for the request.                                    |
+
+### Response
+
+**[ListAdsAudiencesResponse](../../models/operations/ListAdsAudiencesResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
 ## listAdsCampaigns
 
 Returns a list of AdsCampaigns. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -1304,6 +1948,63 @@ public class Application {
 ### Response
 
 **[ListAdsCampaignsResponse](../../models/operations/ListAdsCampaignsResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## listAdsConversions
+
+Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="listAdsConversions" method="get" path="/ads/{connection_id}/conversion" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.ListAdsConversionsRequest;
+import to.unified.unified_java_sdk.models.operations.ListAdsConversionsResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        ListAdsConversionsRequest req = ListAdsConversionsRequest.builder()
+                .connectionId("<id>")
+                .build();
+
+        ListAdsConversionsResponse res = sdk.ads().listAdsConversions()
+                .request(req)
+                .call();
+
+        if (res.adsConversions().isPresent()) {
+            System.out.println(res.adsConversions().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                         | Type                                                                              | Required                                                                          | Description                                                                       |
+| --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| `request`                                                                         | [ListAdsConversionsRequest](../../models/operations/ListAdsConversionsRequest.md) | :heavy_check_mark:                                                                | The request object to use for the request.                                        |
+
+### Response
+
+**[ListAdsConversionsResponse](../../models/operations/ListAdsConversionsResponse.md)**
 
 ### Errors
 
@@ -1532,6 +2233,63 @@ public class Application {
 ### Response
 
 **[ListAdsInventoriesResponse](../../models/operations/ListAdsInventoriesResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## listAdsKeywords
+
+Returns a list of AdsKeywords. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="listAdsKeywords" method="get" path="/ads/{connection_id}/keyword" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.ListAdsKeywordsRequest;
+import to.unified.unified_java_sdk.models.operations.ListAdsKeywordsResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        ListAdsKeywordsRequest req = ListAdsKeywordsRequest.builder()
+                .connectionId("<id>")
+                .build();
+
+        ListAdsKeywordsResponse res = sdk.ads().listAdsKeywords()
+                .request(req)
+                .call();
+
+        if (res.adsKeywords().isPresent()) {
+            System.out.println(res.adsKeywords().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                   | Type                                                                        | Required                                                                    | Description                                                                 |
+| --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| `request`                                                                   | [ListAdsKeywordsRequest](../../models/operations/ListAdsKeywordsRequest.md) | :heavy_check_mark:                                                          | The request object to use for the request.                                  |
+
+### Response
+
+**[ListAdsKeywordsResponse](../../models/operations/ListAdsKeywordsResponse.md)**
 
 ### Errors
 
@@ -1803,12 +2561,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-11-08T03:38:20.978Z"))
                     .creativeAssetUrl("https://picsum.photos/seed/RjqoANMizQ/2569/2440")
                     .description("Adulescens cursim clam vorago fugiat amitto tardus bibo.")
+                    .effectiveStatus(EffectiveStatus.REMOVED)
                     .finalUrl("https://tight-horde.biz")
-                    .id("2dde4232-4c3f-4c5c-ac36-133a540dd0dc")
+                    .id("ff224003-6ec8-40ce-82d5-a9f21fb3f77f")
                     .metadata(List.of())
                     .name("Rau, Runolfsson and Leannon")
                     .status(AdsAdStatus.ARCHIVED)
-                    .updatedAt(OffsetDateTime.parse("2024-07-09T08:53:54.993Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-07-09T18:15:38.749Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1834,6 +2593,153 @@ public class Application {
 ### Response
 
 **[PatchAdsAdResponse](../../models/operations/PatchAdsAdResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## patchAdsAsset
+
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="patchAdsAsset" method="patch" path="/ads/{connection_id}/asset/{id}" example="ads_asset" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAssetRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAssetResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        PatchAdsAssetRequest req = PatchAdsAssetRequest.builder()
+                .adsAsset(AdsAsset.builder()
+                    .createdAt(OffsetDateTime.parse("2020-03-27T20:14:38.603Z"))
+                    .descriptions(List.of(
+                        "incidunt terga nobis",
+                        "talus coma alienus"))
+                    .finalUrl("https://distant-rosemary.org/")
+                    .id("ae1c636f-cb30-4a37-9446-dd3f641b9048")
+                    .isOrganizationLevel(false)
+                    .metadata(List.of())
+                    .name("Gibson and Sons")
+                    .text("Shop now")
+                    .type(AdsAssetType.SITELINK)
+                    .updatedAt(OffsetDateTime.parse("2020-07-11T05:48:59.315Z"))
+                    .build())
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        PatchAdsAssetResponse res = sdk.ads().patchAdsAsset()
+                .request(req)
+                .call();
+
+        if (res.adsAsset().isPresent()) {
+            System.out.println(res.adsAsset().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                               | Type                                                                    | Required                                                                | Description                                                             |
+| ----------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| `request`                                                               | [PatchAdsAssetRequest](../../models/operations/PatchAdsAssetRequest.md) | :heavy_check_mark:                                                      | The request object to use for the request.                              |
+
+### Response
+
+**[PatchAdsAssetResponse](../../models/operations/PatchAdsAssetResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## patchAdsAudience
+
+Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="patchAdsAudience" method="patch" path="/ads/{connection_id}/audience/{id}" example="ads_audience" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAudienceRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsAudienceResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        PatchAdsAudienceRequest req = PatchAdsAudienceRequest.builder()
+                .adsAudience(AdsAudience.builder()
+                    .createdAt(OffsetDateTime.parse("2023-11-10T10:18:59.315Z"))
+                    .id("25f085c7-182b-478c-93a1-1a8c2fa28bf7")
+                    .isReadOnly(false)
+                    .matchRatePercent(32d)
+                    .membershipDurationDays(30d)
+                    .metadata(List.of())
+                    .name("Customers")
+                    .size(352652d)
+                    .status(AdsAudienceStatus.ACTIVE)
+                    .type(AdsAudienceType.LOOKALIKE)
+                    .updatedAt(OffsetDateTime.parse("2024-09-18T22:45:56.528Z"))
+                    .build())
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        PatchAdsAudienceResponse res = sdk.ads().patchAdsAudience()
+                .request(req)
+                .call();
+
+        if (res.adsAudience().isPresent()) {
+            System.out.println(res.adsAudience().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                     | Type                                                                          | Required                                                                      | Description                                                                   |
+| ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| `request`                                                                     | [PatchAdsAudienceRequest](../../models/operations/PatchAdsAudienceRequest.md) | :heavy_check_mark:                                                            | The request object to use for the request.                                    |
+
+### Response
+
+**[PatchAdsAudienceResponse](../../models/operations/PatchAdsAudienceResponse.md)**
 
 ### Errors
 
@@ -1876,19 +2782,19 @@ public class Application {
                     .category("CREDIT")
                     .createdAt(OffsetDateTime.parse("2022-05-21T08:51:41.868Z"))
                     .currency("USD")
-                    .effectiveStatus(EffectiveStatus.NOT_ELIGIBLE)
-                    .endAt(OffsetDateTime.parse("2025-07-05T23:01:49.229Z"))
-                    .id("f410e076-6927-4412-8c54-955c2a8da7c3")
+                    .effectiveStatus(AdsCampaignEffectiveStatus.NOT_ELIGIBLE)
+                    .endAt(OffsetDateTime.parse("2025-07-06T14:46:25.758Z"))
+                    .id("c4eb01c1-af3d-44fe-8458-2c5b1a0896d7")
                     .labels(List.of(
                         "adsuesco"))
                     .metadata(List.of())
                     .name("Davis-Ziemann - Gerhold")
-                    .startAt(OffsetDateTime.parse("2022-07-23T09:10:44.722Z"))
+                    .startAt(OffsetDateTime.parse("2022-07-23T10:02:53.140Z"))
                     .status(AdsCampaignStatus.PROCESSING_FAILED)
                     .targeting(PropertyAdsCampaignTargeting.builder()
                         .build())
                     .totalSpendAmount(2349.8642875347286)
-                    .updatedAt(OffsetDateTime.parse("2026-02-12T08:27:59.383Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-02-13T03:15:47.417Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1914,6 +2820,86 @@ public class Application {
 ### Response
 
 **[PatchAdsCampaignResponse](../../models/operations/PatchAdsCampaignResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## patchAdsConversion
+
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="patchAdsConversion" method="patch" path="/ads/{connection_id}/conversion/{id}" example="ads_conversion" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.PatchAdsConversionRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsConversionResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        PatchAdsConversionRequest req = PatchAdsConversionRequest.builder()
+                .adsConversion(AdsConversion.builder()
+                    .category(AdsConversionCategory.DOWNLOAD)
+                    .countType(CountType.ONE)
+                    .createdAt(OffsetDateTime.parse("2023-01-11T01:33:27.791Z"))
+                    .currency("USD")
+                    .defaultValueAmount(61.52031909348443)
+                    .id("70f12c11-208d-4b43-92d0-9ce8ccb0996e")
+                    .metadata(List.of())
+                    .name("Phone call")
+                    .postClickWindowDays(30d)
+                    .postViewWindowDays(1d)
+                    .status(AdsConversionStatus.ACTIVE)
+                    .type(AdsConversionType.OTHER)
+                    .updatedAt(OffsetDateTime.parse("2026-10-18T01:09:56.098Z"))
+                    .urlRules(List.of(
+                        AdsConversionUrlRule.builder()
+                            .matchType(MatchType.CONTAINS)
+                            .value("thank-you")
+                            .build()))
+                    .build())
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        PatchAdsConversionResponse res = sdk.ads().patchAdsConversion()
+                .request(req)
+                .call();
+
+        if (res.adsConversion().isPresent()) {
+            System.out.println(res.adsConversion().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                         | Type                                                                              | Required                                                                          | Description                                                                       |
+| --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| `request`                                                                         | [PatchAdsConversionRequest](../../models/operations/PatchAdsConversionRequest.md) | :heavy_check_mark:                                                                | The request object to use for the request.                                        |
+
+### Response
+
+**[PatchAdsConversionResponse](../../models/operations/PatchAdsConversionResponse.md)**
 
 ### Errors
 
@@ -1952,7 +2938,7 @@ public class Application {
         PatchAdsCreativeRequest req = PatchAdsCreativeRequest.builder()
                 .adsCreative(AdsCreative.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-17T11:24:51.093Z"))
-                    .id("dcb81de2-0626-4663-a476-1f5f14b8caab")
+                    .id("6f687f12-34c1-4a75-94cb-c873efcd3f93")
                     .labels(List.of(
                         "ventosus",
                         "in",
@@ -1960,7 +2946,7 @@ public class Application {
                     .metadata(List.of())
                     .name("Sauer, Stiedemann and Bauch")
                     .status(AdsCreativeStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2021-07-08T03:32:11.022Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-08T08:12:37.566Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2023,22 +3009,24 @@ public class Application {
 
         PatchAdsGroupRequest req = PatchAdsGroupRequest.builder()
                 .adsGroup(AdsGroup.builder()
+                    .beneficiaryName("Wiza, Pollich-Wiegand and Frami")
                     .bidAmount(26.16030164062977)
                     .budgetAmount(5099.175239447504)
                     .budgetPeriod(AdsGroupBudgetPeriod.MONTHLY)
                     .createdAt(OffsetDateTime.parse("2019-08-29T17:59:41.045Z"))
                     .currency("USD")
                     .effectiveStatus(AdsGroupEffectiveStatus.PAUSED)
-                    .endAt(OffsetDateTime.parse("2026-08-12T18:25:07.295Z"))
-                    .id("4fade107-5971-4553-9684-7b05e410d852")
+                    .endAt(OffsetDateTime.parse("2026-08-13T16:20:15.958Z"))
+                    .finalUrl("https://extra-large-fort.info")
+                    .id("999559e1-9b83-487d-9b6a-82acfddf50a5")
                     .languageLocale("fr-FR")
                     .metadata(List.of())
                     .name("Shanahan, Schumm and Emard")
-                    .startAt(OffsetDateTime.parse("2026-02-23T17:24:33.506Z"))
+                    .startAt(OffsetDateTime.parse("2026-02-24T13:51:39.612Z"))
                     .status(AdsGroupStatus.PROCESSING)
                     .targeting(PropertyAdsGroupTargeting.builder()
                         .build())
-                    .updatedAt(OffsetDateTime.parse("2022-01-30T15:26:03.044Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-01-30T23:04:13.305Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2102,11 +3090,11 @@ public class Application {
         PatchAdsInsertionorderRequest req = PatchAdsInsertionorderRequest.builder()
                 .adsInsertionorder(AdsInsertionorder.builder()
                     .createdAt(OffsetDateTime.parse("2021-04-10T06:57:36.611Z"))
-                    .id("d5829b86-52d4-409f-a0a5-7460aa6a0d5b")
+                    .id("af08f3b5-0514-43e2-9a50-6b97bcbc1c92")
                     .metadata(List.of())
                     .name("Barton, Gorczany and Marks")
                     .status(AdsInsertionorderStatus.UNSPECIFIED)
-                    .updatedAt(OffsetDateTime.parse("2021-04-29T07:01:32.261Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-29T07:14:10.677Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2132,6 +3120,80 @@ public class Application {
 ### Response
 
 **[PatchAdsInsertionorderResponse](../../models/operations/PatchAdsInsertionorderResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## patchAdsKeyword
+
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="patchAdsKeyword" method="patch" path="/ads/{connection_id}/keyword/{id}" example="ads_keyword" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.PatchAdsKeywordRequest;
+import to.unified.unified_java_sdk.models.operations.PatchAdsKeywordResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        PatchAdsKeywordRequest req = PatchAdsKeywordRequest.builder()
+                .adsKeywordPatch(AdsKeywordPatch.builder()
+                    .approvalStatus(AdsKeywordPatchApprovalStatus.APPROVED_LIMITED)
+                    .bidAmount(1.4326869390904902)
+                    .createdAt(OffsetDateTime.parse("2019-02-09T06:31:13.682Z"))
+                    .finalUrl("https://focused-utilization.info/")
+                    .id("2854cd07-be1b-4f94-8b83-bdd4d5dcebc6")
+                    .isNegative(false)
+                    .matchType(AdsKeywordPatchMatchType.PHRASE)
+                    .metadata(List.of())
+                    .qualityScore(10d)
+                    .status(AdsKeywordPatchStatus.PAUSED)
+                    .text("trail running shoes")
+                    .updatedAt(OffsetDateTime.parse("2020-12-15T11:16:08.146Z"))
+                    .build())
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        PatchAdsKeywordResponse res = sdk.ads().patchAdsKeyword()
+                .request(req)
+                .call();
+
+        if (res.adsKeyword().isPresent()) {
+            System.out.println(res.adsKeyword().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                   | Type                                                                        | Required                                                                    | Description                                                                 |
+| --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| `request`                                                                   | [PatchAdsKeywordRequest](../../models/operations/PatchAdsKeywordRequest.md) | :heavy_check_mark:                                                          | The request object to use for the request.                                  |
+
+### Response
+
+**[PatchAdsKeywordResponse](../../models/operations/PatchAdsKeywordResponse.md)**
 
 ### Errors
 
@@ -2172,13 +3234,13 @@ public class Application {
                     .accountNumber("TgWQyrQXzW")
                     .createdAt(OffsetDateTime.parse("2020-07-23T21:47:11.440Z"))
                     .currency("USD")
-                    .id("3fde8ba0-3e03-4d48-806e-cbd167e45fad")
+                    .id("9114ee76-9d92-4f27-bb53-ee36c821f8fd")
                     .managers(List.of())
                     .metadata(List.of())
                     .name("Ullrich, Collier and Metz")
                     .status(AdsOrganizationStatus.PROCESSING)
                     .timezone("Pacific/Kanton")
-                    .updatedAt(OffsetDateTime.parse("2026-05-14T12:43:02.800Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-15T09:36:04.870Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2267,6 +3329,62 @@ public class Application {
 | ---------------------- | ---------------------- | ---------------------- |
 | models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
 
+## removeAdsAudience
+
+Deletes the AdsAudience identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="removeAdsAudience" method="delete" path="/ads/{connection_id}/audience/{id}" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsAudienceRequest;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsAudienceResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        RemoveAdsAudienceRequest req = RemoveAdsAudienceRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        RemoveAdsAudienceResponse res = sdk.ads().removeAdsAudience()
+                .request(req)
+                .call();
+
+        // handle response
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                       | Type                                                                            | Required                                                                        | Description                                                                     |
+| ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| `request`                                                                       | [RemoveAdsAudienceRequest](../../models/operations/RemoveAdsAudienceRequest.md) | :heavy_check_mark:                                                              | The request object to use for the request.                                      |
+
+### Response
+
+**[RemoveAdsAudienceResponse](../../models/operations/RemoveAdsAudienceResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
 ## removeAdsCampaign
 
 Deletes the AdsCampaign identified by `id`.
@@ -2316,6 +3434,62 @@ public class Application {
 ### Response
 
 **[RemoveAdsCampaignResponse](../../models/operations/RemoveAdsCampaignResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## removeAdsConversion
+
+Deletes the AdsConversion identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="removeAdsConversion" method="delete" path="/ads/{connection_id}/conversion/{id}" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsConversionRequest;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsConversionResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        RemoveAdsConversionRequest req = RemoveAdsConversionRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        RemoveAdsConversionResponse res = sdk.ads().removeAdsConversion()
+                .request(req)
+                .call();
+
+        // handle response
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                           | Type                                                                                | Required                                                                            | Description                                                                         |
+| ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| `request`                                                                           | [RemoveAdsConversionRequest](../../models/operations/RemoveAdsConversionRequest.md) | :heavy_check_mark:                                                                  | The request object to use for the request.                                          |
+
+### Response
+
+**[RemoveAdsConversionResponse](../../models/operations/RemoveAdsConversionResponse.md)**
 
 ### Errors
 
@@ -2491,6 +3665,62 @@ public class Application {
 | ---------------------- | ---------------------- | ---------------------- |
 | models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
 
+## removeAdsKeyword
+
+Deletes the AdsKeyword identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="removeAdsKeyword" method="delete" path="/ads/{connection_id}/keyword/{id}" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsKeywordRequest;
+import to.unified.unified_java_sdk.models.operations.RemoveAdsKeywordResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        RemoveAdsKeywordRequest req = RemoveAdsKeywordRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        RemoveAdsKeywordResponse res = sdk.ads().removeAdsKeyword()
+                .request(req)
+                .call();
+
+        // handle response
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                     | Type                                                                          | Required                                                                      | Description                                                                   |
+| ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| `request`                                                                     | [RemoveAdsKeywordRequest](../../models/operations/RemoveAdsKeywordRequest.md) | :heavy_check_mark:                                                            | The request object to use for the request.                                    |
+
+### Response
+
+**[RemoveAdsKeywordResponse](../../models/operations/RemoveAdsKeywordResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
 ## removeAdsOrganization
 
 Deletes the AdsOrganization identified by `id`.
@@ -2583,12 +3813,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-11-08T03:38:20.978Z"))
                     .creativeAssetUrl("https://picsum.photos/seed/RjqoANMizQ/2569/2440")
                     .description("Adulescens cursim clam vorago fugiat amitto tardus bibo.")
+                    .effectiveStatus(EffectiveStatus.REMOVED)
                     .finalUrl("https://tight-horde.biz")
-                    .id("2dde4232-4c3f-4c5c-ac36-133a540dd0dc")
+                    .id("ff224003-6ec8-40ce-82d5-a9f21fb3f77f")
                     .metadata(List.of())
                     .name("Rau, Runolfsson and Leannon")
                     .status(AdsAdStatus.ARCHIVED)
-                    .updatedAt(OffsetDateTime.parse("2024-07-09T08:53:54.993Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-07-09T18:15:38.749Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2614,6 +3845,153 @@ public class Application {
 ### Response
 
 **[UpdateAdsAdResponse](../../models/operations/UpdateAdsAdResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## updateAdsAsset
+
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="updateAdsAsset" method="put" path="/ads/{connection_id}/asset/{id}" example="ads_asset" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAssetRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAssetResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        UpdateAdsAssetRequest req = UpdateAdsAssetRequest.builder()
+                .adsAsset(AdsAsset.builder()
+                    .createdAt(OffsetDateTime.parse("2020-03-27T20:14:38.603Z"))
+                    .descriptions(List.of(
+                        "incidunt terga nobis",
+                        "talus coma alienus"))
+                    .finalUrl("https://distant-rosemary.org/")
+                    .id("ae1c636f-cb30-4a37-9446-dd3f641b9048")
+                    .isOrganizationLevel(false)
+                    .metadata(List.of())
+                    .name("Gibson and Sons")
+                    .text("Shop now")
+                    .type(AdsAssetType.SITELINK)
+                    .updatedAt(OffsetDateTime.parse("2020-07-11T05:48:59.315Z"))
+                    .build())
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        UpdateAdsAssetResponse res = sdk.ads().updateAdsAsset()
+                .request(req)
+                .call();
+
+        if (res.adsAsset().isPresent()) {
+            System.out.println(res.adsAsset().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                 | Type                                                                      | Required                                                                  | Description                                                               |
+| ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| `request`                                                                 | [UpdateAdsAssetRequest](../../models/operations/UpdateAdsAssetRequest.md) | :heavy_check_mark:                                                        | The request object to use for the request.                                |
+
+### Response
+
+**[UpdateAdsAssetResponse](../../models/operations/UpdateAdsAssetResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## updateAdsAudience
+
+Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="updateAdsAudience" method="put" path="/ads/{connection_id}/audience/{id}" example="ads_audience" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAudienceRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsAudienceResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        UpdateAdsAudienceRequest req = UpdateAdsAudienceRequest.builder()
+                .adsAudience(AdsAudience.builder()
+                    .createdAt(OffsetDateTime.parse("2023-11-10T10:18:59.315Z"))
+                    .id("25f085c7-182b-478c-93a1-1a8c2fa28bf7")
+                    .isReadOnly(false)
+                    .matchRatePercent(32d)
+                    .membershipDurationDays(30d)
+                    .metadata(List.of())
+                    .name("Customers")
+                    .size(352652d)
+                    .status(AdsAudienceStatus.ACTIVE)
+                    .type(AdsAudienceType.LOOKALIKE)
+                    .updatedAt(OffsetDateTime.parse("2024-09-18T22:45:56.528Z"))
+                    .build())
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        UpdateAdsAudienceResponse res = sdk.ads().updateAdsAudience()
+                .request(req)
+                .call();
+
+        if (res.adsAudience().isPresent()) {
+            System.out.println(res.adsAudience().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                       | Type                                                                            | Required                                                                        | Description                                                                     |
+| ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| `request`                                                                       | [UpdateAdsAudienceRequest](../../models/operations/UpdateAdsAudienceRequest.md) | :heavy_check_mark:                                                              | The request object to use for the request.                                      |
+
+### Response
+
+**[UpdateAdsAudienceResponse](../../models/operations/UpdateAdsAudienceResponse.md)**
 
 ### Errors
 
@@ -2656,19 +4034,19 @@ public class Application {
                     .category("CREDIT")
                     .createdAt(OffsetDateTime.parse("2022-05-21T08:51:41.868Z"))
                     .currency("USD")
-                    .effectiveStatus(EffectiveStatus.NOT_ELIGIBLE)
-                    .endAt(OffsetDateTime.parse("2025-07-05T23:01:49.229Z"))
-                    .id("f410e076-6927-4412-8c54-955c2a8da7c3")
+                    .effectiveStatus(AdsCampaignEffectiveStatus.NOT_ELIGIBLE)
+                    .endAt(OffsetDateTime.parse("2025-07-06T14:46:25.758Z"))
+                    .id("c4eb01c1-af3d-44fe-8458-2c5b1a0896d7")
                     .labels(List.of(
                         "adsuesco"))
                     .metadata(List.of())
                     .name("Davis-Ziemann - Gerhold")
-                    .startAt(OffsetDateTime.parse("2022-07-23T09:10:44.722Z"))
+                    .startAt(OffsetDateTime.parse("2022-07-23T10:02:53.140Z"))
                     .status(AdsCampaignStatus.PROCESSING_FAILED)
                     .targeting(PropertyAdsCampaignTargeting.builder()
                         .build())
                     .totalSpendAmount(2349.8642875347286)
-                    .updatedAt(OffsetDateTime.parse("2026-02-12T08:27:59.383Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-02-13T03:15:47.417Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2694,6 +4072,86 @@ public class Application {
 ### Response
 
 **[UpdateAdsCampaignResponse](../../models/operations/UpdateAdsCampaignResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## updateAdsConversion
+
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="updateAdsConversion" method="put" path="/ads/{connection_id}/conversion/{id}" example="ads_conversion" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsConversionRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsConversionResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        UpdateAdsConversionRequest req = UpdateAdsConversionRequest.builder()
+                .adsConversion(AdsConversion.builder()
+                    .category(AdsConversionCategory.DOWNLOAD)
+                    .countType(CountType.ONE)
+                    .createdAt(OffsetDateTime.parse("2023-01-11T01:33:27.791Z"))
+                    .currency("USD")
+                    .defaultValueAmount(61.52031909348443)
+                    .id("70f12c11-208d-4b43-92d0-9ce8ccb0996e")
+                    .metadata(List.of())
+                    .name("Phone call")
+                    .postClickWindowDays(30d)
+                    .postViewWindowDays(1d)
+                    .status(AdsConversionStatus.ACTIVE)
+                    .type(AdsConversionType.OTHER)
+                    .updatedAt(OffsetDateTime.parse("2026-10-18T01:09:56.098Z"))
+                    .urlRules(List.of(
+                        AdsConversionUrlRule.builder()
+                            .matchType(MatchType.CONTAINS)
+                            .value("thank-you")
+                            .build()))
+                    .build())
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        UpdateAdsConversionResponse res = sdk.ads().updateAdsConversion()
+                .request(req)
+                .call();
+
+        if (res.adsConversion().isPresent()) {
+            System.out.println(res.adsConversion().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                           | Type                                                                                | Required                                                                            | Description                                                                         |
+| ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| `request`                                                                           | [UpdateAdsConversionRequest](../../models/operations/UpdateAdsConversionRequest.md) | :heavy_check_mark:                                                                  | The request object to use for the request.                                          |
+
+### Response
+
+**[UpdateAdsConversionResponse](../../models/operations/UpdateAdsConversionResponse.md)**
 
 ### Errors
 
@@ -2732,7 +4190,7 @@ public class Application {
         UpdateAdsCreativeRequest req = UpdateAdsCreativeRequest.builder()
                 .adsCreative(AdsCreative.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-17T11:24:51.093Z"))
-                    .id("dcb81de2-0626-4663-a476-1f5f14b8caab")
+                    .id("6f687f12-34c1-4a75-94cb-c873efcd3f93")
                     .labels(List.of(
                         "ventosus",
                         "in",
@@ -2740,7 +4198,7 @@ public class Application {
                     .metadata(List.of())
                     .name("Sauer, Stiedemann and Bauch")
                     .status(AdsCreativeStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2021-07-08T03:32:11.022Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-08T08:12:37.566Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2803,22 +4261,24 @@ public class Application {
 
         UpdateAdsGroupRequest req = UpdateAdsGroupRequest.builder()
                 .adsGroup(AdsGroup.builder()
+                    .beneficiaryName("Wiza, Pollich-Wiegand and Frami")
                     .bidAmount(26.16030164062977)
                     .budgetAmount(5099.175239447504)
                     .budgetPeriod(AdsGroupBudgetPeriod.MONTHLY)
                     .createdAt(OffsetDateTime.parse("2019-08-29T17:59:41.045Z"))
                     .currency("USD")
                     .effectiveStatus(AdsGroupEffectiveStatus.PAUSED)
-                    .endAt(OffsetDateTime.parse("2026-08-12T18:25:07.295Z"))
-                    .id("4fade107-5971-4553-9684-7b05e410d852")
+                    .endAt(OffsetDateTime.parse("2026-08-13T16:20:15.958Z"))
+                    .finalUrl("https://extra-large-fort.info")
+                    .id("999559e1-9b83-487d-9b6a-82acfddf50a5")
                     .languageLocale("fr-FR")
                     .metadata(List.of())
                     .name("Shanahan, Schumm and Emard")
-                    .startAt(OffsetDateTime.parse("2026-02-23T17:24:33.506Z"))
+                    .startAt(OffsetDateTime.parse("2026-02-24T13:51:39.612Z"))
                     .status(AdsGroupStatus.PROCESSING)
                     .targeting(PropertyAdsGroupTargeting.builder()
                         .build())
-                    .updatedAt(OffsetDateTime.parse("2022-01-30T15:26:03.044Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-01-30T23:04:13.305Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2882,11 +4342,11 @@ public class Application {
         UpdateAdsInsertionorderRequest req = UpdateAdsInsertionorderRequest.builder()
                 .adsInsertionorder(AdsInsertionorder.builder()
                     .createdAt(OffsetDateTime.parse("2021-04-10T06:57:36.611Z"))
-                    .id("d5829b86-52d4-409f-a0a5-7460aa6a0d5b")
+                    .id("af08f3b5-0514-43e2-9a50-6b97bcbc1c92")
                     .metadata(List.of())
                     .name("Barton, Gorczany and Marks")
                     .status(AdsInsertionorderStatus.UNSPECIFIED)
-                    .updatedAt(OffsetDateTime.parse("2021-04-29T07:01:32.261Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-29T07:14:10.677Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2912,6 +4372,80 @@ public class Application {
 ### Response
 
 **[UpdateAdsInsertionorderResponse](../../models/operations/UpdateAdsInsertionorderResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## updateAdsKeyword
+
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="updateAdsKeyword" method="put" path="/ads/{connection_id}/keyword/{id}" example="ads_keyword" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.time.OffsetDateTime;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsKeywordRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateAdsKeywordResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        UpdateAdsKeywordRequest req = UpdateAdsKeywordRequest.builder()
+                .adsKeyword(AdsKeyword.builder()
+                    .text("trail running shoes")
+                    .approvalStatus(AdsKeywordApprovalStatus.APPROVED_LIMITED)
+                    .bidAmount(1.4326869390904902)
+                    .createdAt(OffsetDateTime.parse("2019-02-09T06:31:13.682Z"))
+                    .finalUrl("https://focused-utilization.info/")
+                    .id("c5bfb720-d48b-4a69-b3ba-1b83cd2821be")
+                    .isNegative(false)
+                    .matchType(AdsKeywordMatchType.PHRASE)
+                    .metadata(List.of())
+                    .qualityScore(10d)
+                    .status(AdsKeywordStatus.PAUSED)
+                    .updatedAt(OffsetDateTime.parse("2020-12-15T11:16:08.145Z"))
+                    .build())
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        UpdateAdsKeywordResponse res = sdk.ads().updateAdsKeyword()
+                .request(req)
+                .call();
+
+        if (res.adsKeyword().isPresent()) {
+            System.out.println(res.adsKeyword().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                     | Type                                                                          | Required                                                                      | Description                                                                   |
+| ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| `request`                                                                     | [UpdateAdsKeywordRequest](../../models/operations/UpdateAdsKeywordRequest.md) | :heavy_check_mark:                                                            | The request object to use for the request.                                    |
+
+### Response
+
+**[UpdateAdsKeywordResponse](../../models/operations/UpdateAdsKeywordResponse.md)**
 
 ### Errors
 
@@ -2952,13 +4486,13 @@ public class Application {
                     .accountNumber("TgWQyrQXzW")
                     .createdAt(OffsetDateTime.parse("2020-07-23T21:47:11.440Z"))
                     .currency("USD")
-                    .id("3fde8ba0-3e03-4d48-806e-cbd167e45fad")
+                    .id("9114ee76-9d92-4f27-bb53-ee36c821f8fd")
                     .managers(List.of())
                     .metadata(List.of())
                     .name("Ullrich, Collier and Metz")
                     .status(AdsOrganizationStatus.PROCESSING)
                     .timezone("Pacific/Kanton")
-                    .updatedAt(OffsetDateTime.parse("2026-05-14T12:43:02.800Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-15T09:36:04.870Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

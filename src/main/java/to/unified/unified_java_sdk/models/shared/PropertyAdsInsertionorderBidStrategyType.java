@@ -24,6 +24,15 @@ public class PropertyAdsInsertionorderBidStrategyType {
     public static final PropertyAdsInsertionorderBidStrategyType MAXIMIZE_SPEND = new PropertyAdsInsertionorderBidStrategyType("MAXIMIZE_SPEND");
     public static final PropertyAdsInsertionorderBidStrategyType PERFORMANCE_GOAL = new PropertyAdsInsertionorderBidStrategyType("PERFORMANCE_GOAL");
     public static final PropertyAdsInsertionorderBidStrategyType YOUTUBE_AND_PARTNERS = new PropertyAdsInsertionorderBidStrategyType("YOUTUBE_AND_PARTNERS");
+    public static final PropertyAdsInsertionorderBidStrategyType MANUAL_CPC = new PropertyAdsInsertionorderBidStrategyType("MANUAL_CPC");
+    public static final PropertyAdsInsertionorderBidStrategyType MANUAL_CPM = new PropertyAdsInsertionorderBidStrategyType("MANUAL_CPM");
+    public static final PropertyAdsInsertionorderBidStrategyType MANUAL_CPV = new PropertyAdsInsertionorderBidStrategyType("MANUAL_CPV");
+    public static final PropertyAdsInsertionorderBidStrategyType MAXIMIZE_CLICKS = new PropertyAdsInsertionorderBidStrategyType("MAXIMIZE_CLICKS");
+    public static final PropertyAdsInsertionorderBidStrategyType MAXIMIZE_CONVERSIONS = new PropertyAdsInsertionorderBidStrategyType("MAXIMIZE_CONVERSIONS");
+    public static final PropertyAdsInsertionorderBidStrategyType MAXIMIZE_CONVERSION_VALUE = new PropertyAdsInsertionorderBidStrategyType("MAXIMIZE_CONVERSION_VALUE");
+    public static final PropertyAdsInsertionorderBidStrategyType TARGET_CPA = new PropertyAdsInsertionorderBidStrategyType("TARGET_CPA");
+    public static final PropertyAdsInsertionorderBidStrategyType TARGET_ROAS = new PropertyAdsInsertionorderBidStrategyType("TARGET_ROAS");
+    public static final PropertyAdsInsertionorderBidStrategyType TARGET_IMPRESSION_SHARE = new PropertyAdsInsertionorderBidStrategyType("TARGET_IMPRESSION_SHARE");
 
     // This map will grow whenever a Color gets created with a new
     // unrecognized value (a potential memory leak if the user is not
@@ -101,6 +110,15 @@ public class PropertyAdsInsertionorderBidStrategyType {
         map.put("MAXIMIZE_SPEND", MAXIMIZE_SPEND);
         map.put("PERFORMANCE_GOAL", PERFORMANCE_GOAL);
         map.put("YOUTUBE_AND_PARTNERS", YOUTUBE_AND_PARTNERS);
+        map.put("MANUAL_CPC", MANUAL_CPC);
+        map.put("MANUAL_CPM", MANUAL_CPM);
+        map.put("MANUAL_CPV", MANUAL_CPV);
+        map.put("MAXIMIZE_CLICKS", MAXIMIZE_CLICKS);
+        map.put("MAXIMIZE_CONVERSIONS", MAXIMIZE_CONVERSIONS);
+        map.put("MAXIMIZE_CONVERSION_VALUE", MAXIMIZE_CONVERSION_VALUE);
+        map.put("TARGET_CPA", TARGET_CPA);
+        map.put("TARGET_ROAS", TARGET_ROAS);
+        map.put("TARGET_IMPRESSION_SHARE", TARGET_IMPRESSION_SHARE);
         return map;
     }
 
@@ -110,6 +128,15 @@ public class PropertyAdsInsertionorderBidStrategyType {
         map.put("MAXIMIZE_SPEND", PropertyAdsInsertionorderBidStrategyTypeEnum.MAXIMIZE_SPEND);
         map.put("PERFORMANCE_GOAL", PropertyAdsInsertionorderBidStrategyTypeEnum.PERFORMANCE_GOAL);
         map.put("YOUTUBE_AND_PARTNERS", PropertyAdsInsertionorderBidStrategyTypeEnum.YOUTUBE_AND_PARTNERS);
+        map.put("MANUAL_CPC", PropertyAdsInsertionorderBidStrategyTypeEnum.MANUAL_CPC);
+        map.put("MANUAL_CPM", PropertyAdsInsertionorderBidStrategyTypeEnum.MANUAL_CPM);
+        map.put("MANUAL_CPV", PropertyAdsInsertionorderBidStrategyTypeEnum.MANUAL_CPV);
+        map.put("MAXIMIZE_CLICKS", PropertyAdsInsertionorderBidStrategyTypeEnum.MAXIMIZE_CLICKS);
+        map.put("MAXIMIZE_CONVERSIONS", PropertyAdsInsertionorderBidStrategyTypeEnum.MAXIMIZE_CONVERSIONS);
+        map.put("MAXIMIZE_CONVERSION_VALUE", PropertyAdsInsertionorderBidStrategyTypeEnum.MAXIMIZE_CONVERSION_VALUE);
+        map.put("TARGET_CPA", PropertyAdsInsertionorderBidStrategyTypeEnum.TARGET_CPA);
+        map.put("TARGET_ROAS", PropertyAdsInsertionorderBidStrategyTypeEnum.TARGET_ROAS);
+        map.put("TARGET_IMPRESSION_SHARE", PropertyAdsInsertionorderBidStrategyTypeEnum.TARGET_IMPRESSION_SHARE);
         return map;
     }
     
@@ -119,7 +146,16 @@ public class PropertyAdsInsertionorderBidStrategyType {
         FIXED_BID("FIXED_BID"),
         MAXIMIZE_SPEND("MAXIMIZE_SPEND"),
         PERFORMANCE_GOAL("PERFORMANCE_GOAL"),
-        YOUTUBE_AND_PARTNERS("YOUTUBE_AND_PARTNERS"),;
+        YOUTUBE_AND_PARTNERS("YOUTUBE_AND_PARTNERS"),
+        MANUAL_CPC("MANUAL_CPC"),
+        MANUAL_CPM("MANUAL_CPM"),
+        MANUAL_CPV("MANUAL_CPV"),
+        MAXIMIZE_CLICKS("MAXIMIZE_CLICKS"),
+        MAXIMIZE_CONVERSIONS("MAXIMIZE_CONVERSIONS"),
+        MAXIMIZE_CONVERSION_VALUE("MAXIMIZE_CONVERSION_VALUE"),
+        TARGET_CPA("TARGET_CPA"),
+        TARGET_ROAS("TARGET_ROAS"),
+        TARGET_IMPRESSION_SHARE("TARGET_IMPRESSION_SHARE"),;
 
         private final String value;
 

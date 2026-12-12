@@ -61,7 +61,8 @@ public class AccountingQuote {
     private String currency;
 
     /**
-     * exchange rate to the organization's base currency
+     * exchange rate to the organization's base currency; base/home-currency units per 1 unit of the record
+     * currency (e.g. 0.92 for USD when the base currency is EUR)
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("currency_rate")
@@ -366,7 +367,8 @@ public class AccountingQuote {
     }
 
     /**
-     * exchange rate to the organization's base currency
+     * exchange rate to the organization's base currency; base/home-currency units per 1 unit of the record
+     * currency (e.g. 0.92 for USD when the base currency is EUR)
      */
     public Optional<Double> currencyRate() {
         return Optional.ofNullable(this.currencyRate);
@@ -592,7 +594,8 @@ public class AccountingQuote {
 
 
     /**
-     * exchange rate to the organization's base currency
+     * exchange rate to the organization's base currency; base/home-currency units per 1 unit of the record
+     * currency (e.g. 0.92 for USD when the base currency is EUR)
      */
     public AccountingQuote withCurrencyRate(@Nullable Double currencyRate) {
         this.currencyRate = currencyRate;
@@ -1040,7 +1043,8 @@ public class AccountingQuote {
         }
 
         /**
-         * exchange rate to the organization's base currency
+         * exchange rate to the organization's base currency; base/home-currency units per 1 unit of the record
+         * currency (e.g. 0.92 for USD when the base currency is EUR)
          */
         public Builder currencyRate(@Nullable Double currencyRate) {
             this.currencyRate = currencyRate;

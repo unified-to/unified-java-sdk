@@ -21,6 +21,14 @@ import to.unified.unified_java_sdk.utils.Utils;
 
 
 public class AdsGroup {
+    /**
+     * Person or organization the ads benefit, shown in the EU ad transparency disclosure (Meta
+     * dsa_beneficiary)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("beneficiary_name")
+    private String beneficiaryName;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("bid_amount")
@@ -132,6 +140,13 @@ public class AdsGroup {
     @JsonProperty("delivery_type")
     private DeliveryType deliveryType;
 
+    /**
+     * Where people go when they act on the ad
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("destination_type")
+    private DestinationType destinationType;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("effective_status")
@@ -143,6 +158,13 @@ public class AdsGroup {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("end_at")
     private OffsetDateTime endAt;
+
+    /**
+     * Landing page for the group (Google Ads Performance Max asset group final_urls)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("final_url")
+    private String finalUrl;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -206,6 +228,13 @@ public class AdsGroup {
     private String parentId;
 
     /**
+     * Person or organization paying for the ads, if different from the beneficiary (Meta dsa_payor)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("payer_name")
+    private String payerName;
+
+    /**
      * Ad server delivery priority, lower serves first (Google Ad Manager priority, Kevel priority)
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -253,6 +282,7 @@ public class AdsGroup {
 
     @JsonCreator
     public AdsGroup(
+            @JsonProperty("beneficiary_name") @Nullable String beneficiaryName,
             @JsonProperty("bid_amount") @Nullable Double bidAmount,
             @JsonProperty("bid_strategy") @Nullable PropertyAdsGroupBidStrategy bidStrategy,
             @JsonProperty("billing_event") @Nullable BillingEvent billingEvent,
@@ -271,8 +301,10 @@ public class AdsGroup {
             @JsonProperty("currency") @Nullable String currency,
             @JsonProperty("delivery_goal") @Nullable PropertyAdsGroupDeliveryGoal deliveryGoal,
             @JsonProperty("delivery_type") @Nullable DeliveryType deliveryType,
+            @JsonProperty("destination_type") @Nullable DestinationType destinationType,
             @JsonProperty("effective_status") @Nullable AdsGroupEffectiveStatus effectiveStatus,
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
+            @JsonProperty("final_url") @Nullable String finalUrl,
             @JsonProperty("frequency_cap") @Nullable PropertyAdsGroupFrequencyCap frequencyCap,
             @JsonProperty("has_eu_political_ads") @Nullable Boolean hasEuPoliticalAds,
             @JsonProperty("id") @Nullable String id,
@@ -284,6 +316,7 @@ public class AdsGroup {
             @JsonProperty("organization_id") @Nullable String organizationId,
             @JsonProperty("pacing") @Nullable PropertyAdsGroupPacing pacing,
             @JsonProperty("parent_id") @Nullable String parentId,
+            @JsonProperty("payer_name") @Nullable String payerName,
             @JsonProperty("priority") @Nullable Double priority,
             @JsonProperty("promoted") @Nullable List<AdsPromoted> promoted,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -292,6 +325,7 @@ public class AdsGroup {
             @JsonProperty("targeting") @Nullable PropertyAdsGroupTargeting targeting,
             @JsonProperty("type") @Nullable AdsGroupType type,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt) {
+        this.beneficiaryName = beneficiaryName;
         this.bidAmount = bidAmount;
         this.bidStrategy = bidStrategy;
         this.billingEvent = billingEvent;
@@ -310,8 +344,10 @@ public class AdsGroup {
         this.currency = currency;
         this.deliveryGoal = deliveryGoal;
         this.deliveryType = deliveryType;
+        this.destinationType = destinationType;
         this.effectiveStatus = effectiveStatus;
         this.endAt = endAt;
+        this.finalUrl = finalUrl;
         this.frequencyCap = frequencyCap;
         this.hasEuPoliticalAds = hasEuPoliticalAds;
         this.id = id;
@@ -323,6 +359,7 @@ public class AdsGroup {
         this.organizationId = organizationId;
         this.pacing = pacing;
         this.parentId = parentId;
+        this.payerName = payerName;
         this.priority = priority;
         this.promoted = promoted;
         this.raw = raw;
@@ -346,7 +383,17 @@ public class AdsGroup {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null, null, null,
+            null);
+    }
+
+    /**
+     * Person or organization the ads benefit, shown in the EU ad transparency disclosure (Meta
+     * dsa_beneficiary)
+     */
+    public Optional<String> beneficiaryName() {
+        return Optional.ofNullable(this.beneficiaryName);
     }
 
     public Optional<Double> bidAmount() {
@@ -452,6 +499,13 @@ public class AdsGroup {
         return Optional.ofNullable(this.deliveryType);
     }
 
+    /**
+     * Where people go when they act on the ad
+     */
+    public Optional<DestinationType> destinationType() {
+        return Optional.ofNullable(this.destinationType);
+    }
+
     public Optional<AdsGroupEffectiveStatus> effectiveStatus() {
         return Optional.ofNullable(this.effectiveStatus);
     }
@@ -461,6 +515,13 @@ public class AdsGroup {
      */
     public Optional<OffsetDateTime> endAt() {
         return Optional.ofNullable(this.endAt);
+    }
+
+    /**
+     * Landing page for the group (Google Ads Performance Max asset group final_urls)
+     */
+    public Optional<String> finalUrl() {
+        return Optional.ofNullable(this.finalUrl);
     }
 
     public Optional<PropertyAdsGroupFrequencyCap> frequencyCap() {
@@ -517,6 +578,13 @@ public class AdsGroup {
     }
 
     /**
+     * Person or organization paying for the ads, if different from the beneficiary (Meta dsa_payor)
+     */
+    public Optional<String> payerName() {
+        return Optional.ofNullable(this.payerName);
+    }
+
+    /**
      * Ad server delivery priority, lower serves first (Google Ad Manager priority, Kevel priority)
      */
     public Optional<Double> priority() {
@@ -559,6 +627,16 @@ public class AdsGroup {
 
     public static Builder builder() {
         return new Builder();
+    }
+
+
+    /**
+     * Person or organization the ads benefit, shown in the EU ad transparency disclosure (Meta
+     * dsa_beneficiary)
+     */
+    public AdsGroup withBeneficiaryName(@Nullable String beneficiaryName) {
+        this.beneficiaryName = beneficiaryName;
+        return this;
     }
 
 
@@ -701,6 +779,15 @@ public class AdsGroup {
     }
 
 
+    /**
+     * Where people go when they act on the ad
+     */
+    public AdsGroup withDestinationType(@Nullable DestinationType destinationType) {
+        this.destinationType = destinationType;
+        return this;
+    }
+
+
     public AdsGroup withEffectiveStatus(@Nullable AdsGroupEffectiveStatus effectiveStatus) {
         this.effectiveStatus = effectiveStatus;
         return this;
@@ -712,6 +799,15 @@ public class AdsGroup {
      */
     public AdsGroup withEndAt(@Nullable OffsetDateTime endAt) {
         this.endAt = endAt;
+        return this;
+    }
+
+
+    /**
+     * Landing page for the group (Google Ads Performance Max asset group final_urls)
+     */
+    public AdsGroup withFinalUrl(@Nullable String finalUrl) {
+        this.finalUrl = finalUrl;
         return this;
     }
 
@@ -792,6 +888,15 @@ public class AdsGroup {
 
 
     /**
+     * Person or organization paying for the ads, if different from the beneficiary (Meta dsa_payor)
+     */
+    public AdsGroup withPayerName(@Nullable String payerName) {
+        this.payerName = payerName;
+        return this;
+    }
+
+
+    /**
      * Ad server delivery priority, lower serves first (Google Ad Manager priority, Kevel priority)
      */
     public AdsGroup withPriority(@Nullable Double priority) {
@@ -858,6 +963,7 @@ public class AdsGroup {
         }
         AdsGroup other = (AdsGroup) o;
         return 
+            Utils.enhancedDeepEquals(this.beneficiaryName, other.beneficiaryName) &&
             Utils.enhancedDeepEquals(this.bidAmount, other.bidAmount) &&
             Utils.enhancedDeepEquals(this.bidStrategy, other.bidStrategy) &&
             Utils.enhancedDeepEquals(this.billingEvent, other.billingEvent) &&
@@ -876,8 +982,10 @@ public class AdsGroup {
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
             Utils.enhancedDeepEquals(this.deliveryGoal, other.deliveryGoal) &&
             Utils.enhancedDeepEquals(this.deliveryType, other.deliveryType) &&
+            Utils.enhancedDeepEquals(this.destinationType, other.destinationType) &&
             Utils.enhancedDeepEquals(this.effectiveStatus, other.effectiveStatus) &&
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
+            Utils.enhancedDeepEquals(this.finalUrl, other.finalUrl) &&
             Utils.enhancedDeepEquals(this.frequencyCap, other.frequencyCap) &&
             Utils.enhancedDeepEquals(this.hasEuPoliticalAds, other.hasEuPoliticalAds) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
@@ -889,6 +997,7 @@ public class AdsGroup {
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
             Utils.enhancedDeepEquals(this.pacing, other.pacing) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
+            Utils.enhancedDeepEquals(this.payerName, other.payerName) &&
             Utils.enhancedDeepEquals(this.priority, other.priority) &&
             Utils.enhancedDeepEquals(this.promoted, other.promoted) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -902,24 +1011,27 @@ public class AdsGroup {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            bidAmount, bidStrategy, billingEvent,
-            budgetAllocationType, budgetAmount, budgetMaxAmount,
-            budgetPeriod, budgetUnit, campaignId,
-            conversionTracking, costType, createdAt,
-            creativeIds, creativeSelection, creativeSizes,
-            currency, deliveryGoal, deliveryType,
-            effectiveStatus, endAt, frequencyCap,
+            beneficiaryName, bidAmount, bidStrategy,
+            billingEvent, budgetAllocationType, budgetAmount,
+            budgetMaxAmount, budgetPeriod, budgetUnit,
+            campaignId, conversionTracking, costType,
+            createdAt, creativeIds, creativeSelection,
+            creativeSizes, currency, deliveryGoal,
+            deliveryType, destinationType, effectiveStatus,
+            endAt, finalUrl, frequencyCap,
             hasEuPoliticalAds, id, insertionorderId,
             languageLocale, metadata, name,
             optimizationGoal, organizationId, pacing,
-            parentId, priority, promoted,
-            raw, startAt, status,
-            targeting, type, updatedAt);
+            parentId, payerName, priority,
+            promoted, raw, startAt,
+            status, targeting, type,
+            updatedAt);
     }
     
     @Override
     public String toString() {
         return Utils.toString(AdsGroup.class,
+                "beneficiaryName", beneficiaryName,
                 "bidAmount", bidAmount,
                 "bidStrategy", bidStrategy,
                 "billingEvent", billingEvent,
@@ -938,8 +1050,10 @@ public class AdsGroup {
                 "currency", currency,
                 "deliveryGoal", deliveryGoal,
                 "deliveryType", deliveryType,
+                "destinationType", destinationType,
                 "effectiveStatus", effectiveStatus,
                 "endAt", endAt,
+                "finalUrl", finalUrl,
                 "frequencyCap", frequencyCap,
                 "hasEuPoliticalAds", hasEuPoliticalAds,
                 "id", id,
@@ -951,6 +1065,7 @@ public class AdsGroup {
                 "organizationId", organizationId,
                 "pacing", pacing,
                 "parentId", parentId,
+                "payerName", payerName,
                 "priority", priority,
                 "promoted", promoted,
                 "raw", raw,
@@ -963,6 +1078,8 @@ public class AdsGroup {
 
     @SuppressWarnings("UnusedReturnValue")
     public final static class Builder {
+
+        private String beneficiaryName;
 
         private Double bidAmount;
 
@@ -1000,9 +1117,13 @@ public class AdsGroup {
 
         private DeliveryType deliveryType;
 
+        private DestinationType destinationType;
+
         private AdsGroupEffectiveStatus effectiveStatus;
 
         private OffsetDateTime endAt;
+
+        private String finalUrl;
 
         private PropertyAdsGroupFrequencyCap frequencyCap;
 
@@ -1026,6 +1147,8 @@ public class AdsGroup {
 
         private String parentId;
 
+        private String payerName;
+
         private Double priority;
 
         private List<AdsPromoted> promoted;
@@ -1044,6 +1167,15 @@ public class AdsGroup {
 
         private Builder() {
           // force use of static builder() method
+        }
+
+        /**
+         * Person or organization the ads benefit, shown in the EU ad transparency disclosure (Meta
+         * dsa_beneficiary)
+         */
+        public Builder beneficiaryName(@Nullable String beneficiaryName) {
+            this.beneficiaryName = beneficiaryName;
+            return this;
         }
 
         public Builder bidAmount(@Nullable Double bidAmount) {
@@ -1167,6 +1299,14 @@ public class AdsGroup {
             return this;
         }
 
+        /**
+         * Where people go when they act on the ad
+         */
+        public Builder destinationType(@Nullable DestinationType destinationType) {
+            this.destinationType = destinationType;
+            return this;
+        }
+
         public Builder effectiveStatus(@Nullable AdsGroupEffectiveStatus effectiveStatus) {
             this.effectiveStatus = effectiveStatus;
             return this;
@@ -1177,6 +1317,14 @@ public class AdsGroup {
          */
         public Builder endAt(@Nullable OffsetDateTime endAt) {
             this.endAt = endAt;
+            return this;
+        }
+
+        /**
+         * Landing page for the group (Google Ads Performance Max asset group final_urls)
+         */
+        public Builder finalUrl(@Nullable String finalUrl) {
+            this.finalUrl = finalUrl;
             return this;
         }
 
@@ -1245,6 +1393,14 @@ public class AdsGroup {
         }
 
         /**
+         * Person or organization paying for the ads, if different from the beneficiary (Meta dsa_payor)
+         */
+        public Builder payerName(@Nullable String payerName) {
+            this.payerName = payerName;
+            return this;
+        }
+
+        /**
          * Ad server delivery priority, lower serves first (Google Ad Manager priority, Kevel priority)
          */
         public Builder priority(@Nullable Double priority) {
@@ -1295,19 +1451,21 @@ public class AdsGroup {
 
         public AdsGroup build() {
             return new AdsGroup(
-                bidAmount, bidStrategy, billingEvent,
-                budgetAllocationType, budgetAmount, budgetMaxAmount,
-                budgetPeriod, budgetUnit, campaignId,
-                conversionTracking, costType, createdAt,
-                creativeIds, creativeSelection, creativeSizes,
-                currency, deliveryGoal, deliveryType,
-                effectiveStatus, endAt, frequencyCap,
+                beneficiaryName, bidAmount, bidStrategy,
+                billingEvent, budgetAllocationType, budgetAmount,
+                budgetMaxAmount, budgetPeriod, budgetUnit,
+                campaignId, conversionTracking, costType,
+                createdAt, creativeIds, creativeSelection,
+                creativeSizes, currency, deliveryGoal,
+                deliveryType, destinationType, effectiveStatus,
+                endAt, finalUrl, frequencyCap,
                 hasEuPoliticalAds, id, insertionorderId,
                 languageLocale, metadata, name,
                 optimizationGoal, organizationId, pacing,
-                parentId, priority, promoted,
-                raw, startAt, status,
-                targeting, type, updatedAt);
+                parentId, payerName, priority,
+                promoted, raw, startAt,
+                status, targeting, type,
+                updatedAt);
         }
 
     }
