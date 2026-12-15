@@ -39,7 +39,7 @@ The samples below show how a published SDK artifact is used:
 
 Gradle:
 ```groovy
-implementation 'to.unified:unified-java-sdk:0.50.44'
+implementation 'to.unified:unified-java-sdk:0.50.45'
 ```
 
 Maven:
@@ -47,7 +47,7 @@ Maven:
 <dependency>
     <groupId>to.unified</groupId>
     <artifactId>unified-java-sdk</artifactId>
-    <version>0.50.44</version>
+    <version>0.50.45</version>
 </dependency>
 ```
 
@@ -99,7 +99,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("8bb00474-0258-4f02-80aa-833d18d36ec6")
+                    .id("67b19629-ac2b-4e79-b2fc-5c4ed0832ca9")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -111,7 +111,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-20T02:41:59.834Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-20T20:29:32.892Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -158,7 +158,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("8bb00474-0258-4f02-80aa-833d18d36ec6")
+                    .id("67b19629-ac2b-4e79-b2fc-5c4ed0832ca9")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -170,7 +170,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-20T02:41:59.834Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-20T20:29:32.892Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1100,6 +1100,7 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [removeAtsCompany](docs/sdks/company/README.md#removeatscompany) - Remove a company
 * [removeCrmCompany](docs/sdks/company/README.md#removecrmcompany) - Remove a company
 * [removeHrisCompany](docs/sdks/company/README.md#removehriscompany) - Remove a company
+* [searchEnrichCompanies](docs/sdks/company/README.md#searchenrichcompanies) - Search for companies
 * [updateAtsCompany](docs/sdks/company/README.md#updateatscompany) - Update a company
 * [updateCrmCompany](docs/sdks/company/README.md#updatecrmcompany) - Update a company
 * [updateHrisCompany](docs/sdks/company/README.md#updatehriscompany) - Update a company
@@ -1518,6 +1519,8 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 
 * [listEnrichCompanies](docs/sdks/enrich/README.md#listenrichcompanies) - Retrieve enrichment information for a company
 * [listEnrichPeople](docs/sdks/enrich/README.md#listenrichpeople) - Retrieve enrichment information for a person
+* [searchEnrichCompanies](docs/sdks/enrich/README.md#searchenrichcompanies) - Search for companies
+* [searchEnrichPeople](docs/sdks/enrich/README.md#searchenrichpeople) - Search for people
 
 ### [Environment](docs/sdks/environment/README.md)
 
@@ -2565,6 +2568,7 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [listEnrichPeople](docs/sdks/person/README.md#listenrichpeople) - Retrieve enrichment information for a person
 * [listUnifiedPeople](docs/sdks/person/README.md#listunifiedpeople) - Search for persons by email addresses
 * [removeUnifiedPerson](docs/sdks/person/README.md#removeunifiedperson) - Erase email addresses from the unified persons
+* [searchEnrichPeople](docs/sdks/person/README.md#searchenrichpeople) - Search for people
 
 ### [Pipeline](docs/sdks/pipeline/README.md)
 
@@ -3684,7 +3688,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("8bb00474-0258-4f02-80aa-833d18d36ec6")
+                    .id("67b19629-ac2b-4e79-b2fc-5c4ed0832ca9")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3696,7 +3700,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-20T02:41:59.834Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-20T20:29:32.892Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3744,7 +3748,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("8bb00474-0258-4f02-80aa-833d18d36ec6")
+                    .id("67b19629-ac2b-4e79-b2fc-5c4ed0832ca9")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3756,7 +3760,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-20T02:41:59.834Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-20T20:29:32.892Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3823,7 +3827,7 @@ public class Application {
                         .currency("CAD")
                         .customerDefinedCode("6170")
                         .description("Comedo vilitas harum cupiditate animus quo iste.")
-                        .id("8bb00474-0258-4f02-80aa-833d18d36ec6")
+                        .id("67b19629-ac2b-4e79-b2fc-5c4ed0832ca9")
                         .isPayable(false)
                         .metadata(List.of())
                         .name("Savings Account")
@@ -3835,7 +3839,7 @@ public class Application {
                                 .originalType("peccatus")
                                 .build()))
                         .type(Type.ACCOUNTS_RECEIVABLE)
-                        .updatedAt(OffsetDateTime.parse("2023-08-20T02:41:59.834Z"))
+                        .updatedAt(OffsetDateTime.parse("2023-08-20T20:29:32.892Z"))
                         .build())
                     .connectionId("<id>")
                     .build();
@@ -3990,7 +3994,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("8bb00474-0258-4f02-80aa-833d18d36ec6")
+                    .id("67b19629-ac2b-4e79-b2fc-5c4ed0832ca9")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -4002,7 +4006,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-20T02:41:59.834Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-20T20:29:32.892Z"))
                     .build())
                 .connectionId("<id>")
                 .build();

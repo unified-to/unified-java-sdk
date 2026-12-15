@@ -12,6 +12,7 @@ import to.unified.unified_java_sdk.models.operations.GetUnifiedPersonRequest;
 import to.unified.unified_java_sdk.models.operations.ListEnrichPeopleRequest;
 import to.unified.unified_java_sdk.models.operations.ListUnifiedPeopleRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveUnifiedPersonRequest;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichPeopleRequest;
 import to.unified.unified_java_sdk.models.operations.async.GetUnifiedPersonRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetUnifiedPersonResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListEnrichPeopleRequestBuilder;
@@ -20,10 +21,13 @@ import to.unified.unified_java_sdk.models.operations.async.ListUnifiedPeopleRequ
 import to.unified.unified_java_sdk.models.operations.async.ListUnifiedPeopleResponse;
 import to.unified.unified_java_sdk.models.operations.async.RemoveUnifiedPersonRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.RemoveUnifiedPersonResponse;
+import to.unified.unified_java_sdk.models.operations.async.SearchEnrichPeopleRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.SearchEnrichPeopleResponse;
 import to.unified.unified_java_sdk.operations.GetUnifiedPerson;
 import to.unified.unified_java_sdk.operations.ListEnrichPeople;
 import to.unified.unified_java_sdk.operations.ListUnifiedPeople;
 import to.unified.unified_java_sdk.operations.RemoveUnifiedPerson;
+import to.unified.unified_java_sdk.operations.SearchEnrichPeople;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
 
@@ -179,6 +183,49 @@ public class AsyncPerson {
     public CompletableFuture<RemoveUnifiedPersonResponse> removeUnifiedPerson(@Nonnull RemoveUnifiedPersonRequest request, @Nullable Options options) {
         AsyncRequestOperation<RemoveUnifiedPersonRequest, RemoveUnifiedPersonResponse> operation
               = new RemoveUnifiedPerson.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Search for people
+     * 
+     * <p>Returns the people matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its id for the rest.
+     * 
+     * @return The async call builder
+     */
+    public SearchEnrichPeopleRequestBuilder searchEnrichPeople() {
+        return new SearchEnrichPeopleRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Search for people
+     * 
+     * <p>Returns the people matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its id for the rest.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<SearchEnrichPeopleResponse>} - The async response
+     */
+    public CompletableFuture<SearchEnrichPeopleResponse> searchEnrichPeople(@Nonnull SearchEnrichPeopleRequest request) {
+        return searchEnrichPeople(request, null);
+    }
+
+    /**
+     * Search for people
+     * 
+     * <p>Returns the people matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its id for the rest.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<SearchEnrichPeopleResponse>} - The async response
+     */
+    public CompletableFuture<SearchEnrichPeopleResponse> searchEnrichPeople(@Nonnull SearchEnrichPeopleRequest request, @Nullable Options options) {
+        AsyncRequestOperation<SearchEnrichPeopleRequest, SearchEnrichPeopleResponse> operation
+              = new SearchEnrichPeople.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

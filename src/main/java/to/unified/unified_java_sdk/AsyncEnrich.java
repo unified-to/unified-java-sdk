@@ -10,12 +10,20 @@ import jakarta.annotation.Nullable;
 import java.util.concurrent.CompletableFuture;
 import to.unified.unified_java_sdk.models.operations.ListEnrichCompaniesRequest;
 import to.unified.unified_java_sdk.models.operations.ListEnrichPeopleRequest;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichCompaniesRequest;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichPeopleRequest;
 import to.unified.unified_java_sdk.models.operations.async.ListEnrichCompaniesRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListEnrichCompaniesResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListEnrichPeopleRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListEnrichPeopleResponse;
+import to.unified.unified_java_sdk.models.operations.async.SearchEnrichCompaniesRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.SearchEnrichCompaniesResponse;
+import to.unified.unified_java_sdk.models.operations.async.SearchEnrichPeopleRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.SearchEnrichPeopleResponse;
 import to.unified.unified_java_sdk.operations.ListEnrichCompanies;
 import to.unified.unified_java_sdk.operations.ListEnrichPeople;
+import to.unified.unified_java_sdk.operations.SearchEnrichCompanies;
+import to.unified.unified_java_sdk.operations.SearchEnrichPeople;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
 
@@ -103,6 +111,92 @@ public class AsyncEnrich {
     public CompletableFuture<ListEnrichPeopleResponse> listEnrichPeople(@Nonnull ListEnrichPeopleRequest request, @Nullable Options options) {
         AsyncRequestOperation<ListEnrichPeopleRequest, ListEnrichPeopleResponse> operation
               = new ListEnrichPeople.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Search for companies
+     * 
+     * <p>Returns the companies matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its domain for the rest.
+     * 
+     * @return The async call builder
+     */
+    public SearchEnrichCompaniesRequestBuilder searchEnrichCompanies() {
+        return new SearchEnrichCompaniesRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Search for companies
+     * 
+     * <p>Returns the companies matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its domain for the rest.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<SearchEnrichCompaniesResponse>} - The async response
+     */
+    public CompletableFuture<SearchEnrichCompaniesResponse> searchEnrichCompanies(@Nonnull SearchEnrichCompaniesRequest request) {
+        return searchEnrichCompanies(request, null);
+    }
+
+    /**
+     * Search for companies
+     * 
+     * <p>Returns the companies matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its domain for the rest.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<SearchEnrichCompaniesResponse>} - The async response
+     */
+    public CompletableFuture<SearchEnrichCompaniesResponse> searchEnrichCompanies(@Nonnull SearchEnrichCompaniesRequest request, @Nullable Options options) {
+        AsyncRequestOperation<SearchEnrichCompaniesRequest, SearchEnrichCompaniesResponse> operation
+              = new SearchEnrichCompanies.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Search for people
+     * 
+     * <p>Returns the people matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its id for the rest.
+     * 
+     * @return The async call builder
+     */
+    public SearchEnrichPeopleRequestBuilder searchEnrichPeople() {
+        return new SearchEnrichPeopleRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Search for people
+     * 
+     * <p>Returns the people matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its id for the rest.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<SearchEnrichPeopleResponse>} - The async response
+     */
+    public CompletableFuture<SearchEnrichPeopleResponse> searchEnrichPeople(@Nonnull SearchEnrichPeopleRequest request) {
+        return searchEnrichPeople(request, null);
+    }
+
+    /**
+     * Search for people
+     * 
+     * <p>Returns the people matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its id for the rest.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<SearchEnrichPeopleResponse>} - The async response
+     */
+    public CompletableFuture<SearchEnrichPeopleResponse> searchEnrichPeople(@Nonnull SearchEnrichPeopleRequest request, @Nullable Options options) {
+        AsyncRequestOperation<SearchEnrichPeopleRequest, SearchEnrichPeopleResponse> operation
+              = new SearchEnrichPeople.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

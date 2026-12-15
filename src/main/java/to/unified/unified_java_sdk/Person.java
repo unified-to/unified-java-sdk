@@ -19,10 +19,14 @@ import to.unified.unified_java_sdk.models.operations.ListUnifiedPeopleResponse;
 import to.unified.unified_java_sdk.models.operations.RemoveUnifiedPersonRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveUnifiedPersonRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.RemoveUnifiedPersonResponse;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichPeopleRequest;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichPeopleRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichPeopleResponse;
 import to.unified.unified_java_sdk.operations.GetUnifiedPerson;
 import to.unified.unified_java_sdk.operations.ListEnrichPeople;
 import to.unified.unified_java_sdk.operations.ListUnifiedPeople;
 import to.unified.unified_java_sdk.operations.RemoveUnifiedPerson;
+import to.unified.unified_java_sdk.operations.SearchEnrichPeople;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
 
@@ -179,6 +183,49 @@ public class Person {
     public RemoveUnifiedPersonResponse removeUnifiedPerson(@Nonnull RemoveUnifiedPersonRequest request, @Nullable Options options) {
         RequestOperation<RemoveUnifiedPersonRequest, RemoveUnifiedPersonResponse> operation
               = new RemoveUnifiedPerson.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Search for people
+     * 
+     * <p>Returns the people matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its id for the rest.
+     * 
+     * @return The call builder
+     */
+    public SearchEnrichPeopleRequestBuilder searchEnrichPeople() {
+        return new SearchEnrichPeopleRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Search for people
+     * 
+     * <p>Returns the people matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its id for the rest.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public SearchEnrichPeopleResponse searchEnrichPeople(@Nonnull SearchEnrichPeopleRequest request) {
+        return searchEnrichPeople(request, null);
+    }
+
+    /**
+     * Search for people
+     * 
+     * <p>Returns the people matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its id for the rest.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public SearchEnrichPeopleResponse searchEnrichPeople(@Nonnull SearchEnrichPeopleRequest request, @Nullable Options options) {
+        RequestOperation<SearchEnrichPeopleRequest, SearchEnrichPeopleResponse> operation
+              = new SearchEnrichPeople.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

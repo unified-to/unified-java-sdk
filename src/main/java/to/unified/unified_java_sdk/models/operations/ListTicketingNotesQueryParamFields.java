@@ -17,7 +17,8 @@ public enum ListTicketingNotesQueryParamFields {
     TICKET_ID("ticket_id"),
     USER_ID("user_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    IS_PRIVATE("is_private");
 
     @JsonValue
     private final String value;

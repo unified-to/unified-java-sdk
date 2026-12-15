@@ -6,6 +6,8 @@
 
 * [listEnrichCompanies](#listenrichcompanies) - Retrieve enrichment information for a company
 * [listEnrichPeople](#listenrichpeople) - Retrieve enrichment information for a person
+* [searchEnrichCompanies](#searchenrichcompanies) - Search for companies
+* [searchEnrichPeople](#searchenrichpeople) - Search for people
 
 ## listEnrichCompanies
 
@@ -114,6 +116,120 @@ public class Application {
 ### Response
 
 **[ListEnrichPeopleResponse](../../models/operations/ListEnrichPeopleResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## searchEnrichCompanies
+
+Returns the companies matching the search parameters. Search results may hold fewer fields than a lookup; enrich a result by its domain for the rest.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="searchEnrichCompanies" method="get" path="/enrich/{connection_id}/company/search" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichCompaniesRequest;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichCompaniesResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        SearchEnrichCompaniesRequest req = SearchEnrichCompaniesRequest.builder()
+                .connectionId("<id>")
+                .build();
+
+        SearchEnrichCompaniesResponse res = sdk.enrich().searchEnrichCompanies()
+                .request(req)
+                .call();
+
+        if (res.enrichCompanies().isPresent()) {
+            System.out.println(res.enrichCompanies().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                               | Type                                                                                    | Required                                                                                | Description                                                                             |
+| --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| `request`                                                                               | [SearchEnrichCompaniesRequest](../../models/operations/SearchEnrichCompaniesRequest.md) | :heavy_check_mark:                                                                      | The request object to use for the request.                                              |
+
+### Response
+
+**[SearchEnrichCompaniesResponse](../../models/operations/SearchEnrichCompaniesResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## searchEnrichPeople
+
+Returns the people matching the search parameters. Search results may hold fewer fields than a lookup; enrich a result by its id for the rest.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="searchEnrichPeople" method="get" path="/enrich/{connection_id}/person/search" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichPeopleRequest;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichPeopleResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        SearchEnrichPeopleRequest req = SearchEnrichPeopleRequest.builder()
+                .connectionId("<id>")
+                .build();
+
+        SearchEnrichPeopleResponse res = sdk.enrich().searchEnrichPeople()
+                .request(req)
+                .call();
+
+        if (res.enrichPersons().isPresent()) {
+            System.out.println(res.enrichPersons().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                         | Type                                                                              | Required                                                                          | Description                                                                       |
+| --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| `request`                                                                         | [SearchEnrichPeopleRequest](../../models/operations/SearchEnrichPeopleRequest.md) | :heavy_check_mark:                                                                | The request object to use for the request.                                        |
+
+### Response
+
+**[SearchEnrichPeopleResponse](../../models/operations/SearchEnrichPeopleResponse.md)**
 
 ### Errors
 

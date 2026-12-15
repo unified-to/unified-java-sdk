@@ -33,6 +33,12 @@ public class ListEnrichPeopleRequest {
     private String email;
 
     /**
+     * The integration's id of the person (from a person search)
+     */
+    @SpeakeasyMetadata("queryParam:style=form,explode=true,name=id")
+    private String id;
+
+    /**
      * The LinkedIn URL of the person to search
      */
     @SpeakeasyMetadata("queryParam:style=form,explode=true,name=linkedin_url")
@@ -55,6 +61,7 @@ public class ListEnrichPeopleRequest {
             @Nullable String companyName,
             @Nonnull String connectionId,
             @Nullable String email,
+            @Nullable String id,
             @Nullable String linkedinUrl,
             @Nullable String name,
             @Nullable String twitter) {
@@ -62,6 +69,7 @@ public class ListEnrichPeopleRequest {
         this.connectionId = Optional.ofNullable(connectionId)
             .orElseThrow(() -> new IllegalArgumentException("connectionId cannot be null"));
         this.email = email;
+        this.id = id;
         this.linkedinUrl = linkedinUrl;
         this.name = name;
         this.twitter = twitter;
@@ -70,7 +78,8 @@ public class ListEnrichPeopleRequest {
     public ListEnrichPeopleRequest(
             @Nonnull String connectionId) {
         this(null, connectionId, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -92,6 +101,13 @@ public class ListEnrichPeopleRequest {
      */
     public Optional<String> email() {
         return Optional.ofNullable(this.email);
+    }
+
+    /**
+     * The integration's id of the person (from a person search)
+     */
+    public Optional<String> id() {
+        return Optional.ofNullable(this.id);
     }
 
     /**
@@ -148,6 +164,15 @@ public class ListEnrichPeopleRequest {
 
 
     /**
+     * The integration's id of the person (from a person search)
+     */
+    public ListEnrichPeopleRequest withId(@Nullable String id) {
+        this.id = id;
+        return this;
+    }
+
+
+    /**
      * The LinkedIn URL of the person to search
      */
     public ListEnrichPeopleRequest withLinkedinUrl(@Nullable String linkedinUrl) {
@@ -187,6 +212,7 @@ public class ListEnrichPeopleRequest {
             Utils.enhancedDeepEquals(this.companyName, other.companyName) &&
             Utils.enhancedDeepEquals(this.connectionId, other.connectionId) &&
             Utils.enhancedDeepEquals(this.email, other.email) &&
+            Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.linkedinUrl, other.linkedinUrl) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.twitter, other.twitter);
@@ -196,7 +222,8 @@ public class ListEnrichPeopleRequest {
     public int hashCode() {
         return Utils.enhancedHash(
             companyName, connectionId, email,
-            linkedinUrl, name, twitter);
+            id, linkedinUrl, name,
+            twitter);
     }
     
     @Override
@@ -205,6 +232,7 @@ public class ListEnrichPeopleRequest {
                 "companyName", companyName,
                 "connectionId", connectionId,
                 "email", email,
+                "id", id,
                 "linkedinUrl", linkedinUrl,
                 "name", name,
                 "twitter", twitter);
@@ -218,6 +246,8 @@ public class ListEnrichPeopleRequest {
         private String connectionId;
 
         private String email;
+
+        private String id;
 
         private String linkedinUrl;
 
@@ -254,6 +284,14 @@ public class ListEnrichPeopleRequest {
         }
 
         /**
+         * The integration's id of the person (from a person search)
+         */
+        public Builder id(@Nullable String id) {
+            this.id = id;
+            return this;
+        }
+
+        /**
          * The LinkedIn URL of the person to search
          */
         public Builder linkedinUrl(@Nullable String linkedinUrl) {
@@ -280,7 +318,8 @@ public class ListEnrichPeopleRequest {
         public ListEnrichPeopleRequest build() {
             return new ListEnrichPeopleRequest(
                 companyName, connectionId, email,
-                linkedinUrl, name, twitter);
+                id, linkedinUrl, name,
+                twitter);
         }
 
     }

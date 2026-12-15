@@ -8,6 +8,7 @@ import com.fasterxml.jackson.annotation.JsonInclude.Include;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.annotation.Nullable;
+import java.lang.Boolean;
 import java.lang.Object;
 import java.lang.Override;
 import java.lang.String;
@@ -42,6 +43,14 @@ public class TicketingNote {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
     private String id;
+
+    /**
+     * Whether the note is internal (visible to agents only) rather than a reply the customer can see.
+     * Defaults to true (internal) on create
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("is_private")
+    private Boolean isPrivate;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -80,6 +89,7 @@ public class TicketingNote {
             @JsonProperty("customer_id") @Nullable String customerId,
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("is_private") @Nullable Boolean isPrivate,
             @JsonProperty("metadata") @Nullable List<TicketingMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("ticket_id") @Nullable String ticketId,
@@ -89,6 +99,7 @@ public class TicketingNote {
         this.customerId = customerId;
         this.description = description;
         this.id = id;
+        this.isPrivate = isPrivate;
         this.metadata = metadata;
         this.raw = raw;
         this.ticketId = ticketId;
@@ -99,7 +110,8 @@ public class TicketingNote {
     public TicketingNote() {
         this(null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -122,6 +134,14 @@ public class TicketingNote {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Whether the note is internal (visible to agents only) rather than a reply the customer can see.
+     * Defaults to true (internal) on create
+     */
+    public Optional<Boolean> isPrivate() {
+        return Optional.ofNullable(this.isPrivate);
     }
 
     public Optional<List<TicketingMetadata>> metadata() {
@@ -188,6 +208,16 @@ public class TicketingNote {
     }
 
 
+    /**
+     * Whether the note is internal (visible to agents only) rather than a reply the customer can see.
+     * Defaults to true (internal) on create
+     */
+    public TicketingNote withIsPrivate(@Nullable Boolean isPrivate) {
+        this.isPrivate = isPrivate;
+        return this;
+    }
+
+
     public TicketingNote withMetadata(@Nullable List<TicketingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -241,6 +271,7 @@ public class TicketingNote {
             Utils.enhancedDeepEquals(this.customerId, other.customerId) &&
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.isPrivate, other.isPrivate) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.ticketId, other.ticketId) &&
@@ -252,8 +283,9 @@ public class TicketingNote {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, customerId, description,
-            id, metadata, raw,
-            ticketId, updatedAt, userId);
+            id, isPrivate, metadata,
+            raw, ticketId, updatedAt,
+            userId);
     }
     
     @Override
@@ -263,6 +295,7 @@ public class TicketingNote {
                 "customerId", customerId,
                 "description", description,
                 "id", id,
+                "isPrivate", isPrivate,
                 "metadata", metadata,
                 "raw", raw,
                 "ticketId", ticketId,
@@ -280,6 +313,8 @@ public class TicketingNote {
         private String description;
 
         private String id;
+
+        private Boolean isPrivate;
 
         private List<TicketingMetadata> metadata;
 
@@ -321,6 +356,15 @@ public class TicketingNote {
             return this;
         }
 
+        /**
+         * Whether the note is internal (visible to agents only) rather than a reply the customer can see.
+         * Defaults to true (internal) on create
+         */
+        public Builder isPrivate(@Nullable Boolean isPrivate) {
+            this.isPrivate = isPrivate;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<TicketingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -358,8 +402,9 @@ public class TicketingNote {
         public TicketingNote build() {
             return new TicketingNote(
                 createdAt, customerId, description,
-                id, metadata, raw,
-                ticketId, updatedAt, userId);
+                id, isPrivate, metadata,
+                raw, ticketId, updatedAt,
+                userId);
         }
 
     }

@@ -109,6 +109,27 @@ public class EnrichCompany {
     private String instagramUrl;
 
     /**
+     * The amount raised in the company's latest funding round, in USD
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("last_funding_amount")
+    private Double lastFundingAmount;
+
+    /**
+     * When the company's latest funding round was announced (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("last_funding_at")
+    private OffsetDateTime lastFundingAt;
+
+    /**
+     * The type of the company's latest funding round
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("last_funding_type")
+    private LastFundingType lastFundingType;
+
+    /**
      * The LinkedIn URL of the company
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -165,11 +186,25 @@ public class EnrichCompany {
     private String stock;
 
     /**
+     * Keyword tags or categories that the integration gives the company
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("tags")
+    private List<String> tags;
+
+    /**
      * An array of telephones for this company
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("telephones")
     private List<EnrichTelephone> telephones;
+
+    /**
+     * The total amount the company has raised across all funding rounds, in USD
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("total_funding_amount")
+    private Double totalFundingAmount;
 
     /**
      * The twitter handle of the company
@@ -227,6 +262,9 @@ public class EnrichCompany {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("industry") @Nullable String industry,
             @JsonProperty("instagram_url") @Nullable String instagramUrl,
+            @JsonProperty("last_funding_amount") @Nullable Double lastFundingAmount,
+            @JsonProperty("last_funding_at") @Nullable OffsetDateTime lastFundingAt,
+            @JsonProperty("last_funding_type") @Nullable LastFundingType lastFundingType,
             @JsonProperty("linkedin_url") @Nullable String linkedinUrl,
             @JsonProperty("logo_url") @Nullable String logoUrl,
             @JsonProperty("naics_code") @Nullable Double naicsCode,
@@ -235,7 +273,9 @@ public class EnrichCompany {
             @JsonProperty("revenue") @Nullable String revenue,
             @JsonProperty("sic_code") @Nullable Double sicCode,
             @JsonProperty("stock") @Nullable String stock,
+            @JsonProperty("tags") @Nullable List<String> tags,
             @JsonProperty("telephones") @Nullable List<EnrichTelephone> telephones,
+            @JsonProperty("total_funding_amount") @Nullable Double totalFundingAmount,
             @JsonProperty("twitter_handle") @Nullable String twitterHandle,
             @JsonProperty("twitter_url") @Nullable String twitterUrl,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt,
@@ -254,6 +294,9 @@ public class EnrichCompany {
         this.id = id;
         this.industry = industry;
         this.instagramUrl = instagramUrl;
+        this.lastFundingAmount = lastFundingAmount;
+        this.lastFundingAt = lastFundingAt;
+        this.lastFundingType = lastFundingType;
         this.linkedinUrl = linkedinUrl;
         this.logoUrl = logoUrl;
         this.naicsCode = naicsCode;
@@ -262,7 +305,9 @@ public class EnrichCompany {
         this.revenue = revenue;
         this.sicCode = sicCode;
         this.stock = stock;
+        this.tags = tags;
         this.telephones = telephones;
+        this.totalFundingAmount = totalFundingAmount;
         this.twitterHandle = twitterHandle;
         this.twitterUrl = twitterUrl;
         this.updatedAt = updatedAt;
@@ -280,7 +325,9 @@ public class EnrichCompany {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null, null, null,
+            null, null);
     }
 
     /**
@@ -368,6 +415,27 @@ public class EnrichCompany {
     }
 
     /**
+     * The amount raised in the company's latest funding round, in USD
+     */
+    public Optional<Double> lastFundingAmount() {
+        return Optional.ofNullable(this.lastFundingAmount);
+    }
+
+    /**
+     * When the company's latest funding round was announced (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public Optional<OffsetDateTime> lastFundingAt() {
+        return Optional.ofNullable(this.lastFundingAt);
+    }
+
+    /**
+     * The type of the company's latest funding round
+     */
+    public Optional<LastFundingType> lastFundingType() {
+        return Optional.ofNullable(this.lastFundingType);
+    }
+
+    /**
      * The LinkedIn URL of the company
      */
     public Optional<String> linkedinUrl() {
@@ -424,10 +492,24 @@ public class EnrichCompany {
     }
 
     /**
+     * Keyword tags or categories that the integration gives the company
+     */
+    public Optional<List<String>> tags() {
+        return Optional.ofNullable(this.tags);
+    }
+
+    /**
      * An array of telephones for this company
      */
     public Optional<List<EnrichTelephone>> telephones() {
         return Optional.ofNullable(this.telephones);
+    }
+
+    /**
+     * The total amount the company has raised across all funding rounds, in USD
+     */
+    public Optional<Double> totalFundingAmount() {
+        return Optional.ofNullable(this.totalFundingAmount);
     }
 
     /**
@@ -586,6 +668,33 @@ public class EnrichCompany {
 
 
     /**
+     * The amount raised in the company's latest funding round, in USD
+     */
+    public EnrichCompany withLastFundingAmount(@Nullable Double lastFundingAmount) {
+        this.lastFundingAmount = lastFundingAmount;
+        return this;
+    }
+
+
+    /**
+     * When the company's latest funding round was announced (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     */
+    public EnrichCompany withLastFundingAt(@Nullable OffsetDateTime lastFundingAt) {
+        this.lastFundingAt = lastFundingAt;
+        return this;
+    }
+
+
+    /**
+     * The type of the company's latest funding round
+     */
+    public EnrichCompany withLastFundingType(@Nullable LastFundingType lastFundingType) {
+        this.lastFundingType = lastFundingType;
+        return this;
+    }
+
+
+    /**
      * The LinkedIn URL of the company
      */
     public EnrichCompany withLinkedinUrl(@Nullable String linkedinUrl) {
@@ -658,10 +767,28 @@ public class EnrichCompany {
 
 
     /**
+     * Keyword tags or categories that the integration gives the company
+     */
+    public EnrichCompany withTags(@Nullable List<String> tags) {
+        this.tags = tags;
+        return this;
+    }
+
+
+    /**
      * An array of telephones for this company
      */
     public EnrichCompany withTelephones(@Nullable List<EnrichTelephone> telephones) {
         this.telephones = telephones;
+        return this;
+    }
+
+
+    /**
+     * The total amount the company has raised across all funding rounds, in USD
+     */
+    public EnrichCompany withTotalFundingAmount(@Nullable Double totalFundingAmount) {
+        this.totalFundingAmount = totalFundingAmount;
         return this;
     }
 
@@ -742,6 +869,9 @@ public class EnrichCompany {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.industry, other.industry) &&
             Utils.enhancedDeepEquals(this.instagramUrl, other.instagramUrl) &&
+            Utils.enhancedDeepEquals(this.lastFundingAmount, other.lastFundingAmount) &&
+            Utils.enhancedDeepEquals(this.lastFundingAt, other.lastFundingAt) &&
+            Utils.enhancedDeepEquals(this.lastFundingType, other.lastFundingType) &&
             Utils.enhancedDeepEquals(this.linkedinUrl, other.linkedinUrl) &&
             Utils.enhancedDeepEquals(this.logoUrl, other.logoUrl) &&
             Utils.enhancedDeepEquals(this.naicsCode, other.naicsCode) &&
@@ -750,7 +880,9 @@ public class EnrichCompany {
             Utils.enhancedDeepEquals(this.revenue, other.revenue) &&
             Utils.enhancedDeepEquals(this.sicCode, other.sicCode) &&
             Utils.enhancedDeepEquals(this.stock, other.stock) &&
+            Utils.enhancedDeepEquals(this.tags, other.tags) &&
             Utils.enhancedDeepEquals(this.telephones, other.telephones) &&
+            Utils.enhancedDeepEquals(this.totalFundingAmount, other.totalFundingAmount) &&
             Utils.enhancedDeepEquals(this.twitterHandle, other.twitterHandle) &&
             Utils.enhancedDeepEquals(this.twitterUrl, other.twitterUrl) &&
             Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt) &&
@@ -766,11 +898,13 @@ public class EnrichCompany {
             crunchbaseUrl, description, domain,
             employees, exchange, facebookUrl,
             id, industry, instagramUrl,
+            lastFundingAmount, lastFundingAt, lastFundingType,
             linkedinUrl, logoUrl, naicsCode,
             name, raw, revenue,
-            sicCode, stock, telephones,
-            twitterHandle, twitterUrl, updatedAt,
-            yearFounded, yelpUrl, youtubeUrl);
+            sicCode, stock, tags,
+            telephones, totalFundingAmount, twitterHandle,
+            twitterUrl, updatedAt, yearFounded,
+            yelpUrl, youtubeUrl);
     }
     
     @Override
@@ -788,6 +922,9 @@ public class EnrichCompany {
                 "id", id,
                 "industry", industry,
                 "instagramUrl", instagramUrl,
+                "lastFundingAmount", lastFundingAmount,
+                "lastFundingAt", lastFundingAt,
+                "lastFundingType", lastFundingType,
                 "linkedinUrl", linkedinUrl,
                 "logoUrl", logoUrl,
                 "naicsCode", naicsCode,
@@ -796,7 +933,9 @@ public class EnrichCompany {
                 "revenue", revenue,
                 "sicCode", sicCode,
                 "stock", stock,
+                "tags", tags,
                 "telephones", telephones,
+                "totalFundingAmount", totalFundingAmount,
                 "twitterHandle", twitterHandle,
                 "twitterUrl", twitterUrl,
                 "updatedAt", updatedAt,
@@ -832,6 +971,12 @@ public class EnrichCompany {
 
         private String instagramUrl;
 
+        private Double lastFundingAmount;
+
+        private OffsetDateTime lastFundingAt;
+
+        private LastFundingType lastFundingType;
+
         private String linkedinUrl;
 
         private String logoUrl;
@@ -848,7 +993,11 @@ public class EnrichCompany {
 
         private String stock;
 
+        private List<String> tags;
+
         private List<EnrichTelephone> telephones;
+
+        private Double totalFundingAmount;
 
         private String twitterHandle;
 
@@ -963,6 +1112,30 @@ public class EnrichCompany {
         }
 
         /**
+         * The amount raised in the company's latest funding round, in USD
+         */
+        public Builder lastFundingAmount(@Nullable Double lastFundingAmount) {
+            this.lastFundingAmount = lastFundingAmount;
+            return this;
+        }
+
+        /**
+         * When the company's latest funding round was announced (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+         */
+        public Builder lastFundingAt(@Nullable OffsetDateTime lastFundingAt) {
+            this.lastFundingAt = lastFundingAt;
+            return this;
+        }
+
+        /**
+         * The type of the company's latest funding round
+         */
+        public Builder lastFundingType(@Nullable LastFundingType lastFundingType) {
+            this.lastFundingType = lastFundingType;
+            return this;
+        }
+
+        /**
          * The LinkedIn URL of the company
          */
         public Builder linkedinUrl(@Nullable String linkedinUrl) {
@@ -1027,10 +1200,26 @@ public class EnrichCompany {
         }
 
         /**
+         * Keyword tags or categories that the integration gives the company
+         */
+        public Builder tags(@Nullable List<String> tags) {
+            this.tags = tags;
+            return this;
+        }
+
+        /**
          * An array of telephones for this company
          */
         public Builder telephones(@Nullable List<EnrichTelephone> telephones) {
             this.telephones = telephones;
+            return this;
+        }
+
+        /**
+         * The total amount the company has raised across all funding rounds, in USD
+         */
+        public Builder totalFundingAmount(@Nullable Double totalFundingAmount) {
+            this.totalFundingAmount = totalFundingAmount;
             return this;
         }
 
@@ -1088,11 +1277,13 @@ public class EnrichCompany {
                 crunchbaseUrl, description, domain,
                 employees, exchange, facebookUrl,
                 id, industry, instagramUrl,
+                lastFundingAmount, lastFundingAt, lastFundingType,
                 linkedinUrl, logoUrl, naicsCode,
                 name, raw, revenue,
-                sicCode, stock, telephones,
-                twitterHandle, twitterUrl, updatedAt,
-                yearFounded, yelpUrl, youtubeUrl);
+                sicCode, stock, tags,
+                telephones, totalFundingAmount, twitterHandle,
+                twitterUrl, updatedAt, yearFounded,
+                yelpUrl, youtubeUrl);
         }
 
     }

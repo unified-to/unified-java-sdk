@@ -24,6 +24,7 @@ import to.unified.unified_java_sdk.models.operations.PatchHrisCompanyRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveAtsCompanyRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveCrmCompanyRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveHrisCompanyRequest;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichCompaniesRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateAtsCompanyRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateCrmCompanyRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateHrisCompanyRequest;
@@ -59,6 +60,8 @@ import to.unified.unified_java_sdk.models.operations.async.RemoveCrmCompanyReque
 import to.unified.unified_java_sdk.models.operations.async.RemoveCrmCompanyResponse;
 import to.unified.unified_java_sdk.models.operations.async.RemoveHrisCompanyRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.RemoveHrisCompanyResponse;
+import to.unified.unified_java_sdk.models.operations.async.SearchEnrichCompaniesRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.SearchEnrichCompaniesResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAtsCompanyRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdateAtsCompanyResponse;
 import to.unified.unified_java_sdk.models.operations.async.UpdateCrmCompanyRequestBuilder;
@@ -81,6 +84,7 @@ import to.unified.unified_java_sdk.operations.PatchHrisCompany;
 import to.unified.unified_java_sdk.operations.RemoveAtsCompany;
 import to.unified.unified_java_sdk.operations.RemoveCrmCompany;
 import to.unified.unified_java_sdk.operations.RemoveHrisCompany;
+import to.unified.unified_java_sdk.operations.SearchEnrichCompanies;
 import to.unified.unified_java_sdk.operations.UpdateAtsCompany;
 import to.unified.unified_java_sdk.operations.UpdateCrmCompany;
 import to.unified.unified_java_sdk.operations.UpdateHrisCompany;
@@ -809,6 +813,49 @@ public class AsyncCompany {
     public CompletableFuture<RemoveHrisCompanyResponse> removeHrisCompany(@Nonnull RemoveHrisCompanyRequest request, @Nullable Options options) {
         AsyncRequestOperation<RemoveHrisCompanyRequest, RemoveHrisCompanyResponse> operation
               = new RemoveHrisCompany.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Search for companies
+     * 
+     * <p>Returns the companies matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its domain for the rest.
+     * 
+     * @return The async call builder
+     */
+    public SearchEnrichCompaniesRequestBuilder searchEnrichCompanies() {
+        return new SearchEnrichCompaniesRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Search for companies
+     * 
+     * <p>Returns the companies matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its domain for the rest.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<SearchEnrichCompaniesResponse>} - The async response
+     */
+    public CompletableFuture<SearchEnrichCompaniesResponse> searchEnrichCompanies(@Nonnull SearchEnrichCompaniesRequest request) {
+        return searchEnrichCompanies(request, null);
+    }
+
+    /**
+     * Search for companies
+     * 
+     * <p>Returns the companies matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its domain for the rest.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<SearchEnrichCompaniesResponse>} - The async response
+     */
+    public CompletableFuture<SearchEnrichCompaniesResponse> searchEnrichCompanies(@Nonnull SearchEnrichCompaniesRequest request, @Nullable Options options) {
+        AsyncRequestOperation<SearchEnrichCompaniesRequest, SearchEnrichCompaniesResponse> operation
+              = new SearchEnrichCompanies.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

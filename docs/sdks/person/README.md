@@ -8,6 +8,7 @@
 * [listEnrichPeople](#listenrichpeople) - Retrieve enrichment information for a person
 * [listUnifiedPeople](#listunifiedpeople) - Search for persons by email addresses
 * [removeUnifiedPerson](#removeunifiedperson) - Erase email addresses from the unified persons
+* [searchEnrichPeople](#searchenrichpeople) - Search for people
 
 ## getUnifiedPerson
 
@@ -228,6 +229,63 @@ public class Application {
 ### Response
 
 **[RemoveUnifiedPersonResponse](../../models/operations/RemoveUnifiedPersonResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## searchEnrichPeople
+
+Returns the people matching the search parameters. Search results may hold fewer fields than a lookup; enrich a result by its id for the rest.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="searchEnrichPeople" method="get" path="/enrich/{connection_id}/person/search" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichPeopleRequest;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichPeopleResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        SearchEnrichPeopleRequest req = SearchEnrichPeopleRequest.builder()
+                .connectionId("<id>")
+                .build();
+
+        SearchEnrichPeopleResponse res = sdk.person().searchEnrichPeople()
+                .request(req)
+                .call();
+
+        if (res.enrichPersons().isPresent()) {
+            System.out.println(res.enrichPersons().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                         | Type                                                                              | Required                                                                          | Description                                                                       |
+| --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| `request`                                                                         | [SearchEnrichPeopleRequest](../../models/operations/SearchEnrichPeopleRequest.md) | :heavy_check_mark:                                                                | The request object to use for the request.                                        |
+
+### Response
+
+**[SearchEnrichPeopleResponse](../../models/operations/SearchEnrichPeopleResponse.md)**
 
 ### Errors
 

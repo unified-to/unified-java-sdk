@@ -3,10 +3,12 @@
  */
 package to.unified.unified_java_sdk.models.shared;
 
-import com.fasterxml.jackson.annotation.JsonCreator;
+import com.fasterxml.jackson.annotation.JsonAutoDetect;
 import com.fasterxml.jackson.annotation.JsonInclude.Include;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
+import com.fasterxml.jackson.databind.annotation.JsonDeserialize;
+import com.fasterxml.jackson.databind.annotation.JsonPOJOBuilder;
 import jakarta.annotation.Nonnull;
 import jakarta.annotation.Nullable;
 import java.lang.Boolean;
@@ -18,6 +20,7 @@ import java.util.Optional;
 import to.unified.unified_java_sdk.utils.Utils;
 
 
+@JsonDeserialize(builder = IntegrationSupport.Builder.class)
 public class IntegrationSupport {
 
     @JsonInclude(Include.NON_ABSENT)
@@ -131,6 +134,11 @@ public class IntegrationSupport {
 
 
     @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_company_domain")
+    private ListCompanyDomain listCompanyDomain;
+
+
+    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("list_company_id")
     private ListCompanyId listCompanyId;
 
@@ -143,6 +151,11 @@ public class IntegrationSupport {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("list_content_id")
     private ListContentId listContentId;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_country")
+    private ListCountry listCountry;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -193,6 +206,16 @@ public class IntegrationSupport {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("list_email")
     private ListEmail listEmail;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_employees_gte")
+    private ListEmployeesGte listEmployeesGte;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_employees_lte")
+    private ListEmployeesLte listEmployeesLte;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -283,6 +306,31 @@ public class IntegrationSupport {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("list_label_id")
     private ListLabelId listLabelId;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_last_funded_gte")
+    private ListLastFundedGte listLastFundedGte;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_last_funded_lte")
+    private ListLastFundedLte listLastFundedLte;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_last_funding_amount_gte")
+    private ListLastFundingAmountGte listLastFundingAmountGte;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_last_funding_amount_lte")
+    private ListLastFundingAmountLte listLastFundingAmountLte;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_last_funding_type")
+    private ListLastFundingType listLastFundingType;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -571,6 +619,11 @@ public class IntegrationSupport {
 
 
     @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_tags")
+    private ListTags listTags;
+
+
+    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("list_task_id")
     private ListTaskId listTaskId;
 
@@ -588,6 +641,21 @@ public class IntegrationSupport {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("list_ticket_id")
     private ListTicketId listTicketId;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_title")
+    private ListTitle listTitle;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_total_funding_amount_gte")
+    private ListTotalFundingAmountGte listTotalFundingAmountGte;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_total_funding_amount_lte")
+    private ListTotalFundingAmountLte listTotalFundingAmountLte;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -779,6 +847,11 @@ public class IntegrationSupport {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("search_email")
     private SearchEmail searchEmail;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("search_id")
+    private SearchId searchId;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -1225,577 +1298,7 @@ public class IntegrationSupport {
     @JsonProperty("webhook_events")
     private PropertyIntegrationSupportWebhookEvents webhookEvents;
 
-    @JsonCreator
-    public IntegrationSupport(
-            @JsonProperty("from_webhook") @Nullable FromWebhook fromWebhook,
-            @JsonProperty("inbound_fields") @Nullable Map<String, String> inboundFields,
-            @JsonProperty("list_account_id") @Nullable ListAccountId listAccountId,
-            @JsonProperty("list_ad_id") @Nullable ListAdId listAdId,
-            @JsonProperty("list_agent_id") @Nullable ListAgentId listAgentId,
-            @JsonProperty("list_application_id") @Nullable ListApplicationId listApplicationId,
-            @JsonProperty("list_approver_user_id") @Nullable ListApproverUserId listApproverUserId,
-            @JsonProperty("list_assigned_user_id") @Nullable ListAssignedUserId listAssignedUserId,
-            @JsonProperty("list_bankfeedaccount_id") @Nullable ListBankfeedaccountId listBankfeedaccountId,
-            @JsonProperty("list_benefit_id") @Nullable ListBenefitId listBenefitId,
-            @JsonProperty("list_bill_id") @Nullable ListBillId listBillId,
-            @JsonProperty("list_branch_id") @Nullable ListBranchId listBranchId,
-            @JsonProperty("list_building_id") @Nullable ListBuildingId listBuildingId,
-            @JsonProperty("list_calendar_id") @Nullable ListCalendarId listCalendarId,
-            @JsonProperty("list_call_id") @Nullable ListCallId listCallId,
-            @JsonProperty("list_campaign_id") @Nullable ListCampaignId listCampaignId,
-            @JsonProperty("list_candidate_id") @Nullable ListCandidateId listCandidateId,
-            @JsonProperty("list_carrier_id") @Nullable ListCarrierId listCarrierId,
-            @JsonProperty("list_category_id") @Nullable ListCategoryId listCategoryId,
-            @JsonProperty("list_channel_id") @Nullable ListChannelId listChannelId,
-            @JsonProperty("list_class_id") @Nullable ListClassId listClassId,
-            @JsonProperty("list_collection_id") @Nullable ListCollectionId listCollectionId,
-            @JsonProperty("list_company_id") @Nullable ListCompanyId listCompanyId,
-            @JsonProperty("list_contact_id") @Nullable ListContactId listContactId,
-            @JsonProperty("list_content_id") @Nullable ListContentId listContentId,
-            @JsonProperty("list_course_id") @Nullable ListCourseId listCourseId,
-            @JsonProperty("list_customer_id") @Nullable ListCustomerId listCustomerId,
-            @JsonProperty("list_cycle_id") @Nullable ListCycleId listCycleId,
-            @JsonProperty("list_database_id") @Nullable ListDatabaseId listDatabaseId,
-            @JsonProperty("list_deal_id") @Nullable ListDealId listDealId,
-            @JsonProperty("list_destination_id") @Nullable ListDestinationId listDestinationId,
-            @JsonProperty("list_dimension") @Nullable ListDimension listDimension,
-            @JsonProperty("list_document_id") @Nullable ListDocumentId listDocumentId,
-            @JsonProperty("list_effective_status") @Nullable ListEffectiveStatus listEffectiveStatus,
-            @JsonProperty("list_email") @Nullable ListEmail listEmail,
-            @JsonProperty("list_end_lt") @Nullable ListEndLt listEndLt,
-            @JsonProperty("list_event_id") @Nullable ListEventId listEventId,
-            @JsonProperty("list_expand") @Nullable ListExpand listExpand,
-            @JsonProperty("list_form_id") @Nullable ListFormId listFormId,
-            @JsonProperty("list_fulltext") @Nullable ListFulltext listFulltext,
-            @JsonProperty("list_goal") @Nullable ListGoal listGoal,
-            @JsonProperty("list_group_id") @Nullable ListGroupId listGroupId,
-            @JsonProperty("list_guest_id") @Nullable ListGuestId listGuestId,
-            @JsonProperty("list_instance_id") @Nullable ListInstanceId listInstanceId,
-            @JsonProperty("list_instructor_id") @Nullable ListInstructorId listInstructorId,
-            @JsonProperty("list_interview_id") @Nullable ListInterviewId listInterviewId,
-            @JsonProperty("list_invoice_id") @Nullable ListInvoiceId listInvoiceId,
-            @JsonProperty("list_io_id") @Nullable ListIoId listIoId,
-            @JsonProperty("list_issue_id") @Nullable ListIssueId listIssueId,
-            @JsonProperty("list_item_id") @Nullable ListItemId listItemId,
-            @JsonProperty("list_item_variant_id") @Nullable ListItemVariantId listItemVariantId,
-            @JsonProperty("list_job_id") @Nullable ListJobId listJobId,
-            @JsonProperty("list_label_id") @Nullable ListLabelId listLabelId,
-            @JsonProperty("list_lead_id") @Nullable ListLeadId listLeadId,
-            @JsonProperty("list_lease_id") @Nullable ListLeaseId listLeaseId,
-            @JsonProperty("list_limit") @Nullable ListLimit listLimit,
-            @JsonProperty("list_link_id") @Nullable ListLinkId listLinkId,
-            @JsonProperty("list_list_id") @Nullable ListListId listListId,
-            @JsonProperty("list_listing_id") @Nullable ListListingId listListingId,
-            @JsonProperty("list_location_id") @Nullable ListLocationId listLocationId,
-            @JsonProperty("list_matter_id") @Nullable ListMatterId listMatterId,
-            @JsonProperty("list_medium") @Nullable ListMedium listMedium,
-            @JsonProperty("list_meeting_url") @Nullable ListMeetingUrl listMeetingUrl,
-            @JsonProperty("list_member_id") @Nullable ListMemberId listMemberId,
-            @JsonProperty("list_offset") @Nullable ListOffset listOffset,
-            @JsonProperty("list_order") @Nullable ListOrder listOrder,
-            @JsonProperty("list_order_id") @Nullable ListOrderId listOrderId,
-            @JsonProperty("list_org_id") @Nullable ListOrgId listOrgId,
-            @JsonProperty("list_package_id") @Nullable ListPackageId listPackageId,
-            @JsonProperty("list_page_id") @Nullable ListPageId listPageId,
-            @JsonProperty("list_parent_id") @Nullable ListParentId listParentId,
-            @JsonProperty("list_part_id") @Nullable ListPartId listPartId,
-            @JsonProperty("list_partner_id") @Nullable ListPartnerId listPartnerId,
-            @JsonProperty("list_patient_id") @Nullable ListPatientId listPatientId,
-            @JsonProperty("list_payment_id") @Nullable ListPaymentId listPaymentId,
-            @JsonProperty("list_payslip_id") @Nullable ListPayslipId listPayslipId,
-            @JsonProperty("list_pipeline_id") @Nullable ListPipelineId listPipelineId,
-            @JsonProperty("list_post_id") @Nullable ListPostId listPostId,
-            @JsonProperty("list_practicearea_id") @Nullable ListPracticeareaId listPracticeareaId,
-            @JsonProperty("list_practitioner_id") @Nullable ListPractitionerId listPractitionerId,
-            @JsonProperty("list_profile_id") @Nullable ListProfileId listProfileId,
-            @JsonProperty("list_program_id") @Nullable ListProgramId listProgramId,
-            @JsonProperty("list_project_id") @Nullable ListProjectId listProjectId,
-            @JsonProperty("list_property_id") @Nullable ListPropertyId listPropertyId,
-            @JsonProperty("list_query") @Nullable ListQuery listQuery,
-            @JsonProperty("list_rateplan_id") @Nullable ListRateplanId listRateplanId,
-            @JsonProperty("list_raw_fields") @Nullable ListRawFields listRawFields,
-            @JsonProperty("list_reference") @Nullable ListReference listReference,
-            @JsonProperty("list_region_id") @Nullable ListRegionId listRegionId,
-            @JsonProperty("list_repo_id") @Nullable ListRepoId listRepoId,
-            @JsonProperty("list_reservation_id") @Nullable ListReservationId listReservationId,
-            @JsonProperty("list_resident_id") @Nullable ListResidentId listResidentId,
-            @JsonProperty("list_role_id") @Nullable ListRoleId listRoleId,
-            @JsonProperty("list_room_id") @Nullable ListRoomId listRoomId,
-            @JsonProperty("list_root_id") @Nullable ListRootId listRootId,
-            @JsonProperty("list_saleschannel_id") @Nullable ListSaleschannelId listSaleschannelId,
-            @JsonProperty("list_segment_id") @Nullable ListSegmentId listSegmentId,
-            @JsonProperty("list_service_id") @Nullable ListServiceId listServiceId,
-            @JsonProperty("list_session_id") @Nullable ListSessionId listSessionId,
-            @JsonProperty("list_shipment_id") @Nullable ListShipmentId listShipmentId,
-            @JsonProperty("list_size") @Nullable ListSize listSize,
-            @JsonProperty("list_sort_by_created_at") @Nullable ListSortByCreatedAt listSortByCreatedAt,
-            @JsonProperty("list_sort_by_name") @Nullable ListSortByName listSortByName,
-            @JsonProperty("list_sort_by_updated_at") @Nullable ListSortByUpdatedAt listSortByUpdatedAt,
-            @JsonProperty("list_source") @Nullable ListSource listSource,
-            @JsonProperty("list_space_id") @Nullable ListSpaceId listSpaceId,
-            @JsonProperty("list_start_gte") @Nullable ListStartGte listStartGte,
-            @JsonProperty("list_status") @Nullable ListStatus listStatus,
-            @JsonProperty("list_student_id") @Nullable ListStudentId listStudentId,
-            @JsonProperty("list_table_id") @Nullable ListTableId listTableId,
-            @JsonProperty("list_task_id") @Nullable ListTaskId listTaskId,
-            @JsonProperty("list_teacher_id") @Nullable ListTeacherId listTeacherId,
-            @JsonProperty("list_template_id") @Nullable ListTemplateId listTemplateId,
-            @JsonProperty("list_ticket_id") @Nullable ListTicketId listTicketId,
-            @JsonProperty("list_type") @Nullable ListType listType,
-            @JsonProperty("list_unit_id") @Nullable ListUnitId listUnitId,
-            @JsonProperty("list_unittype_id") @Nullable ListUnittypeId listUnittypeId,
-            @JsonProperty("list_updated_gte") @Nullable ListUpdatedGte listUpdatedGte,
-            @JsonProperty("list_user_id") @Nullable ListUserId listUserId,
-            @JsonProperty("list_user_mentioned_id") @Nullable ListUserMentionedId listUserMentionedId,
-            @JsonProperty("list_vehicle_id") @Nullable ListVehicleId listVehicleId,
-            @JsonProperty("list_visitor_id") @Nullable ListVisitorId listVisitorId,
-            @JsonProperty("methods") @Nullable Map<String, Boolean> methods,
-            @JsonProperty("native_webhook_calendar_id") @Nullable NativeWebhookCalendarId nativeWebhookCalendarId,
-            @JsonProperty("native_webhook_carrier_id") @Nullable NativeWebhookCarrierId nativeWebhookCarrierId,
-            @JsonProperty("native_webhook_channel_id") @Nullable NativeWebhookChannelId nativeWebhookChannelId,
-            @JsonProperty("native_webhook_company_id") @Nullable NativeWebhookCompanyId nativeWebhookCompanyId,
-            @JsonProperty("native_webhook_course_id") @Nullable NativeWebhookCourseId nativeWebhookCourseId,
-            @JsonProperty("native_webhook_database_id") @Nullable NativeWebhookDatabaseId nativeWebhookDatabaseId,
-            @JsonProperty("native_webhook_event_id") @Nullable NativeWebhookEventId nativeWebhookEventId,
-            @JsonProperty("native_webhook_form_id") @Nullable NativeWebhookFormId nativeWebhookFormId,
-            @JsonProperty("native_webhook_io_id") @Nullable NativeWebhookIoId nativeWebhookIoId,
-            @JsonProperty("native_webhook_label_id") @Nullable NativeWebhookLabelId nativeWebhookLabelId,
-            @JsonProperty("native_webhook_list_id") @Nullable NativeWebhookListId nativeWebhookListId,
-            @JsonProperty("native_webhook_member_id") @Nullable NativeWebhookMemberId nativeWebhookMemberId,
-            @JsonProperty("native_webhook_order_id") @Nullable NativeWebhookOrderId nativeWebhookOrderId,
-            @JsonProperty("native_webhook_parent_id") @Nullable NativeWebhookParentId nativeWebhookParentId,
-            @JsonProperty("native_webhook_project_id") @Nullable NativeWebhookProjectId nativeWebhookProjectId,
-            @JsonProperty("native_webhook_property_id") @Nullable NativeWebhookPropertyId nativeWebhookPropertyId,
-            @JsonProperty("native_webhook_session_id") @Nullable NativeWebhookSessionId nativeWebhookSessionId,
-            @JsonProperty("native_webhook_shipment_id") @Nullable NativeWebhookShipmentId nativeWebhookShipmentId,
-            @JsonProperty("native_webhook_student_id") @Nullable NativeWebhookStudentId nativeWebhookStudentId,
-            @JsonProperty("native_webhook_table_id") @Nullable NativeWebhookTableId nativeWebhookTableId,
-            @JsonProperty("native_webhook_task_id") @Nullable NativeWebhookTaskId nativeWebhookTaskId,
-            @JsonProperty("native_webhook_template_id") @Nullable NativeWebhookTemplateId nativeWebhookTemplateId,
-            @JsonProperty("native_webhook_type") @Nullable NativeWebhookType nativeWebhookType,
-            @JsonProperty("native_webhook_updated_gte") @Nullable NativeWebhookUpdatedGte nativeWebhookUpdatedGte,
-            @JsonProperty("native_webhook_visitor_id") @Nullable NativeWebhookVisitorId nativeWebhookVisitorId,
-            @JsonProperty("outbound_fields") @Nullable Map<String, String> outboundFields,
-            @JsonProperty("raw_objects") @Nonnull List<String> rawObjects,
-            @JsonProperty("search_domain") @Nullable SearchDomain searchDomain,
-            @JsonProperty("search_email") @Nullable SearchEmail searchEmail,
-            @JsonProperty("search_linkedinurl") @Nullable SearchLinkedinurl searchLinkedinurl,
-            @JsonProperty("search_name") @Nullable SearchName searchName,
-            @JsonProperty("search_twitter") @Nullable SearchTwitter searchTwitter,
-            @JsonProperty("slow_fields") @Nullable List<String> slowFields,
-            @JsonProperty("virtual_webhook_account_id") @Nullable VirtualWebhookAccountId virtualWebhookAccountId,
-            @JsonProperty("virtual_webhook_ad_id") @Nullable VirtualWebhookAdId virtualWebhookAdId,
-            @JsonProperty("virtual_webhook_application_id") @Nullable VirtualWebhookApplicationId virtualWebhookApplicationId,
-            @JsonProperty("virtual_webhook_approver_user_id") @Nullable VirtualWebhookApproverUserId virtualWebhookApproverUserId,
-            @JsonProperty("virtual_webhook_assigned_user_id") @Nullable VirtualWebhookAssignedUserId virtualWebhookAssignedUserId,
-            @JsonProperty("virtual_webhook_bankfeedaccount_id") @Nullable VirtualWebhookBankfeedaccountId virtualWebhookBankfeedaccountId,
-            @JsonProperty("virtual_webhook_benefit_id") @Nullable VirtualWebhookBenefitId virtualWebhookBenefitId,
-            @JsonProperty("virtual_webhook_bill_id") @Nullable VirtualWebhookBillId virtualWebhookBillId,
-            @JsonProperty("virtual_webhook_branch_id") @Nullable VirtualWebhookBranchId virtualWebhookBranchId,
-            @JsonProperty("virtual_webhook_building_id") @Nullable VirtualWebhookBuildingId virtualWebhookBuildingId,
-            @JsonProperty("virtual_webhook_calendar_id") @Nullable VirtualWebhookCalendarId virtualWebhookCalendarId,
-            @JsonProperty("virtual_webhook_call_id") @Nullable VirtualWebhookCallId virtualWebhookCallId,
-            @JsonProperty("virtual_webhook_campaign_id") @Nullable VirtualWebhookCampaignId virtualWebhookCampaignId,
-            @JsonProperty("virtual_webhook_candidate_id") @Nullable VirtualWebhookCandidateId virtualWebhookCandidateId,
-            @JsonProperty("virtual_webhook_carrier_id") @Nullable VirtualWebhookCarrierId virtualWebhookCarrierId,
-            @JsonProperty("virtual_webhook_channel_id") @Nullable VirtualWebhookChannelId virtualWebhookChannelId,
-            @JsonProperty("virtual_webhook_collection_id") @Nullable VirtualWebhookCollectionId virtualWebhookCollectionId,
-            @JsonProperty("virtual_webhook_company_id") @Nullable VirtualWebhookCompanyId virtualWebhookCompanyId,
-            @JsonProperty("virtual_webhook_contact_id") @Nullable VirtualWebhookContactId virtualWebhookContactId,
-            @JsonProperty("virtual_webhook_course_id") @Nullable VirtualWebhookCourseId virtualWebhookCourseId,
-            @JsonProperty("virtual_webhook_customer_id") @Nullable VirtualWebhookCustomerId virtualWebhookCustomerId,
-            @JsonProperty("virtual_webhook_cycle_id") @Nullable VirtualWebhookCycleId virtualWebhookCycleId,
-            @JsonProperty("virtual_webhook_database_id") @Nullable VirtualWebhookDatabaseId virtualWebhookDatabaseId,
-            @JsonProperty("virtual_webhook_deal_id") @Nullable VirtualWebhookDealId virtualWebhookDealId,
-            @JsonProperty("virtual_webhook_effective_status") @Nullable VirtualWebhookEffectiveStatus virtualWebhookEffectiveStatus,
-            @JsonProperty("virtual_webhook_end_lt") @Nullable VirtualWebhookEndLt virtualWebhookEndLt,
-            @JsonProperty("virtual_webhook_event_id") @Nullable VirtualWebhookEventId virtualWebhookEventId,
-            @JsonProperty("virtual_webhook_expand") @Nullable VirtualWebhookExpand virtualWebhookExpand,
-            @JsonProperty("virtual_webhook_fields") @Nullable VirtualWebhookFields virtualWebhookFields,
-            @JsonProperty("virtual_webhook_form_id") @Nullable VirtualWebhookFormId virtualWebhookFormId,
-            @JsonProperty("virtual_webhook_group_id") @Nullable VirtualWebhookGroupId virtualWebhookGroupId,
-            @JsonProperty("virtual_webhook_guest_id") @Nullable VirtualWebhookGuestId virtualWebhookGuestId,
-            @JsonProperty("virtual_webhook_invoice_id") @Nullable VirtualWebhookInvoiceId virtualWebhookInvoiceId,
-            @JsonProperty("virtual_webhook_io_id") @Nullable VirtualWebhookIoId virtualWebhookIoId,
-            @JsonProperty("virtual_webhook_issue_id") @Nullable VirtualWebhookIssueId virtualWebhookIssueId,
-            @JsonProperty("virtual_webhook_item_id") @Nullable VirtualWebhookItemId virtualWebhookItemId,
-            @JsonProperty("virtual_webhook_item_variant_id") @Nullable VirtualWebhookItemVariantId virtualWebhookItemVariantId,
-            @JsonProperty("virtual_webhook_job_id") @Nullable VirtualWebhookJobId virtualWebhookJobId,
-            @JsonProperty("virtual_webhook_label_id") @Nullable VirtualWebhookLabelId virtualWebhookLabelId,
-            @JsonProperty("virtual_webhook_lead_id") @Nullable VirtualWebhookLeadId virtualWebhookLeadId,
-            @JsonProperty("virtual_webhook_lease_id") @Nullable VirtualWebhookLeaseId virtualWebhookLeaseId,
-            @JsonProperty("virtual_webhook_limit") @Nullable VirtualWebhookLimit virtualWebhookLimit,
-            @JsonProperty("virtual_webhook_link_id") @Nullable VirtualWebhookLinkId virtualWebhookLinkId,
-            @JsonProperty("virtual_webhook_list_id") @Nullable VirtualWebhookListId virtualWebhookListId,
-            @JsonProperty("virtual_webhook_listing_id") @Nullable VirtualWebhookListingId virtualWebhookListingId,
-            @JsonProperty("virtual_webhook_location_id") @Nullable VirtualWebhookLocationId virtualWebhookLocationId,
-            @JsonProperty("virtual_webhook_matter_id") @Nullable VirtualWebhookMatterId virtualWebhookMatterId,
-            @JsonProperty("virtual_webhook_member_id") @Nullable VirtualWebhookMemberId virtualWebhookMemberId,
-            @JsonProperty("virtual_webhook_order_id") @Nullable VirtualWebhookOrderId virtualWebhookOrderId,
-            @JsonProperty("virtual_webhook_org_id") @Nullable VirtualWebhookOrgId virtualWebhookOrgId,
-            @JsonProperty("virtual_webhook_page_id") @Nullable VirtualWebhookPageId virtualWebhookPageId,
-            @JsonProperty("virtual_webhook_parent_id") @Nullable VirtualWebhookParentId virtualWebhookParentId,
-            @JsonProperty("virtual_webhook_part_id") @Nullable VirtualWebhookPartId virtualWebhookPartId,
-            @JsonProperty("virtual_webhook_patient_id") @Nullable VirtualWebhookPatientId virtualWebhookPatientId,
-            @JsonProperty("virtual_webhook_payment_id") @Nullable VirtualWebhookPaymentId virtualWebhookPaymentId,
-            @JsonProperty("virtual_webhook_pipeline_id") @Nullable VirtualWebhookPipelineId virtualWebhookPipelineId,
-            @JsonProperty("virtual_webhook_post_id") @Nullable VirtualWebhookPostId virtualWebhookPostId,
-            @JsonProperty("virtual_webhook_practicearea_id") @Nullable VirtualWebhookPracticeareaId virtualWebhookPracticeareaId,
-            @JsonProperty("virtual_webhook_practitioner_id") @Nullable VirtualWebhookPractitionerId virtualWebhookPractitionerId,
-            @JsonProperty("virtual_webhook_profile_id") @Nullable VirtualWebhookProfileId virtualWebhookProfileId,
-            @JsonProperty("virtual_webhook_project_id") @Nullable VirtualWebhookProjectId virtualWebhookProjectId,
-            @JsonProperty("virtual_webhook_property_id") @Nullable VirtualWebhookPropertyId virtualWebhookPropertyId,
-            @JsonProperty("virtual_webhook_reference") @Nullable VirtualWebhookReference virtualWebhookReference,
-            @JsonProperty("virtual_webhook_repo_id") @Nullable VirtualWebhookRepoId virtualWebhookRepoId,
-            @JsonProperty("virtual_webhook_reservation_id") @Nullable VirtualWebhookReservationId virtualWebhookReservationId,
-            @JsonProperty("virtual_webhook_resident_id") @Nullable VirtualWebhookResidentId virtualWebhookResidentId,
-            @JsonProperty("virtual_webhook_saleschannel_id") @Nullable VirtualWebhookSaleschannelId virtualWebhookSaleschannelId,
-            @JsonProperty("virtual_webhook_session_id") @Nullable VirtualWebhookSessionId virtualWebhookSessionId,
-            @JsonProperty("virtual_webhook_shipment_id") @Nullable VirtualWebhookShipmentId virtualWebhookShipmentId,
-            @JsonProperty("virtual_webhook_space_id") @Nullable VirtualWebhookSpaceId virtualWebhookSpaceId,
-            @JsonProperty("virtual_webhook_start_gte") @Nullable VirtualWebhookStartGte virtualWebhookStartGte,
-            @JsonProperty("virtual_webhook_status") @Nullable VirtualWebhookStatus virtualWebhookStatus,
-            @JsonProperty("virtual_webhook_student_id") @Nullable VirtualWebhookStudentId virtualWebhookStudentId,
-            @JsonProperty("virtual_webhook_table_id") @Nullable VirtualWebhookTableId virtualWebhookTableId,
-            @JsonProperty("virtual_webhook_task_id") @Nullable VirtualWebhookTaskId virtualWebhookTaskId,
-            @JsonProperty("virtual_webhook_template_id") @Nullable VirtualWebhookTemplateId virtualWebhookTemplateId,
-            @JsonProperty("virtual_webhook_ticket_id") @Nullable VirtualWebhookTicketId virtualWebhookTicketId,
-            @JsonProperty("virtual_webhook_type") @Nullable VirtualWebhookType virtualWebhookType,
-            @JsonProperty("virtual_webhook_unit_id") @Nullable VirtualWebhookUnitId virtualWebhookUnitId,
-            @JsonProperty("virtual_webhook_updated_gte") @Nullable VirtualWebhookUpdatedGte virtualWebhookUpdatedGte,
-            @JsonProperty("virtual_webhook_user_id") @Nullable VirtualWebhookUserId virtualWebhookUserId,
-            @JsonProperty("virtual_webhook_user_mentioned_id") @Nullable VirtualWebhookUserMentionedId virtualWebhookUserMentionedId,
-            @JsonProperty("virtual_webhook_vehicle_id") @Nullable VirtualWebhookVehicleId virtualWebhookVehicleId,
-            @JsonProperty("virtual_webhook_visitor_id") @Nullable VirtualWebhookVisitorId virtualWebhookVisitorId,
-            @JsonProperty("webhook_events") @Nullable PropertyIntegrationSupportWebhookEvents webhookEvents) {
-        this.fromWebhook = fromWebhook;
-        this.inboundFields = inboundFields;
-        this.listAccountId = listAccountId;
-        this.listAdId = listAdId;
-        this.listAgentId = listAgentId;
-        this.listApplicationId = listApplicationId;
-        this.listApproverUserId = listApproverUserId;
-        this.listAssignedUserId = listAssignedUserId;
-        this.listBankfeedaccountId = listBankfeedaccountId;
-        this.listBenefitId = listBenefitId;
-        this.listBillId = listBillId;
-        this.listBranchId = listBranchId;
-        this.listBuildingId = listBuildingId;
-        this.listCalendarId = listCalendarId;
-        this.listCallId = listCallId;
-        this.listCampaignId = listCampaignId;
-        this.listCandidateId = listCandidateId;
-        this.listCarrierId = listCarrierId;
-        this.listCategoryId = listCategoryId;
-        this.listChannelId = listChannelId;
-        this.listClassId = listClassId;
-        this.listCollectionId = listCollectionId;
-        this.listCompanyId = listCompanyId;
-        this.listContactId = listContactId;
-        this.listContentId = listContentId;
-        this.listCourseId = listCourseId;
-        this.listCustomerId = listCustomerId;
-        this.listCycleId = listCycleId;
-        this.listDatabaseId = listDatabaseId;
-        this.listDealId = listDealId;
-        this.listDestinationId = listDestinationId;
-        this.listDimension = listDimension;
-        this.listDocumentId = listDocumentId;
-        this.listEffectiveStatus = listEffectiveStatus;
-        this.listEmail = listEmail;
-        this.listEndLt = listEndLt;
-        this.listEventId = listEventId;
-        this.listExpand = listExpand;
-        this.listFormId = listFormId;
-        this.listFulltext = listFulltext;
-        this.listGoal = listGoal;
-        this.listGroupId = listGroupId;
-        this.listGuestId = listGuestId;
-        this.listInstanceId = listInstanceId;
-        this.listInstructorId = listInstructorId;
-        this.listInterviewId = listInterviewId;
-        this.listInvoiceId = listInvoiceId;
-        this.listIoId = listIoId;
-        this.listIssueId = listIssueId;
-        this.listItemId = listItemId;
-        this.listItemVariantId = listItemVariantId;
-        this.listJobId = listJobId;
-        this.listLabelId = listLabelId;
-        this.listLeadId = listLeadId;
-        this.listLeaseId = listLeaseId;
-        this.listLimit = listLimit;
-        this.listLinkId = listLinkId;
-        this.listListId = listListId;
-        this.listListingId = listListingId;
-        this.listLocationId = listLocationId;
-        this.listMatterId = listMatterId;
-        this.listMedium = listMedium;
-        this.listMeetingUrl = listMeetingUrl;
-        this.listMemberId = listMemberId;
-        this.listOffset = listOffset;
-        this.listOrder = listOrder;
-        this.listOrderId = listOrderId;
-        this.listOrgId = listOrgId;
-        this.listPackageId = listPackageId;
-        this.listPageId = listPageId;
-        this.listParentId = listParentId;
-        this.listPartId = listPartId;
-        this.listPartnerId = listPartnerId;
-        this.listPatientId = listPatientId;
-        this.listPaymentId = listPaymentId;
-        this.listPayslipId = listPayslipId;
-        this.listPipelineId = listPipelineId;
-        this.listPostId = listPostId;
-        this.listPracticeareaId = listPracticeareaId;
-        this.listPractitionerId = listPractitionerId;
-        this.listProfileId = listProfileId;
-        this.listProgramId = listProgramId;
-        this.listProjectId = listProjectId;
-        this.listPropertyId = listPropertyId;
-        this.listQuery = listQuery;
-        this.listRateplanId = listRateplanId;
-        this.listRawFields = listRawFields;
-        this.listReference = listReference;
-        this.listRegionId = listRegionId;
-        this.listRepoId = listRepoId;
-        this.listReservationId = listReservationId;
-        this.listResidentId = listResidentId;
-        this.listRoleId = listRoleId;
-        this.listRoomId = listRoomId;
-        this.listRootId = listRootId;
-        this.listSaleschannelId = listSaleschannelId;
-        this.listSegmentId = listSegmentId;
-        this.listServiceId = listServiceId;
-        this.listSessionId = listSessionId;
-        this.listShipmentId = listShipmentId;
-        this.listSize = listSize;
-        this.listSortByCreatedAt = listSortByCreatedAt;
-        this.listSortByName = listSortByName;
-        this.listSortByUpdatedAt = listSortByUpdatedAt;
-        this.listSource = listSource;
-        this.listSpaceId = listSpaceId;
-        this.listStartGte = listStartGte;
-        this.listStatus = listStatus;
-        this.listStudentId = listStudentId;
-        this.listTableId = listTableId;
-        this.listTaskId = listTaskId;
-        this.listTeacherId = listTeacherId;
-        this.listTemplateId = listTemplateId;
-        this.listTicketId = listTicketId;
-        this.listType = listType;
-        this.listUnitId = listUnitId;
-        this.listUnittypeId = listUnittypeId;
-        this.listUpdatedGte = listUpdatedGte;
-        this.listUserId = listUserId;
-        this.listUserMentionedId = listUserMentionedId;
-        this.listVehicleId = listVehicleId;
-        this.listVisitorId = listVisitorId;
-        this.methods = methods;
-        this.nativeWebhookCalendarId = nativeWebhookCalendarId;
-        this.nativeWebhookCarrierId = nativeWebhookCarrierId;
-        this.nativeWebhookChannelId = nativeWebhookChannelId;
-        this.nativeWebhookCompanyId = nativeWebhookCompanyId;
-        this.nativeWebhookCourseId = nativeWebhookCourseId;
-        this.nativeWebhookDatabaseId = nativeWebhookDatabaseId;
-        this.nativeWebhookEventId = nativeWebhookEventId;
-        this.nativeWebhookFormId = nativeWebhookFormId;
-        this.nativeWebhookIoId = nativeWebhookIoId;
-        this.nativeWebhookLabelId = nativeWebhookLabelId;
-        this.nativeWebhookListId = nativeWebhookListId;
-        this.nativeWebhookMemberId = nativeWebhookMemberId;
-        this.nativeWebhookOrderId = nativeWebhookOrderId;
-        this.nativeWebhookParentId = nativeWebhookParentId;
-        this.nativeWebhookProjectId = nativeWebhookProjectId;
-        this.nativeWebhookPropertyId = nativeWebhookPropertyId;
-        this.nativeWebhookSessionId = nativeWebhookSessionId;
-        this.nativeWebhookShipmentId = nativeWebhookShipmentId;
-        this.nativeWebhookStudentId = nativeWebhookStudentId;
-        this.nativeWebhookTableId = nativeWebhookTableId;
-        this.nativeWebhookTaskId = nativeWebhookTaskId;
-        this.nativeWebhookTemplateId = nativeWebhookTemplateId;
-        this.nativeWebhookType = nativeWebhookType;
-        this.nativeWebhookUpdatedGte = nativeWebhookUpdatedGte;
-        this.nativeWebhookVisitorId = nativeWebhookVisitorId;
-        this.outboundFields = outboundFields;
-        this.rawObjects = Optional.ofNullable(rawObjects)
-            .orElseThrow(() -> new IllegalArgumentException("rawObjects cannot be null"));
-        this.searchDomain = searchDomain;
-        this.searchEmail = searchEmail;
-        this.searchLinkedinurl = searchLinkedinurl;
-        this.searchName = searchName;
-        this.searchTwitter = searchTwitter;
-        this.slowFields = slowFields;
-        this.virtualWebhookAccountId = virtualWebhookAccountId;
-        this.virtualWebhookAdId = virtualWebhookAdId;
-        this.virtualWebhookApplicationId = virtualWebhookApplicationId;
-        this.virtualWebhookApproverUserId = virtualWebhookApproverUserId;
-        this.virtualWebhookAssignedUserId = virtualWebhookAssignedUserId;
-        this.virtualWebhookBankfeedaccountId = virtualWebhookBankfeedaccountId;
-        this.virtualWebhookBenefitId = virtualWebhookBenefitId;
-        this.virtualWebhookBillId = virtualWebhookBillId;
-        this.virtualWebhookBranchId = virtualWebhookBranchId;
-        this.virtualWebhookBuildingId = virtualWebhookBuildingId;
-        this.virtualWebhookCalendarId = virtualWebhookCalendarId;
-        this.virtualWebhookCallId = virtualWebhookCallId;
-        this.virtualWebhookCampaignId = virtualWebhookCampaignId;
-        this.virtualWebhookCandidateId = virtualWebhookCandidateId;
-        this.virtualWebhookCarrierId = virtualWebhookCarrierId;
-        this.virtualWebhookChannelId = virtualWebhookChannelId;
-        this.virtualWebhookCollectionId = virtualWebhookCollectionId;
-        this.virtualWebhookCompanyId = virtualWebhookCompanyId;
-        this.virtualWebhookContactId = virtualWebhookContactId;
-        this.virtualWebhookCourseId = virtualWebhookCourseId;
-        this.virtualWebhookCustomerId = virtualWebhookCustomerId;
-        this.virtualWebhookCycleId = virtualWebhookCycleId;
-        this.virtualWebhookDatabaseId = virtualWebhookDatabaseId;
-        this.virtualWebhookDealId = virtualWebhookDealId;
-        this.virtualWebhookEffectiveStatus = virtualWebhookEffectiveStatus;
-        this.virtualWebhookEndLt = virtualWebhookEndLt;
-        this.virtualWebhookEventId = virtualWebhookEventId;
-        this.virtualWebhookExpand = virtualWebhookExpand;
-        this.virtualWebhookFields = virtualWebhookFields;
-        this.virtualWebhookFormId = virtualWebhookFormId;
-        this.virtualWebhookGroupId = virtualWebhookGroupId;
-        this.virtualWebhookGuestId = virtualWebhookGuestId;
-        this.virtualWebhookInvoiceId = virtualWebhookInvoiceId;
-        this.virtualWebhookIoId = virtualWebhookIoId;
-        this.virtualWebhookIssueId = virtualWebhookIssueId;
-        this.virtualWebhookItemId = virtualWebhookItemId;
-        this.virtualWebhookItemVariantId = virtualWebhookItemVariantId;
-        this.virtualWebhookJobId = virtualWebhookJobId;
-        this.virtualWebhookLabelId = virtualWebhookLabelId;
-        this.virtualWebhookLeadId = virtualWebhookLeadId;
-        this.virtualWebhookLeaseId = virtualWebhookLeaseId;
-        this.virtualWebhookLimit = virtualWebhookLimit;
-        this.virtualWebhookLinkId = virtualWebhookLinkId;
-        this.virtualWebhookListId = virtualWebhookListId;
-        this.virtualWebhookListingId = virtualWebhookListingId;
-        this.virtualWebhookLocationId = virtualWebhookLocationId;
-        this.virtualWebhookMatterId = virtualWebhookMatterId;
-        this.virtualWebhookMemberId = virtualWebhookMemberId;
-        this.virtualWebhookOrderId = virtualWebhookOrderId;
-        this.virtualWebhookOrgId = virtualWebhookOrgId;
-        this.virtualWebhookPageId = virtualWebhookPageId;
-        this.virtualWebhookParentId = virtualWebhookParentId;
-        this.virtualWebhookPartId = virtualWebhookPartId;
-        this.virtualWebhookPatientId = virtualWebhookPatientId;
-        this.virtualWebhookPaymentId = virtualWebhookPaymentId;
-        this.virtualWebhookPipelineId = virtualWebhookPipelineId;
-        this.virtualWebhookPostId = virtualWebhookPostId;
-        this.virtualWebhookPracticeareaId = virtualWebhookPracticeareaId;
-        this.virtualWebhookPractitionerId = virtualWebhookPractitionerId;
-        this.virtualWebhookProfileId = virtualWebhookProfileId;
-        this.virtualWebhookProjectId = virtualWebhookProjectId;
-        this.virtualWebhookPropertyId = virtualWebhookPropertyId;
-        this.virtualWebhookReference = virtualWebhookReference;
-        this.virtualWebhookRepoId = virtualWebhookRepoId;
-        this.virtualWebhookReservationId = virtualWebhookReservationId;
-        this.virtualWebhookResidentId = virtualWebhookResidentId;
-        this.virtualWebhookSaleschannelId = virtualWebhookSaleschannelId;
-        this.virtualWebhookSessionId = virtualWebhookSessionId;
-        this.virtualWebhookShipmentId = virtualWebhookShipmentId;
-        this.virtualWebhookSpaceId = virtualWebhookSpaceId;
-        this.virtualWebhookStartGte = virtualWebhookStartGte;
-        this.virtualWebhookStatus = virtualWebhookStatus;
-        this.virtualWebhookStudentId = virtualWebhookStudentId;
-        this.virtualWebhookTableId = virtualWebhookTableId;
-        this.virtualWebhookTaskId = virtualWebhookTaskId;
-        this.virtualWebhookTemplateId = virtualWebhookTemplateId;
-        this.virtualWebhookTicketId = virtualWebhookTicketId;
-        this.virtualWebhookType = virtualWebhookType;
-        this.virtualWebhookUnitId = virtualWebhookUnitId;
-        this.virtualWebhookUpdatedGte = virtualWebhookUpdatedGte;
-        this.virtualWebhookUserId = virtualWebhookUserId;
-        this.virtualWebhookUserMentionedId = virtualWebhookUserMentionedId;
-        this.virtualWebhookVehicleId = virtualWebhookVehicleId;
-        this.virtualWebhookVisitorId = virtualWebhookVisitorId;
-        this.webhookEvents = webhookEvents;
-    }
-    
-    public IntegrationSupport(
-            @Nonnull List<String> rawObjects) {
-        this(null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, rawObjects,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null, null, null,
-            null);
-    }
+    public IntegrationSupport() {}
 
     public Optional<FromWebhook> fromWebhook() {
         return Optional.ofNullable(this.fromWebhook);
@@ -1885,6 +1388,10 @@ public class IntegrationSupport {
         return Optional.ofNullable(this.listCollectionId);
     }
 
+    public Optional<ListCompanyDomain> listCompanyDomain() {
+        return Optional.ofNullable(this.listCompanyDomain);
+    }
+
     public Optional<ListCompanyId> listCompanyId() {
         return Optional.ofNullable(this.listCompanyId);
     }
@@ -1895,6 +1402,10 @@ public class IntegrationSupport {
 
     public Optional<ListContentId> listContentId() {
         return Optional.ofNullable(this.listContentId);
+    }
+
+    public Optional<ListCountry> listCountry() {
+        return Optional.ofNullable(this.listCountry);
     }
 
     public Optional<ListCourseId> listCourseId() {
@@ -1935,6 +1446,14 @@ public class IntegrationSupport {
 
     public Optional<ListEmail> listEmail() {
         return Optional.ofNullable(this.listEmail);
+    }
+
+    public Optional<ListEmployeesGte> listEmployeesGte() {
+        return Optional.ofNullable(this.listEmployeesGte);
+    }
+
+    public Optional<ListEmployeesLte> listEmployeesLte() {
+        return Optional.ofNullable(this.listEmployeesLte);
     }
 
     public Optional<ListEndLt> listEndLt() {
@@ -2007,6 +1526,26 @@ public class IntegrationSupport {
 
     public Optional<ListLabelId> listLabelId() {
         return Optional.ofNullable(this.listLabelId);
+    }
+
+    public Optional<ListLastFundedGte> listLastFundedGte() {
+        return Optional.ofNullable(this.listLastFundedGte);
+    }
+
+    public Optional<ListLastFundedLte> listLastFundedLte() {
+        return Optional.ofNullable(this.listLastFundedLte);
+    }
+
+    public Optional<ListLastFundingAmountGte> listLastFundingAmountGte() {
+        return Optional.ofNullable(this.listLastFundingAmountGte);
+    }
+
+    public Optional<ListLastFundingAmountLte> listLastFundingAmountLte() {
+        return Optional.ofNullable(this.listLastFundingAmountLte);
+    }
+
+    public Optional<ListLastFundingType> listLastFundingType() {
+        return Optional.ofNullable(this.listLastFundingType);
     }
 
     public Optional<ListLeadId> listLeadId() {
@@ -2237,6 +1776,10 @@ public class IntegrationSupport {
         return Optional.ofNullable(this.listTableId);
     }
 
+    public Optional<ListTags> listTags() {
+        return Optional.ofNullable(this.listTags);
+    }
+
     public Optional<ListTaskId> listTaskId() {
         return Optional.ofNullable(this.listTaskId);
     }
@@ -2251,6 +1794,18 @@ public class IntegrationSupport {
 
     public Optional<ListTicketId> listTicketId() {
         return Optional.ofNullable(this.listTicketId);
+    }
+
+    public Optional<ListTitle> listTitle() {
+        return Optional.ofNullable(this.listTitle);
+    }
+
+    public Optional<ListTotalFundingAmountGte> listTotalFundingAmountGte() {
+        return Optional.ofNullable(this.listTotalFundingAmountGte);
+    }
+
+    public Optional<ListTotalFundingAmountLte> listTotalFundingAmountLte() {
+        return Optional.ofNullable(this.listTotalFundingAmountLte);
     }
 
     public Optional<ListType> listType() {
@@ -2406,6 +1961,10 @@ public class IntegrationSupport {
 
     public Optional<SearchEmail> searchEmail() {
         return Optional.ofNullable(this.searchEmail);
+    }
+
+    public Optional<SearchId> searchId() {
+        return Optional.ofNullable(this.searchId);
     }
 
     public Optional<SearchLinkedinurl> searchLinkedinurl() {
@@ -2901,6 +2460,12 @@ public class IntegrationSupport {
     }
 
 
+    public IntegrationSupport withListCompanyDomain(@Nullable ListCompanyDomain listCompanyDomain) {
+        this.listCompanyDomain = listCompanyDomain;
+        return this;
+    }
+
+
     public IntegrationSupport withListCompanyId(@Nullable ListCompanyId listCompanyId) {
         this.listCompanyId = listCompanyId;
         return this;
@@ -2915,6 +2480,12 @@ public class IntegrationSupport {
 
     public IntegrationSupport withListContentId(@Nullable ListContentId listContentId) {
         this.listContentId = listContentId;
+        return this;
+    }
+
+
+    public IntegrationSupport withListCountry(@Nullable ListCountry listCountry) {
+        this.listCountry = listCountry;
         return this;
     }
 
@@ -2975,6 +2546,18 @@ public class IntegrationSupport {
 
     public IntegrationSupport withListEmail(@Nullable ListEmail listEmail) {
         this.listEmail = listEmail;
+        return this;
+    }
+
+
+    public IntegrationSupport withListEmployeesGte(@Nullable ListEmployeesGte listEmployeesGte) {
+        this.listEmployeesGte = listEmployeesGte;
+        return this;
+    }
+
+
+    public IntegrationSupport withListEmployeesLte(@Nullable ListEmployeesLte listEmployeesLte) {
+        this.listEmployeesLte = listEmployeesLte;
         return this;
     }
 
@@ -3083,6 +2666,36 @@ public class IntegrationSupport {
 
     public IntegrationSupport withListLabelId(@Nullable ListLabelId listLabelId) {
         this.listLabelId = listLabelId;
+        return this;
+    }
+
+
+    public IntegrationSupport withListLastFundedGte(@Nullable ListLastFundedGte listLastFundedGte) {
+        this.listLastFundedGte = listLastFundedGte;
+        return this;
+    }
+
+
+    public IntegrationSupport withListLastFundedLte(@Nullable ListLastFundedLte listLastFundedLte) {
+        this.listLastFundedLte = listLastFundedLte;
+        return this;
+    }
+
+
+    public IntegrationSupport withListLastFundingAmountGte(@Nullable ListLastFundingAmountGte listLastFundingAmountGte) {
+        this.listLastFundingAmountGte = listLastFundingAmountGte;
+        return this;
+    }
+
+
+    public IntegrationSupport withListLastFundingAmountLte(@Nullable ListLastFundingAmountLte listLastFundingAmountLte) {
+        this.listLastFundingAmountLte = listLastFundingAmountLte;
+        return this;
+    }
+
+
+    public IntegrationSupport withListLastFundingType(@Nullable ListLastFundingType listLastFundingType) {
+        this.listLastFundingType = listLastFundingType;
         return this;
     }
 
@@ -3429,6 +3042,12 @@ public class IntegrationSupport {
     }
 
 
+    public IntegrationSupport withListTags(@Nullable ListTags listTags) {
+        this.listTags = listTags;
+        return this;
+    }
+
+
     public IntegrationSupport withListTaskId(@Nullable ListTaskId listTaskId) {
         this.listTaskId = listTaskId;
         return this;
@@ -3449,6 +3068,24 @@ public class IntegrationSupport {
 
     public IntegrationSupport withListTicketId(@Nullable ListTicketId listTicketId) {
         this.listTicketId = listTicketId;
+        return this;
+    }
+
+
+    public IntegrationSupport withListTitle(@Nullable ListTitle listTitle) {
+        this.listTitle = listTitle;
+        return this;
+    }
+
+
+    public IntegrationSupport withListTotalFundingAmountGte(@Nullable ListTotalFundingAmountGte listTotalFundingAmountGte) {
+        this.listTotalFundingAmountGte = listTotalFundingAmountGte;
+        return this;
+    }
+
+
+    public IntegrationSupport withListTotalFundingAmountLte(@Nullable ListTotalFundingAmountLte listTotalFundingAmountLte) {
+        this.listTotalFundingAmountLte = listTotalFundingAmountLte;
         return this;
     }
 
@@ -3680,6 +3317,12 @@ public class IntegrationSupport {
 
     public IntegrationSupport withSearchEmail(@Nullable SearchEmail searchEmail) {
         this.searchEmail = searchEmail;
+        return this;
+    }
+
+
+    public IntegrationSupport withSearchId(@Nullable SearchId searchId) {
+        this.searchId = searchId;
         return this;
     }
 
@@ -4250,9 +3893,11 @@ public class IntegrationSupport {
             Utils.enhancedDeepEquals(this.listChannelId, other.listChannelId) &&
             Utils.enhancedDeepEquals(this.listClassId, other.listClassId) &&
             Utils.enhancedDeepEquals(this.listCollectionId, other.listCollectionId) &&
+            Utils.enhancedDeepEquals(this.listCompanyDomain, other.listCompanyDomain) &&
             Utils.enhancedDeepEquals(this.listCompanyId, other.listCompanyId) &&
             Utils.enhancedDeepEquals(this.listContactId, other.listContactId) &&
             Utils.enhancedDeepEquals(this.listContentId, other.listContentId) &&
+            Utils.enhancedDeepEquals(this.listCountry, other.listCountry) &&
             Utils.enhancedDeepEquals(this.listCourseId, other.listCourseId) &&
             Utils.enhancedDeepEquals(this.listCustomerId, other.listCustomerId) &&
             Utils.enhancedDeepEquals(this.listCycleId, other.listCycleId) &&
@@ -4263,6 +3908,8 @@ public class IntegrationSupport {
             Utils.enhancedDeepEquals(this.listDocumentId, other.listDocumentId) &&
             Utils.enhancedDeepEquals(this.listEffectiveStatus, other.listEffectiveStatus) &&
             Utils.enhancedDeepEquals(this.listEmail, other.listEmail) &&
+            Utils.enhancedDeepEquals(this.listEmployeesGte, other.listEmployeesGte) &&
+            Utils.enhancedDeepEquals(this.listEmployeesLte, other.listEmployeesLte) &&
             Utils.enhancedDeepEquals(this.listEndLt, other.listEndLt) &&
             Utils.enhancedDeepEquals(this.listEventId, other.listEventId) &&
             Utils.enhancedDeepEquals(this.listExpand, other.listExpand) &&
@@ -4281,6 +3928,11 @@ public class IntegrationSupport {
             Utils.enhancedDeepEquals(this.listItemVariantId, other.listItemVariantId) &&
             Utils.enhancedDeepEquals(this.listJobId, other.listJobId) &&
             Utils.enhancedDeepEquals(this.listLabelId, other.listLabelId) &&
+            Utils.enhancedDeepEquals(this.listLastFundedGte, other.listLastFundedGte) &&
+            Utils.enhancedDeepEquals(this.listLastFundedLte, other.listLastFundedLte) &&
+            Utils.enhancedDeepEquals(this.listLastFundingAmountGte, other.listLastFundingAmountGte) &&
+            Utils.enhancedDeepEquals(this.listLastFundingAmountLte, other.listLastFundingAmountLte) &&
+            Utils.enhancedDeepEquals(this.listLastFundingType, other.listLastFundingType) &&
             Utils.enhancedDeepEquals(this.listLeadId, other.listLeadId) &&
             Utils.enhancedDeepEquals(this.listLeaseId, other.listLeaseId) &&
             Utils.enhancedDeepEquals(this.listLimit, other.listLimit) &&
@@ -4338,10 +3990,14 @@ public class IntegrationSupport {
             Utils.enhancedDeepEquals(this.listStatus, other.listStatus) &&
             Utils.enhancedDeepEquals(this.listStudentId, other.listStudentId) &&
             Utils.enhancedDeepEquals(this.listTableId, other.listTableId) &&
+            Utils.enhancedDeepEquals(this.listTags, other.listTags) &&
             Utils.enhancedDeepEquals(this.listTaskId, other.listTaskId) &&
             Utils.enhancedDeepEquals(this.listTeacherId, other.listTeacherId) &&
             Utils.enhancedDeepEquals(this.listTemplateId, other.listTemplateId) &&
             Utils.enhancedDeepEquals(this.listTicketId, other.listTicketId) &&
+            Utils.enhancedDeepEquals(this.listTitle, other.listTitle) &&
+            Utils.enhancedDeepEquals(this.listTotalFundingAmountGte, other.listTotalFundingAmountGte) &&
+            Utils.enhancedDeepEquals(this.listTotalFundingAmountLte, other.listTotalFundingAmountLte) &&
             Utils.enhancedDeepEquals(this.listType, other.listType) &&
             Utils.enhancedDeepEquals(this.listUnitId, other.listUnitId) &&
             Utils.enhancedDeepEquals(this.listUnittypeId, other.listUnittypeId) &&
@@ -4380,6 +4036,7 @@ public class IntegrationSupport {
             Utils.enhancedDeepEquals(this.rawObjects, other.rawObjects) &&
             Utils.enhancedDeepEquals(this.searchDomain, other.searchDomain) &&
             Utils.enhancedDeepEquals(this.searchEmail, other.searchEmail) &&
+            Utils.enhancedDeepEquals(this.searchId, other.searchId) &&
             Utils.enhancedDeepEquals(this.searchLinkedinurl, other.searchLinkedinurl) &&
             Utils.enhancedDeepEquals(this.searchName, other.searchName) &&
             Utils.enhancedDeepEquals(this.searchTwitter, other.searchTwitter) &&
@@ -4481,17 +4138,20 @@ public class IntegrationSupport {
             listBuildingId, listCalendarId, listCallId,
             listCampaignId, listCandidateId, listCarrierId,
             listCategoryId, listChannelId, listClassId,
-            listCollectionId, listCompanyId, listContactId,
-            listContentId, listCourseId, listCustomerId,
-            listCycleId, listDatabaseId, listDealId,
-            listDestinationId, listDimension, listDocumentId,
-            listEffectiveStatus, listEmail, listEndLt,
-            listEventId, listExpand, listFormId,
-            listFulltext, listGoal, listGroupId,
-            listGuestId, listInstanceId, listInstructorId,
-            listInterviewId, listInvoiceId, listIoId,
-            listIssueId, listItemId, listItemVariantId,
-            listJobId, listLabelId, listLeadId,
+            listCollectionId, listCompanyDomain, listCompanyId,
+            listContactId, listContentId, listCountry,
+            listCourseId, listCustomerId, listCycleId,
+            listDatabaseId, listDealId, listDestinationId,
+            listDimension, listDocumentId, listEffectiveStatus,
+            listEmail, listEmployeesGte, listEmployeesLte,
+            listEndLt, listEventId, listExpand,
+            listFormId, listFulltext, listGoal,
+            listGroupId, listGuestId, listInstanceId,
+            listInstructorId, listInterviewId, listInvoiceId,
+            listIoId, listIssueId, listItemId,
+            listItemVariantId, listJobId, listLabelId,
+            listLastFundedGte, listLastFundedLte, listLastFundingAmountGte,
+            listLastFundingAmountLte, listLastFundingType, listLeadId,
             listLeaseId, listLimit, listLinkId,
             listListId, listListingId, listLocationId,
             listMatterId, listMedium, listMeetingUrl,
@@ -4510,51 +4170,52 @@ public class IntegrationSupport {
             listShipmentId, listSize, listSortByCreatedAt,
             listSortByName, listSortByUpdatedAt, listSource,
             listSpaceId, listStartGte, listStatus,
-            listStudentId, listTableId, listTaskId,
-            listTeacherId, listTemplateId, listTicketId,
-            listType, listUnitId, listUnittypeId,
-            listUpdatedGte, listUserId, listUserMentionedId,
-            listVehicleId, listVisitorId, methods,
-            nativeWebhookCalendarId, nativeWebhookCarrierId, nativeWebhookChannelId,
-            nativeWebhookCompanyId, nativeWebhookCourseId, nativeWebhookDatabaseId,
-            nativeWebhookEventId, nativeWebhookFormId, nativeWebhookIoId,
-            nativeWebhookLabelId, nativeWebhookListId, nativeWebhookMemberId,
-            nativeWebhookOrderId, nativeWebhookParentId, nativeWebhookProjectId,
-            nativeWebhookPropertyId, nativeWebhookSessionId, nativeWebhookShipmentId,
-            nativeWebhookStudentId, nativeWebhookTableId, nativeWebhookTaskId,
-            nativeWebhookTemplateId, nativeWebhookType, nativeWebhookUpdatedGte,
-            nativeWebhookVisitorId, outboundFields, rawObjects,
-            searchDomain, searchEmail, searchLinkedinurl,
-            searchName, searchTwitter, slowFields,
-            virtualWebhookAccountId, virtualWebhookAdId, virtualWebhookApplicationId,
-            virtualWebhookApproverUserId, virtualWebhookAssignedUserId, virtualWebhookBankfeedaccountId,
-            virtualWebhookBenefitId, virtualWebhookBillId, virtualWebhookBranchId,
-            virtualWebhookBuildingId, virtualWebhookCalendarId, virtualWebhookCallId,
-            virtualWebhookCampaignId, virtualWebhookCandidateId, virtualWebhookCarrierId,
-            virtualWebhookChannelId, virtualWebhookCollectionId, virtualWebhookCompanyId,
-            virtualWebhookContactId, virtualWebhookCourseId, virtualWebhookCustomerId,
-            virtualWebhookCycleId, virtualWebhookDatabaseId, virtualWebhookDealId,
-            virtualWebhookEffectiveStatus, virtualWebhookEndLt, virtualWebhookEventId,
-            virtualWebhookExpand, virtualWebhookFields, virtualWebhookFormId,
-            virtualWebhookGroupId, virtualWebhookGuestId, virtualWebhookInvoiceId,
-            virtualWebhookIoId, virtualWebhookIssueId, virtualWebhookItemId,
-            virtualWebhookItemVariantId, virtualWebhookJobId, virtualWebhookLabelId,
-            virtualWebhookLeadId, virtualWebhookLeaseId, virtualWebhookLimit,
-            virtualWebhookLinkId, virtualWebhookListId, virtualWebhookListingId,
-            virtualWebhookLocationId, virtualWebhookMatterId, virtualWebhookMemberId,
-            virtualWebhookOrderId, virtualWebhookOrgId, virtualWebhookPageId,
-            virtualWebhookParentId, virtualWebhookPartId, virtualWebhookPatientId,
-            virtualWebhookPaymentId, virtualWebhookPipelineId, virtualWebhookPostId,
-            virtualWebhookPracticeareaId, virtualWebhookPractitionerId, virtualWebhookProfileId,
-            virtualWebhookProjectId, virtualWebhookPropertyId, virtualWebhookReference,
-            virtualWebhookRepoId, virtualWebhookReservationId, virtualWebhookResidentId,
-            virtualWebhookSaleschannelId, virtualWebhookSessionId, virtualWebhookShipmentId,
-            virtualWebhookSpaceId, virtualWebhookStartGte, virtualWebhookStatus,
-            virtualWebhookStudentId, virtualWebhookTableId, virtualWebhookTaskId,
-            virtualWebhookTemplateId, virtualWebhookTicketId, virtualWebhookType,
-            virtualWebhookUnitId, virtualWebhookUpdatedGte, virtualWebhookUserId,
-            virtualWebhookUserMentionedId, virtualWebhookVehicleId, virtualWebhookVisitorId,
-            webhookEvents);
+            listStudentId, listTableId, listTags,
+            listTaskId, listTeacherId, listTemplateId,
+            listTicketId, listTitle, listTotalFundingAmountGte,
+            listTotalFundingAmountLte, listType, listUnitId,
+            listUnittypeId, listUpdatedGte, listUserId,
+            listUserMentionedId, listVehicleId, listVisitorId,
+            methods, nativeWebhookCalendarId, nativeWebhookCarrierId,
+            nativeWebhookChannelId, nativeWebhookCompanyId, nativeWebhookCourseId,
+            nativeWebhookDatabaseId, nativeWebhookEventId, nativeWebhookFormId,
+            nativeWebhookIoId, nativeWebhookLabelId, nativeWebhookListId,
+            nativeWebhookMemberId, nativeWebhookOrderId, nativeWebhookParentId,
+            nativeWebhookProjectId, nativeWebhookPropertyId, nativeWebhookSessionId,
+            nativeWebhookShipmentId, nativeWebhookStudentId, nativeWebhookTableId,
+            nativeWebhookTaskId, nativeWebhookTemplateId, nativeWebhookType,
+            nativeWebhookUpdatedGte, nativeWebhookVisitorId, outboundFields,
+            rawObjects, searchDomain, searchEmail,
+            searchId, searchLinkedinurl, searchName,
+            searchTwitter, slowFields, virtualWebhookAccountId,
+            virtualWebhookAdId, virtualWebhookApplicationId, virtualWebhookApproverUserId,
+            virtualWebhookAssignedUserId, virtualWebhookBankfeedaccountId, virtualWebhookBenefitId,
+            virtualWebhookBillId, virtualWebhookBranchId, virtualWebhookBuildingId,
+            virtualWebhookCalendarId, virtualWebhookCallId, virtualWebhookCampaignId,
+            virtualWebhookCandidateId, virtualWebhookCarrierId, virtualWebhookChannelId,
+            virtualWebhookCollectionId, virtualWebhookCompanyId, virtualWebhookContactId,
+            virtualWebhookCourseId, virtualWebhookCustomerId, virtualWebhookCycleId,
+            virtualWebhookDatabaseId, virtualWebhookDealId, virtualWebhookEffectiveStatus,
+            virtualWebhookEndLt, virtualWebhookEventId, virtualWebhookExpand,
+            virtualWebhookFields, virtualWebhookFormId, virtualWebhookGroupId,
+            virtualWebhookGuestId, virtualWebhookInvoiceId, virtualWebhookIoId,
+            virtualWebhookIssueId, virtualWebhookItemId, virtualWebhookItemVariantId,
+            virtualWebhookJobId, virtualWebhookLabelId, virtualWebhookLeadId,
+            virtualWebhookLeaseId, virtualWebhookLimit, virtualWebhookLinkId,
+            virtualWebhookListId, virtualWebhookListingId, virtualWebhookLocationId,
+            virtualWebhookMatterId, virtualWebhookMemberId, virtualWebhookOrderId,
+            virtualWebhookOrgId, virtualWebhookPageId, virtualWebhookParentId,
+            virtualWebhookPartId, virtualWebhookPatientId, virtualWebhookPaymentId,
+            virtualWebhookPipelineId, virtualWebhookPostId, virtualWebhookPracticeareaId,
+            virtualWebhookPractitionerId, virtualWebhookProfileId, virtualWebhookProjectId,
+            virtualWebhookPropertyId, virtualWebhookReference, virtualWebhookRepoId,
+            virtualWebhookReservationId, virtualWebhookResidentId, virtualWebhookSaleschannelId,
+            virtualWebhookSessionId, virtualWebhookShipmentId, virtualWebhookSpaceId,
+            virtualWebhookStartGte, virtualWebhookStatus, virtualWebhookStudentId,
+            virtualWebhookTableId, virtualWebhookTaskId, virtualWebhookTemplateId,
+            virtualWebhookTicketId, virtualWebhookType, virtualWebhookUnitId,
+            virtualWebhookUpdatedGte, virtualWebhookUserId, virtualWebhookUserMentionedId,
+            virtualWebhookVehicleId, virtualWebhookVisitorId, webhookEvents);
     }
     
     @Override
@@ -4582,9 +4243,11 @@ public class IntegrationSupport {
                 "listChannelId", listChannelId,
                 "listClassId", listClassId,
                 "listCollectionId", listCollectionId,
+                "listCompanyDomain", listCompanyDomain,
                 "listCompanyId", listCompanyId,
                 "listContactId", listContactId,
                 "listContentId", listContentId,
+                "listCountry", listCountry,
                 "listCourseId", listCourseId,
                 "listCustomerId", listCustomerId,
                 "listCycleId", listCycleId,
@@ -4595,6 +4258,8 @@ public class IntegrationSupport {
                 "listDocumentId", listDocumentId,
                 "listEffectiveStatus", listEffectiveStatus,
                 "listEmail", listEmail,
+                "listEmployeesGte", listEmployeesGte,
+                "listEmployeesLte", listEmployeesLte,
                 "listEndLt", listEndLt,
                 "listEventId", listEventId,
                 "listExpand", listExpand,
@@ -4613,6 +4278,11 @@ public class IntegrationSupport {
                 "listItemVariantId", listItemVariantId,
                 "listJobId", listJobId,
                 "listLabelId", listLabelId,
+                "listLastFundedGte", listLastFundedGte,
+                "listLastFundedLte", listLastFundedLte,
+                "listLastFundingAmountGte", listLastFundingAmountGte,
+                "listLastFundingAmountLte", listLastFundingAmountLte,
+                "listLastFundingType", listLastFundingType,
                 "listLeadId", listLeadId,
                 "listLeaseId", listLeaseId,
                 "listLimit", listLimit,
@@ -4670,10 +4340,14 @@ public class IntegrationSupport {
                 "listStatus", listStatus,
                 "listStudentId", listStudentId,
                 "listTableId", listTableId,
+                "listTags", listTags,
                 "listTaskId", listTaskId,
                 "listTeacherId", listTeacherId,
                 "listTemplateId", listTemplateId,
                 "listTicketId", listTicketId,
+                "listTitle", listTitle,
+                "listTotalFundingAmountGte", listTotalFundingAmountGte,
+                "listTotalFundingAmountLte", listTotalFundingAmountLte,
                 "listType", listType,
                 "listUnitId", listUnitId,
                 "listUnittypeId", listUnittypeId,
@@ -4712,6 +4386,7 @@ public class IntegrationSupport {
                 "rawObjects", rawObjects,
                 "searchDomain", searchDomain,
                 "searchEmail", searchEmail,
+                "searchId", searchId,
                 "searchLinkedinurl", searchLinkedinurl,
                 "searchName", searchName,
                 "searchTwitter", searchTwitter,
@@ -4804,6 +4479,8 @@ public class IntegrationSupport {
     }
 
     @SuppressWarnings("UnusedReturnValue")
+    @JsonPOJOBuilder(withPrefix = "")
+    @JsonAutoDetect(setterVisibility = JsonAutoDetect.Visibility.ANY, getterVisibility = JsonAutoDetect.Visibility.NONE, isGetterVisibility = JsonAutoDetect.Visibility.NONE, fieldVisibility = JsonAutoDetect.Visibility.NONE, creatorVisibility = JsonAutoDetect.Visibility.NONE)
     public final static class Builder {
 
         private FromWebhook fromWebhook;
@@ -4850,11 +4527,15 @@ public class IntegrationSupport {
 
         private ListCollectionId listCollectionId;
 
+        private ListCompanyDomain listCompanyDomain;
+
         private ListCompanyId listCompanyId;
 
         private ListContactId listContactId;
 
         private ListContentId listContentId;
+
+        private ListCountry listCountry;
 
         private ListCourseId listCourseId;
 
@@ -4875,6 +4556,10 @@ public class IntegrationSupport {
         private ListEffectiveStatus listEffectiveStatus;
 
         private ListEmail listEmail;
+
+        private ListEmployeesGte listEmployeesGte;
+
+        private ListEmployeesLte listEmployeesLte;
 
         private ListEndLt listEndLt;
 
@@ -4911,6 +4596,16 @@ public class IntegrationSupport {
         private ListJobId listJobId;
 
         private ListLabelId listLabelId;
+
+        private ListLastFundedGte listLastFundedGte;
+
+        private ListLastFundedLte listLastFundedLte;
+
+        private ListLastFundingAmountGte listLastFundingAmountGte;
+
+        private ListLastFundingAmountLte listLastFundingAmountLte;
+
+        private ListLastFundingType listLastFundingType;
 
         private ListLeadId listLeadId;
 
@@ -5026,6 +4721,8 @@ public class IntegrationSupport {
 
         private ListTableId listTableId;
 
+        private ListTags listTags;
+
         private ListTaskId listTaskId;
 
         private ListTeacherId listTeacherId;
@@ -5033,6 +4730,12 @@ public class IntegrationSupport {
         private ListTemplateId listTemplateId;
 
         private ListTicketId listTicketId;
+
+        private ListTitle listTitle;
+
+        private ListTotalFundingAmountGte listTotalFundingAmountGte;
+
+        private ListTotalFundingAmountLte listTotalFundingAmountLte;
 
         private ListType listType;
 
@@ -5109,6 +4812,8 @@ public class IntegrationSupport {
         private SearchDomain searchDomain;
 
         private SearchEmail searchEmail;
+
+        private SearchId searchId;
 
         private SearchLinkedinurl searchLinkedinurl;
 
@@ -5292,746 +4997,973 @@ public class IntegrationSupport {
           // force use of static builder() method
         }
 
+        @JsonProperty("from_webhook")
         public Builder fromWebhook(@Nullable FromWebhook fromWebhook) {
             this.fromWebhook = fromWebhook;
             return this;
         }
 
+        @JsonProperty("inbound_fields")
         public Builder inboundFields(@Nullable Map<String, String> inboundFields) {
             this.inboundFields = inboundFields;
             return this;
         }
 
+        @JsonProperty("list_account_id")
         public Builder listAccountId(@Nullable ListAccountId listAccountId) {
             this.listAccountId = listAccountId;
             return this;
         }
 
+        @JsonProperty("list_ad_id")
         public Builder listAdId(@Nullable ListAdId listAdId) {
             this.listAdId = listAdId;
             return this;
         }
 
+        @JsonProperty("list_agent_id")
         public Builder listAgentId(@Nullable ListAgentId listAgentId) {
             this.listAgentId = listAgentId;
             return this;
         }
 
+        @JsonProperty("list_application_id")
         public Builder listApplicationId(@Nullable ListApplicationId listApplicationId) {
             this.listApplicationId = listApplicationId;
             return this;
         }
 
+        @JsonProperty("list_approver_user_id")
         public Builder listApproverUserId(@Nullable ListApproverUserId listApproverUserId) {
             this.listApproverUserId = listApproverUserId;
             return this;
         }
 
+        @JsonProperty("list_assigned_user_id")
         public Builder listAssignedUserId(@Nullable ListAssignedUserId listAssignedUserId) {
             this.listAssignedUserId = listAssignedUserId;
             return this;
         }
 
+        @JsonProperty("list_bankfeedaccount_id")
         public Builder listBankfeedaccountId(@Nullable ListBankfeedaccountId listBankfeedaccountId) {
             this.listBankfeedaccountId = listBankfeedaccountId;
             return this;
         }
 
+        @JsonProperty("list_benefit_id")
         public Builder listBenefitId(@Nullable ListBenefitId listBenefitId) {
             this.listBenefitId = listBenefitId;
             return this;
         }
 
+        @JsonProperty("list_bill_id")
         public Builder listBillId(@Nullable ListBillId listBillId) {
             this.listBillId = listBillId;
             return this;
         }
 
+        @JsonProperty("list_branch_id")
         public Builder listBranchId(@Nullable ListBranchId listBranchId) {
             this.listBranchId = listBranchId;
             return this;
         }
 
+        @JsonProperty("list_building_id")
         public Builder listBuildingId(@Nullable ListBuildingId listBuildingId) {
             this.listBuildingId = listBuildingId;
             return this;
         }
 
+        @JsonProperty("list_calendar_id")
         public Builder listCalendarId(@Nullable ListCalendarId listCalendarId) {
             this.listCalendarId = listCalendarId;
             return this;
         }
 
+        @JsonProperty("list_call_id")
         public Builder listCallId(@Nullable ListCallId listCallId) {
             this.listCallId = listCallId;
             return this;
         }
 
+        @JsonProperty("list_campaign_id")
         public Builder listCampaignId(@Nullable ListCampaignId listCampaignId) {
             this.listCampaignId = listCampaignId;
             return this;
         }
 
+        @JsonProperty("list_candidate_id")
         public Builder listCandidateId(@Nullable ListCandidateId listCandidateId) {
             this.listCandidateId = listCandidateId;
             return this;
         }
 
+        @JsonProperty("list_carrier_id")
         public Builder listCarrierId(@Nullable ListCarrierId listCarrierId) {
             this.listCarrierId = listCarrierId;
             return this;
         }
 
+        @JsonProperty("list_category_id")
         public Builder listCategoryId(@Nullable ListCategoryId listCategoryId) {
             this.listCategoryId = listCategoryId;
             return this;
         }
 
+        @JsonProperty("list_channel_id")
         public Builder listChannelId(@Nullable ListChannelId listChannelId) {
             this.listChannelId = listChannelId;
             return this;
         }
 
+        @JsonProperty("list_class_id")
         public Builder listClassId(@Nullable ListClassId listClassId) {
             this.listClassId = listClassId;
             return this;
         }
 
+        @JsonProperty("list_collection_id")
         public Builder listCollectionId(@Nullable ListCollectionId listCollectionId) {
             this.listCollectionId = listCollectionId;
             return this;
         }
 
+        @JsonProperty("list_company_domain")
+        public Builder listCompanyDomain(@Nullable ListCompanyDomain listCompanyDomain) {
+            this.listCompanyDomain = listCompanyDomain;
+            return this;
+        }
+
+        @JsonProperty("list_company_id")
         public Builder listCompanyId(@Nullable ListCompanyId listCompanyId) {
             this.listCompanyId = listCompanyId;
             return this;
         }
 
+        @JsonProperty("list_contact_id")
         public Builder listContactId(@Nullable ListContactId listContactId) {
             this.listContactId = listContactId;
             return this;
         }
 
+        @JsonProperty("list_content_id")
         public Builder listContentId(@Nullable ListContentId listContentId) {
             this.listContentId = listContentId;
             return this;
         }
 
+        @JsonProperty("list_country")
+        public Builder listCountry(@Nullable ListCountry listCountry) {
+            this.listCountry = listCountry;
+            return this;
+        }
+
+        @JsonProperty("list_course_id")
         public Builder listCourseId(@Nullable ListCourseId listCourseId) {
             this.listCourseId = listCourseId;
             return this;
         }
 
+        @JsonProperty("list_customer_id")
         public Builder listCustomerId(@Nullable ListCustomerId listCustomerId) {
             this.listCustomerId = listCustomerId;
             return this;
         }
 
+        @JsonProperty("list_cycle_id")
         public Builder listCycleId(@Nullable ListCycleId listCycleId) {
             this.listCycleId = listCycleId;
             return this;
         }
 
+        @JsonProperty("list_database_id")
         public Builder listDatabaseId(@Nullable ListDatabaseId listDatabaseId) {
             this.listDatabaseId = listDatabaseId;
             return this;
         }
 
+        @JsonProperty("list_deal_id")
         public Builder listDealId(@Nullable ListDealId listDealId) {
             this.listDealId = listDealId;
             return this;
         }
 
+        @JsonProperty("list_destination_id")
         public Builder listDestinationId(@Nullable ListDestinationId listDestinationId) {
             this.listDestinationId = listDestinationId;
             return this;
         }
 
+        @JsonProperty("list_dimension")
         public Builder listDimension(@Nullable ListDimension listDimension) {
             this.listDimension = listDimension;
             return this;
         }
 
+        @JsonProperty("list_document_id")
         public Builder listDocumentId(@Nullable ListDocumentId listDocumentId) {
             this.listDocumentId = listDocumentId;
             return this;
         }
 
+        @JsonProperty("list_effective_status")
         public Builder listEffectiveStatus(@Nullable ListEffectiveStatus listEffectiveStatus) {
             this.listEffectiveStatus = listEffectiveStatus;
             return this;
         }
 
+        @JsonProperty("list_email")
         public Builder listEmail(@Nullable ListEmail listEmail) {
             this.listEmail = listEmail;
             return this;
         }
 
+        @JsonProperty("list_employees_gte")
+        public Builder listEmployeesGte(@Nullable ListEmployeesGte listEmployeesGte) {
+            this.listEmployeesGte = listEmployeesGte;
+            return this;
+        }
+
+        @JsonProperty("list_employees_lte")
+        public Builder listEmployeesLte(@Nullable ListEmployeesLte listEmployeesLte) {
+            this.listEmployeesLte = listEmployeesLte;
+            return this;
+        }
+
+        @JsonProperty("list_end_lt")
         public Builder listEndLt(@Nullable ListEndLt listEndLt) {
             this.listEndLt = listEndLt;
             return this;
         }
 
+        @JsonProperty("list_event_id")
         public Builder listEventId(@Nullable ListEventId listEventId) {
             this.listEventId = listEventId;
             return this;
         }
 
+        @JsonProperty("list_expand")
         public Builder listExpand(@Nullable ListExpand listExpand) {
             this.listExpand = listExpand;
             return this;
         }
 
+        @JsonProperty("list_form_id")
         public Builder listFormId(@Nullable ListFormId listFormId) {
             this.listFormId = listFormId;
             return this;
         }
 
+        @JsonProperty("list_fulltext")
         public Builder listFulltext(@Nullable ListFulltext listFulltext) {
             this.listFulltext = listFulltext;
             return this;
         }
 
+        @JsonProperty("list_goal")
         public Builder listGoal(@Nullable ListGoal listGoal) {
             this.listGoal = listGoal;
             return this;
         }
 
+        @JsonProperty("list_group_id")
         public Builder listGroupId(@Nullable ListGroupId listGroupId) {
             this.listGroupId = listGroupId;
             return this;
         }
 
+        @JsonProperty("list_guest_id")
         public Builder listGuestId(@Nullable ListGuestId listGuestId) {
             this.listGuestId = listGuestId;
             return this;
         }
 
+        @JsonProperty("list_instance_id")
         public Builder listInstanceId(@Nullable ListInstanceId listInstanceId) {
             this.listInstanceId = listInstanceId;
             return this;
         }
 
+        @JsonProperty("list_instructor_id")
         public Builder listInstructorId(@Nullable ListInstructorId listInstructorId) {
             this.listInstructorId = listInstructorId;
             return this;
         }
 
+        @JsonProperty("list_interview_id")
         public Builder listInterviewId(@Nullable ListInterviewId listInterviewId) {
             this.listInterviewId = listInterviewId;
             return this;
         }
 
+        @JsonProperty("list_invoice_id")
         public Builder listInvoiceId(@Nullable ListInvoiceId listInvoiceId) {
             this.listInvoiceId = listInvoiceId;
             return this;
         }
 
+        @JsonProperty("list_io_id")
         public Builder listIoId(@Nullable ListIoId listIoId) {
             this.listIoId = listIoId;
             return this;
         }
 
+        @JsonProperty("list_issue_id")
         public Builder listIssueId(@Nullable ListIssueId listIssueId) {
             this.listIssueId = listIssueId;
             return this;
         }
 
+        @JsonProperty("list_item_id")
         public Builder listItemId(@Nullable ListItemId listItemId) {
             this.listItemId = listItemId;
             return this;
         }
 
+        @JsonProperty("list_item_variant_id")
         public Builder listItemVariantId(@Nullable ListItemVariantId listItemVariantId) {
             this.listItemVariantId = listItemVariantId;
             return this;
         }
 
+        @JsonProperty("list_job_id")
         public Builder listJobId(@Nullable ListJobId listJobId) {
             this.listJobId = listJobId;
             return this;
         }
 
+        @JsonProperty("list_label_id")
         public Builder listLabelId(@Nullable ListLabelId listLabelId) {
             this.listLabelId = listLabelId;
             return this;
         }
 
+        @JsonProperty("list_last_funded_gte")
+        public Builder listLastFundedGte(@Nullable ListLastFundedGte listLastFundedGte) {
+            this.listLastFundedGte = listLastFundedGte;
+            return this;
+        }
+
+        @JsonProperty("list_last_funded_lte")
+        public Builder listLastFundedLte(@Nullable ListLastFundedLte listLastFundedLte) {
+            this.listLastFundedLte = listLastFundedLte;
+            return this;
+        }
+
+        @JsonProperty("list_last_funding_amount_gte")
+        public Builder listLastFundingAmountGte(@Nullable ListLastFundingAmountGte listLastFundingAmountGte) {
+            this.listLastFundingAmountGte = listLastFundingAmountGte;
+            return this;
+        }
+
+        @JsonProperty("list_last_funding_amount_lte")
+        public Builder listLastFundingAmountLte(@Nullable ListLastFundingAmountLte listLastFundingAmountLte) {
+            this.listLastFundingAmountLte = listLastFundingAmountLte;
+            return this;
+        }
+
+        @JsonProperty("list_last_funding_type")
+        public Builder listLastFundingType(@Nullable ListLastFundingType listLastFundingType) {
+            this.listLastFundingType = listLastFundingType;
+            return this;
+        }
+
+        @JsonProperty("list_lead_id")
         public Builder listLeadId(@Nullable ListLeadId listLeadId) {
             this.listLeadId = listLeadId;
             return this;
         }
 
+        @JsonProperty("list_lease_id")
         public Builder listLeaseId(@Nullable ListLeaseId listLeaseId) {
             this.listLeaseId = listLeaseId;
             return this;
         }
 
+        @JsonProperty("list_limit")
         public Builder listLimit(@Nullable ListLimit listLimit) {
             this.listLimit = listLimit;
             return this;
         }
 
+        @JsonProperty("list_link_id")
         public Builder listLinkId(@Nullable ListLinkId listLinkId) {
             this.listLinkId = listLinkId;
             return this;
         }
 
+        @JsonProperty("list_list_id")
         public Builder listListId(@Nullable ListListId listListId) {
             this.listListId = listListId;
             return this;
         }
 
+        @JsonProperty("list_listing_id")
         public Builder listListingId(@Nullable ListListingId listListingId) {
             this.listListingId = listListingId;
             return this;
         }
 
+        @JsonProperty("list_location_id")
         public Builder listLocationId(@Nullable ListLocationId listLocationId) {
             this.listLocationId = listLocationId;
             return this;
         }
 
+        @JsonProperty("list_matter_id")
         public Builder listMatterId(@Nullable ListMatterId listMatterId) {
             this.listMatterId = listMatterId;
             return this;
         }
 
+        @JsonProperty("list_medium")
         public Builder listMedium(@Nullable ListMedium listMedium) {
             this.listMedium = listMedium;
             return this;
         }
 
+        @JsonProperty("list_meeting_url")
         public Builder listMeetingUrl(@Nullable ListMeetingUrl listMeetingUrl) {
             this.listMeetingUrl = listMeetingUrl;
             return this;
         }
 
+        @JsonProperty("list_member_id")
         public Builder listMemberId(@Nullable ListMemberId listMemberId) {
             this.listMemberId = listMemberId;
             return this;
         }
 
+        @JsonProperty("list_offset")
         public Builder listOffset(@Nullable ListOffset listOffset) {
             this.listOffset = listOffset;
             return this;
         }
 
+        @JsonProperty("list_order")
         public Builder listOrder(@Nullable ListOrder listOrder) {
             this.listOrder = listOrder;
             return this;
         }
 
+        @JsonProperty("list_order_id")
         public Builder listOrderId(@Nullable ListOrderId listOrderId) {
             this.listOrderId = listOrderId;
             return this;
         }
 
+        @JsonProperty("list_org_id")
         public Builder listOrgId(@Nullable ListOrgId listOrgId) {
             this.listOrgId = listOrgId;
             return this;
         }
 
+        @JsonProperty("list_package_id")
         public Builder listPackageId(@Nullable ListPackageId listPackageId) {
             this.listPackageId = listPackageId;
             return this;
         }
 
+        @JsonProperty("list_page_id")
         public Builder listPageId(@Nullable ListPageId listPageId) {
             this.listPageId = listPageId;
             return this;
         }
 
+        @JsonProperty("list_parent_id")
         public Builder listParentId(@Nullable ListParentId listParentId) {
             this.listParentId = listParentId;
             return this;
         }
 
+        @JsonProperty("list_part_id")
         public Builder listPartId(@Nullable ListPartId listPartId) {
             this.listPartId = listPartId;
             return this;
         }
 
+        @JsonProperty("list_partner_id")
         public Builder listPartnerId(@Nullable ListPartnerId listPartnerId) {
             this.listPartnerId = listPartnerId;
             return this;
         }
 
+        @JsonProperty("list_patient_id")
         public Builder listPatientId(@Nullable ListPatientId listPatientId) {
             this.listPatientId = listPatientId;
             return this;
         }
 
+        @JsonProperty("list_payment_id")
         public Builder listPaymentId(@Nullable ListPaymentId listPaymentId) {
             this.listPaymentId = listPaymentId;
             return this;
         }
 
+        @JsonProperty("list_payslip_id")
         public Builder listPayslipId(@Nullable ListPayslipId listPayslipId) {
             this.listPayslipId = listPayslipId;
             return this;
         }
 
+        @JsonProperty("list_pipeline_id")
         public Builder listPipelineId(@Nullable ListPipelineId listPipelineId) {
             this.listPipelineId = listPipelineId;
             return this;
         }
 
+        @JsonProperty("list_post_id")
         public Builder listPostId(@Nullable ListPostId listPostId) {
             this.listPostId = listPostId;
             return this;
         }
 
+        @JsonProperty("list_practicearea_id")
         public Builder listPracticeareaId(@Nullable ListPracticeareaId listPracticeareaId) {
             this.listPracticeareaId = listPracticeareaId;
             return this;
         }
 
+        @JsonProperty("list_practitioner_id")
         public Builder listPractitionerId(@Nullable ListPractitionerId listPractitionerId) {
             this.listPractitionerId = listPractitionerId;
             return this;
         }
 
+        @JsonProperty("list_profile_id")
         public Builder listProfileId(@Nullable ListProfileId listProfileId) {
             this.listProfileId = listProfileId;
             return this;
         }
 
+        @JsonProperty("list_program_id")
         public Builder listProgramId(@Nullable ListProgramId listProgramId) {
             this.listProgramId = listProgramId;
             return this;
         }
 
+        @JsonProperty("list_project_id")
         public Builder listProjectId(@Nullable ListProjectId listProjectId) {
             this.listProjectId = listProjectId;
             return this;
         }
 
+        @JsonProperty("list_property_id")
         public Builder listPropertyId(@Nullable ListPropertyId listPropertyId) {
             this.listPropertyId = listPropertyId;
             return this;
         }
 
+        @JsonProperty("list_query")
         public Builder listQuery(@Nullable ListQuery listQuery) {
             this.listQuery = listQuery;
             return this;
         }
 
+        @JsonProperty("list_rateplan_id")
         public Builder listRateplanId(@Nullable ListRateplanId listRateplanId) {
             this.listRateplanId = listRateplanId;
             return this;
         }
 
+        @JsonProperty("list_raw_fields")
         public Builder listRawFields(@Nullable ListRawFields listRawFields) {
             this.listRawFields = listRawFields;
             return this;
         }
 
+        @JsonProperty("list_reference")
         public Builder listReference(@Nullable ListReference listReference) {
             this.listReference = listReference;
             return this;
         }
 
+        @JsonProperty("list_region_id")
         public Builder listRegionId(@Nullable ListRegionId listRegionId) {
             this.listRegionId = listRegionId;
             return this;
         }
 
+        @JsonProperty("list_repo_id")
         public Builder listRepoId(@Nullable ListRepoId listRepoId) {
             this.listRepoId = listRepoId;
             return this;
         }
 
+        @JsonProperty("list_reservation_id")
         public Builder listReservationId(@Nullable ListReservationId listReservationId) {
             this.listReservationId = listReservationId;
             return this;
         }
 
+        @JsonProperty("list_resident_id")
         public Builder listResidentId(@Nullable ListResidentId listResidentId) {
             this.listResidentId = listResidentId;
             return this;
         }
 
+        @JsonProperty("list_role_id")
         public Builder listRoleId(@Nullable ListRoleId listRoleId) {
             this.listRoleId = listRoleId;
             return this;
         }
 
+        @JsonProperty("list_room_id")
         public Builder listRoomId(@Nullable ListRoomId listRoomId) {
             this.listRoomId = listRoomId;
             return this;
         }
 
+        @JsonProperty("list_root_id")
         public Builder listRootId(@Nullable ListRootId listRootId) {
             this.listRootId = listRootId;
             return this;
         }
 
+        @JsonProperty("list_saleschannel_id")
         public Builder listSaleschannelId(@Nullable ListSaleschannelId listSaleschannelId) {
             this.listSaleschannelId = listSaleschannelId;
             return this;
         }
 
+        @JsonProperty("list_segment_id")
         public Builder listSegmentId(@Nullable ListSegmentId listSegmentId) {
             this.listSegmentId = listSegmentId;
             return this;
         }
 
+        @JsonProperty("list_service_id")
         public Builder listServiceId(@Nullable ListServiceId listServiceId) {
             this.listServiceId = listServiceId;
             return this;
         }
 
+        @JsonProperty("list_session_id")
         public Builder listSessionId(@Nullable ListSessionId listSessionId) {
             this.listSessionId = listSessionId;
             return this;
         }
 
+        @JsonProperty("list_shipment_id")
         public Builder listShipmentId(@Nullable ListShipmentId listShipmentId) {
             this.listShipmentId = listShipmentId;
             return this;
         }
 
+        @JsonProperty("list_size")
         public Builder listSize(@Nullable ListSize listSize) {
             this.listSize = listSize;
             return this;
         }
 
+        @JsonProperty("list_sort_by_created_at")
         public Builder listSortByCreatedAt(@Nullable ListSortByCreatedAt listSortByCreatedAt) {
             this.listSortByCreatedAt = listSortByCreatedAt;
             return this;
         }
 
+        @JsonProperty("list_sort_by_name")
         public Builder listSortByName(@Nullable ListSortByName listSortByName) {
             this.listSortByName = listSortByName;
             return this;
         }
 
+        @JsonProperty("list_sort_by_updated_at")
         public Builder listSortByUpdatedAt(@Nullable ListSortByUpdatedAt listSortByUpdatedAt) {
             this.listSortByUpdatedAt = listSortByUpdatedAt;
             return this;
         }
 
+        @JsonProperty("list_source")
         public Builder listSource(@Nullable ListSource listSource) {
             this.listSource = listSource;
             return this;
         }
 
+        @JsonProperty("list_space_id")
         public Builder listSpaceId(@Nullable ListSpaceId listSpaceId) {
             this.listSpaceId = listSpaceId;
             return this;
         }
 
+        @JsonProperty("list_start_gte")
         public Builder listStartGte(@Nullable ListStartGte listStartGte) {
             this.listStartGte = listStartGte;
             return this;
         }
 
+        @JsonProperty("list_status")
         public Builder listStatus(@Nullable ListStatus listStatus) {
             this.listStatus = listStatus;
             return this;
         }
 
+        @JsonProperty("list_student_id")
         public Builder listStudentId(@Nullable ListStudentId listStudentId) {
             this.listStudentId = listStudentId;
             return this;
         }
 
+        @JsonProperty("list_table_id")
         public Builder listTableId(@Nullable ListTableId listTableId) {
             this.listTableId = listTableId;
             return this;
         }
 
+        @JsonProperty("list_tags")
+        public Builder listTags(@Nullable ListTags listTags) {
+            this.listTags = listTags;
+            return this;
+        }
+
+        @JsonProperty("list_task_id")
         public Builder listTaskId(@Nullable ListTaskId listTaskId) {
             this.listTaskId = listTaskId;
             return this;
         }
 
+        @JsonProperty("list_teacher_id")
         public Builder listTeacherId(@Nullable ListTeacherId listTeacherId) {
             this.listTeacherId = listTeacherId;
             return this;
         }
 
+        @JsonProperty("list_template_id")
         public Builder listTemplateId(@Nullable ListTemplateId listTemplateId) {
             this.listTemplateId = listTemplateId;
             return this;
         }
 
+        @JsonProperty("list_ticket_id")
         public Builder listTicketId(@Nullable ListTicketId listTicketId) {
             this.listTicketId = listTicketId;
             return this;
         }
 
+        @JsonProperty("list_title")
+        public Builder listTitle(@Nullable ListTitle listTitle) {
+            this.listTitle = listTitle;
+            return this;
+        }
+
+        @JsonProperty("list_total_funding_amount_gte")
+        public Builder listTotalFundingAmountGte(@Nullable ListTotalFundingAmountGte listTotalFundingAmountGte) {
+            this.listTotalFundingAmountGte = listTotalFundingAmountGte;
+            return this;
+        }
+
+        @JsonProperty("list_total_funding_amount_lte")
+        public Builder listTotalFundingAmountLte(@Nullable ListTotalFundingAmountLte listTotalFundingAmountLte) {
+            this.listTotalFundingAmountLte = listTotalFundingAmountLte;
+            return this;
+        }
+
+        @JsonProperty("list_type")
         public Builder listType(@Nullable ListType listType) {
             this.listType = listType;
             return this;
         }
 
+        @JsonProperty("list_unit_id")
         public Builder listUnitId(@Nullable ListUnitId listUnitId) {
             this.listUnitId = listUnitId;
             return this;
         }
 
+        @JsonProperty("list_unittype_id")
         public Builder listUnittypeId(@Nullable ListUnittypeId listUnittypeId) {
             this.listUnittypeId = listUnittypeId;
             return this;
         }
 
+        @JsonProperty("list_updated_gte")
         public Builder listUpdatedGte(@Nullable ListUpdatedGte listUpdatedGte) {
             this.listUpdatedGte = listUpdatedGte;
             return this;
         }
 
+        @JsonProperty("list_user_id")
         public Builder listUserId(@Nullable ListUserId listUserId) {
             this.listUserId = listUserId;
             return this;
         }
 
+        @JsonProperty("list_user_mentioned_id")
         public Builder listUserMentionedId(@Nullable ListUserMentionedId listUserMentionedId) {
             this.listUserMentionedId = listUserMentionedId;
             return this;
         }
 
+        @JsonProperty("list_vehicle_id")
         public Builder listVehicleId(@Nullable ListVehicleId listVehicleId) {
             this.listVehicleId = listVehicleId;
             return this;
         }
 
+        @JsonProperty("list_visitor_id")
         public Builder listVisitorId(@Nullable ListVisitorId listVisitorId) {
             this.listVisitorId = listVisitorId;
             return this;
         }
 
+        @JsonProperty("methods")
         public Builder methods(@Nullable Map<String, Boolean> methods) {
             this.methods = methods;
             return this;
         }
 
+        @JsonProperty("native_webhook_calendar_id")
         public Builder nativeWebhookCalendarId(@Nullable NativeWebhookCalendarId nativeWebhookCalendarId) {
             this.nativeWebhookCalendarId = nativeWebhookCalendarId;
             return this;
         }
 
+        @JsonProperty("native_webhook_carrier_id")
         public Builder nativeWebhookCarrierId(@Nullable NativeWebhookCarrierId nativeWebhookCarrierId) {
             this.nativeWebhookCarrierId = nativeWebhookCarrierId;
             return this;
         }
 
+        @JsonProperty("native_webhook_channel_id")
         public Builder nativeWebhookChannelId(@Nullable NativeWebhookChannelId nativeWebhookChannelId) {
             this.nativeWebhookChannelId = nativeWebhookChannelId;
             return this;
         }
 
+        @JsonProperty("native_webhook_company_id")
         public Builder nativeWebhookCompanyId(@Nullable NativeWebhookCompanyId nativeWebhookCompanyId) {
             this.nativeWebhookCompanyId = nativeWebhookCompanyId;
             return this;
         }
 
+        @JsonProperty("native_webhook_course_id")
         public Builder nativeWebhookCourseId(@Nullable NativeWebhookCourseId nativeWebhookCourseId) {
             this.nativeWebhookCourseId = nativeWebhookCourseId;
             return this;
         }
 
+        @JsonProperty("native_webhook_database_id")
         public Builder nativeWebhookDatabaseId(@Nullable NativeWebhookDatabaseId nativeWebhookDatabaseId) {
             this.nativeWebhookDatabaseId = nativeWebhookDatabaseId;
             return this;
         }
 
+        @JsonProperty("native_webhook_event_id")
         public Builder nativeWebhookEventId(@Nullable NativeWebhookEventId nativeWebhookEventId) {
             this.nativeWebhookEventId = nativeWebhookEventId;
             return this;
         }
 
+        @JsonProperty("native_webhook_form_id")
         public Builder nativeWebhookFormId(@Nullable NativeWebhookFormId nativeWebhookFormId) {
             this.nativeWebhookFormId = nativeWebhookFormId;
             return this;
         }
 
+        @JsonProperty("native_webhook_io_id")
         public Builder nativeWebhookIoId(@Nullable NativeWebhookIoId nativeWebhookIoId) {
             this.nativeWebhookIoId = nativeWebhookIoId;
             return this;
         }
 
+        @JsonProperty("native_webhook_label_id")
         public Builder nativeWebhookLabelId(@Nullable NativeWebhookLabelId nativeWebhookLabelId) {
             this.nativeWebhookLabelId = nativeWebhookLabelId;
             return this;
         }
 
+        @JsonProperty("native_webhook_list_id")
         public Builder nativeWebhookListId(@Nullable NativeWebhookListId nativeWebhookListId) {
             this.nativeWebhookListId = nativeWebhookListId;
             return this;
         }
 
+        @JsonProperty("native_webhook_member_id")
         public Builder nativeWebhookMemberId(@Nullable NativeWebhookMemberId nativeWebhookMemberId) {
             this.nativeWebhookMemberId = nativeWebhookMemberId;
             return this;
         }
 
+        @JsonProperty("native_webhook_order_id")
         public Builder nativeWebhookOrderId(@Nullable NativeWebhookOrderId nativeWebhookOrderId) {
             this.nativeWebhookOrderId = nativeWebhookOrderId;
             return this;
         }
 
+        @JsonProperty("native_webhook_parent_id")
         public Builder nativeWebhookParentId(@Nullable NativeWebhookParentId nativeWebhookParentId) {
             this.nativeWebhookParentId = nativeWebhookParentId;
             return this;
         }
 
+        @JsonProperty("native_webhook_project_id")
         public Builder nativeWebhookProjectId(@Nullable NativeWebhookProjectId nativeWebhookProjectId) {
             this.nativeWebhookProjectId = nativeWebhookProjectId;
             return this;
         }
 
+        @JsonProperty("native_webhook_property_id")
         public Builder nativeWebhookPropertyId(@Nullable NativeWebhookPropertyId nativeWebhookPropertyId) {
             this.nativeWebhookPropertyId = nativeWebhookPropertyId;
             return this;
         }
 
+        @JsonProperty("native_webhook_session_id")
         public Builder nativeWebhookSessionId(@Nullable NativeWebhookSessionId nativeWebhookSessionId) {
             this.nativeWebhookSessionId = nativeWebhookSessionId;
             return this;
         }
 
+        @JsonProperty("native_webhook_shipment_id")
         public Builder nativeWebhookShipmentId(@Nullable NativeWebhookShipmentId nativeWebhookShipmentId) {
             this.nativeWebhookShipmentId = nativeWebhookShipmentId;
             return this;
         }
 
+        @JsonProperty("native_webhook_student_id")
         public Builder nativeWebhookStudentId(@Nullable NativeWebhookStudentId nativeWebhookStudentId) {
             this.nativeWebhookStudentId = nativeWebhookStudentId;
             return this;
         }
 
+        @JsonProperty("native_webhook_table_id")
         public Builder nativeWebhookTableId(@Nullable NativeWebhookTableId nativeWebhookTableId) {
             this.nativeWebhookTableId = nativeWebhookTableId;
             return this;
         }
 
+        @JsonProperty("native_webhook_task_id")
         public Builder nativeWebhookTaskId(@Nullable NativeWebhookTaskId nativeWebhookTaskId) {
             this.nativeWebhookTaskId = nativeWebhookTaskId;
             return this;
         }
 
+        @JsonProperty("native_webhook_template_id")
         public Builder nativeWebhookTemplateId(@Nullable NativeWebhookTemplateId nativeWebhookTemplateId) {
             this.nativeWebhookTemplateId = nativeWebhookTemplateId;
             return this;
         }
 
+        @JsonProperty("native_webhook_type")
         public Builder nativeWebhookType(@Nullable NativeWebhookType nativeWebhookType) {
             this.nativeWebhookType = nativeWebhookType;
             return this;
         }
 
+        @JsonProperty("native_webhook_updated_gte")
         public Builder nativeWebhookUpdatedGte(@Nullable NativeWebhookUpdatedGte nativeWebhookUpdatedGte) {
             this.nativeWebhookUpdatedGte = nativeWebhookUpdatedGte;
             return this;
         }
 
+        @JsonProperty("native_webhook_visitor_id")
         public Builder nativeWebhookVisitorId(@Nullable NativeWebhookVisitorId nativeWebhookVisitorId) {
             this.nativeWebhookVisitorId = nativeWebhookVisitorId;
             return this;
         }
 
+        @JsonProperty("outbound_fields")
         public Builder outboundFields(@Nullable Map<String, String> outboundFields) {
             this.outboundFields = outboundFields;
             return this;
@@ -6040,549 +5972,822 @@ public class IntegrationSupport {
         /**
          * objects that we map from in the integration
          */
+        @JsonProperty("raw_objects")
         public Builder rawObjects(@Nonnull List<String> rawObjects) {
             this.rawObjects = Utils.checkNotNull(rawObjects, "rawObjects");
             return this;
         }
 
+        @JsonProperty("search_domain")
         public Builder searchDomain(@Nullable SearchDomain searchDomain) {
             this.searchDomain = searchDomain;
             return this;
         }
 
+        @JsonProperty("search_email")
         public Builder searchEmail(@Nullable SearchEmail searchEmail) {
             this.searchEmail = searchEmail;
             return this;
         }
 
+        @JsonProperty("search_id")
+        public Builder searchId(@Nullable SearchId searchId) {
+            this.searchId = searchId;
+            return this;
+        }
+
+        @JsonProperty("search_linkedinurl")
         public Builder searchLinkedinurl(@Nullable SearchLinkedinurl searchLinkedinurl) {
             this.searchLinkedinurl = searchLinkedinurl;
             return this;
         }
 
+        @JsonProperty("search_name")
         public Builder searchName(@Nullable SearchName searchName) {
             this.searchName = searchName;
             return this;
         }
 
+        @JsonProperty("search_twitter")
         public Builder searchTwitter(@Nullable SearchTwitter searchTwitter) {
             this.searchTwitter = searchTwitter;
             return this;
         }
 
+        @JsonProperty("slow_fields")
         public Builder slowFields(@Nullable List<String> slowFields) {
             this.slowFields = slowFields;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_account_id")
         public Builder virtualWebhookAccountId(@Nullable VirtualWebhookAccountId virtualWebhookAccountId) {
             this.virtualWebhookAccountId = virtualWebhookAccountId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_ad_id")
         public Builder virtualWebhookAdId(@Nullable VirtualWebhookAdId virtualWebhookAdId) {
             this.virtualWebhookAdId = virtualWebhookAdId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_application_id")
         public Builder virtualWebhookApplicationId(@Nullable VirtualWebhookApplicationId virtualWebhookApplicationId) {
             this.virtualWebhookApplicationId = virtualWebhookApplicationId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_approver_user_id")
         public Builder virtualWebhookApproverUserId(@Nullable VirtualWebhookApproverUserId virtualWebhookApproverUserId) {
             this.virtualWebhookApproverUserId = virtualWebhookApproverUserId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_assigned_user_id")
         public Builder virtualWebhookAssignedUserId(@Nullable VirtualWebhookAssignedUserId virtualWebhookAssignedUserId) {
             this.virtualWebhookAssignedUserId = virtualWebhookAssignedUserId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_bankfeedaccount_id")
         public Builder virtualWebhookBankfeedaccountId(@Nullable VirtualWebhookBankfeedaccountId virtualWebhookBankfeedaccountId) {
             this.virtualWebhookBankfeedaccountId = virtualWebhookBankfeedaccountId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_benefit_id")
         public Builder virtualWebhookBenefitId(@Nullable VirtualWebhookBenefitId virtualWebhookBenefitId) {
             this.virtualWebhookBenefitId = virtualWebhookBenefitId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_bill_id")
         public Builder virtualWebhookBillId(@Nullable VirtualWebhookBillId virtualWebhookBillId) {
             this.virtualWebhookBillId = virtualWebhookBillId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_branch_id")
         public Builder virtualWebhookBranchId(@Nullable VirtualWebhookBranchId virtualWebhookBranchId) {
             this.virtualWebhookBranchId = virtualWebhookBranchId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_building_id")
         public Builder virtualWebhookBuildingId(@Nullable VirtualWebhookBuildingId virtualWebhookBuildingId) {
             this.virtualWebhookBuildingId = virtualWebhookBuildingId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_calendar_id")
         public Builder virtualWebhookCalendarId(@Nullable VirtualWebhookCalendarId virtualWebhookCalendarId) {
             this.virtualWebhookCalendarId = virtualWebhookCalendarId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_call_id")
         public Builder virtualWebhookCallId(@Nullable VirtualWebhookCallId virtualWebhookCallId) {
             this.virtualWebhookCallId = virtualWebhookCallId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_campaign_id")
         public Builder virtualWebhookCampaignId(@Nullable VirtualWebhookCampaignId virtualWebhookCampaignId) {
             this.virtualWebhookCampaignId = virtualWebhookCampaignId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_candidate_id")
         public Builder virtualWebhookCandidateId(@Nullable VirtualWebhookCandidateId virtualWebhookCandidateId) {
             this.virtualWebhookCandidateId = virtualWebhookCandidateId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_carrier_id")
         public Builder virtualWebhookCarrierId(@Nullable VirtualWebhookCarrierId virtualWebhookCarrierId) {
             this.virtualWebhookCarrierId = virtualWebhookCarrierId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_channel_id")
         public Builder virtualWebhookChannelId(@Nullable VirtualWebhookChannelId virtualWebhookChannelId) {
             this.virtualWebhookChannelId = virtualWebhookChannelId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_collection_id")
         public Builder virtualWebhookCollectionId(@Nullable VirtualWebhookCollectionId virtualWebhookCollectionId) {
             this.virtualWebhookCollectionId = virtualWebhookCollectionId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_company_id")
         public Builder virtualWebhookCompanyId(@Nullable VirtualWebhookCompanyId virtualWebhookCompanyId) {
             this.virtualWebhookCompanyId = virtualWebhookCompanyId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_contact_id")
         public Builder virtualWebhookContactId(@Nullable VirtualWebhookContactId virtualWebhookContactId) {
             this.virtualWebhookContactId = virtualWebhookContactId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_course_id")
         public Builder virtualWebhookCourseId(@Nullable VirtualWebhookCourseId virtualWebhookCourseId) {
             this.virtualWebhookCourseId = virtualWebhookCourseId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_customer_id")
         public Builder virtualWebhookCustomerId(@Nullable VirtualWebhookCustomerId virtualWebhookCustomerId) {
             this.virtualWebhookCustomerId = virtualWebhookCustomerId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_cycle_id")
         public Builder virtualWebhookCycleId(@Nullable VirtualWebhookCycleId virtualWebhookCycleId) {
             this.virtualWebhookCycleId = virtualWebhookCycleId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_database_id")
         public Builder virtualWebhookDatabaseId(@Nullable VirtualWebhookDatabaseId virtualWebhookDatabaseId) {
             this.virtualWebhookDatabaseId = virtualWebhookDatabaseId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_deal_id")
         public Builder virtualWebhookDealId(@Nullable VirtualWebhookDealId virtualWebhookDealId) {
             this.virtualWebhookDealId = virtualWebhookDealId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_effective_status")
         public Builder virtualWebhookEffectiveStatus(@Nullable VirtualWebhookEffectiveStatus virtualWebhookEffectiveStatus) {
             this.virtualWebhookEffectiveStatus = virtualWebhookEffectiveStatus;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_end_lt")
         public Builder virtualWebhookEndLt(@Nullable VirtualWebhookEndLt virtualWebhookEndLt) {
             this.virtualWebhookEndLt = virtualWebhookEndLt;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_event_id")
         public Builder virtualWebhookEventId(@Nullable VirtualWebhookEventId virtualWebhookEventId) {
             this.virtualWebhookEventId = virtualWebhookEventId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_expand")
         public Builder virtualWebhookExpand(@Nullable VirtualWebhookExpand virtualWebhookExpand) {
             this.virtualWebhookExpand = virtualWebhookExpand;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_fields")
         public Builder virtualWebhookFields(@Nullable VirtualWebhookFields virtualWebhookFields) {
             this.virtualWebhookFields = virtualWebhookFields;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_form_id")
         public Builder virtualWebhookFormId(@Nullable VirtualWebhookFormId virtualWebhookFormId) {
             this.virtualWebhookFormId = virtualWebhookFormId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_group_id")
         public Builder virtualWebhookGroupId(@Nullable VirtualWebhookGroupId virtualWebhookGroupId) {
             this.virtualWebhookGroupId = virtualWebhookGroupId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_guest_id")
         public Builder virtualWebhookGuestId(@Nullable VirtualWebhookGuestId virtualWebhookGuestId) {
             this.virtualWebhookGuestId = virtualWebhookGuestId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_invoice_id")
         public Builder virtualWebhookInvoiceId(@Nullable VirtualWebhookInvoiceId virtualWebhookInvoiceId) {
             this.virtualWebhookInvoiceId = virtualWebhookInvoiceId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_io_id")
         public Builder virtualWebhookIoId(@Nullable VirtualWebhookIoId virtualWebhookIoId) {
             this.virtualWebhookIoId = virtualWebhookIoId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_issue_id")
         public Builder virtualWebhookIssueId(@Nullable VirtualWebhookIssueId virtualWebhookIssueId) {
             this.virtualWebhookIssueId = virtualWebhookIssueId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_item_id")
         public Builder virtualWebhookItemId(@Nullable VirtualWebhookItemId virtualWebhookItemId) {
             this.virtualWebhookItemId = virtualWebhookItemId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_item_variant_id")
         public Builder virtualWebhookItemVariantId(@Nullable VirtualWebhookItemVariantId virtualWebhookItemVariantId) {
             this.virtualWebhookItemVariantId = virtualWebhookItemVariantId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_job_id")
         public Builder virtualWebhookJobId(@Nullable VirtualWebhookJobId virtualWebhookJobId) {
             this.virtualWebhookJobId = virtualWebhookJobId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_label_id")
         public Builder virtualWebhookLabelId(@Nullable VirtualWebhookLabelId virtualWebhookLabelId) {
             this.virtualWebhookLabelId = virtualWebhookLabelId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_lead_id")
         public Builder virtualWebhookLeadId(@Nullable VirtualWebhookLeadId virtualWebhookLeadId) {
             this.virtualWebhookLeadId = virtualWebhookLeadId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_lease_id")
         public Builder virtualWebhookLeaseId(@Nullable VirtualWebhookLeaseId virtualWebhookLeaseId) {
             this.virtualWebhookLeaseId = virtualWebhookLeaseId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_limit")
         public Builder virtualWebhookLimit(@Nullable VirtualWebhookLimit virtualWebhookLimit) {
             this.virtualWebhookLimit = virtualWebhookLimit;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_link_id")
         public Builder virtualWebhookLinkId(@Nullable VirtualWebhookLinkId virtualWebhookLinkId) {
             this.virtualWebhookLinkId = virtualWebhookLinkId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_list_id")
         public Builder virtualWebhookListId(@Nullable VirtualWebhookListId virtualWebhookListId) {
             this.virtualWebhookListId = virtualWebhookListId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_listing_id")
         public Builder virtualWebhookListingId(@Nullable VirtualWebhookListingId virtualWebhookListingId) {
             this.virtualWebhookListingId = virtualWebhookListingId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_location_id")
         public Builder virtualWebhookLocationId(@Nullable VirtualWebhookLocationId virtualWebhookLocationId) {
             this.virtualWebhookLocationId = virtualWebhookLocationId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_matter_id")
         public Builder virtualWebhookMatterId(@Nullable VirtualWebhookMatterId virtualWebhookMatterId) {
             this.virtualWebhookMatterId = virtualWebhookMatterId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_member_id")
         public Builder virtualWebhookMemberId(@Nullable VirtualWebhookMemberId virtualWebhookMemberId) {
             this.virtualWebhookMemberId = virtualWebhookMemberId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_order_id")
         public Builder virtualWebhookOrderId(@Nullable VirtualWebhookOrderId virtualWebhookOrderId) {
             this.virtualWebhookOrderId = virtualWebhookOrderId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_org_id")
         public Builder virtualWebhookOrgId(@Nullable VirtualWebhookOrgId virtualWebhookOrgId) {
             this.virtualWebhookOrgId = virtualWebhookOrgId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_page_id")
         public Builder virtualWebhookPageId(@Nullable VirtualWebhookPageId virtualWebhookPageId) {
             this.virtualWebhookPageId = virtualWebhookPageId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_parent_id")
         public Builder virtualWebhookParentId(@Nullable VirtualWebhookParentId virtualWebhookParentId) {
             this.virtualWebhookParentId = virtualWebhookParentId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_part_id")
         public Builder virtualWebhookPartId(@Nullable VirtualWebhookPartId virtualWebhookPartId) {
             this.virtualWebhookPartId = virtualWebhookPartId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_patient_id")
         public Builder virtualWebhookPatientId(@Nullable VirtualWebhookPatientId virtualWebhookPatientId) {
             this.virtualWebhookPatientId = virtualWebhookPatientId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_payment_id")
         public Builder virtualWebhookPaymentId(@Nullable VirtualWebhookPaymentId virtualWebhookPaymentId) {
             this.virtualWebhookPaymentId = virtualWebhookPaymentId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_pipeline_id")
         public Builder virtualWebhookPipelineId(@Nullable VirtualWebhookPipelineId virtualWebhookPipelineId) {
             this.virtualWebhookPipelineId = virtualWebhookPipelineId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_post_id")
         public Builder virtualWebhookPostId(@Nullable VirtualWebhookPostId virtualWebhookPostId) {
             this.virtualWebhookPostId = virtualWebhookPostId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_practicearea_id")
         public Builder virtualWebhookPracticeareaId(@Nullable VirtualWebhookPracticeareaId virtualWebhookPracticeareaId) {
             this.virtualWebhookPracticeareaId = virtualWebhookPracticeareaId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_practitioner_id")
         public Builder virtualWebhookPractitionerId(@Nullable VirtualWebhookPractitionerId virtualWebhookPractitionerId) {
             this.virtualWebhookPractitionerId = virtualWebhookPractitionerId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_profile_id")
         public Builder virtualWebhookProfileId(@Nullable VirtualWebhookProfileId virtualWebhookProfileId) {
             this.virtualWebhookProfileId = virtualWebhookProfileId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_project_id")
         public Builder virtualWebhookProjectId(@Nullable VirtualWebhookProjectId virtualWebhookProjectId) {
             this.virtualWebhookProjectId = virtualWebhookProjectId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_property_id")
         public Builder virtualWebhookPropertyId(@Nullable VirtualWebhookPropertyId virtualWebhookPropertyId) {
             this.virtualWebhookPropertyId = virtualWebhookPropertyId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_reference")
         public Builder virtualWebhookReference(@Nullable VirtualWebhookReference virtualWebhookReference) {
             this.virtualWebhookReference = virtualWebhookReference;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_repo_id")
         public Builder virtualWebhookRepoId(@Nullable VirtualWebhookRepoId virtualWebhookRepoId) {
             this.virtualWebhookRepoId = virtualWebhookRepoId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_reservation_id")
         public Builder virtualWebhookReservationId(@Nullable VirtualWebhookReservationId virtualWebhookReservationId) {
             this.virtualWebhookReservationId = virtualWebhookReservationId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_resident_id")
         public Builder virtualWebhookResidentId(@Nullable VirtualWebhookResidentId virtualWebhookResidentId) {
             this.virtualWebhookResidentId = virtualWebhookResidentId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_saleschannel_id")
         public Builder virtualWebhookSaleschannelId(@Nullable VirtualWebhookSaleschannelId virtualWebhookSaleschannelId) {
             this.virtualWebhookSaleschannelId = virtualWebhookSaleschannelId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_session_id")
         public Builder virtualWebhookSessionId(@Nullable VirtualWebhookSessionId virtualWebhookSessionId) {
             this.virtualWebhookSessionId = virtualWebhookSessionId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_shipment_id")
         public Builder virtualWebhookShipmentId(@Nullable VirtualWebhookShipmentId virtualWebhookShipmentId) {
             this.virtualWebhookShipmentId = virtualWebhookShipmentId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_space_id")
         public Builder virtualWebhookSpaceId(@Nullable VirtualWebhookSpaceId virtualWebhookSpaceId) {
             this.virtualWebhookSpaceId = virtualWebhookSpaceId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_start_gte")
         public Builder virtualWebhookStartGte(@Nullable VirtualWebhookStartGte virtualWebhookStartGte) {
             this.virtualWebhookStartGte = virtualWebhookStartGte;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_status")
         public Builder virtualWebhookStatus(@Nullable VirtualWebhookStatus virtualWebhookStatus) {
             this.virtualWebhookStatus = virtualWebhookStatus;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_student_id")
         public Builder virtualWebhookStudentId(@Nullable VirtualWebhookStudentId virtualWebhookStudentId) {
             this.virtualWebhookStudentId = virtualWebhookStudentId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_table_id")
         public Builder virtualWebhookTableId(@Nullable VirtualWebhookTableId virtualWebhookTableId) {
             this.virtualWebhookTableId = virtualWebhookTableId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_task_id")
         public Builder virtualWebhookTaskId(@Nullable VirtualWebhookTaskId virtualWebhookTaskId) {
             this.virtualWebhookTaskId = virtualWebhookTaskId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_template_id")
         public Builder virtualWebhookTemplateId(@Nullable VirtualWebhookTemplateId virtualWebhookTemplateId) {
             this.virtualWebhookTemplateId = virtualWebhookTemplateId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_ticket_id")
         public Builder virtualWebhookTicketId(@Nullable VirtualWebhookTicketId virtualWebhookTicketId) {
             this.virtualWebhookTicketId = virtualWebhookTicketId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_type")
         public Builder virtualWebhookType(@Nullable VirtualWebhookType virtualWebhookType) {
             this.virtualWebhookType = virtualWebhookType;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_unit_id")
         public Builder virtualWebhookUnitId(@Nullable VirtualWebhookUnitId virtualWebhookUnitId) {
             this.virtualWebhookUnitId = virtualWebhookUnitId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_updated_gte")
         public Builder virtualWebhookUpdatedGte(@Nullable VirtualWebhookUpdatedGte virtualWebhookUpdatedGte) {
             this.virtualWebhookUpdatedGte = virtualWebhookUpdatedGte;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_user_id")
         public Builder virtualWebhookUserId(@Nullable VirtualWebhookUserId virtualWebhookUserId) {
             this.virtualWebhookUserId = virtualWebhookUserId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_user_mentioned_id")
         public Builder virtualWebhookUserMentionedId(@Nullable VirtualWebhookUserMentionedId virtualWebhookUserMentionedId) {
             this.virtualWebhookUserMentionedId = virtualWebhookUserMentionedId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_vehicle_id")
         public Builder virtualWebhookVehicleId(@Nullable VirtualWebhookVehicleId virtualWebhookVehicleId) {
             this.virtualWebhookVehicleId = virtualWebhookVehicleId;
             return this;
         }
 
+        @JsonProperty("virtual_webhook_visitor_id")
         public Builder virtualWebhookVisitorId(@Nullable VirtualWebhookVisitorId virtualWebhookVisitorId) {
             this.virtualWebhookVisitorId = virtualWebhookVisitorId;
             return this;
         }
 
+        @JsonProperty("webhook_events")
         public Builder webhookEvents(@Nullable PropertyIntegrationSupportWebhookEvents webhookEvents) {
             this.webhookEvents = webhookEvents;
             return this;
         }
 
-        public IntegrationSupport build() {
-            return new IntegrationSupport(
-                fromWebhook, inboundFields, listAccountId,
-                listAdId, listAgentId, listApplicationId,
-                listApproverUserId, listAssignedUserId, listBankfeedaccountId,
-                listBenefitId, listBillId, listBranchId,
-                listBuildingId, listCalendarId, listCallId,
-                listCampaignId, listCandidateId, listCarrierId,
-                listCategoryId, listChannelId, listClassId,
-                listCollectionId, listCompanyId, listContactId,
-                listContentId, listCourseId, listCustomerId,
-                listCycleId, listDatabaseId, listDealId,
-                listDestinationId, listDimension, listDocumentId,
-                listEffectiveStatus, listEmail, listEndLt,
-                listEventId, listExpand, listFormId,
-                listFulltext, listGoal, listGroupId,
-                listGuestId, listInstanceId, listInstructorId,
-                listInterviewId, listInvoiceId, listIoId,
-                listIssueId, listItemId, listItemVariantId,
-                listJobId, listLabelId, listLeadId,
-                listLeaseId, listLimit, listLinkId,
-                listListId, listListingId, listLocationId,
-                listMatterId, listMedium, listMeetingUrl,
-                listMemberId, listOffset, listOrder,
-                listOrderId, listOrgId, listPackageId,
-                listPageId, listParentId, listPartId,
-                listPartnerId, listPatientId, listPaymentId,
-                listPayslipId, listPipelineId, listPostId,
-                listPracticeareaId, listPractitionerId, listProfileId,
-                listProgramId, listProjectId, listPropertyId,
-                listQuery, listRateplanId, listRawFields,
-                listReference, listRegionId, listRepoId,
-                listReservationId, listResidentId, listRoleId,
-                listRoomId, listRootId, listSaleschannelId,
-                listSegmentId, listServiceId, listSessionId,
-                listShipmentId, listSize, listSortByCreatedAt,
-                listSortByName, listSortByUpdatedAt, listSource,
-                listSpaceId, listStartGte, listStatus,
-                listStudentId, listTableId, listTaskId,
-                listTeacherId, listTemplateId, listTicketId,
-                listType, listUnitId, listUnittypeId,
-                listUpdatedGte, listUserId, listUserMentionedId,
-                listVehicleId, listVisitorId, methods,
-                nativeWebhookCalendarId, nativeWebhookCarrierId, nativeWebhookChannelId,
-                nativeWebhookCompanyId, nativeWebhookCourseId, nativeWebhookDatabaseId,
-                nativeWebhookEventId, nativeWebhookFormId, nativeWebhookIoId,
-                nativeWebhookLabelId, nativeWebhookListId, nativeWebhookMemberId,
-                nativeWebhookOrderId, nativeWebhookParentId, nativeWebhookProjectId,
-                nativeWebhookPropertyId, nativeWebhookSessionId, nativeWebhookShipmentId,
-                nativeWebhookStudentId, nativeWebhookTableId, nativeWebhookTaskId,
-                nativeWebhookTemplateId, nativeWebhookType, nativeWebhookUpdatedGte,
-                nativeWebhookVisitorId, outboundFields, rawObjects,
-                searchDomain, searchEmail, searchLinkedinurl,
-                searchName, searchTwitter, slowFields,
-                virtualWebhookAccountId, virtualWebhookAdId, virtualWebhookApplicationId,
-                virtualWebhookApproverUserId, virtualWebhookAssignedUserId, virtualWebhookBankfeedaccountId,
-                virtualWebhookBenefitId, virtualWebhookBillId, virtualWebhookBranchId,
-                virtualWebhookBuildingId, virtualWebhookCalendarId, virtualWebhookCallId,
-                virtualWebhookCampaignId, virtualWebhookCandidateId, virtualWebhookCarrierId,
-                virtualWebhookChannelId, virtualWebhookCollectionId, virtualWebhookCompanyId,
-                virtualWebhookContactId, virtualWebhookCourseId, virtualWebhookCustomerId,
-                virtualWebhookCycleId, virtualWebhookDatabaseId, virtualWebhookDealId,
-                virtualWebhookEffectiveStatus, virtualWebhookEndLt, virtualWebhookEventId,
-                virtualWebhookExpand, virtualWebhookFields, virtualWebhookFormId,
-                virtualWebhookGroupId, virtualWebhookGuestId, virtualWebhookInvoiceId,
-                virtualWebhookIoId, virtualWebhookIssueId, virtualWebhookItemId,
-                virtualWebhookItemVariantId, virtualWebhookJobId, virtualWebhookLabelId,
-                virtualWebhookLeadId, virtualWebhookLeaseId, virtualWebhookLimit,
-                virtualWebhookLinkId, virtualWebhookListId, virtualWebhookListingId,
-                virtualWebhookLocationId, virtualWebhookMatterId, virtualWebhookMemberId,
-                virtualWebhookOrderId, virtualWebhookOrgId, virtualWebhookPageId,
-                virtualWebhookParentId, virtualWebhookPartId, virtualWebhookPatientId,
-                virtualWebhookPaymentId, virtualWebhookPipelineId, virtualWebhookPostId,
-                virtualWebhookPracticeareaId, virtualWebhookPractitionerId, virtualWebhookProfileId,
-                virtualWebhookProjectId, virtualWebhookPropertyId, virtualWebhookReference,
-                virtualWebhookRepoId, virtualWebhookReservationId, virtualWebhookResidentId,
-                virtualWebhookSaleschannelId, virtualWebhookSessionId, virtualWebhookShipmentId,
-                virtualWebhookSpaceId, virtualWebhookStartGte, virtualWebhookStatus,
-                virtualWebhookStudentId, virtualWebhookTableId, virtualWebhookTaskId,
-                virtualWebhookTemplateId, virtualWebhookTicketId, virtualWebhookType,
-                virtualWebhookUnitId, virtualWebhookUpdatedGte, virtualWebhookUserId,
-                virtualWebhookUserMentionedId, virtualWebhookVehicleId, virtualWebhookVisitorId,
-                webhookEvents);
+        public IntegrationSupport build() {            IntegrationSupport _instance = new IntegrationSupport();
+            _instance.fromWebhook = fromWebhook;
+            _instance.inboundFields = inboundFields;
+            _instance.listAccountId = listAccountId;
+            _instance.listAdId = listAdId;
+            _instance.listAgentId = listAgentId;
+            _instance.listApplicationId = listApplicationId;
+            _instance.listApproverUserId = listApproverUserId;
+            _instance.listAssignedUserId = listAssignedUserId;
+            _instance.listBankfeedaccountId = listBankfeedaccountId;
+            _instance.listBenefitId = listBenefitId;
+            _instance.listBillId = listBillId;
+            _instance.listBranchId = listBranchId;
+            _instance.listBuildingId = listBuildingId;
+            _instance.listCalendarId = listCalendarId;
+            _instance.listCallId = listCallId;
+            _instance.listCampaignId = listCampaignId;
+            _instance.listCandidateId = listCandidateId;
+            _instance.listCarrierId = listCarrierId;
+            _instance.listCategoryId = listCategoryId;
+            _instance.listChannelId = listChannelId;
+            _instance.listClassId = listClassId;
+            _instance.listCollectionId = listCollectionId;
+            _instance.listCompanyDomain = listCompanyDomain;
+            _instance.listCompanyId = listCompanyId;
+            _instance.listContactId = listContactId;
+            _instance.listContentId = listContentId;
+            _instance.listCountry = listCountry;
+            _instance.listCourseId = listCourseId;
+            _instance.listCustomerId = listCustomerId;
+            _instance.listCycleId = listCycleId;
+            _instance.listDatabaseId = listDatabaseId;
+            _instance.listDealId = listDealId;
+            _instance.listDestinationId = listDestinationId;
+            _instance.listDimension = listDimension;
+            _instance.listDocumentId = listDocumentId;
+            _instance.listEffectiveStatus = listEffectiveStatus;
+            _instance.listEmail = listEmail;
+            _instance.listEmployeesGte = listEmployeesGte;
+            _instance.listEmployeesLte = listEmployeesLte;
+            _instance.listEndLt = listEndLt;
+            _instance.listEventId = listEventId;
+            _instance.listExpand = listExpand;
+            _instance.listFormId = listFormId;
+            _instance.listFulltext = listFulltext;
+            _instance.listGoal = listGoal;
+            _instance.listGroupId = listGroupId;
+            _instance.listGuestId = listGuestId;
+            _instance.listInstanceId = listInstanceId;
+            _instance.listInstructorId = listInstructorId;
+            _instance.listInterviewId = listInterviewId;
+            _instance.listInvoiceId = listInvoiceId;
+            _instance.listIoId = listIoId;
+            _instance.listIssueId = listIssueId;
+            _instance.listItemId = listItemId;
+            _instance.listItemVariantId = listItemVariantId;
+            _instance.listJobId = listJobId;
+            _instance.listLabelId = listLabelId;
+            _instance.listLastFundedGte = listLastFundedGte;
+            _instance.listLastFundedLte = listLastFundedLte;
+            _instance.listLastFundingAmountGte = listLastFundingAmountGte;
+            _instance.listLastFundingAmountLte = listLastFundingAmountLte;
+            _instance.listLastFundingType = listLastFundingType;
+            _instance.listLeadId = listLeadId;
+            _instance.listLeaseId = listLeaseId;
+            _instance.listLimit = listLimit;
+            _instance.listLinkId = listLinkId;
+            _instance.listListId = listListId;
+            _instance.listListingId = listListingId;
+            _instance.listLocationId = listLocationId;
+            _instance.listMatterId = listMatterId;
+            _instance.listMedium = listMedium;
+            _instance.listMeetingUrl = listMeetingUrl;
+            _instance.listMemberId = listMemberId;
+            _instance.listOffset = listOffset;
+            _instance.listOrder = listOrder;
+            _instance.listOrderId = listOrderId;
+            _instance.listOrgId = listOrgId;
+            _instance.listPackageId = listPackageId;
+            _instance.listPageId = listPageId;
+            _instance.listParentId = listParentId;
+            _instance.listPartId = listPartId;
+            _instance.listPartnerId = listPartnerId;
+            _instance.listPatientId = listPatientId;
+            _instance.listPaymentId = listPaymentId;
+            _instance.listPayslipId = listPayslipId;
+            _instance.listPipelineId = listPipelineId;
+            _instance.listPostId = listPostId;
+            _instance.listPracticeareaId = listPracticeareaId;
+            _instance.listPractitionerId = listPractitionerId;
+            _instance.listProfileId = listProfileId;
+            _instance.listProgramId = listProgramId;
+            _instance.listProjectId = listProjectId;
+            _instance.listPropertyId = listPropertyId;
+            _instance.listQuery = listQuery;
+            _instance.listRateplanId = listRateplanId;
+            _instance.listRawFields = listRawFields;
+            _instance.listReference = listReference;
+            _instance.listRegionId = listRegionId;
+            _instance.listRepoId = listRepoId;
+            _instance.listReservationId = listReservationId;
+            _instance.listResidentId = listResidentId;
+            _instance.listRoleId = listRoleId;
+            _instance.listRoomId = listRoomId;
+            _instance.listRootId = listRootId;
+            _instance.listSaleschannelId = listSaleschannelId;
+            _instance.listSegmentId = listSegmentId;
+            _instance.listServiceId = listServiceId;
+            _instance.listSessionId = listSessionId;
+            _instance.listShipmentId = listShipmentId;
+            _instance.listSize = listSize;
+            _instance.listSortByCreatedAt = listSortByCreatedAt;
+            _instance.listSortByName = listSortByName;
+            _instance.listSortByUpdatedAt = listSortByUpdatedAt;
+            _instance.listSource = listSource;
+            _instance.listSpaceId = listSpaceId;
+            _instance.listStartGte = listStartGte;
+            _instance.listStatus = listStatus;
+            _instance.listStudentId = listStudentId;
+            _instance.listTableId = listTableId;
+            _instance.listTags = listTags;
+            _instance.listTaskId = listTaskId;
+            _instance.listTeacherId = listTeacherId;
+            _instance.listTemplateId = listTemplateId;
+            _instance.listTicketId = listTicketId;
+            _instance.listTitle = listTitle;
+            _instance.listTotalFundingAmountGte = listTotalFundingAmountGte;
+            _instance.listTotalFundingAmountLte = listTotalFundingAmountLte;
+            _instance.listType = listType;
+            _instance.listUnitId = listUnitId;
+            _instance.listUnittypeId = listUnittypeId;
+            _instance.listUpdatedGte = listUpdatedGte;
+            _instance.listUserId = listUserId;
+            _instance.listUserMentionedId = listUserMentionedId;
+            _instance.listVehicleId = listVehicleId;
+            _instance.listVisitorId = listVisitorId;
+            _instance.methods = methods;
+            _instance.nativeWebhookCalendarId = nativeWebhookCalendarId;
+            _instance.nativeWebhookCarrierId = nativeWebhookCarrierId;
+            _instance.nativeWebhookChannelId = nativeWebhookChannelId;
+            _instance.nativeWebhookCompanyId = nativeWebhookCompanyId;
+            _instance.nativeWebhookCourseId = nativeWebhookCourseId;
+            _instance.nativeWebhookDatabaseId = nativeWebhookDatabaseId;
+            _instance.nativeWebhookEventId = nativeWebhookEventId;
+            _instance.nativeWebhookFormId = nativeWebhookFormId;
+            _instance.nativeWebhookIoId = nativeWebhookIoId;
+            _instance.nativeWebhookLabelId = nativeWebhookLabelId;
+            _instance.nativeWebhookListId = nativeWebhookListId;
+            _instance.nativeWebhookMemberId = nativeWebhookMemberId;
+            _instance.nativeWebhookOrderId = nativeWebhookOrderId;
+            _instance.nativeWebhookParentId = nativeWebhookParentId;
+            _instance.nativeWebhookProjectId = nativeWebhookProjectId;
+            _instance.nativeWebhookPropertyId = nativeWebhookPropertyId;
+            _instance.nativeWebhookSessionId = nativeWebhookSessionId;
+            _instance.nativeWebhookShipmentId = nativeWebhookShipmentId;
+            _instance.nativeWebhookStudentId = nativeWebhookStudentId;
+            _instance.nativeWebhookTableId = nativeWebhookTableId;
+            _instance.nativeWebhookTaskId = nativeWebhookTaskId;
+            _instance.nativeWebhookTemplateId = nativeWebhookTemplateId;
+            _instance.nativeWebhookType = nativeWebhookType;
+            _instance.nativeWebhookUpdatedGte = nativeWebhookUpdatedGte;
+            _instance.nativeWebhookVisitorId = nativeWebhookVisitorId;
+            _instance.outboundFields = outboundFields;
+            _instance.rawObjects = Optional.ofNullable(rawObjects)
+                        .orElseThrow(() -> new IllegalArgumentException("rawObjects cannot be null"));
+            _instance.searchDomain = searchDomain;
+            _instance.searchEmail = searchEmail;
+            _instance.searchId = searchId;
+            _instance.searchLinkedinurl = searchLinkedinurl;
+            _instance.searchName = searchName;
+            _instance.searchTwitter = searchTwitter;
+            _instance.slowFields = slowFields;
+            _instance.virtualWebhookAccountId = virtualWebhookAccountId;
+            _instance.virtualWebhookAdId = virtualWebhookAdId;
+            _instance.virtualWebhookApplicationId = virtualWebhookApplicationId;
+            _instance.virtualWebhookApproverUserId = virtualWebhookApproverUserId;
+            _instance.virtualWebhookAssignedUserId = virtualWebhookAssignedUserId;
+            _instance.virtualWebhookBankfeedaccountId = virtualWebhookBankfeedaccountId;
+            _instance.virtualWebhookBenefitId = virtualWebhookBenefitId;
+            _instance.virtualWebhookBillId = virtualWebhookBillId;
+            _instance.virtualWebhookBranchId = virtualWebhookBranchId;
+            _instance.virtualWebhookBuildingId = virtualWebhookBuildingId;
+            _instance.virtualWebhookCalendarId = virtualWebhookCalendarId;
+            _instance.virtualWebhookCallId = virtualWebhookCallId;
+            _instance.virtualWebhookCampaignId = virtualWebhookCampaignId;
+            _instance.virtualWebhookCandidateId = virtualWebhookCandidateId;
+            _instance.virtualWebhookCarrierId = virtualWebhookCarrierId;
+            _instance.virtualWebhookChannelId = virtualWebhookChannelId;
+            _instance.virtualWebhookCollectionId = virtualWebhookCollectionId;
+            _instance.virtualWebhookCompanyId = virtualWebhookCompanyId;
+            _instance.virtualWebhookContactId = virtualWebhookContactId;
+            _instance.virtualWebhookCourseId = virtualWebhookCourseId;
+            _instance.virtualWebhookCustomerId = virtualWebhookCustomerId;
+            _instance.virtualWebhookCycleId = virtualWebhookCycleId;
+            _instance.virtualWebhookDatabaseId = virtualWebhookDatabaseId;
+            _instance.virtualWebhookDealId = virtualWebhookDealId;
+            _instance.virtualWebhookEffectiveStatus = virtualWebhookEffectiveStatus;
+            _instance.virtualWebhookEndLt = virtualWebhookEndLt;
+            _instance.virtualWebhookEventId = virtualWebhookEventId;
+            _instance.virtualWebhookExpand = virtualWebhookExpand;
+            _instance.virtualWebhookFields = virtualWebhookFields;
+            _instance.virtualWebhookFormId = virtualWebhookFormId;
+            _instance.virtualWebhookGroupId = virtualWebhookGroupId;
+            _instance.virtualWebhookGuestId = virtualWebhookGuestId;
+            _instance.virtualWebhookInvoiceId = virtualWebhookInvoiceId;
+            _instance.virtualWebhookIoId = virtualWebhookIoId;
+            _instance.virtualWebhookIssueId = virtualWebhookIssueId;
+            _instance.virtualWebhookItemId = virtualWebhookItemId;
+            _instance.virtualWebhookItemVariantId = virtualWebhookItemVariantId;
+            _instance.virtualWebhookJobId = virtualWebhookJobId;
+            _instance.virtualWebhookLabelId = virtualWebhookLabelId;
+            _instance.virtualWebhookLeadId = virtualWebhookLeadId;
+            _instance.virtualWebhookLeaseId = virtualWebhookLeaseId;
+            _instance.virtualWebhookLimit = virtualWebhookLimit;
+            _instance.virtualWebhookLinkId = virtualWebhookLinkId;
+            _instance.virtualWebhookListId = virtualWebhookListId;
+            _instance.virtualWebhookListingId = virtualWebhookListingId;
+            _instance.virtualWebhookLocationId = virtualWebhookLocationId;
+            _instance.virtualWebhookMatterId = virtualWebhookMatterId;
+            _instance.virtualWebhookMemberId = virtualWebhookMemberId;
+            _instance.virtualWebhookOrderId = virtualWebhookOrderId;
+            _instance.virtualWebhookOrgId = virtualWebhookOrgId;
+            _instance.virtualWebhookPageId = virtualWebhookPageId;
+            _instance.virtualWebhookParentId = virtualWebhookParentId;
+            _instance.virtualWebhookPartId = virtualWebhookPartId;
+            _instance.virtualWebhookPatientId = virtualWebhookPatientId;
+            _instance.virtualWebhookPaymentId = virtualWebhookPaymentId;
+            _instance.virtualWebhookPipelineId = virtualWebhookPipelineId;
+            _instance.virtualWebhookPostId = virtualWebhookPostId;
+            _instance.virtualWebhookPracticeareaId = virtualWebhookPracticeareaId;
+            _instance.virtualWebhookPractitionerId = virtualWebhookPractitionerId;
+            _instance.virtualWebhookProfileId = virtualWebhookProfileId;
+            _instance.virtualWebhookProjectId = virtualWebhookProjectId;
+            _instance.virtualWebhookPropertyId = virtualWebhookPropertyId;
+            _instance.virtualWebhookReference = virtualWebhookReference;
+            _instance.virtualWebhookRepoId = virtualWebhookRepoId;
+            _instance.virtualWebhookReservationId = virtualWebhookReservationId;
+            _instance.virtualWebhookResidentId = virtualWebhookResidentId;
+            _instance.virtualWebhookSaleschannelId = virtualWebhookSaleschannelId;
+            _instance.virtualWebhookSessionId = virtualWebhookSessionId;
+            _instance.virtualWebhookShipmentId = virtualWebhookShipmentId;
+            _instance.virtualWebhookSpaceId = virtualWebhookSpaceId;
+            _instance.virtualWebhookStartGte = virtualWebhookStartGte;
+            _instance.virtualWebhookStatus = virtualWebhookStatus;
+            _instance.virtualWebhookStudentId = virtualWebhookStudentId;
+            _instance.virtualWebhookTableId = virtualWebhookTableId;
+            _instance.virtualWebhookTaskId = virtualWebhookTaskId;
+            _instance.virtualWebhookTemplateId = virtualWebhookTemplateId;
+            _instance.virtualWebhookTicketId = virtualWebhookTicketId;
+            _instance.virtualWebhookType = virtualWebhookType;
+            _instance.virtualWebhookUnitId = virtualWebhookUnitId;
+            _instance.virtualWebhookUpdatedGte = virtualWebhookUpdatedGte;
+            _instance.virtualWebhookUserId = virtualWebhookUserId;
+            _instance.virtualWebhookUserMentionedId = virtualWebhookUserMentionedId;
+            _instance.virtualWebhookVehicleId = virtualWebhookVehicleId;
+            _instance.virtualWebhookVisitorId = virtualWebhookVisitorId;
+            _instance.webhookEvents = webhookEvents;
+            return _instance;
         }
 
     }

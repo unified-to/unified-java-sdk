@@ -55,6 +55,9 @@ import to.unified.unified_java_sdk.models.operations.RemoveCrmCompanyResponse;
 import to.unified.unified_java_sdk.models.operations.RemoveHrisCompanyRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveHrisCompanyRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.RemoveHrisCompanyResponse;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichCompaniesRequest;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichCompaniesRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.SearchEnrichCompaniesResponse;
 import to.unified.unified_java_sdk.models.operations.UpdateAtsCompanyRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateAtsCompanyRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdateAtsCompanyResponse;
@@ -80,6 +83,7 @@ import to.unified.unified_java_sdk.operations.PatchHrisCompany;
 import to.unified.unified_java_sdk.operations.RemoveAtsCompany;
 import to.unified.unified_java_sdk.operations.RemoveCrmCompany;
 import to.unified.unified_java_sdk.operations.RemoveHrisCompany;
+import to.unified.unified_java_sdk.operations.SearchEnrichCompanies;
 import to.unified.unified_java_sdk.operations.UpdateAtsCompany;
 import to.unified.unified_java_sdk.operations.UpdateCrmCompany;
 import to.unified.unified_java_sdk.operations.UpdateHrisCompany;
@@ -809,6 +813,49 @@ public class Company {
     public RemoveHrisCompanyResponse removeHrisCompany(@Nonnull RemoveHrisCompanyRequest request, @Nullable Options options) {
         RequestOperation<RemoveHrisCompanyRequest, RemoveHrisCompanyResponse> operation
               = new RemoveHrisCompany.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Search for companies
+     * 
+     * <p>Returns the companies matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its domain for the rest.
+     * 
+     * @return The call builder
+     */
+    public SearchEnrichCompaniesRequestBuilder searchEnrichCompanies() {
+        return new SearchEnrichCompaniesRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Search for companies
+     * 
+     * <p>Returns the companies matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its domain for the rest.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public SearchEnrichCompaniesResponse searchEnrichCompanies(@Nonnull SearchEnrichCompaniesRequest request) {
+        return searchEnrichCompanies(request, null);
+    }
+
+    /**
+     * Search for companies
+     * 
+     * <p>Returns the companies matching the search parameters. Search results may hold fewer fields than a
+     * lookup; enrich a result by its domain for the rest.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public SearchEnrichCompaniesResponse searchEnrichCompanies(@Nonnull SearchEnrichCompaniesRequest request, @Nullable Options options) {
+        RequestOperation<SearchEnrichCompaniesRequest, SearchEnrichCompaniesResponse> operation
+              = new SearchEnrichCompanies.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
