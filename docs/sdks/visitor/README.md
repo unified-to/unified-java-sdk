@@ -44,13 +44,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
                     .email("madisen.jenkins@icloud.com")
                     .firstSeenAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
-                    .id("ede51f58-4f20-4f5d-9fa2-724691167216")
-                    .lastSeenAt(OffsetDateTime.parse("2025-02-20T05:56:05.063Z"))
+                    .id("62e17b27-dd2a-4586-8486-13e57e542f92")
+                    .lastSeenAt(OffsetDateTime.parse("2025-02-21T00:08:06.260Z"))
                     .metadata(Map.ofEntries(
                         Map.entry("segment", PropertyAnalyticsVisitorMetadata.builder()
                             .build())))
                     .totalEvents(2916d)
-                    .updatedAt(OffsetDateTime.parse("2025-08-12T13:28:28.663Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-13T09:27:24.113Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -142,7 +142,7 @@ public class Application {
 
 ## listAnalyticsVisitors
 
-Returns a list of AnalyticsVisitors. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AnalyticsVisitors. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -230,13 +230,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
                     .email("madisen.jenkins@icloud.com")
                     .firstSeenAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
-                    .id("edd1330d-584a-45fd-b03f-0bacbe38c9eb")
-                    .lastSeenAt(OffsetDateTime.parse("2025-02-20T05:56:05.066Z"))
+                    .id("691f958d-5575-4809-8fbc-eadc9243abfd")
+                    .lastSeenAt(OffsetDateTime.parse("2025-02-21T00:08:06.266Z"))
                     .metadata(Map.ofEntries(
                         Map.entry("segment", PropertyAnalyticsVisitorMetadata.builder()
                             .build())))
                     .totalEvents(2916d)
-                    .updatedAt(OffsetDateTime.parse("2025-08-12T13:28:28.666Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-13T09:27:24.120Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -358,13 +358,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
                     .email("madisen.jenkins@icloud.com")
                     .firstSeenAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
-                    .id("edd1330d-584a-45fd-b03f-0bacbe38c9eb")
-                    .lastSeenAt(OffsetDateTime.parse("2025-02-20T05:56:05.066Z"))
+                    .id("691f958d-5575-4809-8fbc-eadc9243abfd")
+                    .lastSeenAt(OffsetDateTime.parse("2025-02-21T00:08:06.266Z"))
                     .metadata(Map.ofEntries(
                         Map.entry("segment", PropertyAnalyticsVisitorMetadata.builder()
                             .build())))
                     .totalEvents(2916d)
-                    .updatedAt(OffsetDateTime.parse("2025-08-12T13:28:28.666Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-13T09:27:24.120Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

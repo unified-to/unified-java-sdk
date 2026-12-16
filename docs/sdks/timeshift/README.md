@@ -42,7 +42,7 @@ public class Application {
         CreateHrisTimeshiftRequest req = CreateHrisTimeshiftRequest.builder()
                 .hrisTimeshift(HrisTimeshift.builder()
                     .employeeUserId("<id>")
-                    .approvedAt(OffsetDateTime.parse("2022-08-09T22:51:20.288Z"))
+                    .approvedAt(OffsetDateTime.parse("2022-08-10T09:16:52.654Z"))
                     .compensation(List.of(
                         HrisCompensation.builder()
                             .amount(76761d)
@@ -52,13 +52,13 @@ public class Application {
                             .type(HrisCompensationType.COMMISSION)
                             .build()))
                     .createdAt(OffsetDateTime.parse("2019-07-01T23:53:15.738Z"))
-                    .endAt(OffsetDateTime.parse("2026-11-20T10:44:52.447Z"))
+                    .endAt(OffsetDateTime.parse("2026-11-21T11:32:08.701Z"))
                     .hours(6d)
-                    .id("06485a4b-2ab8-4a65-ae74-fedb58d5cc1b")
+                    .id("f6045f25-0054-40a0-9c3c-88c817896fc6")
                     .isApproved(false)
                     .metadata(List.of())
-                    .startAt(OffsetDateTime.parse("2023-08-12T07:12:29.876Z"))
-                    .updatedAt(OffsetDateTime.parse("2021-07-16T22:43:00.362Z"))
+                    .startAt(OffsetDateTime.parse("2023-08-12T21:00:30.228Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-17T05:34:08.534Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -150,7 +150,7 @@ public class Application {
 
 ## listHrisTimeshifts
 
-Returns a list of HrisTimeshifts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisTimeshifts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -236,7 +236,7 @@ public class Application {
         PatchHrisTimeshiftRequest req = PatchHrisTimeshiftRequest.builder()
                 .hrisTimeshift(HrisTimeshift.builder()
                     .employeeUserId("<id>")
-                    .approvedAt(OffsetDateTime.parse("2022-08-09T22:51:20.289Z"))
+                    .approvedAt(OffsetDateTime.parse("2022-08-10T09:16:52.657Z"))
                     .compensation(List.of(
                         HrisCompensation.builder()
                             .amount(76761d)
@@ -246,13 +246,13 @@ public class Application {
                             .type(HrisCompensationType.COMMISSION)
                             .build()))
                     .createdAt(OffsetDateTime.parse("2019-07-01T23:53:15.738Z"))
-                    .endAt(OffsetDateTime.parse("2026-11-20T10:44:52.452Z"))
+                    .endAt(OffsetDateTime.parse("2026-11-21T11:32:08.708Z"))
                     .hours(6d)
-                    .id("f568f395-97fd-410a-8d7e-dd8faa6aaa24")
+                    .id("9cb2cc83-afc2-42ba-a069-8c2995ad12b1")
                     .isApproved(false)
                     .metadata(List.of())
-                    .startAt(OffsetDateTime.parse("2023-08-12T07:12:29.878Z"))
-                    .updatedAt(OffsetDateTime.parse("2021-07-16T22:43:00.363Z"))
+                    .startAt(OffsetDateTime.parse("2023-08-12T21:00:30.232Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-17T05:34:08.536Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -372,7 +372,7 @@ public class Application {
         UpdateHrisTimeshiftRequest req = UpdateHrisTimeshiftRequest.builder()
                 .hrisTimeshift(HrisTimeshift.builder()
                     .employeeUserId("<id>")
-                    .approvedAt(OffsetDateTime.parse("2022-08-09T22:51:20.289Z"))
+                    .approvedAt(OffsetDateTime.parse("2022-08-10T09:16:52.657Z"))
                     .compensation(List.of(
                         HrisCompensation.builder()
                             .amount(76761d)
@@ -382,13 +382,13 @@ public class Application {
                             .type(HrisCompensationType.COMMISSION)
                             .build()))
                     .createdAt(OffsetDateTime.parse("2019-07-01T23:53:15.738Z"))
-                    .endAt(OffsetDateTime.parse("2026-11-20T10:44:52.452Z"))
+                    .endAt(OffsetDateTime.parse("2026-11-21T11:32:08.708Z"))
                     .hours(6d)
-                    .id("f568f395-97fd-410a-8d7e-dd8faa6aaa24")
+                    .id("9cb2cc83-afc2-42ba-a069-8c2995ad12b1")
                     .isApproved(false)
                     .metadata(List.of())
-                    .startAt(OffsetDateTime.parse("2023-08-12T07:12:29.878Z"))
-                    .updatedAt(OffsetDateTime.parse("2021-07-16T22:43:00.363Z"))
+                    .startAt(OffsetDateTime.parse("2023-08-12T21:00:30.232Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-17T05:34:08.536Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

@@ -45,7 +45,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-06-25T19:19:31.279Z"))
                     .description("Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.")
                     .dueAt(OffsetDateTime.parse("2021-07-07T17:39:49.813Z"))
-                    .id("e7e88b21-3e41-4c42-a99e-c6ac257eb423")
+                    .id("1b5dc708-0aab-4cda-949c-2b6ad6e440d7")
                     .metadata(List.of())
                     .originalStatus("Pending")
                     .priority("MEDIUM")
@@ -54,7 +54,7 @@ public class Application {
                     .subject("Arbitro tricesimus cetera validus solium defendo.")
                     .tags(List.of(
                         "cotidie"))
-                    .updatedAt(OffsetDateTime.parse("2021-07-03T23:52:52.068Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-03T23:59:01.147Z"))
                     .url("https://royal-flu.com")
                     .build())
                 .connectionId("<id>")
@@ -147,7 +147,7 @@ public class Application {
 
 ## listTicketingTickets
 
-Returns a list of TicketingTickets. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of TicketingTickets. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -236,7 +236,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-06-25T19:19:31.279Z"))
                     .description("Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.")
                     .dueAt(OffsetDateTime.parse("2021-07-07T17:39:49.813Z"))
-                    .id("7068c847-feae-4fa8-bd62-a9ef3d1a6b82")
+                    .id("934abda8-9f45-4171-b09b-437bdf8063dc")
                     .metadata(List.of())
                     .originalStatus("Pending")
                     .priority("MEDIUM")
@@ -245,7 +245,7 @@ public class Application {
                     .subject("Arbitro tricesimus cetera validus solium defendo.")
                     .tags(List.of(
                         "cotidie"))
-                    .updatedAt(OffsetDateTime.parse("2021-07-03T23:52:52.068Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-03T23:59:01.147Z"))
                     .url("https://royal-flu.com")
                     .build())
                 .connectionId("<id>")
@@ -369,7 +369,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-06-25T19:19:31.279Z"))
                     .description("Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.")
                     .dueAt(OffsetDateTime.parse("2021-07-07T17:39:49.813Z"))
-                    .id("7068c847-feae-4fa8-bd62-a9ef3d1a6b82")
+                    .id("934abda8-9f45-4171-b09b-437bdf8063dc")
                     .metadata(List.of())
                     .originalStatus("Pending")
                     .priority("MEDIUM")
@@ -378,7 +378,7 @@ public class Application {
                     .subject("Arbitro tricesimus cetera validus solium defendo.")
                     .tags(List.of(
                         "cotidie"))
-                    .updatedAt(OffsetDateTime.parse("2021-07-03T23:52:52.068Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-03T23:59:01.147Z"))
                     .url("https://royal-flu.com")
                     .build())
                 .connectionId("<id>")

@@ -46,10 +46,10 @@ public class Application {
                     .fields(Map.ofEntries(
                     ))
                     .createdAt(OffsetDateTime.parse("2022-07-10T04:42:03.076Z"))
-                    .id("b7c05184-0902-4963-8314-5dfa879eea67")
+                    .id("73b30aca-2da2-4927-a329-83d59cfebc3e")
                     .metadata(List.of())
                     .rowNumber(33d)
-                    .updatedAt(OffsetDateTime.parse("2025-04-08T03:15:59.804Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-04-08T18:45:51.880Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -141,7 +141,7 @@ public class Application {
 
 ## listDatastoreRecords
 
-Returns a list of DatastoreRecords. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of DatastoreRecords. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -231,10 +231,10 @@ public class Application {
                     .fields(Map.ofEntries(
                     ))
                     .createdAt(OffsetDateTime.parse("2022-07-10T04:42:03.076Z"))
-                    .id("5336d4b3-1a2c-4457-a37f-3d556df1ba1f")
+                    .id("83a40c72-9780-4407-b438-8b7d7eba8497")
                     .metadata(List.of())
                     .rowNumber(33d)
-                    .updatedAt(OffsetDateTime.parse("2025-04-08T03:15:59.806Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-04-08T18:45:51.886Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -358,10 +358,10 @@ public class Application {
                     .fields(Map.ofEntries(
                     ))
                     .createdAt(OffsetDateTime.parse("2022-07-10T04:42:03.076Z"))
-                    .id("5336d4b3-1a2c-4457-a37f-3d556df1ba1f")
+                    .id("83a40c72-9780-4407-b438-8b7d7eba8497")
                     .metadata(List.of())
                     .rowNumber(33d)
-                    .updatedAt(OffsetDateTime.parse("2025-04-08T03:15:59.806Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-04-08T18:45:51.886Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

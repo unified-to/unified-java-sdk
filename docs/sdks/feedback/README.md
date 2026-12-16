@@ -40,7 +40,7 @@ public class Application {
                 .performanceFeedback(PerformanceFeedback.builder()
                     .userId("<id>")
                     .createdAt(OffsetDateTime.parse("2023-04-11T16:21:53.862Z"))
-                    .id("008d510b-dffc-42b9-9979-38a77e71607a")
+                    .id("7037bb77-dd1b-44ce-94f8-e1e587d25ad8")
                     .isVisible(true)
                     .message("Aestus viscus curo iure cernuus contigo damno decor carpo succedo est tergiversatio.")
                     .metadata(List.of())
@@ -48,7 +48,7 @@ public class Application {
                         "blind",
                         "mathematics"))
                     .type(PerformanceFeedbackType.PRAISE)
-                    .updatedAt(OffsetDateTime.parse("2025-10-11T10:29:09.406Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-12T03:30:05.704Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -140,7 +140,7 @@ public class Application {
 
 ## listPerformanceFeedbacks
 
-Returns a list of PerformanceFeedbacks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PerformanceFeedbacks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 

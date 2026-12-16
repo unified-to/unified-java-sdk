@@ -46,7 +46,7 @@ public class Application {
                         LmsEmail.builder()
                             .build()))
                     .firstName("Miranda")
-                    .id("75310b62-0897-492b-b961-62957e0c11c7")
+                    .id("bc9a19d4-a82b-49db-9e9e-fb119a751c54")
                     .imageUrl("https://avatars.githubusercontent.com/u/96902788")
                     .lastName("Turcotte")
                     .metadata(List.of())
@@ -61,7 +61,7 @@ public class Application {
                             .type(LmsTelephoneType.HOME)
                             .build()))
                     .title("Customer Brand Planner")
-                    .updatedAt(OffsetDateTime.parse("2025-09-03T17:46:02.422Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-09-04T12:35:41.851Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -153,7 +153,7 @@ public class Application {
 
 ## listLmsInstructors
 
-Returns a list of LmsInstructors. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of LmsInstructors. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -243,7 +243,7 @@ public class Application {
                         LmsEmail.builder()
                             .build()))
                     .firstName("Miranda")
-                    .id("69459b93-c843-476b-81ea-d9d047c8b4bf")
+                    .id("a909a004-efa8-41bc-b93c-33314a59d8ee")
                     .imageUrl("https://avatars.githubusercontent.com/u/96902788")
                     .lastName("Turcotte")
                     .metadata(List.of())
@@ -258,7 +258,7 @@ public class Application {
                             .type(LmsTelephoneType.HOME)
                             .build()))
                     .title("Customer Brand Planner")
-                    .updatedAt(OffsetDateTime.parse("2025-09-03T17:46:02.425Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-09-04T12:35:41.857Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -382,7 +382,7 @@ public class Application {
                         LmsEmail.builder()
                             .build()))
                     .firstName("Miranda")
-                    .id("69459b93-c843-476b-81ea-d9d047c8b4bf")
+                    .id("a909a004-efa8-41bc-b93c-33314a59d8ee")
                     .imageUrl("https://avatars.githubusercontent.com/u/96902788")
                     .lastName("Turcotte")
                     .metadata(List.of())
@@ -397,7 +397,7 @@ public class Application {
                             .type(LmsTelephoneType.HOME)
                             .build()))
                     .title("Customer Brand Planner")
-                    .updatedAt(OffsetDateTime.parse("2025-09-03T17:46:02.425Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-09-04T12:35:41.857Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

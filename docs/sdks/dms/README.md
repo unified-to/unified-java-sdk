@@ -72,36 +72,36 @@ public class Application {
         CreateDmsAppointmentRequest req = CreateDmsAppointmentRequest.builder()
                 .dmsAppointment(DmsAppointment.builder()
                     .createdAt(OffsetDateTime.parse("2023-10-16T02:56:45.127Z"))
-                    .endAt(OffsetDateTime.parse("2026-05-22T18:49:11.356Z"))
-                    .id("208cb3fd-0d55-4b07-aa25-6db044d3e08b")
+                    .endAt(OffsetDateTime.parse("2026-05-23T15:21:57.314Z"))
+                    .id("4b56d08b-74e3-4917-9bea-45762bd1b3fc")
                     .metadata(List.of())
                     .notes("Soluta conitor timidus confero.")
                     .number("A541909")
                     .services(List.of(
                         DmsAppointmentService.builder()
-                            .id("61899099-4a60-4098-9381-ce8f4ab4337e")
+                            .id("ee3e0e9d-9814-4e80-9984-1ba07921415d")
                             .name("Customer concern")
                             .payType(PayType.WARRANTY)
                             .technicianUserIds(List.of())
                             .build(),
                         DmsAppointmentService.builder()
                             .complaint("Check engine light on")
-                            .id("a578ee4f-7631-404c-b406-11ebdc6fdf56")
+                            .id("f8dbf5e9-0410-4cd2-bbe9-f61b34e23eea")
                             .name("Customer concern")
                             .payType(PayType.CUSTOMER)
                             .technicianUserIds(List.of())
                             .build(),
                         DmsAppointmentService.builder()
                             .complaint("Due for service")
-                            .id("0df9dc7d-ffac-4fde-b860-b51f9fa03591")
+                            .id("ab668a08-3444-4201-b436-ff8ab2470dd4")
                             .name("Customer concern")
                             .payType(PayType.CUSTOMER)
                             .technicianUserIds(List.of())
                             .build()))
-                    .startAt(OffsetDateTime.parse("2026-05-22T11:49:11.356Z"))
+                    .startAt(OffsetDateTime.parse("2026-05-23T08:21:57.314Z"))
                     .status(DmsAppointmentStatus.CANCELLED)
                     .transportType(TransportType.LOANER)
-                    .updatedAt(OffsetDateTime.parse("2025-04-15T03:24:53.973Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-04-15T15:15:12.589Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -170,7 +170,7 @@ public class Application {
                     .description("Oil and filter change")
                     .estimatedHours(3.2)
                     .flatRateHours(3.5)
-                    .id("644063d3-6e86-465e-a874-00dbf0594fc1")
+                    .id("c96e067d-2e66-4167-9bcc-410f53cc24f4")
                     .isActive(true)
                     .laborRateAmount(216d)
                     .metadata(List.of())
@@ -179,7 +179,7 @@ public class Application {
                     .payType(DmsOpcodePayType.CUSTOMER)
                     .skillCode("A")
                     .type(DmsOpcodeType.LABOR)
-                    .updatedAt(OffsetDateTime.parse("2021-11-06T02:46:15.662Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-11-06T06:12:38.325Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -249,8 +249,8 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-07-02T08:18:03.858Z"))
                     .currency("USD")
                     .description("Cabin filter")
-                    .id("ddc67a8f-ee19-4f57-8da4-464b90cb8b9c")
-                    .lastSoldAt(OffsetDateTime.parse("2020-11-24T06:55:20.701Z"))
+                    .id("2448f4f8-3437-4dce-baac-112f9ffbc69b")
+                    .lastSoldAt(OffsetDateTime.parse("2020-11-24T08:27:39.080Z"))
                     .listPriceAmount(39.61)
                     .manufacturerCode("TOY")
                     .maxStockQuantity(21d)
@@ -263,7 +263,7 @@ public class Application {
                     .quantityOnOrder(14d)
                     .sourceCode("30")
                     .tradePriceAmount(29.05)
-                    .updatedAt(OffsetDateTime.parse("2023-12-02T18:12:59.712Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-12-03T07:28:02.640Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -330,10 +330,10 @@ public class Application {
                     .currency("USD")
                     .discountAmount(0d)
                     .freightAmount(0d)
-                    .id("0ae75961-e333-4f57-8867-6b7a2af63b90")
+                    .id("48276993-d8e1-45a2-867d-0a9054ecaf7f")
                     .lines(List.of(
                         DmsPartline.builder()
-                            .id("630bd5f3-5fa5-4034-8e53-b01b1dbcf06d")
+                            .id("f3c461a3-e434-4555-a835-ea389840cdb5")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(5d)
                             .quantityOrdered(5d)
@@ -341,7 +341,7 @@ public class Application {
                             .unitPriceAmount(98.29)
                             .build(),
                         DmsPartline.builder()
-                            .id("30084c8b-0b3e-42aa-a7d8-2c137afd3c92")
+                            .id("7f1ddbfc-241f-41b8-b289-0b46b54ae7ee")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(2d)
                             .quantityOrdered(2d)
@@ -349,7 +349,7 @@ public class Application {
                             .unitPriceAmount(120.45)
                             .build(),
                         DmsPartline.builder()
-                            .id("ff35aa1b-23a7-4675-8a95-438b21e3910c")
+                            .id("77bec7bb-22f2-48e1-b722-6cf7011c6860")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(3d)
                             .quantityOrdered(3d)
@@ -364,7 +364,7 @@ public class Application {
                     .taxAmount(68.73)
                     .totalAmount(1050.62)
                     .type(DmsPartsaleType.SALE)
-                    .updatedAt(OffsetDateTime.parse("2026-05-03T07:45:41.920Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-04T04:26:36.871Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -427,23 +427,23 @@ public class Application {
         CreateDmsRepairorderRequest req = CreateDmsRepairorderRequest.builder()
                 .dmsRepairorder(DmsRepairorder.builder()
                     .balanceAmount(3193.86)
-                    .completedAt(OffsetDateTime.parse("2026-12-01T13:40:15.160Z"))
+                    .completedAt(OffsetDateTime.parse("2026-12-02T14:27:47.530Z"))
                     .createdAt(OffsetDateTime.parse("2022-10-25T15:50:48.007Z"))
                     .currency("USD")
                     .discountAmount(0d)
                     .estimateAmount(3264d)
-                    .id("38210817-1b15-4bc4-8e41-60f919811c2a")
+                    .id("202f0e48-5bb8-45fe-a5c0-803a77eefdd4")
                     .jobs(List.of(
                         DmsRepairorderJob.builder()
                             .actualHours(3.6)
                             .cause("Scheduled maintenance")
                             .complaint("Due for service")
                             .correction("Aufero cumque vicinus aptus assumenda quis aptus.")
-                            .id("030208f7-5320-474c-bd44-fe97fea65d28")
+                            .id("2d28f317-2ec8-4169-88b2-1c84edd975e8")
                             .laborAmount(681.6)
                             .labors(List.of(
                                 DmsRepairorderLabor.builder()
-                                    .id("02cb81ad-aa0f-480d-a99b-e6967b51cdbc")
+                                    .id("58580f1d-1499-431a-96e8-5409a996b4a9")
                                     .payType(DmsRepairorderLaborPayType.WARRANTY)
                                     .rateAmount(213d)
                                     .soldHours(3.2)
@@ -465,11 +465,11 @@ public class Application {
                             .cause("Worn brake pads")
                             .complaint("Vibration at highway speed")
                             .correction("Somnus avaritia utroque vulnero ullam ancilla.")
-                            .id("23778057-c5b6-460c-855a-942864490074")
+                            .id("d63856aa-9704-4895-9891-a033d7eb71b2")
                             .laborAmount(446.4)
                             .labors(List.of(
                                 DmsRepairorderLabor.builder()
-                                    .id("b2f3c71f-59b4-4aa0-9303-a17994a23c74")
+                                    .id("f0e8cd82-9c81-4868-840d-074ce5972f0f")
                                     .payType(DmsRepairorderLaborPayType.WARRANTY)
                                     .rateAmount(144d)
                                     .soldHours(3.1)
@@ -480,7 +480,7 @@ public class Application {
                             .number("B")
                             .parts(List.of(
                                 DmsPartline.builder()
-                                    .id("3e2f966e-92ab-4c43-bf3e-105020a26263")
+                                    .id("08ac3e5a-6389-4efc-937c-f3961f12c00f")
                                     .payType(DmsPartlinePayType.WARRANTY)
                                     .quantity(4d)
                                     .quantityOrdered(4d)
@@ -488,7 +488,7 @@ public class Application {
                                     .unitPriceAmount(222.61)
                                     .build(),
                                 DmsPartline.builder()
-                                    .id("559c1e16-c52b-4004-a034-723863657a9c")
+                                    .id("5c2f4b0d-028c-477c-b2a2-09a18bd6e938")
                                     .payType(DmsPartlinePayType.WARRANTY)
                                     .quantity(2d)
                                     .quantityOrdered(2d)
@@ -507,11 +507,11 @@ public class Application {
                             .cause("Scheduled maintenance")
                             .complaint("Noise when braking")
                             .correction("Degero theca natus.")
-                            .id("bfed38a6-e9be-454e-bb4c-e38f2f049de6")
+                            .id("d476b00d-2a13-4f70-8bf0-82249c9d36d6")
                             .laborAmount(232.4)
                             .labors(List.of(
                                 DmsRepairorderLabor.builder()
-                                    .id("24857e6d-ebad-4d70-bdd3-9df5f334c04d")
+                                    .id("8a165548-c765-4280-9112-f55d066ce4c2")
                                     .payType(DmsRepairorderLaborPayType.CUSTOMER)
                                     .rateAmount(166d)
                                     .soldHours(1.4)
@@ -522,7 +522,7 @@ public class Application {
                             .number("C")
                             .parts(List.of(
                                 DmsPartline.builder()
-                                    .id("550fe0df-9b6e-492c-9279-1edc321bbd0d")
+                                    .id("e469a074-2993-4885-946c-dd755aa6a29f")
                                     .payType(DmsPartlinePayType.CUSTOMER)
                                     .quantity(1d)
                                     .quantityOrdered(1d)
@@ -530,7 +530,7 @@ public class Application {
                                     .unitPriceAmount(216.02)
                                     .build(),
                                 DmsPartline.builder()
-                                    .id("1776cebc-e93c-4b94-a457-5c89c002ce0f")
+                                    .id("9af9d556-2f41-4818-8600-e4ea96c5d6f2")
                                     .payType(DmsPartlinePayType.CUSTOMER)
                                     .quantity(2d)
                                     .quantityOrdered(2d)
@@ -551,10 +551,10 @@ public class Application {
                     .odometerIn(7776d)
                     .odometerOut(7776d)
                     .odometerUnit(DmsRepairorderOdometerUnit.MILES)
-                    .openedAt(OffsetDateTime.parse("2025-02-18T09:48:45.946Z"))
+                    .openedAt(OffsetDateTime.parse("2025-02-18T23:49:39.145Z"))
                     .partsAmount(1680.8000000000002)
                     .payType(DmsRepairorderPayType.WARRANTY)
-                    .promisedAt(OffsetDateTime.parse("2025-02-19T17:48:45.946Z"))
+                    .promisedAt(OffsetDateTime.parse("2025-02-20T07:49:39.145Z"))
                     .purchaseOrderNumber("182743")
                     .status(DmsRepairorderStatus.COMPLETED)
                     .subletAmount(0d)
@@ -580,7 +580,7 @@ public class Application {
                             .totalAmount(2234.62)
                             .build()))
                     .transportType(DmsRepairorderTransportType.LOANER)
-                    .updatedAt(OffsetDateTime.parse("2025-12-12T05:56:12.507Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-13T00:51:52.717Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -650,7 +650,7 @@ public class Application {
                     .description("2023 Citroën Silverado")
                     .exteriorColor("lavender")
                     .fuelType(FuelType.ELECTRIC)
-                    .id("5608ca51-7f05-4cd6-a7ad-e7d4163818bd")
+                    .id("55b0171a-3529-4817-9084-f3671daf4b4a")
                     .imageUrls(List.of(
                         "https://picsum.photos/seed/tOUr5K/1358/1877"))
                     .interiorColor("Black")
@@ -688,7 +688,7 @@ public class Application {
                     .transmission("Manual")
                     .trim("Base")
                     .type(DmsVehicleType.SUV)
-                    .updatedAt(OffsetDateTime.parse("2023-11-12T00:27:50.013Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-11-12T12:17:08.021Z"))
                     .vin("C29ZDU474DDR70955")
                     .warrantyExpiresAt(OffsetDateTime.parse("2022-03-28T09:10:09.889Z"))
                     .year(2023d)
@@ -771,7 +771,7 @@ public class Application {
                             .build()))
                     .finance(PropertyDmsVehiclesaleFinance.builder()
                         .financedAmount(0d)
-                        .firstPaymentAt(OffsetDateTime.parse("2022-08-22T20:08:58.994Z"))
+                        .firstPaymentAt(OffsetDateTime.parse("2022-08-23T05:02:58.033Z"))
                         .interestRate(6.68)
                         .lenderName("Mueller, Yundt and Murray Financial")
                         .paymentAmount(339d)
@@ -779,7 +779,7 @@ public class Application {
                         .termMonths(72d)
                         .build())
                     .financeType(FinanceType.FINANCE)
-                    .id("442e46a4-19a4-4761-a56d-5efbacf2fc9a")
+                    .id("75777af3-820f-4b77-b4de-0468c23c857e")
                     .metadata(List.of())
                     .number("D84591")
                     .products(List.of(
@@ -803,7 +803,7 @@ public class Application {
                             .type(DmsVehiclesaleProductType.SERVICE_CONTRACT)
                             .build()))
                     .rebateAmount(500d)
-                    .soldAt(OffsetDateTime.parse("2022-08-21T04:53:24.707Z"))
+                    .soldAt(OffsetDateTime.parse("2022-08-21T13:47:23.746Z"))
                     .source("Website")
                     .status(DmsVehiclesaleStatus.SOLD)
                     .taxAmount(0d)
@@ -816,7 +816,7 @@ public class Application {
                     .totalAmount(7891d)
                     .tradeIns(List.of())
                     .type(DmsVehiclesaleType.RETAIL)
-                    .updatedAt(OffsetDateTime.parse("2025-04-30T10:37:28.098Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-05-01T05:34:20.607Z"))
                     .vehicles(List.of())
                     .build())
                 .connectionId("<id>")
@@ -1257,7 +1257,7 @@ public class Application {
 
 ## listDmsAppointments
 
-Returns a list of DmsAppointments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of DmsAppointments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1314,7 +1314,7 @@ public class Application {
 
 ## listDmsOpcodes
 
-Returns a list of DmsOpcodes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of DmsOpcodes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1371,7 +1371,7 @@ public class Application {
 
 ## listDmsParts
 
-Returns a list of DmsParts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of DmsParts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1428,7 +1428,7 @@ public class Application {
 
 ## listDmsPartsales
 
-Returns a list of DmsPartsales. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of DmsPartsales. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1485,7 +1485,7 @@ public class Application {
 
 ## listDmsRepairorders
 
-Returns a list of DmsRepairorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of DmsRepairorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1542,7 +1542,7 @@ public class Application {
 
 ## listDmsVehicles
 
-Returns a list of DmsVehicles. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of DmsVehicles. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1599,7 +1599,7 @@ public class Application {
 
 ## listDmsVehiclesales
 
-Returns a list of DmsVehiclesales. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of DmsVehiclesales. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1685,36 +1685,36 @@ public class Application {
         PatchDmsAppointmentRequest req = PatchDmsAppointmentRequest.builder()
                 .dmsAppointment(DmsAppointment.builder()
                     .createdAt(OffsetDateTime.parse("2023-10-16T02:56:45.127Z"))
-                    .endAt(OffsetDateTime.parse("2026-05-22T18:49:11.364Z"))
-                    .id("8d0bc487-d107-4762-a5de-dac80ab82eed")
+                    .endAt(OffsetDateTime.parse("2026-05-23T15:21:57.323Z"))
+                    .id("4358d205-4e3d-4a9d-b5b9-e5d0c417ff9f")
                     .metadata(List.of())
                     .notes("Soluta conitor timidus confero.")
                     .number("A541909")
                     .services(List.of(
                         DmsAppointmentService.builder()
-                            .id("1f66ae99-a2fb-4209-83c0-640aeab5bca7")
+                            .id("b2d2e6b3-d4c9-4fa2-8ec2-826be20e1dbc")
                             .name("Customer concern")
                             .payType(PayType.WARRANTY)
                             .technicianUserIds(List.of())
                             .build(),
                         DmsAppointmentService.builder()
                             .complaint("Check engine light on")
-                            .id("2cb04d30-221f-47e0-99b7-2e4d5d576be1")
+                            .id("8b1a7926-af32-45e1-99df-29bb23ce259a")
                             .name("Customer concern")
                             .payType(PayType.CUSTOMER)
                             .technicianUserIds(List.of())
                             .build(),
                         DmsAppointmentService.builder()
                             .complaint("Due for service")
-                            .id("f7d0eeef-a2ad-4edb-b965-a1c0168a0976")
+                            .id("f5327ea4-0e04-4bf3-ab60-2df261e994a4")
                             .name("Customer concern")
                             .payType(PayType.CUSTOMER)
                             .technicianUserIds(List.of())
                             .build()))
-                    .startAt(OffsetDateTime.parse("2026-05-22T11:49:11.364Z"))
+                    .startAt(OffsetDateTime.parse("2026-05-23T08:21:57.323Z"))
                     .status(DmsAppointmentStatus.CANCELLED)
                     .transportType(TransportType.LOANER)
-                    .updatedAt(OffsetDateTime.parse("2025-04-15T03:24:53.977Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-04-15T15:15:12.594Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1784,7 +1784,7 @@ public class Application {
                     .description("Oil and filter change")
                     .estimatedHours(3.2)
                     .flatRateHours(3.5)
-                    .id("5052b8c3-148e-4e74-ae88-ca02df8bb909")
+                    .id("6a9c33a2-5f94-4dc8-babf-cce1f13ca0a0")
                     .isActive(true)
                     .laborRateAmount(216d)
                     .metadata(List.of())
@@ -1793,7 +1793,7 @@ public class Application {
                     .payType(DmsOpcodePayType.CUSTOMER)
                     .skillCode("A")
                     .type(DmsOpcodeType.LABOR)
-                    .updatedAt(OffsetDateTime.parse("2021-11-06T02:46:15.664Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-11-06T06:12:38.326Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1864,8 +1864,8 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-07-02T08:18:03.858Z"))
                     .currency("USD")
                     .description("Cabin filter")
-                    .id("4400b047-e1c5-4f1f-a302-c2c034f71e1f")
-                    .lastSoldAt(OffsetDateTime.parse("2020-11-24T06:55:20.702Z"))
+                    .id("d712a1bf-c349-4349-a349-c086cbb7148a")
+                    .lastSoldAt(OffsetDateTime.parse("2020-11-24T08:27:39.080Z"))
                     .listPriceAmount(39.61)
                     .manufacturerCode("TOY")
                     .maxStockQuantity(21d)
@@ -1878,7 +1878,7 @@ public class Application {
                     .quantityOnOrder(14d)
                     .sourceCode("30")
                     .tradePriceAmount(29.05)
-                    .updatedAt(OffsetDateTime.parse("2023-12-02T18:12:59.715Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-12-03T07:28:02.645Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1946,10 +1946,10 @@ public class Application {
                     .currency("USD")
                     .discountAmount(0d)
                     .freightAmount(0d)
-                    .id("4dd98fb6-4534-4505-b9b9-3bff2621b858")
+                    .id("96362d01-fc28-4e14-94bf-a884b934633b")
                     .lines(List.of(
                         DmsPartline.builder()
-                            .id("4a4f249f-c4ea-415c-adf7-815d6ad3b4de")
+                            .id("ff42dfe6-2a2a-4817-9bee-29848ad1d62b")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(5d)
                             .quantityOrdered(5d)
@@ -1957,7 +1957,7 @@ public class Application {
                             .unitPriceAmount(98.29)
                             .build(),
                         DmsPartline.builder()
-                            .id("fb3bccbb-88dc-4833-96a8-6c10b7469fac")
+                            .id("342fb75e-ee6f-4f24-876d-133c968581b3")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(2d)
                             .quantityOrdered(2d)
@@ -1965,7 +1965,7 @@ public class Application {
                             .unitPriceAmount(120.45)
                             .build(),
                         DmsPartline.builder()
-                            .id("f1bffd5f-1843-44d1-b9d0-08afdcff1d42")
+                            .id("1f725999-dba9-45b7-8532-ed0efc266112")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(3d)
                             .quantityOrdered(3d)
@@ -1980,7 +1980,7 @@ public class Application {
                     .taxAmount(68.73)
                     .totalAmount(1050.62)
                     .type(DmsPartsaleType.SALE)
-                    .updatedAt(OffsetDateTime.parse("2026-05-03T07:45:41.931Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-04T04:26:36.883Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2044,23 +2044,23 @@ public class Application {
         PatchDmsRepairorderRequest req = PatchDmsRepairorderRequest.builder()
                 .dmsRepairorder(DmsRepairorder.builder()
                     .balanceAmount(3193.86)
-                    .completedAt(OffsetDateTime.parse("2026-12-01T13:40:15.178Z"))
+                    .completedAt(OffsetDateTime.parse("2026-12-02T14:27:47.551Z"))
                     .createdAt(OffsetDateTime.parse("2022-10-25T15:50:48.007Z"))
                     .currency("USD")
                     .discountAmount(0d)
                     .estimateAmount(3264d)
-                    .id("e2ed324a-c9c0-4a90-a310-92d69cd2849d")
+                    .id("dfd515b5-e553-4fdf-af64-a81be82554ce")
                     .jobs(List.of(
                         DmsRepairorderJob.builder()
                             .actualHours(3.6)
                             .cause("Scheduled maintenance")
                             .complaint("Due for service")
                             .correction("Aufero cumque vicinus aptus assumenda quis aptus.")
-                            .id("fc0537fb-c64b-4bd7-940e-9d6afc7b9e6b")
+                            .id("78ccb298-7c87-42c3-b919-efad8346f7a2")
                             .laborAmount(681.6)
                             .labors(List.of(
                                 DmsRepairorderLabor.builder()
-                                    .id("a1345438-1e07-45da-8968-b84abbbc241d")
+                                    .id("42bf4006-43e2-4415-a0f3-3c1165814746")
                                     .payType(DmsRepairorderLaborPayType.WARRANTY)
                                     .rateAmount(213d)
                                     .soldHours(3.2)
@@ -2082,11 +2082,11 @@ public class Application {
                             .cause("Worn brake pads")
                             .complaint("Vibration at highway speed")
                             .correction("Somnus avaritia utroque vulnero ullam ancilla.")
-                            .id("c9b644fc-3a0a-4485-8807-754a0f55d0df")
+                            .id("c76ee73b-dfd1-4e1a-af15-5168e068ca87")
                             .laborAmount(446.4)
                             .labors(List.of(
                                 DmsRepairorderLabor.builder()
-                                    .id("6d0097d3-0007-45b9-832f-808c95c502d7")
+                                    .id("d491266b-5751-4b0a-9b9b-93947763ef85")
                                     .payType(DmsRepairorderLaborPayType.WARRANTY)
                                     .rateAmount(144d)
                                     .soldHours(3.1)
@@ -2097,7 +2097,7 @@ public class Application {
                             .number("B")
                             .parts(List.of(
                                 DmsPartline.builder()
-                                    .id("580c9cdb-c5fc-483d-b71a-7c7097554300")
+                                    .id("2daadc2f-6f2b-4c91-89e3-aa141418fa3e")
                                     .payType(DmsPartlinePayType.WARRANTY)
                                     .quantity(4d)
                                     .quantityOrdered(4d)
@@ -2105,7 +2105,7 @@ public class Application {
                                     .unitPriceAmount(222.61)
                                     .build(),
                                 DmsPartline.builder()
-                                    .id("a4d305b2-c21c-4ff5-b993-bcf734ae4c17")
+                                    .id("07a4d6e4-5a8d-4719-9c07-3625bc811b3f")
                                     .payType(DmsPartlinePayType.WARRANTY)
                                     .quantity(2d)
                                     .quantityOrdered(2d)
@@ -2124,11 +2124,11 @@ public class Application {
                             .cause("Scheduled maintenance")
                             .complaint("Noise when braking")
                             .correction("Degero theca natus.")
-                            .id("08f4abea-5ec0-4b67-872c-7490892d6b97")
+                            .id("5eaef381-d4b8-4bad-b748-f75554ca67e5")
                             .laborAmount(232.4)
                             .labors(List.of(
                                 DmsRepairorderLabor.builder()
-                                    .id("54724d54-8322-4db2-b6f3-1c972dbbf4c8")
+                                    .id("74aaf5ed-d19f-46ba-a97c-046928dc6957")
                                     .payType(DmsRepairorderLaborPayType.CUSTOMER)
                                     .rateAmount(166d)
                                     .soldHours(1.4)
@@ -2139,7 +2139,7 @@ public class Application {
                             .number("C")
                             .parts(List.of(
                                 DmsPartline.builder()
-                                    .id("2c5762c3-98f9-40b7-81c3-12bcc6a60474")
+                                    .id("73ac4bd0-2687-41e3-b3d4-0add7a5dc9b0")
                                     .payType(DmsPartlinePayType.CUSTOMER)
                                     .quantity(1d)
                                     .quantityOrdered(1d)
@@ -2147,7 +2147,7 @@ public class Application {
                                     .unitPriceAmount(216.02)
                                     .build(),
                                 DmsPartline.builder()
-                                    .id("89bbd036-a4e0-42b4-a757-d6aa2dcc74a2")
+                                    .id("c97a04b6-8c0a-4c05-84ec-059b1f3010cb")
                                     .payType(DmsPartlinePayType.CUSTOMER)
                                     .quantity(2d)
                                     .quantityOrdered(2d)
@@ -2168,10 +2168,10 @@ public class Application {
                     .odometerIn(7776d)
                     .odometerOut(7776d)
                     .odometerUnit(DmsRepairorderOdometerUnit.MILES)
-                    .openedAt(OffsetDateTime.parse("2025-02-18T09:48:45.956Z"))
+                    .openedAt(OffsetDateTime.parse("2025-02-18T23:49:39.156Z"))
                     .partsAmount(1680.8000000000002)
                     .payType(DmsRepairorderPayType.WARRANTY)
-                    .promisedAt(OffsetDateTime.parse("2025-02-19T17:48:45.956Z"))
+                    .promisedAt(OffsetDateTime.parse("2025-02-20T07:49:39.156Z"))
                     .purchaseOrderNumber("182743")
                     .status(DmsRepairorderStatus.COMPLETED)
                     .subletAmount(0d)
@@ -2197,7 +2197,7 @@ public class Application {
                             .totalAmount(2234.62)
                             .build()))
                     .transportType(DmsRepairorderTransportType.LOANER)
-                    .updatedAt(OffsetDateTime.parse("2025-12-12T05:56:12.521Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-13T00:51:52.733Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2268,7 +2268,7 @@ public class Application {
                     .description("2023 Citroën Silverado")
                     .exteriorColor("lavender")
                     .fuelType(FuelType.ELECTRIC)
-                    .id("3eeb971a-2ebb-4837-bee9-0b962b41b3fd")
+                    .id("6ccdaa62-6b0d-4c18-b49e-b146b3d4fd8b")
                     .imageUrls(List.of(
                         "https://picsum.photos/seed/tOUr5K/1358/1877"))
                     .interiorColor("Black")
@@ -2306,7 +2306,7 @@ public class Application {
                     .transmission("Manual")
                     .trim("Base")
                     .type(DmsVehicleType.SUV)
-                    .updatedAt(OffsetDateTime.parse("2023-11-12T00:27:50.019Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-11-12T12:17:08.028Z"))
                     .vin("C29ZDU474DDR70955")
                     .warrantyExpiresAt(OffsetDateTime.parse("2022-03-28T09:10:09.889Z"))
                     .year(2023d)
@@ -2390,7 +2390,7 @@ public class Application {
                             .build()))
                     .finance(PropertyDmsVehiclesaleFinance.builder()
                         .financedAmount(0d)
-                        .firstPaymentAt(OffsetDateTime.parse("2022-08-22T20:08:59.001Z"))
+                        .firstPaymentAt(OffsetDateTime.parse("2022-08-23T05:02:58.040Z"))
                         .interestRate(6.68)
                         .lenderName("Mueller, Yundt and Murray Financial")
                         .paymentAmount(339d)
@@ -2398,7 +2398,7 @@ public class Application {
                         .termMonths(72d)
                         .build())
                     .financeType(FinanceType.FINANCE)
-                    .id("261b42e6-2cfd-48ce-88a2-d1634aff0aec")
+                    .id("473db854-b808-4640-ab6e-5a50e69f1244")
                     .metadata(List.of())
                     .number("D84591")
                     .products(List.of(
@@ -2422,7 +2422,7 @@ public class Application {
                             .type(DmsVehiclesaleProductType.SERVICE_CONTRACT)
                             .build()))
                     .rebateAmount(500d)
-                    .soldAt(OffsetDateTime.parse("2022-08-21T04:53:24.714Z"))
+                    .soldAt(OffsetDateTime.parse("2022-08-21T13:47:23.753Z"))
                     .source("Website")
                     .status(DmsVehiclesaleStatus.SOLD)
                     .taxAmount(0d)
@@ -2435,7 +2435,7 @@ public class Application {
                     .totalAmount(7891d)
                     .tradeIns(List.of())
                     .type(DmsVehiclesaleType.RETAIL)
-                    .updatedAt(OffsetDateTime.parse("2025-04-30T10:37:28.112Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-05-01T05:34:20.623Z"))
                     .vehicles(List.of())
                     .build())
                 .connectionId("<id>")
@@ -2556,36 +2556,36 @@ public class Application {
         UpdateDmsAppointmentRequest req = UpdateDmsAppointmentRequest.builder()
                 .dmsAppointment(DmsAppointment.builder()
                     .createdAt(OffsetDateTime.parse("2023-10-16T02:56:45.127Z"))
-                    .endAt(OffsetDateTime.parse("2026-05-22T18:49:11.364Z"))
-                    .id("8d0bc487-d107-4762-a5de-dac80ab82eed")
+                    .endAt(OffsetDateTime.parse("2026-05-23T15:21:57.323Z"))
+                    .id("4358d205-4e3d-4a9d-b5b9-e5d0c417ff9f")
                     .metadata(List.of())
                     .notes("Soluta conitor timidus confero.")
                     .number("A541909")
                     .services(List.of(
                         DmsAppointmentService.builder()
-                            .id("1f66ae99-a2fb-4209-83c0-640aeab5bca7")
+                            .id("b2d2e6b3-d4c9-4fa2-8ec2-826be20e1dbc")
                             .name("Customer concern")
                             .payType(PayType.WARRANTY)
                             .technicianUserIds(List.of())
                             .build(),
                         DmsAppointmentService.builder()
                             .complaint("Check engine light on")
-                            .id("2cb04d30-221f-47e0-99b7-2e4d5d576be1")
+                            .id("8b1a7926-af32-45e1-99df-29bb23ce259a")
                             .name("Customer concern")
                             .payType(PayType.CUSTOMER)
                             .technicianUserIds(List.of())
                             .build(),
                         DmsAppointmentService.builder()
                             .complaint("Due for service")
-                            .id("f7d0eeef-a2ad-4edb-b965-a1c0168a0976")
+                            .id("f5327ea4-0e04-4bf3-ab60-2df261e994a4")
                             .name("Customer concern")
                             .payType(PayType.CUSTOMER)
                             .technicianUserIds(List.of())
                             .build()))
-                    .startAt(OffsetDateTime.parse("2026-05-22T11:49:11.364Z"))
+                    .startAt(OffsetDateTime.parse("2026-05-23T08:21:57.323Z"))
                     .status(DmsAppointmentStatus.CANCELLED)
                     .transportType(TransportType.LOANER)
-                    .updatedAt(OffsetDateTime.parse("2025-04-15T03:24:53.977Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-04-15T15:15:12.594Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2655,7 +2655,7 @@ public class Application {
                     .description("Oil and filter change")
                     .estimatedHours(3.2)
                     .flatRateHours(3.5)
-                    .id("5052b8c3-148e-4e74-ae88-ca02df8bb909")
+                    .id("6a9c33a2-5f94-4dc8-babf-cce1f13ca0a0")
                     .isActive(true)
                     .laborRateAmount(216d)
                     .metadata(List.of())
@@ -2664,7 +2664,7 @@ public class Application {
                     .payType(DmsOpcodePayType.CUSTOMER)
                     .skillCode("A")
                     .type(DmsOpcodeType.LABOR)
-                    .updatedAt(OffsetDateTime.parse("2021-11-06T02:46:15.664Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-11-06T06:12:38.326Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2735,8 +2735,8 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-07-02T08:18:03.858Z"))
                     .currency("USD")
                     .description("Cabin filter")
-                    .id("4400b047-e1c5-4f1f-a302-c2c034f71e1f")
-                    .lastSoldAt(OffsetDateTime.parse("2020-11-24T06:55:20.702Z"))
+                    .id("d712a1bf-c349-4349-a349-c086cbb7148a")
+                    .lastSoldAt(OffsetDateTime.parse("2020-11-24T08:27:39.080Z"))
                     .listPriceAmount(39.61)
                     .manufacturerCode("TOY")
                     .maxStockQuantity(21d)
@@ -2749,7 +2749,7 @@ public class Application {
                     .quantityOnOrder(14d)
                     .sourceCode("30")
                     .tradePriceAmount(29.05)
-                    .updatedAt(OffsetDateTime.parse("2023-12-02T18:12:59.715Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-12-03T07:28:02.645Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2817,10 +2817,10 @@ public class Application {
                     .currency("USD")
                     .discountAmount(0d)
                     .freightAmount(0d)
-                    .id("4dd98fb6-4534-4505-b9b9-3bff2621b858")
+                    .id("96362d01-fc28-4e14-94bf-a884b934633b")
                     .lines(List.of(
                         DmsPartline.builder()
-                            .id("4a4f249f-c4ea-415c-adf7-815d6ad3b4de")
+                            .id("ff42dfe6-2a2a-4817-9bee-29848ad1d62b")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(5d)
                             .quantityOrdered(5d)
@@ -2828,7 +2828,7 @@ public class Application {
                             .unitPriceAmount(98.29)
                             .build(),
                         DmsPartline.builder()
-                            .id("fb3bccbb-88dc-4833-96a8-6c10b7469fac")
+                            .id("342fb75e-ee6f-4f24-876d-133c968581b3")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(2d)
                             .quantityOrdered(2d)
@@ -2836,7 +2836,7 @@ public class Application {
                             .unitPriceAmount(120.45)
                             .build(),
                         DmsPartline.builder()
-                            .id("f1bffd5f-1843-44d1-b9d0-08afdcff1d42")
+                            .id("1f725999-dba9-45b7-8532-ed0efc266112")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(3d)
                             .quantityOrdered(3d)
@@ -2851,7 +2851,7 @@ public class Application {
                     .taxAmount(68.73)
                     .totalAmount(1050.62)
                     .type(DmsPartsaleType.SALE)
-                    .updatedAt(OffsetDateTime.parse("2026-05-03T07:45:41.931Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-04T04:26:36.883Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2915,23 +2915,23 @@ public class Application {
         UpdateDmsRepairorderRequest req = UpdateDmsRepairorderRequest.builder()
                 .dmsRepairorder(DmsRepairorder.builder()
                     .balanceAmount(3193.86)
-                    .completedAt(OffsetDateTime.parse("2026-12-01T13:40:15.178Z"))
+                    .completedAt(OffsetDateTime.parse("2026-12-02T14:27:47.551Z"))
                     .createdAt(OffsetDateTime.parse("2022-10-25T15:50:48.007Z"))
                     .currency("USD")
                     .discountAmount(0d)
                     .estimateAmount(3264d)
-                    .id("e2ed324a-c9c0-4a90-a310-92d69cd2849d")
+                    .id("dfd515b5-e553-4fdf-af64-a81be82554ce")
                     .jobs(List.of(
                         DmsRepairorderJob.builder()
                             .actualHours(3.6)
                             .cause("Scheduled maintenance")
                             .complaint("Due for service")
                             .correction("Aufero cumque vicinus aptus assumenda quis aptus.")
-                            .id("fc0537fb-c64b-4bd7-940e-9d6afc7b9e6b")
+                            .id("78ccb298-7c87-42c3-b919-efad8346f7a2")
                             .laborAmount(681.6)
                             .labors(List.of(
                                 DmsRepairorderLabor.builder()
-                                    .id("a1345438-1e07-45da-8968-b84abbbc241d")
+                                    .id("42bf4006-43e2-4415-a0f3-3c1165814746")
                                     .payType(DmsRepairorderLaborPayType.WARRANTY)
                                     .rateAmount(213d)
                                     .soldHours(3.2)
@@ -2953,11 +2953,11 @@ public class Application {
                             .cause("Worn brake pads")
                             .complaint("Vibration at highway speed")
                             .correction("Somnus avaritia utroque vulnero ullam ancilla.")
-                            .id("c9b644fc-3a0a-4485-8807-754a0f55d0df")
+                            .id("c76ee73b-dfd1-4e1a-af15-5168e068ca87")
                             .laborAmount(446.4)
                             .labors(List.of(
                                 DmsRepairorderLabor.builder()
-                                    .id("6d0097d3-0007-45b9-832f-808c95c502d7")
+                                    .id("d491266b-5751-4b0a-9b9b-93947763ef85")
                                     .payType(DmsRepairorderLaborPayType.WARRANTY)
                                     .rateAmount(144d)
                                     .soldHours(3.1)
@@ -2968,7 +2968,7 @@ public class Application {
                             .number("B")
                             .parts(List.of(
                                 DmsPartline.builder()
-                                    .id("580c9cdb-c5fc-483d-b71a-7c7097554300")
+                                    .id("2daadc2f-6f2b-4c91-89e3-aa141418fa3e")
                                     .payType(DmsPartlinePayType.WARRANTY)
                                     .quantity(4d)
                                     .quantityOrdered(4d)
@@ -2976,7 +2976,7 @@ public class Application {
                                     .unitPriceAmount(222.61)
                                     .build(),
                                 DmsPartline.builder()
-                                    .id("a4d305b2-c21c-4ff5-b993-bcf734ae4c17")
+                                    .id("07a4d6e4-5a8d-4719-9c07-3625bc811b3f")
                                     .payType(DmsPartlinePayType.WARRANTY)
                                     .quantity(2d)
                                     .quantityOrdered(2d)
@@ -2995,11 +2995,11 @@ public class Application {
                             .cause("Scheduled maintenance")
                             .complaint("Noise when braking")
                             .correction("Degero theca natus.")
-                            .id("08f4abea-5ec0-4b67-872c-7490892d6b97")
+                            .id("5eaef381-d4b8-4bad-b748-f75554ca67e5")
                             .laborAmount(232.4)
                             .labors(List.of(
                                 DmsRepairorderLabor.builder()
-                                    .id("54724d54-8322-4db2-b6f3-1c972dbbf4c8")
+                                    .id("74aaf5ed-d19f-46ba-a97c-046928dc6957")
                                     .payType(DmsRepairorderLaborPayType.CUSTOMER)
                                     .rateAmount(166d)
                                     .soldHours(1.4)
@@ -3010,7 +3010,7 @@ public class Application {
                             .number("C")
                             .parts(List.of(
                                 DmsPartline.builder()
-                                    .id("2c5762c3-98f9-40b7-81c3-12bcc6a60474")
+                                    .id("73ac4bd0-2687-41e3-b3d4-0add7a5dc9b0")
                                     .payType(DmsPartlinePayType.CUSTOMER)
                                     .quantity(1d)
                                     .quantityOrdered(1d)
@@ -3018,7 +3018,7 @@ public class Application {
                                     .unitPriceAmount(216.02)
                                     .build(),
                                 DmsPartline.builder()
-                                    .id("89bbd036-a4e0-42b4-a757-d6aa2dcc74a2")
+                                    .id("c97a04b6-8c0a-4c05-84ec-059b1f3010cb")
                                     .payType(DmsPartlinePayType.CUSTOMER)
                                     .quantity(2d)
                                     .quantityOrdered(2d)
@@ -3039,10 +3039,10 @@ public class Application {
                     .odometerIn(7776d)
                     .odometerOut(7776d)
                     .odometerUnit(DmsRepairorderOdometerUnit.MILES)
-                    .openedAt(OffsetDateTime.parse("2025-02-18T09:48:45.956Z"))
+                    .openedAt(OffsetDateTime.parse("2025-02-18T23:49:39.156Z"))
                     .partsAmount(1680.8000000000002)
                     .payType(DmsRepairorderPayType.WARRANTY)
-                    .promisedAt(OffsetDateTime.parse("2025-02-19T17:48:45.956Z"))
+                    .promisedAt(OffsetDateTime.parse("2025-02-20T07:49:39.156Z"))
                     .purchaseOrderNumber("182743")
                     .status(DmsRepairorderStatus.COMPLETED)
                     .subletAmount(0d)
@@ -3068,7 +3068,7 @@ public class Application {
                             .totalAmount(2234.62)
                             .build()))
                     .transportType(DmsRepairorderTransportType.LOANER)
-                    .updatedAt(OffsetDateTime.parse("2025-12-12T05:56:12.521Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-13T00:51:52.733Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3139,7 +3139,7 @@ public class Application {
                     .description("2023 Citroën Silverado")
                     .exteriorColor("lavender")
                     .fuelType(FuelType.ELECTRIC)
-                    .id("3eeb971a-2ebb-4837-bee9-0b962b41b3fd")
+                    .id("6ccdaa62-6b0d-4c18-b49e-b146b3d4fd8b")
                     .imageUrls(List.of(
                         "https://picsum.photos/seed/tOUr5K/1358/1877"))
                     .interiorColor("Black")
@@ -3177,7 +3177,7 @@ public class Application {
                     .transmission("Manual")
                     .trim("Base")
                     .type(DmsVehicleType.SUV)
-                    .updatedAt(OffsetDateTime.parse("2023-11-12T00:27:50.019Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-11-12T12:17:08.028Z"))
                     .vin("C29ZDU474DDR70955")
                     .warrantyExpiresAt(OffsetDateTime.parse("2022-03-28T09:10:09.889Z"))
                     .year(2023d)
@@ -3261,7 +3261,7 @@ public class Application {
                             .build()))
                     .finance(PropertyDmsVehiclesaleFinance.builder()
                         .financedAmount(0d)
-                        .firstPaymentAt(OffsetDateTime.parse("2022-08-22T20:08:59.001Z"))
+                        .firstPaymentAt(OffsetDateTime.parse("2022-08-23T05:02:58.040Z"))
                         .interestRate(6.68)
                         .lenderName("Mueller, Yundt and Murray Financial")
                         .paymentAmount(339d)
@@ -3269,7 +3269,7 @@ public class Application {
                         .termMonths(72d)
                         .build())
                     .financeType(FinanceType.FINANCE)
-                    .id("261b42e6-2cfd-48ce-88a2-d1634aff0aec")
+                    .id("473db854-b808-4640-ab6e-5a50e69f1244")
                     .metadata(List.of())
                     .number("D84591")
                     .products(List.of(
@@ -3293,7 +3293,7 @@ public class Application {
                             .type(DmsVehiclesaleProductType.SERVICE_CONTRACT)
                             .build()))
                     .rebateAmount(500d)
-                    .soldAt(OffsetDateTime.parse("2022-08-21T04:53:24.714Z"))
+                    .soldAt(OffsetDateTime.parse("2022-08-21T13:47:23.753Z"))
                     .source("Website")
                     .status(DmsVehiclesaleStatus.SOLD)
                     .taxAmount(0d)
@@ -3306,7 +3306,7 @@ public class Application {
                     .totalAmount(7891d)
                     .tradeIns(List.of())
                     .type(DmsVehiclesaleType.RETAIL)
-                    .updatedAt(OffsetDateTime.parse("2025-04-30T10:37:28.112Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-05-01T05:34:20.623Z"))
                     .vehicles(List.of())
                     .build())
                 .connectionId("<id>")

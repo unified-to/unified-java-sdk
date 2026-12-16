@@ -1953,7 +1953,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1969,7 +1970,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisAttendancesResponse>} - The async response
@@ -1986,7 +1988,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2008,7 +2011,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2024,7 +2028,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisBankaccountsResponse>} - The async response
@@ -2041,7 +2046,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2063,7 +2069,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2079,7 +2086,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisBenefitsResponse>} - The async response
@@ -2096,7 +2104,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2118,7 +2127,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2134,7 +2144,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisCompaniesResponse>} - The async response
@@ -2151,7 +2162,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2173,7 +2185,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2189,7 +2202,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisDeductionsResponse>} - The async response
@@ -2206,7 +2220,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2228,7 +2243,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2244,7 +2260,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisDevicesResponse>} - The async response
@@ -2261,7 +2278,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2283,7 +2301,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2299,7 +2318,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisDocumentsResponse>} - The async response
@@ -2316,7 +2336,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2338,7 +2359,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2354,7 +2376,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisEarningsResponse>} - The async response
@@ -2371,7 +2394,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2393,7 +2417,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2409,7 +2434,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisEmployeesResponse>} - The async response
@@ -2426,7 +2452,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2448,7 +2475,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2464,7 +2492,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisGroupsResponse>} - The async response
@@ -2481,7 +2510,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2503,7 +2533,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2519,7 +2550,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisJobsResponse>} - The async response
@@ -2536,7 +2568,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2558,7 +2591,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2574,7 +2608,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisLocationsResponse>} - The async response
@@ -2591,7 +2626,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2613,7 +2649,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2629,7 +2666,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisPaycodesResponse>} - The async response
@@ -2646,7 +2684,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2668,7 +2707,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2684,7 +2724,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisPayrollsResponse>} - The async response
@@ -2701,7 +2742,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2723,7 +2765,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2739,7 +2782,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisPayslipsResponse>} - The async response
@@ -2756,7 +2800,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2778,7 +2823,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2794,7 +2840,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisTaxonomiesResponse>} - The async response
@@ -2811,7 +2858,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2833,7 +2881,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2849,7 +2898,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisTaxwithholdingsResponse>} - The async response
@@ -2866,7 +2916,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2888,7 +2939,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2904,7 +2956,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisTimeoffsResponse>} - The async response
@@ -2921,7 +2974,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2943,7 +2997,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2959,7 +3014,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListHrisTimeshiftsResponse>} - The async response
@@ -2976,7 +3032,8 @@ public class AsyncHris {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -48,11 +48,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-05-28T04:10:42.375Z"))
                     .currency("CRC")
                     .description("Arma currus curiositas utilis decor color summa peior occaecati.")
-                    .id("edfa4515-6195-4b8e-986e-ef222a5edc7b")
+                    .id("29f29146-213d-4a40-9f14-2bbe4c447564")
                     .metadata(List.of())
                     .name("Spinka v. Dickinson Inc")
                     .number("2023-3062")
-                    .openedAt(OffsetDateTime.parse("2023-07-06T22:42:38.207Z"))
+                    .openedAt(OffsetDateTime.parse("2023-07-06T23:28:40.051Z"))
                     .parties(List.of(
                         LegalParty.builder()
                             .description("Tremayne Spinka")
@@ -60,8 +60,8 @@ public class Application {
                             .build()))
                     .stage("recusandae")
                     .status(LegalMatterStatus.OPEN)
-                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-04T04:34:02.825Z"))
-                    .updatedAt(OffsetDateTime.parse("2023-07-19T15:22:59.444Z"))
+                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-05T05:34:47.190Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-07-19T16:23:42.828Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -153,7 +153,7 @@ public class Application {
 
 ## listLegalMatters
 
-Returns a list of LegalMatters. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of LegalMatters. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -245,11 +245,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-05-28T04:10:42.375Z"))
                     .currency("CRC")
                     .description("Arma currus curiositas utilis decor color summa peior occaecati.")
-                    .id("73ba487f-3bf8-4119-9dbd-29525c2e21fe")
+                    .id("418492d2-531d-4e34-a1e5-b4ee1da78fd7")
                     .metadata(List.of())
                     .name("Spinka v. Dickinson Inc")
                     .number("2023-3062")
-                    .openedAt(OffsetDateTime.parse("2023-07-06T22:42:38.207Z"))
+                    .openedAt(OffsetDateTime.parse("2023-07-06T23:28:40.051Z"))
                     .parties(List.of(
                         LegalParty.builder()
                             .description("Tremayne Spinka")
@@ -257,8 +257,8 @@ public class Application {
                             .build()))
                     .stage("recusandae")
                     .status(LegalMatterStatus.OPEN)
-                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-04T04:34:02.835Z"))
-                    .updatedAt(OffsetDateTime.parse("2023-07-19T15:22:59.444Z"))
+                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-05T05:34:47.203Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-07-19T16:23:42.828Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -384,11 +384,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-05-28T04:10:42.375Z"))
                     .currency("CRC")
                     .description("Arma currus curiositas utilis decor color summa peior occaecati.")
-                    .id("73ba487f-3bf8-4119-9dbd-29525c2e21fe")
+                    .id("418492d2-531d-4e34-a1e5-b4ee1da78fd7")
                     .metadata(List.of())
                     .name("Spinka v. Dickinson Inc")
                     .number("2023-3062")
-                    .openedAt(OffsetDateTime.parse("2023-07-06T22:42:38.207Z"))
+                    .openedAt(OffsetDateTime.parse("2023-07-06T23:28:40.051Z"))
                     .parties(List.of(
                         LegalParty.builder()
                             .description("Tremayne Spinka")
@@ -396,8 +396,8 @@ public class Application {
                             .build()))
                     .stage("recusandae")
                     .status(LegalMatterStatus.OPEN)
-                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-04T04:34:02.835Z"))
-                    .updatedAt(OffsetDateTime.parse("2023-07-19T15:22:59.444Z"))
+                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-05T05:34:47.203Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-07-19T16:23:42.828Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

@@ -48,7 +48,7 @@ public class Application {
                     .currency("DZD")
                     .description("Aut.")
                     .durationMinutes(148d)
-                    .id("f68c575a-53cc-4855-a39e-0fe6c6851d7f")
+                    .id("c73041cb-af7b-44c1-a01b-6ce3d3b20937")
                     .instructors(List.of())
                     .isActive(true)
                     .isPrivate(false)
@@ -72,13 +72,13 @@ public class Application {
                     .name("vinco")
                     .priceAmount(84d)
                     .providerName("Roberts Group")
-                    .publishedAt(OffsetDateTime.parse("2022-11-06T21:16:06.664Z"))
+                    .publishedAt(OffsetDateTime.parse("2022-11-06T21:46:58.222Z"))
                     .skills(List.of(
                         "aveho",
                         "via"))
                     .students(List.of())
                     .timeEstimateMinutes(100d)
-                    .updatedAt(OffsetDateTime.parse("2023-02-14T11:06:56.202Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-14T13:15:26.379Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -170,7 +170,7 @@ public class Application {
 
 ## listLmsCourses
 
-Returns a list of LmsCourses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of LmsCourses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -262,7 +262,7 @@ public class Application {
                     .currency("DZD")
                     .description("Aut.")
                     .durationMinutes(148d)
-                    .id("8eaad096-31ea-4b65-9ed4-a93b7126cde3")
+                    .id("307c6cfe-7948-4068-ba07-00575787c927")
                     .instructors(List.of())
                     .isActive(true)
                     .isPrivate(false)
@@ -286,13 +286,13 @@ public class Application {
                     .name("vinco")
                     .priceAmount(84d)
                     .providerName("Roberts Group")
-                    .publishedAt(OffsetDateTime.parse("2022-11-06T21:16:06.665Z"))
+                    .publishedAt(OffsetDateTime.parse("2022-11-06T21:46:58.222Z"))
                     .skills(List.of(
                         "aveho",
                         "via"))
                     .students(List.of())
                     .timeEstimateMinutes(100d)
-                    .updatedAt(OffsetDateTime.parse("2023-02-14T11:06:56.202Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-14T13:15:26.380Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -418,7 +418,7 @@ public class Application {
                     .currency("DZD")
                     .description("Aut.")
                     .durationMinutes(148d)
-                    .id("8eaad096-31ea-4b65-9ed4-a93b7126cde3")
+                    .id("307c6cfe-7948-4068-ba07-00575787c927")
                     .instructors(List.of())
                     .isActive(true)
                     .isPrivate(false)
@@ -442,13 +442,13 @@ public class Application {
                     .name("vinco")
                     .priceAmount(84d)
                     .providerName("Roberts Group")
-                    .publishedAt(OffsetDateTime.parse("2022-11-06T21:16:06.665Z"))
+                    .publishedAt(OffsetDateTime.parse("2022-11-06T21:46:58.222Z"))
                     .skills(List.of(
                         "aveho",
                         "via"))
                     .students(List.of())
                     .timeEstimateMinutes(100d)
-                    .updatedAt(OffsetDateTime.parse("2023-02-14T11:06:56.202Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-14T13:15:26.380Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

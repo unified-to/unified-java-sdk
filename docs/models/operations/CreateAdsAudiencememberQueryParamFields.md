@@ -19,6 +19,9 @@ CreateAdsAudiencememberQueryParamFields value = CreateAdsAudiencememberQueryPara
 | `ORGANIZATION_ID`            | organization_id              |
 | `AUDIENCE_ID`                | audience_id                  |
 | `ACTION`                     | action                       |
+| `MEMBERS`                    | members                      |
+| `IS_HASHED`                  | is_hashed                    |
+| `MEMBER_COUNT`               | member_count                 |
 | `EMAILS`                     | emails                       |
 | `TELEPHONES`                 | telephones                   |
 | `FIRST_NAME`                 | first_name                   |

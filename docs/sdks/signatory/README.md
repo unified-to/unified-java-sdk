@@ -43,12 +43,12 @@ public class Application {
                 .signingSignatory(SigningSignatory.builder()
                     .createdAt(OffsetDateTime.parse("2022-04-16T19:25:01.966Z"))
                     .email("karli.fisher@icloud.com")
-                    .id("2274fe55-f045-49f1-a2f8-5048c04f71ac")
+                    .id("0295d125-095a-4eee-bf69-b1c6c443f51e")
                     .metadata(List.of())
                     .name("Karli Fisher")
                     .role(SigningSignatoryRole.SIGNER)
                     .status(SigningSignatoryStatus.ERROR)
-                    .updatedAt(OffsetDateTime.parse("2024-06-12T04:55:14.880Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-06-12T16:29:06.183Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -140,7 +140,7 @@ public class Application {
 
 ## listSigningSignatories
 
-Returns a list of SigningSignatories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of SigningSignatories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -227,12 +227,12 @@ public class Application {
                 .signingSignatory(SigningSignatory.builder()
                     .createdAt(OffsetDateTime.parse("2022-04-16T19:25:01.966Z"))
                     .email("karli.fisher@icloud.com")
-                    .id("0afb9591-3008-47b6-9ccb-df1823cdcf72")
+                    .id("97b0f13a-a8f1-4aea-b9a2-5a46968c7d3d")
                     .metadata(List.of())
                     .name("Karli Fisher")
                     .role(SigningSignatoryRole.SIGNER)
                     .status(SigningSignatoryStatus.ERROR)
-                    .updatedAt(OffsetDateTime.parse("2024-06-12T04:55:14.881Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-06-12T16:29:06.186Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -353,12 +353,12 @@ public class Application {
                 .signingSignatory(SigningSignatory.builder()
                     .createdAt(OffsetDateTime.parse("2022-04-16T19:25:01.966Z"))
                     .email("karli.fisher@icloud.com")
-                    .id("0afb9591-3008-47b6-9ccb-df1823cdcf72")
+                    .id("97b0f13a-a8f1-4aea-b9a2-5a46968c7d3d")
                     .metadata(List.of())
                     .name("Karli Fisher")
                     .role(SigningSignatoryRole.SIGNER)
                     .status(SigningSignatoryStatus.ERROR)
-                    .updatedAt(OffsetDateTime.parse("2024-06-12T04:55:14.881Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-06-12T16:29:06.186Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

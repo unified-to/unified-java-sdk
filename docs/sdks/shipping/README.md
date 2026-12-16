@@ -53,17 +53,17 @@ public class Application {
         CreateShippingLabelRequest req = CreateShippingLabelRequest.builder()
                 .shippingLabel(ShippingLabel.builder()
                     .createdAt(OffsetDateTime.parse("2022-11-18T16:45:38.067Z"))
-                    .id("603b275d-5b98-4fb2-9972-c5a96223fd72")
+                    .id("f559c3f3-a84a-4e84-a291-abb708441f0e")
                     .isVoided(false)
                     .labelCost(40.83653403213248)
                     .labelCostCurrency("USD")
                     .labelFormat(LabelFormat.PNG)
-                    .labelUrl("https://labels.example.com/603b275d-5b98-4fb2-9972-c5a96223fd72.pdf")
+                    .labelUrl("https://labels.example.com/f559c3f3-a84a-4e84-a291-abb708441f0e.pdf")
                     .metadata(List.of())
                     .serviceCode("GIz")
                     .status(ShippingLabelStatus.EXCEPTION)
                     .trackingNumber("0FOIBUJ6DZYJ")
-                    .updatedAt(OffsetDateTime.parse("2024-05-19T02:42:58.060Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-19T11:55:22.644Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -126,7 +126,7 @@ public class Application {
         CreateShippingRateRequest req = CreateShippingRateRequest.builder()
                 .shippingRate(ShippingRate.builder()
                     .currency("USD")
-                    .id("97967b10-1986-47c0-bd0e-607ef6f8fd91")
+                    .id("55eb056e-5c24-4985-82eb-9578de17518a")
                     .metadata(List.of())
                     .rates(List.of(
                         ShippingRateRate.builder()
@@ -204,7 +204,7 @@ public class Application {
         CreateShippingShipmentRequest req = CreateShippingShipmentRequest.builder()
                 .shippingShipment(ShippingShipment.builder()
                     .createdAt(OffsetDateTime.parse("2022-09-12T03:11:28.960Z"))
-                    .id("903f84f0-e6d0-4f45-acce-747dc75140ef")
+                    .id("a98c0d6f-04fe-44c2-a12d-a90b2de3aa0c")
                     .isReturn(false)
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -214,7 +214,7 @@ public class Application {
                     .serviceCode("OVERNIGHT")
                     .shippedAt(OffsetDateTime.parse("2022-09-12T07:26:48.479Z"))
                     .status(ShippingShipmentStatus.DELIVERED)
-                    .updatedAt(OffsetDateTime.parse("2022-11-17T15:06:20.789Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-11-17T16:10:32.010Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -480,7 +480,7 @@ public class Application {
 
 ## listShippingCarriers
 
-Returns a list of ShippingCarriers. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ShippingCarriers. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -537,7 +537,7 @@ public class Application {
 
 ## listShippingLabels
 
-Returns a list of ShippingLabels. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ShippingLabels. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -594,7 +594,7 @@ public class Application {
 
 ## listShippingShipments
 
-Returns a list of ShippingShipments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ShippingShipments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -651,7 +651,7 @@ public class Application {
 
 ## listShippingTrackings
 
-Returns a list of ShippingTrackings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ShippingTrackings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -737,17 +737,17 @@ public class Application {
         PatchShippingLabelRequest req = PatchShippingLabelRequest.builder()
                 .shippingLabel(ShippingLabel.builder()
                     .createdAt(OffsetDateTime.parse("2022-11-18T16:45:38.067Z"))
-                    .id("0bfe3ff1-b4c1-4c27-b07c-cb22a8023106")
+                    .id("815fd8d3-2c17-4b56-b35b-805d025a76b6")
                     .isVoided(false)
                     .labelCost(40.83653403213248)
                     .labelCostCurrency("USD")
                     .labelFormat(LabelFormat.PNG)
-                    .labelUrl("https://labels.example.com/0bfe3ff1-b4c1-4c27-b07c-cb22a8023106.pdf")
+                    .labelUrl("https://labels.example.com/815fd8d3-2c17-4b56-b35b-805d025a76b6.pdf")
                     .metadata(List.of())
                     .serviceCode("GIz")
                     .status(ShippingLabelStatus.EXCEPTION)
                     .trackingNumber("0FOIBUJ6DZYJ")
-                    .updatedAt(OffsetDateTime.parse("2024-05-19T02:42:58.062Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-19T11:55:22.646Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -811,7 +811,7 @@ public class Application {
         PatchShippingShipmentRequest req = PatchShippingShipmentRequest.builder()
                 .shippingShipment(ShippingShipment.builder()
                     .createdAt(OffsetDateTime.parse("2022-09-12T03:11:28.960Z"))
-                    .id("214aaddd-9c3b-4111-badf-7ec22996d1cb")
+                    .id("d8a124ba-f17e-45ff-a88d-d3c7ba1f01d3")
                     .isReturn(false)
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -821,7 +821,7 @@ public class Application {
                     .serviceCode("OVERNIGHT")
                     .shippedAt(OffsetDateTime.parse("2022-09-12T07:26:48.479Z"))
                     .status(ShippingShipmentStatus.DELIVERED)
-                    .updatedAt(OffsetDateTime.parse("2022-11-17T15:06:20.790Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-11-17T16:10:32.012Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -997,17 +997,17 @@ public class Application {
         UpdateShippingLabelRequest req = UpdateShippingLabelRequest.builder()
                 .shippingLabel(ShippingLabel.builder()
                     .createdAt(OffsetDateTime.parse("2022-11-18T16:45:38.067Z"))
-                    .id("0bfe3ff1-b4c1-4c27-b07c-cb22a8023106")
+                    .id("815fd8d3-2c17-4b56-b35b-805d025a76b6")
                     .isVoided(false)
                     .labelCost(40.83653403213248)
                     .labelCostCurrency("USD")
                     .labelFormat(LabelFormat.PNG)
-                    .labelUrl("https://labels.example.com/0bfe3ff1-b4c1-4c27-b07c-cb22a8023106.pdf")
+                    .labelUrl("https://labels.example.com/815fd8d3-2c17-4b56-b35b-805d025a76b6.pdf")
                     .metadata(List.of())
                     .serviceCode("GIz")
                     .status(ShippingLabelStatus.EXCEPTION)
                     .trackingNumber("0FOIBUJ6DZYJ")
-                    .updatedAt(OffsetDateTime.parse("2024-05-19T02:42:58.062Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-19T11:55:22.646Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1071,7 +1071,7 @@ public class Application {
         UpdateShippingShipmentRequest req = UpdateShippingShipmentRequest.builder()
                 .shippingShipment(ShippingShipment.builder()
                     .createdAt(OffsetDateTime.parse("2022-09-12T03:11:28.960Z"))
-                    .id("214aaddd-9c3b-4111-badf-7ec22996d1cb")
+                    .id("d8a124ba-f17e-45ff-a88d-d3c7ba1f01d3")
                     .isReturn(false)
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -1081,7 +1081,7 @@ public class Application {
                     .serviceCode("OVERNIGHT")
                     .shippedAt(OffsetDateTime.parse("2022-09-12T07:26:48.479Z"))
                     .status(ShippingShipmentStatus.DELIVERED)
-                    .updatedAt(OffsetDateTime.parse("2022-11-17T15:06:20.790Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-11-17T16:10:32.012Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

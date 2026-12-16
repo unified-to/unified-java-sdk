@@ -82,7 +82,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-04-11T08:16:20.874Z"))
                     .description("cubicularis caput viriliter")
                     .endAt(OffsetDateTime.parse("2023-12-12T13:04:41.451Z"))
-                    .id("22b1917f-0b03-430a-bc82-ab569c2761d9")
+                    .id("9ac2f12b-d6e3-4889-8f93-c13b65b3a0df")
                     .isVirtual(true)
                     .meetingUrl("https://cautious-cannon.com/")
                     .metadata(List.of())
@@ -97,7 +97,7 @@ public class Application {
                     .slotIds(List.of())
                     .startAt(OffsetDateTime.parse("2023-12-12T12:34:41.451Z"))
                     .status(HealthcareAppointmentStatus.BOOKED)
-                    .updatedAt(OffsetDateTime.parse("2026-11-14T21:14:42.981Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-11-15T21:41:58.068Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -169,7 +169,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-07-16T04:00:25.853Z"))
                     .documentUrl("https://noxious-abacus.biz/")
                     .filename("quip.eot")
-                    .id("de4704dc-3481-4b47-8e16-20d8588b8f54")
+                    .id("9270534d-b959-4717-a8c5-0c716dbd7086")
                     .isAiGenerated(false)
                     .isDraft(false)
                     .metadata(List.of())
@@ -177,7 +177,7 @@ public class Application {
                     .name("History and physical")
                     .status(HealthcareDocumentStatus.SUPERSEDED)
                     .type(HealthcareDocumentType.CONSULTATION_NOTE)
-                    .updatedAt(OffsetDateTime.parse("2025-01-20T03:18:18.730Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-01-20T14:24:37.918Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -267,15 +267,15 @@ public class Application {
                             .valueUnit("mm[Hg]")
                             .build()))
                     .createdAt(OffsetDateTime.parse("2022-12-06T21:34:04.293Z"))
-                    .id("8d280030-6382-4eed-a2dc-e686ad6c3ace")
+                    .id("cc3b86c7-f605-4f7f-b0f0-59603a266c0b")
                     .interpretation(Interpretation.CRITICAL_HIGH)
-                    .issuedAt(OffsetDateTime.parse("2025-06-14T20:14:00.108Z"))
+                    .issuedAt(OffsetDateTime.parse("2025-06-15T11:54:51.959Z"))
                     .metadata(List.of())
                     .name("Blood pressure panel")
-                    .observedAt(OffsetDateTime.parse("2025-02-19T06:06:25.435Z"))
+                    .observedAt(OffsetDateTime.parse("2025-02-19T19:49:11.961Z"))
                     .status(HealthcareObservationStatus.CORRECTED)
                     .type(HealthcareObservationType.VITAL_SIGNS)
-                    .updatedAt(OffsetDateTime.parse("2026-05-09T23:15:19.077Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-10T20:32:25.618Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -344,7 +344,7 @@ public class Application {
                         .postalCode("99263-6004")
                         .region("New Jersey")
                         .build())
-                    .birthdate("1942-01-13")
+                    .birthdate("1942-01-14")
                     .contacts(List.of(
                         HealthcarePatientContact.builder()
                             .emails(List.of())
@@ -364,7 +364,7 @@ public class Application {
                             .build()))
                     .firstName("Monroe")
                     .gender(HealthcarePatientGender.FEMALE)
-                    .id("c9ef8820-ea70-4da8-9b7e-cbdd6b28bdc6")
+                    .id("76c19e13-d6ed-4814-a930-12e7e794fda2")
                     .identifiers(List.of(
                         HealthcareIdentifier.builder()
                             .value("51559512")
@@ -382,7 +382,7 @@ public class Application {
                             .telephone("1-555-902-3082 x9590")
                             .type(HealthcareTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-08-13T08:48:54.802Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-08-14T08:17:48.593Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1460,7 +1460,7 @@ public class Application {
 
 ## listHealthcareAllergies
 
-Returns a list of HealthcareAllergies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareAllergies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1517,7 +1517,7 @@ public class Application {
 
 ## listHealthcareAppointments
 
-Returns a list of HealthcareAppointments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareAppointments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1574,7 +1574,7 @@ public class Application {
 
 ## listHealthcareCareplans
 
-Returns a list of HealthcareCareplans. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareCareplans. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1631,7 +1631,7 @@ public class Application {
 
 ## listHealthcareConditions
 
-Returns a list of HealthcareConditions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareConditions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1688,7 +1688,7 @@ public class Application {
 
 ## listHealthcareCoverages
 
-Returns a list of HealthcareCoverages. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareCoverages. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1745,7 +1745,7 @@ public class Application {
 
 ## listHealthcareDocuments
 
-Returns a list of HealthcareDocuments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareDocuments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1802,7 +1802,7 @@ public class Application {
 
 ## listHealthcareEncounters
 
-Returns a list of HealthcareEncounters. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareEncounters. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1859,7 +1859,7 @@ public class Application {
 
 ## listHealthcareGoals
 
-Returns a list of HealthcareGoals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareGoals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1916,7 +1916,7 @@ public class Application {
 
 ## listHealthcareImmunizations
 
-Returns a list of HealthcareImmunizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareImmunizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1973,7 +1973,7 @@ public class Application {
 
 ## listHealthcareLocations
 
-Returns a list of HealthcareLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2030,7 +2030,7 @@ public class Application {
 
 ## listHealthcareMedications
 
-Returns a list of HealthcareMedications. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareMedications. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2087,7 +2087,7 @@ public class Application {
 
 ## listHealthcareObservations
 
-Returns a list of HealthcareObservations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareObservations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2144,7 +2144,7 @@ public class Application {
 
 ## listHealthcarePatients
 
-Returns a list of HealthcarePatients. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcarePatients. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2201,7 +2201,7 @@ public class Application {
 
 ## listHealthcarePractitioners
 
-Returns a list of HealthcarePractitioners. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcarePractitioners. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2258,7 +2258,7 @@ public class Application {
 
 ## listHealthcareProcedures
 
-Returns a list of HealthcareProcedures. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareProcedures. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2315,7 +2315,7 @@ public class Application {
 
 ## listHealthcareReports
 
-Returns a list of HealthcareReports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareReports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2372,7 +2372,7 @@ public class Application {
 
 ## listHealthcareSlots
 
-Returns a list of HealthcareSlots. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareSlots. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2460,7 +2460,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-04-11T08:16:20.874Z"))
                     .description("cubicularis caput viriliter")
                     .endAt(OffsetDateTime.parse("2023-12-12T13:04:41.451Z"))
-                    .id("fe951f7e-0602-41ad-8bd3-2135108a9618")
+                    .id("8d513039-4100-48a5-9441-eb1a93fc3b88")
                     .isVirtual(true)
                     .meetingUrl("https://cautious-cannon.com/")
                     .metadata(List.of())
@@ -2475,7 +2475,7 @@ public class Application {
                     .slotIds(List.of())
                     .startAt(OffsetDateTime.parse("2023-12-12T12:34:41.451Z"))
                     .status(HealthcareAppointmentStatus.BOOKED)
-                    .updatedAt(OffsetDateTime.parse("2026-11-14T21:14:42.989Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-11-15T21:41:58.077Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2545,7 +2545,7 @@ public class Application {
                         .postalCode("99263-6004")
                         .region("New Jersey")
                         .build())
-                    .birthdate("1942-01-13")
+                    .birthdate("1942-01-14")
                     .contacts(List.of(
                         HealthcarePatientContact.builder()
                             .emails(List.of())
@@ -2565,7 +2565,7 @@ public class Application {
                             .build()))
                     .firstName("Monroe")
                     .gender(HealthcarePatientGender.FEMALE)
-                    .id("e2f977b3-c0ca-40bb-8bc2-98d93a1a1969")
+                    .id("a2775b0e-c525-4db5-8324-5938a6e40a6d")
                     .identifiers(List.of(
                         HealthcareIdentifier.builder()
                             .value("51559512")
@@ -2583,7 +2583,7 @@ public class Application {
                             .telephone("1-555-902-3082 x9590")
                             .type(HealthcareTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-08-13T08:48:54.813Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-08-14T08:17:48.608Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2705,7 +2705,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-04-11T08:16:20.874Z"))
                     .description("cubicularis caput viriliter")
                     .endAt(OffsetDateTime.parse("2023-12-12T13:04:41.451Z"))
-                    .id("fe951f7e-0602-41ad-8bd3-2135108a9618")
+                    .id("8d513039-4100-48a5-9441-eb1a93fc3b88")
                     .isVirtual(true)
                     .meetingUrl("https://cautious-cannon.com/")
                     .metadata(List.of())
@@ -2720,7 +2720,7 @@ public class Application {
                     .slotIds(List.of())
                     .startAt(OffsetDateTime.parse("2023-12-12T12:34:41.451Z"))
                     .status(HealthcareAppointmentStatus.BOOKED)
-                    .updatedAt(OffsetDateTime.parse("2026-11-14T21:14:42.989Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-11-15T21:41:58.077Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2790,7 +2790,7 @@ public class Application {
                         .postalCode("99263-6004")
                         .region("New Jersey")
                         .build())
-                    .birthdate("1942-01-13")
+                    .birthdate("1942-01-14")
                     .contacts(List.of(
                         HealthcarePatientContact.builder()
                             .emails(List.of())
@@ -2810,7 +2810,7 @@ public class Application {
                             .build()))
                     .firstName("Monroe")
                     .gender(HealthcarePatientGender.FEMALE)
-                    .id("e2f977b3-c0ca-40bb-8bc2-98d93a1a1969")
+                    .id("a2775b0e-c525-4db5-8324-5938a6e40a6d")
                     .identifiers(List.of(
                         HealthcareIdentifier.builder()
                             .value("51559512")
@@ -2828,7 +2828,7 @@ public class Application {
                             .telephone("1-555-902-3082 x9590")
                             .type(HealthcareTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-08-13T08:48:54.813Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-08-14T08:17:48.608Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

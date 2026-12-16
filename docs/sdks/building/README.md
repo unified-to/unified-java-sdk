@@ -57,7 +57,7 @@ public class Application {
                             .email("Nathan_Walter@gmail.com")
                             .type(PropertyEmailType.WORK)
                             .build()))
-                    .id("14707d14-6ad2-4d45-8764-d242b82b1179")
+                    .id("41d1d00e-50f4-4dbf-aa12-6059d5ddfdac")
                     .imageUrls(List.of(
                         "https://picsum.photos/seed/iKwTH/3933/54"))
                     .isActive(false)
@@ -73,7 +73,7 @@ public class Application {
                     .timezone("America/Los_Angeles")
                     .type(PropertyBuildingType.STUDENT)
                     .unitCount(132d)
-                    .updatedAt(OffsetDateTime.parse("2026-09-30T00:31:48.531Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-01T00:06:07.819Z"))
                     .yearBuilt(1963d)
                     .build())
                 .connectionId("<id>")
@@ -166,7 +166,7 @@ public class Application {
 
 ## listPropertyBuildings
 
-Returns a list of PropertyBuildings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PropertyBuildings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -267,7 +267,7 @@ public class Application {
                             .email("Nathan_Walter@gmail.com")
                             .type(PropertyEmailType.WORK)
                             .build()))
-                    .id("cd989e90-eb38-4b55-b2e3-3307c7c89e7f")
+                    .id("0f789ea5-d8d2-4c08-96bc-81de39b53948")
                     .imageUrls(List.of(
                         "https://picsum.photos/seed/iKwTH/3933/54"))
                     .isActive(false)
@@ -283,7 +283,7 @@ public class Application {
                     .timezone("America/Los_Angeles")
                     .type(PropertyBuildingType.STUDENT)
                     .unitCount(132d)
-                    .updatedAt(OffsetDateTime.parse("2026-09-30T00:31:48.538Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-01T00:06:07.829Z"))
                     .yearBuilt(1963d)
                     .build())
                 .connectionId("<id>")
@@ -419,7 +419,7 @@ public class Application {
                             .email("Nathan_Walter@gmail.com")
                             .type(PropertyEmailType.WORK)
                             .build()))
-                    .id("cd989e90-eb38-4b55-b2e3-3307c7c89e7f")
+                    .id("0f789ea5-d8d2-4c08-96bc-81de39b53948")
                     .imageUrls(List.of(
                         "https://picsum.photos/seed/iKwTH/3933/54"))
                     .isActive(false)
@@ -435,7 +435,7 @@ public class Application {
                     .timezone("America/Los_Angeles")
                     .type(PropertyBuildingType.STUDENT)
                     .unitCount(132d)
-                    .updatedAt(OffsetDateTime.parse("2026-09-30T00:31:48.538Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-01T00:06:07.829Z"))
                     .yearBuilt(1963d)
                     .build())
                 .connectionId("<id>")

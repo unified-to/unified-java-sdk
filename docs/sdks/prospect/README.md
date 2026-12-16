@@ -50,7 +50,7 @@ public class Application {
                             .type(PropertyEmailType.HOME)
                             .build()))
                     .firstName("Kristian")
-                    .id("dde812e8-632d-42c7-be58-dee1f0302de7")
+                    .id("6f80b798-99ba-4bb2-afa6-14fabf6c521b")
                     .lastName("Howe")
                     .maxRentAmount(1113d)
                     .metadata(List.of())
@@ -62,7 +62,7 @@ public class Application {
                             .telephone("+12616412510")
                             .type(PropertyTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-11-09T18:13:10.691Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-11-10T18:50:20.772Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -154,7 +154,7 @@ public class Application {
 
 ## listPropertyProspects
 
-Returns a list of PropertyProspects. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PropertyProspects. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -248,7 +248,7 @@ public class Application {
                             .type(PropertyEmailType.HOME)
                             .build()))
                     .firstName("Kristian")
-                    .id("fcf2da9a-9ffa-4e34-b216-0238b22d41ae")
+                    .id("4300e950-e7d1-43f0-8e46-6562d619537b")
                     .lastName("Howe")
                     .maxRentAmount(1113d)
                     .metadata(List.of())
@@ -260,7 +260,7 @@ public class Application {
                             .telephone("+12616412510")
                             .type(PropertyTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-11-09T18:13:10.698Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-11-10T18:50:20.780Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -388,7 +388,7 @@ public class Application {
                             .type(PropertyEmailType.HOME)
                             .build()))
                     .firstName("Kristian")
-                    .id("fcf2da9a-9ffa-4e34-b216-0238b22d41ae")
+                    .id("4300e950-e7d1-43f0-8e46-6562d619537b")
                     .lastName("Howe")
                     .maxRentAmount(1113d)
                     .metadata(List.of())
@@ -400,7 +400,7 @@ public class Application {
                             .telephone("+12616412510")
                             .type(PropertyTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-11-09T18:13:10.698Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-11-10T18:50:20.780Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

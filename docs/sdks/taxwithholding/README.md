@@ -48,7 +48,7 @@ public class Application {
                     .extraWithholdingAmount(10d)
                     .filingStatus(FilingStatus.QUALIFYING_SURVIVOR)
                     .form(Form.STATE_FORM)
-                    .id("cac0012a-bf43-42c7-a374-b150ea911356")
+                    .id("b131f9c9-7219-470b-ae6d-7b0b9560ceac")
                     .isExempt(false)
                     .isResident(true)
                     .jurisdiction("MI")
@@ -56,7 +56,7 @@ public class Application {
                     .metadata(List.of())
                     .overrideAmount(19d)
                     .overrideType(OverrideType.FIXED_AMOUNT)
-                    .updatedAt(OffsetDateTime.parse("2026-10-25T08:26:11.004Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-26T08:39:02.557Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -148,7 +148,7 @@ public class Application {
 
 ## listHrisTaxwithholdings
 
-Returns a list of HrisTaxwithholdings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisTaxwithholdings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -240,7 +240,7 @@ public class Application {
                     .extraWithholdingAmount(10d)
                     .filingStatus(FilingStatus.QUALIFYING_SURVIVOR)
                     .form(Form.STATE_FORM)
-                    .id("6b23e19d-6c83-4c88-ab4f-c2d2b1283542")
+                    .id("e7022842-e2cd-4f28-a150-497324e96df7")
                     .isExempt(false)
                     .isResident(true)
                     .jurisdiction("MI")
@@ -248,7 +248,7 @@ public class Application {
                     .metadata(List.of())
                     .overrideAmount(19d)
                     .overrideType(OverrideType.FIXED_AMOUNT)
-                    .updatedAt(OffsetDateTime.parse("2026-10-25T08:26:11.010Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-26T08:39:02.565Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -374,7 +374,7 @@ public class Application {
                     .extraWithholdingAmount(10d)
                     .filingStatus(FilingStatus.QUALIFYING_SURVIVOR)
                     .form(Form.STATE_FORM)
-                    .id("6b23e19d-6c83-4c88-ab4f-c2d2b1283542")
+                    .id("e7022842-e2cd-4f28-a150-497324e96df7")
                     .isExempt(false)
                     .isResident(true)
                     .jurisdiction("MI")
@@ -382,7 +382,7 @@ public class Application {
                     .metadata(List.of())
                     .overrideAmount(19d)
                     .overrideType(OverrideType.FIXED_AMOUNT)
-                    .updatedAt(OffsetDateTime.parse("2026-10-25T08:26:11.010Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-26T08:39:02.565Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

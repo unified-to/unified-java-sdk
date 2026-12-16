@@ -42,11 +42,11 @@ public class Application {
         CreateComputeKeyRequest req = CreateComputeKeyRequest.builder()
                 .computeKey(ComputeKey.builder()
                     .createdAt(OffsetDateTime.parse("2023-08-19T14:31:46.492Z"))
-                    .id("a44d366f-80ae-4024-b4ca-fdf195f878af")
+                    .id("fa827d56-7744-457a-b646-cffbe316d20e")
                     .metadata(List.of())
                     .name("huels-secret")
                     .type(ComputeKeyType.SECRET)
-                    .updatedAt(OffsetDateTime.parse("2024-10-26T14:29:34.712Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-10-26T23:26:24.721Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -138,7 +138,7 @@ public class Application {
 
 ## listComputeKeys
 
-Returns a list of ComputeKeys. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ComputeKeys. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -224,11 +224,11 @@ public class Application {
         PatchComputeKeyRequest req = PatchComputeKeyRequest.builder()
                 .computeKey(ComputeKey.builder()
                     .createdAt(OffsetDateTime.parse("2023-08-19T14:31:46.492Z"))
-                    .id("724baf57-2607-411a-946b-eb72f26dae8f")
+                    .id("06809532-9072-4430-a9e6-23271fcc699d")
                     .metadata(List.of())
                     .name("huels-secret")
                     .type(ComputeKeyType.SECRET)
-                    .updatedAt(OffsetDateTime.parse("2024-10-26T14:29:34.714Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-10-26T23:26:24.723Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -348,11 +348,11 @@ public class Application {
         UpdateComputeKeyRequest req = UpdateComputeKeyRequest.builder()
                 .computeKey(ComputeKey.builder()
                     .createdAt(OffsetDateTime.parse("2023-08-19T14:31:46.492Z"))
-                    .id("724baf57-2607-411a-946b-eb72f26dae8f")
+                    .id("06809532-9072-4430-a9e6-23271fcc699d")
                     .metadata(List.of())
                     .name("huels-secret")
                     .type(ComputeKeyType.SECRET)
-                    .updatedAt(OffsetDateTime.parse("2024-10-26T14:29:34.714Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-10-26T23:26:24.723Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

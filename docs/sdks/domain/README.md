@@ -42,12 +42,12 @@ public class Application {
         CreateComputeDomainRequest req = CreateComputeDomainRequest.builder()
                 .computeDomain(ComputeDomain.builder()
                     .createdAt(OffsetDateTime.parse("2019-11-22T16:38:26.009Z"))
-                    .id("87445b50-e9b8-4585-9b26-a5629626a13a")
+                    .id("8f833177-e660-4717-b576-5c0c4bbd0f5f")
                     .isPrimary(false)
                     .metadata(List.of())
                     .name("steel-hovercraft.humiliating-lender.com")
                     .status(ComputeDomainStatus.PENDING)
-                    .updatedAt(OffsetDateTime.parse("2023-12-04T23:33:53.451Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-12-05T13:51:09.093Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -139,7 +139,7 @@ public class Application {
 
 ## listComputeDomains
 
-Returns a list of ComputeDomains. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ComputeDomains. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -225,12 +225,12 @@ public class Application {
         PatchComputeDomainRequest req = PatchComputeDomainRequest.builder()
                 .computeDomain(ComputeDomain.builder()
                     .createdAt(OffsetDateTime.parse("2019-11-22T16:38:26.009Z"))
-                    .id("59e82699-e684-40b5-9a2d-64965ee48fc3")
+                    .id("0b0bfa26-cc14-4ba4-94ea-1da08d9d2d56")
                     .isPrimary(false)
                     .metadata(List.of())
                     .name("steel-hovercraft.humiliating-lender.com")
                     .status(ComputeDomainStatus.PENDING)
-                    .updatedAt(OffsetDateTime.parse("2023-12-04T23:33:53.452Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-12-05T13:51:09.096Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -350,12 +350,12 @@ public class Application {
         UpdateComputeDomainRequest req = UpdateComputeDomainRequest.builder()
                 .computeDomain(ComputeDomain.builder()
                     .createdAt(OffsetDateTime.parse("2019-11-22T16:38:26.009Z"))
-                    .id("59e82699-e684-40b5-9a2d-64965ee48fc3")
+                    .id("0b0bfa26-cc14-4ba4-94ea-1da08d9d2d56")
                     .isPrimary(false)
                     .metadata(List.of())
                     .name("steel-hovercraft.humiliating-lender.com")
                     .status(ComputeDomainStatus.PENDING)
-                    .updatedAt(OffsetDateTime.parse("2023-12-04T23:33:53.452Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-12-05T13:51:09.096Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

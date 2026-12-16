@@ -58,7 +58,7 @@ public class Application {
                             .build()))
                     .finance(PropertyDmsVehiclesaleFinance.builder()
                         .financedAmount(0d)
-                        .firstPaymentAt(OffsetDateTime.parse("2022-08-22T20:08:58.994Z"))
+                        .firstPaymentAt(OffsetDateTime.parse("2022-08-23T05:02:58.033Z"))
                         .interestRate(6.68)
                         .lenderName("Mueller, Yundt and Murray Financial")
                         .paymentAmount(339d)
@@ -66,7 +66,7 @@ public class Application {
                         .termMonths(72d)
                         .build())
                     .financeType(FinanceType.FINANCE)
-                    .id("442e46a4-19a4-4761-a56d-5efbacf2fc9a")
+                    .id("75777af3-820f-4b77-b4de-0468c23c857e")
                     .metadata(List.of())
                     .number("D84591")
                     .products(List.of(
@@ -90,7 +90,7 @@ public class Application {
                             .type(DmsVehiclesaleProductType.SERVICE_CONTRACT)
                             .build()))
                     .rebateAmount(500d)
-                    .soldAt(OffsetDateTime.parse("2022-08-21T04:53:24.707Z"))
+                    .soldAt(OffsetDateTime.parse("2022-08-21T13:47:23.746Z"))
                     .source("Website")
                     .status(DmsVehiclesaleStatus.SOLD)
                     .taxAmount(0d)
@@ -103,7 +103,7 @@ public class Application {
                     .totalAmount(7891d)
                     .tradeIns(List.of())
                     .type(DmsVehiclesaleType.RETAIL)
-                    .updatedAt(OffsetDateTime.parse("2025-04-30T10:37:28.098Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-05-01T05:34:20.607Z"))
                     .vehicles(List.of())
                     .build())
                 .connectionId("<id>")
@@ -196,7 +196,7 @@ public class Application {
 
 ## listDmsVehiclesales
 
-Returns a list of DmsVehiclesales. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of DmsVehiclesales. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -299,7 +299,7 @@ public class Application {
                             .build()))
                     .finance(PropertyDmsVehiclesaleFinance.builder()
                         .financedAmount(0d)
-                        .firstPaymentAt(OffsetDateTime.parse("2022-08-22T20:08:59.001Z"))
+                        .firstPaymentAt(OffsetDateTime.parse("2022-08-23T05:02:58.040Z"))
                         .interestRate(6.68)
                         .lenderName("Mueller, Yundt and Murray Financial")
                         .paymentAmount(339d)
@@ -307,7 +307,7 @@ public class Application {
                         .termMonths(72d)
                         .build())
                     .financeType(FinanceType.FINANCE)
-                    .id("261b42e6-2cfd-48ce-88a2-d1634aff0aec")
+                    .id("473db854-b808-4640-ab6e-5a50e69f1244")
                     .metadata(List.of())
                     .number("D84591")
                     .products(List.of(
@@ -331,7 +331,7 @@ public class Application {
                             .type(DmsVehiclesaleProductType.SERVICE_CONTRACT)
                             .build()))
                     .rebateAmount(500d)
-                    .soldAt(OffsetDateTime.parse("2022-08-21T04:53:24.714Z"))
+                    .soldAt(OffsetDateTime.parse("2022-08-21T13:47:23.753Z"))
                     .source("Website")
                     .status(DmsVehiclesaleStatus.SOLD)
                     .taxAmount(0d)
@@ -344,7 +344,7 @@ public class Application {
                     .totalAmount(7891d)
                     .tradeIns(List.of())
                     .type(DmsVehiclesaleType.RETAIL)
-                    .updatedAt(OffsetDateTime.parse("2025-04-30T10:37:28.112Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-05-01T05:34:20.623Z"))
                     .vehicles(List.of())
                     .build())
                 .connectionId("<id>")
@@ -426,7 +426,7 @@ public class Application {
                             .build()))
                     .finance(PropertyDmsVehiclesaleFinance.builder()
                         .financedAmount(0d)
-                        .firstPaymentAt(OffsetDateTime.parse("2022-08-22T20:08:59.001Z"))
+                        .firstPaymentAt(OffsetDateTime.parse("2022-08-23T05:02:58.040Z"))
                         .interestRate(6.68)
                         .lenderName("Mueller, Yundt and Murray Financial")
                         .paymentAmount(339d)
@@ -434,7 +434,7 @@ public class Application {
                         .termMonths(72d)
                         .build())
                     .financeType(FinanceType.FINANCE)
-                    .id("261b42e6-2cfd-48ce-88a2-d1634aff0aec")
+                    .id("473db854-b808-4640-ab6e-5a50e69f1244")
                     .metadata(List.of())
                     .number("D84591")
                     .products(List.of(
@@ -458,7 +458,7 @@ public class Application {
                             .type(DmsVehiclesaleProductType.SERVICE_CONTRACT)
                             .build()))
                     .rebateAmount(500d)
-                    .soldAt(OffsetDateTime.parse("2022-08-21T04:53:24.714Z"))
+                    .soldAt(OffsetDateTime.parse("2022-08-21T13:47:23.753Z"))
                     .source("Website")
                     .status(DmsVehiclesaleStatus.SOLD)
                     .taxAmount(0d)
@@ -471,7 +471,7 @@ public class Application {
                     .totalAmount(7891d)
                     .tradeIns(List.of())
                     .type(DmsVehiclesaleType.RETAIL)
-                    .updatedAt(OffsetDateTime.parse("2025-04-30T10:37:28.112Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-05-01T05:34:20.623Z"))
                     .vehicles(List.of())
                     .build())
                 .connectionId("<id>")

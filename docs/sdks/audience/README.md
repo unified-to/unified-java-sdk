@@ -42,7 +42,7 @@ public class Application {
         CreateAdsAudienceRequest req = CreateAdsAudienceRequest.builder()
                 .adsAudience(AdsAudience.builder()
                     .createdAt(OffsetDateTime.parse("2023-11-10T10:18:59.315Z"))
-                    .id("5f2f65e1-ef61-4ecc-8dcc-b022e14987c9")
+                    .id("7eff9747-e6a3-4f41-8c3f-a43fca925d3f")
                     .isReadOnly(false)
                     .matchRatePercent(32d)
                     .membershipDurationDays(30d)
@@ -51,7 +51,7 @@ public class Application {
                     .size(352652d)
                     .status(AdsAudienceStatus.ACTIVE)
                     .type(AdsAudienceType.LOOKALIKE)
-                    .updatedAt(OffsetDateTime.parse("2024-09-19T18:13:41.842Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-09-20T01:10:59.549Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -143,7 +143,7 @@ public class Application {
 
 ## listAdsAudiences
 
-Returns a list of AdsAudiences. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsAudiences. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -229,7 +229,7 @@ public class Application {
         PatchAdsAudienceRequest req = PatchAdsAudienceRequest.builder()
                 .adsAudience(AdsAudience.builder()
                     .createdAt(OffsetDateTime.parse("2023-11-10T10:18:59.315Z"))
-                    .id("76983246-c38a-480b-bc04-45849a7930b1")
+                    .id("e41ab0be-84bc-4dd1-9bcd-d396cf13274f")
                     .isReadOnly(false)
                     .matchRatePercent(32d)
                     .membershipDurationDays(30d)
@@ -238,7 +238,7 @@ public class Application {
                     .size(352652d)
                     .status(AdsAudienceStatus.ACTIVE)
                     .type(AdsAudienceType.LOOKALIKE)
-                    .updatedAt(OffsetDateTime.parse("2024-09-19T18:13:41.856Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-09-20T01:10:59.566Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -358,7 +358,7 @@ public class Application {
         UpdateAdsAudienceRequest req = UpdateAdsAudienceRequest.builder()
                 .adsAudience(AdsAudience.builder()
                     .createdAt(OffsetDateTime.parse("2023-11-10T10:18:59.315Z"))
-                    .id("76983246-c38a-480b-bc04-45849a7930b1")
+                    .id("e41ab0be-84bc-4dd1-9bcd-d396cf13274f")
                     .isReadOnly(false)
                     .matchRatePercent(32d)
                     .membershipDurationDays(30d)
@@ -367,7 +367,7 @@ public class Application {
                     .size(352652d)
                     .status(AdsAudienceStatus.ACTIVE)
                     .type(AdsAudienceType.LOOKALIKE)
-                    .updatedAt(OffsetDateTime.parse("2024-09-19T18:13:41.856Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-09-20T01:10:59.566Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

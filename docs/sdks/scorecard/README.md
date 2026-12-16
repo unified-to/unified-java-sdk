@@ -45,7 +45,7 @@ public class Application {
                 .atsScorecard(AtsScorecard.builder()
                     .comment("Aliquam.")
                     .createdAt(OffsetDateTime.parse("2022-02-20T17:09:45.498Z"))
-                    .id("0ec22ad6-6902-43c3-9c88-b7172bf42f2f")
+                    .id("fd7f3809-a4e5-4548-9b72-3e16f4ceabf6")
                     .metadata(List.of())
                     .questions(List.of(
                         AtsScorecardQuestion.builder()
@@ -58,7 +58,7 @@ public class Application {
                             .description("Aduro viscus celebrer.")
                             .build()))
                     .recommendation(Recommendation.STRONG_YES)
-                    .updatedAt(OffsetDateTime.parse("2023-06-20T16:59:56.286Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-06-20T23:53:55.201Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -208,7 +208,7 @@ public class Application {
 
 ## listAtsScorecards
 
-Returns a list of AtsScorecards. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AtsScorecards. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -265,7 +265,7 @@ public class Application {
 
 ## listUcScorecards
 
-Returns a list of UcScorecards. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of UcScorecards. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -352,7 +352,7 @@ public class Application {
                 .atsScorecard(AtsScorecard.builder()
                     .comment("Aliquam.")
                     .createdAt(OffsetDateTime.parse("2022-02-20T17:09:45.498Z"))
-                    .id("78962850-b877-4254-940c-ca351b04d22f")
+                    .id("beff74f9-9c9c-4a4d-8c49-d3a08ec064f3")
                     .metadata(List.of())
                     .questions(List.of(
                         AtsScorecardQuestion.builder()
@@ -365,7 +365,7 @@ public class Application {
                             .description("Aduro viscus celebrer.")
                             .build()))
                     .recommendation(Recommendation.STRONG_YES)
-                    .updatedAt(OffsetDateTime.parse("2023-06-20T16:59:56.288Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-06-20T23:53:55.202Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -486,7 +486,7 @@ public class Application {
                 .atsScorecard(AtsScorecard.builder()
                     .comment("Aliquam.")
                     .createdAt(OffsetDateTime.parse("2022-02-20T17:09:45.498Z"))
-                    .id("78962850-b877-4254-940c-ca351b04d22f")
+                    .id("beff74f9-9c9c-4a4d-8c49-d3a08ec064f3")
                     .metadata(List.of())
                     .questions(List.of(
                         AtsScorecardQuestion.builder()
@@ -499,7 +499,7 @@ public class Application {
                             .description("Aduro viscus celebrer.")
                             .build()))
                     .recommendation(Recommendation.STRONG_YES)
-                    .updatedAt(OffsetDateTime.parse("2023-06-20T16:59:56.288Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-06-20T23:53:55.202Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

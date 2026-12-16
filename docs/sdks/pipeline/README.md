@@ -44,7 +44,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                     .dealProbability(99d)
                     .displayOrder(8d)
-                    .id("d52654c3-98f9-4956-96ad-d51bb4d49ddb")
+                    .id("2401b445-dfb3-4968-9ce9-585ebd2188be")
                     .isActive(true)
                     .metadata(List.of())
                     .name("Bespoke Steel Chicken")
@@ -54,12 +54,12 @@ public class Application {
                             .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                             .dealProbability(84d)
                             .displayOrder(72d)
-                            .id("33029d0b-3e8d-422b-b0ae-b4b57391dfcc")
+                            .id("086c5c52-d5fb-4e96-9580-3d2e9fc66171")
                             .isClosed(true)
                             .name("Barba.")
-                            .updatedAt(OffsetDateTime.parse("2025-11-19T14:25:38.267Z"))
+                            .updatedAt(OffsetDateTime.parse("2025-11-20T08:41:41.407Z"))
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2025-12-12T04:25:03.939Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-12T23:04:32.080Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -151,7 +151,7 @@ public class Application {
 
 ## listCrmPipelines
 
-Returns a list of CrmPipelines. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CrmPipelines. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -239,7 +239,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                     .dealProbability(99d)
                     .displayOrder(8d)
-                    .id("d1ccf041-2a30-473c-85b9-3e2f9910fc32")
+                    .id("62f94a8a-facb-414c-ac78-402d33c0df60")
                     .isActive(true)
                     .metadata(List.of())
                     .name("Bespoke Steel Chicken")
@@ -249,12 +249,12 @@ public class Application {
                             .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                             .dealProbability(84d)
                             .displayOrder(72d)
-                            .id("61b10b56-df59-4394-9f76-45181a53fb8c")
+                            .id("20e76fd4-6658-4d0b-9c3c-54504764fd04")
                             .isClosed(true)
                             .name("Barba.")
-                            .updatedAt(OffsetDateTime.parse("2025-11-19T14:25:38.270Z"))
+                            .updatedAt(OffsetDateTime.parse("2025-11-20T08:41:41.410Z"))
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2025-12-12T04:25:03.942Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-12T23:04:32.083Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -376,7 +376,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                     .dealProbability(99d)
                     .displayOrder(8d)
-                    .id("d1ccf041-2a30-473c-85b9-3e2f9910fc32")
+                    .id("62f94a8a-facb-414c-ac78-402d33c0df60")
                     .isActive(true)
                     .metadata(List.of())
                     .name("Bespoke Steel Chicken")
@@ -386,12 +386,12 @@ public class Application {
                             .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                             .dealProbability(84d)
                             .displayOrder(72d)
-                            .id("61b10b56-df59-4394-9f76-45181a53fb8c")
+                            .id("20e76fd4-6658-4d0b-9c3c-54504764fd04")
                             .isClosed(true)
                             .name("Barba.")
-                            .updatedAt(OffsetDateTime.parse("2025-11-19T14:25:38.270Z"))
+                            .updatedAt(OffsetDateTime.parse("2025-11-20T08:41:41.410Z"))
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2025-12-12T04:25:03.942Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-12T23:04:32.083Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

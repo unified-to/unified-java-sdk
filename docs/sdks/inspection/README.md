@@ -70,8 +70,8 @@ public class Application {
                             .build()))
                     .createdAt(OffsetDateTime.parse("2020-04-18T21:23:54.000Z"))
                     .fileIds(List.of())
-                    .id("629f300b-64bb-49f0-8b55-a3251c408294")
-                    .inspectedAt(OffsetDateTime.parse("2021-02-11T03:55:51.433Z"))
+                    .id("7fccb8e8-2a76-400e-9b00-05cdbda90351")
+                    .inspectedAt(OffsetDateTime.parse("2021-02-11T06:59:59.596Z"))
                     .issueIds(List.of())
                     .lifecycleState("Complete")
                     .metadata(List.of())
@@ -86,7 +86,7 @@ public class Application {
                     .status(QmsInspectionStatus.CLOSED)
                     .supplierName("Lehner Inc")
                     .type(QmsInspectionType.SOURCE)
-                    .updatedAt(OffsetDateTime.parse("2026-06-06T02:33:12.000Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-07T01:35:33.721Z"))
                     .url("https://willing-petal.name/")
                     .build())
                 .connectionId("<id>")
@@ -179,7 +179,7 @@ public class Application {
 
 ## listQmsInspections
 
-Returns a list of QmsInspections. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of QmsInspections. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -294,8 +294,8 @@ public class Application {
                             .build()))
                     .createdAt(OffsetDateTime.parse("2020-04-18T21:23:54.000Z"))
                     .fileIds(List.of())
-                    .id("916856e7-6505-4d29-bc49-2d6464661767")
-                    .inspectedAt(OffsetDateTime.parse("2021-02-11T03:55:51.435Z"))
+                    .id("1b648974-804b-4046-9a4e-23bf7b7b9ff5")
+                    .inspectedAt(OffsetDateTime.parse("2021-02-11T06:59:59.598Z"))
                     .issueIds(List.of())
                     .lifecycleState("Complete")
                     .metadata(List.of())
@@ -310,7 +310,7 @@ public class Application {
                     .status(QmsInspectionStatus.CLOSED)
                     .supplierName("Lehner Inc")
                     .type(QmsInspectionType.SOURCE)
-                    .updatedAt(OffsetDateTime.parse("2026-06-06T02:33:12.009Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-07T01:35:33.733Z"))
                     .url("https://willing-petal.name/")
                     .build())
                 .connectionId("<id>")
@@ -404,8 +404,8 @@ public class Application {
                             .build()))
                     .createdAt(OffsetDateTime.parse("2020-04-18T21:23:54.000Z"))
                     .fileIds(List.of())
-                    .id("916856e7-6505-4d29-bc49-2d6464661767")
-                    .inspectedAt(OffsetDateTime.parse("2021-02-11T03:55:51.435Z"))
+                    .id("1b648974-804b-4046-9a4e-23bf7b7b9ff5")
+                    .inspectedAt(OffsetDateTime.parse("2021-02-11T06:59:59.598Z"))
                     .issueIds(List.of())
                     .lifecycleState("Complete")
                     .metadata(List.of())
@@ -420,7 +420,7 @@ public class Application {
                     .status(QmsInspectionStatus.CLOSED)
                     .supplierName("Lehner Inc")
                     .type(QmsInspectionType.SOURCE)
-                    .updatedAt(OffsetDateTime.parse("2026-06-06T02:33:12.009Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-07T01:35:33.733Z"))
                     .url("https://willing-petal.name/")
                     .build())
                 .connectionId("<id>")

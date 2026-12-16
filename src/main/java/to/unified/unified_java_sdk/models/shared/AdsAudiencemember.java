@@ -8,6 +8,8 @@ import com.fasterxml.jackson.annotation.JsonInclude.Include;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.annotation.Nullable;
+import java.lang.Boolean;
+import java.lang.Double;
 import java.lang.Object;
 import java.lang.Override;
 import java.lang.String;
@@ -19,7 +21,9 @@ import to.unified.unified_java_sdk.utils.Utils;
 
 
 public class AdsAudiencemember {
-
+    /**
+     * ADD or REMOVE, for every person in this upload
+     */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("action")
     private Action action;
@@ -94,10 +98,20 @@ public class AdsAudiencemember {
     @JsonProperty("first_name")
     private String firstName;
 
-
+    /**
+     * The platform's upload / request id for this upload
+     */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
     private String id;
+
+    /**
+     * emails and telephones are already normalized and SHA-256 hashed (lowercase hex), so they are sent as
+     * given
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("is_hashed")
+    private Boolean isHashed;
 
     /**
      * Job title (LinkedIn contact lists)
@@ -110,6 +124,20 @@ public class AdsAudiencemember {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("last_name")
     private String lastName;
+
+    /**
+     * Number of people sent to the platform in this upload
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("member_count")
+    private Double memberCount;
+
+    /**
+     * The people in this upload
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("members")
+    private List<AdsAudiencememberPerson> members;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -166,8 +194,11 @@ public class AdsAudiencemember {
             @JsonProperty("external_identifiers") @Nullable List<String> externalIdentifiers,
             @JsonProperty("first_name") @Nullable String firstName,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("is_hashed") @Nullable Boolean isHashed,
             @JsonProperty("job_title") @Nullable String jobTitle,
             @JsonProperty("last_name") @Nullable String lastName,
+            @JsonProperty("member_count") @Nullable Double memberCount,
+            @JsonProperty("members") @Nullable List<AdsAudiencememberPerson> members,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("mobile_identifiers") @Nullable List<String> mobileIdentifiers,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -187,8 +218,11 @@ public class AdsAudiencemember {
         this.externalIdentifiers = externalIdentifiers;
         this.firstName = firstName;
         this.id = id;
+        this.isHashed = isHashed;
         this.jobTitle = jobTitle;
         this.lastName = lastName;
+        this.memberCount = memberCount;
+        this.members = members;
         this.metadata = metadata;
         this.mobileIdentifiers = mobileIdentifiers;
         this.organizationId = organizationId;
@@ -205,9 +239,13 @@ public class AdsAudiencemember {
             null, null, null,
             null, null, null,
             null, null, null,
+            null, null, null,
             null, null, null);
     }
 
+    /**
+     * ADD or REMOVE, for every person in this upload
+     */
     public Optional<Action> action() {
         return Optional.ofNullable(this.action);
     }
@@ -281,8 +319,19 @@ public class AdsAudiencemember {
         return Optional.ofNullable(this.firstName);
     }
 
+    /**
+     * The platform's upload / request id for this upload
+     */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * emails and telephones are already normalized and SHA-256 hashed (lowercase hex), so they are sent as
+     * given
+     */
+    public Optional<Boolean> isHashed() {
+        return Optional.ofNullable(this.isHashed);
     }
 
     /**
@@ -294,6 +343,20 @@ public class AdsAudiencemember {
 
     public Optional<String> lastName() {
         return Optional.ofNullable(this.lastName);
+    }
+
+    /**
+     * Number of people sent to the platform in this upload
+     */
+    public Optional<Double> memberCount() {
+        return Optional.ofNullable(this.memberCount);
+    }
+
+    /**
+     * The people in this upload
+     */
+    public Optional<List<AdsAudiencememberPerson>> members() {
+        return Optional.ofNullable(this.members);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -338,6 +401,9 @@ public class AdsAudiencemember {
     }
 
 
+    /**
+     * ADD or REMOVE, for every person in this upload
+     */
     public AdsAudiencemember withAction(@Nullable Action action) {
         this.action = action;
         return this;
@@ -433,8 +499,21 @@ public class AdsAudiencemember {
     }
 
 
+    /**
+     * The platform's upload / request id for this upload
+     */
     public AdsAudiencemember withId(@Nullable String id) {
         this.id = id;
+        return this;
+    }
+
+
+    /**
+     * emails and telephones are already normalized and SHA-256 hashed (lowercase hex), so they are sent as
+     * given
+     */
+    public AdsAudiencemember withIsHashed(@Nullable Boolean isHashed) {
+        this.isHashed = isHashed;
         return this;
     }
 
@@ -450,6 +529,24 @@ public class AdsAudiencemember {
 
     public AdsAudiencemember withLastName(@Nullable String lastName) {
         this.lastName = lastName;
+        return this;
+    }
+
+
+    /**
+     * Number of people sent to the platform in this upload
+     */
+    public AdsAudiencemember withMemberCount(@Nullable Double memberCount) {
+        this.memberCount = memberCount;
+        return this;
+    }
+
+
+    /**
+     * The people in this upload
+     */
+    public AdsAudiencemember withMembers(@Nullable List<AdsAudiencememberPerson> members) {
+        this.members = members;
         return this;
     }
 
@@ -527,8 +624,11 @@ public class AdsAudiencemember {
             Utils.enhancedDeepEquals(this.externalIdentifiers, other.externalIdentifiers) &&
             Utils.enhancedDeepEquals(this.firstName, other.firstName) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.isHashed, other.isHashed) &&
             Utils.enhancedDeepEquals(this.jobTitle, other.jobTitle) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
+            Utils.enhancedDeepEquals(this.memberCount, other.memberCount) &&
+            Utils.enhancedDeepEquals(this.members, other.members) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.mobileIdentifiers, other.mobileIdentifiers) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -545,7 +645,8 @@ public class AdsAudiencemember {
             audienceId, companyDomain, companyName,
             country, createdAt, emails,
             externalIdentifiers, firstName, id,
-            jobTitle, lastName, metadata,
+            isHashed, jobTitle, lastName,
+            memberCount, members, metadata,
             mobileIdentifiers, organizationId, postalCode,
             raw, telephones, updatedAt);
     }
@@ -565,8 +666,11 @@ public class AdsAudiencemember {
                 "externalIdentifiers", externalIdentifiers,
                 "firstName", firstName,
                 "id", id,
+                "isHashed", isHashed,
                 "jobTitle", jobTitle,
                 "lastName", lastName,
+                "memberCount", memberCount,
+                "members", members,
                 "metadata", metadata,
                 "mobileIdentifiers", mobileIdentifiers,
                 "organizationId", organizationId,
@@ -603,9 +707,15 @@ public class AdsAudiencemember {
 
         private String id;
 
+        private Boolean isHashed;
+
         private String jobTitle;
 
         private String lastName;
+
+        private Double memberCount;
+
+        private List<AdsAudiencememberPerson> members;
 
         private List<AdsMetadata> metadata;
 
@@ -625,6 +735,9 @@ public class AdsAudiencemember {
           // force use of static builder() method
         }
 
+        /**
+         * ADD or REMOVE, for every person in this upload
+         */
         public Builder action(@Nullable Action action) {
             this.action = action;
             return this;
@@ -709,8 +822,20 @@ public class AdsAudiencemember {
             return this;
         }
 
+        /**
+         * The platform's upload / request id for this upload
+         */
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * emails and telephones are already normalized and SHA-256 hashed (lowercase hex), so they are sent as
+         * given
+         */
+        public Builder isHashed(@Nullable Boolean isHashed) {
+            this.isHashed = isHashed;
             return this;
         }
 
@@ -724,6 +849,22 @@ public class AdsAudiencemember {
 
         public Builder lastName(@Nullable String lastName) {
             this.lastName = lastName;
+            return this;
+        }
+
+        /**
+         * Number of people sent to the platform in this upload
+         */
+        public Builder memberCount(@Nullable Double memberCount) {
+            this.memberCount = memberCount;
+            return this;
+        }
+
+        /**
+         * The people in this upload
+         */
+        public Builder members(@Nullable List<AdsAudiencememberPerson> members) {
+            this.members = members;
             return this;
         }
 
@@ -777,7 +918,8 @@ public class AdsAudiencemember {
                 audienceId, companyDomain, companyName,
                 country, createdAt, emails,
                 externalIdentifiers, firstName, id,
-                jobTitle, lastName, metadata,
+                isHashed, jobTitle, lastName,
+                memberCount, members, metadata,
                 mobileIdentifiers, organizationId, postalCode,
                 raw, telephones, updatedAt);
         }

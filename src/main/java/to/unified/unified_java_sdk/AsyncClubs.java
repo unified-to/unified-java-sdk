@@ -295,7 +295,8 @@ public class AsyncClubs {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -311,7 +312,8 @@ public class AsyncClubs {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListClubsActivitiesResponse>} - The async response
@@ -328,7 +330,8 @@ public class AsyncClubs {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -350,7 +353,8 @@ public class AsyncClubs {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -366,7 +370,8 @@ public class AsyncClubs {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListClubsEventsResponse>} - The async response
@@ -383,7 +388,8 @@ public class AsyncClubs {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -405,7 +411,8 @@ public class AsyncClubs {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -421,7 +428,8 @@ public class AsyncClubs {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListClubsGroupsResponse>} - The async response
@@ -438,7 +446,8 @@ public class AsyncClubs {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -460,7 +469,8 @@ public class AsyncClubs {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -476,7 +486,8 @@ public class AsyncClubs {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListClubsLocationsResponse>} - The async response
@@ -493,7 +504,8 @@ public class AsyncClubs {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -515,7 +527,8 @@ public class AsyncClubs {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -531,7 +544,8 @@ public class AsyncClubs {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListClubsMembersResponse>} - The async response
@@ -548,7 +562,8 @@ public class AsyncClubs {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -82,7 +82,7 @@ public class Application {
                             .type(AtsFeeType.CONTINGENCY)
                             .build()))
                     .hiringManagers(List.of())
-                    .id("b68a4e79-637a-4e35-b18f-871093848f30")
+                    .id("bcfaaa08-37a1-47f1-8a90-1b1cb25eded0")
                     .industry("Refined Ceramic Keyboard")
                     .languageLocale("en")
                     .metadata(List.of(
@@ -90,7 +90,7 @@ public class Application {
                             .extraData(AtsMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(AtsMetadataFormat.TEXT)
-                            .id("df7db5d6-3a5f-4e54-a9f0-7f42dbf3ccdb")
+                            .id("869aa1d5-f8b2-431b-88ac-be469a2cad99")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(AtsMetadataValue.of("cursus"))
@@ -102,7 +102,7 @@ public class Application {
                     .openings(List.of(
                         AtsJobOpening.builder()
                             .closeReason("Tolero aequus tamquam inflammatio asporto canis vinitor utrum.")
-                            .openedAt(OffsetDateTime.parse("2026-07-26T17:01:45.038Z"))
+                            .openedAt(OffsetDateTime.parse("2026-07-27T15:16:38.044Z"))
                             .status(AtsJobOpeningStatus.OPEN)
                             .build()))
                     .postings(List.of(
@@ -115,14 +115,14 @@ public class Application {
                                 .region("Utah")
                                 .regionCode("NE")
                                 .build())
-                            .createdAt(OffsetDateTime.parse("2026-09-22T07:26:44.232Z"))
+                            .createdAt(OffsetDateTime.parse("2026-09-23T06:49:17.719Z"))
                             .description("Sublime.")
-                            .id("04d74b4b-5080-4639-b14a-e1f3fde7484c")
+                            .id("447a001c-a953-43ae-a728-47aa5189d45e")
                             .isActive(false)
                             .location("5699 Purdy Motorway")
                             .name("Legacy Implementation Orchestrator")
                             .postingUrl("https://elementary-privilege.com/")
-                            .updatedAt(OffsetDateTime.parse("2026-10-19T19:10:25.087Z"))
+                            .updatedAt(OffsetDateTime.parse("2026-10-20T19:05:16.350Z"))
                             .build()))
                     .publicJobUrls(List.of(
                         "https://parched-dash.info",
@@ -132,7 +132,7 @@ public class Application {
                             .question("Deporto tolero.")
                             .type(AtsJobQuestionType.TEXT)
                             .description("Capitulus.")
-                            .id("eded329e-df3b-4068-8543-eacd2118a7b3")
+                            .id("ed2e0f44-a01f-4f17-ab71-eef4a67f9eb7")
                             .maxLength(214d)
                             .minLength(1d)
                             .options(List.of(
@@ -144,7 +144,7 @@ public class Application {
                         AtsJobQuestion.builder()
                             .question("Maxime tres tergiversatio tactus vehemens architecto ab nam defetiscor.")
                             .type(AtsJobQuestionType.TEXT)
-                            .id("a4a45aaa-cdd5-44c0-8ceb-008588a0a9de")
+                            .id("79b78a03-c47b-4535-a78d-1ba3dac250ff")
                             .maxLength(309d)
                             .minLength(1d)
                             .options(List.of(
@@ -156,7 +156,7 @@ public class Application {
                             .question("Attonbitus reprehenderit voro depono constans vehemens.")
                             .type(AtsJobQuestionType.TEXT)
                             .description("Confero trepide.")
-                            .id("de0867fa-d06a-4462-bb96-ce249e7b25f4")
+                            .id("58dc5722-9043-4be6-8a14-4064c01b1dad")
                             .maxLength(428d)
                             .minLength(1d)
                             .options(List.of(
@@ -169,7 +169,7 @@ public class Application {
                         "absque"))
                     .status(AtsJobStatus.ARCHIVED)
                     .summary("Contra damno desolo suadeo utrimque cresco aetas turpis.")
-                    .updatedAt(OffsetDateTime.parse("2026-04-12T17:04:50.229Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-13T13:16:21.554Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -235,11 +235,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-10-28T01:13:19.491Z"))
                     .description("Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.")
                     .employmentType(HrisJobEmploymentType.FREELANCE)
-                    .id("360c9ac6-109c-4c67-89aa-ad172a2a2be0")
+                    .id("ebe7e55a-4ed8-4997-8b21-5d0f3c840669")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Customer Security Assistant")
-                    .updatedAt(OffsetDateTime.parse("2023-02-19T22:21:41.414Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-20T07:48:01.978Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -389,7 +389,7 @@ public class Application {
 
 ## listAtsJobs
 
-Returns a list of AtsJobs. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AtsJobs. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -446,7 +446,7 @@ public class Application {
 
 ## listHrisJobs
 
-Returns a list of HrisJobs. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisJobs. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -566,7 +566,7 @@ public class Application {
                             .type(AtsFeeType.CONTINGENCY)
                             .build()))
                     .hiringManagers(List.of())
-                    .id("d4df2980-d9ee-4c42-b614-8e55ea08c29c")
+                    .id("2db5cb1f-fd9c-4342-be16-8c762c579063")
                     .industry("Refined Ceramic Keyboard")
                     .languageLocale("en")
                     .metadata(List.of(
@@ -574,7 +574,7 @@ public class Application {
                             .extraData(AtsMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(AtsMetadataFormat.TEXT)
-                            .id("23c76350-a346-40cd-8f4f-3ae8097aae7c")
+                            .id("28f9c9bb-8046-43aa-b02f-ba10fcc52aa1")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(AtsMetadataValue.of("cursus"))
@@ -586,7 +586,7 @@ public class Application {
                     .openings(List.of(
                         AtsJobOpening.builder()
                             .closeReason("Tolero aequus tamquam inflammatio asporto canis vinitor utrum.")
-                            .openedAt(OffsetDateTime.parse("2026-07-26T17:01:45.053Z"))
+                            .openedAt(OffsetDateTime.parse("2026-07-27T15:16:38.066Z"))
                             .status(AtsJobOpeningStatus.OPEN)
                             .build()))
                     .postings(List.of(
@@ -599,14 +599,14 @@ public class Application {
                                 .region("Utah")
                                 .regionCode("NE")
                                 .build())
-                            .createdAt(OffsetDateTime.parse("2026-09-22T07:26:44.247Z"))
+                            .createdAt(OffsetDateTime.parse("2026-09-23T06:49:17.741Z"))
                             .description("Sublime.")
-                            .id("70ecf701-19c5-4162-9405-9bdda4dac483")
+                            .id("ece760ef-f1c1-4367-88c9-a8380e95e19b")
                             .isActive(false)
                             .location("5699 Purdy Motorway")
                             .name("Legacy Implementation Orchestrator")
                             .postingUrl("https://elementary-privilege.com/")
-                            .updatedAt(OffsetDateTime.parse("2026-10-19T19:10:25.103Z"))
+                            .updatedAt(OffsetDateTime.parse("2026-10-20T19:05:16.373Z"))
                             .build()))
                     .publicJobUrls(List.of(
                         "https://parched-dash.info",
@@ -616,7 +616,7 @@ public class Application {
                             .question("Deporto tolero.")
                             .type(AtsJobQuestionType.TEXT)
                             .description("Capitulus.")
-                            .id("cf3f5221-6335-41c0-b19e-5d506ac19a3d")
+                            .id("5f73e94b-7e95-4584-851e-be8ede997a73")
                             .maxLength(214d)
                             .minLength(1d)
                             .options(List.of(
@@ -628,7 +628,7 @@ public class Application {
                         AtsJobQuestion.builder()
                             .question("Maxime tres tergiversatio tactus vehemens architecto ab nam defetiscor.")
                             .type(AtsJobQuestionType.TEXT)
-                            .id("135e6f6f-4db5-4f54-acbd-1b1616dddba3")
+                            .id("a4c8058a-5c0c-4ac3-866c-b7ef81e5de21")
                             .maxLength(309d)
                             .minLength(1d)
                             .options(List.of(
@@ -640,7 +640,7 @@ public class Application {
                             .question("Attonbitus reprehenderit voro depono constans vehemens.")
                             .type(AtsJobQuestionType.TEXT)
                             .description("Confero trepide.")
-                            .id("4e2e33d2-3199-4eb1-a0b9-27148f3f2368")
+                            .id("17179d8b-c7f3-4ae5-9cca-d04b90d8e2c7")
                             .maxLength(428d)
                             .minLength(1d)
                             .options(List.of(
@@ -653,7 +653,7 @@ public class Application {
                         "absque"))
                     .status(AtsJobStatus.ARCHIVED)
                     .summary("Contra damno desolo suadeo utrimque cresco aetas turpis.")
-                    .updatedAt(OffsetDateTime.parse("2026-04-12T17:04:50.242Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-13T13:16:21.574Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -720,11 +720,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-10-28T01:13:19.491Z"))
                     .description("Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.")
                     .employmentType(HrisJobEmploymentType.FREELANCE)
-                    .id("7cddadcc-c746-41e1-a42b-482e3ff9687b")
+                    .id("13fc5606-64ac-48d9-81fa-5479a86394bc")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Customer Security Assistant")
-                    .updatedAt(OffsetDateTime.parse("2023-02-19T22:21:41.431Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-20T07:48:02.001Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -934,7 +934,7 @@ public class Application {
                             .type(AtsFeeType.CONTINGENCY)
                             .build()))
                     .hiringManagers(List.of())
-                    .id("d4df2980-d9ee-4c42-b614-8e55ea08c29c")
+                    .id("2db5cb1f-fd9c-4342-be16-8c762c579063")
                     .industry("Refined Ceramic Keyboard")
                     .languageLocale("en")
                     .metadata(List.of(
@@ -942,7 +942,7 @@ public class Application {
                             .extraData(AtsMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(AtsMetadataFormat.TEXT)
-                            .id("23c76350-a346-40cd-8f4f-3ae8097aae7c")
+                            .id("28f9c9bb-8046-43aa-b02f-ba10fcc52aa1")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(AtsMetadataValue.of("cursus"))
@@ -954,7 +954,7 @@ public class Application {
                     .openings(List.of(
                         AtsJobOpening.builder()
                             .closeReason("Tolero aequus tamquam inflammatio asporto canis vinitor utrum.")
-                            .openedAt(OffsetDateTime.parse("2026-07-26T17:01:45.053Z"))
+                            .openedAt(OffsetDateTime.parse("2026-07-27T15:16:38.066Z"))
                             .status(AtsJobOpeningStatus.OPEN)
                             .build()))
                     .postings(List.of(
@@ -967,14 +967,14 @@ public class Application {
                                 .region("Utah")
                                 .regionCode("NE")
                                 .build())
-                            .createdAt(OffsetDateTime.parse("2026-09-22T07:26:44.247Z"))
+                            .createdAt(OffsetDateTime.parse("2026-09-23T06:49:17.741Z"))
                             .description("Sublime.")
-                            .id("70ecf701-19c5-4162-9405-9bdda4dac483")
+                            .id("ece760ef-f1c1-4367-88c9-a8380e95e19b")
                             .isActive(false)
                             .location("5699 Purdy Motorway")
                             .name("Legacy Implementation Orchestrator")
                             .postingUrl("https://elementary-privilege.com/")
-                            .updatedAt(OffsetDateTime.parse("2026-10-19T19:10:25.103Z"))
+                            .updatedAt(OffsetDateTime.parse("2026-10-20T19:05:16.373Z"))
                             .build()))
                     .publicJobUrls(List.of(
                         "https://parched-dash.info",
@@ -984,7 +984,7 @@ public class Application {
                             .question("Deporto tolero.")
                             .type(AtsJobQuestionType.TEXT)
                             .description("Capitulus.")
-                            .id("cf3f5221-6335-41c0-b19e-5d506ac19a3d")
+                            .id("5f73e94b-7e95-4584-851e-be8ede997a73")
                             .maxLength(214d)
                             .minLength(1d)
                             .options(List.of(
@@ -996,7 +996,7 @@ public class Application {
                         AtsJobQuestion.builder()
                             .question("Maxime tres tergiversatio tactus vehemens architecto ab nam defetiscor.")
                             .type(AtsJobQuestionType.TEXT)
-                            .id("135e6f6f-4db5-4f54-acbd-1b1616dddba3")
+                            .id("a4c8058a-5c0c-4ac3-866c-b7ef81e5de21")
                             .maxLength(309d)
                             .minLength(1d)
                             .options(List.of(
@@ -1008,7 +1008,7 @@ public class Application {
                             .question("Attonbitus reprehenderit voro depono constans vehemens.")
                             .type(AtsJobQuestionType.TEXT)
                             .description("Confero trepide.")
-                            .id("4e2e33d2-3199-4eb1-a0b9-27148f3f2368")
+                            .id("17179d8b-c7f3-4ae5-9cca-d04b90d8e2c7")
                             .maxLength(428d)
                             .minLength(1d)
                             .options(List.of(
@@ -1021,7 +1021,7 @@ public class Application {
                         "absque"))
                     .status(AtsJobStatus.ARCHIVED)
                     .summary("Contra damno desolo suadeo utrimque cresco aetas turpis.")
-                    .updatedAt(OffsetDateTime.parse("2026-04-12T17:04:50.242Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-13T13:16:21.574Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1088,11 +1088,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-10-28T01:13:19.491Z"))
                     .description("Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.")
                     .employmentType(HrisJobEmploymentType.FREELANCE)
-                    .id("7cddadcc-c746-41e1-a42b-482e3ff9687b")
+                    .id("13fc5606-64ac-48d9-81fa-5479a86394bc")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Customer Security Assistant")
-                    .updatedAt(OffsetDateTime.parse("2023-02-19T22:21:41.431Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-20T07:48:02.001Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

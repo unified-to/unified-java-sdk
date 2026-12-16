@@ -242,6 +242,14 @@ public class IntegrationSupport {
     @JsonProperty("list_fulltext")
     private ListFulltext listFulltext;
 
+    /**
+     * How deep query and fulltext search with parent_id: children = direct children only (expand is
+     * ignored), subtree = every level below, both = direct children unless expand=true
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("list_fulltext_type")
+    private ListFulltextType listFulltextType;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("list_goal")
@@ -1476,6 +1484,14 @@ public class IntegrationSupport {
         return Optional.ofNullable(this.listFulltext);
     }
 
+    /**
+     * How deep query and fulltext search with parent_id: children = direct children only (expand is
+     * ignored), subtree = every level below, both = direct children unless expand=true
+     */
+    public Optional<ListFulltextType> listFulltextType() {
+        return Optional.ofNullable(this.listFulltextType);
+    }
+
     public Optional<ListGoal> listGoal() {
         return Optional.ofNullable(this.listGoal);
     }
@@ -2588,6 +2604,16 @@ public class IntegrationSupport {
 
     public IntegrationSupport withListFulltext(@Nullable ListFulltext listFulltext) {
         this.listFulltext = listFulltext;
+        return this;
+    }
+
+
+    /**
+     * How deep query and fulltext search with parent_id: children = direct children only (expand is
+     * ignored), subtree = every level below, both = direct children unless expand=true
+     */
+    public IntegrationSupport withListFulltextType(@Nullable ListFulltextType listFulltextType) {
+        this.listFulltextType = listFulltextType;
         return this;
     }
 
@@ -3915,6 +3941,7 @@ public class IntegrationSupport {
             Utils.enhancedDeepEquals(this.listExpand, other.listExpand) &&
             Utils.enhancedDeepEquals(this.listFormId, other.listFormId) &&
             Utils.enhancedDeepEquals(this.listFulltext, other.listFulltext) &&
+            Utils.enhancedDeepEquals(this.listFulltextType, other.listFulltextType) &&
             Utils.enhancedDeepEquals(this.listGoal, other.listGoal) &&
             Utils.enhancedDeepEquals(this.listGroupId, other.listGroupId) &&
             Utils.enhancedDeepEquals(this.listGuestId, other.listGuestId) &&
@@ -4145,77 +4172,78 @@ public class IntegrationSupport {
             listDimension, listDocumentId, listEffectiveStatus,
             listEmail, listEmployeesGte, listEmployeesLte,
             listEndLt, listEventId, listExpand,
-            listFormId, listFulltext, listGoal,
-            listGroupId, listGuestId, listInstanceId,
-            listInstructorId, listInterviewId, listInvoiceId,
-            listIoId, listIssueId, listItemId,
-            listItemVariantId, listJobId, listLabelId,
-            listLastFundedGte, listLastFundedLte, listLastFundingAmountGte,
-            listLastFundingAmountLte, listLastFundingType, listLeadId,
-            listLeaseId, listLimit, listLinkId,
-            listListId, listListingId, listLocationId,
-            listMatterId, listMedium, listMeetingUrl,
-            listMemberId, listOffset, listOrder,
-            listOrderId, listOrgId, listPackageId,
-            listPageId, listParentId, listPartId,
-            listPartnerId, listPatientId, listPaymentId,
-            listPayslipId, listPipelineId, listPostId,
-            listPracticeareaId, listPractitionerId, listProfileId,
-            listProgramId, listProjectId, listPropertyId,
-            listQuery, listRateplanId, listRawFields,
-            listReference, listRegionId, listRepoId,
-            listReservationId, listResidentId, listRoleId,
-            listRoomId, listRootId, listSaleschannelId,
-            listSegmentId, listServiceId, listSessionId,
-            listShipmentId, listSize, listSortByCreatedAt,
-            listSortByName, listSortByUpdatedAt, listSource,
-            listSpaceId, listStartGte, listStatus,
-            listStudentId, listTableId, listTags,
-            listTaskId, listTeacherId, listTemplateId,
-            listTicketId, listTitle, listTotalFundingAmountGte,
-            listTotalFundingAmountLte, listType, listUnitId,
-            listUnittypeId, listUpdatedGte, listUserId,
-            listUserMentionedId, listVehicleId, listVisitorId,
-            methods, nativeWebhookCalendarId, nativeWebhookCarrierId,
-            nativeWebhookChannelId, nativeWebhookCompanyId, nativeWebhookCourseId,
-            nativeWebhookDatabaseId, nativeWebhookEventId, nativeWebhookFormId,
-            nativeWebhookIoId, nativeWebhookLabelId, nativeWebhookListId,
-            nativeWebhookMemberId, nativeWebhookOrderId, nativeWebhookParentId,
-            nativeWebhookProjectId, nativeWebhookPropertyId, nativeWebhookSessionId,
-            nativeWebhookShipmentId, nativeWebhookStudentId, nativeWebhookTableId,
-            nativeWebhookTaskId, nativeWebhookTemplateId, nativeWebhookType,
-            nativeWebhookUpdatedGte, nativeWebhookVisitorId, outboundFields,
-            rawObjects, searchDomain, searchEmail,
-            searchId, searchLinkedinurl, searchName,
-            searchTwitter, slowFields, virtualWebhookAccountId,
-            virtualWebhookAdId, virtualWebhookApplicationId, virtualWebhookApproverUserId,
-            virtualWebhookAssignedUserId, virtualWebhookBankfeedaccountId, virtualWebhookBenefitId,
-            virtualWebhookBillId, virtualWebhookBranchId, virtualWebhookBuildingId,
-            virtualWebhookCalendarId, virtualWebhookCallId, virtualWebhookCampaignId,
-            virtualWebhookCandidateId, virtualWebhookCarrierId, virtualWebhookChannelId,
-            virtualWebhookCollectionId, virtualWebhookCompanyId, virtualWebhookContactId,
-            virtualWebhookCourseId, virtualWebhookCustomerId, virtualWebhookCycleId,
-            virtualWebhookDatabaseId, virtualWebhookDealId, virtualWebhookEffectiveStatus,
-            virtualWebhookEndLt, virtualWebhookEventId, virtualWebhookExpand,
-            virtualWebhookFields, virtualWebhookFormId, virtualWebhookGroupId,
-            virtualWebhookGuestId, virtualWebhookInvoiceId, virtualWebhookIoId,
-            virtualWebhookIssueId, virtualWebhookItemId, virtualWebhookItemVariantId,
-            virtualWebhookJobId, virtualWebhookLabelId, virtualWebhookLeadId,
-            virtualWebhookLeaseId, virtualWebhookLimit, virtualWebhookLinkId,
-            virtualWebhookListId, virtualWebhookListingId, virtualWebhookLocationId,
-            virtualWebhookMatterId, virtualWebhookMemberId, virtualWebhookOrderId,
-            virtualWebhookOrgId, virtualWebhookPageId, virtualWebhookParentId,
-            virtualWebhookPartId, virtualWebhookPatientId, virtualWebhookPaymentId,
-            virtualWebhookPipelineId, virtualWebhookPostId, virtualWebhookPracticeareaId,
-            virtualWebhookPractitionerId, virtualWebhookProfileId, virtualWebhookProjectId,
-            virtualWebhookPropertyId, virtualWebhookReference, virtualWebhookRepoId,
-            virtualWebhookReservationId, virtualWebhookResidentId, virtualWebhookSaleschannelId,
-            virtualWebhookSessionId, virtualWebhookShipmentId, virtualWebhookSpaceId,
-            virtualWebhookStartGte, virtualWebhookStatus, virtualWebhookStudentId,
-            virtualWebhookTableId, virtualWebhookTaskId, virtualWebhookTemplateId,
-            virtualWebhookTicketId, virtualWebhookType, virtualWebhookUnitId,
-            virtualWebhookUpdatedGte, virtualWebhookUserId, virtualWebhookUserMentionedId,
-            virtualWebhookVehicleId, virtualWebhookVisitorId, webhookEvents);
+            listFormId, listFulltext, listFulltextType,
+            listGoal, listGroupId, listGuestId,
+            listInstanceId, listInstructorId, listInterviewId,
+            listInvoiceId, listIoId, listIssueId,
+            listItemId, listItemVariantId, listJobId,
+            listLabelId, listLastFundedGte, listLastFundedLte,
+            listLastFundingAmountGte, listLastFundingAmountLte, listLastFundingType,
+            listLeadId, listLeaseId, listLimit,
+            listLinkId, listListId, listListingId,
+            listLocationId, listMatterId, listMedium,
+            listMeetingUrl, listMemberId, listOffset,
+            listOrder, listOrderId, listOrgId,
+            listPackageId, listPageId, listParentId,
+            listPartId, listPartnerId, listPatientId,
+            listPaymentId, listPayslipId, listPipelineId,
+            listPostId, listPracticeareaId, listPractitionerId,
+            listProfileId, listProgramId, listProjectId,
+            listPropertyId, listQuery, listRateplanId,
+            listRawFields, listReference, listRegionId,
+            listRepoId, listReservationId, listResidentId,
+            listRoleId, listRoomId, listRootId,
+            listSaleschannelId, listSegmentId, listServiceId,
+            listSessionId, listShipmentId, listSize,
+            listSortByCreatedAt, listSortByName, listSortByUpdatedAt,
+            listSource, listSpaceId, listStartGte,
+            listStatus, listStudentId, listTableId,
+            listTags, listTaskId, listTeacherId,
+            listTemplateId, listTicketId, listTitle,
+            listTotalFundingAmountGte, listTotalFundingAmountLte, listType,
+            listUnitId, listUnittypeId, listUpdatedGte,
+            listUserId, listUserMentionedId, listVehicleId,
+            listVisitorId, methods, nativeWebhookCalendarId,
+            nativeWebhookCarrierId, nativeWebhookChannelId, nativeWebhookCompanyId,
+            nativeWebhookCourseId, nativeWebhookDatabaseId, nativeWebhookEventId,
+            nativeWebhookFormId, nativeWebhookIoId, nativeWebhookLabelId,
+            nativeWebhookListId, nativeWebhookMemberId, nativeWebhookOrderId,
+            nativeWebhookParentId, nativeWebhookProjectId, nativeWebhookPropertyId,
+            nativeWebhookSessionId, nativeWebhookShipmentId, nativeWebhookStudentId,
+            nativeWebhookTableId, nativeWebhookTaskId, nativeWebhookTemplateId,
+            nativeWebhookType, nativeWebhookUpdatedGte, nativeWebhookVisitorId,
+            outboundFields, rawObjects, searchDomain,
+            searchEmail, searchId, searchLinkedinurl,
+            searchName, searchTwitter, slowFields,
+            virtualWebhookAccountId, virtualWebhookAdId, virtualWebhookApplicationId,
+            virtualWebhookApproverUserId, virtualWebhookAssignedUserId, virtualWebhookBankfeedaccountId,
+            virtualWebhookBenefitId, virtualWebhookBillId, virtualWebhookBranchId,
+            virtualWebhookBuildingId, virtualWebhookCalendarId, virtualWebhookCallId,
+            virtualWebhookCampaignId, virtualWebhookCandidateId, virtualWebhookCarrierId,
+            virtualWebhookChannelId, virtualWebhookCollectionId, virtualWebhookCompanyId,
+            virtualWebhookContactId, virtualWebhookCourseId, virtualWebhookCustomerId,
+            virtualWebhookCycleId, virtualWebhookDatabaseId, virtualWebhookDealId,
+            virtualWebhookEffectiveStatus, virtualWebhookEndLt, virtualWebhookEventId,
+            virtualWebhookExpand, virtualWebhookFields, virtualWebhookFormId,
+            virtualWebhookGroupId, virtualWebhookGuestId, virtualWebhookInvoiceId,
+            virtualWebhookIoId, virtualWebhookIssueId, virtualWebhookItemId,
+            virtualWebhookItemVariantId, virtualWebhookJobId, virtualWebhookLabelId,
+            virtualWebhookLeadId, virtualWebhookLeaseId, virtualWebhookLimit,
+            virtualWebhookLinkId, virtualWebhookListId, virtualWebhookListingId,
+            virtualWebhookLocationId, virtualWebhookMatterId, virtualWebhookMemberId,
+            virtualWebhookOrderId, virtualWebhookOrgId, virtualWebhookPageId,
+            virtualWebhookParentId, virtualWebhookPartId, virtualWebhookPatientId,
+            virtualWebhookPaymentId, virtualWebhookPipelineId, virtualWebhookPostId,
+            virtualWebhookPracticeareaId, virtualWebhookPractitionerId, virtualWebhookProfileId,
+            virtualWebhookProjectId, virtualWebhookPropertyId, virtualWebhookReference,
+            virtualWebhookRepoId, virtualWebhookReservationId, virtualWebhookResidentId,
+            virtualWebhookSaleschannelId, virtualWebhookSessionId, virtualWebhookShipmentId,
+            virtualWebhookSpaceId, virtualWebhookStartGte, virtualWebhookStatus,
+            virtualWebhookStudentId, virtualWebhookTableId, virtualWebhookTaskId,
+            virtualWebhookTemplateId, virtualWebhookTicketId, virtualWebhookType,
+            virtualWebhookUnitId, virtualWebhookUpdatedGte, virtualWebhookUserId,
+            virtualWebhookUserMentionedId, virtualWebhookVehicleId, virtualWebhookVisitorId,
+            webhookEvents);
     }
     
     @Override
@@ -4265,6 +4293,7 @@ public class IntegrationSupport {
                 "listExpand", listExpand,
                 "listFormId", listFormId,
                 "listFulltext", listFulltext,
+                "listFulltextType", listFulltextType,
                 "listGoal", listGoal,
                 "listGroupId", listGroupId,
                 "listGuestId", listGuestId,
@@ -4570,6 +4599,8 @@ public class IntegrationSupport {
         private ListFormId listFormId;
 
         private ListFulltext listFulltext;
+
+        private ListFulltextType listFulltextType;
 
         private ListGoal listGoal;
 
@@ -5258,6 +5289,16 @@ public class IntegrationSupport {
         @JsonProperty("list_fulltext")
         public Builder listFulltext(@Nullable ListFulltext listFulltext) {
             this.listFulltext = listFulltext;
+            return this;
+        }
+
+        /**
+         * How deep query and fulltext search with parent_id: children = direct children only (expand is
+         * ignored), subtree = every level below, both = direct children unless expand=true
+         */
+        @JsonProperty("list_fulltext_type")
+        public Builder listFulltextType(@Nullable ListFulltextType listFulltextType) {
+            this.listFulltextType = listFulltextType;
             return this;
         }
 
@@ -6575,6 +6616,7 @@ public class IntegrationSupport {
             _instance.listExpand = listExpand;
             _instance.listFormId = listFormId;
             _instance.listFulltext = listFulltext;
+            _instance.listFulltextType = listFulltextType;
             _instance.listGoal = listGoal;
             _instance.listGroupId = listGroupId;
             _instance.listGuestId = listGuestId;

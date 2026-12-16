@@ -1136,7 +1136,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1152,7 +1153,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListComputeDeploymentsResponse>} - The async response
@@ -1169,7 +1171,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1191,7 +1194,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1207,7 +1211,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListComputeDomainsResponse>} - The async response
@@ -1224,7 +1229,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1246,7 +1252,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1262,7 +1269,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListComputeEnvvarsResponse>} - The async response
@@ -1279,7 +1287,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1301,7 +1310,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1317,7 +1327,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListComputeGputypesResponse>} - The async response
@@ -1334,7 +1345,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1356,7 +1368,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1372,7 +1385,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListComputeInstancesResponse>} - The async response
@@ -1389,7 +1403,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1411,7 +1426,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1427,7 +1443,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListComputeKeysResponse>} - The async response
@@ -1444,7 +1461,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1466,7 +1484,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1482,7 +1501,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListComputeRegionsResponse>} - The async response
@@ -1499,7 +1519,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1521,7 +1542,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1537,7 +1559,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListComputeServicesResponse>} - The async response
@@ -1554,7 +1577,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1576,7 +1600,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1592,7 +1617,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListComputeSnapshotsResponse>} - The async response
@@ -1609,7 +1635,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1631,7 +1658,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1647,7 +1675,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListComputeTemplatesResponse>} - The async response
@@ -1664,7 +1693,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1686,7 +1716,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1702,7 +1733,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListComputeUsagesResponse>} - The async response
@@ -1719,7 +1751,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1741,7 +1774,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1757,7 +1791,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListComputeVolumesResponse>} - The async response
@@ -1774,7 +1809,8 @@ public class AsyncCompute {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

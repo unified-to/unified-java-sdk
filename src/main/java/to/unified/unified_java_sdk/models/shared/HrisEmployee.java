@@ -40,6 +40,13 @@ public class HrisEmployee {
     private String bio;
 
     /**
+     * the certifications and professional licenses this employee holds
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("certifications")
+    private List<HrisCertification> certifications;
+
+    /**
      * (reference to HrisCompany)
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -294,6 +301,13 @@ public class HrisEmployee {
     @JsonProperty("service_started_at")
     private OffsetDateTime serviceStartedAt;
 
+    /**
+     * the skills this employee has
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("skills")
+    private List<HrisSkill> skills;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("ssn_sin")
@@ -374,6 +388,7 @@ public class HrisEmployee {
             @JsonProperty("__unified_person_ids") @Nullable List<String> unifiedPersonIds,
             @JsonProperty("address") @Nullable PropertyHrisEmployeeAddress address,
             @JsonProperty("bio") @Nullable String bio,
+            @JsonProperty("certifications") @Nullable List<HrisCertification> certifications,
             @JsonProperty("company_id") @Nullable String companyId,
             @JsonProperty("compensation") @Nullable List<HrisCompensation> compensation,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
@@ -414,6 +429,7 @@ public class HrisEmployee {
             @JsonProperty("salutation") @Nullable String salutation,
             @JsonProperty("seniority_started_at") @Nullable OffsetDateTime seniorityStartedAt,
             @JsonProperty("service_started_at") @Nullable OffsetDateTime serviceStartedAt,
+            @JsonProperty("skills") @Nullable List<HrisSkill> skills,
             @JsonProperty("ssn_sin") @Nullable String ssnSin,
             @JsonProperty("storage_quota_allocated") @Nullable Double storageQuotaAllocated,
             @JsonProperty("storage_quota_available") @Nullable Double storageQuotaAvailable,
@@ -430,6 +446,7 @@ public class HrisEmployee {
         this.unifiedPersonIds = unifiedPersonIds;
         this.address = address;
         this.bio = bio;
+        this.certifications = certifications;
         this.companyId = companyId;
         this.compensation = compensation;
         this.createdAt = createdAt;
@@ -470,6 +487,7 @@ public class HrisEmployee {
         this.salutation = salutation;
         this.seniorityStartedAt = seniorityStartedAt;
         this.serviceStartedAt = serviceStartedAt;
+        this.skills = skills;
         this.ssnSin = ssnSin;
         this.storageQuotaAllocated = storageQuotaAllocated;
         this.storageQuotaAvailable = storageQuotaAvailable;
@@ -504,7 +522,8 @@ public class HrisEmployee {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -521,6 +540,13 @@ public class HrisEmployee {
 
     public Optional<String> bio() {
         return Optional.ofNullable(this.bio);
+    }
+
+    /**
+     * the certifications and professional licenses this employee holds
+     */
+    public Optional<List<HrisCertification>> certifications() {
+        return Optional.ofNullable(this.certifications);
     }
 
     /**
@@ -764,6 +790,13 @@ public class HrisEmployee {
         return Optional.ofNullable(this.serviceStartedAt);
     }
 
+    /**
+     * the skills this employee has
+     */
+    public Optional<List<HrisSkill>> skills() {
+        return Optional.ofNullable(this.skills);
+    }
+
     public Optional<String> ssnSin() {
         return Optional.ofNullable(this.ssnSin);
     }
@@ -854,6 +887,15 @@ public class HrisEmployee {
 
     public HrisEmployee withBio(@Nullable String bio) {
         this.bio = bio;
+        return this;
+    }
+
+
+    /**
+     * the certifications and professional licenses this employee holds
+     */
+    public HrisEmployee withCertifications(@Nullable List<HrisCertification> certifications) {
+        this.certifications = certifications;
         return this;
     }
 
@@ -1179,6 +1221,15 @@ public class HrisEmployee {
     }
 
 
+    /**
+     * the skills this employee has
+     */
+    public HrisEmployee withSkills(@Nullable List<HrisSkill> skills) {
+        this.skills = skills;
+        return this;
+    }
+
+
     public HrisEmployee withSsnSin(@Nullable String ssnSin) {
         this.ssnSin = ssnSin;
         return this;
@@ -1285,6 +1336,7 @@ public class HrisEmployee {
             Utils.enhancedDeepEquals(this.unifiedPersonIds, other.unifiedPersonIds) &&
             Utils.enhancedDeepEquals(this.address, other.address) &&
             Utils.enhancedDeepEquals(this.bio, other.bio) &&
+            Utils.enhancedDeepEquals(this.certifications, other.certifications) &&
             Utils.enhancedDeepEquals(this.companyId, other.companyId) &&
             Utils.enhancedDeepEquals(this.compensation, other.compensation) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
@@ -1325,6 +1377,7 @@ public class HrisEmployee {
             Utils.enhancedDeepEquals(this.salutation, other.salutation) &&
             Utils.enhancedDeepEquals(this.seniorityStartedAt, other.seniorityStartedAt) &&
             Utils.enhancedDeepEquals(this.serviceStartedAt, other.serviceStartedAt) &&
+            Utils.enhancedDeepEquals(this.skills, other.skills) &&
             Utils.enhancedDeepEquals(this.ssnSin, other.ssnSin) &&
             Utils.enhancedDeepEquals(this.storageQuotaAllocated, other.storageQuotaAllocated) &&
             Utils.enhancedDeepEquals(this.storageQuotaAvailable, other.storageQuotaAvailable) &&
@@ -1344,24 +1397,25 @@ public class HrisEmployee {
     public int hashCode() {
         return Utils.enhancedHash(
             unifiedPersonIds, address, bio,
-            companyId, compensation, createdAt,
-            currency, dateOfBirth, emails,
-            employeeNumber, employeeRoles, employmentStatus,
-            employmentStatusReason, employmentType, firstName,
-            flsaStatus, gender, groups,
-            hasMfa, hiredAt, i9VerifiedAt,
-            id, imageUrl, isI9Verified,
-            jobId, jobLevel, languageLocale,
-            lastName, leaveEndAt, leaveStartAt,
-            locations, managerId, maritalStatus,
-            metadata, name, payFrequency,
-            pronouns, raw, rehiredAt,
-            relationships, salutation, seniorityStartedAt,
-            serviceStartedAt, ssnSin, storageQuotaAllocated,
-            storageQuotaAvailable, storageQuotaUsed, telephones,
-            terminatedAt, terminationReason, timeoffDaysTotal,
-            timeoffDaysUsed, timezone, title,
-            updatedAt, visas);
+            certifications, companyId, compensation,
+            createdAt, currency, dateOfBirth,
+            emails, employeeNumber, employeeRoles,
+            employmentStatus, employmentStatusReason, employmentType,
+            firstName, flsaStatus, gender,
+            groups, hasMfa, hiredAt,
+            i9VerifiedAt, id, imageUrl,
+            isI9Verified, jobId, jobLevel,
+            languageLocale, lastName, leaveEndAt,
+            leaveStartAt, locations, managerId,
+            maritalStatus, metadata, name,
+            payFrequency, pronouns, raw,
+            rehiredAt, relationships, salutation,
+            seniorityStartedAt, serviceStartedAt, skills,
+            ssnSin, storageQuotaAllocated, storageQuotaAvailable,
+            storageQuotaUsed, telephones, terminatedAt,
+            terminationReason, timeoffDaysTotal, timeoffDaysUsed,
+            timezone, title, updatedAt,
+            visas);
     }
     
     @Override
@@ -1370,6 +1424,7 @@ public class HrisEmployee {
                 "unifiedPersonIds", unifiedPersonIds,
                 "address", address,
                 "bio", bio,
+                "certifications", certifications,
                 "companyId", companyId,
                 "compensation", compensation,
                 "createdAt", createdAt,
@@ -1410,6 +1465,7 @@ public class HrisEmployee {
                 "salutation", salutation,
                 "seniorityStartedAt", seniorityStartedAt,
                 "serviceStartedAt", serviceStartedAt,
+                "skills", skills,
                 "ssnSin", ssnSin,
                 "storageQuotaAllocated", storageQuotaAllocated,
                 "storageQuotaAvailable", storageQuotaAvailable,
@@ -1433,6 +1489,8 @@ public class HrisEmployee {
         private PropertyHrisEmployeeAddress address;
 
         private String bio;
+
+        private List<HrisCertification> certifications;
 
         private String companyId;
 
@@ -1514,6 +1572,8 @@ public class HrisEmployee {
 
         private OffsetDateTime serviceStartedAt;
 
+        private List<HrisSkill> skills;
+
         private String ssnSin;
 
         private Double storageQuotaAllocated;
@@ -1560,6 +1620,14 @@ public class HrisEmployee {
 
         public Builder bio(@Nullable String bio) {
             this.bio = bio;
+            return this;
+        }
+
+        /**
+         * the certifications and professional licenses this employee holds
+         */
+        public Builder certifications(@Nullable List<HrisCertification> certifications) {
+            this.certifications = certifications;
             return this;
         }
 
@@ -1844,6 +1912,14 @@ public class HrisEmployee {
             return this;
         }
 
+        /**
+         * the skills this employee has
+         */
+        public Builder skills(@Nullable List<HrisSkill> skills) {
+            this.skills = skills;
+            return this;
+        }
+
         public Builder ssnSin(@Nullable String ssnSin) {
             this.ssnSin = ssnSin;
             return this;
@@ -1927,24 +2003,25 @@ public class HrisEmployee {
         public HrisEmployee build() {
             return new HrisEmployee(
                 unifiedPersonIds, address, bio,
-                companyId, compensation, createdAt,
-                currency, dateOfBirth, emails,
-                employeeNumber, employeeRoles, employmentStatus,
-                employmentStatusReason, employmentType, firstName,
-                flsaStatus, gender, groups,
-                hasMfa, hiredAt, i9VerifiedAt,
-                id, imageUrl, isI9Verified,
-                jobId, jobLevel, languageLocale,
-                lastName, leaveEndAt, leaveStartAt,
-                locations, managerId, maritalStatus,
-                metadata, name, payFrequency,
-                pronouns, raw, rehiredAt,
-                relationships, salutation, seniorityStartedAt,
-                serviceStartedAt, ssnSin, storageQuotaAllocated,
-                storageQuotaAvailable, storageQuotaUsed, telephones,
-                terminatedAt, terminationReason, timeoffDaysTotal,
-                timeoffDaysUsed, timezone, title,
-                updatedAt, visas);
+                certifications, companyId, compensation,
+                createdAt, currency, dateOfBirth,
+                emails, employeeNumber, employeeRoles,
+                employmentStatus, employmentStatusReason, employmentType,
+                firstName, flsaStatus, gender,
+                groups, hasMfa, hiredAt,
+                i9VerifiedAt, id, imageUrl,
+                isI9Verified, jobId, jobLevel,
+                languageLocale, lastName, leaveEndAt,
+                leaveStartAt, locations, managerId,
+                maritalStatus, metadata, name,
+                payFrequency, pronouns, raw,
+                rehiredAt, relationships, salutation,
+                seniorityStartedAt, serviceStartedAt, skills,
+                ssnSin, storageQuotaAllocated, storageQuotaAvailable,
+                storageQuotaUsed, telephones, terminatedAt,
+                terminationReason, timeoffDaysTotal, timeoffDaysUsed,
+                timezone, title, updatedAt,
+                visas);
         }
 
     }

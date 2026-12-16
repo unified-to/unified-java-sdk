@@ -46,13 +46,13 @@ public class Application {
                     .bidAmount(1.4326869390904902)
                     .createdAt(OffsetDateTime.parse("2019-02-09T06:31:13.682Z"))
                     .finalUrl("https://focused-utilization.info/")
-                    .id("a9efc94b-f225-42e0-a580-047add8b888c")
+                    .id("d521e6ee-e380-41f4-8cd8-4347bb43f77c")
                     .isNegative(false)
                     .matchType(AdsKeywordMatchType.PHRASE)
                     .metadata(List.of())
                     .qualityScore(10d)
                     .status(AdsKeywordStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2020-12-16T03:46:40.423Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-12-16T09:40:38.435Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -144,7 +144,7 @@ public class Application {
 
 ## listAdsKeywords
 
-Returns a list of AdsKeywords. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsKeywords. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -233,14 +233,14 @@ public class Application {
                     .bidAmount(1.4326869390904902)
                     .createdAt(OffsetDateTime.parse("2019-02-09T06:31:13.682Z"))
                     .finalUrl("https://focused-utilization.info/")
-                    .id("80f0f3d2-63e9-4dc9-ac15-499443959a27")
+                    .id("5d0fe93d-2d5d-42b5-8023-c121e3b44ec9")
                     .isNegative(false)
                     .matchType(AdsKeywordPatchMatchType.PHRASE)
                     .metadata(List.of())
                     .qualityScore(10d)
                     .status(AdsKeywordPatchStatus.PAUSED)
                     .text("trail running shoes")
-                    .updatedAt(OffsetDateTime.parse("2020-12-16T03:46:40.425Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-12-16T09:40:38.437Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -364,13 +364,13 @@ public class Application {
                     .bidAmount(1.4326869390904902)
                     .createdAt(OffsetDateTime.parse("2019-02-09T06:31:13.682Z"))
                     .finalUrl("https://focused-utilization.info/")
-                    .id("500ca5db-ad82-4a65-b697-5dda237887a7")
+                    .id("1311a018-a33f-42af-bf72-8c747986452f")
                     .isNegative(false)
                     .matchType(AdsKeywordMatchType.PHRASE)
                     .metadata(List.of())
                     .qualityScore(10d)
                     .status(AdsKeywordStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2020-12-16T03:46:40.424Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-12-16T09:40:38.436Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

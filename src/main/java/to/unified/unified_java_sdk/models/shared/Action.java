@@ -18,6 +18,11 @@ import java.util.Optional;
  * without runtime errors. Instances are immutable singletons with reference equality.
  * Use {@code asEnum()} for switch expressions.
  */
+/**
+ * Action
+ * 
+ * <p>ADD or REMOVE, for every person in this upload
+ */
 public class Action {
 
     public static final Action ADD = new Action("ADD");

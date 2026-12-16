@@ -45,14 +45,14 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-02-13T15:06:35.052Z"))
                     .currency("USD")
                     .dueAt(OffsetDateTime.parse("2023-06-13T08:54:02.758Z"))
-                    .id("e463e0b8-c641-4cf8-9582-ba9c641ee533")
+                    .id("9f106646-8998-46a1-8822-34baa4024927")
                     .isRecurring(true)
                     .metadata(List.of())
                     .name("Rent")
                     .postedAt(OffsetDateTime.parse("2023-06-13T08:54:02.758Z"))
                     .totalAmount(2174d)
                     .type(PropertyChargeType.RENT)
-                    .updatedAt(OffsetDateTime.parse("2021-08-07T04:24:40.015Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-08-07T09:49:38.946Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -144,7 +144,7 @@ public class Application {
 
 ## listPropertyCharges
 
-Returns a list of PropertyCharges. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PropertyCharges. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -233,14 +233,14 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-02-13T15:06:35.052Z"))
                     .currency("USD")
                     .dueAt(OffsetDateTime.parse("2023-06-13T08:54:02.758Z"))
-                    .id("260d1e36-764b-44ed-8a44-41bf05e26edd")
+                    .id("c1a79b07-1e46-4fca-8adc-e24da4cebf61")
                     .isRecurring(true)
                     .metadata(List.of())
                     .name("Rent")
                     .postedAt(OffsetDateTime.parse("2023-06-13T08:54:02.758Z"))
                     .totalAmount(2174d)
                     .type(PropertyChargeType.RENT)
-                    .updatedAt(OffsetDateTime.parse("2021-08-07T04:24:40.016Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-08-07T09:49:38.947Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -363,14 +363,14 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-02-13T15:06:35.052Z"))
                     .currency("USD")
                     .dueAt(OffsetDateTime.parse("2023-06-13T08:54:02.758Z"))
-                    .id("260d1e36-764b-44ed-8a44-41bf05e26edd")
+                    .id("c1a79b07-1e46-4fca-8adc-e24da4cebf61")
                     .isRecurring(true)
                     .metadata(List.of())
                     .name("Rent")
                     .postedAt(OffsetDateTime.parse("2023-06-13T08:54:02.758Z"))
                     .totalAmount(2174d)
                     .type(PropertyChargeType.RENT)
-                    .updatedAt(OffsetDateTime.parse("2021-08-07T04:24:40.016Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-08-07T09:49:38.947Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

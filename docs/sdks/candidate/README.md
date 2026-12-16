@@ -91,7 +91,7 @@ public class Application {
                             .build()))
                     .firstName("Alyce")
                     .hasDoNotContact(false)
-                    .id("1b24a61e-b527-4c5b-9b76-4a60c64cf668")
+                    .id("855def06-371b-43b6-84ab-40b205bd86fc")
                     .imageUrl("https://avatars.githubusercontent.com/u/99913246")
                     .isPrivate(true)
                     .jobIds(List.of())
@@ -103,7 +103,7 @@ public class Application {
                             .extraData(AtsMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(AtsMetadataFormat.TEXT)
-                            .id("720a4fd8-b15a-4680-9f8e-75a897731ae7")
+                            .id("7a0be305-6c95-4f5e-859c-4df8653f39a2")
                             .namespace("custom")
                             .slug("custom_field")
                             .value(AtsMetadataValue.of("chirographum"))
@@ -125,7 +125,7 @@ public class Application {
                             .type(AtsTelephoneType.MOBILE)
                             .build()))
                     .title("Internal Paradigm Consultant")
-                    .updatedAt(OffsetDateTime.parse("2024-05-08T11:43:26.432Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-08T16:09:59.025Z"))
                     .webUrl("https://light-meander.com/")
                     .build())
                 .connectionId("<id>")
@@ -218,7 +218,7 @@ public class Application {
 
 ## listAtsCandidates
 
-Returns a list of AtsCandidates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AtsCandidates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -353,7 +353,7 @@ public class Application {
                             .build()))
                     .firstName("Alyce")
                     .hasDoNotContact(false)
-                    .id("10ccb290-af00-420a-9b97-67f3ad0159ea")
+                    .id("1c6d274d-312d-4d75-b39c-e196cb2d3678")
                     .imageUrl("https://avatars.githubusercontent.com/u/99913246")
                     .isPrivate(true)
                     .jobIds(List.of())
@@ -365,7 +365,7 @@ public class Application {
                             .extraData(AtsMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(AtsMetadataFormat.TEXT)
-                            .id("45c0b3fb-ceeb-4933-8837-c468e29d5833")
+                            .id("dc7d2492-e2c5-4938-958e-4ae2a97a8847")
                             .namespace("custom")
                             .slug("custom_field")
                             .value(AtsMetadataValue.of("chirographum"))
@@ -387,7 +387,7 @@ public class Application {
                             .type(AtsTelephoneType.MOBILE)
                             .build()))
                     .title("Internal Paradigm Consultant")
-                    .updatedAt(OffsetDateTime.parse("2024-05-08T11:43:26.434Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-08T16:09:59.028Z"))
                     .webUrl("https://light-meander.com/")
                     .build())
                 .connectionId("<id>")
@@ -557,7 +557,7 @@ public class Application {
                             .build()))
                     .firstName("Alyce")
                     .hasDoNotContact(false)
-                    .id("10ccb290-af00-420a-9b97-67f3ad0159ea")
+                    .id("1c6d274d-312d-4d75-b39c-e196cb2d3678")
                     .imageUrl("https://avatars.githubusercontent.com/u/99913246")
                     .isPrivate(true)
                     .jobIds(List.of())
@@ -569,7 +569,7 @@ public class Application {
                             .extraData(AtsMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(AtsMetadataFormat.TEXT)
-                            .id("45c0b3fb-ceeb-4933-8837-c468e29d5833")
+                            .id("dc7d2492-e2c5-4938-958e-4ae2a97a8847")
                             .namespace("custom")
                             .slug("custom_field")
                             .value(AtsMetadataValue.of("chirographum"))
@@ -591,7 +591,7 @@ public class Application {
                             .type(AtsTelephoneType.MOBILE)
                             .build()))
                     .title("Internal Paradigm Consultant")
-                    .updatedAt(OffsetDateTime.parse("2024-05-08T11:43:26.434Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-08T16:09:59.028Z"))
                     .webUrl("https://light-meander.com/")
                     .build())
                 .connectionId("<id>")

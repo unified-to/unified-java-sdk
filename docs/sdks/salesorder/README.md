@@ -52,13 +52,13 @@ public class Application {
                         .regionCode("MT")
                         .build())
                     .categoryIds(List.of())
-                    .closedAt(OffsetDateTime.parse("2023-04-08T04:22:02.627Z"))
+                    .closedAt(OffsetDateTime.parse("2023-04-08T10:35:05.948Z"))
                     .createdAt(OffsetDateTime.parse("2022-01-17T16:11:50.310Z"))
                     .currency("USD")
                     .discountAmount(0d)
                     .fees(List.of())
                     .fulfillmentType(FulfillmentType.OTHER)
-                    .id("65bdbc9c-0624-4722-a9f0-22677aaa1dd8")
+                    .id("f0658ba0-00c3-4d30-a181-10ba21e33586")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .orderNumber("832663")
@@ -81,7 +81,7 @@ public class Application {
                     .taxAmount(0d)
                     .tipAmount(0d)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-04-08T04:22:02.627Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-04-08T10:35:05.948Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -173,7 +173,7 @@ public class Application {
 
 ## listAccountingSalesorders
 
-Returns a list of AccountingSalesorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingSalesorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -269,13 +269,13 @@ public class Application {
                         .regionCode("MT")
                         .build())
                     .categoryIds(List.of())
-                    .closedAt(OffsetDateTime.parse("2023-04-08T04:22:02.633Z"))
+                    .closedAt(OffsetDateTime.parse("2023-04-08T10:35:05.955Z"))
                     .createdAt(OffsetDateTime.parse("2022-01-17T16:11:50.310Z"))
                     .currency("USD")
                     .discountAmount(0d)
                     .fees(List.of())
                     .fulfillmentType(FulfillmentType.OTHER)
-                    .id("d080d2f0-afc2-4017-9f77-2f2f3e4af970")
+                    .id("92c1d1d0-16a1-47ac-b39f-389514c45a37")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .orderNumber("832663")
@@ -298,7 +298,7 @@ public class Application {
                     .taxAmount(0d)
                     .tipAmount(0d)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-04-08T04:22:02.633Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-04-08T10:35:05.955Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -428,13 +428,13 @@ public class Application {
                         .regionCode("MT")
                         .build())
                     .categoryIds(List.of())
-                    .closedAt(OffsetDateTime.parse("2023-04-08T04:22:02.633Z"))
+                    .closedAt(OffsetDateTime.parse("2023-04-08T10:35:05.955Z"))
                     .createdAt(OffsetDateTime.parse("2022-01-17T16:11:50.310Z"))
                     .currency("USD")
                     .discountAmount(0d)
                     .fees(List.of())
                     .fulfillmentType(FulfillmentType.OTHER)
-                    .id("d080d2f0-afc2-4017-9f77-2f2f3e4af970")
+                    .id("92c1d1d0-16a1-47ac-b39f-389514c45a37")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .orderNumber("832663")
@@ -457,7 +457,7 @@ public class Application {
                     .taxAmount(0d)
                     .tipAmount(0d)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-04-08T04:22:02.633Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-04-08T10:35:05.955Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

@@ -1670,7 +1670,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1686,7 +1687,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListAnalyticsPropertiesResponse>} - The async response
@@ -1703,7 +1705,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1725,7 +1728,8 @@ public class AsyncProperty {
      * on the integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1741,7 +1745,8 @@ public class AsyncProperty {
      * on the integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyAvailabilitiesResponse>} - The async response
@@ -1758,7 +1763,8 @@ public class AsyncProperty {
      * on the integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1780,7 +1786,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1796,7 +1803,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyBuildingsResponse>} - The async response
@@ -1813,7 +1821,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1835,7 +1844,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1851,7 +1861,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyChargesResponse>} - The async response
@@ -1868,7 +1879,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1890,7 +1902,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1906,7 +1919,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyConversationsResponse>} - The async response
@@ -1923,7 +1937,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1945,7 +1960,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -1961,7 +1977,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyGuestsResponse>} - The async response
@@ -1978,7 +1995,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2000,7 +2018,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2016,7 +2035,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyLeasesResponse>} - The async response
@@ -2033,7 +2053,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2055,7 +2076,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2071,7 +2093,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyListingsResponse>} - The async response
@@ -2088,7 +2111,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2110,7 +2134,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2126,7 +2151,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyPaymentsResponse>} - The async response
@@ -2143,7 +2169,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2165,7 +2192,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2181,7 +2209,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyProspectsResponse>} - The async response
@@ -2198,7 +2227,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2220,7 +2250,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2236,7 +2267,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyRateplansResponse>} - The async response
@@ -2253,7 +2285,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2275,7 +2308,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2291,7 +2325,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyReservationsResponse>} - The async response
@@ -2308,7 +2343,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2330,7 +2366,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2346,7 +2383,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyResidentsResponse>} - The async response
@@ -2363,7 +2401,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2385,7 +2424,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2401,7 +2441,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyReviewsResponse>} - The async response
@@ -2418,7 +2459,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2440,7 +2482,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2456,7 +2499,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyUnitsResponse>} - The async response
@@ -2473,7 +2517,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2495,7 +2540,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2511,7 +2557,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyUnittypesResponse>} - The async response
@@ -2528,7 +2575,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2550,7 +2598,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @return The async call builder
      */
@@ -2566,7 +2615,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<ListPropertyWorkordersResponse>} - The async response
@@ -2583,7 +2633,8 @@ public class AsyncProperty {
      * integration). Use `fields` to return only the fields you need and reduce the response size.
      * 
      * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
-     * Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

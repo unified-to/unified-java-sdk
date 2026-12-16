@@ -51,7 +51,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-01-04T10:37:56.894Z"))
                     .description("Exempt (0%)")
                     .effectiveRate(0d)
-                    .id("54e93314-c38c-4fd6-8b7a-78ebb5450bb4")
+                    .id("259aad11-25cf-44ca-8623-d92a65cd552c")
                     .isActive(false)
                     .isCompound(false)
                     .metadata(List.of())
@@ -60,7 +60,7 @@ public class Application {
                     .region("FL")
                     .totalRate(0d)
                     .type(AccountingTaxrateType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2020-02-14T02:16:25.769Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-02-14T02:40:28.918Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -152,7 +152,7 @@ public class Application {
 
 ## listAccountingTaxrates
 
-Returns a list of AccountingTaxrates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingTaxrates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -247,7 +247,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-01-04T10:37:56.894Z"))
                     .description("Exempt (0%)")
                     .effectiveRate(0d)
-                    .id("843b4f50-f615-459e-880f-ec43fd4c5143")
+                    .id("7b299cae-ac70-467b-b0b1-c13ca036bc81")
                     .isActive(false)
                     .isCompound(false)
                     .metadata(List.of())
@@ -256,7 +256,7 @@ public class Application {
                     .region("FL")
                     .totalRate(0d)
                     .type(AccountingTaxrateType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2020-02-14T02:16:25.769Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-02-14T02:40:28.918Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -385,7 +385,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-01-04T10:37:56.894Z"))
                     .description("Exempt (0%)")
                     .effectiveRate(0d)
-                    .id("843b4f50-f615-459e-880f-ec43fd4c5143")
+                    .id("7b299cae-ac70-467b-b0b1-c13ca036bc81")
                     .isActive(false)
                     .isCompound(false)
                     .metadata(List.of())
@@ -394,7 +394,7 @@ public class Application {
                     .region("FL")
                     .totalRate(0d)
                     .type(AccountingTaxrateType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2020-02-14T02:16:25.769Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-02-14T02:40:28.918Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

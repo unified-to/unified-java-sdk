@@ -51,17 +51,17 @@ public class Application {
                     .dockerfile("FROM ubuntu:24.04\nRUN apt-get update")
                     .gpuCount(2d)
                     .gpuModel(ComputeTemplateGpuModel.NVIDIA_GH200)
-                    .id("87326c00-9137-481a-8c02-20332c19fca9")
+                    .id("d254eacb-a300-48a9-9626-01fa3673a098")
                     .image("jaunty-tarragon/demum:5.2")
                     .isPublic(false)
-                    .lastUsedAt(OffsetDateTime.parse("2026-05-09T01:23:32.991Z"))
+                    .lastUsedAt(OffsetDateTime.parse("2026-05-09T22:27:05.567Z"))
                     .memoryMb(8192d)
                     .metadata(List.of())
                     .name("online-matrix")
                     .ports(List.of(
                         8080d))
                     .status(ComputeTemplateStatus.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2025-03-14T09:10:32.699Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-03-14T22:40:07.973Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -269,7 +269,7 @@ public class Application {
 
 ## listComputeTemplates
 
-Returns a list of ComputeTemplates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ComputeTemplates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -326,7 +326,7 @@ public class Application {
 
 ## listPrintingTemplates
 
-Returns a list of PrintingTemplates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PrintingTemplates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -383,7 +383,7 @@ public class Application {
 
 ## listSigningTemplates
 
-Returns a list of SigningTemplates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of SigningTemplates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -474,17 +474,17 @@ public class Application {
                     .dockerfile("FROM ubuntu:24.04\nRUN apt-get update")
                     .gpuCount(2d)
                     .gpuModel(ComputeTemplateGpuModel.NVIDIA_GH200)
-                    .id("39a5471e-278a-4278-9b00-93c4e8c24cf7")
+                    .id("18a7fc1d-e910-48a9-8480-94aaeba0a7c3")
                     .image("jaunty-tarragon/demum:5.2")
                     .isPublic(false)
-                    .lastUsedAt(OffsetDateTime.parse("2026-05-09T01:23:32.996Z"))
+                    .lastUsedAt(OffsetDateTime.parse("2026-05-09T22:27:05.577Z"))
                     .memoryMb(8192d)
                     .metadata(List.of())
                     .name("online-matrix")
                     .ports(List.of(
                         8080d))
                     .status(ComputeTemplateStatus.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2025-03-14T09:10:32.703Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-03-14T22:40:07.979Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -609,17 +609,17 @@ public class Application {
                     .dockerfile("FROM ubuntu:24.04\nRUN apt-get update")
                     .gpuCount(2d)
                     .gpuModel(ComputeTemplateGpuModel.NVIDIA_GH200)
-                    .id("39a5471e-278a-4278-9b00-93c4e8c24cf7")
+                    .id("18a7fc1d-e910-48a9-8480-94aaeba0a7c3")
                     .image("jaunty-tarragon/demum:5.2")
                     .isPublic(false)
-                    .lastUsedAt(OffsetDateTime.parse("2026-05-09T01:23:32.996Z"))
+                    .lastUsedAt(OffsetDateTime.parse("2026-05-09T22:27:05.577Z"))
                     .memoryMb(8192d)
                     .metadata(List.of())
                     .name("online-matrix")
                     .ports(List.of(
                         8080d))
                     .status(ComputeTemplateStatus.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2025-03-14T09:10:32.703Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-03-14T22:40:07.979Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

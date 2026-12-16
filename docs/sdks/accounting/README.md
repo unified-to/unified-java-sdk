@@ -178,7 +178,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("67b19629-ac2b-4e79-b2fc-5c4ed0832ca9")
+                    .id("6476382c-7701-47f0-bb3d-da13f79eaae1")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -190,7 +190,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-20T20:29:32.892Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-21T02:51:02.071Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -260,12 +260,12 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-10-31T16:42:19.277Z"))
                     .currency("AUD")
                     .feedStartAt(OffsetDateTime.parse("2022-10-31T16:42:19.277Z"))
-                    .id("9c22e1b7-27e3-45c9-9350-ae1374bed166")
+                    .id("eace3ae1-923c-43a4-badf-b41adaabeb93")
                     .metadata(List.of())
                     .name("Kirlin - Rowe Checking")
                     .routingNumber("104153154")
                     .status(AccountingBankfeedaccountStatus.ACTIVE)
-                    .updatedAt(OffsetDateTime.parse("2024-05-14T06:28:28.669Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-14T15:47:23.925Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -333,15 +333,15 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-24T23:41:08.374Z"))
                     .currency("CAD")
                     .description("deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.")
-                    .id("293b77e0-222b-45dd-b4c4-6d88d4c7b89c")
+                    .id("1db3d2b9-aeac-4627-8e6b-e0ccf00647f7")
                     .isPending(true)
                     .merchantName("McKenzie Inc")
                     .metadata(List.of())
-                    .postedAt(OffsetDateTime.parse("2025-05-21T12:17:04.376Z"))
+                    .postedAt(OffsetDateTime.parse("2025-05-22T05:00:06.993Z"))
                     .reference("09339705")
-                    .transactionAt(OffsetDateTime.parse("2022-08-03T12:33:08.734Z"))
+                    .transactionAt(OffsetDateTime.parse("2022-08-03T14:27:31.340Z"))
                     .type(AccountingBankfeedtransactionType.CREDIT)
-                    .updatedAt(OffsetDateTime.parse("2022-05-27T01:53:35.165Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-05-27T02:48:26.850Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -406,13 +406,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://mixed-flame.biz")
-                            .id("6876f6d7-39a2-4a87-9d72-fd71a34e7170")
+                            .id("1d674047-e9a6-4029-ae99-c4b2442e9e1f")
                             .mimeType("application/pdf")
                             .name("BILL-2466.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://minor-testimonial.biz")
-                            .id("32658062-3e31-447c-bae1-a09b1fc6d356")
+                            .id("edecf695-e548-4f16-b10b-176dfeef1103")
                             .mimeType("application/pdf")
                             .name("BILL-2466-1.pdf")
                             .build()))
@@ -424,7 +424,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2019-09-07T23:03:14.104Z"))
                     .extendedNotes(List.of())
-                    .id("33301462-3c2c-46bd-a4b9-d485ee60d600")
+                    .id("968d0232-7e3a-4b53-98e3-5da862f253a7")
                     .issuedAt(OffsetDateTime.parse("2019-08-08T23:03:14.104Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -441,7 +441,7 @@ public class Application {
                     .taxAmount(0d)
                     .term(Term.NET90)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2020-06-07T07:40:05.949Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-06-07T10:26:17.966Z"))
                     .url("https://utilized-partridge.info/bills/BILL-2466")
                     .build())
                 .connectionId("<id>")
@@ -507,11 +507,11 @@ public class Application {
                 .accountingCategory(AccountingCategory.builder()
                     .createdAt(OffsetDateTime.parse("2023-05-30T12:29:04.257Z"))
                     .description("Labore basium corrumpo crinis ars subito pecto.")
-                    .id("c1538ad4-6f27-4570-8c8d-53c572f05806")
+                    .id("de84c0ac-4f4f-4d40-8f8b-e2bc528f2bfb")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Automotive")
-                    .updatedAt(OffsetDateTime.parse("2025-10-18T11:28:46.048Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-19T04:19:45.657Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -596,7 +596,7 @@ public class Application {
                             .type(AccountingEmailType.OTHER)
                             .build()))
                     .firstName("Michele")
-                    .id("4927825f-c20a-4b86-b135-645c23c06284")
+                    .id("9704fd12-d53c-448a-87d1-550cd94c0bb7")
                     .identification("508720595")
                     .isActive(true)
                     .isCustomer(true)
@@ -608,7 +608,7 @@ public class Application {
                         AccountingContactPaymentMethod.builder()
                             .type(AccountingContactPaymentMethodType.CARD)
                             .default_(true)
-                            .id("200ba473-186b-4207-8bad-278b1e951859")
+                            .id("4a833223-1731-497a-ac54-38cd60d81691")
                             .name("Visa 5318")
                             .build()))
                     .portalUrl("https://ricellc.com/billing")
@@ -628,7 +628,7 @@ public class Application {
                             .telephone("(217) 260-4409")
                             .type(AccountingTelephoneType.FAX)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2024-01-13T16:49:01.217Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-01-14T04:08:03.739Z"))
                     .website("https://ricellc.com")
                     .build())
                 .connectionId("<id>")
@@ -698,7 +698,7 @@ public class Application {
                     .creditmemoNumber("CM-99537")
                     .currency("AUD")
                     .discountAmount(0d)
-                    .id("b83a287c-cf87-4221-b095-3a93d860a759")
+                    .id("838c0dab-363d-44e1-9374-09d596d6357f")
                     .issuedAt(OffsetDateTime.parse("2023-09-20T01:47:01.571Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -708,7 +708,7 @@ public class Application {
                     .status(AccountingCreditmemoStatus.AUTHORIZED)
                     .taxAmount(0d)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2025-10-16T12:06:59.429Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-17T04:08:50.045Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -773,13 +773,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://avaricious-larva.biz")
-                            .id("5bc3dd6d-9006-442e-8245-406d56771daa")
+                            .id("21eff2da-93d9-4b0e-b0b9-872a7c7b8648")
                             .mimeType("application/pdf")
                             .name("receipt-9696.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://precious-comparison.net/")
-                            .id("0873359d-b5eb-4058-8571-c2d391e3bd92")
+                            .id("b3528403-8be5-4c0a-810c-e0ea2752a140")
                             .mimeType("application/pdf")
                             .name("receipt-9696-1.pdf")
                             .build()))
@@ -787,10 +787,10 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-06-11T03:39:37.305Z"))
                     .currency("GBP")
                     .externalNumber("EXP-38303")
-                    .id("966ec377-40c4-46c4-a384-2bec1c5975f7")
+                    .id("21c7d703-2365-446d-a5cb-78692c135e8f")
                     .lineitems(List.of(
                         AccountingLineitem.builder()
-                            .id("94254aee-c93a-4bc7-8b01-5287292c4117")
+                            .id("64b6ecc0-f980-40d0-8368-f8d740902887")
                             .itemName("Client dinner")
                             .taxAmount(0d)
                             .totalAmount(364.74)
@@ -798,7 +798,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("20ed59b7-f5a6-4433-8d1c-793673a16bb1")
+                            .id("b65139c8-b814-417c-a86f-2bdb9425f88b")
                             .itemName("Client dinner")
                             .taxAmount(0d)
                             .totalAmount(258.35)
@@ -806,7 +806,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("9766b3e2-20ee-4da4-a216-525f87f0e3ac")
+                            .id("8acc2416-d220-4938-925f-cb31f2d47ecc")
                             .itemName("Conference ticket")
                             .notes("Sint spiculum carcer ago charisma.")
                             .taxAmount(0d)
@@ -815,7 +815,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("db6f74a1-90d5-44fb-93ce-5805238df91c")
+                            .id("55570d5d-5630-4a5a-b7a5-ef8f1a444979")
                             .itemName("Hotel")
                             .taxAmount(0d)
                             .totalAmount(157.04)
@@ -823,7 +823,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("a3301b76-5bf5-415d-a236-6e1f074ab82f")
+                            .id("fc2ec290-a4e4-4b85-b860-33f507cab908")
                             .itemName("Hotel")
                             .taxAmount(0d)
                             .totalAmount(164.02)
@@ -838,7 +838,7 @@ public class Application {
                     .taxAmount(0d)
                     .totalAmount(972.29)
                     .type(AccountingExpenseType.COMPANY)
-                    .updatedAt(OffsetDateTime.parse("2020-09-04T06:26:08.639Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-09-04T07:19:51.964Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -900,16 +900,16 @@ public class Application {
 
         CreateAccountingExpensereportRequest req = CreateAccountingExpensereportRequest.builder()
                 .accountingExpensereport(AccountingExpensereport.builder()
-                    .approvedAt(OffsetDateTime.parse("2021-04-27T02:57:41.495Z"))
+                    .approvedAt(OffsetDateTime.parse("2021-04-27T06:26:44.651Z"))
                     .attachments(List.of())
                     .categoryIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .currency("GBP")
                     .externalNumber("ER-31240")
-                    .id("8fca1bd8-196b-4988-af08-c0d529aa4f20")
+                    .id("152f600b-8d4e-4bb6-9e9f-c5d25fe6da9f")
                     .lineitems(List.of(
                         AccountingLineitem.builder()
-                            .id("7e8131a0-445d-4b9d-ae5a-96fb2dee7d72")
+                            .id("2d859708-1176-43b5-a299-3eea4f442a5d")
                             .itemName("Conference ticket")
                             .taxAmount(0d)
                             .totalAmount(39.9)
@@ -917,7 +917,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("61cf6f75-a5ae-4712-90ef-2c5b15c76c11")
+                            .id("2456b16a-e5f6-4928-8e1f-dccd85e551b7")
                             .itemName("Flight")
                             .notes("Aliquam soluta omnis dolor.")
                             .taxAmount(0d)
@@ -926,7 +926,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("cc70b82c-f8ae-4bbe-acce-0e495fad81cf")
+                            .id("4f1d5135-3ba7-4acd-a68d-3ee214b9cd07")
                             .itemName("Client dinner")
                             .notes("Altus caveo capio.")
                             .taxAmount(0d)
@@ -935,7 +935,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("92d53c25-4198-4e1c-bd2b-c19d98f1f20e")
+                            .id("ddfe390f-ad3c-4e4e-8509-e0a15da30b83")
                             .itemName("Flight")
                             .taxAmount(0d)
                             .totalAmount(445.27)
@@ -946,11 +946,11 @@ public class Application {
                     .name("Jamil Christiansen - October expenses")
                     .postedAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .reimbursedAmount(908.46)
-                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T02:57:41.495Z"))
+                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T06:26:44.651Z"))
                     .status(AccountingExpensereportStatus.PAID)
                     .taxAmount(0d)
                     .totalAmount(908.46)
-                    .updatedAt(OffsetDateTime.parse("2021-04-27T02:57:41.495Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-27T06:26:44.651Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1015,13 +1015,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://simplistic-translation.com")
-                            .id("1cc4c6ef-6aa1-42fe-9138-3e489ce313a7")
+                            .id("13544d8a-112d-40be-90b5-68527b1468d6")
                             .mimeType("application/pdf")
                             .name("INV-77705.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://squiggly-amnesty.name/")
-                            .id("60f711da-5927-4c07-8d29-4ab0a915eda4")
+                            .id("3bc3d32b-2b8f-4979-9944-9c1cabb8730f")
                             .mimeType("application/pdf")
                             .name("INV-77705-1.pdf")
                             .build()))
@@ -1032,7 +1032,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2022-12-07T14:17:29.587Z"))
                     .extendedNotes(List.of())
-                    .id("df65066c-df35-4d9d-9bc6-8df2d7b789c8")
+                    .id("c50e968b-8a22-4cd4-8712-32e2b9cbc400")
                     .invoiceNumber("INV-77705")
                     .isInclusiveOfTax(false)
                     .issuedAt(OffsetDateTime.parse("2022-11-07T14:17:29.587Z"))
@@ -1051,7 +1051,7 @@ public class Application {
                     .term(AccountingInvoiceTerm.NET25)
                     .totalAmount(0d)
                     .type(AccountingInvoiceType.INVOICE)
-                    .updatedAt(OffsetDateTime.parse("2026-06-10T13:31:08.276Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-11T11:24:15.458Z"))
                     .url("https://helpful-exterior.com/invoices/INV-77705")
                     .build())
                 .connectionId("<id>")
@@ -1119,16 +1119,16 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-02-20T15:14:55.881Z"))
                     .currency("CAD")
                     .description("Constans adipisci.")
-                    .id("9a4ca356-3e4a-4199-b18e-5e74b516ba0e")
+                    .id("838e122d-a7da-4d62-986d-4fde8b3db2d6")
                     .isInclusiveOfTax(true)
                     .lineitems(List.of())
                     .metadata(List.of())
-                    .postedAt(OffsetDateTime.parse("2023-12-06T23:42:18.486Z"))
+                    .postedAt(OffsetDateTime.parse("2023-12-07T13:37:31.308Z"))
                     .reference("JE-78884")
                     .source("crustulum")
                     .status(AccountingJournalStatus.VOID)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2022-01-26T09:08:30.107Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-01-26T16:13:59.281Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1202,7 +1202,7 @@ public class Application {
                         .build())
                     .createdAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
                     .currency("GBP")
-                    .id("e1024906-a784-42d9-a7b9-8be15e7f4b3c")
+                    .id("67a20c45-f4a1-457d-a57c-409901d8421d")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .postedAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
@@ -1217,7 +1217,7 @@ public class Application {
                     .status(AccountingOrderStatus.AUTHORIZED)
                     .totalAmount(0d)
                     .type(AccountingOrderType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2022-02-19T14:38:59.803Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-02-19T19:48:09.518Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1288,12 +1288,12 @@ public class Application {
                     .discountPercent(5d)
                     .dueDays(57d)
                     .dueNextMonthDays(9d)
-                    .id("ef8d3c22-3ac5-48e4-b5fa-06a883af5e22")
+                    .id("1ad675b1-11d3-4d57-ab64-68e971c69f22")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Net 30")
                     .type(AccountingPaymenttermType.NET15)
-                    .updatedAt(OffsetDateTime.parse("2026-02-24T00:49:40.692Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-02-24T22:03:05.945Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1428,7 +1428,7 @@ public class Application {
                     .categoryIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-12-12T07:17:47.021Z"))
                     .currency("EUR")
-                    .id("00893fd2-cd20-4a3f-8139-de3d5b2825c4")
+                    .id("3560ecb6-0d10-4d1c-a516-9785b8c4bf77")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .postedAt(OffsetDateTime.parse("2020-12-12T07:17:47.021Z"))
@@ -1442,7 +1442,7 @@ public class Application {
                         .build())
                     .status(AccountingPurchaseorderStatus.SUBMITTED)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2021-08-17T11:00:35.380Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-08-17T13:50:21.920Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1575,13 +1575,13 @@ public class Application {
                         .regionCode("MT")
                         .build())
                     .categoryIds(List.of())
-                    .closedAt(OffsetDateTime.parse("2023-04-08T04:22:02.627Z"))
+                    .closedAt(OffsetDateTime.parse("2023-04-08T10:35:05.948Z"))
                     .createdAt(OffsetDateTime.parse("2022-01-17T16:11:50.310Z"))
                     .currency("USD")
                     .discountAmount(0d)
                     .fees(List.of())
                     .fulfillmentType(FulfillmentType.OTHER)
-                    .id("65bdbc9c-0624-4722-a9f0-22677aaa1dd8")
+                    .id("f0658ba0-00c3-4d30-a181-10ba21e33586")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .orderNumber("832663")
@@ -1604,7 +1604,7 @@ public class Application {
                     .taxAmount(0d)
                     .tipAmount(0d)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-04-08T04:22:02.627Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-04-08T10:35:05.948Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1676,7 +1676,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-01-04T10:37:56.894Z"))
                     .description("Exempt (0%)")
                     .effectiveRate(0d)
-                    .id("54e93314-c38c-4fd6-8b7a-78ebb5450bb4")
+                    .id("259aad11-25cf-44ca-8623-d92a65cd552c")
                     .isActive(false)
                     .isCompound(false)
                     .metadata(List.of())
@@ -1685,7 +1685,7 @@ public class Application {
                     .region("FL")
                     .totalRate(0d)
                     .type(AccountingTaxrateType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2020-02-14T02:16:25.769Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-02-14T02:40:28.918Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1748,12 +1748,12 @@ public class Application {
         CreateAccountingTransactionRequest req = CreateAccountingTransactionRequest.builder()
                 .accountingTransaction(AccountingTransaction.builder()
                     .createdAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .id("108c3f54-fac1-466a-b8f2-b13eb2b9aee1")
+                    .id("cc7c80b1-e08c-4ad7-9d72-7f30f77aeedf")
                     .lineitems(List.of(
                         AccountingTransactionLineItem.builder()
                             .categoryIds(List.of())
                             .description("The Wilma Car is the latest in a series of beneficial products from Fritsch Group")
-                            .id("f7fc7f42-e27b-4674-868c-a8d8b1385674")
+                            .id("a8128f50-3f9a-423f-83bf-7772c9d29a5b")
                             .name("Table")
                             .totalAmount(10184d)
                             .unitAmount(536d)
@@ -1765,7 +1765,7 @@ public class Application {
                     .taxAmount(0d)
                     .totalAmount(10184d)
                     .transactionAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .updatedAt(OffsetDateTime.parse("2019-10-14T15:42:50.823Z"))
+                    .updatedAt(OffsetDateTime.parse("2019-10-14T15:53:45.251Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1831,7 +1831,7 @@ public class Application {
                     .balanceAmount(0d)
                     .createdAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .currency("USD")
-                    .id("3a6dc6e6-36cb-4425-ab37-4b3805ce7951")
+                    .id("971a6be8-c2b5-4699-bec7-8c786f077c7c")
                     .issuedAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -1839,7 +1839,7 @@ public class Application {
                     .postedAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .status(AccountingVendorcreditStatus.AUTHORIZED)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-10-10T08:15:52.913Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-10T11:34:46.712Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3557,7 +3557,7 @@ public class Application {
 
 ## listAccountingAccounts
 
-Returns a list of AccountingAccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingAccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3614,7 +3614,7 @@ public class Application {
 
 ## listAccountingAgedpayables
 
-Returns a list of AccountingAgedpayables. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingAgedpayables. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3671,7 +3671,7 @@ public class Application {
 
 ## listAccountingAgedreceivables
 
-Returns a list of AccountingAgedreceivables. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingAgedreceivables. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3728,7 +3728,7 @@ public class Application {
 
 ## listAccountingBalancesheets
 
-Returns a list of AccountingBalancesheets. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingBalancesheets. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3785,7 +3785,7 @@ public class Application {
 
 ## listAccountingBankfeedaccounts
 
-Returns a list of AccountingBankfeedaccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingBankfeedaccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3842,7 +3842,7 @@ public class Application {
 
 ## listAccountingBankfeedtransactions
 
-Returns a list of AccountingBankfeedtransactions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingBankfeedtransactions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3899,7 +3899,7 @@ public class Application {
 
 ## listAccountingBills
 
-Returns a list of AccountingBills. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingBills. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3956,7 +3956,7 @@ public class Application {
 
 ## listAccountingCashflows
 
-Returns a list of AccountingCashflows. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingCashflows. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4013,7 +4013,7 @@ public class Application {
 
 ## listAccountingCategories
 
-Returns a list of AccountingCategories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingCategories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4070,7 +4070,7 @@ public class Application {
 
 ## listAccountingContacts
 
-Returns a list of AccountingContacts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingContacts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4127,7 +4127,7 @@ public class Application {
 
 ## listAccountingCreditmemoes
 
-Returns a list of AccountingCreditmemoes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingCreditmemoes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4184,7 +4184,7 @@ public class Application {
 
 ## listAccountingExpensereports
 
-Returns a list of AccountingExpensereports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingExpensereports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4241,7 +4241,7 @@ public class Application {
 
 ## listAccountingExpenses
 
-Returns a list of AccountingExpenses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingExpenses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4298,7 +4298,7 @@ public class Application {
 
 ## listAccountingInvoices
 
-Returns a list of AccountingInvoices. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingInvoices. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4355,7 +4355,7 @@ public class Application {
 
 ## listAccountingJournals
 
-Returns a list of AccountingJournals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingJournals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4412,7 +4412,7 @@ public class Application {
 
 ## ~~listAccountingOrders~~
 
-Returns a list of AccountingOrders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingOrders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -4471,7 +4471,7 @@ public class Application {
 
 ## listAccountingOrganizations
 
-Returns a list of AccountingOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4528,7 +4528,7 @@ public class Application {
 
 ## listAccountingPaymentterms
 
-Returns a list of AccountingPaymentterms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingPaymentterms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4585,7 +4585,7 @@ public class Application {
 
 ## listAccountingProfitlosses
 
-Returns a list of AccountingProfitlosses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingProfitlosses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4642,7 +4642,7 @@ public class Application {
 
 ## listAccountingProjects
 
-Returns a list of AccountingProjects. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingProjects. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4699,7 +4699,7 @@ public class Application {
 
 ## listAccountingPurchaseorders
 
-Returns a list of AccountingPurchaseorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingPurchaseorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4756,7 +4756,7 @@ public class Application {
 
 ## listAccountingPurchasereceipts
 
-Returns a list of AccountingPurchasereceipts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingPurchasereceipts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4813,7 +4813,7 @@ public class Application {
 
 ## listAccountingQuotes
 
-Returns a list of AccountingQuotes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingQuotes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4870,7 +4870,7 @@ public class Application {
 
 ## listAccountingSalesorders
 
-Returns a list of AccountingSalesorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingSalesorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4927,7 +4927,7 @@ public class Application {
 
 ## listAccountingSalesreceipts
 
-Returns a list of AccountingSalesreceipts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingSalesreceipts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4984,7 +4984,7 @@ public class Application {
 
 ## listAccountingTaxrates
 
-Returns a list of AccountingTaxrates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingTaxrates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -5041,7 +5041,7 @@ public class Application {
 
 ## listAccountingTransactions
 
-Returns a list of AccountingTransactions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingTransactions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -5098,7 +5098,7 @@ public class Application {
 
 ## listAccountingTrialbalances
 
-Returns a list of AccountingTrialbalances. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingTrialbalances. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -5155,7 +5155,7 @@ public class Application {
 
 ## listAccountingVendorcredits
 
-Returns a list of AccountingVendorcredits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingVendorcredits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -5245,7 +5245,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("1b66ba7a-0287-4765-86a7-c98f2872cb31")
+                    .id("699416e1-53c7-44c7-bd7a-9f1747a61f6c")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -5257,7 +5257,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-20T20:29:32.894Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-21T02:51:02.072Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5328,12 +5328,12 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-10-31T16:42:19.277Z"))
                     .currency("AUD")
                     .feedStartAt(OffsetDateTime.parse("2022-10-31T16:42:19.277Z"))
-                    .id("31d97e3a-4712-4153-a844-cb77e36db67f")
+                    .id("6321da1c-184f-4201-8011-2a94d854aec8")
                     .metadata(List.of())
                     .name("Kirlin - Rowe Checking")
                     .routingNumber("104153154")
                     .status(AccountingBankfeedaccountStatus.ACTIVE)
-                    .updatedAt(OffsetDateTime.parse("2024-05-14T06:28:28.670Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-14T15:47:23.928Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5402,15 +5402,15 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-24T23:41:08.374Z"))
                     .currency("CAD")
                     .description("deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.")
-                    .id("e2e41a97-9a44-4f8a-a5dc-398041dae638")
+                    .id("62b1074b-cf67-45c0-8f18-08cf81252767")
                     .isPending(true)
                     .merchantName("McKenzie Inc")
                     .metadata(List.of())
-                    .postedAt(OffsetDateTime.parse("2025-05-21T12:17:04.381Z"))
+                    .postedAt(OffsetDateTime.parse("2025-05-22T05:00:06.997Z"))
                     .reference("09339705")
-                    .transactionAt(OffsetDateTime.parse("2022-08-03T12:33:08.735Z"))
+                    .transactionAt(OffsetDateTime.parse("2022-08-03T14:27:31.341Z"))
                     .type(AccountingBankfeedtransactionType.CREDIT)
-                    .updatedAt(OffsetDateTime.parse("2022-05-27T01:53:35.165Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-05-27T02:48:26.850Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5476,13 +5476,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://mixed-flame.biz")
-                            .id("f8b06bf2-304c-47de-9fa0-32a254b96552")
+                            .id("2336104b-e7cb-44d4-85cf-71792b40f4c4")
                             .mimeType("application/pdf")
                             .name("BILL-2466.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://minor-testimonial.biz")
-                            .id("914d419d-6255-4405-86be-ee727e05be45")
+                            .id("f2128fbd-f831-4fee-a67f-42c728105581")
                             .mimeType("application/pdf")
                             .name("BILL-2466-1.pdf")
                             .build()))
@@ -5494,7 +5494,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2019-09-07T23:03:14.104Z"))
                     .extendedNotes(List.of())
-                    .id("ebdc1f76-75fc-49d5-80d2-d9a6471f8fc0")
+                    .id("d14151ea-aba7-44bd-aa89-81bebcd3d8a6")
                     .issuedAt(OffsetDateTime.parse("2019-08-08T23:03:14.104Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -5511,7 +5511,7 @@ public class Application {
                     .taxAmount(0d)
                     .term(Term.NET90)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2020-06-07T07:40:05.951Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-06-07T10:26:17.968Z"))
                     .url("https://utilized-partridge.info/bills/BILL-2466")
                     .build())
                 .connectionId("<id>")
@@ -5578,11 +5578,11 @@ public class Application {
                 .accountingCategory(AccountingCategory.builder()
                     .createdAt(OffsetDateTime.parse("2023-05-30T12:29:04.257Z"))
                     .description("Labore basium corrumpo crinis ars subito pecto.")
-                    .id("20bccf09-5e0e-419e-8cf8-87fa078645f2")
+                    .id("4e49a6bf-7964-471e-bf2a-3d8d7aeeb176")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Automotive")
-                    .updatedAt(OffsetDateTime.parse("2025-10-18T11:28:46.052Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-19T04:19:45.660Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5668,7 +5668,7 @@ public class Application {
                             .type(AccountingEmailType.OTHER)
                             .build()))
                     .firstName("Michele")
-                    .id("669f94a9-6c77-4253-b859-c743b18a01ba")
+                    .id("130c5f64-f0a0-41bc-9dfa-a01d4396b253")
                     .identification("508720595")
                     .isActive(true)
                     .isCustomer(true)
@@ -5680,7 +5680,7 @@ public class Application {
                         AccountingContactPaymentMethod.builder()
                             .type(AccountingContactPaymentMethodType.CARD)
                             .default_(true)
-                            .id("ed4d1068-0e3e-4921-ac41-f3ff9a8e97ab")
+                            .id("e46e75af-7549-4348-9e0d-d241ce5450a0")
                             .name("Visa 5318")
                             .build()))
                     .portalUrl("https://ricellc.com/billing")
@@ -5700,7 +5700,7 @@ public class Application {
                             .telephone("(217) 260-4409")
                             .type(AccountingTelephoneType.FAX)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2024-01-13T16:49:01.226Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-01-14T04:08:03.746Z"))
                     .website("https://ricellc.com")
                     .build())
                 .connectionId("<id>")
@@ -5771,7 +5771,7 @@ public class Application {
                     .creditmemoNumber("CM-99537")
                     .currency("AUD")
                     .discountAmount(0d)
-                    .id("17f13c8f-7bb1-406f-8726-1595e33ebd2c")
+                    .id("64a0d8ae-3990-4ab6-9cac-fa4426e69249")
                     .issuedAt(OffsetDateTime.parse("2023-09-20T01:47:01.571Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -5781,7 +5781,7 @@ public class Application {
                     .status(AccountingCreditmemoStatus.AUTHORIZED)
                     .taxAmount(0d)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2025-10-16T12:06:59.439Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-17T04:08:50.056Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5847,13 +5847,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://avaricious-larva.biz")
-                            .id("c3eba925-a9fb-4128-95a6-2d5edc519962")
+                            .id("250f5754-a1e4-4b57-8bb5-b9132123ed4b")
                             .mimeType("application/pdf")
                             .name("receipt-9696.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://precious-comparison.net/")
-                            .id("b04ffff4-45e6-4af1-8670-fbf3578db6ba")
+                            .id("c84acd2b-c4d9-4d41-a579-a1467db5e737")
                             .mimeType("application/pdf")
                             .name("receipt-9696-1.pdf")
                             .build()))
@@ -5861,10 +5861,10 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-06-11T03:39:37.305Z"))
                     .currency("GBP")
                     .externalNumber("EXP-38303")
-                    .id("2366a73a-8c34-471e-847a-599cbb0fcf11")
+                    .id("4dae02e8-6dd4-4064-ae89-27baa82a2606")
                     .lineitems(List.of(
                         AccountingLineitem.builder()
-                            .id("cad3da04-d881-4b90-9eb0-0f0b8c0f95d5")
+                            .id("41a62d4c-8464-42d6-9b1c-977b42315732")
                             .itemName("Client dinner")
                             .taxAmount(0d)
                             .totalAmount(364.74)
@@ -5872,7 +5872,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("25c65a85-9d8c-4b92-aa15-e30278eb9eb1")
+                            .id("ed967796-9878-48f8-b1a0-16e162067746")
                             .itemName("Client dinner")
                             .taxAmount(0d)
                             .totalAmount(258.35)
@@ -5880,7 +5880,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("bd7f6601-95c4-46e5-a25b-94dca3da0a2a")
+                            .id("664545b4-46db-48b7-8882-dc595f728769")
                             .itemName("Conference ticket")
                             .notes("Sint spiculum carcer ago charisma.")
                             .taxAmount(0d)
@@ -5889,7 +5889,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("49af93e4-97dc-4fb3-8e06-0caae400a1f2")
+                            .id("6a753568-50e5-423f-8107-7df30806fc5f")
                             .itemName("Hotel")
                             .taxAmount(0d)
                             .totalAmount(157.04)
@@ -5897,7 +5897,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("c364912e-7326-4922-8d0a-3c5e94e4e8cf")
+                            .id("cd436ea7-9200-4045-b941-262884fbed85")
                             .itemName("Hotel")
                             .taxAmount(0d)
                             .totalAmount(164.02)
@@ -5912,7 +5912,7 @@ public class Application {
                     .taxAmount(0d)
                     .totalAmount(972.29)
                     .type(AccountingExpenseType.COMPANY)
-                    .updatedAt(OffsetDateTime.parse("2020-09-04T06:26:08.639Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-09-04T07:19:51.965Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5975,16 +5975,16 @@ public class Application {
 
         PatchAccountingExpensereportRequest req = PatchAccountingExpensereportRequest.builder()
                 .accountingExpensereport(AccountingExpensereport.builder()
-                    .approvedAt(OffsetDateTime.parse("2021-04-27T02:57:41.497Z"))
+                    .approvedAt(OffsetDateTime.parse("2021-04-27T06:26:44.653Z"))
                     .attachments(List.of())
                     .categoryIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .currency("GBP")
                     .externalNumber("ER-31240")
-                    .id("4cf2f71d-cc55-4634-9f21-038db6489950")
+                    .id("5daafe8c-e783-4bea-8069-a7bf4812d3ed")
                     .lineitems(List.of(
                         AccountingLineitem.builder()
-                            .id("f8449be7-0498-46e3-9907-30d2daf8f009")
+                            .id("ac5c6f57-011d-4b50-bf44-bc91014a89fc")
                             .itemName("Conference ticket")
                             .taxAmount(0d)
                             .totalAmount(39.9)
@@ -5992,7 +5992,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("28b34e87-4cf1-438f-b2e0-284c0fdca1b7")
+                            .id("d1c7a9a8-d294-4499-a7d2-44dd58d40a84")
                             .itemName("Flight")
                             .notes("Aliquam soluta omnis dolor.")
                             .taxAmount(0d)
@@ -6001,7 +6001,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("d5e3873d-786a-4c1b-8e02-e4f8f078fd36")
+                            .id("5a6e8aba-08c2-444f-81bc-d5fc4493ae76")
                             .itemName("Client dinner")
                             .notes("Altus caveo capio.")
                             .taxAmount(0d)
@@ -6010,7 +6010,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("d9603e30-6997-4ba5-9333-0cc65e1bac2f")
+                            .id("9fec436c-c6b3-4c43-9350-a0d5b681565c")
                             .itemName("Flight")
                             .taxAmount(0d)
                             .totalAmount(445.27)
@@ -6021,11 +6021,11 @@ public class Application {
                     .name("Jamil Christiansen - October expenses")
                     .postedAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .reimbursedAmount(908.46)
-                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T02:57:41.497Z"))
+                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T06:26:44.653Z"))
                     .status(AccountingExpensereportStatus.PAID)
                     .taxAmount(0d)
                     .totalAmount(908.46)
-                    .updatedAt(OffsetDateTime.parse("2021-04-27T02:57:41.497Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-27T06:26:44.653Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6091,13 +6091,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://simplistic-translation.com")
-                            .id("c3135667-1240-4c3f-9721-fd22210421c1")
+                            .id("3ced96d6-043e-47bd-affe-bd83f74725b6")
                             .mimeType("application/pdf")
                             .name("INV-77705.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://squiggly-amnesty.name/")
-                            .id("38b2b74b-864c-4398-883a-b3fef7afd369")
+                            .id("10a6bc6a-2a77-4b41-aeff-ef014fe8f6f9")
                             .mimeType("application/pdf")
                             .name("INV-77705-1.pdf")
                             .build()))
@@ -6108,7 +6108,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2022-12-07T14:17:29.587Z"))
                     .extendedNotes(List.of())
-                    .id("252013a1-ecd6-4d70-b252-2f87da2d57aa")
+                    .id("c8c34978-9f5d-4075-8e0c-b269a2dcef93")
                     .invoiceNumber("INV-77705")
                     .isInclusiveOfTax(false)
                     .issuedAt(OffsetDateTime.parse("2022-11-07T14:17:29.587Z"))
@@ -6127,7 +6127,7 @@ public class Application {
                     .term(AccountingInvoiceTerm.NET25)
                     .totalAmount(0d)
                     .type(AccountingInvoiceType.INVOICE)
-                    .updatedAt(OffsetDateTime.parse("2026-06-10T13:31:08.298Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-11T11:24:15.479Z"))
                     .url("https://helpful-exterior.com/invoices/INV-77705")
                     .build())
                 .connectionId("<id>")
@@ -6196,16 +6196,16 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-02-20T15:14:55.881Z"))
                     .currency("CAD")
                     .description("Constans adipisci.")
-                    .id("6d5bb487-0882-4065-ab47-9bf85025aedd")
+                    .id("098f8883-726c-4055-a353-cae5756733e2")
                     .isInclusiveOfTax(true)
                     .lineitems(List.of())
                     .metadata(List.of())
-                    .postedAt(OffsetDateTime.parse("2023-12-06T23:42:18.492Z"))
+                    .postedAt(OffsetDateTime.parse("2023-12-07T13:37:31.315Z"))
                     .reference("JE-78884")
                     .source("crustulum")
                     .status(AccountingJournalStatus.VOID)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2022-01-26T09:08:30.110Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-01-26T16:13:59.284Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6280,7 +6280,7 @@ public class Application {
                         .build())
                     .createdAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
                     .currency("GBP")
-                    .id("26018e35-2a3d-4733-b479-8c26c56e574a")
+                    .id("4473fba0-37cc-4614-8062-8b8ca8c8d1db")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .postedAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
@@ -6295,7 +6295,7 @@ public class Application {
                     .status(AccountingOrderStatus.AUTHORIZED)
                     .totalAmount(0d)
                     .type(AccountingOrderType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2022-02-19T14:38:59.806Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-02-19T19:48:09.522Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6367,12 +6367,12 @@ public class Application {
                     .discountPercent(5d)
                     .dueDays(57d)
                     .dueNextMonthDays(9d)
-                    .id("2e7f4696-4822-44f2-8136-c463d6bcbf72")
+                    .id("a5f559e5-5de2-4eb0-8551-f28f9efcb7bd")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Net 30")
                     .type(AccountingPaymenttermType.NET15)
-                    .updatedAt(OffsetDateTime.parse("2026-02-24T00:49:40.695Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-02-24T22:03:05.950Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6509,7 +6509,7 @@ public class Application {
                     .categoryIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-12-12T07:17:47.021Z"))
                     .currency("EUR")
-                    .id("4484238c-dbdd-47b4-9ba8-c70c89c30514")
+                    .id("f99b0c07-2c58-4b79-9fd7-7542a3d4fab5")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .postedAt(OffsetDateTime.parse("2020-12-12T07:17:47.021Z"))
@@ -6523,7 +6523,7 @@ public class Application {
                         .build())
                     .status(AccountingPurchaseorderStatus.SUBMITTED)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2021-08-17T11:00:35.382Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-08-17T13:50:21.925Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6658,13 +6658,13 @@ public class Application {
                         .regionCode("MT")
                         .build())
                     .categoryIds(List.of())
-                    .closedAt(OffsetDateTime.parse("2023-04-08T04:22:02.633Z"))
+                    .closedAt(OffsetDateTime.parse("2023-04-08T10:35:05.955Z"))
                     .createdAt(OffsetDateTime.parse("2022-01-17T16:11:50.310Z"))
                     .currency("USD")
                     .discountAmount(0d)
                     .fees(List.of())
                     .fulfillmentType(FulfillmentType.OTHER)
-                    .id("d080d2f0-afc2-4017-9f77-2f2f3e4af970")
+                    .id("92c1d1d0-16a1-47ac-b39f-389514c45a37")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .orderNumber("832663")
@@ -6687,7 +6687,7 @@ public class Application {
                     .taxAmount(0d)
                     .tipAmount(0d)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-04-08T04:22:02.633Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-04-08T10:35:05.955Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6760,7 +6760,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-01-04T10:37:56.894Z"))
                     .description("Exempt (0%)")
                     .effectiveRate(0d)
-                    .id("843b4f50-f615-459e-880f-ec43fd4c5143")
+                    .id("7b299cae-ac70-467b-b0b1-c13ca036bc81")
                     .isActive(false)
                     .isCompound(false)
                     .metadata(List.of())
@@ -6769,7 +6769,7 @@ public class Application {
                     .region("FL")
                     .totalRate(0d)
                     .type(AccountingTaxrateType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2020-02-14T02:16:25.769Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-02-14T02:40:28.918Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6833,12 +6833,12 @@ public class Application {
         PatchAccountingTransactionRequest req = PatchAccountingTransactionRequest.builder()
                 .accountingTransaction(AccountingTransaction.builder()
                     .createdAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .id("9ae77985-b55d-4b3e-ad99-b1f0de9077e2")
+                    .id("7dfcffcd-98ef-47fe-9903-4338d0c8c415")
                     .lineitems(List.of(
                         AccountingTransactionLineItem.builder()
                             .categoryIds(List.of())
                             .description("The Wilma Car is the latest in a series of beneficial products from Fritsch Group")
-                            .id("aa9403b0-0430-42d7-8cc7-192301fa7c0d")
+                            .id("16c03ed8-afc6-40db-bf17-231eef6e34f9")
                             .name("Table")
                             .totalAmount(10184d)
                             .unitAmount(536d)
@@ -6850,7 +6850,7 @@ public class Application {
                     .taxAmount(0d)
                     .totalAmount(10184d)
                     .transactionAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .updatedAt(OffsetDateTime.parse("2019-10-14T15:42:50.823Z"))
+                    .updatedAt(OffsetDateTime.parse("2019-10-14T15:53:45.251Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6917,7 +6917,7 @@ public class Application {
                     .balanceAmount(0d)
                     .createdAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .currency("USD")
-                    .id("28d4f65a-b434-4808-a4f7-bd5bc08e01cb")
+                    .id("9e439437-f6bd-484a-8c46-9bbd82fa6e30")
                     .issuedAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -6925,7 +6925,7 @@ public class Application {
                     .postedAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .status(AccountingVendorcreditStatus.AUTHORIZED)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-10-10T08:15:52.914Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-10T11:34:46.714Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8115,7 +8115,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("1b66ba7a-0287-4765-86a7-c98f2872cb31")
+                    .id("699416e1-53c7-44c7-bd7a-9f1747a61f6c")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -8127,7 +8127,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-20T20:29:32.894Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-21T02:51:02.072Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8198,12 +8198,12 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-10-31T16:42:19.277Z"))
                     .currency("AUD")
                     .feedStartAt(OffsetDateTime.parse("2022-10-31T16:42:19.277Z"))
-                    .id("31d97e3a-4712-4153-a844-cb77e36db67f")
+                    .id("6321da1c-184f-4201-8011-2a94d854aec8")
                     .metadata(List.of())
                     .name("Kirlin - Rowe Checking")
                     .routingNumber("104153154")
                     .status(AccountingBankfeedaccountStatus.ACTIVE)
-                    .updatedAt(OffsetDateTime.parse("2024-05-14T06:28:28.670Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-14T15:47:23.928Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8272,15 +8272,15 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-24T23:41:08.374Z"))
                     .currency("CAD")
                     .description("deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.")
-                    .id("e2e41a97-9a44-4f8a-a5dc-398041dae638")
+                    .id("62b1074b-cf67-45c0-8f18-08cf81252767")
                     .isPending(true)
                     .merchantName("McKenzie Inc")
                     .metadata(List.of())
-                    .postedAt(OffsetDateTime.parse("2025-05-21T12:17:04.381Z"))
+                    .postedAt(OffsetDateTime.parse("2025-05-22T05:00:06.997Z"))
                     .reference("09339705")
-                    .transactionAt(OffsetDateTime.parse("2022-08-03T12:33:08.735Z"))
+                    .transactionAt(OffsetDateTime.parse("2022-08-03T14:27:31.341Z"))
                     .type(AccountingBankfeedtransactionType.CREDIT)
-                    .updatedAt(OffsetDateTime.parse("2022-05-27T01:53:35.165Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-05-27T02:48:26.850Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8346,13 +8346,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://mixed-flame.biz")
-                            .id("f8b06bf2-304c-47de-9fa0-32a254b96552")
+                            .id("2336104b-e7cb-44d4-85cf-71792b40f4c4")
                             .mimeType("application/pdf")
                             .name("BILL-2466.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://minor-testimonial.biz")
-                            .id("914d419d-6255-4405-86be-ee727e05be45")
+                            .id("f2128fbd-f831-4fee-a67f-42c728105581")
                             .mimeType("application/pdf")
                             .name("BILL-2466-1.pdf")
                             .build()))
@@ -8364,7 +8364,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2019-09-07T23:03:14.104Z"))
                     .extendedNotes(List.of())
-                    .id("ebdc1f76-75fc-49d5-80d2-d9a6471f8fc0")
+                    .id("d14151ea-aba7-44bd-aa89-81bebcd3d8a6")
                     .issuedAt(OffsetDateTime.parse("2019-08-08T23:03:14.104Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -8381,7 +8381,7 @@ public class Application {
                     .taxAmount(0d)
                     .term(Term.NET90)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2020-06-07T07:40:05.951Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-06-07T10:26:17.968Z"))
                     .url("https://utilized-partridge.info/bills/BILL-2466")
                     .build())
                 .connectionId("<id>")
@@ -8448,11 +8448,11 @@ public class Application {
                 .accountingCategory(AccountingCategory.builder()
                     .createdAt(OffsetDateTime.parse("2023-05-30T12:29:04.257Z"))
                     .description("Labore basium corrumpo crinis ars subito pecto.")
-                    .id("20bccf09-5e0e-419e-8cf8-87fa078645f2")
+                    .id("4e49a6bf-7964-471e-bf2a-3d8d7aeeb176")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Automotive")
-                    .updatedAt(OffsetDateTime.parse("2025-10-18T11:28:46.052Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-19T04:19:45.660Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8538,7 +8538,7 @@ public class Application {
                             .type(AccountingEmailType.OTHER)
                             .build()))
                     .firstName("Michele")
-                    .id("669f94a9-6c77-4253-b859-c743b18a01ba")
+                    .id("130c5f64-f0a0-41bc-9dfa-a01d4396b253")
                     .identification("508720595")
                     .isActive(true)
                     .isCustomer(true)
@@ -8550,7 +8550,7 @@ public class Application {
                         AccountingContactPaymentMethod.builder()
                             .type(AccountingContactPaymentMethodType.CARD)
                             .default_(true)
-                            .id("ed4d1068-0e3e-4921-ac41-f3ff9a8e97ab")
+                            .id("e46e75af-7549-4348-9e0d-d241ce5450a0")
                             .name("Visa 5318")
                             .build()))
                     .portalUrl("https://ricellc.com/billing")
@@ -8570,7 +8570,7 @@ public class Application {
                             .telephone("(217) 260-4409")
                             .type(AccountingTelephoneType.FAX)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2024-01-13T16:49:01.226Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-01-14T04:08:03.746Z"))
                     .website("https://ricellc.com")
                     .build())
                 .connectionId("<id>")
@@ -8641,7 +8641,7 @@ public class Application {
                     .creditmemoNumber("CM-99537")
                     .currency("AUD")
                     .discountAmount(0d)
-                    .id("17f13c8f-7bb1-406f-8726-1595e33ebd2c")
+                    .id("64a0d8ae-3990-4ab6-9cac-fa4426e69249")
                     .issuedAt(OffsetDateTime.parse("2023-09-20T01:47:01.571Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -8651,7 +8651,7 @@ public class Application {
                     .status(AccountingCreditmemoStatus.AUTHORIZED)
                     .taxAmount(0d)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2025-10-16T12:06:59.439Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-17T04:08:50.056Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8717,13 +8717,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://avaricious-larva.biz")
-                            .id("c3eba925-a9fb-4128-95a6-2d5edc519962")
+                            .id("250f5754-a1e4-4b57-8bb5-b9132123ed4b")
                             .mimeType("application/pdf")
                             .name("receipt-9696.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://precious-comparison.net/")
-                            .id("b04ffff4-45e6-4af1-8670-fbf3578db6ba")
+                            .id("c84acd2b-c4d9-4d41-a579-a1467db5e737")
                             .mimeType("application/pdf")
                             .name("receipt-9696-1.pdf")
                             .build()))
@@ -8731,10 +8731,10 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-06-11T03:39:37.305Z"))
                     .currency("GBP")
                     .externalNumber("EXP-38303")
-                    .id("2366a73a-8c34-471e-847a-599cbb0fcf11")
+                    .id("4dae02e8-6dd4-4064-ae89-27baa82a2606")
                     .lineitems(List.of(
                         AccountingLineitem.builder()
-                            .id("cad3da04-d881-4b90-9eb0-0f0b8c0f95d5")
+                            .id("41a62d4c-8464-42d6-9b1c-977b42315732")
                             .itemName("Client dinner")
                             .taxAmount(0d)
                             .totalAmount(364.74)
@@ -8742,7 +8742,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("25c65a85-9d8c-4b92-aa15-e30278eb9eb1")
+                            .id("ed967796-9878-48f8-b1a0-16e162067746")
                             .itemName("Client dinner")
                             .taxAmount(0d)
                             .totalAmount(258.35)
@@ -8750,7 +8750,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("bd7f6601-95c4-46e5-a25b-94dca3da0a2a")
+                            .id("664545b4-46db-48b7-8882-dc595f728769")
                             .itemName("Conference ticket")
                             .notes("Sint spiculum carcer ago charisma.")
                             .taxAmount(0d)
@@ -8759,7 +8759,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("49af93e4-97dc-4fb3-8e06-0caae400a1f2")
+                            .id("6a753568-50e5-423f-8107-7df30806fc5f")
                             .itemName("Hotel")
                             .taxAmount(0d)
                             .totalAmount(157.04)
@@ -8767,7 +8767,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("c364912e-7326-4922-8d0a-3c5e94e4e8cf")
+                            .id("cd436ea7-9200-4045-b941-262884fbed85")
                             .itemName("Hotel")
                             .taxAmount(0d)
                             .totalAmount(164.02)
@@ -8782,7 +8782,7 @@ public class Application {
                     .taxAmount(0d)
                     .totalAmount(972.29)
                     .type(AccountingExpenseType.COMPANY)
-                    .updatedAt(OffsetDateTime.parse("2020-09-04T06:26:08.639Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-09-04T07:19:51.965Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8845,16 +8845,16 @@ public class Application {
 
         UpdateAccountingExpensereportRequest req = UpdateAccountingExpensereportRequest.builder()
                 .accountingExpensereport(AccountingExpensereport.builder()
-                    .approvedAt(OffsetDateTime.parse("2021-04-27T02:57:41.497Z"))
+                    .approvedAt(OffsetDateTime.parse("2021-04-27T06:26:44.653Z"))
                     .attachments(List.of())
                     .categoryIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .currency("GBP")
                     .externalNumber("ER-31240")
-                    .id("4cf2f71d-cc55-4634-9f21-038db6489950")
+                    .id("5daafe8c-e783-4bea-8069-a7bf4812d3ed")
                     .lineitems(List.of(
                         AccountingLineitem.builder()
-                            .id("f8449be7-0498-46e3-9907-30d2daf8f009")
+                            .id("ac5c6f57-011d-4b50-bf44-bc91014a89fc")
                             .itemName("Conference ticket")
                             .taxAmount(0d)
                             .totalAmount(39.9)
@@ -8862,7 +8862,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("28b34e87-4cf1-438f-b2e0-284c0fdca1b7")
+                            .id("d1c7a9a8-d294-4499-a7d2-44dd58d40a84")
                             .itemName("Flight")
                             .notes("Aliquam soluta omnis dolor.")
                             .taxAmount(0d)
@@ -8871,7 +8871,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("d5e3873d-786a-4c1b-8e02-e4f8f078fd36")
+                            .id("5a6e8aba-08c2-444f-81bc-d5fc4493ae76")
                             .itemName("Client dinner")
                             .notes("Altus caveo capio.")
                             .taxAmount(0d)
@@ -8880,7 +8880,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("d9603e30-6997-4ba5-9333-0cc65e1bac2f")
+                            .id("9fec436c-c6b3-4c43-9350-a0d5b681565c")
                             .itemName("Flight")
                             .taxAmount(0d)
                             .totalAmount(445.27)
@@ -8891,11 +8891,11 @@ public class Application {
                     .name("Jamil Christiansen - October expenses")
                     .postedAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .reimbursedAmount(908.46)
-                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T02:57:41.497Z"))
+                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T06:26:44.653Z"))
                     .status(AccountingExpensereportStatus.PAID)
                     .taxAmount(0d)
                     .totalAmount(908.46)
-                    .updatedAt(OffsetDateTime.parse("2021-04-27T02:57:41.497Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-27T06:26:44.653Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8961,13 +8961,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://simplistic-translation.com")
-                            .id("c3135667-1240-4c3f-9721-fd22210421c1")
+                            .id("3ced96d6-043e-47bd-affe-bd83f74725b6")
                             .mimeType("application/pdf")
                             .name("INV-77705.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://squiggly-amnesty.name/")
-                            .id("38b2b74b-864c-4398-883a-b3fef7afd369")
+                            .id("10a6bc6a-2a77-4b41-aeff-ef014fe8f6f9")
                             .mimeType("application/pdf")
                             .name("INV-77705-1.pdf")
                             .build()))
@@ -8978,7 +8978,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2022-12-07T14:17:29.587Z"))
                     .extendedNotes(List.of())
-                    .id("252013a1-ecd6-4d70-b252-2f87da2d57aa")
+                    .id("c8c34978-9f5d-4075-8e0c-b269a2dcef93")
                     .invoiceNumber("INV-77705")
                     .isInclusiveOfTax(false)
                     .issuedAt(OffsetDateTime.parse("2022-11-07T14:17:29.587Z"))
@@ -8997,7 +8997,7 @@ public class Application {
                     .term(AccountingInvoiceTerm.NET25)
                     .totalAmount(0d)
                     .type(AccountingInvoiceType.INVOICE)
-                    .updatedAt(OffsetDateTime.parse("2026-06-10T13:31:08.298Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-11T11:24:15.479Z"))
                     .url("https://helpful-exterior.com/invoices/INV-77705")
                     .build())
                 .connectionId("<id>")
@@ -9066,16 +9066,16 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-02-20T15:14:55.881Z"))
                     .currency("CAD")
                     .description("Constans adipisci.")
-                    .id("6d5bb487-0882-4065-ab47-9bf85025aedd")
+                    .id("098f8883-726c-4055-a353-cae5756733e2")
                     .isInclusiveOfTax(true)
                     .lineitems(List.of())
                     .metadata(List.of())
-                    .postedAt(OffsetDateTime.parse("2023-12-06T23:42:18.492Z"))
+                    .postedAt(OffsetDateTime.parse("2023-12-07T13:37:31.315Z"))
                     .reference("JE-78884")
                     .source("crustulum")
                     .status(AccountingJournalStatus.VOID)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2022-01-26T09:08:30.110Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-01-26T16:13:59.284Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -9150,7 +9150,7 @@ public class Application {
                         .build())
                     .createdAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
                     .currency("GBP")
-                    .id("26018e35-2a3d-4733-b479-8c26c56e574a")
+                    .id("4473fba0-37cc-4614-8062-8b8ca8c8d1db")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .postedAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
@@ -9165,7 +9165,7 @@ public class Application {
                     .status(AccountingOrderStatus.AUTHORIZED)
                     .totalAmount(0d)
                     .type(AccountingOrderType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2022-02-19T14:38:59.806Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-02-19T19:48:09.522Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -9237,12 +9237,12 @@ public class Application {
                     .discountPercent(5d)
                     .dueDays(57d)
                     .dueNextMonthDays(9d)
-                    .id("2e7f4696-4822-44f2-8136-c463d6bcbf72")
+                    .id("a5f559e5-5de2-4eb0-8551-f28f9efcb7bd")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Net 30")
                     .type(AccountingPaymenttermType.NET15)
-                    .updatedAt(OffsetDateTime.parse("2026-02-24T00:49:40.695Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-02-24T22:03:05.950Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -9379,7 +9379,7 @@ public class Application {
                     .categoryIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-12-12T07:17:47.021Z"))
                     .currency("EUR")
-                    .id("4484238c-dbdd-47b4-9ba8-c70c89c30514")
+                    .id("f99b0c07-2c58-4b79-9fd7-7542a3d4fab5")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .postedAt(OffsetDateTime.parse("2020-12-12T07:17:47.021Z"))
@@ -9393,7 +9393,7 @@ public class Application {
                         .build())
                     .status(AccountingPurchaseorderStatus.SUBMITTED)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2021-08-17T11:00:35.382Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-08-17T13:50:21.925Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -9528,13 +9528,13 @@ public class Application {
                         .regionCode("MT")
                         .build())
                     .categoryIds(List.of())
-                    .closedAt(OffsetDateTime.parse("2023-04-08T04:22:02.633Z"))
+                    .closedAt(OffsetDateTime.parse("2023-04-08T10:35:05.955Z"))
                     .createdAt(OffsetDateTime.parse("2022-01-17T16:11:50.310Z"))
                     .currency("USD")
                     .discountAmount(0d)
                     .fees(List.of())
                     .fulfillmentType(FulfillmentType.OTHER)
-                    .id("d080d2f0-afc2-4017-9f77-2f2f3e4af970")
+                    .id("92c1d1d0-16a1-47ac-b39f-389514c45a37")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .orderNumber("832663")
@@ -9557,7 +9557,7 @@ public class Application {
                     .taxAmount(0d)
                     .tipAmount(0d)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-04-08T04:22:02.633Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-04-08T10:35:05.955Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -9630,7 +9630,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-01-04T10:37:56.894Z"))
                     .description("Exempt (0%)")
                     .effectiveRate(0d)
-                    .id("843b4f50-f615-459e-880f-ec43fd4c5143")
+                    .id("7b299cae-ac70-467b-b0b1-c13ca036bc81")
                     .isActive(false)
                     .isCompound(false)
                     .metadata(List.of())
@@ -9639,7 +9639,7 @@ public class Application {
                     .region("FL")
                     .totalRate(0d)
                     .type(AccountingTaxrateType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2020-02-14T02:16:25.769Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-02-14T02:40:28.918Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -9703,12 +9703,12 @@ public class Application {
         UpdateAccountingTransactionRequest req = UpdateAccountingTransactionRequest.builder()
                 .accountingTransaction(AccountingTransaction.builder()
                     .createdAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .id("9ae77985-b55d-4b3e-ad99-b1f0de9077e2")
+                    .id("7dfcffcd-98ef-47fe-9903-4338d0c8c415")
                     .lineitems(List.of(
                         AccountingTransactionLineItem.builder()
                             .categoryIds(List.of())
                             .description("The Wilma Car is the latest in a series of beneficial products from Fritsch Group")
-                            .id("aa9403b0-0430-42d7-8cc7-192301fa7c0d")
+                            .id("16c03ed8-afc6-40db-bf17-231eef6e34f9")
                             .name("Table")
                             .totalAmount(10184d)
                             .unitAmount(536d)
@@ -9720,7 +9720,7 @@ public class Application {
                     .taxAmount(0d)
                     .totalAmount(10184d)
                     .transactionAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .updatedAt(OffsetDateTime.parse("2019-10-14T15:42:50.823Z"))
+                    .updatedAt(OffsetDateTime.parse("2019-10-14T15:53:45.251Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -9787,7 +9787,7 @@ public class Application {
                     .balanceAmount(0d)
                     .createdAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .currency("USD")
-                    .id("28d4f65a-b434-4808-a4f7-bd5bc08e01cb")
+                    .id("9e439437-f6bd-484a-8c46-9bbd82fa6e30")
                     .issuedAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -9795,7 +9795,7 @@ public class Application {
                     .postedAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .status(AccountingVendorcreditStatus.AUTHORIZED)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-10-10T08:15:52.914Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-10T11:34:46.714Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

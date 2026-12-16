@@ -52,7 +52,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-10-22T04:25:39.825Z"))
                     .dpi(300d)
                     .height(5400d)
-                    .id("6082515e-7846-4db9-99cc-f8c5dfb3653d")
+                    .id("f2a6e3a0-6968-4c76-9571-90784e1ba0ae")
                     .metadata(List.of())
                     .mimeType("image/jpeg")
                     .name("blond-ecliptic.jpg")
@@ -126,7 +126,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-14T11:16:15.147Z"))
                     .currency("USD")
                     .discountAmount(0d)
-                    .id("b71383a4-3526-47d1-acf9-f93d89f01bb9")
+                    .id("f3d58a11-c204-451e-86ce-9c8efe7ad811")
                     .lineitems(List.of(
                         PrintingLineitem.builder()
                             .files(List.of(
@@ -173,7 +173,7 @@ public class Application {
                     .subtotalAmount(62.78)
                     .taxAmount(5.02)
                     .totalAmount(72.49)
-                    .updatedAt(OffsetDateTime.parse("2025-02-03T12:57:34.464Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-02-04T04:11:11.169Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -238,7 +238,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2019-01-02T03:42:06.944Z"))
                     .currency("USD")
                     .discountAmount(0d)
-                    .id("a55f54f1-6408-40f6-8735-a9bd8a24a2e6")
+                    .id("ef01cfd0-16c9-4561-b3e9-51f6d02199e9")
                     .lineitems(List.of(
                         PrintingLineitem.builder()
                             .files(List.of(
@@ -568,7 +568,7 @@ public class Application {
 
 ## listPrintingFiles
 
-Returns a list of PrintingFiles. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PrintingFiles. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -625,7 +625,7 @@ public class Application {
 
 ## listPrintingOrders
 
-Returns a list of PrintingOrders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PrintingOrders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -682,7 +682,7 @@ public class Application {
 
 ## listPrintingProducts
 
-Returns a list of PrintingProducts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PrintingProducts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -739,7 +739,7 @@ public class Application {
 
 ## listPrintingTemplates
 
-Returns a list of PrintingTemplates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PrintingTemplates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -827,7 +827,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-14T11:16:15.147Z"))
                     .currency("USD")
                     .discountAmount(0d)
-                    .id("a13f7aaf-d784-422f-90d9-f2c12ebedd5e")
+                    .id("4d5741af-a3e4-4b16-bc34-f5a7bfde939a")
                     .lineitems(List.of(
                         PrintingLineitem.builder()
                             .files(List.of(
@@ -874,7 +874,7 @@ public class Application {
                     .subtotalAmount(62.78)
                     .taxAmount(5.02)
                     .totalAmount(72.49)
-                    .updatedAt(OffsetDateTime.parse("2025-02-03T12:57:34.470Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-02-04T04:11:11.179Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -996,7 +996,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-14T11:16:15.147Z"))
                     .currency("USD")
                     .discountAmount(0d)
-                    .id("a13f7aaf-d784-422f-90d9-f2c12ebedd5e")
+                    .id("4d5741af-a3e4-4b16-bc34-f5a7bfde939a")
                     .lineitems(List.of(
                         PrintingLineitem.builder()
                             .files(List.of(
@@ -1043,7 +1043,7 @@ public class Application {
                     .subtotalAmount(62.78)
                     .taxAmount(5.02)
                     .totalAmount(72.49)
-                    .updatedAt(OffsetDateTime.parse("2025-02-03T12:57:34.470Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-02-04T04:11:11.179Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

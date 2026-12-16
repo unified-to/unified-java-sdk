@@ -63,7 +63,7 @@ public class Application {
                         .build())
                     .createdAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
                     .currency("GBP")
-                    .id("e1024906-a784-42d9-a7b9-8be15e7f4b3c")
+                    .id("67a20c45-f4a1-457d-a57c-409901d8421d")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .postedAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
@@ -78,7 +78,7 @@ public class Application {
                     .status(AccountingOrderStatus.AUTHORIZED)
                     .totalAmount(0d)
                     .type(AccountingOrderType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2022-02-19T14:38:59.803Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-02-19T19:48:09.518Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -143,7 +143,7 @@ public class Application {
                     .connectionId("")
                     .workspaceId("<id>")
                     .createdAt(OffsetDateTime.parse("2021-09-18T10:33:57.803Z"))
-                    .id("c5d18c1a-4658-42a8-be94-9512005322ac")
+                    .id("b18fbf70-a6f5-4bc3-bc04-e1656af153d2")
                     .metadata(List.of())
                     .parameters(List.of())
                     .profileAddresses(List.of())
@@ -168,7 +168,7 @@ public class Application {
                     .responseUrl("https://nervous-daughter.info/")
                     .status(AssessmentOrderStatus.REJECTED)
                     .targetUrl("https://idolized-suv.info")
-                    .updatedAt(OffsetDateTime.parse("2023-02-09T10:57:45.888Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-09T17:36:59.584Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -233,7 +233,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-14T11:16:15.147Z"))
                     .currency("USD")
                     .discountAmount(0d)
-                    .id("b71383a4-3526-47d1-acf9-f93d89f01bb9")
+                    .id("f3d58a11-c204-451e-86ce-9c8efe7ad811")
                     .lineitems(List.of(
                         PrintingLineitem.builder()
                             .files(List.of(
@@ -280,7 +280,7 @@ public class Application {
                     .subtotalAmount(62.78)
                     .taxAmount(5.02)
                     .totalAmount(72.49)
-                    .updatedAt(OffsetDateTime.parse("2025-02-03T12:57:34.464Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-02-04T04:11:11.169Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -490,7 +490,7 @@ public class Application {
 
 ## ~~listAccountingOrders~~
 
-Returns a list of AccountingOrders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingOrders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -549,7 +549,7 @@ public class Application {
 
 ## listPrintingOrders
 
-Returns a list of PrintingOrders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PrintingOrders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -646,7 +646,7 @@ public class Application {
                         .build())
                     .createdAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
                     .currency("GBP")
-                    .id("26018e35-2a3d-4733-b479-8c26c56e574a")
+                    .id("4473fba0-37cc-4614-8062-8b8ca8c8d1db")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .postedAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
@@ -661,7 +661,7 @@ public class Application {
                     .status(AccountingOrderStatus.AUTHORIZED)
                     .totalAmount(0d)
                     .type(AccountingOrderType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2022-02-19T14:38:59.806Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-02-19T19:48:09.522Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -727,7 +727,7 @@ public class Application {
                     .connectionId("")
                     .workspaceId("<id>")
                     .createdAt(OffsetDateTime.parse("2021-09-18T10:33:57.803Z"))
-                    .id("e9fe0ec1-42f3-48fb-8a85-413958b31abd")
+                    .id("6f8ee73d-4ecd-409d-b6fa-1d955814cadb")
                     .metadata(List.of())
                     .parameters(List.of())
                     .profileAddresses(List.of())
@@ -752,7 +752,7 @@ public class Application {
                     .responseUrl("https://nervous-daughter.info/")
                     .status(AssessmentOrderStatus.REJECTED)
                     .targetUrl("https://idolized-suv.info")
-                    .updatedAt(OffsetDateTime.parse("2023-02-09T10:57:45.891Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-09T17:36:59.588Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -818,7 +818,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-14T11:16:15.147Z"))
                     .currency("USD")
                     .discountAmount(0d)
-                    .id("a13f7aaf-d784-422f-90d9-f2c12ebedd5e")
+                    .id("4d5741af-a3e4-4b16-bc34-f5a7bfde939a")
                     .lineitems(List.of(
                         PrintingLineitem.builder()
                             .files(List.of(
@@ -865,7 +865,7 @@ public class Application {
                     .subtotalAmount(62.78)
                     .taxAmount(5.02)
                     .totalAmount(72.49)
-                    .updatedAt(OffsetDateTime.parse("2025-02-03T12:57:34.470Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-02-04T04:11:11.179Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1054,7 +1054,7 @@ public class Application {
                         .build())
                     .createdAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
                     .currency("GBP")
-                    .id("26018e35-2a3d-4733-b479-8c26c56e574a")
+                    .id("4473fba0-37cc-4614-8062-8b8ca8c8d1db")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .postedAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
@@ -1069,7 +1069,7 @@ public class Application {
                     .status(AccountingOrderStatus.AUTHORIZED)
                     .totalAmount(0d)
                     .type(AccountingOrderType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2022-02-19T14:38:59.806Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-02-19T19:48:09.522Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1135,7 +1135,7 @@ public class Application {
                     .connectionId("")
                     .workspaceId("<id>")
                     .createdAt(OffsetDateTime.parse("2021-09-18T10:33:57.803Z"))
-                    .id("e9fe0ec1-42f3-48fb-8a85-413958b31abd")
+                    .id("6f8ee73d-4ecd-409d-b6fa-1d955814cadb")
                     .metadata(List.of())
                     .parameters(List.of())
                     .profileAddresses(List.of())
@@ -1160,7 +1160,7 @@ public class Application {
                     .responseUrl("https://nervous-daughter.info/")
                     .status(AssessmentOrderStatus.REJECTED)
                     .targetUrl("https://idolized-suv.info")
-                    .updatedAt(OffsetDateTime.parse("2023-02-09T10:57:45.891Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-09T17:36:59.588Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1226,7 +1226,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-14T11:16:15.147Z"))
                     .currency("USD")
                     .discountAmount(0d)
-                    .id("a13f7aaf-d784-422f-90d9-f2c12ebedd5e")
+                    .id("4d5741af-a3e4-4b16-bc34-f5a7bfde939a")
                     .lineitems(List.of(
                         PrintingLineitem.builder()
                             .files(List.of(
@@ -1273,7 +1273,7 @@ public class Application {
                     .subtotalAmount(62.78)
                     .taxAmount(5.02)
                     .totalAmount(72.49)
-                    .updatedAt(OffsetDateTime.parse("2025-02-03T12:57:34.470Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-02-04T04:11:11.179Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

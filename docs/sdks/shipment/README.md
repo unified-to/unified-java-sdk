@@ -42,7 +42,7 @@ public class Application {
         CreateShippingShipmentRequest req = CreateShippingShipmentRequest.builder()
                 .shippingShipment(ShippingShipment.builder()
                     .createdAt(OffsetDateTime.parse("2022-09-12T03:11:28.960Z"))
-                    .id("903f84f0-e6d0-4f45-acce-747dc75140ef")
+                    .id("a98c0d6f-04fe-44c2-a12d-a90b2de3aa0c")
                     .isReturn(false)
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -52,7 +52,7 @@ public class Application {
                     .serviceCode("OVERNIGHT")
                     .shippedAt(OffsetDateTime.parse("2022-09-12T07:26:48.479Z"))
                     .status(ShippingShipmentStatus.DELIVERED)
-                    .updatedAt(OffsetDateTime.parse("2022-11-17T15:06:20.789Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-11-17T16:10:32.010Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -144,7 +144,7 @@ public class Application {
 
 ## listShippingShipments
 
-Returns a list of ShippingShipments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ShippingShipments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -230,7 +230,7 @@ public class Application {
         PatchShippingShipmentRequest req = PatchShippingShipmentRequest.builder()
                 .shippingShipment(ShippingShipment.builder()
                     .createdAt(OffsetDateTime.parse("2022-09-12T03:11:28.960Z"))
-                    .id("214aaddd-9c3b-4111-badf-7ec22996d1cb")
+                    .id("d8a124ba-f17e-45ff-a88d-d3c7ba1f01d3")
                     .isReturn(false)
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -240,7 +240,7 @@ public class Application {
                     .serviceCode("OVERNIGHT")
                     .shippedAt(OffsetDateTime.parse("2022-09-12T07:26:48.479Z"))
                     .status(ShippingShipmentStatus.DELIVERED)
-                    .updatedAt(OffsetDateTime.parse("2022-11-17T15:06:20.790Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-11-17T16:10:32.012Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -360,7 +360,7 @@ public class Application {
         UpdateShippingShipmentRequest req = UpdateShippingShipmentRequest.builder()
                 .shippingShipment(ShippingShipment.builder()
                     .createdAt(OffsetDateTime.parse("2022-09-12T03:11:28.960Z"))
-                    .id("214aaddd-9c3b-4111-badf-7ec22996d1cb")
+                    .id("d8a124ba-f17e-45ff-a88d-d3c7ba1f01d3")
                     .isReturn(false)
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -370,7 +370,7 @@ public class Application {
                     .serviceCode("OVERNIGHT")
                     .shippedAt(OffsetDateTime.parse("2022-09-12T07:26:48.479Z"))
                     .status(ShippingShipmentStatus.DELIVERED)
-                    .updatedAt(OffsetDateTime.parse("2022-11-17T15:06:20.790Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-11-17T16:10:32.012Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

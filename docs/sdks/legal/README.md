@@ -63,7 +63,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-11-08T00:41:42.356Z"))
                     .currency("GBP")
                     .description("Nihil sono villa voluptate cohibeo quas volo succurro.")
-                    .id("72f841c3-b0e5-490b-a907-959a98cbc078")
+                    .id("f200d13d-b8f1-4383-a7f8-1bfdcbe273e5")
                     .incurredAt(OffsetDateTime.parse("2020-11-08T00:41:42.356Z"))
                     .isBilled(false)
                     .metadata(List.of())
@@ -71,7 +71,7 @@ public class Application {
                     .quantity(3d)
                     .totalAmount(300d)
                     .type(LegalExpenseType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2024-05-01T06:19:28.623Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-01T20:35:08.766Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -140,11 +140,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-05-28T04:10:42.375Z"))
                     .currency("CRC")
                     .description("Arma currus curiositas utilis decor color summa peior occaecati.")
-                    .id("edfa4515-6195-4b8e-986e-ef222a5edc7b")
+                    .id("29f29146-213d-4a40-9f14-2bbe4c447564")
                     .metadata(List.of())
                     .name("Spinka v. Dickinson Inc")
                     .number("2023-3062")
-                    .openedAt(OffsetDateTime.parse("2023-07-06T22:42:38.207Z"))
+                    .openedAt(OffsetDateTime.parse("2023-07-06T23:28:40.051Z"))
                     .parties(List.of(
                         LegalParty.builder()
                             .description("Tremayne Spinka")
@@ -152,8 +152,8 @@ public class Application {
                             .build()))
                     .stage("recusandae")
                     .status(LegalMatterStatus.OPEN)
-                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-04T04:34:02.825Z"))
-                    .updatedAt(OffsetDateTime.parse("2023-07-19T15:22:59.444Z"))
+                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-05T05:34:47.190Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-07-19T16:23:42.828Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -217,11 +217,11 @@ public class Application {
                 .legalPracticearea(LegalPracticearea.builder()
                     .code("TLV")
                     .createdAt(OffsetDateTime.parse("2023-01-28T21:00:26.264Z"))
-                    .id("0fd84c60-13f1-430a-99de-0e18583d07b0")
+                    .id("9a786391-9f8e-4a09-8dae-fcd9ae8936c2")
                     .metadata(List.of())
                     .name("advanced Law")
                     .type(LegalPracticeareaType.EDUCATION)
-                    .updatedAt(OffsetDateTime.parse("2025-10-04T16:32:19.422Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-05T09:50:46.838Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -288,13 +288,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .currency("JOD")
                     .description("Torrens volaticus comburo.")
-                    .id("77405399-73e0-4db1-922e-074956a72ea6")
+                    .id("e48f24e3-4bfb-4967-8b17-dd5cef9afbd2")
                     .isBillable(true)
                     .metadata(List.of())
                     .minutes(390d)
                     .rateAmount(637d)
                     .totalAmount(4140.5)
-                    .updatedAt(OffsetDateTime.parse("2022-07-01T22:14:37.611Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-07-01T23:05:14.367Z"))
                     .workedAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .build())
                 .connectionId("<id>")
@@ -561,7 +561,7 @@ public class Application {
 
 ## listLegalExpenses
 
-Returns a list of LegalExpenses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of LegalExpenses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -618,7 +618,7 @@ public class Application {
 
 ## listLegalMatters
 
-Returns a list of LegalMatters. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of LegalMatters. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -675,7 +675,7 @@ public class Application {
 
 ## listLegalPracticeareas
 
-Returns a list of LegalPracticeareas. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of LegalPracticeareas. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -732,7 +732,7 @@ public class Application {
 
 ## listLegalTimeentries
 
-Returns a list of LegalTimeentries. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of LegalTimeentries. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -821,7 +821,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-11-08T00:41:42.356Z"))
                     .currency("GBP")
                     .description("Nihil sono villa voluptate cohibeo quas volo succurro.")
-                    .id("f8bc6b8d-59ac-46cf-bed3-39d3d75bab23")
+                    .id("b06ccf11-a3a0-4d20-8589-1d15042daae0")
                     .incurredAt(OffsetDateTime.parse("2020-11-08T00:41:42.356Z"))
                     .isBilled(false)
                     .metadata(List.of())
@@ -829,7 +829,7 @@ public class Application {
                     .quantity(3d)
                     .totalAmount(300d)
                     .type(LegalExpenseType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2024-05-01T06:19:28.626Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-01T20:35:08.770Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -899,11 +899,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-05-28T04:10:42.375Z"))
                     .currency("CRC")
                     .description("Arma currus curiositas utilis decor color summa peior occaecati.")
-                    .id("73ba487f-3bf8-4119-9dbd-29525c2e21fe")
+                    .id("418492d2-531d-4e34-a1e5-b4ee1da78fd7")
                     .metadata(List.of())
                     .name("Spinka v. Dickinson Inc")
                     .number("2023-3062")
-                    .openedAt(OffsetDateTime.parse("2023-07-06T22:42:38.207Z"))
+                    .openedAt(OffsetDateTime.parse("2023-07-06T23:28:40.051Z"))
                     .parties(List.of(
                         LegalParty.builder()
                             .description("Tremayne Spinka")
@@ -911,8 +911,8 @@ public class Application {
                             .build()))
                     .stage("recusandae")
                     .status(LegalMatterStatus.OPEN)
-                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-04T04:34:02.835Z"))
-                    .updatedAt(OffsetDateTime.parse("2023-07-19T15:22:59.444Z"))
+                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-05T05:34:47.203Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-07-19T16:23:42.828Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -977,11 +977,11 @@ public class Application {
                 .legalPracticearea(LegalPracticearea.builder()
                     .code("TLV")
                     .createdAt(OffsetDateTime.parse("2023-01-28T21:00:26.264Z"))
-                    .id("f5e2551c-a458-46c2-bdb5-2c602178a840")
+                    .id("ebba009a-6add-4af7-844b-74ba810a4ba7")
                     .metadata(List.of())
                     .name("advanced Law")
                     .type(LegalPracticeareaType.EDUCATION)
-                    .updatedAt(OffsetDateTime.parse("2025-10-04T16:32:19.427Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-05T09:50:46.842Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1049,13 +1049,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .currency("JOD")
                     .description("Torrens volaticus comburo.")
-                    .id("86794656-e472-47b3-a756-87bf7338588e")
+                    .id("8318e201-f0fe-48e4-beef-fc9cbc7212f5")
                     .isBillable(true)
                     .metadata(List.of())
                     .minutes(390d)
                     .rateAmount(637d)
                     .totalAmount(4140.5)
-                    .updatedAt(OffsetDateTime.parse("2022-07-01T22:14:37.611Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-07-01T23:05:14.367Z"))
                     .workedAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .build())
                 .connectionId("<id>")
@@ -1347,7 +1347,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-11-08T00:41:42.356Z"))
                     .currency("GBP")
                     .description("Nihil sono villa voluptate cohibeo quas volo succurro.")
-                    .id("f8bc6b8d-59ac-46cf-bed3-39d3d75bab23")
+                    .id("b06ccf11-a3a0-4d20-8589-1d15042daae0")
                     .incurredAt(OffsetDateTime.parse("2020-11-08T00:41:42.356Z"))
                     .isBilled(false)
                     .metadata(List.of())
@@ -1355,7 +1355,7 @@ public class Application {
                     .quantity(3d)
                     .totalAmount(300d)
                     .type(LegalExpenseType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2024-05-01T06:19:28.626Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-01T20:35:08.770Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1425,11 +1425,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-05-28T04:10:42.375Z"))
                     .currency("CRC")
                     .description("Arma currus curiositas utilis decor color summa peior occaecati.")
-                    .id("73ba487f-3bf8-4119-9dbd-29525c2e21fe")
+                    .id("418492d2-531d-4e34-a1e5-b4ee1da78fd7")
                     .metadata(List.of())
                     .name("Spinka v. Dickinson Inc")
                     .number("2023-3062")
-                    .openedAt(OffsetDateTime.parse("2023-07-06T22:42:38.207Z"))
+                    .openedAt(OffsetDateTime.parse("2023-07-06T23:28:40.051Z"))
                     .parties(List.of(
                         LegalParty.builder()
                             .description("Tremayne Spinka")
@@ -1437,8 +1437,8 @@ public class Application {
                             .build()))
                     .stage("recusandae")
                     .status(LegalMatterStatus.OPEN)
-                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-04T04:34:02.835Z"))
-                    .updatedAt(OffsetDateTime.parse("2023-07-19T15:22:59.444Z"))
+                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-05T05:34:47.203Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-07-19T16:23:42.828Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1503,11 +1503,11 @@ public class Application {
                 .legalPracticearea(LegalPracticearea.builder()
                     .code("TLV")
                     .createdAt(OffsetDateTime.parse("2023-01-28T21:00:26.264Z"))
-                    .id("f5e2551c-a458-46c2-bdb5-2c602178a840")
+                    .id("ebba009a-6add-4af7-844b-74ba810a4ba7")
                     .metadata(List.of())
                     .name("advanced Law")
                     .type(LegalPracticeareaType.EDUCATION)
-                    .updatedAt(OffsetDateTime.parse("2025-10-04T16:32:19.427Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-05T09:50:46.842Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1575,13 +1575,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .currency("JOD")
                     .description("Torrens volaticus comburo.")
-                    .id("86794656-e472-47b3-a756-87bf7338588e")
+                    .id("8318e201-f0fe-48e4-beef-fc9cbc7212f5")
                     .isBillable(true)
                     .metadata(List.of())
                     .minutes(390d)
                     .rateAmount(637d)
                     .totalAmount(4140.5)
-                    .updatedAt(OffsetDateTime.parse("2022-07-01T22:14:37.611Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-07-01T23:05:14.367Z"))
                     .workedAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .build())
                 .connectionId("<id>")

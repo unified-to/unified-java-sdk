@@ -44,9 +44,9 @@ public class Application {
                     .commissionRate(23.1)
                     .createdAt(OffsetDateTime.parse("2022-01-28T02:01:16.336Z"))
                     .description("Summopere acervus triumphus est necessitatibus.")
-                    .endAt(OffsetDateTime.parse("2025-03-27T02:33:17.280Z"))
+                    .endAt(OffsetDateTime.parse("2025-03-27T18:29:24.575Z"))
                     .hasFreeSample(true)
-                    .id("213d1d9a-a2e7-44e1-9701-c99bdb8f9eaf")
+                    .id("6056eae6-e967-436c-a991-d993ceb92383")
                     .itemIds(List.of())
                     .metadata(List.of())
                     .metrics(List.of(
@@ -60,10 +60,10 @@ public class Application {
                             .build()))
                     .name("Handcrafted Baby collaboration")
                     .partnerIds(List.of())
-                    .startAt(OffsetDateTime.parse("2025-03-08T06:06:12.147Z"))
+                    .startAt(OffsetDateTime.parse("2025-03-08T22:02:19.442Z"))
                     .status(AffiliateProgramStatus.ACTIVE)
                     .type(AffiliateProgramType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2026-07-26T08:29:49.223Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-07-27T07:31:22.388Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -155,7 +155,7 @@ public class Application {
 
 ## listAffiliatePrograms
 
-Returns a list of AffiliatePrograms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AffiliatePrograms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -243,9 +243,9 @@ public class Application {
                     .commissionRate(23.1)
                     .createdAt(OffsetDateTime.parse("2022-01-28T02:01:16.336Z"))
                     .description("Summopere acervus triumphus est necessitatibus.")
-                    .endAt(OffsetDateTime.parse("2025-03-27T02:33:17.283Z"))
+                    .endAt(OffsetDateTime.parse("2025-03-27T18:29:24.581Z"))
                     .hasFreeSample(true)
-                    .id("8e33a9ce-b17a-4477-a933-6e90884ba01b")
+                    .id("9c45eb36-f915-48d6-9319-4473ad9df0f2")
                     .itemIds(List.of())
                     .metadata(List.of())
                     .metrics(List.of(
@@ -259,10 +259,10 @@ public class Application {
                             .build()))
                     .name("Handcrafted Baby collaboration")
                     .partnerIds(List.of())
-                    .startAt(OffsetDateTime.parse("2025-03-08T06:06:12.150Z"))
+                    .startAt(OffsetDateTime.parse("2025-03-08T22:02:19.448Z"))
                     .status(AffiliateProgramStatus.ACTIVE)
                     .type(AffiliateProgramType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2026-07-26T08:29:49.227Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-07-27T07:31:22.397Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -384,9 +384,9 @@ public class Application {
                     .commissionRate(23.1)
                     .createdAt(OffsetDateTime.parse("2022-01-28T02:01:16.336Z"))
                     .description("Summopere acervus triumphus est necessitatibus.")
-                    .endAt(OffsetDateTime.parse("2025-03-27T02:33:17.283Z"))
+                    .endAt(OffsetDateTime.parse("2025-03-27T18:29:24.581Z"))
                     .hasFreeSample(true)
-                    .id("8e33a9ce-b17a-4477-a933-6e90884ba01b")
+                    .id("9c45eb36-f915-48d6-9319-4473ad9df0f2")
                     .itemIds(List.of())
                     .metadata(List.of())
                     .metrics(List.of(
@@ -400,10 +400,10 @@ public class Application {
                             .build()))
                     .name("Handcrafted Baby collaboration")
                     .partnerIds(List.of())
-                    .startAt(OffsetDateTime.parse("2025-03-08T06:06:12.150Z"))
+                    .startAt(OffsetDateTime.parse("2025-03-08T22:02:19.448Z"))
                     .status(AffiliateProgramStatus.ACTIVE)
                     .type(AffiliateProgramType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2026-07-26T08:29:49.227Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-07-27T07:31:22.397Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

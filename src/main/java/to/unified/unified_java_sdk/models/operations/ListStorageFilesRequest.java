@@ -24,7 +24,10 @@ public class ListStorageFilesRequest {
     private String connectionId;
 
     /**
-     * Whether to flatten grouped or recurring items into individual entries.
+     * With `parent_id`, also return (or, with `query` / `fulltext`, search) every level below the folder;
+     * direct children only by default. Where the integration cannot do this in one call, `expand` is
+     * ignored and named in the `X-Unified-Ignored-Filters` response header (see `list_expand` for listing
+     * and `list_fulltext_type` for search in the integration support).
      */
     @SpeakeasyMetadata("queryParam:style=form,explode=true,name=expand")
     private Boolean expand;
@@ -36,7 +39,8 @@ public class ListStorageFilesRequest {
     private List<ListStorageFilesQueryParamFields> fields;
 
     /**
-     * The fulltext to filter by
+     * Full-text search of file names and contents. With `parent_id`, searches its direct children (every
+     * level below with `expand=true`).
      */
     @SpeakeasyMetadata("queryParam:style=form,explode=true,name=fulltext")
     private String fulltext;
@@ -54,7 +58,8 @@ public class ListStorageFilesRequest {
     private String order;
 
     /**
-     * The parent ID to filter by
+     * The folder (or drive) ID to list. Returns its direct children; add `expand=true` for every level
+     * below it.
      */
     @SpeakeasyMetadata("queryParam:style=form,explode=true,name=parent_id")
     private String parentId;
@@ -146,7 +151,10 @@ public class ListStorageFilesRequest {
     }
 
     /**
-     * Whether to flatten grouped or recurring items into individual entries.
+     * With `parent_id`, also return (or, with `query` / `fulltext`, search) every level below the folder;
+     * direct children only by default. Where the integration cannot do this in one call, `expand` is
+     * ignored and named in the `X-Unified-Ignored-Filters` response header (see `list_expand` for listing
+     * and `list_fulltext_type` for search in the integration support).
      */
     public Optional<Boolean> expand() {
         return Optional.ofNullable(this.expand);
@@ -160,7 +168,8 @@ public class ListStorageFilesRequest {
     }
 
     /**
-     * The fulltext to filter by
+     * Full-text search of file names and contents. With `parent_id`, searches its direct children (every
+     * level below with `expand=true`).
      */
     public Optional<String> fulltext() {
         return Optional.ofNullable(this.fulltext);
@@ -179,7 +188,8 @@ public class ListStorageFilesRequest {
     }
 
     /**
-     * The parent ID to filter by
+     * The folder (or drive) ID to list. Returns its direct children; add `expand=true` for every level
+     * below it.
      */
     public Optional<String> parentId() {
         return Optional.ofNullable(this.parentId);
@@ -242,7 +252,10 @@ public class ListStorageFilesRequest {
 
 
     /**
-     * Whether to flatten grouped or recurring items into individual entries.
+     * With `parent_id`, also return (or, with `query` / `fulltext`, search) every level below the folder;
+     * direct children only by default. Where the integration cannot do this in one call, `expand` is
+     * ignored and named in the `X-Unified-Ignored-Filters` response header (see `list_expand` for listing
+     * and `list_fulltext_type` for search in the integration support).
      */
     public ListStorageFilesRequest withExpand(@Nullable Boolean expand) {
         this.expand = expand;
@@ -260,7 +273,8 @@ public class ListStorageFilesRequest {
 
 
     /**
-     * The fulltext to filter by
+     * Full-text search of file names and contents. With `parent_id`, searches its direct children (every
+     * level below with `expand=true`).
      */
     public ListStorageFilesRequest withFulltext(@Nullable String fulltext) {
         this.fulltext = fulltext;
@@ -287,7 +301,8 @@ public class ListStorageFilesRequest {
 
 
     /**
-     * The parent ID to filter by
+     * The folder (or drive) ID to list. Returns its direct children; add `expand=true` for every level
+     * below it.
      */
     public ListStorageFilesRequest withParentId(@Nullable String parentId) {
         this.parentId = parentId;
@@ -448,7 +463,10 @@ public class ListStorageFilesRequest {
         }
 
         /**
-         * Whether to flatten grouped or recurring items into individual entries.
+         * With `parent_id`, also return (or, with `query` / `fulltext`, search) every level below the folder;
+         * direct children only by default. Where the integration cannot do this in one call, `expand` is
+         * ignored and named in the `X-Unified-Ignored-Filters` response header (see `list_expand` for listing
+         * and `list_fulltext_type` for search in the integration support).
          */
         public Builder expand(@Nullable Boolean expand) {
             this.expand = expand;
@@ -464,7 +482,8 @@ public class ListStorageFilesRequest {
         }
 
         /**
-         * The fulltext to filter by
+         * Full-text search of file names and contents. With `parent_id`, searches its direct children (every
+         * level below with `expand=true`).
          */
         public Builder fulltext(@Nullable String fulltext) {
             this.fulltext = fulltext;
@@ -487,7 +506,8 @@ public class ListStorageFilesRequest {
         }
 
         /**
-         * The parent ID to filter by
+         * The folder (or drive) ID to list. Returns its direct children; add `expand=true` for every level
+         * below it.
          */
         public Builder parentId(@Nullable String parentId) {
             this.parentId = parentId;
