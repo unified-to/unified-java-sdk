@@ -8,6 +8,7 @@ import com.fasterxml.jackson.annotation.JsonInclude.Include;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.annotation.Nullable;
+import java.lang.Boolean;
 import java.lang.Double;
 import java.lang.Object;
 import java.lang.Override;
@@ -96,6 +97,13 @@ public class PropertyAdsReportMetricsCreative {
     private String groupId;
 
     /**
+     * Carousel: the platform adds a closing card after the last one (Meta multi_share_end_card)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("has_end_card")
+    private Boolean hasEndCard;
+
+    /**
      * Text options the platform rotates (Meta asset_feed_spec titles); same shape as AdsAd headlines
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -116,6 +124,14 @@ public class PropertyAdsReportMetricsCreative {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
     private String id;
+
+    /**
+     * Carousel: the platform picks and orders the cards by performance instead of the order given (Meta
+     * multi_share_optimized)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("is_card_order_optimized")
+    private Boolean isCardOrderOptimized;
 
     /**
      * references Commerce Item ID (reference to CommerceItem)
@@ -232,10 +248,12 @@ public class PropertyAdsReportMetricsCreative {
             @JsonProperty("external_creative_reference") @Nullable String externalCreativeReference,
             @JsonProperty("external_placement_reference") @Nullable String externalPlacementReference,
             @JsonProperty("group_id") @Nullable String groupId,
+            @JsonProperty("has_end_card") @Nullable Boolean hasEndCard,
             @JsonProperty("headlines") @Nullable List<AdsAdText> headlines,
             @JsonProperty("height") @Nullable Double height,
             @JsonProperty("hosting_source") @Nullable PropertyAdsReportMetricsCreativeHostingSource hostingSource,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("is_card_order_optimized") @Nullable Boolean isCardOrderOptimized,
             @JsonProperty("item_id") @Nullable String itemId,
             @JsonProperty("labels") @Nullable List<String> labels,
             @JsonProperty("link_url") @Nullable String linkUrl,
@@ -266,10 +284,12 @@ public class PropertyAdsReportMetricsCreative {
         this.externalCreativeReference = externalCreativeReference;
         this.externalPlacementReference = externalPlacementReference;
         this.groupId = groupId;
+        this.hasEndCard = hasEndCard;
         this.headlines = headlines;
         this.height = height;
         this.hostingSource = hostingSource;
         this.id = id;
+        this.isCardOrderOptimized = isCardOrderOptimized;
         this.itemId = itemId;
         this.labels = labels;
         this.linkUrl = linkUrl;
@@ -301,7 +321,7 @@ public class PropertyAdsReportMetricsCreative {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null, null);
     }
 
     /**
@@ -372,6 +392,13 @@ public class PropertyAdsReportMetricsCreative {
     }
 
     /**
+     * Carousel: the platform adds a closing card after the last one (Meta multi_share_end_card)
+     */
+    public Optional<Boolean> hasEndCard() {
+        return Optional.ofNullable(this.hasEndCard);
+    }
+
+    /**
      * Text options the platform rotates (Meta asset_feed_spec titles); same shape as AdsAd headlines
      */
     public Optional<List<AdsAdText>> headlines() {
@@ -388,6 +415,14 @@ public class PropertyAdsReportMetricsCreative {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Carousel: the platform picks and orders the cards by performance instead of the order given (Meta
+     * multi_share_optimized)
+     */
+    public Optional<Boolean> isCardOrderOptimized() {
+        return Optional.ofNullable(this.isCardOrderOptimized);
     }
 
     /**
@@ -579,6 +614,15 @@ public class PropertyAdsReportMetricsCreative {
 
 
     /**
+     * Carousel: the platform adds a closing card after the last one (Meta multi_share_end_card)
+     */
+    public PropertyAdsReportMetricsCreative withHasEndCard(@Nullable Boolean hasEndCard) {
+        this.hasEndCard = hasEndCard;
+        return this;
+    }
+
+
+    /**
      * Text options the platform rotates (Meta asset_feed_spec titles); same shape as AdsAd headlines
      */
     public PropertyAdsReportMetricsCreative withHeadlines(@Nullable List<AdsAdText> headlines) {
@@ -601,6 +645,16 @@ public class PropertyAdsReportMetricsCreative {
 
     public PropertyAdsReportMetricsCreative withId(@Nullable String id) {
         this.id = id;
+        return this;
+    }
+
+
+    /**
+     * Carousel: the platform picks and orders the cards by performance instead of the order given (Meta
+     * multi_share_optimized)
+     */
+    public PropertyAdsReportMetricsCreative withIsCardOrderOptimized(@Nullable Boolean isCardOrderOptimized) {
+        this.isCardOrderOptimized = isCardOrderOptimized;
         return this;
     }
 
@@ -752,10 +806,12 @@ public class PropertyAdsReportMetricsCreative {
             Utils.enhancedDeepEquals(this.externalCreativeReference, other.externalCreativeReference) &&
             Utils.enhancedDeepEquals(this.externalPlacementReference, other.externalPlacementReference) &&
             Utils.enhancedDeepEquals(this.groupId, other.groupId) &&
+            Utils.enhancedDeepEquals(this.hasEndCard, other.hasEndCard) &&
             Utils.enhancedDeepEquals(this.headlines, other.headlines) &&
             Utils.enhancedDeepEquals(this.height, other.height) &&
             Utils.enhancedDeepEquals(this.hostingSource, other.hostingSource) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.isCardOrderOptimized, other.isCardOrderOptimized) &&
             Utils.enhancedDeepEquals(this.itemId, other.itemId) &&
             Utils.enhancedDeepEquals(this.labels, other.labels) &&
             Utils.enhancedDeepEquals(this.linkUrl, other.linkUrl) &&
@@ -782,14 +838,14 @@ public class PropertyAdsReportMetricsCreative {
             cards, createdAt, creativeType,
             cta, data, descriptions,
             externalAdReference, externalCreativeReference, externalPlacementReference,
-            groupId, headlines, height,
-            hostingSource, id, itemId,
-            labels, linkUrl, metadata,
-            name, organizationId, path1,
-            path2, promoted, raw,
-            status, thirdPartyTag, title,
-            updatedAt, urlTags, vastTagUrl,
-            width);
+            groupId, hasEndCard, headlines,
+            height, hostingSource, id,
+            isCardOrderOptimized, itemId, labels,
+            linkUrl, metadata, name,
+            organizationId, path1, path2,
+            promoted, raw, status,
+            thirdPartyTag, title, updatedAt,
+            urlTags, vastTagUrl, width);
     }
     
     @Override
@@ -808,10 +864,12 @@ public class PropertyAdsReportMetricsCreative {
                 "externalCreativeReference", externalCreativeReference,
                 "externalPlacementReference", externalPlacementReference,
                 "groupId", groupId,
+                "hasEndCard", hasEndCard,
                 "headlines", headlines,
                 "height", height,
                 "hostingSource", hostingSource,
                 "id", id,
+                "isCardOrderOptimized", isCardOrderOptimized,
                 "itemId", itemId,
                 "labels", labels,
                 "linkUrl", linkUrl,
@@ -860,6 +918,8 @@ public class PropertyAdsReportMetricsCreative {
 
         private String groupId;
 
+        private Boolean hasEndCard;
+
         private List<AdsAdText> headlines;
 
         private Double height;
@@ -867,6 +927,8 @@ public class PropertyAdsReportMetricsCreative {
         private PropertyAdsReportMetricsCreativeHostingSource hostingSource;
 
         private String id;
+
+        private Boolean isCardOrderOptimized;
 
         private String itemId;
 
@@ -987,6 +1049,14 @@ public class PropertyAdsReportMetricsCreative {
         }
 
         /**
+         * Carousel: the platform adds a closing card after the last one (Meta multi_share_end_card)
+         */
+        public Builder hasEndCard(@Nullable Boolean hasEndCard) {
+            this.hasEndCard = hasEndCard;
+            return this;
+        }
+
+        /**
          * Text options the platform rotates (Meta asset_feed_spec titles); same shape as AdsAd headlines
          */
         public Builder headlines(@Nullable List<AdsAdText> headlines) {
@@ -1006,6 +1076,15 @@ public class PropertyAdsReportMetricsCreative {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Carousel: the platform picks and orders the cards by performance instead of the order given (Meta
+         * multi_share_optimized)
+         */
+        public Builder isCardOrderOptimized(@Nullable Boolean isCardOrderOptimized) {
+            this.isCardOrderOptimized = isCardOrderOptimized;
             return this;
         }
 
@@ -1122,14 +1201,14 @@ public class PropertyAdsReportMetricsCreative {
                 cards, createdAt, creativeType,
                 cta, data, descriptions,
                 externalAdReference, externalCreativeReference, externalPlacementReference,
-                groupId, headlines, height,
-                hostingSource, id, itemId,
-                labels, linkUrl, metadata,
-                name, organizationId, path1,
-                path2, promoted, raw,
-                status, thirdPartyTag, title,
-                updatedAt, urlTags, vastTagUrl,
-                width);
+                groupId, hasEndCard, headlines,
+                height, hostingSource, id,
+                isCardOrderOptimized, itemId, labels,
+                linkUrl, metadata, name,
+                organizationId, path1, path2,
+                promoted, raw, status,
+                thirdPartyTag, title, updatedAt,
+                urlTags, vastTagUrl, width);
         }
 
     }

@@ -114,6 +114,14 @@ public class HrisEmployee {
     private HrisEmployeeEmploymentType employmentType;
 
     /**
+     * the employee's race or ethnicity, as the integration names it (eg. a US EEO-1 category or a South
+     * African population group)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("ethnicity")
+    private String ethnicity;
+
+    /**
      * The employee's first (given) name
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -400,6 +408,7 @@ public class HrisEmployee {
             @JsonProperty("employment_status") @Nullable EmploymentStatus employmentStatus,
             @JsonProperty("employment_status_reason") @Nullable EmploymentStatusReason employmentStatusReason,
             @JsonProperty("employment_type") @Nullable HrisEmployeeEmploymentType employmentType,
+            @JsonProperty("ethnicity") @Nullable String ethnicity,
             @JsonProperty("first_name") @Nullable String firstName,
             @JsonProperty("flsa_status") @Nullable FlsaStatus flsaStatus,
             @JsonProperty("gender") @Nullable HrisEmployeeGender gender,
@@ -458,6 +467,7 @@ public class HrisEmployee {
         this.employmentStatus = employmentStatus;
         this.employmentStatusReason = employmentStatusReason;
         this.employmentType = employmentType;
+        this.ethnicity = ethnicity;
         this.firstName = firstName;
         this.flsaStatus = flsaStatus;
         this.gender = gender;
@@ -523,7 +533,7 @@ public class HrisEmployee {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -609,6 +619,14 @@ public class HrisEmployee {
 
     public Optional<HrisEmployeeEmploymentType> employmentType() {
         return Optional.ofNullable(this.employmentType);
+    }
+
+    /**
+     * the employee's race or ethnicity, as the integration names it (eg. a US EEO-1 category or a South
+     * African population group)
+     */
+    public Optional<String> ethnicity() {
+        return Optional.ofNullable(this.ethnicity);
     }
 
     /**
@@ -985,6 +1003,16 @@ public class HrisEmployee {
 
 
     /**
+     * the employee's race or ethnicity, as the integration names it (eg. a US EEO-1 category or a South
+     * African population group)
+     */
+    public HrisEmployee withEthnicity(@Nullable String ethnicity) {
+        this.ethnicity = ethnicity;
+        return this;
+    }
+
+
+    /**
      * The employee's first (given) name
      */
     public HrisEmployee withFirstName(@Nullable String firstName) {
@@ -1348,6 +1376,7 @@ public class HrisEmployee {
             Utils.enhancedDeepEquals(this.employmentStatus, other.employmentStatus) &&
             Utils.enhancedDeepEquals(this.employmentStatusReason, other.employmentStatusReason) &&
             Utils.enhancedDeepEquals(this.employmentType, other.employmentType) &&
+            Utils.enhancedDeepEquals(this.ethnicity, other.ethnicity) &&
             Utils.enhancedDeepEquals(this.firstName, other.firstName) &&
             Utils.enhancedDeepEquals(this.flsaStatus, other.flsaStatus) &&
             Utils.enhancedDeepEquals(this.gender, other.gender) &&
@@ -1401,21 +1430,21 @@ public class HrisEmployee {
             createdAt, currency, dateOfBirth,
             emails, employeeNumber, employeeRoles,
             employmentStatus, employmentStatusReason, employmentType,
-            firstName, flsaStatus, gender,
-            groups, hasMfa, hiredAt,
-            i9VerifiedAt, id, imageUrl,
-            isI9Verified, jobId, jobLevel,
-            languageLocale, lastName, leaveEndAt,
-            leaveStartAt, locations, managerId,
-            maritalStatus, metadata, name,
-            payFrequency, pronouns, raw,
-            rehiredAt, relationships, salutation,
-            seniorityStartedAt, serviceStartedAt, skills,
-            ssnSin, storageQuotaAllocated, storageQuotaAvailable,
-            storageQuotaUsed, telephones, terminatedAt,
-            terminationReason, timeoffDaysTotal, timeoffDaysUsed,
-            timezone, title, updatedAt,
-            visas);
+            ethnicity, firstName, flsaStatus,
+            gender, groups, hasMfa,
+            hiredAt, i9VerifiedAt, id,
+            imageUrl, isI9Verified, jobId,
+            jobLevel, languageLocale, lastName,
+            leaveEndAt, leaveStartAt, locations,
+            managerId, maritalStatus, metadata,
+            name, payFrequency, pronouns,
+            raw, rehiredAt, relationships,
+            salutation, seniorityStartedAt, serviceStartedAt,
+            skills, ssnSin, storageQuotaAllocated,
+            storageQuotaAvailable, storageQuotaUsed, telephones,
+            terminatedAt, terminationReason, timeoffDaysTotal,
+            timeoffDaysUsed, timezone, title,
+            updatedAt, visas);
     }
     
     @Override
@@ -1436,6 +1465,7 @@ public class HrisEmployee {
                 "employmentStatus", employmentStatus,
                 "employmentStatusReason", employmentStatusReason,
                 "employmentType", employmentType,
+                "ethnicity", ethnicity,
                 "firstName", firstName,
                 "flsaStatus", flsaStatus,
                 "gender", gender,
@@ -1513,6 +1543,8 @@ public class HrisEmployee {
         private EmploymentStatusReason employmentStatusReason;
 
         private HrisEmployeeEmploymentType employmentType;
+
+        private String ethnicity;
 
         private String firstName;
 
@@ -1701,6 +1733,15 @@ public class HrisEmployee {
 
         public Builder employmentType(@Nullable HrisEmployeeEmploymentType employmentType) {
             this.employmentType = employmentType;
+            return this;
+        }
+
+        /**
+         * the employee's race or ethnicity, as the integration names it (eg. a US EEO-1 category or a South
+         * African population group)
+         */
+        public Builder ethnicity(@Nullable String ethnicity) {
+            this.ethnicity = ethnicity;
             return this;
         }
 
@@ -2007,21 +2048,21 @@ public class HrisEmployee {
                 createdAt, currency, dateOfBirth,
                 emails, employeeNumber, employeeRoles,
                 employmentStatus, employmentStatusReason, employmentType,
-                firstName, flsaStatus, gender,
-                groups, hasMfa, hiredAt,
-                i9VerifiedAt, id, imageUrl,
-                isI9Verified, jobId, jobLevel,
-                languageLocale, lastName, leaveEndAt,
-                leaveStartAt, locations, managerId,
-                maritalStatus, metadata, name,
-                payFrequency, pronouns, raw,
-                rehiredAt, relationships, salutation,
-                seniorityStartedAt, serviceStartedAt, skills,
-                ssnSin, storageQuotaAllocated, storageQuotaAvailable,
-                storageQuotaUsed, telephones, terminatedAt,
-                terminationReason, timeoffDaysTotal, timeoffDaysUsed,
-                timezone, title, updatedAt,
-                visas);
+                ethnicity, firstName, flsaStatus,
+                gender, groups, hasMfa,
+                hiredAt, i9VerifiedAt, id,
+                imageUrl, isI9Verified, jobId,
+                jobLevel, languageLocale, lastName,
+                leaveEndAt, leaveStartAt, locations,
+                managerId, maritalStatus, metadata,
+                name, payFrequency, pronouns,
+                raw, rehiredAt, relationships,
+                salutation, seniorityStartedAt, serviceStartedAt,
+                skills, ssnSin, storageQuotaAllocated,
+                storageQuotaAvailable, storageQuotaUsed, telephones,
+                terminatedAt, terminationReason, timeoffDaysTotal,
+                timeoffDaysUsed, timezone, title,
+                updatedAt, visas);
         }
 
     }

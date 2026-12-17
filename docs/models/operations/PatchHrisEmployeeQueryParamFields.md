@@ -69,5 +69,6 @@ PatchHrisEmployeeQueryParamFields value = PatchHrisEmployeeQueryParamFields.ID;
 | `JOB_LEVEL`                | job_level                  |
 | `SKILLS`                   | skills                     |
 | `CERTIFICATIONS`           | certifications             |
+| `ETHNICITY`                | ethnicity                  |
 | `RAW`                      | raw                        |
 | `UNIFIED_PERSON_IDS`       | __unified_person_ids       |

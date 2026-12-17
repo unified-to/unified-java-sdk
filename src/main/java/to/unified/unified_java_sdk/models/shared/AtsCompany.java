@@ -43,6 +43,13 @@ public class AtsCompany {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * The URL of the company's logo
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("logo_url")
+    private String logoUrl;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -93,6 +100,7 @@ public class AtsCompany {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("fees") @Nullable List<AtsFee> fees,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("logo_url") @Nullable String logoUrl,
             @JsonProperty("metadata") @Nullable List<AtsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -105,6 +113,7 @@ public class AtsCompany {
         this.createdAt = createdAt;
         this.fees = fees;
         this.id = id;
+        this.logoUrl = logoUrl;
         this.metadata = metadata;
         this.name = name;
         this.parentId = parentId;
@@ -119,7 +128,8 @@ public class AtsCompany {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<PropertyAtsCompanyAddress> address() {
@@ -142,6 +152,13 @@ public class AtsCompany {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * The URL of the company's logo
+     */
+    public Optional<String> logoUrl() {
+        return Optional.ofNullable(this.logoUrl);
     }
 
     public Optional<List<AtsMetadata>> metadata() {
@@ -217,6 +234,15 @@ public class AtsCompany {
     }
 
 
+    /**
+     * The URL of the company's logo
+     */
+    public AtsCompany withLogoUrl(@Nullable String logoUrl) {
+        this.logoUrl = logoUrl;
+        return this;
+    }
+
+
     public AtsCompany withMetadata(@Nullable List<AtsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -285,6 +311,7 @@ public class AtsCompany {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.fees, other.fees) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.logoUrl, other.logoUrl) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -299,9 +326,10 @@ public class AtsCompany {
     public int hashCode() {
         return Utils.enhancedHash(
             address, createdAt, fees,
-            id, metadata, name,
-            parentId, phone, raw,
-            recruiterIds, updatedAt, websiteUrl);
+            id, logoUrl, metadata,
+            name, parentId, phone,
+            raw, recruiterIds, updatedAt,
+            websiteUrl);
     }
     
     @Override
@@ -311,6 +339,7 @@ public class AtsCompany {
                 "createdAt", createdAt,
                 "fees", fees,
                 "id", id,
+                "logoUrl", logoUrl,
                 "metadata", metadata,
                 "name", name,
                 "parentId", parentId,
@@ -331,6 +360,8 @@ public class AtsCompany {
         private List<AtsFee> fees;
 
         private String id;
+
+        private String logoUrl;
 
         private List<AtsMetadata> metadata;
 
@@ -375,6 +406,14 @@ public class AtsCompany {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * The URL of the company's logo
+         */
+        public Builder logoUrl(@Nullable String logoUrl) {
+            this.logoUrl = logoUrl;
             return this;
         }
 
@@ -427,9 +466,10 @@ public class AtsCompany {
         public AtsCompany build() {
             return new AtsCompany(
                 address, createdAt, fees,
-                id, metadata, name,
-                parentId, phone, raw,
-                recruiterIds, updatedAt, websiteUrl);
+                id, logoUrl, metadata,
+                name, parentId, phone,
+                raw, recruiterIds, updatedAt,
+                websiteUrl);
         }
 
     }

@@ -95,6 +95,13 @@ public class CrmCompany {
     @JsonProperty("link_urls")
     private List<String> linkUrls;
 
+    /**
+     * The URL of the company's logo
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("logo_url")
+    private String logoUrl;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -162,6 +169,7 @@ public class CrmCompany {
             @JsonProperty("industry") @Nullable String industry,
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("link_urls") @Nullable List<String> linkUrls,
+            @JsonProperty("logo_url") @Nullable String logoUrl,
             @JsonProperty("metadata") @Nullable List<CrmMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -183,6 +191,7 @@ public class CrmCompany {
         this.industry = industry;
         this.isActive = isActive;
         this.linkUrls = linkUrls;
+        this.logoUrl = logoUrl;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -201,7 +210,8 @@ public class CrmCompany {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<PropertyCrmCompanyAddress> address() {
@@ -265,6 +275,13 @@ public class CrmCompany {
      */
     public Optional<List<String>> linkUrls() {
         return Optional.ofNullable(this.linkUrls);
+    }
+
+    /**
+     * The URL of the company's logo
+     */
+    public Optional<String> logoUrl() {
+        return Optional.ofNullable(this.logoUrl);
     }
 
     public Optional<List<CrmMetadata>> metadata() {
@@ -407,6 +424,15 @@ public class CrmCompany {
     }
 
 
+    /**
+     * The URL of the company's logo
+     */
+    public CrmCompany withLogoUrl(@Nullable String logoUrl) {
+        this.logoUrl = logoUrl;
+        return this;
+    }
+
+
     public CrmCompany withMetadata(@Nullable List<CrmMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -495,6 +521,7 @@ public class CrmCompany {
             Utils.enhancedDeepEquals(this.industry, other.industry) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.linkUrls, other.linkUrls) &&
+            Utils.enhancedDeepEquals(this.logoUrl, other.logoUrl) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -513,9 +540,10 @@ public class CrmCompany {
             dealIds, description, domains,
             emails, employees, id,
             industry, isActive, linkUrls,
-            metadata, name, raw,
-            tags, telephones, timezone,
-            updatedAt, userId, websites);
+            logoUrl, metadata, name,
+            raw, tags, telephones,
+            timezone, updatedAt, userId,
+            websites);
     }
     
     @Override
@@ -533,6 +561,7 @@ public class CrmCompany {
                 "industry", industry,
                 "isActive", isActive,
                 "linkUrls", linkUrls,
+                "logoUrl", logoUrl,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -570,6 +599,8 @@ public class CrmCompany {
         private Boolean isActive;
 
         private List<String> linkUrls;
+
+        private String logoUrl;
 
         private List<CrmMetadata> metadata;
 
@@ -668,6 +699,14 @@ public class CrmCompany {
             return this;
         }
 
+        /**
+         * The URL of the company's logo
+         */
+        public Builder logoUrl(@Nullable String logoUrl) {
+            this.logoUrl = logoUrl;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<CrmMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -731,9 +770,10 @@ public class CrmCompany {
                 dealIds, description, domains,
                 emails, employees, id,
                 industry, isActive, linkUrls,
-                metadata, name, raw,
-                tags, telephones, timezone,
-                updatedAt, userId, websites);
+                logoUrl, metadata, name,
+                raw, tags, telephones,
+                timezone, updatedAt, userId,
+                websites);
         }
 
     }

@@ -31,6 +31,20 @@ public class PropertyAdsCampaignTargetingOptimization {
     private Boolean advantagePlacements;
 
     /**
+     * Platform may deliver beyond the custom audiences (Meta targeting_relaxation_types.custom_audience)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("has_custom_audience_expansion")
+    private Boolean hasCustomAudienceExpansion;
+
+    /**
+     * Platform may deliver beyond the lookalike audiences (Meta targeting_relaxation_types.lookalike)
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("has_lookalike_expansion")
+    private Boolean hasLookalikeExpansion;
+
+    /**
      * Google: bid_only falsetrue
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -46,17 +60,21 @@ public class PropertyAdsCampaignTargetingOptimization {
     public PropertyAdsCampaignTargetingOptimization(
             @JsonProperty("advantage_audience") @Nullable Boolean advantageAudience,
             @JsonProperty("advantage_placements") @Nullable Boolean advantagePlacements,
+            @JsonProperty("has_custom_audience_expansion") @Nullable Boolean hasCustomAudienceExpansion,
+            @JsonProperty("has_lookalike_expansion") @Nullable Boolean hasLookalikeExpansion,
             @JsonProperty("mode") @Nullable PropertyAdsCampaignTargetingOptimizationMode mode,
             @JsonProperty("targeting_optimization_expansion_all") @Nullable Boolean targetingOptimizationExpansionAll) {
         this.advantageAudience = advantageAudience;
         this.advantagePlacements = advantagePlacements;
+        this.hasCustomAudienceExpansion = hasCustomAudienceExpansion;
+        this.hasLookalikeExpansion = hasLookalikeExpansion;
         this.mode = mode;
         this.targetingOptimizationExpansionAll = targetingOptimizationExpansionAll;
     }
     
     public PropertyAdsCampaignTargetingOptimization() {
         this(null, null, null,
-            null);
+            null, null, null);
     }
 
     public Optional<Boolean> advantageAudience() {
@@ -65,6 +83,20 @@ public class PropertyAdsCampaignTargetingOptimization {
 
     public Optional<Boolean> advantagePlacements() {
         return Optional.ofNullable(this.advantagePlacements);
+    }
+
+    /**
+     * Platform may deliver beyond the custom audiences (Meta targeting_relaxation_types.custom_audience)
+     */
+    public Optional<Boolean> hasCustomAudienceExpansion() {
+        return Optional.ofNullable(this.hasCustomAudienceExpansion);
+    }
+
+    /**
+     * Platform may deliver beyond the lookalike audiences (Meta targeting_relaxation_types.lookalike)
+     */
+    public Optional<Boolean> hasLookalikeExpansion() {
+        return Optional.ofNullable(this.hasLookalikeExpansion);
     }
 
     /**
@@ -96,6 +128,24 @@ public class PropertyAdsCampaignTargetingOptimization {
 
 
     /**
+     * Platform may deliver beyond the custom audiences (Meta targeting_relaxation_types.custom_audience)
+     */
+    public PropertyAdsCampaignTargetingOptimization withHasCustomAudienceExpansion(@Nullable Boolean hasCustomAudienceExpansion) {
+        this.hasCustomAudienceExpansion = hasCustomAudienceExpansion;
+        return this;
+    }
+
+
+    /**
+     * Platform may deliver beyond the lookalike audiences (Meta targeting_relaxation_types.lookalike)
+     */
+    public PropertyAdsCampaignTargetingOptimization withHasLookalikeExpansion(@Nullable Boolean hasLookalikeExpansion) {
+        this.hasLookalikeExpansion = hasLookalikeExpansion;
+        return this;
+    }
+
+
+    /**
      * Google: bid_only falsetrue
      */
     public PropertyAdsCampaignTargetingOptimization withMode(@Nullable PropertyAdsCampaignTargetingOptimizationMode mode) {
@@ -122,6 +172,8 @@ public class PropertyAdsCampaignTargetingOptimization {
         return 
             Utils.enhancedDeepEquals(this.advantageAudience, other.advantageAudience) &&
             Utils.enhancedDeepEquals(this.advantagePlacements, other.advantagePlacements) &&
+            Utils.enhancedDeepEquals(this.hasCustomAudienceExpansion, other.hasCustomAudienceExpansion) &&
+            Utils.enhancedDeepEquals(this.hasLookalikeExpansion, other.hasLookalikeExpansion) &&
             Utils.enhancedDeepEquals(this.mode, other.mode) &&
             Utils.enhancedDeepEquals(this.targetingOptimizationExpansionAll, other.targetingOptimizationExpansionAll);
     }
@@ -129,8 +181,8 @@ public class PropertyAdsCampaignTargetingOptimization {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            advantageAudience, advantagePlacements, mode,
-            targetingOptimizationExpansionAll);
+            advantageAudience, advantagePlacements, hasCustomAudienceExpansion,
+            hasLookalikeExpansion, mode, targetingOptimizationExpansionAll);
     }
     
     @Override
@@ -138,6 +190,8 @@ public class PropertyAdsCampaignTargetingOptimization {
         return Utils.toString(PropertyAdsCampaignTargetingOptimization.class,
                 "advantageAudience", advantageAudience,
                 "advantagePlacements", advantagePlacements,
+                "hasCustomAudienceExpansion", hasCustomAudienceExpansion,
+                "hasLookalikeExpansion", hasLookalikeExpansion,
                 "mode", mode,
                 "targetingOptimizationExpansionAll", targetingOptimizationExpansionAll);
     }
@@ -148,6 +202,10 @@ public class PropertyAdsCampaignTargetingOptimization {
         private Boolean advantageAudience;
 
         private Boolean advantagePlacements;
+
+        private Boolean hasCustomAudienceExpansion;
+
+        private Boolean hasLookalikeExpansion;
 
         private PropertyAdsCampaignTargetingOptimizationMode mode;
 
@@ -168,6 +226,22 @@ public class PropertyAdsCampaignTargetingOptimization {
         }
 
         /**
+         * Platform may deliver beyond the custom audiences (Meta targeting_relaxation_types.custom_audience)
+         */
+        public Builder hasCustomAudienceExpansion(@Nullable Boolean hasCustomAudienceExpansion) {
+            this.hasCustomAudienceExpansion = hasCustomAudienceExpansion;
+            return this;
+        }
+
+        /**
+         * Platform may deliver beyond the lookalike audiences (Meta targeting_relaxation_types.lookalike)
+         */
+        public Builder hasLookalikeExpansion(@Nullable Boolean hasLookalikeExpansion) {
+            this.hasLookalikeExpansion = hasLookalikeExpansion;
+            return this;
+        }
+
+        /**
          * Google: bid_only falsetrue
          */
         public Builder mode(@Nullable PropertyAdsCampaignTargetingOptimizationMode mode) {
@@ -182,8 +256,8 @@ public class PropertyAdsCampaignTargetingOptimization {
 
         public PropertyAdsCampaignTargetingOptimization build() {
             return new PropertyAdsCampaignTargetingOptimization(
-                advantageAudience, advantagePlacements, mode,
-                targetingOptimizationExpansionAll);
+                advantageAudience, advantagePlacements, hasCustomAudienceExpansion,
+                hasLookalikeExpansion, mode, targetingOptimizationExpansionAll);
         }
 
     }

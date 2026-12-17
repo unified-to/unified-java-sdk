@@ -25,6 +25,13 @@ import to.unified.unified_java_sdk.utils.Utils;
  */
 public class ClubsMember {
     /**
+     * The member's home address
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("address")
+    private PropertyClubsMemberAddress address;
+
+    /**
      * The date that this member was created (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -32,11 +39,32 @@ public class ClubsMember {
     private OffsetDateTime createdAt;
 
     /**
+     * YYYY-MM-DD
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("date_of_birth")
+    private OffsetDateTime dateOfBirth;
+
+    /**
+     * The member's email addresses
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("emails")
+    private List<ClubsEmail> emails;
+
+    /**
      * The member's first name
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("first_name")
     private String firstName;
+
+    /**
+     * The member's gender
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("gender")
+    private ClubsMemberGender gender;
 
     /**
      * The group this member belongs to (reference to HrisGroup)
@@ -100,6 +128,13 @@ public class ClubsMember {
     private Map<String, Object> raw;
 
     /**
+     * The member's telephone numbers
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("telephones")
+    private List<ClubsTelephone> telephones;
+
+    /**
      * The last date that this member was updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -108,8 +143,12 @@ public class ClubsMember {
 
     @JsonCreator
     public ClubsMember(
+            @JsonProperty("address") @Nullable PropertyClubsMemberAddress address,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
+            @JsonProperty("date_of_birth") @Nullable OffsetDateTime dateOfBirth,
+            @JsonProperty("emails") @Nullable List<ClubsEmail> emails,
             @JsonProperty("first_name") @Nullable String firstName,
+            @JsonProperty("gender") @Nullable ClubsMemberGender gender,
             @JsonProperty("group_id") @Nullable String groupId,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_admin") @Nullable Boolean isAdmin,
@@ -119,9 +158,14 @@ public class ClubsMember {
             @JsonProperty("metadata") @Nullable List<ClubsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
+            @JsonProperty("telephones") @Nullable List<ClubsTelephone> telephones,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt) {
+        this.address = address;
         this.createdAt = createdAt;
+        this.dateOfBirth = dateOfBirth;
+        this.emails = emails;
         this.firstName = firstName;
+        this.gender = gender;
         this.groupId = groupId;
         this.id = id;
         this.isAdmin = isAdmin;
@@ -131,6 +175,7 @@ public class ClubsMember {
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
+        this.telephones = telephones;
         this.updatedAt = updatedAt;
     }
     
@@ -138,7 +183,16 @@ public class ClubsMember {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null, null, null,
+            null, null);
+    }
+
+    /**
+     * The member's home address
+     */
+    public Optional<PropertyClubsMemberAddress> address() {
+        return Optional.ofNullable(this.address);
     }
 
     /**
@@ -149,10 +203,31 @@ public class ClubsMember {
     }
 
     /**
+     * YYYY-MM-DD
+     */
+    public Optional<OffsetDateTime> dateOfBirth() {
+        return Optional.ofNullable(this.dateOfBirth);
+    }
+
+    /**
+     * The member's email addresses
+     */
+    public Optional<List<ClubsEmail>> emails() {
+        return Optional.ofNullable(this.emails);
+    }
+
+    /**
      * The member's first name
      */
     public Optional<String> firstName() {
         return Optional.ofNullable(this.firstName);
+    }
+
+    /**
+     * The member's gender
+     */
+    public Optional<ClubsMemberGender> gender() {
+        return Optional.ofNullable(this.gender);
     }
 
     /**
@@ -216,6 +291,13 @@ public class ClubsMember {
     }
 
     /**
+     * The member's telephone numbers
+     */
+    public Optional<List<ClubsTelephone>> telephones() {
+        return Optional.ofNullable(this.telephones);
+    }
+
+    /**
      * The last date that this member was updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
     public Optional<OffsetDateTime> updatedAt() {
@@ -224,6 +306,15 @@ public class ClubsMember {
 
     public static Builder builder() {
         return new Builder();
+    }
+
+
+    /**
+     * The member's home address
+     */
+    public ClubsMember withAddress(@Nullable PropertyClubsMemberAddress address) {
+        this.address = address;
+        return this;
     }
 
 
@@ -237,10 +328,37 @@ public class ClubsMember {
 
 
     /**
+     * YYYY-MM-DD
+     */
+    public ClubsMember withDateOfBirth(@Nullable OffsetDateTime dateOfBirth) {
+        this.dateOfBirth = dateOfBirth;
+        return this;
+    }
+
+
+    /**
+     * The member's email addresses
+     */
+    public ClubsMember withEmails(@Nullable List<ClubsEmail> emails) {
+        this.emails = emails;
+        return this;
+    }
+
+
+    /**
      * The member's first name
      */
     public ClubsMember withFirstName(@Nullable String firstName) {
         this.firstName = firstName;
+        return this;
+    }
+
+
+    /**
+     * The member's gender
+     */
+    public ClubsMember withGender(@Nullable ClubsMemberGender gender) {
+        this.gender = gender;
         return this;
     }
 
@@ -324,6 +442,15 @@ public class ClubsMember {
 
 
     /**
+     * The member's telephone numbers
+     */
+    public ClubsMember withTelephones(@Nullable List<ClubsTelephone> telephones) {
+        this.telephones = telephones;
+        return this;
+    }
+
+
+    /**
      * The last date that this member was updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
     public ClubsMember withUpdatedAt(@Nullable OffsetDateTime updatedAt) {
@@ -342,8 +469,12 @@ public class ClubsMember {
         }
         ClubsMember other = (ClubsMember) o;
         return 
+            Utils.enhancedDeepEquals(this.address, other.address) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
+            Utils.enhancedDeepEquals(this.dateOfBirth, other.dateOfBirth) &&
+            Utils.enhancedDeepEquals(this.emails, other.emails) &&
             Utils.enhancedDeepEquals(this.firstName, other.firstName) &&
+            Utils.enhancedDeepEquals(this.gender, other.gender) &&
             Utils.enhancedDeepEquals(this.groupId, other.groupId) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isAdmin, other.isAdmin) &&
@@ -353,23 +484,30 @@ public class ClubsMember {
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
+            Utils.enhancedDeepEquals(this.telephones, other.telephones) &&
             Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt);
     }
     
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            createdAt, firstName, groupId,
-            id, isAdmin, isOwner,
-            lastName, membershipStatus, metadata,
-            name, raw, updatedAt);
+            address, createdAt, dateOfBirth,
+            emails, firstName, gender,
+            groupId, id, isAdmin,
+            isOwner, lastName, membershipStatus,
+            metadata, name, raw,
+            telephones, updatedAt);
     }
     
     @Override
     public String toString() {
         return Utils.toString(ClubsMember.class,
+                "address", address,
                 "createdAt", createdAt,
+                "dateOfBirth", dateOfBirth,
+                "emails", emails,
                 "firstName", firstName,
+                "gender", gender,
                 "groupId", groupId,
                 "id", id,
                 "isAdmin", isAdmin,
@@ -379,15 +517,24 @@ public class ClubsMember {
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
+                "telephones", telephones,
                 "updatedAt", updatedAt);
     }
 
     @SuppressWarnings("UnusedReturnValue")
     public final static class Builder {
 
+        private PropertyClubsMemberAddress address;
+
         private OffsetDateTime createdAt;
 
+        private OffsetDateTime dateOfBirth;
+
+        private List<ClubsEmail> emails;
+
         private String firstName;
+
+        private ClubsMemberGender gender;
 
         private String groupId;
 
@@ -407,10 +554,20 @@ public class ClubsMember {
 
         private Map<String, Object> raw;
 
+        private List<ClubsTelephone> telephones;
+
         private OffsetDateTime updatedAt;
 
         private Builder() {
           // force use of static builder() method
+        }
+
+        /**
+         * The member's home address
+         */
+        public Builder address(@Nullable PropertyClubsMemberAddress address) {
+            this.address = address;
+            return this;
         }
 
         /**
@@ -422,10 +579,34 @@ public class ClubsMember {
         }
 
         /**
+         * YYYY-MM-DD
+         */
+        public Builder dateOfBirth(@Nullable OffsetDateTime dateOfBirth) {
+            this.dateOfBirth = dateOfBirth;
+            return this;
+        }
+
+        /**
+         * The member's email addresses
+         */
+        public Builder emails(@Nullable List<ClubsEmail> emails) {
+            this.emails = emails;
+            return this;
+        }
+
+        /**
          * The member's first name
          */
         public Builder firstName(@Nullable String firstName) {
             this.firstName = firstName;
+            return this;
+        }
+
+        /**
+         * The member's gender
+         */
+        public Builder gender(@Nullable ClubsMemberGender gender) {
+            this.gender = gender;
             return this;
         }
 
@@ -499,6 +680,14 @@ public class ClubsMember {
         }
 
         /**
+         * The member's telephone numbers
+         */
+        public Builder telephones(@Nullable List<ClubsTelephone> telephones) {
+            this.telephones = telephones;
+            return this;
+        }
+
+        /**
          * The last date that this member was updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
          */
         public Builder updatedAt(@Nullable OffsetDateTime updatedAt) {
@@ -508,10 +697,12 @@ public class ClubsMember {
 
         public ClubsMember build() {
             return new ClubsMember(
-                createdAt, firstName, groupId,
-                id, isAdmin, isOwner,
-                lastName, membershipStatus, metadata,
-                name, raw, updatedAt);
+                address, createdAt, dateOfBirth,
+                emails, firstName, gender,
+                groupId, id, isAdmin,
+                isOwner, lastName, membershipStatus,
+                metadata, name, raw,
+                telephones, updatedAt);
         }
 
     }

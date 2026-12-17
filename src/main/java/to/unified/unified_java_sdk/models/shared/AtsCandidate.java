@@ -20,6 +20,14 @@ import to.unified.unified_java_sdk.utils.Utils;
 
 
 public class AtsCandidate {
+    /**
+     * Global unified person ids: the current id first, then every id merged into it. Two records are the
+     * same person when these arrays intersect. Only returned when requested in fields
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("__unified_person_ids")
+    private List<String> unifiedPersonIds;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("address")
@@ -204,6 +212,7 @@ public class AtsCandidate {
 
     @JsonCreator
     public AtsCandidate(
+            @JsonProperty("__unified_person_ids") @Nullable List<String> unifiedPersonIds,
             @JsonProperty("address") @Nullable PropertyAtsCandidateAddress address,
             @JsonProperty("company_id") @Nullable String companyId,
             @JsonProperty("company_name") @Nullable String companyName,
@@ -235,6 +244,7 @@ public class AtsCandidate {
             @JsonProperty("user_id") @Nullable String userId,
             @JsonProperty("user_ids") @Nullable List<String> userIds,
             @JsonProperty("web_url") @Nullable String webUrl) {
+        this.unifiedPersonIds = unifiedPersonIds;
         this.address = address;
         this.companyId = companyId;
         this.companyName = companyName;
@@ -279,7 +289,15 @@ public class AtsCandidate {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
+    }
+
+    /**
+     * Global unified person ids: the current id first, then every id merged into it. Two records are the
+     * same person when these arrays intersect. Only returned when requested in fields
+     */
+    public Optional<List<String>> unifiedPersonIds() {
+        return Optional.ofNullable(this.unifiedPersonIds);
     }
 
     public Optional<PropertyAtsCandidateAddress> address() {
@@ -448,6 +466,16 @@ public class AtsCandidate {
 
     public static Builder builder() {
         return new Builder();
+    }
+
+
+    /**
+     * Global unified person ids: the current id first, then every id merged into it. Two records are the
+     * same person when these arrays intersect. Only returned when requested in fields
+     */
+    public AtsCandidate withUnifiedPersonIds(@Nullable List<String> unifiedPersonIds) {
+        this.unifiedPersonIds = unifiedPersonIds;
+        return this;
     }
 
 
@@ -687,6 +715,7 @@ public class AtsCandidate {
         }
         AtsCandidate other = (AtsCandidate) o;
         return 
+            Utils.enhancedDeepEquals(this.unifiedPersonIds, other.unifiedPersonIds) &&
             Utils.enhancedDeepEquals(this.address, other.address) &&
             Utils.enhancedDeepEquals(this.companyId, other.companyId) &&
             Utils.enhancedDeepEquals(this.companyName, other.companyName) &&
@@ -723,22 +752,23 @@ public class AtsCandidate {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            address, companyId, companyName,
-            createdAt, dateOfBirth, education,
-            emails, experiences, externalIdentifier,
-            firstName, hasDoNotContact, id,
-            imageUrl, isPrivate, jobIds,
-            lastName, linkUrls, metadata,
-            name, origin, raw,
-            skills, sources, summary,
-            tags, telephones, title,
-            updatedAt, userId, userIds,
-            webUrl);
+            unifiedPersonIds, address, companyId,
+            companyName, createdAt, dateOfBirth,
+            education, emails, experiences,
+            externalIdentifier, firstName, hasDoNotContact,
+            id, imageUrl, isPrivate,
+            jobIds, lastName, linkUrls,
+            metadata, name, origin,
+            raw, skills, sources,
+            summary, tags, telephones,
+            title, updatedAt, userId,
+            userIds, webUrl);
     }
     
     @Override
     public String toString() {
         return Utils.toString(AtsCandidate.class,
+                "unifiedPersonIds", unifiedPersonIds,
                 "address", address,
                 "companyId", companyId,
                 "companyName", companyName,
@@ -774,6 +804,8 @@ public class AtsCandidate {
 
     @SuppressWarnings("UnusedReturnValue")
     public final static class Builder {
+
+        private List<String> unifiedPersonIds;
 
         private PropertyAtsCandidateAddress address;
 
@@ -839,6 +871,15 @@ public class AtsCandidate {
 
         private Builder() {
           // force use of static builder() method
+        }
+
+        /**
+         * Global unified person ids: the current id first, then every id merged into it. Two records are the
+         * same person when these arrays intersect. Only returned when requested in fields
+         */
+        public Builder unifiedPersonIds(@Nullable List<String> unifiedPersonIds) {
+            this.unifiedPersonIds = unifiedPersonIds;
+            return this;
         }
 
         public Builder address(@Nullable PropertyAtsCandidateAddress address) {
@@ -1038,17 +1079,17 @@ public class AtsCandidate {
 
         public AtsCandidate build() {
             return new AtsCandidate(
-                address, companyId, companyName,
-                createdAt, dateOfBirth, education,
-                emails, experiences, externalIdentifier,
-                firstName, hasDoNotContact, id,
-                imageUrl, isPrivate, jobIds,
-                lastName, linkUrls, metadata,
-                name, origin, raw,
-                skills, sources, summary,
-                tags, telephones, title,
-                updatedAt, userId, userIds,
-                webUrl);
+                unifiedPersonIds, address, companyId,
+                companyName, createdAt, dateOfBirth,
+                education, emails, experiences,
+                externalIdentifier, firstName, hasDoNotContact,
+                id, imageUrl, isPrivate,
+                jobIds, lastName, linkUrls,
+                metadata, name, origin,
+                raw, skills, sources,
+                summary, tags, telephones,
+                title, updatedAt, userId,
+                userIds, webUrl);
         }
 
     }

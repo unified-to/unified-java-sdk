@@ -77,6 +77,13 @@ public class HrisBankaccount {
     private String currency;
 
     /**
+     * name of the person or entity the bank account belongs to, as registered with the bank
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("holder_name")
+    private String holderName;
+
+    /**
      * International Bank Account Number (non-US accounts)
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -165,6 +172,7 @@ public class HrisBankaccount {
             @JsonProperty("country_code") @Nullable String countryCode,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("currency") @Nullable String currency,
+            @JsonProperty("holder_name") @Nullable String holderName,
             @JsonProperty("iban") @Nullable String iban,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_primary") @Nullable Boolean isPrimary,
@@ -186,6 +194,7 @@ public class HrisBankaccount {
         this.countryCode = countryCode;
         this.createdAt = createdAt;
         this.currency = currency;
+        this.holderName = holderName;
         this.iban = iban;
         this.id = id;
         this.isPrimary = isPrimary;
@@ -207,7 +216,8 @@ public class HrisBankaccount {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<String> accountNumber() {
@@ -259,6 +269,13 @@ public class HrisBankaccount {
 
     public Optional<String> currency() {
         return Optional.ofNullable(this.currency);
+    }
+
+    /**
+     * name of the person or entity the bank account belongs to, as registered with the bank
+     */
+    public Optional<String> holderName() {
+        return Optional.ofNullable(this.holderName);
     }
 
     /**
@@ -411,6 +428,15 @@ public class HrisBankaccount {
 
 
     /**
+     * name of the person or entity the bank account belongs to, as registered with the bank
+     */
+    public HrisBankaccount withHolderName(@Nullable String holderName) {
+        this.holderName = holderName;
+        return this;
+    }
+
+
+    /**
      * International Bank Account Number (non-US accounts)
      */
     public HrisBankaccount withIban(@Nullable String iban) {
@@ -528,6 +554,7 @@ public class HrisBankaccount {
             Utils.enhancedDeepEquals(this.countryCode, other.countryCode) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
+            Utils.enhancedDeepEquals(this.holderName, other.holderName) &&
             Utils.enhancedDeepEquals(this.iban, other.iban) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isPrimary, other.isPrimary) &&
@@ -548,10 +575,11 @@ public class HrisBankaccount {
             accountNumber, accountNumberLast4, accountType,
             bankName, bic, companyId,
             countryCode, createdAt, currency,
-            iban, id, isPrimary,
-            metadata, name, priority,
-            raw, routingNumber, splitAmount,
-            splitType, updatedAt, userId);
+            holderName, iban, id,
+            isPrimary, metadata, name,
+            priority, raw, routingNumber,
+            splitAmount, splitType, updatedAt,
+            userId);
     }
     
     @Override
@@ -566,6 +594,7 @@ public class HrisBankaccount {
                 "countryCode", countryCode,
                 "createdAt", createdAt,
                 "currency", currency,
+                "holderName", holderName,
                 "iban", iban,
                 "id", id,
                 "isPrimary", isPrimary,
@@ -600,6 +629,8 @@ public class HrisBankaccount {
         private OffsetDateTime createdAt;
 
         private String currency;
+
+        private String holderName;
 
         private String iban;
 
@@ -686,6 +717,14 @@ public class HrisBankaccount {
 
         public Builder currency(@Nullable String currency) {
             this.currency = currency;
+            return this;
+        }
+
+        /**
+         * name of the person or entity the bank account belongs to, as registered with the bank
+         */
+        public Builder holderName(@Nullable String holderName) {
+            this.holderName = holderName;
             return this;
         }
 
@@ -781,10 +820,11 @@ public class HrisBankaccount {
                 accountNumber, accountNumberLast4, accountType,
                 bankName, bic, companyId,
                 countryCode, createdAt, currency,
-                iban, id, isPrimary,
-                metadata, name, priority,
-                raw, routingNumber, splitAmount,
-                splitType, updatedAt, userId);
+                holderName, iban, id,
+                isPrimary, metadata, name,
+                priority, raw, routingNumber,
+                splitAmount, splitType, updatedAt,
+                userId);
         }
 
     }
