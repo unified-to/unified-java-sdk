@@ -303,6 +303,8 @@ public class AsyncUnifiedTo {
 
     private final AsyncAgent agent;
 
+    private final AsyncDecision decision;
+
     private final AsyncEmbedding embedding;
 
     private final AsyncMemory memory;
@@ -1113,6 +1115,10 @@ public class AsyncUnifiedTo {
         return agent;
     }
 
+    public AsyncDecision decision() {
+        return decision;
+    }
+
     public AsyncEmbedding embedding() {
         return embedding;
     }
@@ -1724,6 +1730,7 @@ public class AsyncUnifiedTo {
         this.submission = new AsyncSubmission(syncSDK.submission(), sdkConfiguration);
         this.genai = new AsyncGenai(syncSDK.genai(), sdkConfiguration);
         this.agent = new AsyncAgent(syncSDK.agent(), sdkConfiguration);
+        this.decision = new AsyncDecision(syncSDK.decision(), sdkConfiguration);
         this.embedding = new AsyncEmbedding(syncSDK.embedding(), sdkConfiguration);
         this.memory = new AsyncMemory(syncSDK.memory(), sdkConfiguration);
         this.model = new AsyncModel(syncSDK.model(), sdkConfiguration);

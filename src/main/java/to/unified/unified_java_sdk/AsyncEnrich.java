@@ -9,11 +9,14 @@ import jakarta.annotation.Nonnull;
 import jakarta.annotation.Nullable;
 import java.util.concurrent.CompletableFuture;
 import to.unified.unified_java_sdk.models.operations.ListEnrichCompaniesRequest;
+import to.unified.unified_java_sdk.models.operations.ListEnrichLocationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListEnrichPeopleRequest;
 import to.unified.unified_java_sdk.models.operations.SearchEnrichCompaniesRequest;
 import to.unified.unified_java_sdk.models.operations.SearchEnrichPeopleRequest;
 import to.unified.unified_java_sdk.models.operations.async.ListEnrichCompaniesRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListEnrichCompaniesResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListEnrichLocationsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListEnrichLocationsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListEnrichPeopleRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListEnrichPeopleResponse;
 import to.unified.unified_java_sdk.models.operations.async.SearchEnrichCompaniesRequestBuilder;
@@ -21,6 +24,7 @@ import to.unified.unified_java_sdk.models.operations.async.SearchEnrichCompanies
 import to.unified.unified_java_sdk.models.operations.async.SearchEnrichPeopleRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.SearchEnrichPeopleResponse;
 import to.unified.unified_java_sdk.operations.ListEnrichCompanies;
+import to.unified.unified_java_sdk.operations.ListEnrichLocations;
 import to.unified.unified_java_sdk.operations.ListEnrichPeople;
 import to.unified.unified_java_sdk.operations.SearchEnrichCompanies;
 import to.unified.unified_java_sdk.operations.SearchEnrichPeople;
@@ -77,6 +81,49 @@ public class AsyncEnrich {
     public CompletableFuture<ListEnrichCompaniesResponse> listEnrichCompanies(@Nonnull ListEnrichCompaniesRequest request, @Nullable Options options) {
         AsyncRequestOperation<ListEnrichCompaniesRequest, ListEnrichCompaniesResponse> operation
               = new ListEnrichCompanies.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Retrieve geocoding information for a location
+     * 
+     * <p>Forward geocoding: give an address as one line of text, or its parts. Reverse geocoding: give a
+     * latitude and longitude. Returns the best match.
+     * 
+     * @return The async call builder
+     */
+    public ListEnrichLocationsRequestBuilder listEnrichLocations() {
+        return new ListEnrichLocationsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve geocoding information for a location
+     * 
+     * <p>Forward geocoding: give an address as one line of text, or its parts. Reverse geocoding: give a
+     * latitude and longitude. Returns the best match.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListEnrichLocationsResponse>} - The async response
+     */
+    public CompletableFuture<ListEnrichLocationsResponse> listEnrichLocations(@Nonnull ListEnrichLocationsRequest request) {
+        return listEnrichLocations(request, null);
+    }
+
+    /**
+     * Retrieve geocoding information for a location
+     * 
+     * <p>Forward geocoding: give an address as one line of text, or its parts. Reverse geocoding: give a
+     * latitude and longitude. Returns the best match.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListEnrichLocationsResponse>} - The async response
+     */
+    public CompletableFuture<ListEnrichLocationsResponse> listEnrichLocations(@Nonnull ListEnrichLocationsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListEnrichLocationsRequest, ListEnrichLocationsResponse> operation
+              = new ListEnrichLocations.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

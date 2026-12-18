@@ -5,6 +5,7 @@
 ### Available Operations
 
 * [listEnrichCompanies](#listenrichcompanies) - Retrieve enrichment information for a company
+* [listEnrichLocations](#listenrichlocations) - Retrieve geocoding information for a location
 * [listEnrichPeople](#listenrichpeople) - Retrieve enrichment information for a person
 * [searchEnrichCompanies](#searchenrichcompanies) - Search for companies
 * [searchEnrichPeople](#searchenrichpeople) - Search for people
@@ -59,6 +60,63 @@ public class Application {
 ### Response
 
 **[ListEnrichCompaniesResponse](../../models/operations/ListEnrichCompaniesResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## listEnrichLocations
+
+Forward geocoding: give an address as one line of text, or its parts. Reverse geocoding: give a latitude and longitude. Returns the best match.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="listEnrichLocations" method="get" path="/enrich/{connection_id}/location" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.ListEnrichLocationsRequest;
+import to.unified.unified_java_sdk.models.operations.ListEnrichLocationsResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        ListEnrichLocationsRequest req = ListEnrichLocationsRequest.builder()
+                .connectionId("<id>")
+                .build();
+
+        ListEnrichLocationsResponse res = sdk.enrich().listEnrichLocations()
+                .request(req)
+                .call();
+
+        if (res.enrichLocation().isPresent()) {
+            System.out.println(res.enrichLocation().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                           | Type                                                                                | Required                                                                            | Description                                                                         |
+| ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| `request`                                                                           | [ListEnrichLocationsRequest](../../models/operations/ListEnrichLocationsRequest.md) | :heavy_check_mark:                                                                  | The request object to use for the request.                                          |
+
+### Response
+
+**[ListEnrichLocationsResponse](../../models/operations/ListEnrichLocationsResponse.md)**
 
 ### Errors
 

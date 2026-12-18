@@ -131,9 +131,11 @@ public class WebhookObjectType {
     public static final WebhookObjectType UC_SCORECARDTEMPLATE = new WebhookObjectType("uc_scorecardtemplate");
     public static final WebhookObjectType ENRICH_PERSON = new WebhookObjectType("enrich_person");
     public static final WebhookObjectType ENRICH_COMPANY = new WebhookObjectType("enrich_company");
+    public static final WebhookObjectType ENRICH_LOCATION = new WebhookObjectType("enrich_location");
     public static final WebhookObjectType STORAGE_FILE = new WebhookObjectType("storage_file");
     public static final WebhookObjectType GENAI_MODEL = new WebhookObjectType("genai_model");
     public static final WebhookObjectType GENAI_PROMPT = new WebhookObjectType("genai_prompt");
+    public static final WebhookObjectType GENAI_DECISION = new WebhookObjectType("genai_decision");
     public static final WebhookObjectType GENAI_EMBEDDING = new WebhookObjectType("genai_embedding");
     public static final WebhookObjectType GENAI_TASK = new WebhookObjectType("genai_task");
     public static final WebhookObjectType GENAI_AGENT = new WebhookObjectType("genai_agent");
@@ -480,9 +482,11 @@ public class WebhookObjectType {
         map.put("uc_scorecardtemplate", UC_SCORECARDTEMPLATE);
         map.put("enrich_person", ENRICH_PERSON);
         map.put("enrich_company", ENRICH_COMPANY);
+        map.put("enrich_location", ENRICH_LOCATION);
         map.put("storage_file", STORAGE_FILE);
         map.put("genai_model", GENAI_MODEL);
         map.put("genai_prompt", GENAI_PROMPT);
+        map.put("genai_decision", GENAI_DECISION);
         map.put("genai_embedding", GENAI_EMBEDDING);
         map.put("genai_task", GENAI_TASK);
         map.put("genai_agent", GENAI_AGENT);
@@ -761,9 +765,11 @@ public class WebhookObjectType {
         map.put("uc_scorecardtemplate", WebhookObjectTypeEnum.UC_SCORECARDTEMPLATE);
         map.put("enrich_person", WebhookObjectTypeEnum.ENRICH_PERSON);
         map.put("enrich_company", WebhookObjectTypeEnum.ENRICH_COMPANY);
+        map.put("enrich_location", WebhookObjectTypeEnum.ENRICH_LOCATION);
         map.put("storage_file", WebhookObjectTypeEnum.STORAGE_FILE);
         map.put("genai_model", WebhookObjectTypeEnum.GENAI_MODEL);
         map.put("genai_prompt", WebhookObjectTypeEnum.GENAI_PROMPT);
+        map.put("genai_decision", WebhookObjectTypeEnum.GENAI_DECISION);
         map.put("genai_embedding", WebhookObjectTypeEnum.GENAI_EMBEDDING);
         map.put("genai_task", WebhookObjectTypeEnum.GENAI_TASK);
         map.put("genai_agent", WebhookObjectTypeEnum.GENAI_AGENT);
@@ -1043,9 +1049,11 @@ public class WebhookObjectType {
         UC_SCORECARDTEMPLATE("uc_scorecardtemplate"),
         ENRICH_PERSON("enrich_person"),
         ENRICH_COMPANY("enrich_company"),
+        ENRICH_LOCATION("enrich_location"),
         STORAGE_FILE("storage_file"),
         GENAI_MODEL("genai_model"),
         GENAI_PROMPT("genai_prompt"),
+        GENAI_DECISION("genai_decision"),
         GENAI_EMBEDDING("genai_embedding"),
         GENAI_TASK("genai_task"),
         GENAI_AGENT("genai_agent"),

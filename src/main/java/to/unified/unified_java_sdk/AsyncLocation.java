@@ -19,6 +19,7 @@ import to.unified.unified_java_sdk.models.operations.GetHrisLocationRequest;
 import to.unified.unified_java_sdk.models.operations.ListCalendarLocationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListClubsLocationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListCommerceLocationsRequest;
+import to.unified.unified_java_sdk.models.operations.ListEnrichLocationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListFhirLocationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListHealthcareLocationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListHrisLocationsRequest;
@@ -50,6 +51,8 @@ import to.unified.unified_java_sdk.models.operations.async.ListClubsLocationsReq
 import to.unified.unified_java_sdk.models.operations.async.ListClubsLocationsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListCommerceLocationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListCommerceLocationsResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListEnrichLocationsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListEnrichLocationsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListFhirLocationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListFhirLocationsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListHealthcareLocationsRequestBuilder;
@@ -79,6 +82,7 @@ import to.unified.unified_java_sdk.operations.GetHrisLocation;
 import to.unified.unified_java_sdk.operations.ListCalendarLocations;
 import to.unified.unified_java_sdk.operations.ListClubsLocations;
 import to.unified.unified_java_sdk.operations.ListCommerceLocations;
+import to.unified.unified_java_sdk.operations.ListEnrichLocations;
 import to.unified.unified_java_sdk.operations.ListFhirLocations;
 import to.unified.unified_java_sdk.operations.ListHealthcareLocations;
 import to.unified.unified_java_sdk.operations.ListHrisLocations;
@@ -625,6 +629,49 @@ public class AsyncLocation {
     public CompletableFuture<ListCommerceLocationsResponse> listCommerceLocations(@Nonnull ListCommerceLocationsRequest request, @Nullable Options options) {
         AsyncRequestOperation<ListCommerceLocationsRequest, ListCommerceLocationsResponse> operation
               = new ListCommerceLocations.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Retrieve geocoding information for a location
+     * 
+     * <p>Forward geocoding: give an address as one line of text, or its parts. Reverse geocoding: give a
+     * latitude and longitude. Returns the best match.
+     * 
+     * @return The async call builder
+     */
+    public ListEnrichLocationsRequestBuilder listEnrichLocations() {
+        return new ListEnrichLocationsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve geocoding information for a location
+     * 
+     * <p>Forward geocoding: give an address as one line of text, or its parts. Reverse geocoding: give a
+     * latitude and longitude. Returns the best match.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListEnrichLocationsResponse>} - The async response
+     */
+    public CompletableFuture<ListEnrichLocationsResponse> listEnrichLocations(@Nonnull ListEnrichLocationsRequest request) {
+        return listEnrichLocations(request, null);
+    }
+
+    /**
+     * Retrieve geocoding information for a location
+     * 
+     * <p>Forward geocoding: give an address as one line of text, or its parts. Reverse geocoding: give a
+     * latitude and longitude. Returns the best match.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListEnrichLocationsResponse>} - The async response
+     */
+    public CompletableFuture<ListEnrichLocationsResponse> listEnrichLocations(@Nonnull ListEnrichLocationsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListEnrichLocationsRequest, ListEnrichLocationsResponse> operation
+              = new ListEnrichLocations.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

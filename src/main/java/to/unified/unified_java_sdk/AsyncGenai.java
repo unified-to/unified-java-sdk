@@ -9,6 +9,7 @@ import jakarta.annotation.Nonnull;
 import jakarta.annotation.Nullable;
 import java.util.concurrent.CompletableFuture;
 import to.unified.unified_java_sdk.models.operations.CreateGenaiAgentRequest;
+import to.unified.unified_java_sdk.models.operations.CreateGenaiDecisionRequest;
 import to.unified.unified_java_sdk.models.operations.CreateGenaiEmbeddingRequest;
 import to.unified.unified_java_sdk.models.operations.CreateGenaiMemoryRequest;
 import to.unified.unified_java_sdk.models.operations.CreateGenaiOrganizationRequest;
@@ -41,6 +42,8 @@ import to.unified.unified_java_sdk.models.operations.UpdateGenaiOrganizationRequ
 import to.unified.unified_java_sdk.models.operations.UpdateGenaiTaskRequest;
 import to.unified.unified_java_sdk.models.operations.async.CreateGenaiAgentRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreateGenaiAgentResponse;
+import to.unified.unified_java_sdk.models.operations.async.CreateGenaiDecisionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.CreateGenaiDecisionResponse;
 import to.unified.unified_java_sdk.models.operations.async.CreateGenaiEmbeddingRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreateGenaiEmbeddingResponse;
 import to.unified.unified_java_sdk.models.operations.async.CreateGenaiMemoryRequestBuilder;
@@ -102,6 +105,7 @@ import to.unified.unified_java_sdk.models.operations.async.UpdateGenaiOrganizati
 import to.unified.unified_java_sdk.models.operations.async.UpdateGenaiTaskRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.UpdateGenaiTaskResponse;
 import to.unified.unified_java_sdk.operations.CreateGenaiAgent;
+import to.unified.unified_java_sdk.operations.CreateGenaiDecision;
 import to.unified.unified_java_sdk.operations.CreateGenaiEmbedding;
 import to.unified.unified_java_sdk.operations.CreateGenaiMemory;
 import to.unified.unified_java_sdk.operations.CreateGenaiOrganization;
@@ -194,6 +198,49 @@ public class AsyncGenai {
     public CompletableFuture<CreateGenaiAgentResponse> createGenaiAgent(@Nonnull CreateGenaiAgentRequest request, @Nullable Options options) {
         AsyncRequestOperation<CreateGenaiAgentRequest, CreateGenaiAgentResponse> operation
               = new CreateGenaiAgent.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Create a decision
+     * 
+     * <p>Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are
+     * mapped to the provider's API. Returns the created GenaiDecision.
+     * 
+     * @return The async call builder
+     */
+    public CreateGenaiDecisionRequestBuilder createGenaiDecision() {
+        return new CreateGenaiDecisionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a decision
+     * 
+     * <p>Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are
+     * mapped to the provider's API. Returns the created GenaiDecision.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<CreateGenaiDecisionResponse>} - The async response
+     */
+    public CompletableFuture<CreateGenaiDecisionResponse> createGenaiDecision(@Nonnull CreateGenaiDecisionRequest request) {
+        return createGenaiDecision(request, null);
+    }
+
+    /**
+     * Create a decision
+     * 
+     * <p>Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are
+     * mapped to the provider's API. Returns the created GenaiDecision.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<CreateGenaiDecisionResponse>} - The async response
+     */
+    public CompletableFuture<CreateGenaiDecisionResponse> createGenaiDecision(@Nonnull CreateGenaiDecisionRequest request, @Nullable Options options) {
+        AsyncRequestOperation<CreateGenaiDecisionRequest, CreateGenaiDecisionResponse> operation
+              = new CreateGenaiDecision.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

@@ -1200,6 +1200,11 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
 
 
     @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("enrich_location_read")
+    private String enrichLocationRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("enrich_person_read")
     private String enrichPersonRead;
 
@@ -1232,6 +1237,16 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("genai_agent_write")
     private String genaiAgentWrite;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("genai_decision_read")
+    private String genaiDecisionRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("genai_decision_write")
+    private String genaiDecisionWrite;
 
 
     @JsonInclude(Include.NON_ABSENT)
@@ -3544,6 +3559,10 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
         return Optional.ofNullable(this.enrichCompanyRead);
     }
 
+    public Optional<String> enrichLocationRead() {
+        return Optional.ofNullable(this.enrichLocationRead);
+    }
+
     public Optional<String> enrichPersonRead() {
         return Optional.ofNullable(this.enrichPersonRead);
     }
@@ -3570,6 +3589,14 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
 
     public Optional<String> genaiAgentWrite() {
         return Optional.ofNullable(this.genaiAgentWrite);
+    }
+
+    public Optional<String> genaiDecisionRead() {
+        return Optional.ofNullable(this.genaiDecisionRead);
+    }
+
+    public Optional<String> genaiDecisionWrite() {
+        return Optional.ofNullable(this.genaiDecisionWrite);
     }
 
     public Optional<String> genaiEmbeddingRead() {
@@ -6085,6 +6112,12 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
     }
 
 
+    public PropertyWorkspaceIntegrationPatchOverridenScopes withEnrichLocationRead(@Nullable String enrichLocationRead) {
+        this.enrichLocationRead = enrichLocationRead;
+        return this;
+    }
+
+
     public PropertyWorkspaceIntegrationPatchOverridenScopes withEnrichPersonRead(@Nullable String enrichPersonRead) {
         this.enrichPersonRead = enrichPersonRead;
         return this;
@@ -6123,6 +6156,18 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
 
     public PropertyWorkspaceIntegrationPatchOverridenScopes withGenaiAgentWrite(@Nullable String genaiAgentWrite) {
         this.genaiAgentWrite = genaiAgentWrite;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationPatchOverridenScopes withGenaiDecisionRead(@Nullable String genaiDecisionRead) {
+        this.genaiDecisionRead = genaiDecisionRead;
+        return this;
+    }
+
+
+    public PropertyWorkspaceIntegrationPatchOverridenScopes withGenaiDecisionWrite(@Nullable String genaiDecisionWrite) {
+        this.genaiDecisionWrite = genaiDecisionWrite;
         return this;
     }
 
@@ -8011,6 +8056,7 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
             Utils.enhancedDeepEquals(this.dmsVehiclesaleRead, other.dmsVehiclesaleRead) &&
             Utils.enhancedDeepEquals(this.dmsVehiclesaleWrite, other.dmsVehiclesaleWrite) &&
             Utils.enhancedDeepEquals(this.enrichCompanyRead, other.enrichCompanyRead) &&
+            Utils.enhancedDeepEquals(this.enrichLocationRead, other.enrichLocationRead) &&
             Utils.enhancedDeepEquals(this.enrichPersonRead, other.enrichPersonRead) &&
             Utils.enhancedDeepEquals(this.formsFormRead, other.formsFormRead) &&
             Utils.enhancedDeepEquals(this.formsFormWrite, other.formsFormWrite) &&
@@ -8018,6 +8064,8 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
             Utils.enhancedDeepEquals(this.formsSubmissionWrite, other.formsSubmissionWrite) &&
             Utils.enhancedDeepEquals(this.genaiAgentRead, other.genaiAgentRead) &&
             Utils.enhancedDeepEquals(this.genaiAgentWrite, other.genaiAgentWrite) &&
+            Utils.enhancedDeepEquals(this.genaiDecisionRead, other.genaiDecisionRead) &&
+            Utils.enhancedDeepEquals(this.genaiDecisionWrite, other.genaiDecisionWrite) &&
             Utils.enhancedDeepEquals(this.genaiEmbeddingRead, other.genaiEmbeddingRead) &&
             Utils.enhancedDeepEquals(this.genaiEmbeddingWrite, other.genaiEmbeddingWrite) &&
             Utils.enhancedDeepEquals(this.genaiMemoryRead, other.genaiMemoryRead) &&
@@ -8374,9 +8422,10 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
             dmsPartRead, dmsPartWrite, dmsPartsaleRead,
             dmsPartsaleWrite, dmsRepairorderRead, dmsRepairorderWrite,
             dmsVehicleRead, dmsVehicleWrite, dmsVehiclesaleRead,
-            dmsVehiclesaleWrite, enrichCompanyRead, enrichPersonRead,
-            formsFormRead, formsFormWrite, formsSubmissionRead,
-            formsSubmissionWrite, genaiAgentRead, genaiAgentWrite,
+            dmsVehiclesaleWrite, enrichCompanyRead, enrichLocationRead,
+            enrichPersonRead, formsFormRead, formsFormWrite,
+            formsSubmissionRead, formsSubmissionWrite, genaiAgentRead,
+            genaiAgentWrite, genaiDecisionRead, genaiDecisionWrite,
             genaiEmbeddingRead, genaiEmbeddingWrite, genaiMemoryRead,
             genaiMemoryWrite, genaiModelRead, genaiOrganizationRead,
             genaiOrganizationWrite, genaiPromptRead, genaiPromptWrite,
@@ -8709,6 +8758,7 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
                 "dmsVehiclesaleRead", dmsVehiclesaleRead,
                 "dmsVehiclesaleWrite", dmsVehiclesaleWrite,
                 "enrichCompanyRead", enrichCompanyRead,
+                "enrichLocationRead", enrichLocationRead,
                 "enrichPersonRead", enrichPersonRead,
                 "formsFormRead", formsFormRead,
                 "formsFormWrite", formsFormWrite,
@@ -8716,6 +8766,8 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
                 "formsSubmissionWrite", formsSubmissionWrite,
                 "genaiAgentRead", genaiAgentRead,
                 "genaiAgentWrite", genaiAgentWrite,
+                "genaiDecisionRead", genaiDecisionRead,
+                "genaiDecisionWrite", genaiDecisionWrite,
                 "genaiEmbeddingRead", genaiEmbeddingRead,
                 "genaiEmbeddingWrite", genaiEmbeddingWrite,
                 "genaiMemoryRead", genaiMemoryRead,
@@ -9468,6 +9520,8 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
 
         private String enrichCompanyRead;
 
+        private String enrichLocationRead;
+
         private String enrichPersonRead;
 
         private String formsFormRead;
@@ -9481,6 +9535,10 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
         private String genaiAgentRead;
 
         private String genaiAgentWrite;
+
+        private String genaiDecisionRead;
+
+        private String genaiDecisionWrite;
 
         private String genaiEmbeddingRead;
 
@@ -11448,6 +11506,12 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
             return this;
         }
 
+        @JsonProperty("enrich_location_read")
+        public Builder enrichLocationRead(@Nullable String enrichLocationRead) {
+            this.enrichLocationRead = enrichLocationRead;
+            return this;
+        }
+
         @JsonProperty("enrich_person_read")
         public Builder enrichPersonRead(@Nullable String enrichPersonRead) {
             this.enrichPersonRead = enrichPersonRead;
@@ -11487,6 +11551,18 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
         @JsonProperty("genai_agent_write")
         public Builder genaiAgentWrite(@Nullable String genaiAgentWrite) {
             this.genaiAgentWrite = genaiAgentWrite;
+            return this;
+        }
+
+        @JsonProperty("genai_decision_read")
+        public Builder genaiDecisionRead(@Nullable String genaiDecisionRead) {
+            this.genaiDecisionRead = genaiDecisionRead;
+            return this;
+        }
+
+        @JsonProperty("genai_decision_write")
+        public Builder genaiDecisionWrite(@Nullable String genaiDecisionWrite) {
+            this.genaiDecisionWrite = genaiDecisionWrite;
             return this;
         }
 
@@ -13365,6 +13441,7 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
             _instance.dmsVehiclesaleRead = dmsVehiclesaleRead;
             _instance.dmsVehiclesaleWrite = dmsVehiclesaleWrite;
             _instance.enrichCompanyRead = enrichCompanyRead;
+            _instance.enrichLocationRead = enrichLocationRead;
             _instance.enrichPersonRead = enrichPersonRead;
             _instance.formsFormRead = formsFormRead;
             _instance.formsFormWrite = formsFormWrite;
@@ -13372,6 +13449,8 @@ public class PropertyWorkspaceIntegrationPatchOverridenScopes {
             _instance.formsSubmissionWrite = formsSubmissionWrite;
             _instance.genaiAgentRead = genaiAgentRead;
             _instance.genaiAgentWrite = genaiAgentWrite;
+            _instance.genaiDecisionRead = genaiDecisionRead;
+            _instance.genaiDecisionWrite = genaiDecisionWrite;
             _instance.genaiEmbeddingRead = genaiEmbeddingRead;
             _instance.genaiEmbeddingWrite = genaiEmbeddingWrite;
             _instance.genaiMemoryRead = genaiMemoryRead;

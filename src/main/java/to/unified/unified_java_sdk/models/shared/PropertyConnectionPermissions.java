@@ -220,6 +220,8 @@ public class PropertyConnectionPermissions {
     public static final PropertyConnectionPermissions GENAI_MODEL_READ = new PropertyConnectionPermissions("genai_model_read");
     public static final PropertyConnectionPermissions GENAI_PROMPT_READ = new PropertyConnectionPermissions("genai_prompt_read");
     public static final PropertyConnectionPermissions GENAI_PROMPT_WRITE = new PropertyConnectionPermissions("genai_prompt_write");
+    public static final PropertyConnectionPermissions GENAI_DECISION_READ = new PropertyConnectionPermissions("genai_decision_read");
+    public static final PropertyConnectionPermissions GENAI_DECISION_WRITE = new PropertyConnectionPermissions("genai_decision_write");
     public static final PropertyConnectionPermissions GENAI_EMBEDDING_READ = new PropertyConnectionPermissions("genai_embedding_read");
     public static final PropertyConnectionPermissions GENAI_EMBEDDING_WRITE = new PropertyConnectionPermissions("genai_embedding_write");
     public static final PropertyConnectionPermissions GENAI_TASK_READ = new PropertyConnectionPermissions("genai_task_read");
@@ -299,6 +301,7 @@ public class PropertyConnectionPermissions {
     public static final PropertyConnectionPermissions CALENDAR_LOCATION_READ = new PropertyConnectionPermissions("calendar_location_read");
     public static final PropertyConnectionPermissions ENRICH_PERSON_READ = new PropertyConnectionPermissions("enrich_person_read");
     public static final PropertyConnectionPermissions ENRICH_COMPANY_READ = new PropertyConnectionPermissions("enrich_company_read");
+    public static final PropertyConnectionPermissions ENRICH_LOCATION_READ = new PropertyConnectionPermissions("enrich_location_read");
     public static final PropertyConnectionPermissions ADS_AD_READ = new PropertyConnectionPermissions("ads_ad_read");
     public static final PropertyConnectionPermissions ADS_AD_WRITE = new PropertyConnectionPermissions("ads_ad_write");
     public static final PropertyConnectionPermissions ADS_CAMPAIGN_READ = new PropertyConnectionPermissions("ads_campaign_read");
@@ -809,6 +812,8 @@ public class PropertyConnectionPermissions {
         map.put("genai_model_read", GENAI_MODEL_READ);
         map.put("genai_prompt_read", GENAI_PROMPT_READ);
         map.put("genai_prompt_write", GENAI_PROMPT_WRITE);
+        map.put("genai_decision_read", GENAI_DECISION_READ);
+        map.put("genai_decision_write", GENAI_DECISION_WRITE);
         map.put("genai_embedding_read", GENAI_EMBEDDING_READ);
         map.put("genai_embedding_write", GENAI_EMBEDDING_WRITE);
         map.put("genai_task_read", GENAI_TASK_READ);
@@ -888,6 +893,7 @@ public class PropertyConnectionPermissions {
         map.put("calendar_location_read", CALENDAR_LOCATION_READ);
         map.put("enrich_person_read", ENRICH_PERSON_READ);
         map.put("enrich_company_read", ENRICH_COMPANY_READ);
+        map.put("enrich_location_read", ENRICH_LOCATION_READ);
         map.put("ads_ad_read", ADS_AD_READ);
         map.put("ads_ad_write", ADS_AD_WRITE);
         map.put("ads_campaign_read", ADS_CAMPAIGN_READ);
@@ -1330,6 +1336,8 @@ public class PropertyConnectionPermissions {
         map.put("genai_model_read", PropertyConnectionPermissionsEnum.GENAI_MODEL_READ);
         map.put("genai_prompt_read", PropertyConnectionPermissionsEnum.GENAI_PROMPT_READ);
         map.put("genai_prompt_write", PropertyConnectionPermissionsEnum.GENAI_PROMPT_WRITE);
+        map.put("genai_decision_read", PropertyConnectionPermissionsEnum.GENAI_DECISION_READ);
+        map.put("genai_decision_write", PropertyConnectionPermissionsEnum.GENAI_DECISION_WRITE);
         map.put("genai_embedding_read", PropertyConnectionPermissionsEnum.GENAI_EMBEDDING_READ);
         map.put("genai_embedding_write", PropertyConnectionPermissionsEnum.GENAI_EMBEDDING_WRITE);
         map.put("genai_task_read", PropertyConnectionPermissionsEnum.GENAI_TASK_READ);
@@ -1409,6 +1417,7 @@ public class PropertyConnectionPermissions {
         map.put("calendar_location_read", PropertyConnectionPermissionsEnum.CALENDAR_LOCATION_READ);
         map.put("enrich_person_read", PropertyConnectionPermissionsEnum.ENRICH_PERSON_READ);
         map.put("enrich_company_read", PropertyConnectionPermissionsEnum.ENRICH_COMPANY_READ);
+        map.put("enrich_location_read", PropertyConnectionPermissionsEnum.ENRICH_LOCATION_READ);
         map.put("ads_ad_read", PropertyConnectionPermissionsEnum.ADS_AD_READ);
         map.put("ads_ad_write", PropertyConnectionPermissionsEnum.ADS_AD_WRITE);
         map.put("ads_campaign_read", PropertyConnectionPermissionsEnum.ADS_CAMPAIGN_READ);
@@ -1852,6 +1861,8 @@ public class PropertyConnectionPermissions {
         GENAI_MODEL_READ("genai_model_read"),
         GENAI_PROMPT_READ("genai_prompt_read"),
         GENAI_PROMPT_WRITE("genai_prompt_write"),
+        GENAI_DECISION_READ("genai_decision_read"),
+        GENAI_DECISION_WRITE("genai_decision_write"),
         GENAI_EMBEDDING_READ("genai_embedding_read"),
         GENAI_EMBEDDING_WRITE("genai_embedding_write"),
         GENAI_TASK_READ("genai_task_read"),
@@ -1931,6 +1942,7 @@ public class PropertyConnectionPermissions {
         CALENDAR_LOCATION_READ("calendar_location_read"),
         ENRICH_PERSON_READ("enrich_person_read"),
         ENRICH_COMPANY_READ("enrich_company_read"),
+        ENRICH_LOCATION_READ("enrich_location_read"),
         ADS_AD_READ("ads_ad_read"),
         ADS_AD_WRITE("ads_ad_write"),
         ADS_CAMPAIGN_READ("ads_campaign_read"),

@@ -26,7 +26,7 @@ public class GenaiAnswer {
     private Double confidence;
 
     /**
-     * The id of the genai_prompt question that this answers.
+     * The id of the genai_decision question that this answers.
      */
     @JsonProperty("id")
     private String id;
@@ -89,7 +89,7 @@ public class GenaiAnswer {
     }
 
     /**
-     * The id of the genai_prompt question that this answers.
+     * The id of the genai_decision question that this answers.
      */
     public String id() {
         return this.id;
@@ -135,7 +135,7 @@ public class GenaiAnswer {
 
 
     /**
-     * The id of the genai_prompt question that this answers.
+     * The id of the genai_decision question that this answers.
      */
     public GenaiAnswer withId(@Nonnull String id) {
         this.id = Utils.checkNotNull(id, "id");
@@ -240,7 +240,7 @@ public class GenaiAnswer {
         }
 
         /**
-         * The id of the genai_prompt question that this answers.
+         * The id of the genai_decision question that this answers.
          */
         public Builder id(@Nonnull String id) {
             this.id = Utils.checkNotNull(id, "id");

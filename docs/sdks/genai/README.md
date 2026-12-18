@@ -5,6 +5,7 @@
 ### Available Operations
 
 * [createGenaiAgent](#creategenaiagent) - Create an agent
+* [createGenaiDecision](#creategenaidecision) - Create a decision
 * [createGenaiEmbedding](#creategenaiembedding) - Create an embedding
 * [createGenaiMemory](#creategenaimemory) - Create a memory
 * [createGenaiOrganization](#creategenaiorganization) - Create an organization
@@ -68,11 +69,11 @@ public class Application {
                 .genaiAgent(GenaiAgent.builder()
                     .createdAt(OffsetDateTime.parse("2020-12-18T02:23:33.723Z"))
                     .description("Sperno despecto.")
-                    .id("ea4a17a4-1e6e-43ab-acba-b19e37c3fd86")
+                    .id("0adb5e44-fec4-43e8-82a1-8961fa0e72ce")
                     .instructions("Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.")
                     .isActive(false)
                     .name("testimonial suddenly")
-                    .updatedAt(OffsetDateTime.parse("2025-12-01T12:24:01.012Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-02T08:14:27.168Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -97,6 +98,124 @@ public class Application {
 ### Response
 
 **[CreateGenaiAgentResponse](../../models/operations/CreateGenaiAgentResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## createGenaiDecision
+
+Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Returns the created GenaiDecision.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="createGenaiDecision" method="post" path="/genai/{connection_id}/decision" example="genai_decision" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import java.util.List;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.CreateGenaiDecisionRequest;
+import to.unified.unified_java_sdk.models.operations.CreateGenaiDecisionResponse;
+import to.unified.unified_java_sdk.models.shared.*;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        CreateGenaiDecisionRequest req = CreateGenaiDecisionRequest.builder()
+                .genaiDecision(GenaiDecision.builder()
+                    .answers(List.of(
+                        GenaiAnswer.builder()
+                            .id("o0ysSc4S")
+                            .type(GenaiAnswerType.SCORE)
+                            .confidence(0.7631093072704971)
+                            .probabilities(List.of(
+                                GenaiAnswerProbability.builder()
+                                    .option("qui")
+                                    .probability(0.1041784395929426)
+                                    .build(),
+                                GenaiAnswerProbability.builder()
+                                    .option("advenio")
+                                    .probability(0.020018219016492367)
+                                    .build()))
+                            .score(0.19052154896780849)
+                            .value("conor")
+                            .build(),
+                        GenaiAnswer.builder()
+                            .id("clBft6dQ")
+                            .type(GenaiAnswerType.CHOICE)
+                            .confidence(0.8946057627908885)
+                            .probabilities(List.of(
+                                GenaiAnswerProbability.builder()
+                                    .option("comitatus")
+                                    .probability(0.7115685022436082)
+                                    .build()))
+                            .score(0.9313188439700752)
+                            .value("spoliatio")
+                            .build()))
+                    .messages(List.of(
+                        GenaiContent.builder()
+                            .content("Aequitas voluptas carpo perferendis voluptates tamisium expedita urbanus.")
+                            .images(List.of())
+                            .role(Role.USER)
+                            .build(),
+                        GenaiContent.builder()
+                            .content("Summisse temptatio vicissitudo alius patria tot perspiciatis triduana agnitio.")
+                            .images(List.of())
+                            .role(Role.SYSTEM)
+                            .build()))
+                    .questions(List.of(
+                        GenaiQuestion.builder()
+                            .id("x3Rd3fyG")
+                            .instructions("Suggero dedico sumo theatrum conitor tres aestivus defendo damnatio terminatio.")
+                            .type(GenaiQuestionType.BOOLEAN)
+                            .options(List.of(
+                                "vulgo",
+                                "caterva"))
+                            .build(),
+                        GenaiQuestion.builder()
+                            .id("MXDj653v")
+                            .instructions("Voluptatem centum unde cervus defessus allatus amitto summisse.")
+                            .type(GenaiQuestionType.BOOLEAN)
+                            .options(List.of(
+                                "vita",
+                                "sursum"))
+                            .build()))
+                    .tokensUsed(325d)
+                    .build())
+                .connectionId("<id>")
+                .build();
+
+        CreateGenaiDecisionResponse res = sdk.genai().createGenaiDecision()
+                .request(req)
+                .call();
+
+        if (res.genaiDecision().isPresent()) {
+            System.out.println(res.genaiDecision().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                           | Type                                                                                | Required                                                                            | Description                                                                         |
+| ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| `request`                                                                           | [CreateGenaiDecisionRequest](../../models/operations/CreateGenaiDecisionRequest.md) | :heavy_check_mark:                                                                  | The request object to use for the request.                                          |
+
+### Response
+
+**[CreateGenaiDecisionResponse](../../models/operations/CreateGenaiDecisionResponse.md)**
 
 ### Errors
 
@@ -140,7 +259,7 @@ public class Application {
                     .dimension(423d)
                     .embeddings("Venia tutis cernuus viscus officiis utilis porro utique.")
                     .encodingFormat(EncodingFormat.FLOAT)
-                    .id("d59a1702-5193-4028-a920-83d62cd30c42")
+                    .id("86cef2b5-2e3a-4378-8ecb-98826f13ae96")
                     .maxTokens(223d)
                     .tokensUsed(836d)
                     .type("classification")
@@ -208,7 +327,7 @@ public class Application {
                 .genaiMemory(GenaiMemory.builder()
                     .content("Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.")
                     .createdAt(OffsetDateTime.parse("2021-10-22T04:14:41.668Z"))
-                    .id("729fb0fc-0ca9-4dfc-8efc-9766246f8cfe")
+                    .id("6d285740-559c-40e8-a243-4497c88de2c4")
                     .metadata(List.of(
                         GenaiMetadata.builder()
                             .extraData(GenaiMetadataExtraData.of(Map.ofEntries(
@@ -221,7 +340,7 @@ public class Application {
                             .build()))
                     .name("tabella.md")
                     .type(GenaiMemoryType.MEMORY)
-                    .updatedAt(OffsetDateTime.parse("2023-05-13T02:04:03.509Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-05-13T09:18:51.751Z"))
                     .userIdentifier("70613433-847d-4db6-a8ea-96a2d7513dad")
                     .build())
                 .connectionId("<id>")
@@ -286,10 +405,10 @@ public class Application {
                 .genaiOrganization(GenaiOrganization.builder()
                     .createdAt(OffsetDateTime.parse("2020-10-27T16:03:47.122Z"))
                     .description("Subito teneo arbor.")
-                    .id("2e0fd099-570f-4b4d-9e7a-19061210cd76")
+                    .id("3564de78-9262-4832-9f70-7d2799917f0e")
                     .isActive(false)
                     .name("yum yuck")
-                    .updatedAt(OffsetDateTime.parse("2023-02-16T20:20:34.763Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-17T05:21:56.621Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -350,25 +469,8 @@ public class Application {
 
         CreateGenaiPromptRequest req = CreateGenaiPromptRequest.builder()
                 .genaiPrompt(GenaiPrompt.builder()
-                    .answers(List.of(
-                        GenaiAnswer.builder()
-                            .id("DiYHdUlr")
-                            .type(GenaiAnswerType.CHOICE)
-                            .confidence(0.5384309098590165)
-                            .probabilities(List.of(
-                                GenaiAnswerProbability.builder()
-                                    .option("ulterius")
-                                    .probability(0.05683182482607663)
-                                    .build(),
-                                GenaiAnswerProbability.builder()
-                                    .option("spiculum")
-                                    .probability(0.1404057613108307)
-                                    .build()))
-                            .score(0.05974147981032729)
-                            .value("vilicus")
-                            .build()))
-                    .hasThread(false)
-                    .id("lGiOgAB6MLc1sMVUZnBJtXQG")
+                    .hasThread(true)
+                    .id("9SIZCOoV6IURtvsgsUyLAAaM")
                     .maxTokens(0.4677782787475735)
                     .mcpAuthorizationToken("45c837a2-ed2d-458f-b4bc-782f4a6b065b")
                     .mcpDeferredTools(List.of())
@@ -383,34 +485,6 @@ public class Application {
                             .content("Circumvenio una demitto ventito chirographum culpo vos cohibeo complectus speciosus.")
                             .images(List.of())
                             .role(Role.SYSTEM)
-                            .build()))
-                    .questions(List.of(
-                        GenaiQuestion.builder()
-                            .id("9SIZCOoV")
-                            .instructions("Supellex verbera universe.")
-                            .type(GenaiQuestionType.BOOLEAN)
-                            .options(List.of(
-                                "dens",
-                                "doloribus",
-                                "degusto"))
-                            .build(),
-                        GenaiQuestion.builder()
-                            .id("gsUyLAAa")
-                            .instructions("Amplexus abundans caelestis patrocinor vulgivagus condico adduco tego apostolus.")
-                            .type(GenaiQuestionType.CHOICE)
-                            .options(List.of(
-                                "decretum",
-                                "vesica",
-                                "amet"))
-                            .build(),
-                        GenaiQuestion.builder()
-                            .id("Dwh6TeZp")
-                            .instructions("Capio somnus pauper summisse veniam comes.")
-                            .type(GenaiQuestionType.BOOLEAN)
-                            .options(List.of(
-                                "depulso",
-                                "deficio",
-                                "sustineo"))
                             .build()))
                     .responses(List.of(
                         "Vereor pecco avarus derideo sumptus."))
@@ -477,10 +551,10 @@ public class Application {
 
         CreateGenaiTaskRequest req = CreateGenaiTaskRequest.builder()
                 .genaiTask(GenaiTask.builder()
-                    .completedAt(OffsetDateTime.parse("2025-11-17T05:11:56.289Z"))
+                    .completedAt(OffsetDateTime.parse("2025-11-18T00:59:07.880Z"))
                     .createdAt(OffsetDateTime.parse("2020-10-25T20:19:33.247Z"))
                     .filesChanged(19d)
-                    .id("30d4f260-b460-46f7-a8d8-9a80f8a03ee9")
+                    .id("85e63283-899b-44ef-baa5-592bf622f79a")
                     .instructions("Angustus cubo cupio abundans admoveo sumptus.")
                     .linesAdded(244d)
                     .linesDeleted(118d)
@@ -494,12 +568,12 @@ public class Application {
                     .pullrequestUrl("https://github.com/felicity.rowe61/eek-save/pull/383")
                     .repoUrl("https://github.com/felicity.rowe61/eek-save")
                     .sourceBranchIdentifier("main")
-                    .startedAt(OffsetDateTime.parse("2024-06-24T09:42:00.066Z"))
+                    .startedAt(OffsetDateTime.parse("2024-06-25T00:01:06.210Z"))
                     .status(GenaiTaskStatus.BLOCKED)
                     .summary("Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.")
                     .targetBranchIdentifier("agent/eek-save")
                     .tokensUsed(2165d)
-                    .updatedAt(OffsetDateTime.parse("2023-03-20T12:57:43.722Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-03-20T22:20:10.768Z"))
                     .webUrl("https://monstrous-honesty.net")
                     .build())
                 .connectionId("<id>")
@@ -1254,11 +1328,11 @@ public class Application {
                 .genaiAgent(GenaiAgent.builder()
                     .createdAt(OffsetDateTime.parse("2020-12-18T02:23:33.723Z"))
                     .description("Sperno despecto.")
-                    .id("1cf03614-8c50-4d0d-825e-baa2f7511be0")
+                    .id("566bd4b4-da82-4f99-be89-ed64e4d36e60")
                     .instructions("Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.")
                     .isActive(false)
                     .name("testimonial suddenly")
-                    .updatedAt(OffsetDateTime.parse("2025-12-01T12:24:01.014Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-02T08:14:27.170Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1324,7 +1398,7 @@ public class Application {
                 .genaiMemory(GenaiMemory.builder()
                     .content("Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.")
                     .createdAt(OffsetDateTime.parse("2021-10-22T04:14:41.668Z"))
-                    .id("990aebc5-9be1-4947-9ab2-a4979f5c65b4")
+                    .id("a1689c0b-149f-4b07-a44c-e8106d17124a")
                     .metadata(List.of(
                         GenaiMetadata.builder()
                             .extraData(GenaiMetadataExtraData.of(Map.ofEntries(
@@ -1337,7 +1411,7 @@ public class Application {
                             .build()))
                     .name("tabella.md")
                     .type(GenaiMemoryType.MEMORY)
-                    .updatedAt(OffsetDateTime.parse("2023-05-13T02:04:03.511Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-05-13T09:18:51.754Z"))
                     .userIdentifier("70613433-847d-4db6-a8ea-96a2d7513dad")
                     .build())
                 .connectionId("<id>")
@@ -1403,10 +1477,10 @@ public class Application {
                 .genaiOrganization(GenaiOrganization.builder()
                     .createdAt(OffsetDateTime.parse("2020-10-27T16:03:47.122Z"))
                     .description("Subito teneo arbor.")
-                    .id("375498e0-49c0-4d1c-a49e-e40310c5f458")
+                    .id("0da13eed-d92f-41e5-99ac-cfca644ea201")
                     .isActive(false)
                     .name("yum yuck")
-                    .updatedAt(OffsetDateTime.parse("2023-02-16T20:20:34.764Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-17T05:21:56.622Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1469,10 +1543,10 @@ public class Application {
 
         PatchGenaiTaskRequest req = PatchGenaiTaskRequest.builder()
                 .genaiTask(GenaiTask.builder()
-                    .completedAt(OffsetDateTime.parse("2025-11-17T05:11:56.296Z"))
+                    .completedAt(OffsetDateTime.parse("2025-11-18T00:59:07.887Z"))
                     .createdAt(OffsetDateTime.parse("2020-10-25T20:19:33.247Z"))
                     .filesChanged(19d)
-                    .id("8a4c185a-c72b-46d7-b162-3dae24b88ab1")
+                    .id("9f713339-88bf-46a0-b3dc-a1548bbaa72e")
                     .instructions("Angustus cubo cupio abundans admoveo sumptus.")
                     .linesAdded(244d)
                     .linesDeleted(118d)
@@ -1486,12 +1560,12 @@ public class Application {
                     .pullrequestUrl("https://github.com/felicity.rowe61/eek-save/pull/383")
                     .repoUrl("https://github.com/felicity.rowe61/eek-save")
                     .sourceBranchIdentifier("main")
-                    .startedAt(OffsetDateTime.parse("2024-06-24T09:42:00.071Z"))
+                    .startedAt(OffsetDateTime.parse("2024-06-25T00:01:06.215Z"))
                     .status(GenaiTaskStatus.BLOCKED)
                     .summary("Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.")
                     .targetBranchIdentifier("agent/eek-save")
                     .tokensUsed(2165d)
-                    .updatedAt(OffsetDateTime.parse("2023-03-20T12:57:43.725Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-03-20T22:20:10.771Z"))
                     .webUrl("https://monstrous-honesty.net")
                     .build())
                 .connectionId("<id>")
@@ -1837,11 +1911,11 @@ public class Application {
                 .genaiAgent(GenaiAgent.builder()
                     .createdAt(OffsetDateTime.parse("2020-12-18T02:23:33.723Z"))
                     .description("Sperno despecto.")
-                    .id("1cf03614-8c50-4d0d-825e-baa2f7511be0")
+                    .id("566bd4b4-da82-4f99-be89-ed64e4d36e60")
                     .instructions("Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.")
                     .isActive(false)
                     .name("testimonial suddenly")
-                    .updatedAt(OffsetDateTime.parse("2025-12-01T12:24:01.014Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-02T08:14:27.170Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1907,7 +1981,7 @@ public class Application {
                 .genaiMemory(GenaiMemory.builder()
                     .content("Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.")
                     .createdAt(OffsetDateTime.parse("2021-10-22T04:14:41.668Z"))
-                    .id("990aebc5-9be1-4947-9ab2-a4979f5c65b4")
+                    .id("a1689c0b-149f-4b07-a44c-e8106d17124a")
                     .metadata(List.of(
                         GenaiMetadata.builder()
                             .extraData(GenaiMetadataExtraData.of(Map.ofEntries(
@@ -1920,7 +1994,7 @@ public class Application {
                             .build()))
                     .name("tabella.md")
                     .type(GenaiMemoryType.MEMORY)
-                    .updatedAt(OffsetDateTime.parse("2023-05-13T02:04:03.511Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-05-13T09:18:51.754Z"))
                     .userIdentifier("70613433-847d-4db6-a8ea-96a2d7513dad")
                     .build())
                 .connectionId("<id>")
@@ -1986,10 +2060,10 @@ public class Application {
                 .genaiOrganization(GenaiOrganization.builder()
                     .createdAt(OffsetDateTime.parse("2020-10-27T16:03:47.122Z"))
                     .description("Subito teneo arbor.")
-                    .id("375498e0-49c0-4d1c-a49e-e40310c5f458")
+                    .id("0da13eed-d92f-41e5-99ac-cfca644ea201")
                     .isActive(false)
                     .name("yum yuck")
-                    .updatedAt(OffsetDateTime.parse("2023-02-16T20:20:34.764Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-17T05:21:56.622Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2052,10 +2126,10 @@ public class Application {
 
         UpdateGenaiTaskRequest req = UpdateGenaiTaskRequest.builder()
                 .genaiTask(GenaiTask.builder()
-                    .completedAt(OffsetDateTime.parse("2025-11-17T05:11:56.296Z"))
+                    .completedAt(OffsetDateTime.parse("2025-11-18T00:59:07.887Z"))
                     .createdAt(OffsetDateTime.parse("2020-10-25T20:19:33.247Z"))
                     .filesChanged(19d)
-                    .id("8a4c185a-c72b-46d7-b162-3dae24b88ab1")
+                    .id("9f713339-88bf-46a0-b3dc-a1548bbaa72e")
                     .instructions("Angustus cubo cupio abundans admoveo sumptus.")
                     .linesAdded(244d)
                     .linesDeleted(118d)
@@ -2069,12 +2143,12 @@ public class Application {
                     .pullrequestUrl("https://github.com/felicity.rowe61/eek-save/pull/383")
                     .repoUrl("https://github.com/felicity.rowe61/eek-save")
                     .sourceBranchIdentifier("main")
-                    .startedAt(OffsetDateTime.parse("2024-06-24T09:42:00.071Z"))
+                    .startedAt(OffsetDateTime.parse("2024-06-25T00:01:06.215Z"))
                     .status(GenaiTaskStatus.BLOCKED)
                     .summary("Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.")
                     .targetBranchIdentifier("agent/eek-save")
                     .tokensUsed(2165d)
-                    .updatedAt(OffsetDateTime.parse("2023-03-20T12:57:43.725Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-03-20T22:20:10.771Z"))
                     .webUrl("https://monstrous-honesty.net")
                     .build())
                 .connectionId("<id>")

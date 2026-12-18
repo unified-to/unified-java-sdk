@@ -478,6 +478,9 @@ public class UnifiedTo {
     private final Agent agent;
 
 
+    private final Decision decision;
+
+
     private final Embedding embedding;
 
 
@@ -1548,6 +1551,11 @@ public class UnifiedTo {
     }
 
 
+    public Decision decision() {
+        return decision;
+    }
+
+
     public Embedding embedding() {
         return embedding;
     }
@@ -2421,6 +2429,7 @@ public class UnifiedTo {
         this.submission = new Submission(sdkConfiguration);
         this.genai = new Genai(sdkConfiguration);
         this.agent = new Agent(sdkConfiguration);
+        this.decision = new Decision(sdkConfiguration);
         this.embedding = new Embedding(sdkConfiguration);
         this.memory = new Memory(sdkConfiguration);
         this.model = new Model(sdkConfiguration);

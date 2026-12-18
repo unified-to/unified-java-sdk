@@ -35,25 +35,8 @@ public class Application {
 
         CreateGenaiPromptRequest req = CreateGenaiPromptRequest.builder()
                 .genaiPrompt(GenaiPrompt.builder()
-                    .answers(List.of(
-                        GenaiAnswer.builder()
-                            .id("DiYHdUlr")
-                            .type(GenaiAnswerType.CHOICE)
-                            .confidence(0.5384309098590165)
-                            .probabilities(List.of(
-                                GenaiAnswerProbability.builder()
-                                    .option("ulterius")
-                                    .probability(0.05683182482607663)
-                                    .build(),
-                                GenaiAnswerProbability.builder()
-                                    .option("spiculum")
-                                    .probability(0.1404057613108307)
-                                    .build()))
-                            .score(0.05974147981032729)
-                            .value("vilicus")
-                            .build()))
-                    .hasThread(false)
-                    .id("lGiOgAB6MLc1sMVUZnBJtXQG")
+                    .hasThread(true)
+                    .id("9SIZCOoV6IURtvsgsUyLAAaM")
                     .maxTokens(0.4677782787475735)
                     .mcpAuthorizationToken("45c837a2-ed2d-458f-b4bc-782f4a6b065b")
                     .mcpDeferredTools(List.of())
@@ -68,34 +51,6 @@ public class Application {
                             .content("Circumvenio una demitto ventito chirographum culpo vos cohibeo complectus speciosus.")
                             .images(List.of())
                             .role(Role.SYSTEM)
-                            .build()))
-                    .questions(List.of(
-                        GenaiQuestion.builder()
-                            .id("9SIZCOoV")
-                            .instructions("Supellex verbera universe.")
-                            .type(GenaiQuestionType.BOOLEAN)
-                            .options(List.of(
-                                "dens",
-                                "doloribus",
-                                "degusto"))
-                            .build(),
-                        GenaiQuestion.builder()
-                            .id("gsUyLAAa")
-                            .instructions("Amplexus abundans caelestis patrocinor vulgivagus condico adduco tego apostolus.")
-                            .type(GenaiQuestionType.CHOICE)
-                            .options(List.of(
-                                "decretum",
-                                "vesica",
-                                "amet"))
-                            .build(),
-                        GenaiQuestion.builder()
-                            .id("Dwh6TeZp")
-                            .instructions("Capio somnus pauper summisse veniam comes.")
-                            .type(GenaiQuestionType.BOOLEAN)
-                            .options(List.of(
-                                "depulso",
-                                "deficio",
-                                "sustineo"))
                             .build()))
                     .responses(List.of(
                         "Vereor pecco avarus derideo sumptus."))

@@ -40,6 +40,9 @@ import to.unified.unified_java_sdk.models.operations.ListClubsLocationsResponse;
 import to.unified.unified_java_sdk.models.operations.ListCommerceLocationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListCommerceLocationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListCommerceLocationsResponse;
+import to.unified.unified_java_sdk.models.operations.ListEnrichLocationsRequest;
+import to.unified.unified_java_sdk.models.operations.ListEnrichLocationsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListEnrichLocationsResponse;
 import to.unified.unified_java_sdk.models.operations.ListFhirLocationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListFhirLocationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListFhirLocationsResponse;
@@ -78,6 +81,7 @@ import to.unified.unified_java_sdk.operations.GetHrisLocation;
 import to.unified.unified_java_sdk.operations.ListCalendarLocations;
 import to.unified.unified_java_sdk.operations.ListClubsLocations;
 import to.unified.unified_java_sdk.operations.ListCommerceLocations;
+import to.unified.unified_java_sdk.operations.ListEnrichLocations;
 import to.unified.unified_java_sdk.operations.ListFhirLocations;
 import to.unified.unified_java_sdk.operations.ListHealthcareLocations;
 import to.unified.unified_java_sdk.operations.ListHrisLocations;
@@ -625,6 +629,49 @@ public class Location {
     public ListCommerceLocationsResponse listCommerceLocations(@Nonnull ListCommerceLocationsRequest request, @Nullable Options options) {
         RequestOperation<ListCommerceLocationsRequest, ListCommerceLocationsResponse> operation
               = new ListCommerceLocations.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Retrieve geocoding information for a location
+     * 
+     * <p>Forward geocoding: give an address as one line of text, or its parts. Reverse geocoding: give a
+     * latitude and longitude. Returns the best match.
+     * 
+     * @return The call builder
+     */
+    public ListEnrichLocationsRequestBuilder listEnrichLocations() {
+        return new ListEnrichLocationsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve geocoding information for a location
+     * 
+     * <p>Forward geocoding: give an address as one line of text, or its parts. Reverse geocoding: give a
+     * latitude and longitude. Returns the best match.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListEnrichLocationsResponse listEnrichLocations(@Nonnull ListEnrichLocationsRequest request) {
+        return listEnrichLocations(request, null);
+    }
+
+    /**
+     * Retrieve geocoding information for a location
+     * 
+     * <p>Forward geocoding: give an address as one line of text, or its parts. Reverse geocoding: give a
+     * latitude and longitude. Returns the best match.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListEnrichLocationsResponse listEnrichLocations(@Nonnull ListEnrichLocationsRequest request, @Nullable Options options) {
+        RequestOperation<ListEnrichLocationsRequest, ListEnrichLocationsResponse> operation
+              = new ListEnrichLocations.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

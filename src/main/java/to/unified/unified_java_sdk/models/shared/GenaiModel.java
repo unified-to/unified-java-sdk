@@ -26,7 +26,8 @@ public class GenaiModel {
 
     /**
      * Whether the model is a decision model (such as TypeSafe Jev or Cloudflare Clef) that answers the
-     * typed questions of a prompt with answers instead of generating text responses.
+     * typed questions of a genai_decision with answers instead of generating text responses
+     * (genai_prompt).
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("has_questions")
@@ -109,7 +110,8 @@ public class GenaiModel {
 
     /**
      * Whether the model is a decision model (such as TypeSafe Jev or Cloudflare Clef) that answers the
-     * typed questions of a prompt with answers instead of generating text responses.
+     * typed questions of a genai_decision with answers instead of generating text responses
+     * (genai_prompt).
      */
     public Optional<Boolean> hasQuestions() {
         return Optional.ofNullable(this.hasQuestions);
@@ -167,7 +169,8 @@ public class GenaiModel {
 
     /**
      * Whether the model is a decision model (such as TypeSafe Jev or Cloudflare Clef) that answers the
-     * typed questions of a prompt with answers instead of generating text responses.
+     * typed questions of a genai_decision with answers instead of generating text responses
+     * (genai_prompt).
      */
     public GenaiModel withHasQuestions(@Nullable Boolean hasQuestions) {
         this.hasQuestions = hasQuestions;
@@ -303,7 +306,8 @@ public class GenaiModel {
 
         /**
          * Whether the model is a decision model (such as TypeSafe Jev or Cloudflare Clef) that answers the
-         * typed questions of a prompt with answers instead of generating text responses.
+         * typed questions of a genai_decision with answers instead of generating text responses
+         * (genai_prompt).
          */
         public Builder hasQuestions(@Nullable Boolean hasQuestions) {
             this.hasQuestions = hasQuestions;

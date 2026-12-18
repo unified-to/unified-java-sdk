@@ -10,6 +10,9 @@ import jakarta.annotation.Nullable;
 import to.unified.unified_java_sdk.models.operations.CreateGenaiAgentRequest;
 import to.unified.unified_java_sdk.models.operations.CreateGenaiAgentRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreateGenaiAgentResponse;
+import to.unified.unified_java_sdk.models.operations.CreateGenaiDecisionRequest;
+import to.unified.unified_java_sdk.models.operations.CreateGenaiDecisionRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.CreateGenaiDecisionResponse;
 import to.unified.unified_java_sdk.models.operations.CreateGenaiEmbeddingRequest;
 import to.unified.unified_java_sdk.models.operations.CreateGenaiEmbeddingRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreateGenaiEmbeddingResponse;
@@ -101,6 +104,7 @@ import to.unified.unified_java_sdk.models.operations.UpdateGenaiTaskRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateGenaiTaskRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdateGenaiTaskResponse;
 import to.unified.unified_java_sdk.operations.CreateGenaiAgent;
+import to.unified.unified_java_sdk.operations.CreateGenaiDecision;
 import to.unified.unified_java_sdk.operations.CreateGenaiEmbedding;
 import to.unified.unified_java_sdk.operations.CreateGenaiMemory;
 import to.unified.unified_java_sdk.operations.CreateGenaiOrganization;
@@ -194,6 +198,49 @@ public class Genai {
     public CreateGenaiAgentResponse createGenaiAgent(@Nonnull CreateGenaiAgentRequest request, @Nullable Options options) {
         RequestOperation<CreateGenaiAgentRequest, CreateGenaiAgentResponse> operation
               = new CreateGenaiAgent.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Create a decision
+     * 
+     * <p>Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are
+     * mapped to the provider's API. Returns the created GenaiDecision.
+     * 
+     * @return The call builder
+     */
+    public CreateGenaiDecisionRequestBuilder createGenaiDecision() {
+        return new CreateGenaiDecisionRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create a decision
+     * 
+     * <p>Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are
+     * mapped to the provider's API. Returns the created GenaiDecision.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreateGenaiDecisionResponse createGenaiDecision(@Nonnull CreateGenaiDecisionRequest request) {
+        return createGenaiDecision(request, null);
+    }
+
+    /**
+     * Create a decision
+     * 
+     * <p>Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are
+     * mapped to the provider's API. Returns the created GenaiDecision.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreateGenaiDecisionResponse createGenaiDecision(@Nonnull CreateGenaiDecisionRequest request, @Nullable Options options) {
+        RequestOperation<CreateGenaiDecisionRequest, CreateGenaiDecisionResponse> operation
+              = new CreateGenaiDecision.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
