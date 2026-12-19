@@ -116,7 +116,10 @@ public class AsyncGroup {
      * Create a group
      * 
      * <p>Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the
-     * provider's API. Returns the created AdsGroup.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsGroup.
      * 
      * @return The async call builder
      */
@@ -128,7 +131,10 @@ public class AsyncGroup {
      * Create a group
      * 
      * <p>Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the
-     * provider's API. Returns the created AdsGroup.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsGroup.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAdsGroupResponse>} - The async response
@@ -141,7 +147,10 @@ public class AsyncGroup {
      * Create a group
      * 
      * <p>Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the
-     * provider's API. Returns the created AdsGroup.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsGroup.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -159,7 +168,10 @@ public class AsyncGroup {
      * Create a group
      * 
      * <p>Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to
-     * the provider's API. Returns the created HrisGroup.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisGroup.
      * 
      * @return The async call builder
      */
@@ -171,7 +183,10 @@ public class AsyncGroup {
      * Create a group
      * 
      * <p>Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to
-     * the provider's API. Returns the created HrisGroup.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisGroup.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisGroupResponse>} - The async response
@@ -184,7 +199,10 @@ public class AsyncGroup {
      * Create a group
      * 
      * <p>Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to
-     * the provider's API. Returns the created HrisGroup.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisGroup.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -607,7 +625,8 @@ public class AsyncGroup {
      * Update a group
      * 
      * <p>Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -619,7 +638,8 @@ public class AsyncGroup {
      * Update a group
      * 
      * <p>Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAdsGroupResponse>} - The async response
@@ -632,7 +652,8 @@ public class AsyncGroup {
      * Update a group
      * 
      * <p>Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -650,7 +671,8 @@ public class AsyncGroup {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -662,7 +684,8 @@ public class AsyncGroup {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisGroupResponse>} - The async response
@@ -675,7 +698,8 @@ public class AsyncGroup {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -841,7 +865,8 @@ public class AsyncGroup {
      * Update a group
      * 
      * <p>Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -853,7 +878,8 @@ public class AsyncGroup {
      * Update a group
      * 
      * <p>Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAdsGroupResponse>} - The async response
@@ -866,7 +892,8 @@ public class AsyncGroup {
      * Update a group
      * 
      * <p>Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -884,7 +911,8 @@ public class AsyncGroup {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -896,7 +924,8 @@ public class AsyncGroup {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisGroupResponse>} - The async response
@@ -909,7 +938,8 @@ public class AsyncGroup {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

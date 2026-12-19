@@ -21,7 +21,7 @@
 
 ## createAccountingCategory
 
-Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Returns the created AccountingCategory.
+Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCategory.
 
 ### Example Usage
 
@@ -52,11 +52,11 @@ public class Application {
                 .accountingCategory(AccountingCategory.builder()
                     .createdAt(OffsetDateTime.parse("2023-05-30T12:29:04.257Z"))
                     .description("Labore basium corrumpo crinis ars subito pecto.")
-                    .id("08d24537-c0ae-48cb-9524-98d401eb4e58")
+                    .id("cb1fbbdb-2aa9-4fe1-b476-2a64287771a5")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Automotive")
-                    .updatedAt(OffsetDateTime.parse("2025-10-20T13:19:59.636Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-21T05:40:46.773Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -90,7 +90,7 @@ public class Application {
 
 ## createTicketingCategory
 
-Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Returns the created TicketingCategory.
+Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCategory.
 
 ### Example Usage
 
@@ -121,11 +121,11 @@ public class Application {
                 .ticketingCategory(TicketingCategory.builder()
                     .createdAt(OffsetDateTime.parse("2019-10-19T22:02:51.067Z"))
                     .description("Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.")
-                    .id("a2087f59-c254-4600-950a-fb857f9f62e3")
+                    .id("f37be81a-b9f3-4261-b8c5-15ee623b3239")
                     .isActive(true)
                     .metadata(List.of())
                     .name("tempus")
-                    .updatedAt(OffsetDateTime.parse("2026-03-06T15:26:09.546Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-03-07T13:02:43.045Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -504,7 +504,7 @@ public class Application {
 
 ## patchAccountingCategory
 
-Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -535,11 +535,11 @@ public class Application {
                 .accountingCategory(AccountingCategory.builder()
                     .createdAt(OffsetDateTime.parse("2023-05-30T12:29:04.257Z"))
                     .description("Labore basium corrumpo crinis ars subito pecto.")
-                    .id("4a9cafc6-6776-4160-9534-186a4d5b2117")
+                    .id("18fbd069-17c3-4aeb-8ef4-ca8338c0cafe")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Automotive")
-                    .updatedAt(OffsetDateTime.parse("2025-10-20T13:19:59.642Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-21T05:40:46.777Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -574,7 +574,7 @@ public class Application {
 
 ## patchTicketingCategory
 
-Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -605,11 +605,11 @@ public class Application {
                 .ticketingCategory(TicketingCategory.builder()
                     .createdAt(OffsetDateTime.parse("2019-10-19T22:02:51.067Z"))
                     .description("Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.")
-                    .id("7c13cb6c-3aa9-4f10-bddd-13572b1c6b26")
+                    .id("ebbef4e9-f50f-429b-a161-1c8ed2b14d02")
                     .isActive(true)
                     .metadata(List.of())
                     .name("tempus")
-                    .updatedAt(OffsetDateTime.parse("2026-03-06T15:26:09.551Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-03-07T13:02:43.048Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -756,7 +756,7 @@ public class Application {
 
 ## updateAccountingCategory
 
-Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -787,11 +787,11 @@ public class Application {
                 .accountingCategory(AccountingCategory.builder()
                     .createdAt(OffsetDateTime.parse("2023-05-30T12:29:04.257Z"))
                     .description("Labore basium corrumpo crinis ars subito pecto.")
-                    .id("4a9cafc6-6776-4160-9534-186a4d5b2117")
+                    .id("18fbd069-17c3-4aeb-8ef4-ca8338c0cafe")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Automotive")
-                    .updatedAt(OffsetDateTime.parse("2025-10-20T13:19:59.642Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-21T05:40:46.777Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -826,7 +826,7 @@ public class Application {
 
 ## updateTicketingCategory
 
-Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -857,11 +857,11 @@ public class Application {
                 .ticketingCategory(TicketingCategory.builder()
                     .createdAt(OffsetDateTime.parse("2019-10-19T22:02:51.067Z"))
                     .description("Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.")
-                    .id("7c13cb6c-3aa9-4f10-bddd-13572b1c6b26")
+                    .id("ebbef4e9-f50f-429b-a161-1c8ed2b14d02")
                     .isActive(true)
                     .metadata(List.of())
                     .name("tempus")
-                    .updatedAt(OffsetDateTime.parse("2026-03-06T15:26:09.551Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-03-07T13:02:43.048Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

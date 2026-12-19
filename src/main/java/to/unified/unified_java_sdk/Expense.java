@@ -82,7 +82,10 @@ public class Expense {
      * Create an expense
      * 
      * <p>Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingExpense.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingExpense.
      * 
      * @return The call builder
      */
@@ -94,7 +97,10 @@ public class Expense {
      * Create an expense
      * 
      * <p>Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingExpense.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingExpense.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -108,7 +114,10 @@ public class Expense {
      * Create an expense
      * 
      * <p>Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingExpense.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingExpense.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -125,7 +134,10 @@ public class Expense {
      * Create an expense
      * 
      * <p>Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped
-     * to the provider's API. Returns the created LegalExpense.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LegalExpense.
      * 
      * @return The call builder
      */
@@ -137,7 +149,10 @@ public class Expense {
      * Create an expense
      * 
      * <p>Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped
-     * to the provider's API. Returns the created LegalExpense.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LegalExpense.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -151,7 +166,10 @@ public class Expense {
      * Create an expense
      * 
      * <p>Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped
-     * to the provider's API. Returns the created LegalExpense.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LegalExpense.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -370,7 +388,8 @@ public class Expense {
      * Update an expense
      * 
      * <p>Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -382,7 +401,8 @@ public class Expense {
      * Update an expense
      * 
      * <p>Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -396,7 +416,8 @@ public class Expense {
      * Update an expense
      * 
      * <p>Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -413,7 +434,8 @@ public class Expense {
      * Update an expense
      * 
      * <p>Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -425,7 +447,8 @@ public class Expense {
      * Update an expense
      * 
      * <p>Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -439,7 +462,8 @@ public class Expense {
      * Update an expense
      * 
      * <p>Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -536,7 +560,8 @@ public class Expense {
      * Update an expense
      * 
      * <p>Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -548,7 +573,8 @@ public class Expense {
      * Update an expense
      * 
      * <p>Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -562,7 +588,8 @@ public class Expense {
      * Update an expense
      * 
      * <p>Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -579,7 +606,8 @@ public class Expense {
      * Update an expense
      * 
      * <p>Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -591,7 +619,8 @@ public class Expense {
      * Update an expense
      * 
      * <p>Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -605,7 +634,8 @@ public class Expense {
      * Update an expense
      * 
      * <p>Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

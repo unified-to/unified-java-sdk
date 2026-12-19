@@ -44,7 +44,7 @@
 
 ## createCrmCompany
 
-Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Returns the created CrmCompany.
+Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmCompany.
 
 ### Example Usage
 
@@ -100,7 +100,7 @@ public class Application {
                             .type(CrmEmailType.WORK)
                             .build()))
                     .employees(4177d)
-                    .id("c2366d8b-bad7-4643-ad33-a49b165a368e")
+                    .id("c0437c3f-b956-4b6f-96ec-09381beeceeb")
                     .industry("Accounts")
                     .isActive(true)
                     .linkUrls(List.of(
@@ -111,7 +111,7 @@ public class Application {
                             .extraData(CrmMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CrmMetadataFormat.TEXT)
-                            .id("ba57805d-eeae-409f-b170-56eee9b771ce")
+                            .id("6445804b-058b-45c5-9405-f43b40c3ea24")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CrmMetadataValue.of("crur"))
@@ -127,7 +127,7 @@ public class Application {
                             .type(CrmTelephoneType.HOME)
                             .build()))
                     .timezone("Australia/Hobart")
-                    .updatedAt(OffsetDateTime.parse("2025-04-15T10:02:16.387Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-04-16T04:08:55.244Z"))
                     .websites(List.of(
                         "https://www.muellergroup.com"))
                     .build())
@@ -163,7 +163,7 @@ public class Application {
 
 ## createCrmContact
 
-Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Returns the created CrmContact.
+Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmContact.
 
 ### Example Usage
 
@@ -209,7 +209,7 @@ public class Application {
                             .type(CrmEmailType.HOME)
                             .build()))
                     .firstName("Alexandro")
-                    .id("6a33137b-00f7-4970-a096-d8bd0ef2129c")
+                    .id("2be10452-ea90-4ba6-925e-20d1de779190")
                     .imageUrl("https://avatars.githubusercontent.com/u/26594214")
                     .lastName("Kuphal")
                     .linkUrls(List.of(
@@ -219,7 +219,7 @@ public class Application {
                             .extraData(CrmMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CrmMetadataFormat.TEXT)
-                            .id("f4073024-7568-43b2-bc52-455e0aa8b3d2")
+                            .id("49cc283f-49b5-4a95-a914-05455031c3ae")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CrmMetadataValue.of("amplus"))
@@ -235,7 +235,7 @@ public class Application {
                             .type(CrmTelephoneType.WORK)
                             .build()))
                     .title("Direct Infrastructure Administrator")
-                    .updatedAt(OffsetDateTime.parse("2021-02-25T16:02:28.462Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-02-25T16:39:02.001Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -269,7 +269,7 @@ public class Application {
 
 ## createCrmDeal
 
-Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Returns the created CrmDeal.
+Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmDeal.
 
 ### Example Usage
 
@@ -299,18 +299,18 @@ public class Application {
         CreateCrmDealRequest req = CreateCrmDealRequest.builder()
                 .crmDeal(CrmDeal.builder()
                     .amount(98162d)
-                    .closedAt(OffsetDateTime.parse("2024-03-22T10:43:28.441Z"))
-                    .closingAt(OffsetDateTime.parse("2025-10-08T11:54:04.399Z"))
+                    .closedAt(OffsetDateTime.parse("2024-03-22T15:45:31.709Z"))
+                    .closingAt(OffsetDateTime.parse("2025-10-09T03:47:46.667Z"))
                     .createdAt(OffsetDateTime.parse("2023-07-04T12:48:48.470Z"))
                     .currency("USD")
                     .description("Trans tubineus adfectus cubo causa suus.")
-                    .id("7857c75e-f4ad-49c1-ba84-179c44d64cbc")
+                    .id("66ad2a00-5858-462e-9dcc-919122e6b59b")
                     .metadata(List.of(
                         CrmMetadata.builder()
                             .extraData(CrmMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CrmMetadataFormat.TEXT)
-                            .id("d99a844c-4eb3-4112-bf5e-dedde803680b")
+                            .id("9b58ad5c-cf48-4489-971a-61a532fa3b53")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CrmMetadataValue.of("tandem"))
@@ -321,7 +321,7 @@ public class Application {
                     .tags(List.of(
                         "sol",
                         "odit"))
-                    .updatedAt(OffsetDateTime.parse("2024-11-03T06:41:08.958Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-11-03T16:03:38.824Z"))
                     .wonReason("Libero soleo cetera unus caterva.")
                     .build())
                 .connectionId("<id>")
@@ -356,7 +356,7 @@ public class Application {
 
 ## createCrmEvent
 
-Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Returns the created CrmEvent.
+Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmEvent.
 
 ### Example Usage
 
@@ -387,13 +387,13 @@ public class Application {
                     .call(PropertyCrmEventCall.builder()
                         .description("Accusantium attero deludo.")
                         .duration(64d)
-                        .startAt(OffsetDateTime.parse("2025-01-20T19:26:12.618Z"))
+                        .startAt(OffsetDateTime.parse("2025-01-21T12:30:24.783Z"))
                         .build())
                     .createdAt(OffsetDateTime.parse("2020-07-14T04:53:23.784Z"))
-                    .id("438a3cf7-4193-4014-8bff-87b93aaf5d52")
+                    .id("91957d92-2cdd-4d44-8b99-81737aaf43a9")
                     .metadata(List.of())
                     .type(CrmEventType.CALL)
-                    .updatedAt(OffsetDateTime.parse("2026-12-08T06:18:22.285Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-12-09T06:28:15.658Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -427,7 +427,7 @@ public class Application {
 
 ## createCrmLead
 
-Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the provider's API. Returns the created CrmLead.
+Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmLead.
 
 ### Example Usage
 
@@ -472,7 +472,7 @@ public class Application {
                             .type(CrmEmailType.WORK)
                             .build()))
                     .firstName("Robbie")
-                    .id("d5cc13a0-32e8-43c6-b91a-f7bcfdc91438")
+                    .id("6a276d57-8db7-43d5-8c4e-d9609d1dd1d5")
                     .isActive(true)
                     .lastName("Wiegand")
                     .linkUrls(List.of(
@@ -482,7 +482,7 @@ public class Application {
                             .extraData(CrmMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CrmMetadataFormat.TEXT)
-                            .id("8a0b45b8-c060-4bcd-985c-56ea407bf7d3")
+                            .id("cabc2f0d-67b2-4db3-9ca6-a56f4a08928c")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CrmMetadataValue.of("tripudio"))
@@ -504,7 +504,7 @@ public class Application {
                             .type(CrmTelephoneType.OTHER)
                             .build()))
                     .title("Future Response Specialist")
-                    .updatedAt(OffsetDateTime.parse("2020-05-22T20:01:01.296Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-05-22T22:04:58.394Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -538,7 +538,7 @@ public class Application {
 
 ## createCrmPipeline
 
-Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Returns the created CrmPipeline.
+Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmPipeline.
 
 ### Example Usage
 
@@ -569,7 +569,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                     .dealProbability(99d)
                     .displayOrder(8d)
-                    .id("ec4d68cd-d1b4-4dbd-9993-6d8c88ba6b5a")
+                    .id("ac0ce5aa-f8b7-4583-9e01-03b573fd1c2c")
                     .isActive(true)
                     .metadata(List.of())
                     .name("Bespoke Steel Chicken")
@@ -579,12 +579,12 @@ public class Application {
                             .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                             .dealProbability(84d)
                             .displayOrder(72d)
-                            .id("c2ffbc58-704a-442f-b789-c2abe2f5612b")
+                            .id("d3bd18a2-fd61-449c-bd02-21e61bfee5b7")
                             .isClosed(true)
                             .name("Barba.")
-                            .updatedAt(OffsetDateTime.parse("2025-11-21T20:28:32.031Z"))
+                            .updatedAt(OffsetDateTime.parse("2025-11-22T14:11:50.720Z"))
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2025-12-14T11:37:14.687Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-15T05:43:16.407Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1365,7 +1365,7 @@ public class Application {
 
 ## patchCrmCompany
 
-Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1421,7 +1421,7 @@ public class Application {
                             .type(CrmEmailType.WORK)
                             .build()))
                     .employees(4177d)
-                    .id("da3a0e1b-3aa4-4ddb-8059-ef5f5eb42579")
+                    .id("b296c3a5-e942-4d56-bd52-354fcf08f53e")
                     .industry("Accounts")
                     .isActive(true)
                     .linkUrls(List.of(
@@ -1432,7 +1432,7 @@ public class Application {
                             .extraData(CrmMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CrmMetadataFormat.TEXT)
-                            .id("27ab01a2-5f36-47ec-9f72-9d998711bf6e")
+                            .id("4d4922f5-f7c3-4214-afc6-05afd92e4ab7")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CrmMetadataValue.of("crur"))
@@ -1448,7 +1448,7 @@ public class Application {
                             .type(CrmTelephoneType.HOME)
                             .build()))
                     .timezone("Australia/Hobart")
-                    .updatedAt(OffsetDateTime.parse("2025-04-15T10:02:16.397Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-04-16T04:08:55.251Z"))
                     .websites(List.of(
                         "https://www.muellergroup.com"))
                     .build())
@@ -1485,7 +1485,7 @@ public class Application {
 
 ## patchCrmContact
 
-Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1531,7 +1531,7 @@ public class Application {
                             .type(CrmEmailType.HOME)
                             .build()))
                     .firstName("Alexandro")
-                    .id("91174b51-31c3-4196-8a24-62ec7ec8b840")
+                    .id("bf3e4a71-2016-436d-9942-59e1c6f10d68")
                     .imageUrl("https://avatars.githubusercontent.com/u/26594214")
                     .lastName("Kuphal")
                     .linkUrls(List.of(
@@ -1541,7 +1541,7 @@ public class Application {
                             .extraData(CrmMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CrmMetadataFormat.TEXT)
-                            .id("f868252c-3d9e-4f7b-b77a-b21a12e77f82")
+                            .id("33ebf844-0044-42bb-b25c-6aef805e110f")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CrmMetadataValue.of("amplus"))
@@ -1557,7 +1557,7 @@ public class Application {
                             .type(CrmTelephoneType.WORK)
                             .build()))
                     .title("Direct Infrastructure Administrator")
-                    .updatedAt(OffsetDateTime.parse("2021-02-25T16:02:28.463Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-02-25T16:39:02.001Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1592,7 +1592,7 @@ public class Application {
 
 ## patchCrmDeal
 
-Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1622,18 +1622,18 @@ public class Application {
         PatchCrmDealRequest req = PatchCrmDealRequest.builder()
                 .crmDeal(CrmDeal.builder()
                     .amount(98162d)
-                    .closedAt(OffsetDateTime.parse("2024-03-22T10:43:28.443Z"))
-                    .closingAt(OffsetDateTime.parse("2025-10-08T11:54:04.406Z"))
+                    .closedAt(OffsetDateTime.parse("2024-03-22T15:45:31.711Z"))
+                    .closingAt(OffsetDateTime.parse("2025-10-09T03:47:46.673Z"))
                     .createdAt(OffsetDateTime.parse("2023-07-04T12:48:48.470Z"))
                     .currency("USD")
                     .description("Trans tubineus adfectus cubo causa suus.")
-                    .id("1dc9daa1-eb78-462c-be02-77f518ac9e52")
+                    .id("a4cc1a0d-d828-44a7-972d-b4b88efa43a8")
                     .metadata(List.of(
                         CrmMetadata.builder()
                             .extraData(CrmMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CrmMetadataFormat.TEXT)
-                            .id("5f2d9ce5-53bc-48e9-bd89-91395a0be221")
+                            .id("524b2f4f-57b3-4dc2-9d28-cfd317d8d4af")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CrmMetadataValue.of("tandem"))
@@ -1644,7 +1644,7 @@ public class Application {
                     .tags(List.of(
                         "sol",
                         "odit"))
-                    .updatedAt(OffsetDateTime.parse("2024-11-03T06:41:08.961Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-11-03T16:03:38.828Z"))
                     .wonReason("Libero soleo cetera unus caterva.")
                     .build())
                 .connectionId("<id>")
@@ -1680,7 +1680,7 @@ public class Application {
 
 ## patchCrmEvent
 
-Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1711,13 +1711,13 @@ public class Application {
                     .call(PropertyCrmEventCall.builder()
                         .description("Accusantium attero deludo.")
                         .duration(64d)
-                        .startAt(OffsetDateTime.parse("2025-01-20T19:26:12.632Z"))
+                        .startAt(OffsetDateTime.parse("2025-01-21T12:30:24.795Z"))
                         .build())
                     .createdAt(OffsetDateTime.parse("2020-07-14T04:53:23.784Z"))
-                    .id("d48b7f0f-0af0-48c0-96f6-d4d4b007cbcb")
+                    .id("95f8240b-cc16-4b5a-9157-3f15b1c62ef6")
                     .metadata(List.of())
                     .type(CrmEventType.CALL)
-                    .updatedAt(OffsetDateTime.parse("2026-12-08T06:18:22.305Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-12-09T06:28:15.675Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1752,7 +1752,7 @@ public class Application {
 
 ## patchCrmLead
 
-Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body.
+Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1797,7 +1797,7 @@ public class Application {
                             .type(CrmEmailType.WORK)
                             .build()))
                     .firstName("Robbie")
-                    .id("e6feb2b3-a828-4e16-b2c5-5e5267e994a2")
+                    .id("87b88812-26dc-4117-a2be-3c75bf4cea2c")
                     .isActive(true)
                     .lastName("Wiegand")
                     .linkUrls(List.of(
@@ -1807,7 +1807,7 @@ public class Application {
                             .extraData(CrmMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CrmMetadataFormat.TEXT)
-                            .id("9601f398-a457-4763-bc9d-1069b64ae033")
+                            .id("5758ab07-3362-4899-8806-3c6038a1da63")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CrmMetadataValue.of("tripudio"))
@@ -1829,7 +1829,7 @@ public class Application {
                             .type(CrmTelephoneType.OTHER)
                             .build()))
                     .title("Future Response Specialist")
-                    .updatedAt(OffsetDateTime.parse("2020-05-22T20:01:01.297Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-05-22T22:04:58.395Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1864,7 +1864,7 @@ public class Application {
 
 ## patchCrmPipeline
 
-Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1895,7 +1895,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                     .dealProbability(99d)
                     .displayOrder(8d)
-                    .id("71b9e800-3384-409a-b2b7-123b53f055a4")
+                    .id("0227136a-ed01-4a15-ba0d-fb8721ad89ea")
                     .isActive(true)
                     .metadata(List.of())
                     .name("Bespoke Steel Chicken")
@@ -1905,12 +1905,12 @@ public class Application {
                             .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                             .dealProbability(84d)
                             .displayOrder(72d)
-                            .id("8948509e-ab19-4619-b02f-309b3e67fdbf")
+                            .id("1ac4a6e3-2017-4599-96ab-b7387294d53a")
                             .isClosed(true)
                             .name("Barba.")
-                            .updatedAt(OffsetDateTime.parse("2025-11-21T20:28:32.035Z"))
+                            .updatedAt(OffsetDateTime.parse("2025-11-22T14:11:50.725Z"))
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2025-12-14T11:37:14.691Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-15T05:43:16.412Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2281,7 +2281,7 @@ public class Application {
 
 ## updateCrmCompany
 
-Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2337,7 +2337,7 @@ public class Application {
                             .type(CrmEmailType.WORK)
                             .build()))
                     .employees(4177d)
-                    .id("da3a0e1b-3aa4-4ddb-8059-ef5f5eb42579")
+                    .id("b296c3a5-e942-4d56-bd52-354fcf08f53e")
                     .industry("Accounts")
                     .isActive(true)
                     .linkUrls(List.of(
@@ -2348,7 +2348,7 @@ public class Application {
                             .extraData(CrmMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CrmMetadataFormat.TEXT)
-                            .id("27ab01a2-5f36-47ec-9f72-9d998711bf6e")
+                            .id("4d4922f5-f7c3-4214-afc6-05afd92e4ab7")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CrmMetadataValue.of("crur"))
@@ -2364,7 +2364,7 @@ public class Application {
                             .type(CrmTelephoneType.HOME)
                             .build()))
                     .timezone("Australia/Hobart")
-                    .updatedAt(OffsetDateTime.parse("2025-04-15T10:02:16.397Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-04-16T04:08:55.251Z"))
                     .websites(List.of(
                         "https://www.muellergroup.com"))
                     .build())
@@ -2401,7 +2401,7 @@ public class Application {
 
 ## updateCrmContact
 
-Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2447,7 +2447,7 @@ public class Application {
                             .type(CrmEmailType.HOME)
                             .build()))
                     .firstName("Alexandro")
-                    .id("91174b51-31c3-4196-8a24-62ec7ec8b840")
+                    .id("bf3e4a71-2016-436d-9942-59e1c6f10d68")
                     .imageUrl("https://avatars.githubusercontent.com/u/26594214")
                     .lastName("Kuphal")
                     .linkUrls(List.of(
@@ -2457,7 +2457,7 @@ public class Application {
                             .extraData(CrmMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CrmMetadataFormat.TEXT)
-                            .id("f868252c-3d9e-4f7b-b77a-b21a12e77f82")
+                            .id("33ebf844-0044-42bb-b25c-6aef805e110f")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CrmMetadataValue.of("amplus"))
@@ -2473,7 +2473,7 @@ public class Application {
                             .type(CrmTelephoneType.WORK)
                             .build()))
                     .title("Direct Infrastructure Administrator")
-                    .updatedAt(OffsetDateTime.parse("2021-02-25T16:02:28.463Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-02-25T16:39:02.001Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2508,7 +2508,7 @@ public class Application {
 
 ## updateCrmDeal
 
-Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2538,18 +2538,18 @@ public class Application {
         UpdateCrmDealRequest req = UpdateCrmDealRequest.builder()
                 .crmDeal(CrmDeal.builder()
                     .amount(98162d)
-                    .closedAt(OffsetDateTime.parse("2024-03-22T10:43:28.443Z"))
-                    .closingAt(OffsetDateTime.parse("2025-10-08T11:54:04.406Z"))
+                    .closedAt(OffsetDateTime.parse("2024-03-22T15:45:31.711Z"))
+                    .closingAt(OffsetDateTime.parse("2025-10-09T03:47:46.673Z"))
                     .createdAt(OffsetDateTime.parse("2023-07-04T12:48:48.470Z"))
                     .currency("USD")
                     .description("Trans tubineus adfectus cubo causa suus.")
-                    .id("1dc9daa1-eb78-462c-be02-77f518ac9e52")
+                    .id("a4cc1a0d-d828-44a7-972d-b4b88efa43a8")
                     .metadata(List.of(
                         CrmMetadata.builder()
                             .extraData(CrmMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CrmMetadataFormat.TEXT)
-                            .id("5f2d9ce5-53bc-48e9-bd89-91395a0be221")
+                            .id("524b2f4f-57b3-4dc2-9d28-cfd317d8d4af")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CrmMetadataValue.of("tandem"))
@@ -2560,7 +2560,7 @@ public class Application {
                     .tags(List.of(
                         "sol",
                         "odit"))
-                    .updatedAt(OffsetDateTime.parse("2024-11-03T06:41:08.961Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-11-03T16:03:38.828Z"))
                     .wonReason("Libero soleo cetera unus caterva.")
                     .build())
                 .connectionId("<id>")
@@ -2596,7 +2596,7 @@ public class Application {
 
 ## updateCrmEvent
 
-Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2627,13 +2627,13 @@ public class Application {
                     .call(PropertyCrmEventCall.builder()
                         .description("Accusantium attero deludo.")
                         .duration(64d)
-                        .startAt(OffsetDateTime.parse("2025-01-20T19:26:12.632Z"))
+                        .startAt(OffsetDateTime.parse("2025-01-21T12:30:24.795Z"))
                         .build())
                     .createdAt(OffsetDateTime.parse("2020-07-14T04:53:23.784Z"))
-                    .id("d48b7f0f-0af0-48c0-96f6-d4d4b007cbcb")
+                    .id("95f8240b-cc16-4b5a-9157-3f15b1c62ef6")
                     .metadata(List.of())
                     .type(CrmEventType.CALL)
-                    .updatedAt(OffsetDateTime.parse("2026-12-08T06:18:22.305Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-12-09T06:28:15.675Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2668,7 +2668,7 @@ public class Application {
 
 ## updateCrmLead
 
-Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body.
+Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2713,7 +2713,7 @@ public class Application {
                             .type(CrmEmailType.WORK)
                             .build()))
                     .firstName("Robbie")
-                    .id("e6feb2b3-a828-4e16-b2c5-5e5267e994a2")
+                    .id("87b88812-26dc-4117-a2be-3c75bf4cea2c")
                     .isActive(true)
                     .lastName("Wiegand")
                     .linkUrls(List.of(
@@ -2723,7 +2723,7 @@ public class Application {
                             .extraData(CrmMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CrmMetadataFormat.TEXT)
-                            .id("9601f398-a457-4763-bc9d-1069b64ae033")
+                            .id("5758ab07-3362-4899-8806-3c6038a1da63")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CrmMetadataValue.of("tripudio"))
@@ -2745,7 +2745,7 @@ public class Application {
                             .type(CrmTelephoneType.OTHER)
                             .build()))
                     .title("Future Response Specialist")
-                    .updatedAt(OffsetDateTime.parse("2020-05-22T20:01:01.297Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-05-22T22:04:58.395Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2780,7 +2780,7 @@ public class Application {
 
 ## updateCrmPipeline
 
-Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2811,7 +2811,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                     .dealProbability(99d)
                     .displayOrder(8d)
-                    .id("71b9e800-3384-409a-b2b7-123b53f055a4")
+                    .id("0227136a-ed01-4a15-ba0d-fb8721ad89ea")
                     .isActive(true)
                     .metadata(List.of())
                     .name("Bespoke Steel Chicken")
@@ -2821,12 +2821,12 @@ public class Application {
                             .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                             .dealProbability(84d)
                             .displayOrder(72d)
-                            .id("8948509e-ab19-4619-b02f-309b3e67fdbf")
+                            .id("1ac4a6e3-2017-4599-96ab-b7387294d53a")
                             .isClosed(true)
                             .name("Barba.")
-                            .updatedAt(OffsetDateTime.parse("2025-11-21T20:28:32.035Z"))
+                            .updatedAt(OffsetDateTime.parse("2025-11-22T14:11:50.725Z"))
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2025-12-14T11:37:14.691Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-15T05:43:16.412Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

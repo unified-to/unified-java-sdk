@@ -13,7 +13,7 @@
 
 ## createAffiliateProgram
 
-Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider's API. Returns the created AffiliateProgram.
+Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliateProgram.
 
 ### Example Usage
 
@@ -44,9 +44,9 @@ public class Application {
                     .commissionRate(23.1)
                     .createdAt(OffsetDateTime.parse("2022-01-28T02:01:16.336Z"))
                     .description("Summopere acervus triumphus est necessitatibus.")
-                    .endAt(OffsetDateTime.parse("2025-03-29T01:42:09.478Z"))
+                    .endAt(OffsetDateTime.parse("2025-03-29T17:09:41.647Z"))
                     .hasFreeSample(true)
-                    .id("a01757e4-6464-4b60-bd3c-c9a72a5871a5")
+                    .id("14b837e0-83a2-400e-b390-de5ddc62ee20")
                     .itemIds(List.of())
                     .metadata(List.of())
                     .metrics(List.of(
@@ -60,10 +60,10 @@ public class Application {
                             .build()))
                     .name("Handcrafted Baby collaboration")
                     .partnerIds(List.of())
-                    .startAt(OffsetDateTime.parse("2025-03-10T05:15:04.345Z"))
+                    .startAt(OffsetDateTime.parse("2025-03-10T20:42:36.514Z"))
                     .status(AffiliateProgramStatus.ACTIVE)
                     .type(AffiliateProgramType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2026-07-29T04:37:24.630Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-07-30T02:57:39.515Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -212,7 +212,7 @@ public class Application {
 
 ## patchAffiliateProgram
 
-Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body.
+Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -243,9 +243,9 @@ public class Application {
                     .commissionRate(23.1)
                     .createdAt(OffsetDateTime.parse("2022-01-28T02:01:16.336Z"))
                     .description("Summopere acervus triumphus est necessitatibus.")
-                    .endAt(OffsetDateTime.parse("2025-03-29T01:42:09.486Z"))
+                    .endAt(OffsetDateTime.parse("2025-03-29T17:09:41.651Z"))
                     .hasFreeSample(true)
-                    .id("1f1c0eee-b1fb-40c4-b7d5-3dfbe34c41ed")
+                    .id("6806471b-5a3f-4df7-b312-7ec50c7254c9")
                     .itemIds(List.of())
                     .metadata(List.of())
                     .metrics(List.of(
@@ -259,10 +259,10 @@ public class Application {
                             .build()))
                     .name("Handcrafted Baby collaboration")
                     .partnerIds(List.of())
-                    .startAt(OffsetDateTime.parse("2025-03-10T05:15:04.353Z"))
+                    .startAt(OffsetDateTime.parse("2025-03-10T20:42:36.518Z"))
                     .status(AffiliateProgramStatus.ACTIVE)
                     .type(AffiliateProgramType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2026-07-29T04:37:24.641Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-07-30T02:57:39.522Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -353,7 +353,7 @@ public class Application {
 
 ## updateAffiliateProgram
 
-Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body.
+Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -384,9 +384,9 @@ public class Application {
                     .commissionRate(23.1)
                     .createdAt(OffsetDateTime.parse("2022-01-28T02:01:16.336Z"))
                     .description("Summopere acervus triumphus est necessitatibus.")
-                    .endAt(OffsetDateTime.parse("2025-03-29T01:42:09.486Z"))
+                    .endAt(OffsetDateTime.parse("2025-03-29T17:09:41.651Z"))
                     .hasFreeSample(true)
-                    .id("1f1c0eee-b1fb-40c4-b7d5-3dfbe34c41ed")
+                    .id("6806471b-5a3f-4df7-b312-7ec50c7254c9")
                     .itemIds(List.of())
                     .metadata(List.of())
                     .metrics(List.of(
@@ -400,10 +400,10 @@ public class Application {
                             .build()))
                     .name("Handcrafted Baby collaboration")
                     .partnerIds(List.of())
-                    .startAt(OffsetDateTime.parse("2025-03-10T05:15:04.353Z"))
+                    .startAt(OffsetDateTime.parse("2025-03-10T20:42:36.518Z"))
                     .status(AffiliateProgramStatus.ACTIVE)
                     .type(AffiliateProgramType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2026-07-29T04:37:24.641Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-07-30T02:57:39.522Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

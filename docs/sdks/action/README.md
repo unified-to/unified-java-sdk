@@ -12,7 +12,7 @@
 
 ## createQmsAction
 
-Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Returns the created QmsAction.
+Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAction.
 
 ### Example Usage
 
@@ -45,7 +45,7 @@ public class Application {
                     .description("Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.")
                     .dueAt(OffsetDateTime.parse("2022-04-25T11:37:43.155Z"))
                     .fileIds(List.of())
-                    .id("f6a561c7-eecc-42c1-9d8d-e2a13babcff2")
+                    .id("e7d79ce4-9ef9-4768-9518-7805424615bc")
                     .issueIds(List.of())
                     .lifecycleState("Cancelled")
                     .metadata(List.of())
@@ -56,7 +56,7 @@ public class Application {
                     .rootCause("Worn tooling")
                     .status(QmsActionStatus.CANCELLED)
                     .type(QmsActionType.CORRECTIVE)
-                    .updatedAt(OffsetDateTime.parse("2025-03-10T09:34:19.241Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-03-11T00:50:30.101Z"))
                     .url("https://scientific-kiss.biz")
                     .build())
                 .connectionId("<id>")
@@ -206,7 +206,7 @@ public class Application {
 
 ## patchQmsAction
 
-Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -239,7 +239,7 @@ public class Application {
                     .description("Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.")
                     .dueAt(OffsetDateTime.parse("2022-04-25T11:37:43.155Z"))
                     .fileIds(List.of())
-                    .id("5315589b-3f4d-4adc-971b-5d1b3a468ab2")
+                    .id("a614b8f0-8fab-4fcd-8685-41fcb3d2d98c")
                     .issueIds(List.of())
                     .lifecycleState("Cancelled")
                     .metadata(List.of())
@@ -250,7 +250,7 @@ public class Application {
                     .rootCause("Worn tooling")
                     .status(QmsActionStatus.CANCELLED)
                     .type(QmsActionType.CORRECTIVE)
-                    .updatedAt(OffsetDateTime.parse("2025-03-10T09:34:19.248Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-03-11T00:50:30.107Z"))
                     .url("https://scientific-kiss.biz")
                     .build())
                 .connectionId("<id>")
@@ -286,7 +286,7 @@ public class Application {
 
 ## updateQmsAction
 
-Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -319,7 +319,7 @@ public class Application {
                     .description("Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.")
                     .dueAt(OffsetDateTime.parse("2022-04-25T11:37:43.155Z"))
                     .fileIds(List.of())
-                    .id("5315589b-3f4d-4adc-971b-5d1b3a468ab2")
+                    .id("a614b8f0-8fab-4fcd-8685-41fcb3d2d98c")
                     .issueIds(List.of())
                     .lifecycleState("Cancelled")
                     .metadata(List.of())
@@ -330,7 +330,7 @@ public class Application {
                     .rootCause("Worn tooling")
                     .status(QmsActionStatus.CANCELLED)
                     .type(QmsActionType.CORRECTIVE)
-                    .updatedAt(OffsetDateTime.parse("2025-03-10T09:34:19.248Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-03-11T00:50:30.107Z"))
                     .url("https://scientific-kiss.biz")
                     .build())
                 .connectionId("<id>")

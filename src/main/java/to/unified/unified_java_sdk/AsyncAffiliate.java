@@ -96,7 +96,10 @@ public class AsyncAffiliate {
      * Create a partner
      * 
      * <p>Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they
-     * are mapped to the provider's API. Returns the created AffiliatePartner.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AffiliatePartner.
      * 
      * @return The async call builder
      */
@@ -108,7 +111,10 @@ public class AsyncAffiliate {
      * Create a partner
      * 
      * <p>Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they
-     * are mapped to the provider's API. Returns the created AffiliatePartner.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AffiliatePartner.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAffiliatePartnerResponse>} - The async response
@@ -121,7 +127,10 @@ public class AsyncAffiliate {
      * Create a partner
      * 
      * <p>Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they
-     * are mapped to the provider's API. Returns the created AffiliatePartner.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AffiliatePartner.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -139,7 +148,10 @@ public class AsyncAffiliate {
      * Create a program
      * 
      * <p>Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they
-     * are mapped to the provider's API. Returns the created AffiliateProgram.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AffiliateProgram.
      * 
      * @return The async call builder
      */
@@ -151,7 +163,10 @@ public class AsyncAffiliate {
      * Create a program
      * 
      * <p>Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they
-     * are mapped to the provider's API. Returns the created AffiliateProgram.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AffiliateProgram.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAffiliateProgramResponse>} - The async response
@@ -164,7 +179,10 @@ public class AsyncAffiliate {
      * Create a program
      * 
      * <p>Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they
-     * are mapped to the provider's API. Returns the created AffiliateProgram.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AffiliateProgram.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -543,7 +561,8 @@ public class AsyncAffiliate {
      * Update a partner
      * 
      * <p>Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -555,7 +574,8 @@ public class AsyncAffiliate {
      * Update a partner
      * 
      * <p>Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAffiliatePartnerResponse>} - The async response
@@ -568,7 +588,8 @@ public class AsyncAffiliate {
      * Update a partner
      * 
      * <p>Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -586,7 +607,8 @@ public class AsyncAffiliate {
      * Update a program
      * 
      * <p>Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -598,7 +620,8 @@ public class AsyncAffiliate {
      * Update a program
      * 
      * <p>Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAffiliateProgramResponse>} - The async response
@@ -611,7 +634,8 @@ public class AsyncAffiliate {
      * Update a program
      * 
      * <p>Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -709,7 +733,8 @@ public class AsyncAffiliate {
      * Update a partner
      * 
      * <p>Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -721,7 +746,8 @@ public class AsyncAffiliate {
      * Update a partner
      * 
      * <p>Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAffiliatePartnerResponse>} - The async response
@@ -734,7 +760,8 @@ public class AsyncAffiliate {
      * Update a partner
      * 
      * <p>Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -752,7 +779,8 @@ public class AsyncAffiliate {
      * Update a program
      * 
      * <p>Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -764,7 +792,8 @@ public class AsyncAffiliate {
      * Update a program
      * 
      * <p>Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAffiliateProgramResponse>} - The async response
@@ -777,7 +806,8 @@ public class AsyncAffiliate {
      * Update a program
      * 
      * <p>Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

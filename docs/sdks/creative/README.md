@@ -13,7 +13,7 @@
 
 ## createAdsCreative
 
-Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped to the provider's API. Returns the created AdsCreative.
+Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCreative.
 
 ### Example Usage
 
@@ -42,7 +42,7 @@ public class Application {
         CreateAdsCreativeRequest req = CreateAdsCreativeRequest.builder()
                 .adsCreative(AdsCreative.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-17T11:24:51.093Z"))
-                    .id("59470fcb-de6f-4ead-9a04-b7b28866c207")
+                    .id("3cd15c42-4a15-438f-90c8-33591fe87e99")
                     .labels(List.of(
                         "ventosus",
                         "in",
@@ -50,7 +50,7 @@ public class Application {
                     .metadata(List.of())
                     .name("Sauer, Stiedemann and Bauch")
                     .status(AdsCreativeStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2021-07-09T13:31:44.167Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-09T18:28:09.618Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -199,7 +199,7 @@ public class Application {
 
 ## patchAdsCreative
 
-Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
+Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -228,7 +228,7 @@ public class Application {
         PatchAdsCreativeRequest req = PatchAdsCreativeRequest.builder()
                 .adsCreative(AdsCreative.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-17T11:24:51.093Z"))
-                    .id("a5397e0a-7f25-48bf-85da-8f101b095815")
+                    .id("59d9ca90-2912-47ad-9f09-8b208a78b301")
                     .labels(List.of(
                         "ventosus",
                         "in",
@@ -236,7 +236,7 @@ public class Application {
                     .metadata(List.of())
                     .name("Sauer, Stiedemann and Bauch")
                     .status(AdsCreativeStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2021-07-09T13:31:44.170Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-09T18:28:09.621Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -327,7 +327,7 @@ public class Application {
 
 ## updateAdsCreative
 
-Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
+Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -356,7 +356,7 @@ public class Application {
         UpdateAdsCreativeRequest req = UpdateAdsCreativeRequest.builder()
                 .adsCreative(AdsCreative.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-17T11:24:51.093Z"))
-                    .id("a5397e0a-7f25-48bf-85da-8f101b095815")
+                    .id("59d9ca90-2912-47ad-9f09-8b208a78b301")
                     .labels(List.of(
                         "ventosus",
                         "in",
@@ -364,7 +364,7 @@ public class Application {
                     .metadata(List.of())
                     .name("Sauer, Stiedemann and Bauch")
                     .status(AdsCreativeStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2021-07-09T13:31:44.170Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-09T18:28:09.621Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

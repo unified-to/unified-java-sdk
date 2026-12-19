@@ -13,7 +13,7 @@
 
 ## createKmsPage
 
-Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Returns the created KmsPage.
+Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsPage.
 
 ### Example Usage
 
@@ -45,11 +45,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2019-05-20T18:06:50.749Z"))
                     .downloadUrl("https://rusty-amnesty.name/")
                     .hasChildren(true)
-                    .id("2800d46c-bcc6-4b3a-8b77-0ae96a510317")
+                    .id("86d816ff-f77f-4570-b6d9-dc1d410348a9")
                     .isActive(true)
                     .metadata(List.of())
                     .title("unbearably phooey validity")
-                    .updatedAt(OffsetDateTime.parse("2025-11-28T02:05:09.027Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-11-28T22:58:37.551Z"))
                     .webUrl("https://spiffy-bend.org/")
                     .build())
                 .connectionId("<id>")
@@ -199,7 +199,7 @@ public class Application {
 
 ## patchKmsPage
 
-Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -231,11 +231,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2019-05-20T18:06:50.749Z"))
                     .downloadUrl("https://rusty-amnesty.name/")
                     .hasChildren(true)
-                    .id("9571a19c-a34c-4f81-9fd6-c4566401cbaf")
+                    .id("26fb7322-d827-46fd-951b-61bbe63ba245")
                     .isActive(true)
                     .metadata(List.of())
                     .title("unbearably phooey validity")
-                    .updatedAt(OffsetDateTime.parse("2025-11-28T02:05:09.032Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-11-28T22:58:37.559Z"))
                     .webUrl("https://spiffy-bend.org/")
                     .build())
                 .connectionId("<id>")
@@ -327,7 +327,7 @@ public class Application {
 
 ## updateKmsPage
 
-Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -359,11 +359,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2019-05-20T18:06:50.749Z"))
                     .downloadUrl("https://rusty-amnesty.name/")
                     .hasChildren(true)
-                    .id("9571a19c-a34c-4f81-9fd6-c4566401cbaf")
+                    .id("26fb7322-d827-46fd-951b-61bbe63ba245")
                     .isActive(true)
                     .metadata(List.of())
                     .title("unbearably phooey validity")
-                    .updatedAt(OffsetDateTime.parse("2025-11-28T02:05:09.032Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-11-28T22:58:37.559Z"))
                     .webUrl("https://spiffy-bend.org/")
                     .build())
                 .connectionId("<id>")

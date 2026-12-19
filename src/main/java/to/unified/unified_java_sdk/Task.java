@@ -138,7 +138,10 @@ public class Task {
      * Create a task
      * 
      * <p>Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to
-     * the provider's API. Returns the created GenaiTask.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiTask.
      * 
      * @return The call builder
      */
@@ -150,7 +153,10 @@ public class Task {
      * Create a task
      * 
      * <p>Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to
-     * the provider's API. Returns the created GenaiTask.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiTask.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -164,7 +170,10 @@ public class Task {
      * Create a task
      * 
      * <p>Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to
-     * the provider's API. Returns the created GenaiTask.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiTask.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -181,7 +190,10 @@ public class Task {
      * Create a comment
      * 
      * <p>Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskComment.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskComment.
      * 
      * @return The call builder
      */
@@ -193,7 +205,10 @@ public class Task {
      * Create a comment
      * 
      * <p>Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskComment.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -207,7 +222,10 @@ public class Task {
      * Create a comment
      * 
      * <p>Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskComment.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -224,7 +242,10 @@ public class Task {
      * Create a project
      * 
      * <p>Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskProject.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskProject.
      * 
      * @return The call builder
      */
@@ -236,7 +257,10 @@ public class Task {
      * Create a project
      * 
      * <p>Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskProject.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskProject.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -250,7 +274,10 @@ public class Task {
      * Create a project
      * 
      * <p>Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskProject.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskProject.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -267,7 +294,10 @@ public class Task {
      * Create a task
      * 
      * <p>Creates a TaskTask. Provide the unified TaskTask fields in the request body; they are mapped to the
-     * provider's API. Returns the created TaskTask.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskTask.
      * 
      * @return The call builder
      */
@@ -279,7 +309,10 @@ public class Task {
      * Create a task
      * 
      * <p>Creates a TaskTask. Provide the unified TaskTask fields in the request body; they are mapped to the
-     * provider's API. Returns the created TaskTask.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskTask.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -293,7 +326,10 @@ public class Task {
      * Create a task
      * 
      * <p>Creates a TaskTask. Provide the unified TaskTask fields in the request body; they are mapped to the
-     * provider's API. Returns the created TaskTask.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskTask.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -815,7 +851,8 @@ public class Task {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -827,7 +864,8 @@ public class Task {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -841,7 +879,8 @@ public class Task {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -858,7 +897,8 @@ public class Task {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -870,7 +910,8 @@ public class Task {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -884,7 +925,8 @@ public class Task {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -901,7 +943,8 @@ public class Task {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -913,7 +956,8 @@ public class Task {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -927,7 +971,8 @@ public class Task {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -944,7 +989,8 @@ public class Task {
      * Update a task
      * 
      * <p>Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -956,7 +1002,8 @@ public class Task {
      * Update a task
      * 
      * <p>Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -970,7 +1017,8 @@ public class Task {
      * Update a task
      * 
      * <p>Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1147,7 +1195,8 @@ public class Task {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1159,7 +1208,8 @@ public class Task {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1173,7 +1223,8 @@ public class Task {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1190,7 +1241,8 @@ public class Task {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1202,7 +1254,8 @@ public class Task {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1216,7 +1269,8 @@ public class Task {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1233,7 +1287,8 @@ public class Task {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1245,7 +1300,8 @@ public class Task {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1259,7 +1315,8 @@ public class Task {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1276,7 +1333,8 @@ public class Task {
      * Update a task
      * 
      * <p>Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1288,7 +1346,8 @@ public class Task {
      * Update a task
      * 
      * <p>Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1302,7 +1361,8 @@ public class Task {
      * Update a task
      * 
      * <p>Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

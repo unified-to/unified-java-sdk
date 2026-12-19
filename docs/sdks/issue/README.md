@@ -14,7 +14,7 @@
 
 ## createQmsIssue
 
-Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Returns the created QmsIssue.
+Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsIssue.
 
 ### Example Usage
 
@@ -53,20 +53,20 @@ public class Application {
                     .changeIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-06-10T05:10:42.904Z"))
                     .description("Contabesco convoco uxor avaritia volaticus dens casso.")
-                    .dueAt(OffsetDateTime.parse("2024-08-09T18:45:43.866Z"))
+                    .dueAt(OffsetDateTime.parse("2024-08-10T10:09:33.981Z"))
                     .fileIds(List.of())
-                    .id("b15b7430-5ea7-4575-b7dc-35784cde21c3")
+                    .id("24a94a59-9be6-4f71-b30c-dd5310ca19ec")
                     .lifecycleState("In Progress")
                     .metadata(List.of())
                     .name("Labeling error on individual")
                     .number("CMP-5154")
-                    .openedAt(OffsetDateTime.parse("2024-07-30T13:23:53.837Z"))
+                    .openedAt(OffsetDateTime.parse("2024-07-31T04:47:43.952Z"))
                     .originalType("Customer Complaint")
                     .severity(Severity.MEDIUM)
                     .source(QmsIssueSource.CUSTOMER)
                     .status(QmsIssueStatus.IN_PROGRESS)
                     .type(QmsIssueType.COMPLAINT)
-                    .updatedAt(OffsetDateTime.parse("2021-03-17T04:44:03.456Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-03-17T07:35:12.078Z"))
                     .url("https://edible-vicinity.com/")
                     .build())
                 .connectionId("<id>")
@@ -324,7 +324,7 @@ public class Application {
 
 ## patchQmsIssue
 
-Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -363,20 +363,20 @@ public class Application {
                     .changeIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-06-10T05:10:42.904Z"))
                     .description("Contabesco convoco uxor avaritia volaticus dens casso.")
-                    .dueAt(OffsetDateTime.parse("2024-08-09T18:45:43.875Z"))
+                    .dueAt(OffsetDateTime.parse("2024-08-10T10:09:33.987Z"))
                     .fileIds(List.of())
-                    .id("03ff17b1-75d6-432a-9015-005f58063fd8")
+                    .id("8e0a3069-c4a3-4245-a9c4-c786af2b6be2")
                     .lifecycleState("In Progress")
                     .metadata(List.of())
                     .name("Labeling error on individual")
                     .number("CMP-5154")
-                    .openedAt(OffsetDateTime.parse("2024-07-30T13:23:53.846Z"))
+                    .openedAt(OffsetDateTime.parse("2024-07-31T04:47:43.958Z"))
                     .originalType("Customer Complaint")
                     .severity(Severity.MEDIUM)
                     .source(QmsIssueSource.CUSTOMER)
                     .status(QmsIssueStatus.IN_PROGRESS)
                     .type(QmsIssueType.COMPLAINT)
-                    .updatedAt(OffsetDateTime.parse("2021-03-17T04:44:03.457Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-03-17T07:35:12.080Z"))
                     .url("https://edible-vicinity.com/")
                     .build())
                 .connectionId("<id>")
@@ -412,7 +412,7 @@ public class Application {
 
 ## updateQmsIssue
 
-Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -451,20 +451,20 @@ public class Application {
                     .changeIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-06-10T05:10:42.904Z"))
                     .description("Contabesco convoco uxor avaritia volaticus dens casso.")
-                    .dueAt(OffsetDateTime.parse("2024-08-09T18:45:43.875Z"))
+                    .dueAt(OffsetDateTime.parse("2024-08-10T10:09:33.987Z"))
                     .fileIds(List.of())
-                    .id("03ff17b1-75d6-432a-9015-005f58063fd8")
+                    .id("8e0a3069-c4a3-4245-a9c4-c786af2b6be2")
                     .lifecycleState("In Progress")
                     .metadata(List.of())
                     .name("Labeling error on individual")
                     .number("CMP-5154")
-                    .openedAt(OffsetDateTime.parse("2024-07-30T13:23:53.846Z"))
+                    .openedAt(OffsetDateTime.parse("2024-07-31T04:47:43.958Z"))
                     .originalType("Customer Complaint")
                     .severity(Severity.MEDIUM)
                     .source(QmsIssueSource.CUSTOMER)
                     .status(QmsIssueStatus.IN_PROGRESS)
                     .type(QmsIssueType.COMPLAINT)
-                    .updatedAt(OffsetDateTime.parse("2021-03-17T04:44:03.457Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-03-17T07:35:12.080Z"))
                     .url("https://edible-vicinity.com/")
                     .build())
                 .connectionId("<id>")

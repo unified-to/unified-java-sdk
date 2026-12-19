@@ -13,7 +13,7 @@
 
 ## createCdpSegment
 
-Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Returns the created CdpSegment.
+Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSegment.
 
 ### Example Usage
 
@@ -188,7 +188,7 @@ public class Application {
 
 ## patchCdpSegment
 
-Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -305,7 +305,7 @@ public class Application {
 
 ## updateCdpSegment
 
-Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 

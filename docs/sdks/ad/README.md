@@ -13,7 +13,7 @@
 
 ## createAdsAd
 
-Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Returns the created AdsAd.
+Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAd.
 
 ### Example Usage
 
@@ -49,11 +49,11 @@ public class Application {
                     .description("Adulescens cursim clam vorago fugiat amitto tardus bibo.")
                     .effectiveStatus(EffectiveStatus.REMOVED)
                     .finalUrl("https://tight-horde.biz")
-                    .id("d41e503d-fe15-4b5f-a46c-b95a1cb45ec6")
+                    .id("468ebf4f-6890-4d1e-b580-c3cd152494e2")
                     .metadata(List.of())
                     .name("Rau, Runolfsson and Leannon")
                     .status(AdsAdStatus.ARCHIVED)
-                    .updatedAt(OffsetDateTime.parse("2024-07-12T04:59:09.728Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-07-12T14:52:54.098Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -202,7 +202,7 @@ public class Application {
 
 ## patchAdsAd
 
-Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -238,11 +238,11 @@ public class Application {
                     .description("Adulescens cursim clam vorago fugiat amitto tardus bibo.")
                     .effectiveStatus(EffectiveStatus.REMOVED)
                     .finalUrl("https://tight-horde.biz")
-                    .id("b80d45ea-79e7-4219-bc91-55243dac6533")
+                    .id("781fcda0-0ac8-4cf6-9b15-145e5f4546ca")
                     .metadata(List.of())
                     .name("Rau, Runolfsson and Leannon")
                     .status(AdsAdStatus.ARCHIVED)
-                    .updatedAt(OffsetDateTime.parse("2024-07-12T04:59:09.735Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-07-12T14:52:54.105Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -333,7 +333,7 @@ public class Application {
 
 ## updateAdsAd
 
-Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -369,11 +369,11 @@ public class Application {
                     .description("Adulescens cursim clam vorago fugiat amitto tardus bibo.")
                     .effectiveStatus(EffectiveStatus.REMOVED)
                     .finalUrl("https://tight-horde.biz")
-                    .id("b80d45ea-79e7-4219-bc91-55243dac6533")
+                    .id("781fcda0-0ac8-4cf6-9b15-145e5f4546ca")
                     .metadata(List.of())
                     .name("Rau, Runolfsson and Leannon")
                     .status(AdsAdStatus.ARCHIVED)
-                    .updatedAt(OffsetDateTime.parse("2024-07-12T04:59:09.735Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-07-12T14:52:54.105Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

@@ -130,7 +130,10 @@ public class Comment {
      * Create a comment
      * 
      * <p>Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to
-     * the provider's API. Returns the created KmsComment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created KmsComment.
      * 
      * @return The call builder
      */
@@ -142,7 +145,10 @@ public class Comment {
      * Create a comment
      * 
      * <p>Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to
-     * the provider's API. Returns the created KmsComment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created KmsComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -156,7 +162,10 @@ public class Comment {
      * Create a comment
      * 
      * <p>Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to
-     * the provider's API. Returns the created KmsComment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created KmsComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -173,7 +182,10 @@ public class Comment {
      * Create a comment
      * 
      * <p>Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are
-     * mapped to the provider's API. Returns the created SocialComment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SocialComment.
      * 
      * @return The call builder
      */
@@ -185,7 +197,10 @@ public class Comment {
      * Create a comment
      * 
      * <p>Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are
-     * mapped to the provider's API. Returns the created SocialComment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SocialComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -199,7 +214,10 @@ public class Comment {
      * Create a comment
      * 
      * <p>Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are
-     * mapped to the provider's API. Returns the created SocialComment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SocialComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -216,7 +234,10 @@ public class Comment {
      * Create a comment
      * 
      * <p>Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskComment.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskComment.
      * 
      * @return The call builder
      */
@@ -228,7 +249,10 @@ public class Comment {
      * Create a comment
      * 
      * <p>Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskComment.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -242,7 +266,10 @@ public class Comment {
      * Create a comment
      * 
      * <p>Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskComment.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -259,7 +286,10 @@ public class Comment {
      * Create a comment
      * 
      * <p>Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to
-     * the provider's API. Returns the created UcComment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcComment.
      * 
      * @return The call builder
      */
@@ -271,7 +301,10 @@ public class Comment {
      * Create a comment
      * 
      * <p>Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to
-     * the provider's API. Returns the created UcComment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -285,7 +318,10 @@ public class Comment {
      * Create a comment
      * 
      * <p>Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to
-     * the provider's API. Returns the created UcComment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -706,7 +742,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -718,7 +755,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -732,7 +770,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -749,7 +788,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -761,7 +801,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -775,7 +816,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -792,7 +834,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -804,7 +847,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -818,7 +862,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -835,7 +880,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -847,7 +893,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -861,7 +908,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1038,7 +1086,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1050,7 +1099,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1064,7 +1114,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1081,7 +1132,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1093,7 +1145,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1107,7 +1160,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1124,7 +1178,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1136,7 +1191,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1150,7 +1206,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1167,7 +1224,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1179,7 +1237,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1193,7 +1252,8 @@ public class Comment {
      * Update a comment
      * 
      * <p>Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

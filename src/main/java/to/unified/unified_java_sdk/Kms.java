@@ -106,7 +106,10 @@ public class Kms {
      * Create a comment
      * 
      * <p>Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to
-     * the provider's API. Returns the created KmsComment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created KmsComment.
      * 
      * @return The call builder
      */
@@ -118,7 +121,10 @@ public class Kms {
      * Create a comment
      * 
      * <p>Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to
-     * the provider's API. Returns the created KmsComment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created KmsComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -132,7 +138,10 @@ public class Kms {
      * Create a comment
      * 
      * <p>Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to
-     * the provider's API. Returns the created KmsComment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created KmsComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -149,7 +158,10 @@ public class Kms {
      * Create a page
      * 
      * <p>Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the
-     * provider's API. Returns the created KmsPage.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created KmsPage.
      * 
      * @return The call builder
      */
@@ -161,7 +173,10 @@ public class Kms {
      * Create a page
      * 
      * <p>Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the
-     * provider's API. Returns the created KmsPage.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created KmsPage.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -175,7 +190,10 @@ public class Kms {
      * Create a page
      * 
      * <p>Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the
-     * provider's API. Returns the created KmsPage.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created KmsPage.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -192,7 +210,10 @@ public class Kms {
      * Create a space
      * 
      * <p>Creates a KmsSpace. Provide the unified KmsSpace fields in the request body; they are mapped to the
-     * provider's API. Returns the created KmsSpace.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created KmsSpace.
      * 
      * @return The call builder
      */
@@ -204,7 +225,10 @@ public class Kms {
      * Create a space
      * 
      * <p>Creates a KmsSpace. Provide the unified KmsSpace fields in the request body; they are mapped to the
-     * provider's API. Returns the created KmsSpace.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created KmsSpace.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -218,7 +242,10 @@ public class Kms {
      * Create a space
      * 
      * <p>Creates a KmsSpace. Provide the unified KmsSpace fields in the request body; they are mapped to the
-     * provider's API. Returns the created KmsSpace.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created KmsSpace.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -538,7 +565,8 @@ public class Kms {
      * Update a comment
      * 
      * <p>Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -550,7 +578,8 @@ public class Kms {
      * Update a comment
      * 
      * <p>Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -564,7 +593,8 @@ public class Kms {
      * Update a comment
      * 
      * <p>Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -581,7 +611,8 @@ public class Kms {
      * Update a page
      * 
      * <p>Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -593,7 +624,8 @@ public class Kms {
      * Update a page
      * 
      * <p>Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -607,7 +639,8 @@ public class Kms {
      * Update a page
      * 
      * <p>Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -624,7 +657,8 @@ public class Kms {
      * Update a space
      * 
      * <p>Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -636,7 +670,8 @@ public class Kms {
      * Update a space
      * 
      * <p>Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -650,7 +685,8 @@ public class Kms {
      * Update a space
      * 
      * <p>Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -787,7 +823,8 @@ public class Kms {
      * Update a comment
      * 
      * <p>Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -799,7 +836,8 @@ public class Kms {
      * Update a comment
      * 
      * <p>Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -813,7 +851,8 @@ public class Kms {
      * Update a comment
      * 
      * <p>Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -830,7 +869,8 @@ public class Kms {
      * Update a page
      * 
      * <p>Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -842,7 +882,8 @@ public class Kms {
      * Update a page
      * 
      * <p>Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -856,7 +897,8 @@ public class Kms {
      * Update a page
      * 
      * <p>Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -873,7 +915,8 @@ public class Kms {
      * Update a space
      * 
      * <p>Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -885,7 +928,8 @@ public class Kms {
      * Update a space
      * 
      * <p>Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -899,7 +943,8 @@ public class Kms {
      * Update a space
      * 
      * <p>Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -13,7 +13,7 @@
 
 ## createAccountingBill
 
-Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Returns the created AccountingBill.
+Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBill.
 
 ### Example Usage
 
@@ -44,13 +44,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://mixed-flame.biz")
-                            .id("43fe9de0-5d01-4e1b-b592-1dfdf4a93a12")
+                            .id("69273fc0-1a91-4712-bfdd-627b9df6436e")
                             .mimeType("application/pdf")
                             .name("BILL-2466.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://minor-testimonial.biz")
-                            .id("01fd3fd3-5752-4c2f-a82f-43c4ad265421")
+                            .id("91455165-e509-432c-a067-9ef06a4e25af")
                             .mimeType("application/pdf")
                             .name("BILL-2466-1.pdf")
                             .build()))
@@ -62,7 +62,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2019-09-07T23:03:14.104Z"))
                     .extendedNotes(List.of())
-                    .id("50cb816c-08d1-4bdc-85f1-75e376121287")
+                    .id("10e08911-26b2-42a8-acdc-0d9fca43f86d")
                     .issuedAt(OffsetDateTime.parse("2019-08-08T23:03:14.104Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -79,7 +79,7 @@ public class Application {
                     .taxAmount(0d)
                     .term(Term.NET90)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2020-06-07T15:51:50.176Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-06-07T18:33:04.255Z"))
                     .url("https://utilized-partridge.info/bills/BILL-2466")
                     .build())
                 .connectionId("<id>")
@@ -229,7 +229,7 @@ public class Application {
 
 ## patchAccountingBill
 
-Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -260,13 +260,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://mixed-flame.biz")
-                            .id("b569f360-069f-468e-a73a-c447542950ad")
+                            .id("09f4807c-8bdd-4a65-aaed-5f00e4f18ad5")
                             .mimeType("application/pdf")
                             .name("BILL-2466.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://minor-testimonial.biz")
-                            .id("e8547121-3fa2-4dcc-85e7-39ce02af11a1")
+                            .id("c461c8c1-2388-4817-9a71-e9675ede4cf0")
                             .mimeType("application/pdf")
                             .name("BILL-2466-1.pdf")
                             .build()))
@@ -278,7 +278,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2019-09-07T23:03:14.104Z"))
                     .extendedNotes(List.of())
-                    .id("b6a29645-40e5-4b1a-bad1-05766fbe6efd")
+                    .id("16cb08e1-4eb3-412f-9ac7-25b3403f95c2")
                     .issuedAt(OffsetDateTime.parse("2019-08-08T23:03:14.104Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -295,7 +295,7 @@ public class Application {
                     .taxAmount(0d)
                     .term(Term.NET90)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2020-06-07T15:51:50.179Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-06-07T18:33:04.257Z"))
                     .url("https://utilized-partridge.info/bills/BILL-2466")
                     .build())
                 .connectionId("<id>")
@@ -387,7 +387,7 @@ public class Application {
 
 ## updateAccountingBill
 
-Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -418,13 +418,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://mixed-flame.biz")
-                            .id("b569f360-069f-468e-a73a-c447542950ad")
+                            .id("09f4807c-8bdd-4a65-aaed-5f00e4f18ad5")
                             .mimeType("application/pdf")
                             .name("BILL-2466.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://minor-testimonial.biz")
-                            .id("e8547121-3fa2-4dcc-85e7-39ce02af11a1")
+                            .id("c461c8c1-2388-4817-9a71-e9675ede4cf0")
                             .mimeType("application/pdf")
                             .name("BILL-2466-1.pdf")
                             .build()))
@@ -436,7 +436,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2019-09-07T23:03:14.104Z"))
                     .extendedNotes(List.of())
-                    .id("b6a29645-40e5-4b1a-bad1-05766fbe6efd")
+                    .id("16cb08e1-4eb3-412f-9ac7-25b3403f95c2")
                     .issuedAt(OffsetDateTime.parse("2019-08-08T23:03:14.104Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -453,7 +453,7 @@ public class Application {
                     .taxAmount(0d)
                     .term(Term.NET90)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2020-06-07T15:51:50.179Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-06-07T18:33:04.257Z"))
                     .url("https://utilized-partridge.info/bills/BILL-2466")
                     .build())
                 .connectionId("<id>")

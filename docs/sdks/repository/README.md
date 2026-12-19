@@ -13,7 +13,7 @@
 
 ## createRepoRepository
 
-Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Returns the created RepoRepository.
+Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoRepository.
 
 ### Example Usage
 
@@ -45,10 +45,10 @@ public class Application {
                     .name("intently-book")
                     .createdAt(OffsetDateTime.parse("2023-06-12T09:42:00.080Z"))
                     .description("Armarium suus depono apostolus.")
-                    .id("75bf7507-cf34-424b-9240-1bf9cc941d43")
+                    .id("360e674a-9677-4ded-bb8c-bfcbec96996b")
                     .isPrivate(false)
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2024-03-13T12:00:14.226Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-03-13T17:12:01.601Z"))
                     .webUrl("https://evil-pantyhose.name")
                     .build())
                 .connectionId("<id>")
@@ -198,7 +198,7 @@ public class Application {
 
 ## patchRepoRepository
 
-Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -230,10 +230,10 @@ public class Application {
                     .name("intently-book")
                     .createdAt(OffsetDateTime.parse("2023-06-12T09:42:00.080Z"))
                     .description("Armarium suus depono apostolus.")
-                    .id("eff52e9a-1242-42f0-a2fe-27f44a174a8e")
+                    .id("4e0b7bcb-01d2-4912-8324-17047c57ccca")
                     .isPrivate(false)
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2024-03-13T12:00:14.227Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-03-13T17:12:01.602Z"))
                     .webUrl("https://evil-pantyhose.name")
                     .build())
                 .connectionId("<id>")
@@ -325,7 +325,7 @@ public class Application {
 
 ## updateRepoRepository
 
-Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -357,10 +357,10 @@ public class Application {
                     .name("intently-book")
                     .createdAt(OffsetDateTime.parse("2023-06-12T09:42:00.080Z"))
                     .description("Armarium suus depono apostolus.")
-                    .id("eff52e9a-1242-42f0-a2fe-27f44a174a8e")
+                    .id("4e0b7bcb-01d2-4912-8324-17047c57ccca")
                     .isPrivate(false)
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2024-03-13T12:00:14.227Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-03-13T17:12:01.602Z"))
                     .webUrl("https://evil-pantyhose.name")
                     .build())
                 .connectionId("<id>")

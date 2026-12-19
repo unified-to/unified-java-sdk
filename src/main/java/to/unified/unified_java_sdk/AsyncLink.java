@@ -84,7 +84,10 @@ public class AsyncLink {
      * Create a link
      * 
      * <p>Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped
-     * to the provider's API. Returns the created CalendarLink.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarLink.
      * 
      * @return The async call builder
      */
@@ -96,7 +99,10 @@ public class AsyncLink {
      * Create a link
      * 
      * <p>Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped
-     * to the provider's API. Returns the created CalendarLink.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarLink.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCalendarLinkResponse>} - The async response
@@ -109,7 +115,10 @@ public class AsyncLink {
      * Create a link
      * 
      * <p>Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped
-     * to the provider's API. Returns the created CalendarLink.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarLink.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -127,7 +136,10 @@ public class AsyncLink {
      * Create a link
      * 
      * <p>Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped
-     * to the provider's API. Returns the created PaymentLink.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PaymentLink.
      * 
      * @return The async call builder
      */
@@ -139,7 +151,10 @@ public class AsyncLink {
      * Create a link
      * 
      * <p>Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped
-     * to the provider's API. Returns the created PaymentLink.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PaymentLink.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreatePaymentLinkResponse>} - The async response
@@ -152,7 +167,10 @@ public class AsyncLink {
      * Create a link
      * 
      * <p>Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped
-     * to the provider's API. Returns the created PaymentLink.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PaymentLink.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -372,7 +390,8 @@ public class AsyncLink {
      * Update a link
      * 
      * <p>Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -384,7 +403,8 @@ public class AsyncLink {
      * Update a link
      * 
      * <p>Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCalendarLinkResponse>} - The async response
@@ -397,7 +417,8 @@ public class AsyncLink {
      * Update a link
      * 
      * <p>Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -415,7 +436,8 @@ public class AsyncLink {
      * Update a link
      * 
      * <p>Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -427,7 +449,8 @@ public class AsyncLink {
      * Update a link
      * 
      * <p>Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchPaymentLinkResponse>} - The async response
@@ -440,7 +463,8 @@ public class AsyncLink {
      * Update a link
      * 
      * <p>Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -538,7 +562,8 @@ public class AsyncLink {
      * Update a link
      * 
      * <p>Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -550,7 +575,8 @@ public class AsyncLink {
      * Update a link
      * 
      * <p>Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCalendarLinkResponse>} - The async response
@@ -563,7 +589,8 @@ public class AsyncLink {
      * Update a link
      * 
      * <p>Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -581,7 +608,8 @@ public class AsyncLink {
      * Update a link
      * 
      * <p>Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -593,7 +621,8 @@ public class AsyncLink {
      * Update a link
      * 
      * <p>Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdatePaymentLinkResponse>} - The async response
@@ -606,7 +635,8 @@ public class AsyncLink {
      * Update a link
      * 
      * <p>Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

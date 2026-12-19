@@ -19,7 +19,7 @@
 
 ## createAccountingProject
 
-Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Returns the created AccountingProject.
+Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingProject.
 
 ### Example Usage
 
@@ -79,7 +79,7 @@ public class Application {
 
 ## createTaskProject
 
-Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Returns the created TaskProject.
+Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskProject.
 
 ### Example Usage
 
@@ -112,13 +112,13 @@ public class Application {
                     .description("Curiositas.")
                     .hasChildren(false)
                     .hasTasks(false)
-                    .id("b6404704-8142-45a9-b9bc-02180b9102b5")
+                    .id("84a98265-4dad-4bcc-abcc-c9902bf5eafc")
                     .metadata(List.of(
                         TaskMetadata.builder()
                             .extraData(TaskMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(TaskMetadataFormat.TEXT)
-                            .id("305060c2-746a-4b3f-b6c8-eaa20f1deb1c")
+                            .id("f42ffa3b-5501-4c21-a323-060c7df6089b")
                             .namespace("custom")
                             .slug("vox")
                             .value(TaskMetadataValue.of("decens"))
@@ -127,13 +127,13 @@ public class Application {
                             .extraData(TaskMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(TaskMetadataFormat.TEXT)
-                            .id("9bf7e224-2ede-4670-9c53-1a594be8f950")
+                            .id("0eb81916-8b05-41b4-b568-bdfc9eb8b4f1")
                             .namespace("custom")
                             .slug("uterque")
                             .value(TaskMetadataValue.of("benevolentia"))
                             .build()))
                     .name("Baby")
-                    .updatedAt(OffsetDateTime.parse("2023-10-16T20:19:15.488Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-16T22:30:55.669Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -397,7 +397,7 @@ public class Application {
 
 ## patchAccountingProject
 
-Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -458,7 +458,7 @@ public class Application {
 
 ## patchTaskProject
 
-Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -491,13 +491,13 @@ public class Application {
                     .description("Curiositas.")
                     .hasChildren(false)
                     .hasTasks(false)
-                    .id("b498e2e3-e71b-4513-b0ec-792635584db3")
+                    .id("4c105604-7e20-4e8f-a6ea-2497b13a4f61")
                     .metadata(List.of(
                         TaskMetadata.builder()
                             .extraData(TaskMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(TaskMetadataFormat.TEXT)
-                            .id("c1cbf66e-9d3c-4b75-a9be-b72320437044")
+                            .id("f690d1f4-f4e3-4fea-ac1a-6274cf327cea")
                             .namespace("custom")
                             .slug("vox")
                             .value(TaskMetadataValue.of("decens"))
@@ -506,13 +506,13 @@ public class Application {
                             .extraData(TaskMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(TaskMetadataFormat.TEXT)
-                            .id("af759eeb-a721-4183-937e-fcacbc14cf33")
+                            .id("81f9c9c8-3786-4cd5-8815-199504575d25")
                             .namespace("custom")
                             .slug("uterque")
                             .value(TaskMetadataValue.of("benevolentia"))
                             .build()))
                     .name("Baby")
-                    .updatedAt(OffsetDateTime.parse("2023-10-16T20:19:15.489Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-16T22:30:55.672Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -659,7 +659,7 @@ public class Application {
 
 ## updateAccountingProject
 
-Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -720,7 +720,7 @@ public class Application {
 
 ## updateTaskProject
 
-Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -753,13 +753,13 @@ public class Application {
                     .description("Curiositas.")
                     .hasChildren(false)
                     .hasTasks(false)
-                    .id("b498e2e3-e71b-4513-b0ec-792635584db3")
+                    .id("4c105604-7e20-4e8f-a6ea-2497b13a4f61")
                     .metadata(List.of(
                         TaskMetadata.builder()
                             .extraData(TaskMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(TaskMetadataFormat.TEXT)
-                            .id("c1cbf66e-9d3c-4b75-a9be-b72320437044")
+                            .id("f690d1f4-f4e3-4fea-ac1a-6274cf327cea")
                             .namespace("custom")
                             .slug("vox")
                             .value(TaskMetadataValue.of("decens"))
@@ -768,13 +768,13 @@ public class Application {
                             .extraData(TaskMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(TaskMetadataFormat.TEXT)
-                            .id("af759eeb-a721-4183-937e-fcacbc14cf33")
+                            .id("81f9c9c8-3786-4cd5-8815-199504575d25")
                             .namespace("custom")
                             .slug("uterque")
                             .value(TaskMetadataValue.of("benevolentia"))
                             .build()))
                     .name("Baby")
-                    .updatedAt(OffsetDateTime.parse("2023-10-16T20:19:15.489Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-16T22:30:55.672Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

@@ -13,7 +13,7 @@
 
 ## createCrmPipeline
 
-Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Returns the created CrmPipeline.
+Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmPipeline.
 
 ### Example Usage
 
@@ -44,7 +44,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                     .dealProbability(99d)
                     .displayOrder(8d)
-                    .id("ec4d68cd-d1b4-4dbd-9993-6d8c88ba6b5a")
+                    .id("ac0ce5aa-f8b7-4583-9e01-03b573fd1c2c")
                     .isActive(true)
                     .metadata(List.of())
                     .name("Bespoke Steel Chicken")
@@ -54,12 +54,12 @@ public class Application {
                             .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                             .dealProbability(84d)
                             .displayOrder(72d)
-                            .id("c2ffbc58-704a-442f-b789-c2abe2f5612b")
+                            .id("d3bd18a2-fd61-449c-bd02-21e61bfee5b7")
                             .isClosed(true)
                             .name("Barba.")
-                            .updatedAt(OffsetDateTime.parse("2025-11-21T20:28:32.031Z"))
+                            .updatedAt(OffsetDateTime.parse("2025-11-22T14:11:50.720Z"))
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2025-12-14T11:37:14.687Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-15T05:43:16.407Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -208,7 +208,7 @@ public class Application {
 
 ## patchCrmPipeline
 
-Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -239,7 +239,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                     .dealProbability(99d)
                     .displayOrder(8d)
-                    .id("71b9e800-3384-409a-b2b7-123b53f055a4")
+                    .id("0227136a-ed01-4a15-ba0d-fb8721ad89ea")
                     .isActive(true)
                     .metadata(List.of())
                     .name("Bespoke Steel Chicken")
@@ -249,12 +249,12 @@ public class Application {
                             .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                             .dealProbability(84d)
                             .displayOrder(72d)
-                            .id("8948509e-ab19-4619-b02f-309b3e67fdbf")
+                            .id("1ac4a6e3-2017-4599-96ab-b7387294d53a")
                             .isClosed(true)
                             .name("Barba.")
-                            .updatedAt(OffsetDateTime.parse("2025-11-21T20:28:32.035Z"))
+                            .updatedAt(OffsetDateTime.parse("2025-11-22T14:11:50.725Z"))
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2025-12-14T11:37:14.691Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-15T05:43:16.412Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -345,7 +345,7 @@ public class Application {
 
 ## updateCrmPipeline
 
-Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -376,7 +376,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                     .dealProbability(99d)
                     .displayOrder(8d)
-                    .id("71b9e800-3384-409a-b2b7-123b53f055a4")
+                    .id("0227136a-ed01-4a15-ba0d-fb8721ad89ea")
                     .isActive(true)
                     .metadata(List.of())
                     .name("Bespoke Steel Chicken")
@@ -386,12 +386,12 @@ public class Application {
                             .createdAt(OffsetDateTime.parse("2022-12-28T13:45:38.446Z"))
                             .dealProbability(84d)
                             .displayOrder(72d)
-                            .id("8948509e-ab19-4619-b02f-309b3e67fdbf")
+                            .id("1ac4a6e3-2017-4599-96ab-b7387294d53a")
                             .isClosed(true)
                             .name("Barba.")
-                            .updatedAt(OffsetDateTime.parse("2025-11-21T20:28:32.035Z"))
+                            .updatedAt(OffsetDateTime.parse("2025-11-22T14:11:50.725Z"))
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2025-12-14T11:37:14.691Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-15T05:43:16.412Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

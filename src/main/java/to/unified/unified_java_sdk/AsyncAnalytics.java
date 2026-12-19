@@ -108,7 +108,10 @@ public class AsyncAnalytics {
      * Create an event
      * 
      * <p>Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are
-     * mapped to the provider's API. Returns the created AnalyticsEvent.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AnalyticsEvent.
      * 
      * @return The async call builder
      */
@@ -120,7 +123,10 @@ public class AsyncAnalytics {
      * Create an event
      * 
      * <p>Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are
-     * mapped to the provider's API. Returns the created AnalyticsEvent.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AnalyticsEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAnalyticsEventResponse>} - The async response
@@ -133,7 +139,10 @@ public class AsyncAnalytics {
      * Create an event
      * 
      * <p>Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are
-     * mapped to the provider's API. Returns the created AnalyticsEvent.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AnalyticsEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -151,7 +160,10 @@ public class AsyncAnalytics {
      * Create a property
      * 
      * <p>Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they
-     * are mapped to the provider's API. Returns the created AnalyticsProperty.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AnalyticsProperty.
      * 
      * @return The async call builder
      */
@@ -163,7 +175,10 @@ public class AsyncAnalytics {
      * Create a property
      * 
      * <p>Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they
-     * are mapped to the provider's API. Returns the created AnalyticsProperty.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AnalyticsProperty.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAnalyticsPropertyResponse>} - The async response
@@ -176,7 +191,10 @@ public class AsyncAnalytics {
      * Create a property
      * 
      * <p>Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they
-     * are mapped to the provider's API. Returns the created AnalyticsProperty.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AnalyticsProperty.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -194,7 +212,10 @@ public class AsyncAnalytics {
      * Create a visitor
      * 
      * <p>Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they
-     * are mapped to the provider's API. Returns the created AnalyticsVisitor.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AnalyticsVisitor.
      * 
      * @return The async call builder
      */
@@ -206,7 +227,10 @@ public class AsyncAnalytics {
      * Create a visitor
      * 
      * <p>Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they
-     * are mapped to the provider's API. Returns the created AnalyticsVisitor.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AnalyticsVisitor.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAnalyticsVisitorResponse>} - The async response
@@ -219,7 +243,10 @@ public class AsyncAnalytics {
      * Create a visitor
      * 
      * <p>Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they
-     * are mapped to the provider's API. Returns the created AnalyticsVisitor.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AnalyticsVisitor.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -699,7 +726,8 @@ public class AsyncAnalytics {
      * Update a property
      * 
      * <p>Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -711,7 +739,8 @@ public class AsyncAnalytics {
      * Update a property
      * 
      * <p>Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAnalyticsPropertyResponse>} - The async response
@@ -724,7 +753,8 @@ public class AsyncAnalytics {
      * Update a property
      * 
      * <p>Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -742,7 +772,8 @@ public class AsyncAnalytics {
      * Update a visitor
      * 
      * <p>Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -754,7 +785,8 @@ public class AsyncAnalytics {
      * Update a visitor
      * 
      * <p>Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAnalyticsVisitorResponse>} - The async response
@@ -767,7 +799,8 @@ public class AsyncAnalytics {
      * Update a visitor
      * 
      * <p>Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -865,7 +898,8 @@ public class AsyncAnalytics {
      * Update a property
      * 
      * <p>Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -877,7 +911,8 @@ public class AsyncAnalytics {
      * Update a property
      * 
      * <p>Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAnalyticsPropertyResponse>} - The async response
@@ -890,7 +925,8 @@ public class AsyncAnalytics {
      * Update a property
      * 
      * <p>Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -908,7 +944,8 @@ public class AsyncAnalytics {
      * Update a visitor
      * 
      * <p>Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -920,7 +957,8 @@ public class AsyncAnalytics {
      * Update a visitor
      * 
      * <p>Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAnalyticsVisitorResponse>} - The async response
@@ -933,7 +971,8 @@ public class AsyncAnalytics {
      * Update a visitor
      * 
      * <p>Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

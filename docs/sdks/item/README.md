@@ -13,7 +13,7 @@
 
 ## createCommerceItem
 
-Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Returns the created CommerceItem.
+Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItem.
 
 ### Example Usage
 
@@ -47,7 +47,7 @@ public class Application {
                     .description("Abeo surculus custodia ventus solio.")
                     .duration(104d)
                     .globalCode("978-0-85270-680-0")
-                    .id("51606d59-7283-4e11-84c4-d12dcb991357")
+                    .id("b9e02c83-3123-4e15-b315-974f3106d621")
                     .isActive(false)
                     .isFeatured(false)
                     .isTaxable(true)
@@ -57,10 +57,10 @@ public class Application {
                             .url("https://picsum.photos/seed/uzyKI/235/2194")
                             .alt("Eveniet acies.")
                             .height(876d)
-                            .id("bdf1e7c6-4f38-4219-8a59-7a7bdca247e1")
+                            .id("ef023fb2-28bc-4d2b-8a4f-42a31d9e42a1")
                             .metadata(List.of(
                                 CommerceMetadata.builder()
-                                    .id("6aaf2c46-bd77-4727-aebe-30050c1cc164")
+                                    .id("01c961c8-ba08-4193-a31c-d7f6be887db2")
                                     .slug("candidus")
                                     .value(CommerceMetadataValue.of("doloremque"))
                                     .build()))
@@ -72,10 +72,10 @@ public class Application {
                             .url("https://picsum.photos/seed/NFAo4iatfO/383/771")
                             .alt("Comedo.")
                             .height(651d)
-                            .id("71c55c0d-38ed-42d1-aacf-c957595970e0")
+                            .id("87713d84-ec7a-45af-b92f-d56f711bf732")
                             .metadata(List.of(
                                 CommerceMetadata.builder()
-                                    .id("e86955c5-46a1-492a-b7b1-4813f5e1c3c8")
+                                    .id("f0b3b016-d96e-4673-bf6a-46403288f808")
                                     .slug("bis")
                                     .value(CommerceMetadataValue.of("somniculosus"))
                                     .build()))
@@ -88,7 +88,7 @@ public class Application {
                             .extraData(CommerceMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CommerceMetadataFormat.TEXT)
-                            .id("d9bda2d1-8f90-4379-9e52-7cfae530b73c")
+                            .id("ff22763c-c22c-4659-bcc4-a5743b47022e")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CommerceMetadataValue.of("abstergo"))
@@ -108,7 +108,7 @@ public class Application {
                         "amplus"))
                     .totalStock(682d)
                     .type("SERVICE")
-                    .updatedAt(OffsetDateTime.parse("2022-05-11T20:25:19.404Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-05-12T05:46:41.710Z"))
                     .vendorName("Rohan - Pouros")
                     .weight(37d)
                     .weightUnit(WeightUnit.OZ)
@@ -260,7 +260,7 @@ public class Application {
 
 ## patchCommerceItem
 
-Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -294,7 +294,7 @@ public class Application {
                     .description("Abeo surculus custodia ventus solio.")
                     .duration(104d)
                     .globalCode("978-0-85270-680-0")
-                    .id("9f653327-502b-45cd-aeb8-2acbf57237d2")
+                    .id("d2da04a8-93e7-42a4-9825-64cbcd9e4099")
                     .isActive(false)
                     .isFeatured(false)
                     .isTaxable(true)
@@ -304,10 +304,10 @@ public class Application {
                             .url("https://picsum.photos/seed/uzyKI/235/2194")
                             .alt("Eveniet acies.")
                             .height(876d)
-                            .id("b5dc4c51-ee01-4842-8b2c-6edbc79bdfe6")
+                            .id("169e1bfe-ef2c-4b9e-bd9b-d7046a39f702")
                             .metadata(List.of(
                                 CommerceMetadata.builder()
-                                    .id("febb809f-d4cf-48a0-b950-0a90631ad5bb")
+                                    .id("4e9f7f2d-8945-40c1-b773-c6c87cd78dbf")
                                     .slug("candidus")
                                     .value(CommerceMetadataValue.of("doloremque"))
                                     .build()))
@@ -319,10 +319,10 @@ public class Application {
                             .url("https://picsum.photos/seed/NFAo4iatfO/383/771")
                             .alt("Comedo.")
                             .height(651d)
-                            .id("193514d7-e61a-43b4-8a67-9cc770408b08")
+                            .id("c2256c97-a226-4bed-a769-34a736213107")
                             .metadata(List.of(
                                 CommerceMetadata.builder()
-                                    .id("0cb8ca17-5868-474d-b982-c7d810df3cda")
+                                    .id("86b1bcc4-67b5-4a31-b118-45e5e7ab2a7e")
                                     .slug("bis")
                                     .value(CommerceMetadataValue.of("somniculosus"))
                                     .build()))
@@ -335,7 +335,7 @@ public class Application {
                             .extraData(CommerceMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CommerceMetadataFormat.TEXT)
-                            .id("6cfee55e-7a9e-476d-a606-a2d43d194465")
+                            .id("2bf177b1-83ec-4c64-affa-479fcca8beff")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CommerceMetadataValue.of("abstergo"))
@@ -355,7 +355,7 @@ public class Application {
                         "amplus"))
                     .totalStock(682d)
                     .type("SERVICE")
-                    .updatedAt(OffsetDateTime.parse("2022-05-11T20:25:19.410Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-05-12T05:46:41.715Z"))
                     .vendorName("Rohan - Pouros")
                     .weight(37d)
                     .weightUnit(WeightUnit.OZ)
@@ -449,7 +449,7 @@ public class Application {
 
 ## updateCommerceItem
 
-Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -483,7 +483,7 @@ public class Application {
                     .description("Abeo surculus custodia ventus solio.")
                     .duration(104d)
                     .globalCode("978-0-85270-680-0")
-                    .id("9f653327-502b-45cd-aeb8-2acbf57237d2")
+                    .id("d2da04a8-93e7-42a4-9825-64cbcd9e4099")
                     .isActive(false)
                     .isFeatured(false)
                     .isTaxable(true)
@@ -493,10 +493,10 @@ public class Application {
                             .url("https://picsum.photos/seed/uzyKI/235/2194")
                             .alt("Eveniet acies.")
                             .height(876d)
-                            .id("b5dc4c51-ee01-4842-8b2c-6edbc79bdfe6")
+                            .id("169e1bfe-ef2c-4b9e-bd9b-d7046a39f702")
                             .metadata(List.of(
                                 CommerceMetadata.builder()
-                                    .id("febb809f-d4cf-48a0-b950-0a90631ad5bb")
+                                    .id("4e9f7f2d-8945-40c1-b773-c6c87cd78dbf")
                                     .slug("candidus")
                                     .value(CommerceMetadataValue.of("doloremque"))
                                     .build()))
@@ -508,10 +508,10 @@ public class Application {
                             .url("https://picsum.photos/seed/NFAo4iatfO/383/771")
                             .alt("Comedo.")
                             .height(651d)
-                            .id("193514d7-e61a-43b4-8a67-9cc770408b08")
+                            .id("c2256c97-a226-4bed-a769-34a736213107")
                             .metadata(List.of(
                                 CommerceMetadata.builder()
-                                    .id("0cb8ca17-5868-474d-b982-c7d810df3cda")
+                                    .id("86b1bcc4-67b5-4a31-b118-45e5e7ab2a7e")
                                     .slug("bis")
                                     .value(CommerceMetadataValue.of("somniculosus"))
                                     .build()))
@@ -524,7 +524,7 @@ public class Application {
                             .extraData(CommerceMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(CommerceMetadataFormat.TEXT)
-                            .id("6cfee55e-7a9e-476d-a606-a2d43d194465")
+                            .id("2bf177b1-83ec-4c64-affa-479fcca8beff")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(CommerceMetadataValue.of("abstergo"))
@@ -544,7 +544,7 @@ public class Application {
                         "amplus"))
                     .totalStock(682d)
                     .type("SERVICE")
-                    .updatedAt(OffsetDateTime.parse("2022-05-11T20:25:19.410Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-05-12T05:46:41.715Z"))
                     .vendorName("Rohan - Pouros")
                     .weight(37d)
                     .weightUnit(WeightUnit.OZ)

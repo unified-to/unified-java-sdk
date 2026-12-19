@@ -56,7 +56,10 @@ public class AsyncAsset {
      * Create an asset
      * 
      * <p>Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the
-     * provider's API. Returns the created AdsAsset.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsAsset.
      * 
      * @return The async call builder
      */
@@ -68,7 +71,10 @@ public class AsyncAsset {
      * Create an asset
      * 
      * <p>Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the
-     * provider's API. Returns the created AdsAsset.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsAsset.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAdsAssetResponse>} - The async response
@@ -81,7 +87,10 @@ public class AsyncAsset {
      * Create an asset
      * 
      * <p>Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the
-     * provider's API. Returns the created AdsAsset.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsAsset.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -200,7 +209,8 @@ public class AsyncAsset {
      * Update an asset
      * 
      * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -212,7 +222,8 @@ public class AsyncAsset {
      * Update an asset
      * 
      * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAdsAssetResponse>} - The async response
@@ -225,7 +236,8 @@ public class AsyncAsset {
      * Update an asset
      * 
      * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -243,7 +255,8 @@ public class AsyncAsset {
      * Update an asset
      * 
      * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -255,7 +268,8 @@ public class AsyncAsset {
      * Update an asset
      * 
      * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAdsAssetResponse>} - The async response
@@ -268,7 +282,8 @@ public class AsyncAsset {
      * Update an asset
      * 
      * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

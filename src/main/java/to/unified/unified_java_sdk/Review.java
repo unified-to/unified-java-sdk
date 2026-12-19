@@ -98,7 +98,10 @@ public class Review {
      * Create a review
      * 
      * <p>Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are
-     * mapped to the provider's API. Returns the created CommerceReview.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceReview.
      * 
      * @return The call builder
      */
@@ -110,7 +113,10 @@ public class Review {
      * Create a review
      * 
      * <p>Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are
-     * mapped to the provider's API. Returns the created CommerceReview.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceReview.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -124,7 +130,10 @@ public class Review {
      * Create a review
      * 
      * <p>Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are
-     * mapped to the provider's API. Returns the created CommerceReview.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceReview.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -545,7 +554,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -557,7 +567,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -571,7 +582,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -588,7 +600,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -600,7 +613,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -614,7 +628,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -631,7 +646,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -643,7 +659,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -657,7 +674,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -714,7 +732,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -726,7 +745,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -740,7 +760,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -757,7 +778,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -769,7 +791,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -783,7 +806,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -800,7 +824,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -812,7 +837,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -826,7 +852,8 @@ public class Review {
      * Update a review
      * 
      * <p>Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

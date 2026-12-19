@@ -13,7 +13,7 @@
 
 ## createHrisTaxwithholding
 
-Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxwithholding.
 
 ### Example Usage
 
@@ -48,7 +48,7 @@ public class Application {
                     .extraWithholdingAmount(10d)
                     .filingStatus(FilingStatus.QUALIFYING_SURVIVOR)
                     .form(Form.STATE_FORM)
-                    .id("47a67444-34f9-48c4-a442-5f68f05ee4f0")
+                    .id("577420f9-59f8-4f9c-b01e-e8900e243cb1")
                     .isExempt(false)
                     .isResident(true)
                     .jurisdiction("MI")
@@ -56,7 +56,7 @@ public class Application {
                     .metadata(List.of())
                     .overrideAmount(19d)
                     .overrideType(OverrideType.FIXED_AMOUNT)
-                    .updatedAt(OffsetDateTime.parse("2026-10-28T08:04:45.647Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-29T07:34:12.783Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -205,7 +205,7 @@ public class Application {
 
 ## patchHrisTaxwithholding
 
-Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -240,7 +240,7 @@ public class Application {
                     .extraWithholdingAmount(10d)
                     .filingStatus(FilingStatus.QUALIFYING_SURVIVOR)
                     .form(Form.STATE_FORM)
-                    .id("0069798f-59ea-44a3-a3e7-34e21776686d")
+                    .id("6db1b33a-eaec-451c-aec0-fa9e383cbdc4")
                     .isExempt(false)
                     .isResident(true)
                     .jurisdiction("MI")
@@ -248,7 +248,7 @@ public class Application {
                     .metadata(List.of())
                     .overrideAmount(19d)
                     .overrideType(OverrideType.FIXED_AMOUNT)
-                    .updatedAt(OffsetDateTime.parse("2026-10-28T08:04:45.658Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-29T07:34:12.792Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -339,7 +339,7 @@ public class Application {
 
 ## updateHrisTaxwithholding
 
-Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -374,7 +374,7 @@ public class Application {
                     .extraWithholdingAmount(10d)
                     .filingStatus(FilingStatus.QUALIFYING_SURVIVOR)
                     .form(Form.STATE_FORM)
-                    .id("0069798f-59ea-44a3-a3e7-34e21776686d")
+                    .id("6db1b33a-eaec-451c-aec0-fa9e383cbdc4")
                     .isExempt(false)
                     .isResident(true)
                     .jurisdiction("MI")
@@ -382,7 +382,7 @@ public class Application {
                     .metadata(List.of())
                     .overrideAmount(19d)
                     .overrideType(OverrideType.FIXED_AMOUNT)
-                    .updatedAt(OffsetDateTime.parse("2026-10-28T08:04:45.658Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-29T07:34:12.792Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

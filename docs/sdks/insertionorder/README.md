@@ -13,7 +13,7 @@
 
 ## createAdsInsertionorder
 
-Creates a AdsInsertionorder. Provide the unified AdsInsertionorder fields in the request body; they are mapped to the provider's API. Returns the created AdsInsertionorder.
+Creates a AdsInsertionorder. Provide the unified AdsInsertionorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsInsertionorder.
 
 ### Example Usage
 
@@ -42,11 +42,11 @@ public class Application {
         CreateAdsInsertionorderRequest req = CreateAdsInsertionorderRequest.builder()
                 .adsInsertionorder(AdsInsertionorder.builder()
                     .createdAt(OffsetDateTime.parse("2021-04-10T06:57:36.611Z"))
-                    .id("fe7fa046-5b5d-4912-8562-1e249682b992")
+                    .id("37b7bbb9-0a7a-4d78-882b-069dc8b5e59d")
                     .metadata(List.of())
                     .name("Barton, Gorczany and Marks")
                     .status(AdsInsertionorderStatus.UNSPECIFIED)
-                    .updatedAt(OffsetDateTime.parse("2021-04-29T08:33:27.933Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-29T08:46:49.568Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -195,7 +195,7 @@ public class Application {
 
 ## patchAdsInsertionorder
 
-Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body.
+Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -224,11 +224,11 @@ public class Application {
         PatchAdsInsertionorderRequest req = PatchAdsInsertionorderRequest.builder()
                 .adsInsertionorder(AdsInsertionorder.builder()
                     .createdAt(OffsetDateTime.parse("2021-04-10T06:57:36.611Z"))
-                    .id("ce14625a-9977-4a44-9f4d-00cdefe33b8a")
+                    .id("c5b7b66f-32a4-4799-8ee1-f89d24a09f9a")
                     .metadata(List.of())
                     .name("Barton, Gorczany and Marks")
                     .status(AdsInsertionorderStatus.UNSPECIFIED)
-                    .updatedAt(OffsetDateTime.parse("2021-04-29T08:33:27.934Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-29T08:46:49.568Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -319,7 +319,7 @@ public class Application {
 
 ## updateAdsInsertionorder
 
-Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body.
+Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -348,11 +348,11 @@ public class Application {
         UpdateAdsInsertionorderRequest req = UpdateAdsInsertionorderRequest.builder()
                 .adsInsertionorder(AdsInsertionorder.builder()
                     .createdAt(OffsetDateTime.parse("2021-04-10T06:57:36.611Z"))
-                    .id("ce14625a-9977-4a44-9f4d-00cdefe33b8a")
+                    .id("c5b7b66f-32a4-4799-8ee1-f89d24a09f9a")
                     .metadata(List.of())
                     .name("Barton, Gorczany and Marks")
                     .status(AdsInsertionorderStatus.UNSPECIFIED)
-                    .updatedAt(OffsetDateTime.parse("2021-04-29T08:33:27.934Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-29T08:46:49.568Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

@@ -13,7 +13,7 @@
 
 ## createHrisBankaccount
 
-Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Returns the created HrisBankaccount.
+Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBankaccount.
 
 ### Example Usage
 
@@ -49,7 +49,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2019-11-16T16:43:45.976Z"))
                     .currency("USD")
                     .holderName("Rafaela Romaguera")
-                    .id("1864ba1d-3611-4f91-b3f3-e13052c3fefb")
+                    .id("bd2753e2-7c11-448c-952f-32e5b0fdce52")
                     .isPrimary(true)
                     .metadata(List.of())
                     .name("Rafaela Romaguera - Checking")
@@ -57,7 +57,7 @@ public class Application {
                     .routingNumber("021172195")
                     .splitAmount(98d)
                     .splitType(SplitType.PERCENTAGE)
-                    .updatedAt(OffsetDateTime.parse("2025-08-17T07:22:38.828Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-18T03:04:14.446Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -206,7 +206,7 @@ public class Application {
 
 ## patchHrisBankaccount
 
-Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -242,7 +242,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2019-11-16T16:43:45.976Z"))
                     .currency("USD")
                     .holderName("Rafaela Romaguera")
-                    .id("17b2efd7-6a83-488a-b1ef-5ac95406ec8d")
+                    .id("9ae07963-4561-4448-9ca6-6a3b1b87171a")
                     .isPrimary(true)
                     .metadata(List.of())
                     .name("Rafaela Romaguera - Checking")
@@ -250,7 +250,7 @@ public class Application {
                     .routingNumber("021172195")
                     .splitAmount(98d)
                     .splitType(SplitType.PERCENTAGE)
-                    .updatedAt(OffsetDateTime.parse("2025-08-17T07:22:38.836Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-18T03:04:14.452Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -341,7 +341,7 @@ public class Application {
 
 ## updateHrisBankaccount
 
-Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -377,7 +377,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2019-11-16T16:43:45.976Z"))
                     .currency("USD")
                     .holderName("Rafaela Romaguera")
-                    .id("17b2efd7-6a83-488a-b1ef-5ac95406ec8d")
+                    .id("9ae07963-4561-4448-9ca6-6a3b1b87171a")
                     .isPrimary(true)
                     .metadata(List.of())
                     .name("Rafaela Romaguera - Checking")
@@ -385,7 +385,7 @@ public class Application {
                     .routingNumber("021172195")
                     .splitAmount(98d)
                     .splitType(SplitType.PERCENTAGE)
-                    .updatedAt(OffsetDateTime.parse("2025-08-17T07:22:38.836Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-18T03:04:14.452Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

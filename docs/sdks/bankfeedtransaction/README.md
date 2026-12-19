@@ -13,7 +13,7 @@
 
 ## createAccountingBankfeedtransaction
 
-Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedtransaction.
+Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedtransaction.
 
 ### Example Usage
 
@@ -47,15 +47,15 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-24T23:41:08.374Z"))
                     .currency("CAD")
                     .description("deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.")
-                    .id("82eeb017-7b44-4498-bc33-d6a8a3fe9ab9")
+                    .id("0ea28d20-0eec-48a9-9b7d-9fb61931639b")
                     .isPending(true)
                     .merchantName("McKenzie Inc")
                     .metadata(List.of())
-                    .postedAt(OffsetDateTime.parse("2025-05-23T13:44:46.682Z"))
+                    .postedAt(OffsetDateTime.parse("2025-05-24T05:57:51.023Z"))
                     .reference("09339705")
-                    .transactionAt(OffsetDateTime.parse("2022-08-03T18:11:33.127Z"))
+                    .transactionAt(OffsetDateTime.parse("2022-08-03T20:02:30.676Z"))
                     .type(AccountingBankfeedtransactionType.CREDIT)
-                    .updatedAt(OffsetDateTime.parse("2022-05-27T04:35:54.272Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-05-27T05:29:07.600Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -204,7 +204,7 @@ public class Application {
 
 ## patchAccountingBankfeedtransaction
 
-Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -238,15 +238,15 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-24T23:41:08.374Z"))
                     .currency("CAD")
                     .description("deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.")
-                    .id("cf2b1718-e579-4763-95fc-e9a27435b345")
+                    .id("49536c37-fba1-45e3-bef1-cf1bb9df036d")
                     .isPending(true)
                     .merchantName("McKenzie Inc")
                     .metadata(List.of())
-                    .postedAt(OffsetDateTime.parse("2025-05-23T13:44:46.689Z"))
+                    .postedAt(OffsetDateTime.parse("2025-05-24T05:57:51.028Z"))
                     .reference("09339705")
-                    .transactionAt(OffsetDateTime.parse("2022-08-03T18:11:33.128Z"))
+                    .transactionAt(OffsetDateTime.parse("2022-08-03T20:02:30.677Z"))
                     .type(AccountingBankfeedtransactionType.CREDIT)
-                    .updatedAt(OffsetDateTime.parse("2022-05-27T04:35:54.272Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-05-27T05:29:07.600Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -337,7 +337,7 @@ public class Application {
 
 ## updateAccountingBankfeedtransaction
 
-Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -371,15 +371,15 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-24T23:41:08.374Z"))
                     .currency("CAD")
                     .description("deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.")
-                    .id("cf2b1718-e579-4763-95fc-e9a27435b345")
+                    .id("49536c37-fba1-45e3-bef1-cf1bb9df036d")
                     .isPending(true)
                     .merchantName("McKenzie Inc")
                     .metadata(List.of())
-                    .postedAt(OffsetDateTime.parse("2025-05-23T13:44:46.689Z"))
+                    .postedAt(OffsetDateTime.parse("2025-05-24T05:57:51.028Z"))
                     .reference("09339705")
-                    .transactionAt(OffsetDateTime.parse("2022-08-03T18:11:33.128Z"))
+                    .transactionAt(OffsetDateTime.parse("2022-08-03T20:02:30.677Z"))
                     .type(AccountingBankfeedtransactionType.CREDIT)
-                    .updatedAt(OffsetDateTime.parse("2022-05-27T04:35:54.272Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-05-27T05:29:07.600Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

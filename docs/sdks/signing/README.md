@@ -21,7 +21,7 @@
 
 ## createSigningDocument
 
-Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Returns the created SigningDocument.
+Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
 
 ### Example Usage
 
@@ -52,12 +52,12 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-05-02T09:35:23.679Z"))
                     .description("Unus ventosus caries vito spiritus patria ver.")
                     .expiresAt(OffsetDateTime.parse("2021-06-04T01:21:34.949Z"))
-                    .id("330ddf64-0f41-4978-ac13-45d7d93a790d")
+                    .id("fb156697-50f6-4a0b-83e3-f235ba10000a")
                     .metadata(List.of())
                     .name("Friesen, Casper and Blanda NDA")
-                    .sentAt(OffsetDateTime.parse("2022-07-11T18:44:55.868Z"))
+                    .sentAt(OffsetDateTime.parse("2022-07-11T23:53:17.906Z"))
                     .status(SigningDocumentStatus.DRAFT)
-                    .updatedAt(OffsetDateTime.parse("2025-10-18T21:56:55.998Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-19T17:11:46.589Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -91,7 +91,7 @@ public class Application {
 
 ## createSigningSignatory
 
-Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Returns the created SigningSignatory.
+Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningSignatory.
 
 ### Example Usage
 
@@ -121,12 +121,12 @@ public class Application {
                 .signingSignatory(SigningSignatory.builder()
                     .createdAt(OffsetDateTime.parse("2022-04-16T19:25:01.966Z"))
                     .email("karli.fisher@icloud.com")
-                    .id("d17ab6d6-6a41-4a8e-9e33-c3bfffb84dc0")
+                    .id("c921180b-a6e6-43ff-9138-61ce6687eaca")
                     .metadata(List.of())
                     .name("Karli Fisher")
                     .role(SigningSignatoryRole.SIGNER)
                     .status(SigningSignatoryStatus.ERROR)
-                    .updatedAt(OffsetDateTime.parse("2024-06-13T15:08:09.358Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-06-14T02:21:16.349Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -505,7 +505,7 @@ public class Application {
 
 ## patchSigningDocument
 
-Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -536,12 +536,12 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-05-02T09:35:23.679Z"))
                     .description("Unus ventosus caries vito spiritus patria ver.")
                     .expiresAt(OffsetDateTime.parse("2021-06-04T01:21:34.949Z"))
-                    .id("3183eff0-8b0b-446b-999f-f78cf303dc33")
+                    .id("bee7dc8f-a33e-48c4-901a-a97163b6765f")
                     .metadata(List.of())
                     .name("Friesen, Casper and Blanda NDA")
-                    .sentAt(OffsetDateTime.parse("2022-07-11T18:44:55.870Z"))
+                    .sentAt(OffsetDateTime.parse("2022-07-11T23:53:17.908Z"))
                     .status(SigningDocumentStatus.DRAFT)
-                    .updatedAt(OffsetDateTime.parse("2025-10-18T21:56:56.005Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-19T17:11:46.594Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -576,7 +576,7 @@ public class Application {
 
 ## patchSigningSignatory
 
-Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -606,12 +606,12 @@ public class Application {
                 .signingSignatory(SigningSignatory.builder()
                     .createdAt(OffsetDateTime.parse("2022-04-16T19:25:01.966Z"))
                     .email("karli.fisher@icloud.com")
-                    .id("712bc491-db0a-4c5e-a521-6d8edc0720a5")
+                    .id("5f5f6fbb-a291-4dfa-9065-c0b78738cdf4")
                     .metadata(List.of())
                     .name("Karli Fisher")
                     .role(SigningSignatoryRole.SIGNER)
                     .status(SigningSignatoryStatus.ERROR)
-                    .updatedAt(OffsetDateTime.parse("2024-06-13T15:08:09.361Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-06-14T02:21:16.351Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -758,7 +758,7 @@ public class Application {
 
 ## updateSigningDocument
 
-Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -789,12 +789,12 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-05-02T09:35:23.679Z"))
                     .description("Unus ventosus caries vito spiritus patria ver.")
                     .expiresAt(OffsetDateTime.parse("2021-06-04T01:21:34.949Z"))
-                    .id("3183eff0-8b0b-446b-999f-f78cf303dc33")
+                    .id("bee7dc8f-a33e-48c4-901a-a97163b6765f")
                     .metadata(List.of())
                     .name("Friesen, Casper and Blanda NDA")
-                    .sentAt(OffsetDateTime.parse("2022-07-11T18:44:55.870Z"))
+                    .sentAt(OffsetDateTime.parse("2022-07-11T23:53:17.908Z"))
                     .status(SigningDocumentStatus.DRAFT)
-                    .updatedAt(OffsetDateTime.parse("2025-10-18T21:56:56.005Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-19T17:11:46.594Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -829,7 +829,7 @@ public class Application {
 
 ## updateSigningSignatory
 
-Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -859,12 +859,12 @@ public class Application {
                 .signingSignatory(SigningSignatory.builder()
                     .createdAt(OffsetDateTime.parse("2022-04-16T19:25:01.966Z"))
                     .email("karli.fisher@icloud.com")
-                    .id("712bc491-db0a-4c5e-a521-6d8edc0720a5")
+                    .id("5f5f6fbb-a291-4dfa-9065-c0b78738cdf4")
                     .metadata(List.of())
                     .name("Karli Fisher")
                     .role(SigningSignatoryRole.SIGNER)
                     .status(SigningSignatoryStatus.ERROR)
-                    .updatedAt(OffsetDateTime.parse("2024-06-13T15:08:09.361Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-06-14T02:21:16.351Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

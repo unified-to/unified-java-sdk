@@ -13,7 +13,7 @@
 
 ## createComputeDeployment
 
-Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Returns the created ComputeDeployment.
+Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDeployment.
 
 ### Example Usage
 
@@ -46,13 +46,13 @@ public class Application {
                     .commitMessage("transmit auxiliary microchip")
                     .createdAt(OffsetDateTime.parse("2022-06-07T03:52:04.613Z"))
                     .environment(Environment.PREVIEW)
-                    .finishedAt(OffsetDateTime.parse("2025-10-11T10:37:18.354Z"))
-                    .id("60c29acf-eb98-48fb-8718-2c2a744954d6")
+                    .finishedAt(OffsetDateTime.parse("2025-10-12T04:32:40.026Z"))
+                    .id("235e4af1-df03-4f20-921a-50a310b232db")
                     .metadata(List.of())
-                    .startedAt(OffsetDateTime.parse("2025-05-17T23:54:58.003Z"))
+                    .startedAt(OffsetDateTime.parse("2025-05-18T15:41:29.094Z"))
                     .status(ComputeDeploymentStatus.LIVE)
                     .trigger(Trigger.API)
-                    .updatedAt(OffsetDateTime.parse("2026-04-19T05:06:37.149Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-20T01:48:56.400Z"))
                     .url("https://dismal-creature.info")
                     .build())
                 .connectionId("<id>")
@@ -202,7 +202,7 @@ public class Application {
 
 ## patchComputeDeployment
 
-Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -235,13 +235,13 @@ public class Application {
                     .commitMessage("transmit auxiliary microchip")
                     .createdAt(OffsetDateTime.parse("2022-06-07T03:52:04.613Z"))
                     .environment(Environment.PREVIEW)
-                    .finishedAt(OffsetDateTime.parse("2025-10-11T10:37:18.360Z"))
-                    .id("ce2432d1-334d-44b2-a6a8-524b1a998c6f")
+                    .finishedAt(OffsetDateTime.parse("2025-10-12T04:32:40.031Z"))
+                    .id("02b00e8d-a024-43d3-96d8-79ceda283212")
                     .metadata(List.of())
-                    .startedAt(OffsetDateTime.parse("2025-05-17T23:54:58.008Z"))
+                    .startedAt(OffsetDateTime.parse("2025-05-18T15:41:29.098Z"))
                     .status(ComputeDeploymentStatus.LIVE)
                     .trigger(Trigger.API)
-                    .updatedAt(OffsetDateTime.parse("2026-04-19T05:06:37.156Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-20T01:48:56.406Z"))
                     .url("https://dismal-creature.info")
                     .build())
                 .connectionId("<id>")
@@ -333,7 +333,7 @@ public class Application {
 
 ## updateComputeDeployment
 
-Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -366,13 +366,13 @@ public class Application {
                     .commitMessage("transmit auxiliary microchip")
                     .createdAt(OffsetDateTime.parse("2022-06-07T03:52:04.613Z"))
                     .environment(Environment.PREVIEW)
-                    .finishedAt(OffsetDateTime.parse("2025-10-11T10:37:18.360Z"))
-                    .id("ce2432d1-334d-44b2-a6a8-524b1a998c6f")
+                    .finishedAt(OffsetDateTime.parse("2025-10-12T04:32:40.031Z"))
+                    .id("02b00e8d-a024-43d3-96d8-79ceda283212")
                     .metadata(List.of())
-                    .startedAt(OffsetDateTime.parse("2025-05-17T23:54:58.008Z"))
+                    .startedAt(OffsetDateTime.parse("2025-05-18T15:41:29.098Z"))
                     .status(ComputeDeploymentStatus.LIVE)
                     .trigger(Trigger.API)
-                    .updatedAt(OffsetDateTime.parse("2026-04-19T05:06:37.156Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-20T01:48:56.406Z"))
                     .url("https://dismal-creature.info")
                     .build())
                 .connectionId("<id>")

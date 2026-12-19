@@ -13,7 +13,7 @@
 
 ## createLmsClass
 
-Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Returns the created LmsClass.
+Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsClass.
 
 ### Example Usage
 
@@ -43,7 +43,7 @@ public class Application {
                 .lmsClass(LmsClass.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-20T14:48:51.845Z"))
                     .description("Animus callide corpus.")
-                    .id("0a5c5377-3876-4d97-9ecf-638b61c388c3")
+                    .id("77f9f84e-e032-459e-be3c-b38cb94bdc31")
                     .instructors(List.of())
                     .languages(List.of(
                         "in"))
@@ -62,7 +62,7 @@ public class Application {
                     .metadata(List.of())
                     .name("sperno")
                     .students(List.of())
-                    .updatedAt(OffsetDateTime.parse("2025-09-20T07:25:31.267Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-09-21T03:16:24.798Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -211,7 +211,7 @@ public class Application {
 
 ## patchLmsClass
 
-Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -241,7 +241,7 @@ public class Application {
                 .lmsClass(LmsClass.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-20T14:48:51.845Z"))
                     .description("Animus callide corpus.")
-                    .id("d78bbab5-e920-41ed-9290-81c2d75a4c69")
+                    .id("72b9c9e8-8dfa-4646-8fd4-ee14b144042f")
                     .instructors(List.of())
                     .languages(List.of(
                         "in"))
@@ -260,7 +260,7 @@ public class Application {
                     .metadata(List.of())
                     .name("sperno")
                     .students(List.of())
-                    .updatedAt(OffsetDateTime.parse("2025-09-20T07:25:31.277Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-09-21T03:16:24.804Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -351,7 +351,7 @@ public class Application {
 
 ## updateLmsClass
 
-Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -381,7 +381,7 @@ public class Application {
                 .lmsClass(LmsClass.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-20T14:48:51.845Z"))
                     .description("Animus callide corpus.")
-                    .id("d78bbab5-e920-41ed-9290-81c2d75a4c69")
+                    .id("72b9c9e8-8dfa-4646-8fd4-ee14b144042f")
                     .instructors(List.of())
                     .languages(List.of(
                         "in"))
@@ -400,7 +400,7 @@ public class Application {
                     .metadata(List.of())
                     .name("sperno")
                     .students(List.of())
-                    .updatedAt(OffsetDateTime.parse("2025-09-20T07:25:31.277Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-09-21T03:16:24.804Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

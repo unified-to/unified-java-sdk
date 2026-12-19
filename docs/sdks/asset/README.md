@@ -12,7 +12,7 @@
 
 ## createAdsAsset
 
-Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Returns the created AdsAsset.
+Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAsset.
 
 ### Example Usage
 
@@ -45,13 +45,13 @@ public class Application {
                         "incidunt terga nobis",
                         "talus coma alienus"))
                     .finalUrl("https://distant-rosemary.org/")
-                    .id("650bd986-2247-47ac-b69f-9f724109cffc")
+                    .id("d8d21e64-8dbe-489e-a6ed-fd77217a1c08")
                     .isOrganizationLevel(false)
                     .metadata(List.of())
                     .name("Gibson and Sons")
                     .text("Shop now")
                     .type(AdsAssetType.SITELINK)
-                    .updatedAt(OffsetDateTime.parse("2020-07-11T12:00:39.540Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-07-11T13:03:17.307Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -200,7 +200,7 @@ public class Application {
 
 ## patchAdsAsset
 
-Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -233,13 +233,13 @@ public class Application {
                         "incidunt terga nobis",
                         "talus coma alienus"))
                     .finalUrl("https://distant-rosemary.org/")
-                    .id("2ac2578d-b8ac-49b5-9432-22134e27c5e2")
+                    .id("1a2c5bb3-09b8-4f18-bc7a-5d7df29209dd")
                     .isOrganizationLevel(false)
                     .metadata(List.of())
                     .name("Gibson and Sons")
                     .text("Shop now")
                     .type(AdsAssetType.SITELINK)
-                    .updatedAt(OffsetDateTime.parse("2020-07-11T12:00:39.541Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-07-11T13:03:17.308Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -274,7 +274,7 @@ public class Application {
 
 ## updateAdsAsset
 
-Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -307,13 +307,13 @@ public class Application {
                         "incidunt terga nobis",
                         "talus coma alienus"))
                     .finalUrl("https://distant-rosemary.org/")
-                    .id("2ac2578d-b8ac-49b5-9432-22134e27c5e2")
+                    .id("1a2c5bb3-09b8-4f18-bc7a-5d7df29209dd")
                     .isOrganizationLevel(false)
                     .metadata(List.of())
                     .name("Gibson and Sons")
                     .text("Shop now")
                     .type(AdsAssetType.SITELINK)
-                    .updatedAt(OffsetDateTime.parse("2020-07-11T12:00:39.541Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-07-11T13:03:17.308Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

@@ -56,7 +56,10 @@ public class AsyncCall {
      * Create a call
      * 
      * <p>Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the
-     * provider's API. Returns the created UcCall.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcCall.
      * 
      * @return The async call builder
      */
@@ -68,7 +71,10 @@ public class AsyncCall {
      * Create a call
      * 
      * <p>Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the
-     * provider's API. Returns the created UcCall.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcCall.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateUcCallResponse>} - The async response
@@ -81,7 +87,10 @@ public class AsyncCall {
      * Create a call
      * 
      * <p>Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the
-     * provider's API. Returns the created UcCall.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcCall.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -200,7 +209,8 @@ public class AsyncCall {
      * Update a call
      * 
      * <p>Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -212,7 +222,8 @@ public class AsyncCall {
      * Update a call
      * 
      * <p>Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchUcCallResponse>} - The async response
@@ -225,7 +236,8 @@ public class AsyncCall {
      * Update a call
      * 
      * <p>Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -243,7 +255,8 @@ public class AsyncCall {
      * Update a call
      * 
      * <p>Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -255,7 +268,8 @@ public class AsyncCall {
      * Update a call
      * 
      * <p>Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateUcCallResponse>} - The async response
@@ -268,7 +282,8 @@ public class AsyncCall {
      * Update a call
      * 
      * <p>Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

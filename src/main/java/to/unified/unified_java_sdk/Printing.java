@@ -90,7 +90,10 @@ public class Printing {
      * Create a file
      * 
      * <p>Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped
-     * to the provider's API. Returns the created PrintingFile.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingFile.
      * 
      * @return The call builder
      */
@@ -102,7 +105,10 @@ public class Printing {
      * Create a file
      * 
      * <p>Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped
-     * to the provider's API. Returns the created PrintingFile.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingFile.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -116,7 +122,10 @@ public class Printing {
      * Create a file
      * 
      * <p>Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped
-     * to the provider's API. Returns the created PrintingFile.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingFile.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -133,7 +142,10 @@ public class Printing {
      * Create an order
      * 
      * <p>Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are
-     * mapped to the provider's API. Returns the created PrintingOrder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingOrder.
      * 
      * @return The call builder
      */
@@ -145,7 +157,10 @@ public class Printing {
      * Create an order
      * 
      * <p>Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are
-     * mapped to the provider's API. Returns the created PrintingOrder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingOrder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -159,7 +174,10 @@ public class Printing {
      * Create an order
      * 
      * <p>Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are
-     * mapped to the provider's API. Returns the created PrintingOrder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingOrder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -176,7 +194,10 @@ public class Printing {
      * Create a quote
      * 
      * <p>Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PrintingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingQuote.
      * 
      * @return The call builder
      */
@@ -188,7 +209,10 @@ public class Printing {
      * Create a quote
      * 
      * <p>Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PrintingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -202,7 +226,10 @@ public class Printing {
      * Create a quote
      * 
      * <p>Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PrintingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -623,7 +650,8 @@ public class Printing {
      * Update an order
      * 
      * <p>Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -635,7 +663,8 @@ public class Printing {
      * Update an order
      * 
      * <p>Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -649,7 +678,8 @@ public class Printing {
      * Update an order
      * 
      * <p>Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -706,7 +736,8 @@ public class Printing {
      * Update an order
      * 
      * <p>Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -718,7 +749,8 @@ public class Printing {
      * Update an order
      * 
      * <p>Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -732,7 +764,8 @@ public class Printing {
      * Update an order
      * 
      * <p>Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

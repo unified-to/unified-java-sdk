@@ -145,7 +145,7 @@
 
 ## createAccountingAccount
 
-Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingAccount.
+Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingAccount.
 
 ### Example Usage
 
@@ -178,7 +178,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("6a4c8653-1782-4abb-9cc4-b9d8ff3556db")
+                    .id("2aa6723a-d41e-40fd-a7f6-ddd19bd53417")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -190,7 +190,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-21T15:18:15.146Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-21T21:28:20.465Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -224,7 +224,7 @@ public class Application {
 
 ## createAccountingBankfeedaccount
 
-Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedaccount.
+Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedaccount.
 
 ### Example Usage
 
@@ -260,12 +260,12 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-10-31T16:42:19.277Z"))
                     .currency("AUD")
                     .feedStartAt(OffsetDateTime.parse("2022-10-31T16:42:19.277Z"))
-                    .id("0d78bab7-f72b-4928-98c5-6069c08acc67")
+                    .id("3752c9ec-9bd9-4b84-9de9-849b6574e83a")
                     .metadata(List.of())
                     .name("Kirlin - Rowe Checking")
                     .routingNumber("104153154")
                     .status(AccountingBankfeedaccountStatus.ACTIVE)
-                    .updatedAt(OffsetDateTime.parse("2024-05-15T10:02:09.427Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-15T19:04:22.645Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -299,7 +299,7 @@ public class Application {
 
 ## createAccountingBankfeedtransaction
 
-Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedtransaction.
+Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedtransaction.
 
 ### Example Usage
 
@@ -333,15 +333,15 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-24T23:41:08.374Z"))
                     .currency("CAD")
                     .description("deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.")
-                    .id("82eeb017-7b44-4498-bc33-d6a8a3fe9ab9")
+                    .id("0ea28d20-0eec-48a9-9b7d-9fb61931639b")
                     .isPending(true)
                     .merchantName("McKenzie Inc")
                     .metadata(List.of())
-                    .postedAt(OffsetDateTime.parse("2025-05-23T13:44:46.682Z"))
+                    .postedAt(OffsetDateTime.parse("2025-05-24T05:57:51.023Z"))
                     .reference("09339705")
-                    .transactionAt(OffsetDateTime.parse("2022-08-03T18:11:33.127Z"))
+                    .transactionAt(OffsetDateTime.parse("2022-08-03T20:02:30.676Z"))
                     .type(AccountingBankfeedtransactionType.CREDIT)
-                    .updatedAt(OffsetDateTime.parse("2022-05-27T04:35:54.272Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-05-27T05:29:07.600Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -375,7 +375,7 @@ public class Application {
 
 ## createAccountingBill
 
-Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Returns the created AccountingBill.
+Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBill.
 
 ### Example Usage
 
@@ -406,13 +406,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://mixed-flame.biz")
-                            .id("43fe9de0-5d01-4e1b-b592-1dfdf4a93a12")
+                            .id("69273fc0-1a91-4712-bfdd-627b9df6436e")
                             .mimeType("application/pdf")
                             .name("BILL-2466.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://minor-testimonial.biz")
-                            .id("01fd3fd3-5752-4c2f-a82f-43c4ad265421")
+                            .id("91455165-e509-432c-a067-9ef06a4e25af")
                             .mimeType("application/pdf")
                             .name("BILL-2466-1.pdf")
                             .build()))
@@ -424,7 +424,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2019-09-07T23:03:14.104Z"))
                     .extendedNotes(List.of())
-                    .id("50cb816c-08d1-4bdc-85f1-75e376121287")
+                    .id("10e08911-26b2-42a8-acdc-0d9fca43f86d")
                     .issuedAt(OffsetDateTime.parse("2019-08-08T23:03:14.104Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -441,7 +441,7 @@ public class Application {
                     .taxAmount(0d)
                     .term(Term.NET90)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2020-06-07T15:51:50.176Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-06-07T18:33:04.255Z"))
                     .url("https://utilized-partridge.info/bills/BILL-2466")
                     .build())
                 .connectionId("<id>")
@@ -476,7 +476,7 @@ public class Application {
 
 ## createAccountingCategory
 
-Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Returns the created AccountingCategory.
+Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCategory.
 
 ### Example Usage
 
@@ -507,11 +507,11 @@ public class Application {
                 .accountingCategory(AccountingCategory.builder()
                     .createdAt(OffsetDateTime.parse("2023-05-30T12:29:04.257Z"))
                     .description("Labore basium corrumpo crinis ars subito pecto.")
-                    .id("08d24537-c0ae-48cb-9524-98d401eb4e58")
+                    .id("cb1fbbdb-2aa9-4fe1-b476-2a64287771a5")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Automotive")
-                    .updatedAt(OffsetDateTime.parse("2025-10-20T13:19:59.636Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-21T05:40:46.773Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -545,7 +545,7 @@ public class Application {
 
 ## createAccountingContact
 
-Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Returns the created AccountingContact.
+Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingContact.
 
 ### Example Usage
 
@@ -596,7 +596,7 @@ public class Application {
                             .type(AccountingEmailType.OTHER)
                             .build()))
                     .firstName("Michele")
-                    .id("b244e491-d876-4167-8829-e2ed7dc62eff")
+                    .id("48172bd4-bad8-4512-9520-52bd0d4f357d")
                     .identification("508720595")
                     .isActive(true)
                     .isCustomer(true)
@@ -608,7 +608,7 @@ public class Application {
                         AccountingContactPaymentMethod.builder()
                             .type(AccountingContactPaymentMethodType.CARD)
                             .default_(true)
-                            .id("bb852bbb-5be5-43a7-b825-c98998c54521")
+                            .id("a51d5aea-1e43-4bdc-b780-e27b059d4488")
                             .name("Visa 5318")
                             .build()))
                     .portalUrl("https://ricellc.com/billing")
@@ -628,7 +628,7 @@ public class Application {
                             .telephone("(217) 260-4409")
                             .type(AccountingTelephoneType.FAX)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2024-01-15T02:18:06.188Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-01-15T13:16:51.437Z"))
                     .website("https://ricellc.com")
                     .build())
                 .connectionId("<id>")
@@ -663,7 +663,7 @@ public class Application {
 
 ## createAccountingCreditmemo
 
-Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Returns the created AccountingCreditmemo.
+Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCreditmemo.
 
 ### Example Usage
 
@@ -698,7 +698,7 @@ public class Application {
                     .creditmemoNumber("CM-99537")
                     .currency("AUD")
                     .discountAmount(0d)
-                    .id("5fd63f66-ac8f-4f74-b56f-b39459cff407")
+                    .id("10cd44c0-8904-4948-a56e-c5ce3c1da54d")
                     .issuedAt(OffsetDateTime.parse("2023-09-20T01:47:01.571Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -708,7 +708,7 @@ public class Application {
                     .status(AccountingCreditmemoStatus.AUTHORIZED)
                     .taxAmount(0d)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2025-10-18T11:32:47.943Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-19T03:05:54.306Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -742,7 +742,7 @@ public class Application {
 
 ## createAccountingExpense
 
-Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpense.
+Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpense.
 
 ### Example Usage
 
@@ -773,13 +773,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://avaricious-larva.biz")
-                            .id("04e47089-1359-43ca-9d84-6ba536174d1b")
+                            .id("9b6f55b4-738c-44b7-a82a-bbf8d9be8abd")
                             .mimeType("application/pdf")
                             .name("receipt-9696.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://precious-comparison.net/")
-                            .id("2b832e0b-c72c-4bdc-a7f3-bc95b67a117e")
+                            .id("161c7aed-b933-4b00-88a6-909c9eafa32c")
                             .mimeType("application/pdf")
                             .name("receipt-9696-1.pdf")
                             .build()))
@@ -787,10 +787,10 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-06-11T03:39:37.305Z"))
                     .currency("GBP")
                     .externalNumber("EXP-38303")
-                    .id("8fc02d4a-9c40-4102-bb89-582e40cc4465")
+                    .id("442ba87e-a45c-4865-ac90-b388d49e338a")
                     .lineitems(List.of(
                         AccountingLineitem.builder()
-                            .id("e1e17ebd-3b5b-402a-af18-0a0677c29fc2")
+                            .id("eb3e0ebb-1bac-44bd-b97d-8b6e4a2593a0")
                             .itemName("Client dinner")
                             .taxAmount(0d)
                             .totalAmount(364.74)
@@ -798,7 +798,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("f2ff64c1-2cff-46ca-ab34-0ac42bf2d25a")
+                            .id("aa70bee5-4125-4537-9491-4b890da79d89")
                             .itemName("Client dinner")
                             .taxAmount(0d)
                             .totalAmount(258.35)
@@ -806,7 +806,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("277db072-7378-44b2-8a46-ec8b1934605f")
+                            .id("381fda44-41e2-4c0f-b5fd-ec75ddd1963d")
                             .itemName("Conference ticket")
                             .notes("Sint spiculum carcer ago charisma.")
                             .taxAmount(0d)
@@ -815,7 +815,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("62d84b0c-7ff3-4955-a817-415ca83022f0")
+                            .id("5cb2832f-db79-4b79-aa0a-6dc7ad5963cc")
                             .itemName("Hotel")
                             .taxAmount(0d)
                             .totalAmount(157.04)
@@ -823,7 +823,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("ed40b337-7c48-4673-b3c9-a6985e4238ce")
+                            .id("64d7dba0-601d-4339-8b59-5eaa7d734942")
                             .itemName("Hotel")
                             .taxAmount(0d)
                             .totalAmount(164.02)
@@ -838,7 +838,7 @@ public class Application {
                     .taxAmount(0d)
                     .totalAmount(972.29)
                     .type(AccountingExpenseType.COMPANY)
-                    .updatedAt(OffsetDateTime.parse("2020-09-04T09:05:05.492Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-09-04T09:57:12.506Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -872,7 +872,7 @@ public class Application {
 
 ## createAccountingExpensereport
 
-Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpensereport.
+Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpensereport.
 
 ### Example Usage
 
@@ -900,16 +900,16 @@ public class Application {
 
         CreateAccountingExpensereportRequest req = CreateAccountingExpensereportRequest.builder()
                 .accountingExpensereport(AccountingExpensereport.builder()
-                    .approvedAt(OffsetDateTime.parse("2021-04-27T13:16:12.931Z"))
+                    .approvedAt(OffsetDateTime.parse("2021-04-27T16:39:01.301Z"))
                     .attachments(List.of())
                     .categoryIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .currency("GBP")
                     .externalNumber("ER-31240")
-                    .id("5c901876-39b4-42d9-a849-918b49c42ab4")
+                    .id("53cd309b-fca2-46c2-993d-aeddffdf2603")
                     .lineitems(List.of(
                         AccountingLineitem.builder()
-                            .id("c50eabe2-86e0-4e07-bb71-e9b593eec1b7")
+                            .id("adff0ce8-1425-44e1-9c6e-cdcabeb6c992")
                             .itemName("Conference ticket")
                             .taxAmount(0d)
                             .totalAmount(39.9)
@@ -917,7 +917,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("f0a68e43-cff2-48a0-9421-37c511f957ff")
+                            .id("63953f34-6e78-4e2a-83eb-7403931ed7ec")
                             .itemName("Flight")
                             .notes("Aliquam soluta omnis dolor.")
                             .taxAmount(0d)
@@ -926,7 +926,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("2da8203b-1b29-40b3-881b-3d92555687d3")
+                            .id("e3b5e76b-cf89-4503-a679-20b7289253ab")
                             .itemName("Client dinner")
                             .notes("Altus caveo capio.")
                             .taxAmount(0d)
@@ -935,7 +935,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("f9f4952d-64c7-47af-80d5-51bf883b7458")
+                            .id("0f4887bd-0ec8-42e9-ae71-56fdb410002a")
                             .itemName("Flight")
                             .taxAmount(0d)
                             .totalAmount(445.27)
@@ -946,11 +946,11 @@ public class Application {
                     .name("Jamil Christiansen - October expenses")
                     .postedAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .reimbursedAmount(908.46)
-                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T13:16:12.931Z"))
+                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T16:39:01.301Z"))
                     .status(AccountingExpensereportStatus.PAID)
                     .taxAmount(0d)
                     .totalAmount(908.46)
-                    .updatedAt(OffsetDateTime.parse("2021-04-27T13:16:12.931Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-27T16:39:01.301Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -984,7 +984,7 @@ public class Application {
 
 ## createAccountingInvoice
 
-Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Returns the created AccountingInvoice.
+Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingInvoice.
 
 ### Example Usage
 
@@ -1015,13 +1015,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://simplistic-translation.com")
-                            .id("307fce90-5a82-48eb-bc06-1e320203cdf7")
+                            .id("75dba407-8ba4-4123-93d3-a27e8f762cb9")
                             .mimeType("application/pdf")
                             .name("INV-77705.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://squiggly-amnesty.name/")
-                            .id("5cab97ff-b10e-4408-900c-0f334fa186d4")
+                            .id("8f550599-077f-42b6-9bd6-9240ea258f2b")
                             .mimeType("application/pdf")
                             .name("INV-77705-1.pdf")
                             .build()))
@@ -1032,7 +1032,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2022-12-07T14:17:29.587Z"))
                     .extendedNotes(List.of())
-                    .id("816ed587-b73a-4d37-8df8-635302439f2f")
+                    .id("d6e513fb-19b6-4c11-896c-2c1205105679")
                     .invoiceNumber("INV-77705")
                     .isInclusiveOfTax(false)
                     .issuedAt(OffsetDateTime.parse("2022-11-07T14:17:29.587Z"))
@@ -1051,7 +1051,7 @@ public class Application {
                     .term(AccountingInvoiceTerm.NET25)
                     .totalAmount(0d)
                     .type(AccountingInvoiceType.INVOICE)
-                    .updatedAt(OffsetDateTime.parse("2026-06-13T06:16:16.068Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-14T03:30:09.305Z"))
                     .url("https://helpful-exterior.com/invoices/INV-77705")
                     .build())
                 .connectionId("<id>")
@@ -1086,7 +1086,7 @@ public class Application {
 
 ## createAccountingJournal
 
-Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Returns the created AccountingJournal.
+Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingJournal.
 
 ### Example Usage
 
@@ -1119,16 +1119,16 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-02-20T15:14:55.881Z"))
                     .currency("CAD")
                     .description("Constans adipisci.")
-                    .id("f2d00eba-edaa-48e8-8043-28d8d04a2569")
+                    .id("997cc0c9-b7a1-4496-9ede-2544db09b1f0")
                     .isInclusiveOfTax(true)
                     .lineitems(List.of())
                     .metadata(List.of())
-                    .postedAt(OffsetDateTime.parse("2023-12-08T16:53:27.383Z"))
+                    .postedAt(OffsetDateTime.parse("2023-12-09T06:23:42.982Z"))
                     .reference("JE-78884")
                     .source("crustulum")
                     .status(AccountingJournalStatus.VOID)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2022-01-27T06:07:23.319Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-01-27T13:00:09.756Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1162,7 +1162,7 @@ public class Application {
 
 ## ~~createAccountingOrder~~
 
-Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Returns the created AccountingOrder.
+Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingOrder.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -1202,7 +1202,7 @@ public class Application {
                         .build())
                     .createdAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
                     .currency("GBP")
-                    .id("dbea37c3-6129-4ec5-95de-60c4f00b0fc8")
+                    .id("453471f3-815b-468c-b9c1-cee5ac3279e1")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .postedAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
@@ -1217,7 +1217,7 @@ public class Application {
                     .status(AccountingOrderStatus.AUTHORIZED)
                     .totalAmount(0d)
                     .type(AccountingOrderType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2022-02-20T05:53:42.879Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-02-20T10:53:38.365Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1251,7 +1251,7 @@ public class Application {
 
 ## createAccountingPaymentterm
 
-Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Returns the created AccountingPaymentterm.
+Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPaymentterm.
 
 ### Example Usage
 
@@ -1288,12 +1288,12 @@ public class Application {
                     .discountPercent(5d)
                     .dueDays(57d)
                     .dueNextMonthDays(9d)
-                    .id("7cece15a-d113-48d5-b5ac-291c71c921a5")
+                    .id("302a195b-aafb-4dbf-b4ea-0b9c8d7c32fd")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Net 30")
                     .type(AccountingPaymenttermType.NET15)
-                    .updatedAt(OffsetDateTime.parse("2026-02-26T15:37:21.062Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-02-27T12:12:43.483Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1327,7 +1327,7 @@ public class Application {
 
 ## createAccountingProject
 
-Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Returns the created AccountingProject.
+Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingProject.
 
 ### Example Usage
 
@@ -1387,7 +1387,7 @@ public class Application {
 
 ## createAccountingPurchaseorder
 
-Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingPurchaseorder.
+Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPurchaseorder.
 
 ### Example Usage
 
@@ -1428,7 +1428,7 @@ public class Application {
                     .categoryIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-12-12T07:17:47.021Z"))
                     .currency("EUR")
-                    .id("0895329c-b86c-40af-9247-c1059f2f2c9b")
+                    .id("854d1be2-86ec-4dc9-bf77-22409a4ae730")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .postedAt(OffsetDateTime.parse("2020-12-12T07:17:47.021Z"))
@@ -1442,7 +1442,7 @@ public class Application {
                         .build())
                     .status(AccountingPurchaseorderStatus.SUBMITTED)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2021-08-17T19:22:54.306Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-08-17T22:07:36.487Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1476,7 +1476,7 @@ public class Application {
 
 ## createAccountingQuote
 
-Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Returns the created AccountingQuote.
+Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingQuote.
 
 ### Example Usage
 
@@ -1536,7 +1536,7 @@ public class Application {
 
 ## createAccountingSalesorder
 
-Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingSalesorder.
+Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingSalesorder.
 
 ### Example Usage
 
@@ -1575,13 +1575,13 @@ public class Application {
                         .regionCode("MT")
                         .build())
                     .categoryIds(List.of())
-                    .closedAt(OffsetDateTime.parse("2023-04-08T22:45:48.160Z"))
+                    .closedAt(OffsetDateTime.parse("2023-04-09T04:47:42.690Z"))
                     .createdAt(OffsetDateTime.parse("2022-01-17T16:11:50.310Z"))
                     .currency("USD")
                     .discountAmount(0d)
                     .fees(List.of())
                     .fulfillmentType(FulfillmentType.OTHER)
-                    .id("85d295b2-80a9-4876-964d-fdcebc81fc7f")
+                    .id("eab6bf68-d694-4b53-8ed8-2570a3ccfcc0")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .orderNumber("832663")
@@ -1604,7 +1604,7 @@ public class Application {
                     .taxAmount(0d)
                     .tipAmount(0d)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-04-08T22:45:48.160Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-04-09T04:47:42.690Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1638,7 +1638,7 @@ public class Application {
 
 ## createAccountingTaxrate
 
-Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Returns the created AccountingTaxrate.
+Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTaxrate.
 
 ### Example Usage
 
@@ -1676,7 +1676,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-01-04T10:37:56.894Z"))
                     .description("Exempt (0%)")
                     .effectiveRate(0d)
-                    .id("3a763830-b824-417a-a3a8-e024258d498e")
+                    .id("fc0c7deb-c10e-43e5-9028-5d7f2a762488")
                     .isActive(false)
                     .isCompound(false)
                     .metadata(List.of())
@@ -1685,7 +1685,7 @@ public class Application {
                     .region("FL")
                     .totalRate(0d)
                     .type(AccountingTaxrateType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2020-02-14T03:27:35.616Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-02-14T03:50:55.647Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1719,7 +1719,7 @@ public class Application {
 
 ## createAccountingTransaction
 
-Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingTransaction.
+Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTransaction.
 
 ### Example Usage
 
@@ -1748,12 +1748,12 @@ public class Application {
         CreateAccountingTransactionRequest req = CreateAccountingTransactionRequest.builder()
                 .accountingTransaction(AccountingTransaction.builder()
                     .createdAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .id("f13c4853-2c7b-4288-9216-03d4eed161ce")
+                    .id("937bce07-a6fb-47ab-8e5f-f4a4600b401b")
                     .lineitems(List.of(
                         AccountingTransactionLineItem.builder()
                             .categoryIds(List.of())
                             .description("The Wilma Car is the latest in a series of beneficial products from Fritsch Group")
-                            .id("effb8ee0-cec8-43a8-b205-8d7116d9e656")
+                            .id("e173091d-2921-485b-aa27-6c5a96467d2e")
                             .name("Table")
                             .totalAmount(10184d)
                             .unitAmount(536d)
@@ -1765,7 +1765,7 @@ public class Application {
                     .taxAmount(0d)
                     .totalAmount(10184d)
                     .transactionAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .updatedAt(OffsetDateTime.parse("2019-10-14T16:15:07.078Z"))
+                    .updatedAt(OffsetDateTime.parse("2019-10-14T16:25:41.953Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1799,7 +1799,7 @@ public class Application {
 
 ## createAccountingVendorcredit
 
-Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Returns the created AccountingVendorcredit.
+Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingVendorcredit.
 
 ### Example Usage
 
@@ -1831,7 +1831,7 @@ public class Application {
                     .balanceAmount(0d)
                     .createdAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .currency("USD")
-                    .id("3020ebf2-6b09-4c3c-9c50-46fc260b63c1")
+                    .id("b5de45f5-ca0c-4889-a69f-0d0c47a639d4")
                     .issuedAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -1839,7 +1839,7 @@ public class Application {
                     .postedAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .status(AccountingVendorcreditStatus.AUTHORIZED)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-10-10T18:04:21.469Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-10T21:17:18.714Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -5212,7 +5212,7 @@ public class Application {
 
 ## patchAccountingAccount
 
-Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5245,7 +5245,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("71c094d3-1f51-4737-b71a-24c8c8781577")
+                    .id("720d433b-27d0-4bb0-aa44-9e98514050bc")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -5257,7 +5257,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-21T15:18:15.148Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-21T21:28:20.466Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5292,7 +5292,7 @@ public class Application {
 
 ## patchAccountingBankfeedaccount
 
-Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5328,12 +5328,12 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-10-31T16:42:19.277Z"))
                     .currency("AUD")
                     .feedStartAt(OffsetDateTime.parse("2022-10-31T16:42:19.277Z"))
-                    .id("c62d90ab-570b-4089-a8b4-a99caad1e19b")
+                    .id("619dccb9-7d0b-49bd-a75c-7686c377c335")
                     .metadata(List.of())
                     .name("Kirlin - Rowe Checking")
                     .routingNumber("104153154")
                     .status(AccountingBankfeedaccountStatus.ACTIVE)
-                    .updatedAt(OffsetDateTime.parse("2024-05-15T10:02:09.430Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-15T19:04:22.647Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5368,7 +5368,7 @@ public class Application {
 
 ## patchAccountingBankfeedtransaction
 
-Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5402,15 +5402,15 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-24T23:41:08.374Z"))
                     .currency("CAD")
                     .description("deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.")
-                    .id("cf2b1718-e579-4763-95fc-e9a27435b345")
+                    .id("49536c37-fba1-45e3-bef1-cf1bb9df036d")
                     .isPending(true)
                     .merchantName("McKenzie Inc")
                     .metadata(List.of())
-                    .postedAt(OffsetDateTime.parse("2025-05-23T13:44:46.689Z"))
+                    .postedAt(OffsetDateTime.parse("2025-05-24T05:57:51.028Z"))
                     .reference("09339705")
-                    .transactionAt(OffsetDateTime.parse("2022-08-03T18:11:33.128Z"))
+                    .transactionAt(OffsetDateTime.parse("2022-08-03T20:02:30.677Z"))
                     .type(AccountingBankfeedtransactionType.CREDIT)
-                    .updatedAt(OffsetDateTime.parse("2022-05-27T04:35:54.272Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-05-27T05:29:07.600Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5445,7 +5445,7 @@ public class Application {
 
 ## patchAccountingBill
 
-Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5476,13 +5476,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://mixed-flame.biz")
-                            .id("b569f360-069f-468e-a73a-c447542950ad")
+                            .id("09f4807c-8bdd-4a65-aaed-5f00e4f18ad5")
                             .mimeType("application/pdf")
                             .name("BILL-2466.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://minor-testimonial.biz")
-                            .id("e8547121-3fa2-4dcc-85e7-39ce02af11a1")
+                            .id("c461c8c1-2388-4817-9a71-e9675ede4cf0")
                             .mimeType("application/pdf")
                             .name("BILL-2466-1.pdf")
                             .build()))
@@ -5494,7 +5494,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2019-09-07T23:03:14.104Z"))
                     .extendedNotes(List.of())
-                    .id("b6a29645-40e5-4b1a-bad1-05766fbe6efd")
+                    .id("16cb08e1-4eb3-412f-9ac7-25b3403f95c2")
                     .issuedAt(OffsetDateTime.parse("2019-08-08T23:03:14.104Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -5511,7 +5511,7 @@ public class Application {
                     .taxAmount(0d)
                     .term(Term.NET90)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2020-06-07T15:51:50.179Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-06-07T18:33:04.257Z"))
                     .url("https://utilized-partridge.info/bills/BILL-2466")
                     .build())
                 .connectionId("<id>")
@@ -5547,7 +5547,7 @@ public class Application {
 
 ## patchAccountingCategory
 
-Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5578,11 +5578,11 @@ public class Application {
                 .accountingCategory(AccountingCategory.builder()
                     .createdAt(OffsetDateTime.parse("2023-05-30T12:29:04.257Z"))
                     .description("Labore basium corrumpo crinis ars subito pecto.")
-                    .id("4a9cafc6-6776-4160-9534-186a4d5b2117")
+                    .id("18fbd069-17c3-4aeb-8ef4-ca8338c0cafe")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Automotive")
-                    .updatedAt(OffsetDateTime.parse("2025-10-20T13:19:59.642Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-21T05:40:46.777Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5617,7 +5617,7 @@ public class Application {
 
 ## patchAccountingContact
 
-Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5668,7 +5668,7 @@ public class Application {
                             .type(AccountingEmailType.OTHER)
                             .build()))
                     .firstName("Michele")
-                    .id("a3cf4985-9c7f-47aa-98e9-5345d693a952")
+                    .id("987900b7-3a66-4d98-8b04-3d21ee949e4e")
                     .identification("508720595")
                     .isActive(true)
                     .isCustomer(true)
@@ -5680,7 +5680,7 @@ public class Application {
                         AccountingContactPaymentMethod.builder()
                             .type(AccountingContactPaymentMethodType.CARD)
                             .default_(true)
-                            .id("c3ad5ccc-8e9e-43a5-b0a7-760813dbf8b0")
+                            .id("1b8c19f9-5320-4b25-852b-b402ed889a25")
                             .name("Visa 5318")
                             .build()))
                     .portalUrl("https://ricellc.com/billing")
@@ -5700,7 +5700,7 @@ public class Application {
                             .telephone("(217) 260-4409")
                             .type(AccountingTelephoneType.FAX)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2024-01-15T02:18:06.198Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-01-15T13:16:51.444Z"))
                     .website("https://ricellc.com")
                     .build())
                 .connectionId("<id>")
@@ -5736,7 +5736,7 @@ public class Application {
 
 ## patchAccountingCreditmemo
 
-Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5771,7 +5771,7 @@ public class Application {
                     .creditmemoNumber("CM-99537")
                     .currency("AUD")
                     .discountAmount(0d)
-                    .id("a4e81f67-5adc-4452-969c-0c248453f4db")
+                    .id("d2fa2b8c-a693-48ff-a246-a3096dd19335")
                     .issuedAt(OffsetDateTime.parse("2023-09-20T01:47:01.571Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -5781,7 +5781,7 @@ public class Application {
                     .status(AccountingCreditmemoStatus.AUTHORIZED)
                     .taxAmount(0d)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2025-10-18T11:32:47.958Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-19T03:05:54.316Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5816,7 +5816,7 @@ public class Application {
 
 ## patchAccountingExpense
 
-Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5847,13 +5847,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://avaricious-larva.biz")
-                            .id("bc14b8c7-6d04-4ba1-946a-2abb680befa2")
+                            .id("19771ab8-c9ed-44d4-89d2-1c3fd52046e5")
                             .mimeType("application/pdf")
                             .name("receipt-9696.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://precious-comparison.net/")
-                            .id("9fd917d1-670b-413e-9730-d12604910fbe")
+                            .id("362a3ea2-d69f-4e35-98a3-05053f1ff3d9")
                             .mimeType("application/pdf")
                             .name("receipt-9696-1.pdf")
                             .build()))
@@ -5861,10 +5861,10 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-06-11T03:39:37.305Z"))
                     .currency("GBP")
                     .externalNumber("EXP-38303")
-                    .id("956bee49-ee59-469b-bfaa-3e6608d6f6c5")
+                    .id("651b5ed0-566a-4e56-8077-1d915733ddfb")
                     .lineitems(List.of(
                         AccountingLineitem.builder()
-                            .id("f4b5d704-8107-4115-b6aa-2d66bd6d658e")
+                            .id("187c2415-a0c2-45f5-ac84-2adca4ef5e7a")
                             .itemName("Client dinner")
                             .taxAmount(0d)
                             .totalAmount(364.74)
@@ -5872,7 +5872,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("bca7364d-c048-40de-b4e4-28db90be4b8c")
+                            .id("7ab0face-78d0-497d-8088-71dab4e1102d")
                             .itemName("Client dinner")
                             .taxAmount(0d)
                             .totalAmount(258.35)
@@ -5880,7 +5880,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("82f716d5-7ff1-4640-a6bc-875e61483eef")
+                            .id("5f6d3b8b-89b4-42be-9a4e-c5d0cda0929f")
                             .itemName("Conference ticket")
                             .notes("Sint spiculum carcer ago charisma.")
                             .taxAmount(0d)
@@ -5889,7 +5889,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("8fa4c619-7ce4-450f-a777-4af46e237dab")
+                            .id("feec5ab0-40d5-4d5b-a2d6-3f704d3b1e55")
                             .itemName("Hotel")
                             .taxAmount(0d)
                             .totalAmount(157.04)
@@ -5897,7 +5897,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("25f7eaa2-3a32-4d75-9444-b829aec91ca1")
+                            .id("1ca7d707-c4b3-46ef-9e1e-a028b7205896")
                             .itemName("Hotel")
                             .taxAmount(0d)
                             .totalAmount(164.02)
@@ -5912,7 +5912,7 @@ public class Application {
                     .taxAmount(0d)
                     .totalAmount(972.29)
                     .type(AccountingExpenseType.COMPANY)
-                    .updatedAt(OffsetDateTime.parse("2020-09-04T09:05:05.492Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-09-04T09:57:12.506Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -5947,7 +5947,7 @@ public class Application {
 
 ## patchAccountingExpensereport
 
-Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5975,16 +5975,16 @@ public class Application {
 
         PatchAccountingExpensereportRequest req = PatchAccountingExpensereportRequest.builder()
                 .accountingExpensereport(AccountingExpensereport.builder()
-                    .approvedAt(OffsetDateTime.parse("2021-04-27T13:16:12.933Z"))
+                    .approvedAt(OffsetDateTime.parse("2021-04-27T16:39:01.304Z"))
                     .attachments(List.of())
                     .categoryIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .currency("GBP")
                     .externalNumber("ER-31240")
-                    .id("c276a852-2be3-45d3-8339-dcd6586cc5d8")
+                    .id("edfcd0c8-34b3-4a49-8121-d6df81904f57")
                     .lineitems(List.of(
                         AccountingLineitem.builder()
-                            .id("446b423d-47da-44d6-bdb9-666037231b0f")
+                            .id("1cbfcf81-6c13-4842-8d56-c97c778c3934")
                             .itemName("Conference ticket")
                             .taxAmount(0d)
                             .totalAmount(39.9)
@@ -5992,7 +5992,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("98cbac9a-8f46-4236-adb5-5e07c53ae7ac")
+                            .id("1972c76b-94f5-4786-b6c5-325f31d417e2")
                             .itemName("Flight")
                             .notes("Aliquam soluta omnis dolor.")
                             .taxAmount(0d)
@@ -6001,7 +6001,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("dd369a83-28ca-4b91-b669-f5d0f921496b")
+                            .id("b4d0dbfe-1c07-4a5b-b65a-38407973c483")
                             .itemName("Client dinner")
                             .notes("Altus caveo capio.")
                             .taxAmount(0d)
@@ -6010,7 +6010,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("9cd1dc27-1304-4266-928f-6b1b469fb7a9")
+                            .id("e19029ab-e617-49b1-81a0-af7c99677bae")
                             .itemName("Flight")
                             .taxAmount(0d)
                             .totalAmount(445.27)
@@ -6021,11 +6021,11 @@ public class Application {
                     .name("Jamil Christiansen - October expenses")
                     .postedAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .reimbursedAmount(908.46)
-                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T13:16:12.933Z"))
+                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T16:39:01.304Z"))
                     .status(AccountingExpensereportStatus.PAID)
                     .taxAmount(0d)
                     .totalAmount(908.46)
-                    .updatedAt(OffsetDateTime.parse("2021-04-27T13:16:12.933Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-27T16:39:01.304Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6060,7 +6060,7 @@ public class Application {
 
 ## patchAccountingInvoice
 
-Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6091,13 +6091,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://simplistic-translation.com")
-                            .id("98b875b0-9b43-49bd-b8e3-c2eabe19b909")
+                            .id("abb9eee3-4d42-4899-9e51-1da47644b080")
                             .mimeType("application/pdf")
                             .name("INV-77705.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://squiggly-amnesty.name/")
-                            .id("5c8c51f7-bfed-440a-92fa-6a501205eed6")
+                            .id("63f4743f-f054-4a88-a340-8cdcdb325e85")
                             .mimeType("application/pdf")
                             .name("INV-77705-1.pdf")
                             .build()))
@@ -6108,7 +6108,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2022-12-07T14:17:29.587Z"))
                     .extendedNotes(List.of())
-                    .id("acebb426-d904-45e2-9ff8-75097a660a82")
+                    .id("94927a58-cfaa-4288-9c9c-2a3a1caff777")
                     .invoiceNumber("INV-77705")
                     .isInclusiveOfTax(false)
                     .issuedAt(OffsetDateTime.parse("2022-11-07T14:17:29.587Z"))
@@ -6127,7 +6127,7 @@ public class Application {
                     .term(AccountingInvoiceTerm.NET25)
                     .totalAmount(0d)
                     .type(AccountingInvoiceType.INVOICE)
-                    .updatedAt(OffsetDateTime.parse("2026-06-13T06:16:16.090Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-14T03:30:09.325Z"))
                     .url("https://helpful-exterior.com/invoices/INV-77705")
                     .build())
                 .connectionId("<id>")
@@ -6163,7 +6163,7 @@ public class Application {
 
 ## patchAccountingJournal
 
-Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6196,16 +6196,16 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-02-20T15:14:55.881Z"))
                     .currency("CAD")
                     .description("Constans adipisci.")
-                    .id("f7eb8b1b-8200-4fa8-8149-e49fa931bfd7")
+                    .id("20a36a17-b037-4576-bb51-f191eca474ae")
                     .isInclusiveOfTax(true)
                     .lineitems(List.of())
                     .metadata(List.of())
-                    .postedAt(OffsetDateTime.parse("2023-12-08T16:53:27.390Z"))
+                    .postedAt(OffsetDateTime.parse("2023-12-09T06:23:42.989Z"))
                     .reference("JE-78884")
                     .source("crustulum")
                     .status(AccountingJournalStatus.VOID)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2022-01-27T06:07:23.322Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-01-27T13:00:09.760Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6240,7 +6240,7 @@ public class Application {
 
 ## ~~patchAccountingOrder~~
 
-Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -6280,7 +6280,7 @@ public class Application {
                         .build())
                     .createdAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
                     .currency("GBP")
-                    .id("80993b8d-6bf9-4788-9757-cdebd1752722")
+                    .id("d4d060dc-0084-4625-a7b7-4601f9721788")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .postedAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
@@ -6295,7 +6295,7 @@ public class Application {
                     .status(AccountingOrderStatus.AUTHORIZED)
                     .totalAmount(0d)
                     .type(AccountingOrderType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2022-02-20T05:53:42.884Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-02-20T10:53:38.368Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6330,7 +6330,7 @@ public class Application {
 
 ## patchAccountingPaymentterm
 
-Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6367,12 +6367,12 @@ public class Application {
                     .discountPercent(5d)
                     .dueDays(57d)
                     .dueNextMonthDays(9d)
-                    .id("1c8c01f2-f975-49b1-8922-5857b0c1b229")
+                    .id("aace5e8f-44b6-4a37-8e28-c94363020d72")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Net 30")
                     .type(AccountingPaymenttermType.NET15)
-                    .updatedAt(OffsetDateTime.parse("2026-02-26T15:37:21.068Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-02-27T12:12:43.488Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6407,7 +6407,7 @@ public class Application {
 
 ## patchAccountingProject
 
-Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6468,7 +6468,7 @@ public class Application {
 
 ## patchAccountingPurchaseorder
 
-Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6509,7 +6509,7 @@ public class Application {
                     .categoryIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-12-12T07:17:47.021Z"))
                     .currency("EUR")
-                    .id("6f523e34-e376-441e-a6d6-ff58eee91c02")
+                    .id("036b4671-b73e-4817-9f68-daa5203a82d9")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .postedAt(OffsetDateTime.parse("2020-12-12T07:17:47.021Z"))
@@ -6523,7 +6523,7 @@ public class Application {
                         .build())
                     .status(AccountingPurchaseorderStatus.SUBMITTED)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2021-08-17T19:22:54.308Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-08-17T22:07:36.489Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6558,7 +6558,7 @@ public class Application {
 
 ## patchAccountingQuote
 
-Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6619,7 +6619,7 @@ public class Application {
 
 ## patchAccountingSalesorder
 
-Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6658,13 +6658,13 @@ public class Application {
                         .regionCode("MT")
                         .build())
                     .categoryIds(List.of())
-                    .closedAt(OffsetDateTime.parse("2023-04-08T22:45:48.169Z"))
+                    .closedAt(OffsetDateTime.parse("2023-04-09T04:47:42.696Z"))
                     .createdAt(OffsetDateTime.parse("2022-01-17T16:11:50.310Z"))
                     .currency("USD")
                     .discountAmount(0d)
                     .fees(List.of())
                     .fulfillmentType(FulfillmentType.OTHER)
-                    .id("4d09014e-7f30-4f48-aaf5-f9ef7ba653b5")
+                    .id("44d50acf-e69c-4b21-bccf-934047ded0b5")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .orderNumber("832663")
@@ -6687,7 +6687,7 @@ public class Application {
                     .taxAmount(0d)
                     .tipAmount(0d)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-04-08T22:45:48.169Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-04-09T04:47:42.696Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6722,7 +6722,7 @@ public class Application {
 
 ## patchAccountingTaxrate
 
-Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6760,7 +6760,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-01-04T10:37:56.894Z"))
                     .description("Exempt (0%)")
                     .effectiveRate(0d)
-                    .id("61a31d7f-402f-40ac-b560-21fd67a51dc4")
+                    .id("762249da-35a6-4f32-8fe5-fba142931953")
                     .isActive(false)
                     .isCompound(false)
                     .metadata(List.of())
@@ -6769,7 +6769,7 @@ public class Application {
                     .region("FL")
                     .totalRate(0d)
                     .type(AccountingTaxrateType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2020-02-14T03:27:35.616Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-02-14T03:50:55.647Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6804,7 +6804,7 @@ public class Application {
 
 ## patchAccountingTransaction
 
-Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6833,12 +6833,12 @@ public class Application {
         PatchAccountingTransactionRequest req = PatchAccountingTransactionRequest.builder()
                 .accountingTransaction(AccountingTransaction.builder()
                     .createdAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .id("faedcb6b-75b8-4cf4-80f0-b0778abebc8f")
+                    .id("a92046cd-ddd2-4ba0-895f-a354fd643024")
                     .lineitems(List.of(
                         AccountingTransactionLineItem.builder()
                             .categoryIds(List.of())
                             .description("The Wilma Car is the latest in a series of beneficial products from Fritsch Group")
-                            .id("b4b883b1-a1da-4ce8-9e23-f5b18766436f")
+                            .id("212ff512-32e3-4d6d-abf5-512d92459d6b")
                             .name("Table")
                             .totalAmount(10184d)
                             .unitAmount(536d)
@@ -6850,7 +6850,7 @@ public class Application {
                     .taxAmount(0d)
                     .totalAmount(10184d)
                     .transactionAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .updatedAt(OffsetDateTime.parse("2019-10-14T16:15:07.079Z"))
+                    .updatedAt(OffsetDateTime.parse("2019-10-14T16:25:41.953Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -6885,7 +6885,7 @@ public class Application {
 
 ## patchAccountingVendorcredit
 
-Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6917,7 +6917,7 @@ public class Application {
                     .balanceAmount(0d)
                     .createdAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .currency("USD")
-                    .id("950c76b3-50df-46ab-bf28-c607306ccffe")
+                    .id("719b2c4f-3ee2-41bf-bd99-d20d8fe1a13d")
                     .issuedAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -6925,7 +6925,7 @@ public class Application {
                     .postedAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .status(AccountingVendorcreditStatus.AUTHORIZED)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-10-10T18:04:21.472Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-10T21:17:18.716Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8082,7 +8082,7 @@ public class Application {
 
 ## updateAccountingAccount
 
-Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8115,7 +8115,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("71c094d3-1f51-4737-b71a-24c8c8781577")
+                    .id("720d433b-27d0-4bb0-aa44-9e98514050bc")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -8127,7 +8127,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-21T15:18:15.148Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-21T21:28:20.466Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8162,7 +8162,7 @@ public class Application {
 
 ## updateAccountingBankfeedaccount
 
-Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8198,12 +8198,12 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-10-31T16:42:19.277Z"))
                     .currency("AUD")
                     .feedStartAt(OffsetDateTime.parse("2022-10-31T16:42:19.277Z"))
-                    .id("c62d90ab-570b-4089-a8b4-a99caad1e19b")
+                    .id("619dccb9-7d0b-49bd-a75c-7686c377c335")
                     .metadata(List.of())
                     .name("Kirlin - Rowe Checking")
                     .routingNumber("104153154")
                     .status(AccountingBankfeedaccountStatus.ACTIVE)
-                    .updatedAt(OffsetDateTime.parse("2024-05-15T10:02:09.430Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-15T19:04:22.647Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8238,7 +8238,7 @@ public class Application {
 
 ## updateAccountingBankfeedtransaction
 
-Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8272,15 +8272,15 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-03-24T23:41:08.374Z"))
                     .currency("CAD")
                     .description("deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.")
-                    .id("cf2b1718-e579-4763-95fc-e9a27435b345")
+                    .id("49536c37-fba1-45e3-bef1-cf1bb9df036d")
                     .isPending(true)
                     .merchantName("McKenzie Inc")
                     .metadata(List.of())
-                    .postedAt(OffsetDateTime.parse("2025-05-23T13:44:46.689Z"))
+                    .postedAt(OffsetDateTime.parse("2025-05-24T05:57:51.028Z"))
                     .reference("09339705")
-                    .transactionAt(OffsetDateTime.parse("2022-08-03T18:11:33.128Z"))
+                    .transactionAt(OffsetDateTime.parse("2022-08-03T20:02:30.677Z"))
                     .type(AccountingBankfeedtransactionType.CREDIT)
-                    .updatedAt(OffsetDateTime.parse("2022-05-27T04:35:54.272Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-05-27T05:29:07.600Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8315,7 +8315,7 @@ public class Application {
 
 ## updateAccountingBill
 
-Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8346,13 +8346,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://mixed-flame.biz")
-                            .id("b569f360-069f-468e-a73a-c447542950ad")
+                            .id("09f4807c-8bdd-4a65-aaed-5f00e4f18ad5")
                             .mimeType("application/pdf")
                             .name("BILL-2466.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://minor-testimonial.biz")
-                            .id("e8547121-3fa2-4dcc-85e7-39ce02af11a1")
+                            .id("c461c8c1-2388-4817-9a71-e9675ede4cf0")
                             .mimeType("application/pdf")
                             .name("BILL-2466-1.pdf")
                             .build()))
@@ -8364,7 +8364,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2019-09-07T23:03:14.104Z"))
                     .extendedNotes(List.of())
-                    .id("b6a29645-40e5-4b1a-bad1-05766fbe6efd")
+                    .id("16cb08e1-4eb3-412f-9ac7-25b3403f95c2")
                     .issuedAt(OffsetDateTime.parse("2019-08-08T23:03:14.104Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -8381,7 +8381,7 @@ public class Application {
                     .taxAmount(0d)
                     .term(Term.NET90)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2020-06-07T15:51:50.179Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-06-07T18:33:04.257Z"))
                     .url("https://utilized-partridge.info/bills/BILL-2466")
                     .build())
                 .connectionId("<id>")
@@ -8417,7 +8417,7 @@ public class Application {
 
 ## updateAccountingCategory
 
-Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8448,11 +8448,11 @@ public class Application {
                 .accountingCategory(AccountingCategory.builder()
                     .createdAt(OffsetDateTime.parse("2023-05-30T12:29:04.257Z"))
                     .description("Labore basium corrumpo crinis ars subito pecto.")
-                    .id("4a9cafc6-6776-4160-9534-186a4d5b2117")
+                    .id("18fbd069-17c3-4aeb-8ef4-ca8338c0cafe")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Automotive")
-                    .updatedAt(OffsetDateTime.parse("2025-10-20T13:19:59.642Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-21T05:40:46.777Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8487,7 +8487,7 @@ public class Application {
 
 ## updateAccountingContact
 
-Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8538,7 +8538,7 @@ public class Application {
                             .type(AccountingEmailType.OTHER)
                             .build()))
                     .firstName("Michele")
-                    .id("a3cf4985-9c7f-47aa-98e9-5345d693a952")
+                    .id("987900b7-3a66-4d98-8b04-3d21ee949e4e")
                     .identification("508720595")
                     .isActive(true)
                     .isCustomer(true)
@@ -8550,7 +8550,7 @@ public class Application {
                         AccountingContactPaymentMethod.builder()
                             .type(AccountingContactPaymentMethodType.CARD)
                             .default_(true)
-                            .id("c3ad5ccc-8e9e-43a5-b0a7-760813dbf8b0")
+                            .id("1b8c19f9-5320-4b25-852b-b402ed889a25")
                             .name("Visa 5318")
                             .build()))
                     .portalUrl("https://ricellc.com/billing")
@@ -8570,7 +8570,7 @@ public class Application {
                             .telephone("(217) 260-4409")
                             .type(AccountingTelephoneType.FAX)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2024-01-15T02:18:06.198Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-01-15T13:16:51.444Z"))
                     .website("https://ricellc.com")
                     .build())
                 .connectionId("<id>")
@@ -8606,7 +8606,7 @@ public class Application {
 
 ## updateAccountingCreditmemo
 
-Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8641,7 +8641,7 @@ public class Application {
                     .creditmemoNumber("CM-99537")
                     .currency("AUD")
                     .discountAmount(0d)
-                    .id("a4e81f67-5adc-4452-969c-0c248453f4db")
+                    .id("d2fa2b8c-a693-48ff-a246-a3096dd19335")
                     .issuedAt(OffsetDateTime.parse("2023-09-20T01:47:01.571Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -8651,7 +8651,7 @@ public class Application {
                     .status(AccountingCreditmemoStatus.AUTHORIZED)
                     .taxAmount(0d)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2025-10-18T11:32:47.958Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-19T03:05:54.316Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8686,7 +8686,7 @@ public class Application {
 
 ## updateAccountingExpense
 
-Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8717,13 +8717,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://avaricious-larva.biz")
-                            .id("bc14b8c7-6d04-4ba1-946a-2abb680befa2")
+                            .id("19771ab8-c9ed-44d4-89d2-1c3fd52046e5")
                             .mimeType("application/pdf")
                             .name("receipt-9696.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://precious-comparison.net/")
-                            .id("9fd917d1-670b-413e-9730-d12604910fbe")
+                            .id("362a3ea2-d69f-4e35-98a3-05053f1ff3d9")
                             .mimeType("application/pdf")
                             .name("receipt-9696-1.pdf")
                             .build()))
@@ -8731,10 +8731,10 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-06-11T03:39:37.305Z"))
                     .currency("GBP")
                     .externalNumber("EXP-38303")
-                    .id("956bee49-ee59-469b-bfaa-3e6608d6f6c5")
+                    .id("651b5ed0-566a-4e56-8077-1d915733ddfb")
                     .lineitems(List.of(
                         AccountingLineitem.builder()
-                            .id("f4b5d704-8107-4115-b6aa-2d66bd6d658e")
+                            .id("187c2415-a0c2-45f5-ac84-2adca4ef5e7a")
                             .itemName("Client dinner")
                             .taxAmount(0d)
                             .totalAmount(364.74)
@@ -8742,7 +8742,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("bca7364d-c048-40de-b4e4-28db90be4b8c")
+                            .id("7ab0face-78d0-497d-8088-71dab4e1102d")
                             .itemName("Client dinner")
                             .taxAmount(0d)
                             .totalAmount(258.35)
@@ -8750,7 +8750,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("82f716d5-7ff1-4640-a6bc-875e61483eef")
+                            .id("5f6d3b8b-89b4-42be-9a4e-c5d0cda0929f")
                             .itemName("Conference ticket")
                             .notes("Sint spiculum carcer ago charisma.")
                             .taxAmount(0d)
@@ -8759,7 +8759,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("8fa4c619-7ce4-450f-a777-4af46e237dab")
+                            .id("feec5ab0-40d5-4d5b-a2d6-3f704d3b1e55")
                             .itemName("Hotel")
                             .taxAmount(0d)
                             .totalAmount(157.04)
@@ -8767,7 +8767,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("25f7eaa2-3a32-4d75-9444-b829aec91ca1")
+                            .id("1ca7d707-c4b3-46ef-9e1e-a028b7205896")
                             .itemName("Hotel")
                             .taxAmount(0d)
                             .totalAmount(164.02)
@@ -8782,7 +8782,7 @@ public class Application {
                     .taxAmount(0d)
                     .totalAmount(972.29)
                     .type(AccountingExpenseType.COMPANY)
-                    .updatedAt(OffsetDateTime.parse("2020-09-04T09:05:05.492Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-09-04T09:57:12.506Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8817,7 +8817,7 @@ public class Application {
 
 ## updateAccountingExpensereport
 
-Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8845,16 +8845,16 @@ public class Application {
 
         UpdateAccountingExpensereportRequest req = UpdateAccountingExpensereportRequest.builder()
                 .accountingExpensereport(AccountingExpensereport.builder()
-                    .approvedAt(OffsetDateTime.parse("2021-04-27T13:16:12.933Z"))
+                    .approvedAt(OffsetDateTime.parse("2021-04-27T16:39:01.304Z"))
                     .attachments(List.of())
                     .categoryIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .currency("GBP")
                     .externalNumber("ER-31240")
-                    .id("c276a852-2be3-45d3-8339-dcd6586cc5d8")
+                    .id("edfcd0c8-34b3-4a49-8121-d6df81904f57")
                     .lineitems(List.of(
                         AccountingLineitem.builder()
-                            .id("446b423d-47da-44d6-bdb9-666037231b0f")
+                            .id("1cbfcf81-6c13-4842-8d56-c97c778c3934")
                             .itemName("Conference ticket")
                             .taxAmount(0d)
                             .totalAmount(39.9)
@@ -8862,7 +8862,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("98cbac9a-8f46-4236-adb5-5e07c53ae7ac")
+                            .id("1972c76b-94f5-4786-b6c5-325f31d417e2")
                             .itemName("Flight")
                             .notes("Aliquam soluta omnis dolor.")
                             .taxAmount(0d)
@@ -8871,7 +8871,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("dd369a83-28ca-4b91-b669-f5d0f921496b")
+                            .id("b4d0dbfe-1c07-4a5b-b65a-38407973c483")
                             .itemName("Client dinner")
                             .notes("Altus caveo capio.")
                             .taxAmount(0d)
@@ -8880,7 +8880,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("9cd1dc27-1304-4266-928f-6b1b469fb7a9")
+                            .id("e19029ab-e617-49b1-81a0-af7c99677bae")
                             .itemName("Flight")
                             .taxAmount(0d)
                             .totalAmount(445.27)
@@ -8891,11 +8891,11 @@ public class Application {
                     .name("Jamil Christiansen - October expenses")
                     .postedAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .reimbursedAmount(908.46)
-                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T13:16:12.933Z"))
+                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T16:39:01.304Z"))
                     .status(AccountingExpensereportStatus.PAID)
                     .taxAmount(0d)
                     .totalAmount(908.46)
-                    .updatedAt(OffsetDateTime.parse("2021-04-27T13:16:12.933Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-27T16:39:01.304Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -8930,7 +8930,7 @@ public class Application {
 
 ## updateAccountingInvoice
 
-Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8961,13 +8961,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://simplistic-translation.com")
-                            .id("98b875b0-9b43-49bd-b8e3-c2eabe19b909")
+                            .id("abb9eee3-4d42-4899-9e51-1da47644b080")
                             .mimeType("application/pdf")
                             .name("INV-77705.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://squiggly-amnesty.name/")
-                            .id("5c8c51f7-bfed-440a-92fa-6a501205eed6")
+                            .id("63f4743f-f054-4a88-a340-8cdcdb325e85")
                             .mimeType("application/pdf")
                             .name("INV-77705-1.pdf")
                             .build()))
@@ -8978,7 +8978,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2022-12-07T14:17:29.587Z"))
                     .extendedNotes(List.of())
-                    .id("acebb426-d904-45e2-9ff8-75097a660a82")
+                    .id("94927a58-cfaa-4288-9c9c-2a3a1caff777")
                     .invoiceNumber("INV-77705")
                     .isInclusiveOfTax(false)
                     .issuedAt(OffsetDateTime.parse("2022-11-07T14:17:29.587Z"))
@@ -8997,7 +8997,7 @@ public class Application {
                     .term(AccountingInvoiceTerm.NET25)
                     .totalAmount(0d)
                     .type(AccountingInvoiceType.INVOICE)
-                    .updatedAt(OffsetDateTime.parse("2026-06-13T06:16:16.090Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-14T03:30:09.325Z"))
                     .url("https://helpful-exterior.com/invoices/INV-77705")
                     .build())
                 .connectionId("<id>")
@@ -9033,7 +9033,7 @@ public class Application {
 
 ## updateAccountingJournal
 
-Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -9066,16 +9066,16 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-02-20T15:14:55.881Z"))
                     .currency("CAD")
                     .description("Constans adipisci.")
-                    .id("f7eb8b1b-8200-4fa8-8149-e49fa931bfd7")
+                    .id("20a36a17-b037-4576-bb51-f191eca474ae")
                     .isInclusiveOfTax(true)
                     .lineitems(List.of())
                     .metadata(List.of())
-                    .postedAt(OffsetDateTime.parse("2023-12-08T16:53:27.390Z"))
+                    .postedAt(OffsetDateTime.parse("2023-12-09T06:23:42.989Z"))
                     .reference("JE-78884")
                     .source("crustulum")
                     .status(AccountingJournalStatus.VOID)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2022-01-27T06:07:23.322Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-01-27T13:00:09.760Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -9110,7 +9110,7 @@ public class Application {
 
 ## ~~updateAccountingOrder~~
 
-Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -9150,7 +9150,7 @@ public class Application {
                         .build())
                     .createdAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
                     .currency("GBP")
-                    .id("80993b8d-6bf9-4788-9757-cdebd1752722")
+                    .id("d4d060dc-0084-4625-a7b7-4601f9721788")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .postedAt(OffsetDateTime.parse("2020-11-20T03:46:49.837Z"))
@@ -9165,7 +9165,7 @@ public class Application {
                     .status(AccountingOrderStatus.AUTHORIZED)
                     .totalAmount(0d)
                     .type(AccountingOrderType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2022-02-20T05:53:42.884Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-02-20T10:53:38.368Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -9200,7 +9200,7 @@ public class Application {
 
 ## updateAccountingPaymentterm
 
-Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -9237,12 +9237,12 @@ public class Application {
                     .discountPercent(5d)
                     .dueDays(57d)
                     .dueNextMonthDays(9d)
-                    .id("1c8c01f2-f975-49b1-8922-5857b0c1b229")
+                    .id("aace5e8f-44b6-4a37-8e28-c94363020d72")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Net 30")
                     .type(AccountingPaymenttermType.NET15)
-                    .updatedAt(OffsetDateTime.parse("2026-02-26T15:37:21.068Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-02-27T12:12:43.488Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -9277,7 +9277,7 @@ public class Application {
 
 ## updateAccountingProject
 
-Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -9338,7 +9338,7 @@ public class Application {
 
 ## updateAccountingPurchaseorder
 
-Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -9379,7 +9379,7 @@ public class Application {
                     .categoryIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-12-12T07:17:47.021Z"))
                     .currency("EUR")
-                    .id("6f523e34-e376-441e-a6d6-ff58eee91c02")
+                    .id("036b4671-b73e-4817-9f68-daa5203a82d9")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .postedAt(OffsetDateTime.parse("2020-12-12T07:17:47.021Z"))
@@ -9393,7 +9393,7 @@ public class Application {
                         .build())
                     .status(AccountingPurchaseorderStatus.SUBMITTED)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2021-08-17T19:22:54.308Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-08-17T22:07:36.489Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -9428,7 +9428,7 @@ public class Application {
 
 ## updateAccountingQuote
 
-Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -9489,7 +9489,7 @@ public class Application {
 
 ## updateAccountingSalesorder
 
-Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -9528,13 +9528,13 @@ public class Application {
                         .regionCode("MT")
                         .build())
                     .categoryIds(List.of())
-                    .closedAt(OffsetDateTime.parse("2023-04-08T22:45:48.169Z"))
+                    .closedAt(OffsetDateTime.parse("2023-04-09T04:47:42.696Z"))
                     .createdAt(OffsetDateTime.parse("2022-01-17T16:11:50.310Z"))
                     .currency("USD")
                     .discountAmount(0d)
                     .fees(List.of())
                     .fulfillmentType(FulfillmentType.OTHER)
-                    .id("4d09014e-7f30-4f48-aaf5-f9ef7ba653b5")
+                    .id("44d50acf-e69c-4b21-bccf-934047ded0b5")
                     .lineitems(List.of())
                     .metadata(List.of())
                     .orderNumber("832663")
@@ -9557,7 +9557,7 @@ public class Application {
                     .taxAmount(0d)
                     .tipAmount(0d)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-04-08T22:45:48.169Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-04-09T04:47:42.696Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -9592,7 +9592,7 @@ public class Application {
 
 ## updateAccountingTaxrate
 
-Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -9630,7 +9630,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-01-04T10:37:56.894Z"))
                     .description("Exempt (0%)")
                     .effectiveRate(0d)
-                    .id("61a31d7f-402f-40ac-b560-21fd67a51dc4")
+                    .id("762249da-35a6-4f32-8fe5-fba142931953")
                     .isActive(false)
                     .isCompound(false)
                     .metadata(List.of())
@@ -9639,7 +9639,7 @@ public class Application {
                     .region("FL")
                     .totalRate(0d)
                     .type(AccountingTaxrateType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2020-02-14T03:27:35.616Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-02-14T03:50:55.647Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -9674,7 +9674,7 @@ public class Application {
 
 ## updateAccountingTransaction
 
-Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -9703,12 +9703,12 @@ public class Application {
         UpdateAccountingTransactionRequest req = UpdateAccountingTransactionRequest.builder()
                 .accountingTransaction(AccountingTransaction.builder()
                     .createdAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .id("faedcb6b-75b8-4cf4-80f0-b0778abebc8f")
+                    .id("a92046cd-ddd2-4ba0-895f-a354fd643024")
                     .lineitems(List.of(
                         AccountingTransactionLineItem.builder()
                             .categoryIds(List.of())
                             .description("The Wilma Car is the latest in a series of beneficial products from Fritsch Group")
-                            .id("b4b883b1-a1da-4ce8-9e23-f5b18766436f")
+                            .id("212ff512-32e3-4d6d-abf5-512d92459d6b")
                             .name("Table")
                             .totalAmount(10184d)
                             .unitAmount(536d)
@@ -9720,7 +9720,7 @@ public class Application {
                     .taxAmount(0d)
                     .totalAmount(10184d)
                     .transactionAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .updatedAt(OffsetDateTime.parse("2019-10-14T16:15:07.079Z"))
+                    .updatedAt(OffsetDateTime.parse("2019-10-14T16:25:41.953Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -9755,7 +9755,7 @@ public class Application {
 
 ## updateAccountingVendorcredit
 
-Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -9787,7 +9787,7 @@ public class Application {
                     .balanceAmount(0d)
                     .createdAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .currency("USD")
-                    .id("950c76b3-50df-46ab-bf28-c607306ccffe")
+                    .id("719b2c4f-3ee2-41bf-bd99-d20d8fe1a13d")
                     .issuedAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -9795,7 +9795,7 @@ public class Application {
                     .postedAt(OffsetDateTime.parse("2023-04-15T21:14:08.197Z"))
                     .status(AccountingVendorcreditStatus.AUTHORIZED)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-10-10T18:04:21.472Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-10T21:17:18.716Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

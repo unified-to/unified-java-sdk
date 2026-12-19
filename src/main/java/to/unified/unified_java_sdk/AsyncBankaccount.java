@@ -60,7 +60,10 @@ public class AsyncBankaccount {
      * Create a bankaccount
      * 
      * <p>Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisBankaccount.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisBankaccount.
      * 
      * @return The async call builder
      */
@@ -72,7 +75,10 @@ public class AsyncBankaccount {
      * Create a bankaccount
      * 
      * <p>Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisBankaccount.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisBankaccount.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisBankaccountResponse>} - The async response
@@ -85,7 +91,10 @@ public class AsyncBankaccount {
      * Create a bankaccount
      * 
      * <p>Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisBankaccount.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisBankaccount.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -204,7 +213,8 @@ public class AsyncBankaccount {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -216,7 +226,8 @@ public class AsyncBankaccount {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisBankaccountResponse>} - The async response
@@ -229,7 +240,8 @@ public class AsyncBankaccount {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -287,7 +299,8 @@ public class AsyncBankaccount {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -299,7 +312,8 @@ public class AsyncBankaccount {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisBankaccountResponse>} - The async response
@@ -312,7 +326,8 @@ public class AsyncBankaccount {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

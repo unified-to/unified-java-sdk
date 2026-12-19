@@ -92,7 +92,10 @@ public class AsyncActivity {
      * Create an activity
      * 
      * <p>Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsActivity.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsActivity.
      * 
      * @return The async call builder
      */
@@ -104,7 +107,10 @@ public class AsyncActivity {
      * Create an activity
      * 
      * <p>Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsActivity.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsActivity.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAtsActivityResponse>} - The async response
@@ -117,7 +123,10 @@ public class AsyncActivity {
      * Create an activity
      * 
      * <p>Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsActivity.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsActivity.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -135,7 +144,10 @@ public class AsyncActivity {
      * Create an activity
      * 
      * <p>Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped
-     * to the provider's API. Returns the created LmsActivity.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsActivity.
      * 
      * @return The async call builder
      */
@@ -147,7 +159,10 @@ public class AsyncActivity {
      * Create an activity
      * 
      * <p>Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped
-     * to the provider's API. Returns the created LmsActivity.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsActivity.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateLmsActivityResponse>} - The async response
@@ -160,7 +175,10 @@ public class AsyncActivity {
      * Create an activity
      * 
      * <p>Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped
-     * to the provider's API. Returns the created LmsActivity.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsActivity.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -481,7 +499,8 @@ public class AsyncActivity {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -493,7 +512,8 @@ public class AsyncActivity {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAtsActivityResponse>} - The async response
@@ -506,7 +526,8 @@ public class AsyncActivity {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -524,7 +545,8 @@ public class AsyncActivity {
      * Update an activity
      * 
      * <p>Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -536,7 +558,8 @@ public class AsyncActivity {
      * Update an activity
      * 
      * <p>Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchLmsActivityResponse>} - The async response
@@ -549,7 +572,8 @@ public class AsyncActivity {
      * Update an activity
      * 
      * <p>Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -647,7 +671,8 @@ public class AsyncActivity {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -659,7 +684,8 @@ public class AsyncActivity {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAtsActivityResponse>} - The async response
@@ -672,7 +698,8 @@ public class AsyncActivity {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -690,7 +717,8 @@ public class AsyncActivity {
      * Update an activity
      * 
      * <p>Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -702,7 +730,8 @@ public class AsyncActivity {
      * Update an activity
      * 
      * <p>Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateLmsActivityResponse>} - The async response
@@ -715,7 +744,8 @@ public class AsyncActivity {
      * Update an activity
      * 
      * <p>Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

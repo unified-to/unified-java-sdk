@@ -270,7 +270,10 @@ public class Compute {
      * Create a deployment
      * 
      * <p>Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they
-     * are mapped to the provider's API. Returns the created ComputeDeployment.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeDeployment.
      * 
      * @return The call builder
      */
@@ -282,7 +285,10 @@ public class Compute {
      * Create a deployment
      * 
      * <p>Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they
-     * are mapped to the provider's API. Returns the created ComputeDeployment.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeDeployment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -296,7 +302,10 @@ public class Compute {
      * Create a deployment
      * 
      * <p>Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they
-     * are mapped to the provider's API. Returns the created ComputeDeployment.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeDeployment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -313,7 +322,10 @@ public class Compute {
      * Create a domain
      * 
      * <p>Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeDomain.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeDomain.
      * 
      * @return The call builder
      */
@@ -325,7 +337,10 @@ public class Compute {
      * Create a domain
      * 
      * <p>Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeDomain.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeDomain.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -339,7 +354,10 @@ public class Compute {
      * Create a domain
      * 
      * <p>Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeDomain.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeDomain.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -356,7 +374,10 @@ public class Compute {
      * Create an envvar
      * 
      * <p>Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeEnvvar.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeEnvvar.
      * 
      * @return The call builder
      */
@@ -368,7 +389,10 @@ public class Compute {
      * Create an envvar
      * 
      * <p>Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeEnvvar.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeEnvvar.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -382,7 +406,10 @@ public class Compute {
      * Create an envvar
      * 
      * <p>Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeEnvvar.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeEnvvar.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -399,7 +426,10 @@ public class Compute {
      * Create an instance
      * 
      * <p>Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeInstance.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeInstance.
      * 
      * @return The call builder
      */
@@ -411,7 +441,10 @@ public class Compute {
      * Create an instance
      * 
      * <p>Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeInstance.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeInstance.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -425,7 +458,10 @@ public class Compute {
      * Create an instance
      * 
      * <p>Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeInstance.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeInstance.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -442,7 +478,10 @@ public class Compute {
      * Create a key
      * 
      * <p>Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to
-     * the provider's API. Returns the created ComputeKey.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeKey.
      * 
      * @return The call builder
      */
@@ -454,7 +493,10 @@ public class Compute {
      * Create a key
      * 
      * <p>Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to
-     * the provider's API. Returns the created ComputeKey.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeKey.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -468,7 +510,10 @@ public class Compute {
      * Create a key
      * 
      * <p>Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to
-     * the provider's API. Returns the created ComputeKey.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeKey.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -485,7 +530,10 @@ public class Compute {
      * Create a service
      * 
      * <p>Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeService.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeService.
      * 
      * @return The call builder
      */
@@ -497,7 +545,10 @@ public class Compute {
      * Create a service
      * 
      * <p>Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeService.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeService.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -511,7 +562,10 @@ public class Compute {
      * Create a service
      * 
      * <p>Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeService.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeService.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -528,7 +582,10 @@ public class Compute {
      * Create a snapshot
      * 
      * <p>Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeSnapshot.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeSnapshot.
      * 
      * @return The call builder
      */
@@ -540,7 +597,10 @@ public class Compute {
      * Create a snapshot
      * 
      * <p>Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeSnapshot.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeSnapshot.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -554,7 +614,10 @@ public class Compute {
      * Create a snapshot
      * 
      * <p>Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeSnapshot.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeSnapshot.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -571,7 +634,10 @@ public class Compute {
      * Create a template
      * 
      * <p>Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeTemplate.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeTemplate.
      * 
      * @return The call builder
      */
@@ -583,7 +649,10 @@ public class Compute {
      * Create a template
      * 
      * <p>Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeTemplate.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeTemplate.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -597,7 +666,10 @@ public class Compute {
      * Create a template
      * 
      * <p>Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeTemplate.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeTemplate.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -614,7 +686,10 @@ public class Compute {
      * Create a volume
      * 
      * <p>Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeVolume.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeVolume.
      * 
      * @return The call builder
      */
@@ -626,7 +701,10 @@ public class Compute {
      * Create a volume
      * 
      * <p>Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeVolume.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeVolume.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -640,7 +718,10 @@ public class Compute {
      * Create a volume
      * 
      * <p>Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are
-     * mapped to the provider's API. Returns the created ComputeVolume.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeVolume.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1826,7 +1907,8 @@ public class Compute {
      * Update a deployment
      * 
      * <p>Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1838,7 +1920,8 @@ public class Compute {
      * Update a deployment
      * 
      * <p>Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1852,7 +1935,8 @@ public class Compute {
      * Update a deployment
      * 
      * <p>Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1869,7 +1953,8 @@ public class Compute {
      * Update a domain
      * 
      * <p>Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1881,7 +1966,8 @@ public class Compute {
      * Update a domain
      * 
      * <p>Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1895,7 +1981,8 @@ public class Compute {
      * Update a domain
      * 
      * <p>Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1912,7 +1999,8 @@ public class Compute {
      * Update an envvar
      * 
      * <p>Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1924,7 +2012,8 @@ public class Compute {
      * Update an envvar
      * 
      * <p>Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1938,7 +2027,8 @@ public class Compute {
      * Update an envvar
      * 
      * <p>Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1955,7 +2045,8 @@ public class Compute {
      * Update an instance
      * 
      * <p>Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1967,7 +2058,8 @@ public class Compute {
      * Update an instance
      * 
      * <p>Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1981,7 +2073,8 @@ public class Compute {
      * Update an instance
      * 
      * <p>Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1998,7 +2091,8 @@ public class Compute {
      * Update a key
      * 
      * <p>Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2010,7 +2104,8 @@ public class Compute {
      * Update a key
      * 
      * <p>Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2024,7 +2119,8 @@ public class Compute {
      * Update a key
      * 
      * <p>Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2041,7 +2137,8 @@ public class Compute {
      * Update a service
      * 
      * <p>Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2053,7 +2150,8 @@ public class Compute {
      * Update a service
      * 
      * <p>Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2067,7 +2165,8 @@ public class Compute {
      * Update a service
      * 
      * <p>Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2084,7 +2183,8 @@ public class Compute {
      * Update a snapshot
      * 
      * <p>Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2096,7 +2196,8 @@ public class Compute {
      * Update a snapshot
      * 
      * <p>Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2110,7 +2211,8 @@ public class Compute {
      * Update a snapshot
      * 
      * <p>Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2127,7 +2229,8 @@ public class Compute {
      * Update a template
      * 
      * <p>Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2139,7 +2242,8 @@ public class Compute {
      * Update a template
      * 
      * <p>Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2153,7 +2257,8 @@ public class Compute {
      * Update a template
      * 
      * <p>Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2170,7 +2275,8 @@ public class Compute {
      * Update a volume
      * 
      * <p>Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2182,7 +2288,8 @@ public class Compute {
      * Update a volume
      * 
      * <p>Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2196,7 +2303,8 @@ public class Compute {
      * Update a volume
      * 
      * <p>Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2573,7 +2681,8 @@ public class Compute {
      * Update a deployment
      * 
      * <p>Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2585,7 +2694,8 @@ public class Compute {
      * Update a deployment
      * 
      * <p>Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2599,7 +2709,8 @@ public class Compute {
      * Update a deployment
      * 
      * <p>Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2616,7 +2727,8 @@ public class Compute {
      * Update a domain
      * 
      * <p>Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2628,7 +2740,8 @@ public class Compute {
      * Update a domain
      * 
      * <p>Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2642,7 +2755,8 @@ public class Compute {
      * Update a domain
      * 
      * <p>Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2659,7 +2773,8 @@ public class Compute {
      * Update an envvar
      * 
      * <p>Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2671,7 +2786,8 @@ public class Compute {
      * Update an envvar
      * 
      * <p>Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2685,7 +2801,8 @@ public class Compute {
      * Update an envvar
      * 
      * <p>Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2702,7 +2819,8 @@ public class Compute {
      * Update an instance
      * 
      * <p>Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2714,7 +2832,8 @@ public class Compute {
      * Update an instance
      * 
      * <p>Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2728,7 +2847,8 @@ public class Compute {
      * Update an instance
      * 
      * <p>Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2745,7 +2865,8 @@ public class Compute {
      * Update a key
      * 
      * <p>Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2757,7 +2878,8 @@ public class Compute {
      * Update a key
      * 
      * <p>Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2771,7 +2893,8 @@ public class Compute {
      * Update a key
      * 
      * <p>Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2788,7 +2911,8 @@ public class Compute {
      * Update a service
      * 
      * <p>Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2800,7 +2924,8 @@ public class Compute {
      * Update a service
      * 
      * <p>Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2814,7 +2939,8 @@ public class Compute {
      * Update a service
      * 
      * <p>Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2831,7 +2957,8 @@ public class Compute {
      * Update a snapshot
      * 
      * <p>Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2843,7 +2970,8 @@ public class Compute {
      * Update a snapshot
      * 
      * <p>Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2857,7 +2985,8 @@ public class Compute {
      * Update a snapshot
      * 
      * <p>Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2874,7 +3003,8 @@ public class Compute {
      * Update a template
      * 
      * <p>Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2886,7 +3016,8 @@ public class Compute {
      * Update a template
      * 
      * <p>Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2900,7 +3031,8 @@ public class Compute {
      * Update a template
      * 
      * <p>Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2917,7 +3049,8 @@ public class Compute {
      * Update a volume
      * 
      * <p>Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2929,7 +3062,8 @@ public class Compute {
      * Update a volume
      * 
      * <p>Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2943,7 +3077,8 @@ public class Compute {
      * Update a volume
      * 
      * <p>Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

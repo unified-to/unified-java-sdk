@@ -13,7 +13,7 @@
 
 ## createAffiliatePartner
 
-Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Returns the created AffiliatePartner.
+Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliatePartner.
 
 ### Example Usage
 
@@ -45,7 +45,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-05-07T10:20:02.883Z"))
                     .description("Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.")
                     .hasCollaborated(false)
-                    .id("f25e14e7-1a38-4e45-b0b9-80440d04bc05")
+                    .id("127e5422-55c8-487e-8bc7-dc480ac2cd57")
                     .metadata(List.of())
                     .metrics(List.of(
                         AffiliateMetric.builder()
@@ -67,7 +67,7 @@ public class Application {
                             .build()))
                     .name("Harry Schumm")
                     .region("VN")
-                    .updatedAt(OffsetDateTime.parse("2024-09-01T14:11:44.809Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-09-02T06:02:55.943Z"))
                     .username("harry.grant")
                     .build())
                 .connectionId("<id>")
@@ -217,7 +217,7 @@ public class Application {
 
 ## patchAffiliatePartner
 
-Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -249,7 +249,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-05-07T10:20:02.883Z"))
                     .description("Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.")
                     .hasCollaborated(false)
-                    .id("9bcbae1d-d68b-40f0-a951-af1954b0c257")
+                    .id("51d16c21-7cdb-44df-bb2b-442985581d2a")
                     .metadata(List.of())
                     .metrics(List.of(
                         AffiliateMetric.builder()
@@ -271,7 +271,7 @@ public class Application {
                             .build()))
                     .name("Harry Schumm")
                     .region("VN")
-                    .updatedAt(OffsetDateTime.parse("2024-09-01T14:11:44.814Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-09-02T06:02:55.947Z"))
                     .username("harry.grant")
                     .build())
                 .connectionId("<id>")
@@ -363,7 +363,7 @@ public class Application {
 
 ## updateAffiliatePartner
 
-Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -395,7 +395,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-05-07T10:20:02.883Z"))
                     .description("Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.")
                     .hasCollaborated(false)
-                    .id("9bcbae1d-d68b-40f0-a951-af1954b0c257")
+                    .id("51d16c21-7cdb-44df-bb2b-442985581d2a")
                     .metadata(List.of())
                     .metrics(List.of(
                         AffiliateMetric.builder()
@@ -417,7 +417,7 @@ public class Application {
                             .build()))
                     .name("Harry Schumm")
                     .region("VN")
-                    .updatedAt(OffsetDateTime.parse("2024-09-01T14:11:44.814Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-09-02T06:02:55.947Z"))
                     .username("harry.grant")
                     .build())
                 .connectionId("<id>")

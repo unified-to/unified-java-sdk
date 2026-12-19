@@ -64,7 +64,10 @@ public class AsyncMetadata {
      * Create a metadata
      * 
      * <p>Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they
-     * are mapped to the provider's API. Returns the created MetadataMetadata.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MetadataMetadata.
      * 
      * @return The async call builder
      */
@@ -76,7 +79,10 @@ public class AsyncMetadata {
      * Create a metadata
      * 
      * <p>Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they
-     * are mapped to the provider's API. Returns the created MetadataMetadata.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MetadataMetadata.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateMetadataMetadataResponse>} - The async response
@@ -89,7 +95,10 @@ public class AsyncMetadata {
      * Create a metadata
      * 
      * <p>Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they
-     * are mapped to the provider's API. Returns the created MetadataMetadata.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MetadataMetadata.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -254,7 +263,8 @@ public class AsyncMetadata {
      * Update a metadata
      * 
      * <p>Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -266,7 +276,8 @@ public class AsyncMetadata {
      * Update a metadata
      * 
      * <p>Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchMetadataMetadataResponse>} - The async response
@@ -279,7 +290,8 @@ public class AsyncMetadata {
      * Update a metadata
      * 
      * <p>Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -337,7 +349,8 @@ public class AsyncMetadata {
      * Update a metadata
      * 
      * <p>Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -349,7 +362,8 @@ public class AsyncMetadata {
      * Update a metadata
      * 
      * <p>Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateMetadataMetadataResponse>} - The async response
@@ -362,7 +376,8 @@ public class AsyncMetadata {
      * Update a metadata
      * 
      * <p>Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

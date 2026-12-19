@@ -75,7 +75,7 @@
 
 ## createAdsAd
 
-Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Returns the created AdsAd.
+Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAd.
 
 ### Example Usage
 
@@ -111,11 +111,11 @@ public class Application {
                     .description("Adulescens cursim clam vorago fugiat amitto tardus bibo.")
                     .effectiveStatus(EffectiveStatus.REMOVED)
                     .finalUrl("https://tight-horde.biz")
-                    .id("d41e503d-fe15-4b5f-a46c-b95a1cb45ec6")
+                    .id("468ebf4f-6890-4d1e-b580-c3cd152494e2")
                     .metadata(List.of())
                     .name("Rau, Runolfsson and Leannon")
                     .status(AdsAdStatus.ARCHIVED)
-                    .updatedAt(OffsetDateTime.parse("2024-07-12T04:59:09.728Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-07-12T14:52:54.098Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -149,7 +149,7 @@ public class Application {
 
 ## createAdsAsset
 
-Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Returns the created AdsAsset.
+Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAsset.
 
 ### Example Usage
 
@@ -182,13 +182,13 @@ public class Application {
                         "incidunt terga nobis",
                         "talus coma alienus"))
                     .finalUrl("https://distant-rosemary.org/")
-                    .id("650bd986-2247-47ac-b69f-9f724109cffc")
+                    .id("d8d21e64-8dbe-489e-a6ed-fd77217a1c08")
                     .isOrganizationLevel(false)
                     .metadata(List.of())
                     .name("Gibson and Sons")
                     .text("Shop now")
                     .type(AdsAssetType.SITELINK)
-                    .updatedAt(OffsetDateTime.parse("2020-07-11T12:00:39.540Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-07-11T13:03:17.307Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -222,7 +222,7 @@ public class Application {
 
 ## createAdsAudience
 
-Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Returns the created AdsAudience.
+Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudience.
 
 ### Example Usage
 
@@ -251,7 +251,7 @@ public class Application {
         CreateAdsAudienceRequest req = CreateAdsAudienceRequest.builder()
                 .adsAudience(AdsAudience.builder()
                     .createdAt(OffsetDateTime.parse("2023-11-10T10:18:59.315Z"))
-                    .id("53a1d11b-3b5a-4040-b030-15cf8118cdb9")
+                    .id("25f1f7f4-a7f9-4a2f-99fc-7de2f82d1819")
                     .isReadOnly(false)
                     .matchRatePercent(32d)
                     .membershipDurationDays(30d)
@@ -260,7 +260,7 @@ public class Application {
                     .size(352652d)
                     .status(AdsAudienceStatus.ACTIVE)
                     .type(AdsAudienceType.LOOKALIKE)
-                    .updatedAt(OffsetDateTime.parse("2024-09-20T14:48:20.879Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-09-20T21:33:10.351Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -294,7 +294,7 @@ public class Application {
 
 ## createAdsAudiencemember
 
-Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Returns the created AdsAudiencemember.
+Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudiencemember.
 
 ### Example Usage
 
@@ -324,7 +324,7 @@ public class Application {
                 .adsAudiencemember(AdsAudiencemember.builder()
                     .action(Action.ADD)
                     .createdAt(OffsetDateTime.parse("2021-05-06T13:32:24.653Z"))
-                    .id("e8c4c509-0d9a-4221-8642-eb9ee176aaab")
+                    .id("18bcc98d-42d0-4db0-9f41-79cff24fa4ff")
                     .isHashed(false)
                     .memberCount(4d)
                     .members(List.of(
@@ -373,7 +373,7 @@ public class Application {
                             .postalCode("23737")
                             .build()))
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2025-07-05T12:59:52.031Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-07-06T06:59:19.052Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -407,7 +407,7 @@ public class Application {
 
 ## createAdsCampaign
 
-Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Returns the created AdsCampaign.
+Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCampaign.
 
 ### Example Usage
 
@@ -441,18 +441,18 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-05-21T08:51:41.868Z"))
                     .currency("USD")
                     .effectiveStatus(AdsCampaignEffectiveStatus.NOT_ELIGIBLE)
-                    .endAt(OffsetDateTime.parse("2025-07-10T17:31:36.194Z"))
-                    .id("94e191e3-6c86-47d7-8955-962e4af42eff")
+                    .endAt(OffsetDateTime.parse("2025-07-11T10:10:02.593Z"))
+                    .id("3d43eba4-8394-43e4-9d29-5e40fdf7ff95")
                     .labels(List.of(
                         "adsuesco"))
                     .metadata(List.of())
                     .name("Davis-Ziemann - Gerhold")
-                    .startAt(OffsetDateTime.parse("2022-07-23T15:29:56.518Z"))
+                    .startAt(OffsetDateTime.parse("2022-07-23T16:25:03.217Z"))
                     .status(AdsCampaignStatus.PROCESSING_FAILED)
                     .targeting(PropertyAdsCampaignTargeting.builder()
                         .build())
                     .totalSpendAmount(2349.8642875347286)
-                    .updatedAt(OffsetDateTime.parse("2026-02-18T01:10:03.410Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-02-18T21:02:07.696Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -486,7 +486,7 @@ public class Application {
 
 ## createAdsConversion
 
-Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Returns the created AdsConversion.
+Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversion.
 
 ### Example Usage
 
@@ -519,14 +519,14 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-01-11T01:33:27.791Z"))
                     .currency("USD")
                     .defaultValueAmount(61.52031909348443)
-                    .id("a2fc9257-790a-4990-b485-50c31a22cbd9")
+                    .id("de577b20-f333-4b4e-93d7-bcfb2f955063")
                     .metadata(List.of())
                     .name("Phone call")
                     .postClickWindowDays(30d)
                     .postViewWindowDays(1d)
                     .status(AdsConversionStatus.ACTIVE)
                     .type(AdsConversionType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2026-10-23T19:38:18.135Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-24T18:58:19.723Z"))
                     .urlRules(List.of(
                         AdsConversionUrlRule.builder()
                             .matchType(MatchType.CONTAINS)
@@ -565,7 +565,7 @@ public class Application {
 
 ## createAdsConversionevent
 
-Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Returns the created AdsConversionevent.
+Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversionevent.
 
 ### Example Usage
 
@@ -602,7 +602,7 @@ public class Application {
                     .emails(List.of(
                         "Giuseppe71@gmail.com"))
                     .eventIdentifier("43af85e4-db0e-4351-968f-8df92f480f7e")
-                    .id("7cc21ac3-02f7-4b38-8e7e-1a40dd7df936")
+                    .id("48bf6b0f-9ee1-4d95-8f53-7f702044719e")
                     .items(List.of(
                         AdsConversioneventItem.builder()
                             .identifier("uVc1e9Ay")
@@ -615,7 +615,7 @@ public class Application {
                     .source(Source.WEBSITE)
                     .sourceUrl("https://circular-mixture.name/")
                     .type(AdsConversioneventType.CONVERSION)
-                    .updatedAt(OffsetDateTime.parse("2024-10-16T02:53:04.894Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-10-16T14:26:33.867Z"))
                     .userAgent("Mozilla/5.0 (compatible; MSIE 8.0; Windows NT 5.1; Trident/4.0)")
                     .valueAmount(23.588218060322106)
                     .build())
@@ -651,7 +651,7 @@ public class Application {
 
 ## createAdsCreative
 
-Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped to the provider's API. Returns the created AdsCreative.
+Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCreative.
 
 ### Example Usage
 
@@ -680,7 +680,7 @@ public class Application {
         CreateAdsCreativeRequest req = CreateAdsCreativeRequest.builder()
                 .adsCreative(AdsCreative.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-17T11:24:51.093Z"))
-                    .id("59470fcb-de6f-4ead-9a04-b7b28866c207")
+                    .id("3cd15c42-4a15-438f-90c8-33591fe87e99")
                     .labels(List.of(
                         "ventosus",
                         "in",
@@ -688,7 +688,7 @@ public class Application {
                     .metadata(List.of())
                     .name("Sauer, Stiedemann and Bauch")
                     .status(AdsCreativeStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2021-07-09T13:31:44.167Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-09T18:28:09.618Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -722,7 +722,7 @@ public class Application {
 
 ## createAdsGroup
 
-Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Returns the created AdsGroup.
+Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsGroup.
 
 ### Example Usage
 
@@ -757,17 +757,17 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2019-08-29T17:59:41.045Z"))
                     .currency("USD")
                     .effectiveStatus(AdsGroupEffectiveStatus.PAUSED)
-                    .endAt(OffsetDateTime.parse("2026-08-19T09:49:40.137Z"))
+                    .endAt(OffsetDateTime.parse("2026-08-20T08:59:45.441Z"))
                     .finalUrl("https://extra-large-fort.info")
-                    .id("91e2de79-adb4-4d17-a2a8-f9be59ea0d9e")
+                    .id("a946ccf9-85c8-42e1-9499-9a2b33b3fa95")
                     .languageLocale("fr-FR")
                     .metadata(List.of())
                     .name("Shanahan, Schumm and Emard")
-                    .startAt(OffsetDateTime.parse("2026-03-01T22:08:48.301Z"))
+                    .startAt(OffsetDateTime.parse("2026-03-02T19:45:50.019Z"))
                     .status(AdsGroupStatus.PROCESSING)
                     .targeting(PropertyAdsGroupTargeting.builder()
                         .build())
-                    .updatedAt(OffsetDateTime.parse("2022-02-01T22:58:09.307Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-02-02T07:02:26.111Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -801,7 +801,7 @@ public class Application {
 
 ## createAdsInsertionorder
 
-Creates a AdsInsertionorder. Provide the unified AdsInsertionorder fields in the request body; they are mapped to the provider's API. Returns the created AdsInsertionorder.
+Creates a AdsInsertionorder. Provide the unified AdsInsertionorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsInsertionorder.
 
 ### Example Usage
 
@@ -830,11 +830,11 @@ public class Application {
         CreateAdsInsertionorderRequest req = CreateAdsInsertionorderRequest.builder()
                 .adsInsertionorder(AdsInsertionorder.builder()
                     .createdAt(OffsetDateTime.parse("2021-04-10T06:57:36.611Z"))
-                    .id("fe7fa046-5b5d-4912-8562-1e249682b992")
+                    .id("37b7bbb9-0a7a-4d78-882b-069dc8b5e59d")
                     .metadata(List.of())
                     .name("Barton, Gorczany and Marks")
                     .status(AdsInsertionorderStatus.UNSPECIFIED)
-                    .updatedAt(OffsetDateTime.parse("2021-04-29T08:33:27.933Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-29T08:46:49.568Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -868,7 +868,7 @@ public class Application {
 
 ## createAdsKeyword
 
-Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Returns the created AdsKeyword.
+Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsKeyword.
 
 ### Example Usage
 
@@ -901,13 +901,13 @@ public class Application {
                     .bidAmount(1.4326869390904902)
                     .createdAt(OffsetDateTime.parse("2019-02-09T06:31:13.682Z"))
                     .finalUrl("https://focused-utilization.info/")
-                    .id("a8c2cb06-ffb4-4ba6-87ac-a94064bef25b")
+                    .id("7045976e-2bad-4b22-9748-5b0148d1bc81")
                     .isNegative(false)
                     .matchType(AdsKeywordMatchType.PHRASE)
                     .metadata(List.of())
                     .qualityScore(10d)
                     .status(AdsKeywordStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2020-12-16T21:13:57.314Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-12-17T02:57:20.621Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -941,7 +941,7 @@ public class Application {
 
 ## createAdsOrganization
 
-Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Returns the created AdsOrganization.
+Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsOrganization.
 
 ### Example Usage
 
@@ -972,13 +972,13 @@ public class Application {
                     .accountNumber("TgWQyrQXzW")
                     .createdAt(OffsetDateTime.parse("2020-07-23T21:47:11.440Z"))
                     .currency("USD")
-                    .id("2c0a20dc-8b2d-48a0-8619-4809b83cc24e")
+                    .id("e979767a-1735-46f8-95f9-c5d0d01f637d")
                     .managers(List.of())
                     .metadata(List.of())
                     .name("Ullrich, Collier and Metz")
                     .status(AdsOrganizationStatus.PROCESSING)
                     .timezone("Pacific/Kanton")
-                    .updatedAt(OffsetDateTime.parse("2026-05-20T20:35:53.474Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-21T18:40:19.994Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -2564,7 +2564,7 @@ public class Application {
 
 ## patchAdsAd
 
-Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2600,11 +2600,11 @@ public class Application {
                     .description("Adulescens cursim clam vorago fugiat amitto tardus bibo.")
                     .effectiveStatus(EffectiveStatus.REMOVED)
                     .finalUrl("https://tight-horde.biz")
-                    .id("b80d45ea-79e7-4219-bc91-55243dac6533")
+                    .id("781fcda0-0ac8-4cf6-9b15-145e5f4546ca")
                     .metadata(List.of())
                     .name("Rau, Runolfsson and Leannon")
                     .status(AdsAdStatus.ARCHIVED)
-                    .updatedAt(OffsetDateTime.parse("2024-07-12T04:59:09.735Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-07-12T14:52:54.105Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2639,7 +2639,7 @@ public class Application {
 
 ## patchAdsAsset
 
-Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2672,13 +2672,13 @@ public class Application {
                         "incidunt terga nobis",
                         "talus coma alienus"))
                     .finalUrl("https://distant-rosemary.org/")
-                    .id("2ac2578d-b8ac-49b5-9432-22134e27c5e2")
+                    .id("1a2c5bb3-09b8-4f18-bc7a-5d7df29209dd")
                     .isOrganizationLevel(false)
                     .metadata(List.of())
                     .name("Gibson and Sons")
                     .text("Shop now")
                     .type(AdsAssetType.SITELINK)
-                    .updatedAt(OffsetDateTime.parse("2020-07-11T12:00:39.541Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-07-11T13:03:17.308Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2713,7 +2713,7 @@ public class Application {
 
 ## patchAdsAudience
 
-Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2742,7 +2742,7 @@ public class Application {
         PatchAdsAudienceRequest req = PatchAdsAudienceRequest.builder()
                 .adsAudience(AdsAudience.builder()
                     .createdAt(OffsetDateTime.parse("2023-11-10T10:18:59.315Z"))
-                    .id("d6c44bdd-c947-48ce-a39a-e82b8371cd69")
+                    .id("8656bfc3-d904-48a8-9dcd-f9ad552cd391")
                     .isReadOnly(false)
                     .matchRatePercent(32d)
                     .membershipDurationDays(30d)
@@ -2751,7 +2751,7 @@ public class Application {
                     .size(352652d)
                     .status(AdsAudienceStatus.ACTIVE)
                     .type(AdsAudienceType.LOOKALIKE)
-                    .updatedAt(OffsetDateTime.parse("2024-09-20T14:48:20.913Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-09-20T21:33:10.369Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2786,7 +2786,7 @@ public class Application {
 
 ## patchAdsCampaign
 
-Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2820,18 +2820,18 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-05-21T08:51:41.868Z"))
                     .currency("USD")
                     .effectiveStatus(AdsCampaignEffectiveStatus.NOT_ELIGIBLE)
-                    .endAt(OffsetDateTime.parse("2025-07-10T17:31:36.255Z"))
-                    .id("f6be6923-3cf5-41d9-98c8-8eef6f4f6009")
+                    .endAt(OffsetDateTime.parse("2025-07-11T10:10:02.646Z"))
+                    .id("07c6c9d0-60da-47d1-8790-bbfe8dd76e43")
                     .labels(List.of(
                         "adsuesco"))
                     .metadata(List.of())
                     .name("Davis-Ziemann - Gerhold")
-                    .startAt(OffsetDateTime.parse("2022-07-23T15:29:56.522Z"))
+                    .startAt(OffsetDateTime.parse("2022-07-23T16:25:03.220Z"))
                     .status(AdsCampaignStatus.PROCESSING_FAILED)
                     .targeting(PropertyAdsCampaignTargeting.builder()
                         .build())
                     .totalSpendAmount(2349.8642875347286)
-                    .updatedAt(OffsetDateTime.parse("2026-02-18T01:10:03.482Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-02-18T21:02:07.758Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2866,7 +2866,7 @@ public class Application {
 
 ## patchAdsConversion
 
-Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2899,14 +2899,14 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-01-11T01:33:27.791Z"))
                     .currency("USD")
                     .defaultValueAmount(61.52031909348443)
-                    .id("0534d694-7ca2-4115-bbe3-29a5b51982f6")
+                    .id("1987e28c-b784-4328-aba8-433a3baf01e8")
                     .metadata(List.of())
                     .name("Phone call")
                     .postClickWindowDays(30d)
                     .postViewWindowDays(1d)
                     .status(AdsConversionStatus.ACTIVE)
                     .type(AdsConversionType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2026-10-23T19:38:18.146Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-24T18:58:19.730Z"))
                     .urlRules(List.of(
                         AdsConversionUrlRule.builder()
                             .matchType(MatchType.CONTAINS)
@@ -2946,7 +2946,7 @@ public class Application {
 
 ## patchAdsCreative
 
-Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
+Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2975,7 +2975,7 @@ public class Application {
         PatchAdsCreativeRequest req = PatchAdsCreativeRequest.builder()
                 .adsCreative(AdsCreative.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-17T11:24:51.093Z"))
-                    .id("a5397e0a-7f25-48bf-85da-8f101b095815")
+                    .id("59d9ca90-2912-47ad-9f09-8b208a78b301")
                     .labels(List.of(
                         "ventosus",
                         "in",
@@ -2983,7 +2983,7 @@ public class Application {
                     .metadata(List.of())
                     .name("Sauer, Stiedemann and Bauch")
                     .status(AdsCreativeStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2021-07-09T13:31:44.170Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-09T18:28:09.621Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3018,7 +3018,7 @@ public class Application {
 
 ## patchAdsGroup
 
-Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3053,17 +3053,17 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2019-08-29T17:59:41.045Z"))
                     .currency("USD")
                     .effectiveStatus(AdsGroupEffectiveStatus.PAUSED)
-                    .endAt(OffsetDateTime.parse("2026-08-19T09:49:40.232Z"))
+                    .endAt(OffsetDateTime.parse("2026-08-20T08:59:45.519Z"))
                     .finalUrl("https://extra-large-fort.info")
-                    .id("ab3182b8-f54a-4e53-8750-0ba05c83eabc")
+                    .id("518ff0b0-e9b7-4164-9390-de93cfc7ada0")
                     .languageLocale("fr-FR")
                     .metadata(List.of())
                     .name("Shanahan, Schumm and Emard")
-                    .startAt(OffsetDateTime.parse("2026-03-01T22:08:48.390Z"))
+                    .startAt(OffsetDateTime.parse("2026-03-02T19:45:50.092Z"))
                     .status(AdsGroupStatus.PROCESSING)
                     .targeting(PropertyAdsGroupTargeting.builder()
                         .build())
-                    .updatedAt(OffsetDateTime.parse("2022-02-01T22:58:09.340Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-02-02T07:02:26.138Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3098,7 +3098,7 @@ public class Application {
 
 ## patchAdsInsertionorder
 
-Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body.
+Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3127,11 +3127,11 @@ public class Application {
         PatchAdsInsertionorderRequest req = PatchAdsInsertionorderRequest.builder()
                 .adsInsertionorder(AdsInsertionorder.builder()
                     .createdAt(OffsetDateTime.parse("2021-04-10T06:57:36.611Z"))
-                    .id("ce14625a-9977-4a44-9f4d-00cdefe33b8a")
+                    .id("c5b7b66f-32a4-4799-8ee1-f89d24a09f9a")
                     .metadata(List.of())
                     .name("Barton, Gorczany and Marks")
                     .status(AdsInsertionorderStatus.UNSPECIFIED)
-                    .updatedAt(OffsetDateTime.parse("2021-04-29T08:33:27.934Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-29T08:46:49.568Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3166,7 +3166,7 @@ public class Application {
 
 ## patchAdsKeyword
 
-Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3198,14 +3198,14 @@ public class Application {
                     .bidAmount(1.4326869390904902)
                     .createdAt(OffsetDateTime.parse("2019-02-09T06:31:13.682Z"))
                     .finalUrl("https://focused-utilization.info/")
-                    .id("97d91737-8aa2-4d28-b9c3-00c8999cdbc5")
+                    .id("e0086070-ae6e-4993-95e7-b823574ef5e7")
                     .isNegative(false)
                     .matchType(AdsKeywordPatchMatchType.PHRASE)
                     .metadata(List.of())
                     .qualityScore(10d)
                     .status(AdsKeywordPatchStatus.PAUSED)
                     .text("trail running shoes")
-                    .updatedAt(OffsetDateTime.parse("2020-12-16T21:13:57.317Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-12-17T02:57:20.624Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3240,7 +3240,7 @@ public class Application {
 
 ## patchAdsOrganization
 
-Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3271,13 +3271,13 @@ public class Application {
                     .accountNumber("TgWQyrQXzW")
                     .createdAt(OffsetDateTime.parse("2020-07-23T21:47:11.440Z"))
                     .currency("USD")
-                    .id("6f0a084d-3aa1-41f5-85e9-89dd1bbf056d")
+                    .id("091e2ba7-0aa0-4e2c-8bbd-6214eaa4a9aa")
                     .managers(List.of())
                     .metadata(List.of())
                     .name("Ullrich, Collier and Metz")
                     .status(AdsOrganizationStatus.PROCESSING)
                     .timezone("Pacific/Kanton")
-                    .updatedAt(OffsetDateTime.parse("2026-05-20T20:35:53.480Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-21T18:40:19.999Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3816,7 +3816,7 @@ public class Application {
 
 ## updateAdsAd
 
-Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3852,11 +3852,11 @@ public class Application {
                     .description("Adulescens cursim clam vorago fugiat amitto tardus bibo.")
                     .effectiveStatus(EffectiveStatus.REMOVED)
                     .finalUrl("https://tight-horde.biz")
-                    .id("b80d45ea-79e7-4219-bc91-55243dac6533")
+                    .id("781fcda0-0ac8-4cf6-9b15-145e5f4546ca")
                     .metadata(List.of())
                     .name("Rau, Runolfsson and Leannon")
                     .status(AdsAdStatus.ARCHIVED)
-                    .updatedAt(OffsetDateTime.parse("2024-07-12T04:59:09.735Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-07-12T14:52:54.105Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3891,7 +3891,7 @@ public class Application {
 
 ## updateAdsAsset
 
-Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3924,13 +3924,13 @@ public class Application {
                         "incidunt terga nobis",
                         "talus coma alienus"))
                     .finalUrl("https://distant-rosemary.org/")
-                    .id("2ac2578d-b8ac-49b5-9432-22134e27c5e2")
+                    .id("1a2c5bb3-09b8-4f18-bc7a-5d7df29209dd")
                     .isOrganizationLevel(false)
                     .metadata(List.of())
                     .name("Gibson and Sons")
                     .text("Shop now")
                     .type(AdsAssetType.SITELINK)
-                    .updatedAt(OffsetDateTime.parse("2020-07-11T12:00:39.541Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-07-11T13:03:17.308Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3965,7 +3965,7 @@ public class Application {
 
 ## updateAdsAudience
 
-Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3994,7 +3994,7 @@ public class Application {
         UpdateAdsAudienceRequest req = UpdateAdsAudienceRequest.builder()
                 .adsAudience(AdsAudience.builder()
                     .createdAt(OffsetDateTime.parse("2023-11-10T10:18:59.315Z"))
-                    .id("d6c44bdd-c947-48ce-a39a-e82b8371cd69")
+                    .id("8656bfc3-d904-48a8-9dcd-f9ad552cd391")
                     .isReadOnly(false)
                     .matchRatePercent(32d)
                     .membershipDurationDays(30d)
@@ -4003,7 +4003,7 @@ public class Application {
                     .size(352652d)
                     .status(AdsAudienceStatus.ACTIVE)
                     .type(AdsAudienceType.LOOKALIKE)
-                    .updatedAt(OffsetDateTime.parse("2024-09-20T14:48:20.913Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-09-20T21:33:10.369Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -4038,7 +4038,7 @@ public class Application {
 
 ## updateAdsCampaign
 
-Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4072,18 +4072,18 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-05-21T08:51:41.868Z"))
                     .currency("USD")
                     .effectiveStatus(AdsCampaignEffectiveStatus.NOT_ELIGIBLE)
-                    .endAt(OffsetDateTime.parse("2025-07-10T17:31:36.255Z"))
-                    .id("f6be6923-3cf5-41d9-98c8-8eef6f4f6009")
+                    .endAt(OffsetDateTime.parse("2025-07-11T10:10:02.646Z"))
+                    .id("07c6c9d0-60da-47d1-8790-bbfe8dd76e43")
                     .labels(List.of(
                         "adsuesco"))
                     .metadata(List.of())
                     .name("Davis-Ziemann - Gerhold")
-                    .startAt(OffsetDateTime.parse("2022-07-23T15:29:56.522Z"))
+                    .startAt(OffsetDateTime.parse("2022-07-23T16:25:03.220Z"))
                     .status(AdsCampaignStatus.PROCESSING_FAILED)
                     .targeting(PropertyAdsCampaignTargeting.builder()
                         .build())
                     .totalSpendAmount(2349.8642875347286)
-                    .updatedAt(OffsetDateTime.parse("2026-02-18T01:10:03.482Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-02-18T21:02:07.758Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -4118,7 +4118,7 @@ public class Application {
 
 ## updateAdsConversion
 
-Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4151,14 +4151,14 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-01-11T01:33:27.791Z"))
                     .currency("USD")
                     .defaultValueAmount(61.52031909348443)
-                    .id("0534d694-7ca2-4115-bbe3-29a5b51982f6")
+                    .id("1987e28c-b784-4328-aba8-433a3baf01e8")
                     .metadata(List.of())
                     .name("Phone call")
                     .postClickWindowDays(30d)
                     .postViewWindowDays(1d)
                     .status(AdsConversionStatus.ACTIVE)
                     .type(AdsConversionType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2026-10-23T19:38:18.146Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-24T18:58:19.730Z"))
                     .urlRules(List.of(
                         AdsConversionUrlRule.builder()
                             .matchType(MatchType.CONTAINS)
@@ -4198,7 +4198,7 @@ public class Application {
 
 ## updateAdsCreative
 
-Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
+Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4227,7 +4227,7 @@ public class Application {
         UpdateAdsCreativeRequest req = UpdateAdsCreativeRequest.builder()
                 .adsCreative(AdsCreative.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-17T11:24:51.093Z"))
-                    .id("a5397e0a-7f25-48bf-85da-8f101b095815")
+                    .id("59d9ca90-2912-47ad-9f09-8b208a78b301")
                     .labels(List.of(
                         "ventosus",
                         "in",
@@ -4235,7 +4235,7 @@ public class Application {
                     .metadata(List.of())
                     .name("Sauer, Stiedemann and Bauch")
                     .status(AdsCreativeStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2021-07-09T13:31:44.170Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-09T18:28:09.621Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -4270,7 +4270,7 @@ public class Application {
 
 ## updateAdsGroup
 
-Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4305,17 +4305,17 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2019-08-29T17:59:41.045Z"))
                     .currency("USD")
                     .effectiveStatus(AdsGroupEffectiveStatus.PAUSED)
-                    .endAt(OffsetDateTime.parse("2026-08-19T09:49:40.232Z"))
+                    .endAt(OffsetDateTime.parse("2026-08-20T08:59:45.519Z"))
                     .finalUrl("https://extra-large-fort.info")
-                    .id("ab3182b8-f54a-4e53-8750-0ba05c83eabc")
+                    .id("518ff0b0-e9b7-4164-9390-de93cfc7ada0")
                     .languageLocale("fr-FR")
                     .metadata(List.of())
                     .name("Shanahan, Schumm and Emard")
-                    .startAt(OffsetDateTime.parse("2026-03-01T22:08:48.390Z"))
+                    .startAt(OffsetDateTime.parse("2026-03-02T19:45:50.092Z"))
                     .status(AdsGroupStatus.PROCESSING)
                     .targeting(PropertyAdsGroupTargeting.builder()
                         .build())
-                    .updatedAt(OffsetDateTime.parse("2022-02-01T22:58:09.340Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-02-02T07:02:26.138Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -4350,7 +4350,7 @@ public class Application {
 
 ## updateAdsInsertionorder
 
-Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body.
+Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4379,11 +4379,11 @@ public class Application {
         UpdateAdsInsertionorderRequest req = UpdateAdsInsertionorderRequest.builder()
                 .adsInsertionorder(AdsInsertionorder.builder()
                     .createdAt(OffsetDateTime.parse("2021-04-10T06:57:36.611Z"))
-                    .id("ce14625a-9977-4a44-9f4d-00cdefe33b8a")
+                    .id("c5b7b66f-32a4-4799-8ee1-f89d24a09f9a")
                     .metadata(List.of())
                     .name("Barton, Gorczany and Marks")
                     .status(AdsInsertionorderStatus.UNSPECIFIED)
-                    .updatedAt(OffsetDateTime.parse("2021-04-29T08:33:27.934Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-29T08:46:49.568Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -4418,7 +4418,7 @@ public class Application {
 
 ## updateAdsKeyword
 
-Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4451,13 +4451,13 @@ public class Application {
                     .bidAmount(1.4326869390904902)
                     .createdAt(OffsetDateTime.parse("2019-02-09T06:31:13.682Z"))
                     .finalUrl("https://focused-utilization.info/")
-                    .id("caa75e73-f095-41a9-867c-043934aeb130")
+                    .id("552980ec-9e60-490b-b945-29282b975985")
                     .isNegative(false)
                     .matchType(AdsKeywordMatchType.PHRASE)
                     .metadata(List.of())
                     .qualityScore(10d)
                     .status(AdsKeywordStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2020-12-16T21:13:57.316Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-12-17T02:57:20.623Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -4492,7 +4492,7 @@ public class Application {
 
 ## updateAdsOrganization
 
-Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4523,13 +4523,13 @@ public class Application {
                     .accountNumber("TgWQyrQXzW")
                     .createdAt(OffsetDateTime.parse("2020-07-23T21:47:11.440Z"))
                     .currency("USD")
-                    .id("6f0a084d-3aa1-41f5-85e9-89dd1bbf056d")
+                    .id("091e2ba7-0aa0-4e2c-8bbd-6214eaa4a9aa")
                     .managers(List.of())
                     .metadata(List.of())
                     .name("Ullrich, Collier and Metz")
                     .status(AdsOrganizationStatus.PROCESSING)
                     .timezone("Pacific/Kanton")
-                    .updatedAt(OffsetDateTime.parse("2026-05-20T20:35:53.480Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-21T18:40:19.999Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

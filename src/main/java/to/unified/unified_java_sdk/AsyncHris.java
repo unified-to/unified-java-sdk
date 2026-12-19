@@ -444,7 +444,10 @@ public class AsyncHris {
      * Create an attendance
      * 
      * <p>Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisAttendance.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisAttendance.
      * 
      * @return The async call builder
      */
@@ -456,7 +459,10 @@ public class AsyncHris {
      * Create an attendance
      * 
      * <p>Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisAttendance.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisAttendance.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisAttendanceResponse>} - The async response
@@ -469,7 +475,10 @@ public class AsyncHris {
      * Create an attendance
      * 
      * <p>Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisAttendance.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisAttendance.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -487,7 +496,10 @@ public class AsyncHris {
      * Create a bankaccount
      * 
      * <p>Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisBankaccount.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisBankaccount.
      * 
      * @return The async call builder
      */
@@ -499,7 +511,10 @@ public class AsyncHris {
      * Create a bankaccount
      * 
      * <p>Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisBankaccount.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisBankaccount.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisBankaccountResponse>} - The async response
@@ -512,7 +527,10 @@ public class AsyncHris {
      * Create a bankaccount
      * 
      * <p>Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisBankaccount.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisBankaccount.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -530,7 +548,10 @@ public class AsyncHris {
      * Create a benefit
      * 
      * <p>Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisBenefit.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisBenefit.
      * 
      * @return The async call builder
      */
@@ -542,7 +563,10 @@ public class AsyncHris {
      * Create a benefit
      * 
      * <p>Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisBenefit.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisBenefit.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisBenefitResponse>} - The async response
@@ -555,7 +579,10 @@ public class AsyncHris {
      * Create a benefit
      * 
      * <p>Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisBenefit.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisBenefit.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -573,7 +600,10 @@ public class AsyncHris {
      * Create a company
      * 
      * <p>Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisCompany.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisCompany.
      * 
      * @return The async call builder
      */
@@ -585,7 +615,10 @@ public class AsyncHris {
      * Create a company
      * 
      * <p>Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisCompany.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisCompanyResponse>} - The async response
@@ -598,7 +631,10 @@ public class AsyncHris {
      * Create a company
      * 
      * <p>Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisCompany.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -616,7 +652,10 @@ public class AsyncHris {
      * Create a deduction
      * 
      * <p>Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisDeduction.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDeduction.
      * 
      * @return The async call builder
      */
@@ -628,7 +667,10 @@ public class AsyncHris {
      * Create a deduction
      * 
      * <p>Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisDeduction.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDeduction.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisDeductionResponse>} - The async response
@@ -641,7 +683,10 @@ public class AsyncHris {
      * Create a deduction
      * 
      * <p>Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisDeduction.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDeduction.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -659,7 +704,10 @@ public class AsyncHris {
      * Create a device
      * 
      * <p>Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to
-     * the provider's API. Returns the created HrisDevice.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDevice.
      * 
      * @return The async call builder
      */
@@ -671,7 +719,10 @@ public class AsyncHris {
      * Create a device
      * 
      * <p>Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to
-     * the provider's API. Returns the created HrisDevice.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDevice.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisDeviceResponse>} - The async response
@@ -684,7 +735,10 @@ public class AsyncHris {
      * Create a device
      * 
      * <p>Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to
-     * the provider's API. Returns the created HrisDevice.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDevice.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -702,7 +756,10 @@ public class AsyncHris {
      * Create a document
      * 
      * <p>Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDocument.
      * 
      * @return The async call builder
      */
@@ -714,7 +771,10 @@ public class AsyncHris {
      * Create a document
      * 
      * <p>Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisDocumentResponse>} - The async response
@@ -727,7 +787,10 @@ public class AsyncHris {
      * Create a document
      * 
      * <p>Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -745,7 +808,10 @@ public class AsyncHris {
      * Create an earning
      * 
      * <p>Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisEarning.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisEarning.
      * 
      * @return The async call builder
      */
@@ -757,7 +823,10 @@ public class AsyncHris {
      * Create an earning
      * 
      * <p>Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisEarning.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisEarning.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisEarningResponse>} - The async response
@@ -770,7 +839,10 @@ public class AsyncHris {
      * Create an earning
      * 
      * <p>Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisEarning.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisEarning.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -788,7 +860,10 @@ public class AsyncHris {
      * Create an employee
      * 
      * <p>Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisEmployee.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisEmployee.
      * 
      * @return The async call builder
      */
@@ -800,7 +875,10 @@ public class AsyncHris {
      * Create an employee
      * 
      * <p>Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisEmployee.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisEmployee.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisEmployeeResponse>} - The async response
@@ -813,7 +891,10 @@ public class AsyncHris {
      * Create an employee
      * 
      * <p>Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisEmployee.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisEmployee.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -831,7 +912,10 @@ public class AsyncHris {
      * Create a group
      * 
      * <p>Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to
-     * the provider's API. Returns the created HrisGroup.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisGroup.
      * 
      * @return The async call builder
      */
@@ -843,7 +927,10 @@ public class AsyncHris {
      * Create a group
      * 
      * <p>Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to
-     * the provider's API. Returns the created HrisGroup.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisGroup.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisGroupResponse>} - The async response
@@ -856,7 +943,10 @@ public class AsyncHris {
      * Create a group
      * 
      * <p>Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to
-     * the provider's API. Returns the created HrisGroup.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisGroup.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -874,7 +964,10 @@ public class AsyncHris {
      * Create a job
      * 
      * <p>Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created HrisJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisJob.
      * 
      * @return The async call builder
      */
@@ -886,7 +979,10 @@ public class AsyncHris {
      * Create a job
      * 
      * <p>Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created HrisJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisJob.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisJobResponse>} - The async response
@@ -899,7 +995,10 @@ public class AsyncHris {
      * Create a job
      * 
      * <p>Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created HrisJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisJob.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -917,7 +1016,10 @@ public class AsyncHris {
      * Create a location
      * 
      * <p>Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisLocation.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisLocation.
      * 
      * @return The async call builder
      */
@@ -929,7 +1031,10 @@ public class AsyncHris {
      * Create a location
      * 
      * <p>Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisLocation.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisLocation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisLocationResponse>} - The async response
@@ -942,7 +1047,10 @@ public class AsyncHris {
      * Create a location
      * 
      * <p>Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisLocation.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisLocation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -960,7 +1068,10 @@ public class AsyncHris {
      * Create a taxonomy
      * 
      * <p>Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisTaxonomy.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTaxonomy.
      * 
      * @return The async call builder
      */
@@ -972,7 +1083,10 @@ public class AsyncHris {
      * Create a taxonomy
      * 
      * <p>Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisTaxonomy.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTaxonomy.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisTaxonomyResponse>} - The async response
@@ -985,7 +1099,10 @@ public class AsyncHris {
      * Create a taxonomy
      * 
      * <p>Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisTaxonomy.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTaxonomy.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1003,7 +1120,10 @@ public class AsyncHris {
      * Create a taxwithholding
      * 
      * <p>Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body;
-     * they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTaxwithholding.
      * 
      * @return The async call builder
      */
@@ -1015,7 +1135,10 @@ public class AsyncHris {
      * Create a taxwithholding
      * 
      * <p>Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body;
-     * they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTaxwithholding.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisTaxwithholdingResponse>} - The async response
@@ -1028,7 +1151,10 @@ public class AsyncHris {
      * Create a taxwithholding
      * 
      * <p>Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body;
-     * they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTaxwithholding.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1046,7 +1172,10 @@ public class AsyncHris {
      * Create a timeoff
      * 
      * <p>Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisTimeoff.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTimeoff.
      * 
      * @return The async call builder
      */
@@ -1058,7 +1187,10 @@ public class AsyncHris {
      * Create a timeoff
      * 
      * <p>Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisTimeoff.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTimeoff.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisTimeoffResponse>} - The async response
@@ -1071,7 +1203,10 @@ public class AsyncHris {
      * Create a timeoff
      * 
      * <p>Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisTimeoff.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTimeoff.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1089,7 +1224,10 @@ public class AsyncHris {
      * Create a timeshift
      * 
      * <p>Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisTimeshift.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTimeshift.
      * 
      * @return The async call builder
      */
@@ -1101,7 +1239,10 @@ public class AsyncHris {
      * Create a timeshift
      * 
      * <p>Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisTimeshift.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTimeshift.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisTimeshiftResponse>} - The async response
@@ -1114,7 +1255,10 @@ public class AsyncHris {
      * Create a timeshift
      * 
      * <p>Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisTimeshift.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTimeshift.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3051,7 +3195,8 @@ public class AsyncHris {
      * Update an attendance
      * 
      * <p>Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3063,7 +3208,8 @@ public class AsyncHris {
      * Update an attendance
      * 
      * <p>Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisAttendanceResponse>} - The async response
@@ -3076,7 +3222,8 @@ public class AsyncHris {
      * Update an attendance
      * 
      * <p>Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3094,7 +3241,8 @@ public class AsyncHris {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3106,7 +3254,8 @@ public class AsyncHris {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisBankaccountResponse>} - The async response
@@ -3119,7 +3268,8 @@ public class AsyncHris {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3137,7 +3287,8 @@ public class AsyncHris {
      * Update a benefit
      * 
      * <p>Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3149,7 +3300,8 @@ public class AsyncHris {
      * Update a benefit
      * 
      * <p>Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisBenefitResponse>} - The async response
@@ -3162,7 +3314,8 @@ public class AsyncHris {
      * Update a benefit
      * 
      * <p>Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3180,7 +3333,8 @@ public class AsyncHris {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3192,7 +3346,8 @@ public class AsyncHris {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisCompanyResponse>} - The async response
@@ -3205,7 +3360,8 @@ public class AsyncHris {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3223,7 +3379,8 @@ public class AsyncHris {
      * Update a deduction
      * 
      * <p>Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3235,7 +3392,8 @@ public class AsyncHris {
      * Update a deduction
      * 
      * <p>Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisDeductionResponse>} - The async response
@@ -3248,7 +3406,8 @@ public class AsyncHris {
      * Update a deduction
      * 
      * <p>Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3266,7 +3425,8 @@ public class AsyncHris {
      * Update a device
      * 
      * <p>Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3278,7 +3438,8 @@ public class AsyncHris {
      * Update a device
      * 
      * <p>Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisDeviceResponse>} - The async response
@@ -3291,7 +3452,8 @@ public class AsyncHris {
      * Update a device
      * 
      * <p>Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3309,7 +3471,8 @@ public class AsyncHris {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3321,7 +3484,8 @@ public class AsyncHris {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisDocumentResponse>} - The async response
@@ -3334,7 +3498,8 @@ public class AsyncHris {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3352,7 +3517,8 @@ public class AsyncHris {
      * Update an earning
      * 
      * <p>Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3364,7 +3530,8 @@ public class AsyncHris {
      * Update an earning
      * 
      * <p>Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisEarningResponse>} - The async response
@@ -3377,7 +3544,8 @@ public class AsyncHris {
      * Update an earning
      * 
      * <p>Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3395,7 +3563,8 @@ public class AsyncHris {
      * Update an employee
      * 
      * <p>Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3407,7 +3576,8 @@ public class AsyncHris {
      * Update an employee
      * 
      * <p>Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisEmployeeResponse>} - The async response
@@ -3420,7 +3590,8 @@ public class AsyncHris {
      * Update an employee
      * 
      * <p>Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3438,7 +3609,8 @@ public class AsyncHris {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3450,7 +3622,8 @@ public class AsyncHris {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisGroupResponse>} - The async response
@@ -3463,7 +3636,8 @@ public class AsyncHris {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3481,7 +3655,8 @@ public class AsyncHris {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3493,7 +3668,8 @@ public class AsyncHris {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisJobResponse>} - The async response
@@ -3506,7 +3682,8 @@ public class AsyncHris {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3524,7 +3701,8 @@ public class AsyncHris {
      * Update a location
      * 
      * <p>Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3536,7 +3714,8 @@ public class AsyncHris {
      * Update a location
      * 
      * <p>Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisLocationResponse>} - The async response
@@ -3549,7 +3728,8 @@ public class AsyncHris {
      * Update a location
      * 
      * <p>Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3567,7 +3747,8 @@ public class AsyncHris {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3579,7 +3760,8 @@ public class AsyncHris {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisTaxonomyResponse>} - The async response
@@ -3592,7 +3774,8 @@ public class AsyncHris {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3610,7 +3793,8 @@ public class AsyncHris {
      * Update a taxwithholding
      * 
      * <p>Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3622,7 +3806,8 @@ public class AsyncHris {
      * Update a taxwithholding
      * 
      * <p>Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisTaxwithholdingResponse>} - The async response
@@ -3635,7 +3820,8 @@ public class AsyncHris {
      * Update a taxwithholding
      * 
      * <p>Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3653,7 +3839,8 @@ public class AsyncHris {
      * Update a timeoff
      * 
      * <p>Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3665,7 +3852,8 @@ public class AsyncHris {
      * Update a timeoff
      * 
      * <p>Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisTimeoffResponse>} - The async response
@@ -3678,7 +3866,8 @@ public class AsyncHris {
      * Update a timeoff
      * 
      * <p>Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3696,7 +3885,8 @@ public class AsyncHris {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -3708,7 +3898,8 @@ public class AsyncHris {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisTimeshiftResponse>} - The async response
@@ -3721,7 +3912,8 @@ public class AsyncHris {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4379,7 +4571,8 @@ public class AsyncHris {
      * Update an attendance
      * 
      * <p>Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4391,7 +4584,8 @@ public class AsyncHris {
      * Update an attendance
      * 
      * <p>Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisAttendanceResponse>} - The async response
@@ -4404,7 +4598,8 @@ public class AsyncHris {
      * Update an attendance
      * 
      * <p>Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4422,7 +4617,8 @@ public class AsyncHris {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4434,7 +4630,8 @@ public class AsyncHris {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisBankaccountResponse>} - The async response
@@ -4447,7 +4644,8 @@ public class AsyncHris {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4465,7 +4663,8 @@ public class AsyncHris {
      * Update a benefit
      * 
      * <p>Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4477,7 +4676,8 @@ public class AsyncHris {
      * Update a benefit
      * 
      * <p>Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisBenefitResponse>} - The async response
@@ -4490,7 +4690,8 @@ public class AsyncHris {
      * Update a benefit
      * 
      * <p>Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4508,7 +4709,8 @@ public class AsyncHris {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4520,7 +4722,8 @@ public class AsyncHris {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisCompanyResponse>} - The async response
@@ -4533,7 +4736,8 @@ public class AsyncHris {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4551,7 +4755,8 @@ public class AsyncHris {
      * Update a deduction
      * 
      * <p>Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4563,7 +4768,8 @@ public class AsyncHris {
      * Update a deduction
      * 
      * <p>Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisDeductionResponse>} - The async response
@@ -4576,7 +4782,8 @@ public class AsyncHris {
      * Update a deduction
      * 
      * <p>Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4594,7 +4801,8 @@ public class AsyncHris {
      * Update a device
      * 
      * <p>Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4606,7 +4814,8 @@ public class AsyncHris {
      * Update a device
      * 
      * <p>Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisDeviceResponse>} - The async response
@@ -4619,7 +4828,8 @@ public class AsyncHris {
      * Update a device
      * 
      * <p>Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4637,7 +4847,8 @@ public class AsyncHris {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4649,7 +4860,8 @@ public class AsyncHris {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisDocumentResponse>} - The async response
@@ -4662,7 +4874,8 @@ public class AsyncHris {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4680,7 +4893,8 @@ public class AsyncHris {
      * Update an earning
      * 
      * <p>Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4692,7 +4906,8 @@ public class AsyncHris {
      * Update an earning
      * 
      * <p>Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisEarningResponse>} - The async response
@@ -4705,7 +4920,8 @@ public class AsyncHris {
      * Update an earning
      * 
      * <p>Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4723,7 +4939,8 @@ public class AsyncHris {
      * Update an employee
      * 
      * <p>Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4735,7 +4952,8 @@ public class AsyncHris {
      * Update an employee
      * 
      * <p>Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisEmployeeResponse>} - The async response
@@ -4748,7 +4966,8 @@ public class AsyncHris {
      * Update an employee
      * 
      * <p>Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4766,7 +4985,8 @@ public class AsyncHris {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4778,7 +4998,8 @@ public class AsyncHris {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisGroupResponse>} - The async response
@@ -4791,7 +5012,8 @@ public class AsyncHris {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4809,7 +5031,8 @@ public class AsyncHris {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4821,7 +5044,8 @@ public class AsyncHris {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisJobResponse>} - The async response
@@ -4834,7 +5058,8 @@ public class AsyncHris {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4852,7 +5077,8 @@ public class AsyncHris {
      * Update a location
      * 
      * <p>Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4864,7 +5090,8 @@ public class AsyncHris {
      * Update a location
      * 
      * <p>Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisLocationResponse>} - The async response
@@ -4877,7 +5104,8 @@ public class AsyncHris {
      * Update a location
      * 
      * <p>Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4895,7 +5123,8 @@ public class AsyncHris {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4907,7 +5136,8 @@ public class AsyncHris {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisTaxonomyResponse>} - The async response
@@ -4920,7 +5150,8 @@ public class AsyncHris {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4938,7 +5169,8 @@ public class AsyncHris {
      * Update a taxwithholding
      * 
      * <p>Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4950,7 +5182,8 @@ public class AsyncHris {
      * Update a taxwithholding
      * 
      * <p>Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisTaxwithholdingResponse>} - The async response
@@ -4963,7 +5196,8 @@ public class AsyncHris {
      * Update a taxwithholding
      * 
      * <p>Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4981,7 +5215,8 @@ public class AsyncHris {
      * Update a timeoff
      * 
      * <p>Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4993,7 +5228,8 @@ public class AsyncHris {
      * Update a timeoff
      * 
      * <p>Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisTimeoffResponse>} - The async response
@@ -5006,7 +5242,8 @@ public class AsyncHris {
      * Update a timeoff
      * 
      * <p>Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -5024,7 +5261,8 @@ public class AsyncHris {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -5036,7 +5274,8 @@ public class AsyncHris {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisTimeshiftResponse>} - The async response
@@ -5049,7 +5288,8 @@ public class AsyncHris {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

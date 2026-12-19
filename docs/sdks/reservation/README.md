@@ -19,7 +19,7 @@
 
 ## createCommerceReservation
 
-Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Returns the created CommerceReservation.
+Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReservation.
 
 ### Example Usage
 
@@ -52,13 +52,13 @@ public class Application {
                     .guestEmail("alford.schiller@icloud.com")
                     .guestName("Alford Schiller")
                     .guestPhone("(849) 626-2062")
-                    .id("b01fce8f-ca66-4f72-a93c-c075592b8cc0")
+                    .id("ae50c740-cca2-464a-91bc-dc039bc858af")
                     .metadata(List.of())
                     .notes("Despecto stultus calculus.")
                     .size(10d)
                     .startAt(OffsetDateTime.parse("2021-12-18T00:40:25.125Z"))
                     .status(CommerceReservationStatus.PENDING)
-                    .updatedAt(OffsetDateTime.parse("2023-01-16T11:50:14.822Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-01-16T17:06:46.158Z"))
                     .url("https://wee-tuba.biz/")
                     .build())
                 .connectionId("<id>")
@@ -93,7 +93,7 @@ public class Application {
 
 ## createPropertyReservation
 
-Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Returns the created PropertyReservation.
+Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyReservation.
 
 ### Example Usage
 
@@ -132,7 +132,7 @@ public class Application {
                     .guestEmail("mariam.metz@hotmail.com")
                     .guestName("Mariam Metz")
                     .guests(6d)
-                    .id("910bd203-5d4e-49da-955e-95dfbfdb2a85")
+                    .id("9507cb24-b636-409e-aef0-1901fc34e972")
                     .lineItems(List.of(
                         PropertyLineitem.builder()
                             .amount(1980d)
@@ -168,7 +168,7 @@ public class Application {
                     .startAt(OffsetDateTime.parse("2022-09-25T17:17:08.838Z"))
                     .status(PropertyReservationStatus.PENDING)
                     .totalAmount(2181.6)
-                    .updatedAt(OffsetDateTime.parse("2022-11-21T12:10:17.155Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-11-21T14:40:44.662Z"))
                     .webUrl("https://winged-lox.name/")
                     .build())
                 .connectionId("<id>")
@@ -433,7 +433,7 @@ public class Application {
 
 ## patchCommerceReservation
 
-Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -466,13 +466,13 @@ public class Application {
                     .guestEmail("alford.schiller@icloud.com")
                     .guestName("Alford Schiller")
                     .guestPhone("(849) 626-2062")
-                    .id("767f3b42-67c5-4dbc-bf29-478203be7c7d")
+                    .id("c82e33bb-c92c-48f1-a2d5-cce965c8b5f6")
                     .metadata(List.of())
                     .notes("Despecto stultus calculus.")
                     .size(10d)
                     .startAt(OffsetDateTime.parse("2021-12-18T00:40:25.125Z"))
                     .status(CommerceReservationStatus.PENDING)
-                    .updatedAt(OffsetDateTime.parse("2023-01-16T11:50:14.824Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-01-16T17:06:46.159Z"))
                     .url("https://wee-tuba.biz/")
                     .build())
                 .connectionId("<id>")
@@ -508,7 +508,7 @@ public class Application {
 
 ## patchPropertyReservation
 
-Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -547,7 +547,7 @@ public class Application {
                     .guestEmail("mariam.metz@hotmail.com")
                     .guestName("Mariam Metz")
                     .guests(6d)
-                    .id("9889a11a-6301-43c4-9f65-985e43fdb21b")
+                    .id("cc9441f9-3f62-4d55-ba5e-b4e243031936")
                     .lineItems(List.of(
                         PropertyLineitem.builder()
                             .amount(1980d)
@@ -583,7 +583,7 @@ public class Application {
                     .startAt(OffsetDateTime.parse("2022-09-25T17:17:08.838Z"))
                     .status(PropertyReservationStatus.PENDING)
                     .totalAmount(2181.6)
-                    .updatedAt(OffsetDateTime.parse("2022-11-21T12:10:17.157Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-11-21T14:40:44.664Z"))
                     .webUrl("https://winged-lox.name/")
                     .build())
                 .connectionId("<id>")
@@ -731,7 +731,7 @@ public class Application {
 
 ## updateCommerceReservation
 
-Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -764,13 +764,13 @@ public class Application {
                     .guestEmail("alford.schiller@icloud.com")
                     .guestName("Alford Schiller")
                     .guestPhone("(849) 626-2062")
-                    .id("767f3b42-67c5-4dbc-bf29-478203be7c7d")
+                    .id("c82e33bb-c92c-48f1-a2d5-cce965c8b5f6")
                     .metadata(List.of())
                     .notes("Despecto stultus calculus.")
                     .size(10d)
                     .startAt(OffsetDateTime.parse("2021-12-18T00:40:25.125Z"))
                     .status(CommerceReservationStatus.PENDING)
-                    .updatedAt(OffsetDateTime.parse("2023-01-16T11:50:14.824Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-01-16T17:06:46.159Z"))
                     .url("https://wee-tuba.biz/")
                     .build())
                 .connectionId("<id>")
@@ -806,7 +806,7 @@ public class Application {
 
 ## updatePropertyReservation
 
-Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -845,7 +845,7 @@ public class Application {
                     .guestEmail("mariam.metz@hotmail.com")
                     .guestName("Mariam Metz")
                     .guests(6d)
-                    .id("9889a11a-6301-43c4-9f65-985e43fdb21b")
+                    .id("cc9441f9-3f62-4d55-ba5e-b4e243031936")
                     .lineItems(List.of(
                         PropertyLineitem.builder()
                             .amount(1980d)
@@ -881,7 +881,7 @@ public class Application {
                     .startAt(OffsetDateTime.parse("2022-09-25T17:17:08.838Z"))
                     .status(PropertyReservationStatus.PENDING)
                     .totalAmount(2181.6)
-                    .updatedAt(OffsetDateTime.parse("2022-11-21T12:10:17.157Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-11-21T14:40:44.664Z"))
                     .webUrl("https://winged-lox.name/")
                     .build())
                 .connectionId("<id>")

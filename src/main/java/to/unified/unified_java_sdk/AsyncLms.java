@@ -204,7 +204,10 @@ public class AsyncLms {
      * Create an activity
      * 
      * <p>Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped
-     * to the provider's API. Returns the created LmsActivity.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsActivity.
      * 
      * @return The async call builder
      */
@@ -216,7 +219,10 @@ public class AsyncLms {
      * Create an activity
      * 
      * <p>Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped
-     * to the provider's API. Returns the created LmsActivity.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsActivity.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateLmsActivityResponse>} - The async response
@@ -229,7 +235,10 @@ public class AsyncLms {
      * Create an activity
      * 
      * <p>Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped
-     * to the provider's API. Returns the created LmsActivity.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsActivity.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -247,7 +256,10 @@ public class AsyncLms {
      * Create a class
      * 
      * <p>Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the
-     * provider's API. Returns the created LmsClass.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsClass.
      * 
      * @return The async call builder
      */
@@ -259,7 +271,10 @@ public class AsyncLms {
      * Create a class
      * 
      * <p>Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the
-     * provider's API. Returns the created LmsClass.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsClass.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateLmsClassResponse>} - The async response
@@ -272,7 +287,10 @@ public class AsyncLms {
      * Create a class
      * 
      * <p>Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the
-     * provider's API. Returns the created LmsClass.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsClass.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -290,7 +308,10 @@ public class AsyncLms {
      * Create a collection
      * 
      * <p>Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are
-     * mapped to the provider's API. Returns the created LmsCollection.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsCollection.
      * 
      * @return The async call builder
      */
@@ -302,7 +323,10 @@ public class AsyncLms {
      * Create a collection
      * 
      * <p>Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are
-     * mapped to the provider's API. Returns the created LmsCollection.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsCollection.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateLmsCollectionResponse>} - The async response
@@ -315,7 +339,10 @@ public class AsyncLms {
      * Create a collection
      * 
      * <p>Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are
-     * mapped to the provider's API. Returns the created LmsCollection.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsCollection.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -333,7 +360,10 @@ public class AsyncLms {
      * Create a content
      * 
      * <p>Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to
-     * the provider's API. Returns the created LmsContent.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsContent.
      * 
      * @return The async call builder
      */
@@ -345,7 +375,10 @@ public class AsyncLms {
      * Create a content
      * 
      * <p>Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to
-     * the provider's API. Returns the created LmsContent.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsContent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateLmsContentResponse>} - The async response
@@ -358,7 +391,10 @@ public class AsyncLms {
      * Create a content
      * 
      * <p>Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to
-     * the provider's API. Returns the created LmsContent.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsContent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -376,7 +412,10 @@ public class AsyncLms {
      * Create a course
      * 
      * <p>Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to
-     * the provider's API. Returns the created LmsCourse.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsCourse.
      * 
      * @return The async call builder
      */
@@ -388,7 +427,10 @@ public class AsyncLms {
      * Create a course
      * 
      * <p>Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to
-     * the provider's API. Returns the created LmsCourse.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsCourse.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateLmsCourseResponse>} - The async response
@@ -401,7 +443,10 @@ public class AsyncLms {
      * Create a course
      * 
      * <p>Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to
-     * the provider's API. Returns the created LmsCourse.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsCourse.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -419,7 +464,10 @@ public class AsyncLms {
      * Create an instructor
      * 
      * <p>Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are
-     * mapped to the provider's API. Returns the created LmsInstructor.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsInstructor.
      * 
      * @return The async call builder
      */
@@ -431,7 +479,10 @@ public class AsyncLms {
      * Create an instructor
      * 
      * <p>Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are
-     * mapped to the provider's API. Returns the created LmsInstructor.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsInstructor.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateLmsInstructorResponse>} - The async response
@@ -444,7 +495,10 @@ public class AsyncLms {
      * Create an instructor
      * 
      * <p>Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are
-     * mapped to the provider's API. Returns the created LmsInstructor.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsInstructor.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -462,7 +516,10 @@ public class AsyncLms {
      * Create a student
      * 
      * <p>Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to
-     * the provider's API. Returns the created LmsStudent.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsStudent.
      * 
      * @return The async call builder
      */
@@ -474,7 +531,10 @@ public class AsyncLms {
      * Create a student
      * 
      * <p>Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to
-     * the provider's API. Returns the created LmsStudent.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsStudent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateLmsStudentResponse>} - The async response
@@ -487,7 +547,10 @@ public class AsyncLms {
      * Create a student
      * 
      * <p>Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to
-     * the provider's API. Returns the created LmsStudent.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created LmsStudent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1212,7 +1275,8 @@ public class AsyncLms {
      * Update an activity
      * 
      * <p>Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1224,7 +1288,8 @@ public class AsyncLms {
      * Update an activity
      * 
      * <p>Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchLmsActivityResponse>} - The async response
@@ -1237,7 +1302,8 @@ public class AsyncLms {
      * Update an activity
      * 
      * <p>Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1255,7 +1321,8 @@ public class AsyncLms {
      * Update a class
      * 
      * <p>Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1267,7 +1334,8 @@ public class AsyncLms {
      * Update a class
      * 
      * <p>Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchLmsClassResponse>} - The async response
@@ -1280,7 +1348,8 @@ public class AsyncLms {
      * Update a class
      * 
      * <p>Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1298,7 +1367,8 @@ public class AsyncLms {
      * Update a collection
      * 
      * <p>Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1310,7 +1380,8 @@ public class AsyncLms {
      * Update a collection
      * 
      * <p>Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchLmsCollectionResponse>} - The async response
@@ -1323,7 +1394,8 @@ public class AsyncLms {
      * Update a collection
      * 
      * <p>Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1341,7 +1413,8 @@ public class AsyncLms {
      * Update a content
      * 
      * <p>Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1353,7 +1426,8 @@ public class AsyncLms {
      * Update a content
      * 
      * <p>Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchLmsContentResponse>} - The async response
@@ -1366,7 +1440,8 @@ public class AsyncLms {
      * Update a content
      * 
      * <p>Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1384,7 +1459,8 @@ public class AsyncLms {
      * Update a course
      * 
      * <p>Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1396,7 +1472,8 @@ public class AsyncLms {
      * Update a course
      * 
      * <p>Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchLmsCourseResponse>} - The async response
@@ -1409,7 +1486,8 @@ public class AsyncLms {
      * Update a course
      * 
      * <p>Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1427,7 +1505,8 @@ public class AsyncLms {
      * Update an instructor
      * 
      * <p>Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1439,7 +1518,8 @@ public class AsyncLms {
      * Update an instructor
      * 
      * <p>Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchLmsInstructorResponse>} - The async response
@@ -1452,7 +1532,8 @@ public class AsyncLms {
      * Update an instructor
      * 
      * <p>Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1470,7 +1551,8 @@ public class AsyncLms {
      * Update a student
      * 
      * <p>Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1482,7 +1564,8 @@ public class AsyncLms {
      * Update a student
      * 
      * <p>Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchLmsStudentResponse>} - The async response
@@ -1495,7 +1578,8 @@ public class AsyncLms {
      * Update a student
      * 
      * <p>Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1793,7 +1877,8 @@ public class AsyncLms {
      * Update an activity
      * 
      * <p>Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1805,7 +1890,8 @@ public class AsyncLms {
      * Update an activity
      * 
      * <p>Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateLmsActivityResponse>} - The async response
@@ -1818,7 +1904,8 @@ public class AsyncLms {
      * Update an activity
      * 
      * <p>Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1836,7 +1923,8 @@ public class AsyncLms {
      * Update a class
      * 
      * <p>Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1848,7 +1936,8 @@ public class AsyncLms {
      * Update a class
      * 
      * <p>Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateLmsClassResponse>} - The async response
@@ -1861,7 +1950,8 @@ public class AsyncLms {
      * Update a class
      * 
      * <p>Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1879,7 +1969,8 @@ public class AsyncLms {
      * Update a collection
      * 
      * <p>Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1891,7 +1982,8 @@ public class AsyncLms {
      * Update a collection
      * 
      * <p>Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateLmsCollectionResponse>} - The async response
@@ -1904,7 +1996,8 @@ public class AsyncLms {
      * Update a collection
      * 
      * <p>Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1922,7 +2015,8 @@ public class AsyncLms {
      * Update a content
      * 
      * <p>Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1934,7 +2028,8 @@ public class AsyncLms {
      * Update a content
      * 
      * <p>Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateLmsContentResponse>} - The async response
@@ -1947,7 +2042,8 @@ public class AsyncLms {
      * Update a content
      * 
      * <p>Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1965,7 +2061,8 @@ public class AsyncLms {
      * Update a course
      * 
      * <p>Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1977,7 +2074,8 @@ public class AsyncLms {
      * Update a course
      * 
      * <p>Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateLmsCourseResponse>} - The async response
@@ -1990,7 +2088,8 @@ public class AsyncLms {
      * Update a course
      * 
      * <p>Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2008,7 +2107,8 @@ public class AsyncLms {
      * Update an instructor
      * 
      * <p>Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -2020,7 +2120,8 @@ public class AsyncLms {
      * Update an instructor
      * 
      * <p>Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateLmsInstructorResponse>} - The async response
@@ -2033,7 +2134,8 @@ public class AsyncLms {
      * Update an instructor
      * 
      * <p>Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2051,7 +2153,8 @@ public class AsyncLms {
      * Update a student
      * 
      * <p>Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -2063,7 +2166,8 @@ public class AsyncLms {
      * Update a student
      * 
      * <p>Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateLmsStudentResponse>} - The async response
@@ -2076,7 +2180,8 @@ public class AsyncLms {
      * Update a student
      * 
      * <p>Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -84,7 +84,10 @@ public class AsyncJob {
      * Create a job
      * 
      * <p>Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created AtsJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsJob.
      * 
      * @return The async call builder
      */
@@ -96,7 +99,10 @@ public class AsyncJob {
      * Create a job
      * 
      * <p>Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created AtsJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsJob.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAtsJobResponse>} - The async response
@@ -109,7 +115,10 @@ public class AsyncJob {
      * Create a job
      * 
      * <p>Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created AtsJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsJob.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -127,7 +136,10 @@ public class AsyncJob {
      * Create a job
      * 
      * <p>Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created HrisJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisJob.
      * 
      * @return The async call builder
      */
@@ -139,7 +151,10 @@ public class AsyncJob {
      * Create a job
      * 
      * <p>Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created HrisJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisJob.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisJobResponse>} - The async response
@@ -152,7 +167,10 @@ public class AsyncJob {
      * Create a job
      * 
      * <p>Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created HrisJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisJob.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -372,7 +390,8 @@ public class AsyncJob {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -384,7 +403,8 @@ public class AsyncJob {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAtsJobResponse>} - The async response
@@ -397,7 +417,8 @@ public class AsyncJob {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -415,7 +436,8 @@ public class AsyncJob {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -427,7 +449,8 @@ public class AsyncJob {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisJobResponse>} - The async response
@@ -440,7 +463,8 @@ public class AsyncJob {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -538,7 +562,8 @@ public class AsyncJob {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -550,7 +575,8 @@ public class AsyncJob {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAtsJobResponse>} - The async response
@@ -563,7 +589,8 @@ public class AsyncJob {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -581,7 +608,8 @@ public class AsyncJob {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -593,7 +621,8 @@ public class AsyncJob {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisJobResponse>} - The async response
@@ -606,7 +635,8 @@ public class AsyncJob {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -374,7 +374,10 @@ public class Property {
      * Create a property
      * 
      * <p>Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they
-     * are mapped to the provider's API. Returns the created AnalyticsProperty.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AnalyticsProperty.
      * 
      * @return The call builder
      */
@@ -386,7 +389,10 @@ public class Property {
      * Create a property
      * 
      * <p>Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they
-     * are mapped to the provider's API. Returns the created AnalyticsProperty.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AnalyticsProperty.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -400,7 +406,10 @@ public class Property {
      * Create a property
      * 
      * <p>Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they
-     * are mapped to the provider's API. Returns the created AnalyticsProperty.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AnalyticsProperty.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -417,7 +426,10 @@ public class Property {
      * Create a building
      * 
      * <p>Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they
-     * are mapped to the provider's API. Returns the created PropertyBuilding.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyBuilding.
      * 
      * @return The call builder
      */
@@ -429,7 +441,10 @@ public class Property {
      * Create a building
      * 
      * <p>Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they
-     * are mapped to the provider's API. Returns the created PropertyBuilding.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyBuilding.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -443,7 +458,10 @@ public class Property {
      * Create a building
      * 
      * <p>Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they
-     * are mapped to the provider's API. Returns the created PropertyBuilding.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyBuilding.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -460,7 +478,10 @@ public class Property {
      * Create a charge
      * 
      * <p>Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyCharge.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyCharge.
      * 
      * @return The call builder
      */
@@ -472,7 +493,10 @@ public class Property {
      * Create a charge
      * 
      * <p>Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyCharge.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyCharge.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -486,7 +510,10 @@ public class Property {
      * Create a charge
      * 
      * <p>Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyCharge.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyCharge.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -503,7 +530,10 @@ public class Property {
      * Create a conversation
      * 
      * <p>Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body;
-     * they are mapped to the provider's API. Returns the created PropertyConversation.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyConversation.
      * 
      * @return The call builder
      */
@@ -515,7 +545,10 @@ public class Property {
      * Create a conversation
      * 
      * <p>Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body;
-     * they are mapped to the provider's API. Returns the created PropertyConversation.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyConversation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -529,7 +562,10 @@ public class Property {
      * Create a conversation
      * 
      * <p>Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body;
-     * they are mapped to the provider's API. Returns the created PropertyConversation.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyConversation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -546,7 +582,10 @@ public class Property {
      * Create a guest
      * 
      * <p>Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyGuest.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyGuest.
      * 
      * @return The call builder
      */
@@ -558,7 +597,10 @@ public class Property {
      * Create a guest
      * 
      * <p>Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyGuest.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyGuest.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -572,7 +614,10 @@ public class Property {
      * Create a guest
      * 
      * <p>Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyGuest.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyGuest.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -589,7 +634,10 @@ public class Property {
      * Create a lease
      * 
      * <p>Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyLease.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyLease.
      * 
      * @return The call builder
      */
@@ -601,7 +649,10 @@ public class Property {
      * Create a lease
      * 
      * <p>Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyLease.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyLease.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -615,7 +666,10 @@ public class Property {
      * Create a lease
      * 
      * <p>Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyLease.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyLease.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -632,7 +686,10 @@ public class Property {
      * Create a listing
      * 
      * <p>Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyListing.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyListing.
      * 
      * @return The call builder
      */
@@ -644,7 +701,10 @@ public class Property {
      * Create a listing
      * 
      * <p>Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyListing.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyListing.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -658,7 +718,10 @@ public class Property {
      * Create a listing
      * 
      * <p>Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyListing.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyListing.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -675,7 +738,10 @@ public class Property {
      * Create a payment
      * 
      * <p>Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyPayment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyPayment.
      * 
      * @return The call builder
      */
@@ -687,7 +753,10 @@ public class Property {
      * Create a payment
      * 
      * <p>Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyPayment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyPayment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -701,7 +770,10 @@ public class Property {
      * Create a payment
      * 
      * <p>Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyPayment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyPayment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -718,7 +790,10 @@ public class Property {
      * Create a prospect
      * 
      * <p>Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they
-     * are mapped to the provider's API. Returns the created PropertyProspect.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyProspect.
      * 
      * @return The call builder
      */
@@ -730,7 +805,10 @@ public class Property {
      * Create a prospect
      * 
      * <p>Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they
-     * are mapped to the provider's API. Returns the created PropertyProspect.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyProspect.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -744,7 +822,10 @@ public class Property {
      * Create a prospect
      * 
      * <p>Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they
-     * are mapped to the provider's API. Returns the created PropertyProspect.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyProspect.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -761,7 +842,10 @@ public class Property {
      * Create a quote
      * 
      * <p>Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyQuote.
      * 
      * @return The call builder
      */
@@ -773,7 +857,10 @@ public class Property {
      * Create a quote
      * 
      * <p>Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -787,7 +874,10 @@ public class Property {
      * Create a quote
      * 
      * <p>Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -804,7 +894,10 @@ public class Property {
      * Create a reservation
      * 
      * <p>Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body;
-     * they are mapped to the provider's API. Returns the created PropertyReservation.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyReservation.
      * 
      * @return The call builder
      */
@@ -816,7 +909,10 @@ public class Property {
      * Create a reservation
      * 
      * <p>Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body;
-     * they are mapped to the provider's API. Returns the created PropertyReservation.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyReservation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -830,7 +926,10 @@ public class Property {
      * Create a reservation
      * 
      * <p>Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body;
-     * they are mapped to the provider's API. Returns the created PropertyReservation.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyReservation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -847,7 +946,10 @@ public class Property {
      * Create a resident
      * 
      * <p>Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they
-     * are mapped to the provider's API. Returns the created PropertyResident.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyResident.
      * 
      * @return The call builder
      */
@@ -859,7 +961,10 @@ public class Property {
      * Create a resident
      * 
      * <p>Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they
-     * are mapped to the provider's API. Returns the created PropertyResident.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyResident.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -873,7 +978,10 @@ public class Property {
      * Create a resident
      * 
      * <p>Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they
-     * are mapped to the provider's API. Returns the created PropertyResident.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyResident.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -890,7 +998,10 @@ public class Property {
      * Create an unit
      * 
      * <p>Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped
-     * to the provider's API. Returns the created PropertyUnit.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyUnit.
      * 
      * @return The call builder
      */
@@ -902,7 +1013,10 @@ public class Property {
      * Create an unit
      * 
      * <p>Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped
-     * to the provider's API. Returns the created PropertyUnit.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyUnit.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -916,7 +1030,10 @@ public class Property {
      * Create an unit
      * 
      * <p>Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped
-     * to the provider's API. Returns the created PropertyUnit.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyUnit.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -933,7 +1050,10 @@ public class Property {
      * Create a workorder
      * 
      * <p>Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they
-     * are mapped to the provider's API. Returns the created PropertyWorkorder.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyWorkorder.
      * 
      * @return The call builder
      */
@@ -945,7 +1065,10 @@ public class Property {
      * Create a workorder
      * 
      * <p>Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they
-     * are mapped to the provider's API. Returns the created PropertyWorkorder.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyWorkorder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -959,7 +1082,10 @@ public class Property {
      * Create a workorder
      * 
      * <p>Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they
-     * are mapped to the provider's API. Returns the created PropertyWorkorder.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyWorkorder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2650,7 +2776,8 @@ public class Property {
      * Update a property
      * 
      * <p>Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2662,7 +2789,8 @@ public class Property {
      * Update a property
      * 
      * <p>Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2676,7 +2804,8 @@ public class Property {
      * Update a property
      * 
      * <p>Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2693,7 +2822,8 @@ public class Property {
      * Update a building
      * 
      * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2705,7 +2835,8 @@ public class Property {
      * Update a building
      * 
      * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2719,7 +2850,8 @@ public class Property {
      * Update a building
      * 
      * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2736,7 +2868,8 @@ public class Property {
      * Update a charge
      * 
      * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2748,7 +2881,8 @@ public class Property {
      * Update a charge
      * 
      * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2762,7 +2896,8 @@ public class Property {
      * Update a charge
      * 
      * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2779,7 +2914,8 @@ public class Property {
      * Update a guest
      * 
      * <p>Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2791,7 +2927,8 @@ public class Property {
      * Update a guest
      * 
      * <p>Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2805,7 +2942,8 @@ public class Property {
      * Update a guest
      * 
      * <p>Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2822,7 +2960,8 @@ public class Property {
      * Update a lease
      * 
      * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2834,7 +2973,8 @@ public class Property {
      * Update a lease
      * 
      * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2848,7 +2988,8 @@ public class Property {
      * Update a lease
      * 
      * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2865,7 +3006,8 @@ public class Property {
      * Update a listing
      * 
      * <p>Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2877,7 +3019,8 @@ public class Property {
      * Update a listing
      * 
      * <p>Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2891,7 +3034,8 @@ public class Property {
      * Update a listing
      * 
      * <p>Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2908,7 +3052,8 @@ public class Property {
      * Update a payment
      * 
      * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2920,7 +3065,8 @@ public class Property {
      * Update a payment
      * 
      * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2934,7 +3080,8 @@ public class Property {
      * Update a payment
      * 
      * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2951,7 +3098,8 @@ public class Property {
      * Update a prospect
      * 
      * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2963,7 +3111,8 @@ public class Property {
      * Update a prospect
      * 
      * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2977,7 +3126,8 @@ public class Property {
      * Update a prospect
      * 
      * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2994,7 +3144,8 @@ public class Property {
      * Update a reservation
      * 
      * <p>Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3006,7 +3157,8 @@ public class Property {
      * Update a reservation
      * 
      * <p>Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3020,7 +3172,8 @@ public class Property {
      * Update a reservation
      * 
      * <p>Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3037,7 +3190,8 @@ public class Property {
      * Update a resident
      * 
      * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3049,7 +3203,8 @@ public class Property {
      * Update a resident
      * 
      * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3063,7 +3218,8 @@ public class Property {
      * Update a resident
      * 
      * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3080,7 +3236,8 @@ public class Property {
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3092,7 +3249,8 @@ public class Property {
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3106,7 +3264,8 @@ public class Property {
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3123,7 +3282,8 @@ public class Property {
      * Update an unit
      * 
      * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3135,7 +3295,8 @@ public class Property {
      * Update an unit
      * 
      * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3149,7 +3310,8 @@ public class Property {
      * Update an unit
      * 
      * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3166,7 +3328,8 @@ public class Property {
      * Update a workorder
      * 
      * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3178,7 +3341,8 @@ public class Property {
      * Update a workorder
      * 
      * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3192,7 +3356,8 @@ public class Property {
      * Update a workorder
      * 
      * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3689,7 +3854,8 @@ public class Property {
      * Update a property
      * 
      * <p>Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3701,7 +3867,8 @@ public class Property {
      * Update a property
      * 
      * <p>Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3715,7 +3882,8 @@ public class Property {
      * Update a property
      * 
      * <p>Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3732,7 +3900,8 @@ public class Property {
      * Update a building
      * 
      * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3744,7 +3913,8 @@ public class Property {
      * Update a building
      * 
      * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3758,7 +3928,8 @@ public class Property {
      * Update a building
      * 
      * <p>Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3775,7 +3946,8 @@ public class Property {
      * Update a charge
      * 
      * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3787,7 +3959,8 @@ public class Property {
      * Update a charge
      * 
      * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3801,7 +3974,8 @@ public class Property {
      * Update a charge
      * 
      * <p>Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3818,7 +3992,8 @@ public class Property {
      * Update a guest
      * 
      * <p>Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3830,7 +4005,8 @@ public class Property {
      * Update a guest
      * 
      * <p>Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3844,7 +4020,8 @@ public class Property {
      * Update a guest
      * 
      * <p>Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3861,7 +4038,8 @@ public class Property {
      * Update a lease
      * 
      * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3873,7 +4051,8 @@ public class Property {
      * Update a lease
      * 
      * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3887,7 +4066,8 @@ public class Property {
      * Update a lease
      * 
      * <p>Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3904,7 +4084,8 @@ public class Property {
      * Update a listing
      * 
      * <p>Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3916,7 +4097,8 @@ public class Property {
      * Update a listing
      * 
      * <p>Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3930,7 +4112,8 @@ public class Property {
      * Update a listing
      * 
      * <p>Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3947,7 +4130,8 @@ public class Property {
      * Update a payment
      * 
      * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3959,7 +4143,8 @@ public class Property {
      * Update a payment
      * 
      * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3973,7 +4158,8 @@ public class Property {
      * Update a payment
      * 
      * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3990,7 +4176,8 @@ public class Property {
      * Update a prospect
      * 
      * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4002,7 +4189,8 @@ public class Property {
      * Update a prospect
      * 
      * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4016,7 +4204,8 @@ public class Property {
      * Update a prospect
      * 
      * <p>Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4033,7 +4222,8 @@ public class Property {
      * Update a reservation
      * 
      * <p>Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4045,7 +4235,8 @@ public class Property {
      * Update a reservation
      * 
      * <p>Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4059,7 +4250,8 @@ public class Property {
      * Update a reservation
      * 
      * <p>Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4076,7 +4268,8 @@ public class Property {
      * Update a resident
      * 
      * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4088,7 +4281,8 @@ public class Property {
      * Update a resident
      * 
      * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4102,7 +4296,8 @@ public class Property {
      * Update a resident
      * 
      * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4119,7 +4314,8 @@ public class Property {
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4131,7 +4327,8 @@ public class Property {
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4145,7 +4342,8 @@ public class Property {
      * Update a review
      * 
      * <p>Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4162,7 +4360,8 @@ public class Property {
      * Update an unit
      * 
      * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4174,7 +4373,8 @@ public class Property {
      * Update an unit
      * 
      * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4188,7 +4388,8 @@ public class Property {
      * Update an unit
      * 
      * <p>Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4205,7 +4406,8 @@ public class Property {
      * Update a workorder
      * 
      * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4217,7 +4419,8 @@ public class Property {
      * Update a workorder
      * 
      * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4231,7 +4434,8 @@ public class Property {
      * Update a workorder
      * 
      * <p>Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

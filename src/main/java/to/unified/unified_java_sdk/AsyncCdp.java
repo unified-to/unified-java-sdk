@@ -180,7 +180,10 @@ public class AsyncCdp {
      * Create an activation
      * 
      * <p>Creates a CdpActivation. Provide the unified CdpActivation fields in the request body; they are
-     * mapped to the provider's API. Returns the created CdpActivation.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpActivation.
      * 
      * @return The async call builder
      */
@@ -192,7 +195,10 @@ public class AsyncCdp {
      * Create an activation
      * 
      * <p>Creates a CdpActivation. Provide the unified CdpActivation fields in the request body; they are
-     * mapped to the provider's API. Returns the created CdpActivation.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpActivation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCdpActivationResponse>} - The async response
@@ -205,7 +211,10 @@ public class AsyncCdp {
      * Create an activation
      * 
      * <p>Creates a CdpActivation. Provide the unified CdpActivation fields in the request body; they are
-     * mapped to the provider's API. Returns the created CdpActivation.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpActivation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -223,7 +232,10 @@ public class AsyncCdp {
      * Create a destination
      * 
      * <p>Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are
-     * mapped to the provider's API. Returns the created CdpDestination.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpDestination.
      * 
      * @return The async call builder
      */
@@ -235,7 +247,10 @@ public class AsyncCdp {
      * Create a destination
      * 
      * <p>Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are
-     * mapped to the provider's API. Returns the created CdpDestination.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpDestination.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCdpDestinationResponse>} - The async response
@@ -248,7 +263,10 @@ public class AsyncCdp {
      * Create a destination
      * 
      * <p>Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are
-     * mapped to the provider's API. Returns the created CdpDestination.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpDestination.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -266,7 +284,10 @@ public class AsyncCdp {
      * Create an event
      * 
      * <p>Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CdpEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpEvent.
      * 
      * @return The async call builder
      */
@@ -278,7 +299,10 @@ public class AsyncCdp {
      * Create an event
      * 
      * <p>Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CdpEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCdpEventResponse>} - The async response
@@ -291,7 +315,10 @@ public class AsyncCdp {
      * Create an event
      * 
      * <p>Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CdpEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -309,7 +336,10 @@ public class AsyncCdp {
      * Create a profile
      * 
      * <p>Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpProfile.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpProfile.
      * 
      * @return The async call builder
      */
@@ -321,7 +351,10 @@ public class AsyncCdp {
      * Create a profile
      * 
      * <p>Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpProfile.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpProfile.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCdpProfileResponse>} - The async response
@@ -334,7 +367,10 @@ public class AsyncCdp {
      * Create a profile
      * 
      * <p>Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpProfile.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpProfile.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -352,7 +388,10 @@ public class AsyncCdp {
      * Create a segment
      * 
      * <p>Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpSegment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpSegment.
      * 
      * @return The async call builder
      */
@@ -364,7 +403,10 @@ public class AsyncCdp {
      * Create a segment
      * 
      * <p>Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpSegment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpSegment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCdpSegmentResponse>} - The async response
@@ -377,7 +419,10 @@ public class AsyncCdp {
      * Create a segment
      * 
      * <p>Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpSegment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpSegment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -395,7 +440,10 @@ public class AsyncCdp {
      * Create a source
      * 
      * <p>Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpSource.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpSource.
      * 
      * @return The async call builder
      */
@@ -407,7 +455,10 @@ public class AsyncCdp {
      * Create a source
      * 
      * <p>Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpSource.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpSource.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCdpSourceResponse>} - The async response
@@ -420,7 +471,10 @@ public class AsyncCdp {
      * Create a source
      * 
      * <p>Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpSource.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpSource.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1044,7 +1098,8 @@ public class AsyncCdp {
      * Update an activation
      * 
      * <p>Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1056,7 +1111,8 @@ public class AsyncCdp {
      * Update an activation
      * 
      * <p>Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCdpActivationResponse>} - The async response
@@ -1069,7 +1125,8 @@ public class AsyncCdp {
      * Update an activation
      * 
      * <p>Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1087,7 +1144,8 @@ public class AsyncCdp {
      * Update a destination
      * 
      * <p>Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1099,7 +1157,8 @@ public class AsyncCdp {
      * Update a destination
      * 
      * <p>Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCdpDestinationResponse>} - The async response
@@ -1112,7 +1171,8 @@ public class AsyncCdp {
      * Update a destination
      * 
      * <p>Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1130,7 +1190,8 @@ public class AsyncCdp {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1142,7 +1203,8 @@ public class AsyncCdp {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCdpEventResponse>} - The async response
@@ -1155,7 +1217,8 @@ public class AsyncCdp {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1173,7 +1236,8 @@ public class AsyncCdp {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1185,7 +1249,8 @@ public class AsyncCdp {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCdpProfileResponse>} - The async response
@@ -1198,7 +1263,8 @@ public class AsyncCdp {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1216,7 +1282,8 @@ public class AsyncCdp {
      * Update a segment
      * 
      * <p>Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1228,7 +1295,8 @@ public class AsyncCdp {
      * Update a segment
      * 
      * <p>Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCdpSegmentResponse>} - The async response
@@ -1241,7 +1309,8 @@ public class AsyncCdp {
      * Update a segment
      * 
      * <p>Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1259,7 +1328,8 @@ public class AsyncCdp {
      * Update a source
      * 
      * <p>Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1271,7 +1341,8 @@ public class AsyncCdp {
      * Update a source
      * 
      * <p>Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCdpSourceResponse>} - The async response
@@ -1284,7 +1355,8 @@ public class AsyncCdp {
      * Update a source
      * 
      * <p>Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1542,7 +1614,8 @@ public class AsyncCdp {
      * Update an activation
      * 
      * <p>Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1554,7 +1627,8 @@ public class AsyncCdp {
      * Update an activation
      * 
      * <p>Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCdpActivationResponse>} - The async response
@@ -1567,7 +1641,8 @@ public class AsyncCdp {
      * Update an activation
      * 
      * <p>Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1585,7 +1660,8 @@ public class AsyncCdp {
      * Update a destination
      * 
      * <p>Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1597,7 +1673,8 @@ public class AsyncCdp {
      * Update a destination
      * 
      * <p>Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCdpDestinationResponse>} - The async response
@@ -1610,7 +1687,8 @@ public class AsyncCdp {
      * Update a destination
      * 
      * <p>Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1628,7 +1706,8 @@ public class AsyncCdp {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1640,7 +1719,8 @@ public class AsyncCdp {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCdpEventResponse>} - The async response
@@ -1653,7 +1733,8 @@ public class AsyncCdp {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1671,7 +1752,8 @@ public class AsyncCdp {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1683,7 +1765,8 @@ public class AsyncCdp {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCdpProfileResponse>} - The async response
@@ -1696,7 +1779,8 @@ public class AsyncCdp {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1714,7 +1798,8 @@ public class AsyncCdp {
      * Update a segment
      * 
      * <p>Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1726,7 +1811,8 @@ public class AsyncCdp {
      * Update a segment
      * 
      * <p>Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCdpSegmentResponse>} - The async response
@@ -1739,7 +1825,8 @@ public class AsyncCdp {
      * Update a segment
      * 
      * <p>Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1757,7 +1844,8 @@ public class AsyncCdp {
      * Update a source
      * 
      * <p>Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1769,7 +1857,8 @@ public class AsyncCdp {
      * Update a source
      * 
      * <p>Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCdpSourceResponse>} - The async response
@@ -1782,7 +1871,8 @@ public class AsyncCdp {
      * Update a source
      * 
      * <p>Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

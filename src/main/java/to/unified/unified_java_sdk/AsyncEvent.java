@@ -136,7 +136,10 @@ public class AsyncEvent {
      * Create an event
      * 
      * <p>Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are
-     * mapped to the provider's API. Returns the created AnalyticsEvent.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AnalyticsEvent.
      * 
      * @return The async call builder
      */
@@ -148,7 +151,10 @@ public class AsyncEvent {
      * Create an event
      * 
      * <p>Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are
-     * mapped to the provider's API. Returns the created AnalyticsEvent.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AnalyticsEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAnalyticsEventResponse>} - The async response
@@ -161,7 +167,10 @@ public class AsyncEvent {
      * Create an event
      * 
      * <p>Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are
-     * mapped to the provider's API. Returns the created AnalyticsEvent.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AnalyticsEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -179,7 +188,10 @@ public class AsyncEvent {
      * Create an event
      * 
      * <p>Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are
-     * mapped to the provider's API. Returns the created CalendarEvent.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarEvent.
      * 
      * @return The async call builder
      */
@@ -191,7 +203,10 @@ public class AsyncEvent {
      * Create an event
      * 
      * <p>Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are
-     * mapped to the provider's API. Returns the created CalendarEvent.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCalendarEventResponse>} - The async response
@@ -204,7 +219,10 @@ public class AsyncEvent {
      * Create an event
      * 
      * <p>Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are
-     * mapped to the provider's API. Returns the created CalendarEvent.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -222,7 +240,10 @@ public class AsyncEvent {
      * Create an event
      * 
      * <p>Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CdpEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpEvent.
      * 
      * @return The async call builder
      */
@@ -234,7 +255,10 @@ public class AsyncEvent {
      * Create an event
      * 
      * <p>Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CdpEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCdpEventResponse>} - The async response
@@ -247,7 +271,10 @@ public class AsyncEvent {
      * Create an event
      * 
      * <p>Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CdpEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -265,7 +292,10 @@ public class AsyncEvent {
      * Create an event
      * 
      * <p>Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmEvent.
      * 
      * @return The async call builder
      */
@@ -277,7 +307,10 @@ public class AsyncEvent {
      * Create an event
      * 
      * <p>Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCrmEventResponse>} - The async response
@@ -290,7 +323,10 @@ public class AsyncEvent {
      * Create an event
      * 
      * <p>Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -813,7 +849,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -825,7 +862,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCalendarEventResponse>} - The async response
@@ -838,7 +876,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -856,7 +895,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -868,7 +908,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCdpEventResponse>} - The async response
@@ -881,7 +922,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -899,7 +941,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -911,7 +954,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCrmEventResponse>} - The async response
@@ -924,7 +968,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -942,7 +987,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -954,7 +1000,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchMessagingEventResponse>} - The async response
@@ -967,7 +1014,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1105,7 +1153,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1117,7 +1166,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCalendarEventResponse>} - The async response
@@ -1130,7 +1180,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1148,7 +1199,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1160,7 +1212,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCdpEventResponse>} - The async response
@@ -1173,7 +1226,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1191,7 +1245,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1203,7 +1258,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCrmEventResponse>} - The async response
@@ -1216,7 +1272,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1234,7 +1291,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1246,7 +1304,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateMessagingEventResponse>} - The async response
@@ -1259,7 +1318,8 @@ public class AsyncEvent {
      * Update an event
      * 
      * <p>Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

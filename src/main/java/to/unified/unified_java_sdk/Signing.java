@@ -90,7 +90,10 @@ public class Signing {
      * Create a document
      * 
      * <p>Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are
-     * mapped to the provider's API. Returns the created SigningDocument.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SigningDocument.
      * 
      * @return The call builder
      */
@@ -102,7 +105,10 @@ public class Signing {
      * Create a document
      * 
      * <p>Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are
-     * mapped to the provider's API. Returns the created SigningDocument.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SigningDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -116,7 +122,10 @@ public class Signing {
      * Create a document
      * 
      * <p>Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are
-     * mapped to the provider's API. Returns the created SigningDocument.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SigningDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -133,7 +142,10 @@ public class Signing {
      * Create a signatory
      * 
      * <p>Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they
-     * are mapped to the provider's API. Returns the created SigningSignatory.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SigningSignatory.
      * 
      * @return The call builder
      */
@@ -145,7 +157,10 @@ public class Signing {
      * Create a signatory
      * 
      * <p>Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they
-     * are mapped to the provider's API. Returns the created SigningSignatory.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SigningSignatory.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -159,7 +174,10 @@ public class Signing {
      * Create a signatory
      * 
      * <p>Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they
-     * are mapped to the provider's API. Returns the created SigningSignatory.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SigningSignatory.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -479,7 +497,8 @@ public class Signing {
      * Update a document
      * 
      * <p>Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -491,7 +510,8 @@ public class Signing {
      * Update a document
      * 
      * <p>Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -505,7 +525,8 @@ public class Signing {
      * Update a document
      * 
      * <p>Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -522,7 +543,8 @@ public class Signing {
      * Update a signatory
      * 
      * <p>Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -534,7 +556,8 @@ public class Signing {
      * Update a signatory
      * 
      * <p>Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -548,7 +571,8 @@ public class Signing {
      * Update a signatory
      * 
      * <p>Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -645,7 +669,8 @@ public class Signing {
      * Update a document
      * 
      * <p>Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -657,7 +682,8 @@ public class Signing {
      * Update a document
      * 
      * <p>Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -671,7 +697,8 @@ public class Signing {
      * Update a document
      * 
      * <p>Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -688,7 +715,8 @@ public class Signing {
      * Update a signatory
      * 
      * <p>Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -700,7 +728,8 @@ public class Signing {
      * Update a signatory
      * 
      * <p>Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -714,7 +743,8 @@ public class Signing {
      * Update a signatory
      * 
      * <p>Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

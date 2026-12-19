@@ -15,7 +15,7 @@
 
 ## createAdsConversion
 
-Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Returns the created AdsConversion.
+Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversion.
 
 ### Example Usage
 
@@ -48,14 +48,14 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-01-11T01:33:27.791Z"))
                     .currency("USD")
                     .defaultValueAmount(61.52031909348443)
-                    .id("a2fc9257-790a-4990-b485-50c31a22cbd9")
+                    .id("de577b20-f333-4b4e-93d7-bcfb2f955063")
                     .metadata(List.of())
                     .name("Phone call")
                     .postClickWindowDays(30d)
                     .postViewWindowDays(1d)
                     .status(AdsConversionStatus.ACTIVE)
                     .type(AdsConversionType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2026-10-23T19:38:18.135Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-24T18:58:19.723Z"))
                     .urlRules(List.of(
                         AdsConversionUrlRule.builder()
                             .matchType(MatchType.CONTAINS)
@@ -324,7 +324,7 @@ public class Application {
 
 ## patchAdsConversion
 
-Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -357,14 +357,14 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-01-11T01:33:27.791Z"))
                     .currency("USD")
                     .defaultValueAmount(61.52031909348443)
-                    .id("0534d694-7ca2-4115-bbe3-29a5b51982f6")
+                    .id("1987e28c-b784-4328-aba8-433a3baf01e8")
                     .metadata(List.of())
                     .name("Phone call")
                     .postClickWindowDays(30d)
                     .postViewWindowDays(1d)
                     .status(AdsConversionStatus.ACTIVE)
                     .type(AdsConversionType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2026-10-23T19:38:18.146Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-24T18:58:19.730Z"))
                     .urlRules(List.of(
                         AdsConversionUrlRule.builder()
                             .matchType(MatchType.CONTAINS)
@@ -460,7 +460,7 @@ public class Application {
 
 ## updateAdsConversion
 
-Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -493,14 +493,14 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-01-11T01:33:27.791Z"))
                     .currency("USD")
                     .defaultValueAmount(61.52031909348443)
-                    .id("0534d694-7ca2-4115-bbe3-29a5b51982f6")
+                    .id("1987e28c-b784-4328-aba8-433a3baf01e8")
                     .metadata(List.of())
                     .name("Phone call")
                     .postClickWindowDays(30d)
                     .postViewWindowDays(1d)
                     .status(AdsConversionStatus.ACTIVE)
                     .type(AdsConversionType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2026-10-23T19:38:18.146Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-10-24T18:58:19.730Z"))
                     .urlRules(List.of(
                         AdsConversionUrlRule.builder()
                             .matchType(MatchType.CONTAINS)

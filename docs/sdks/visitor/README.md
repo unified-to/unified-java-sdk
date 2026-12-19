@@ -13,7 +13,7 @@
 
 ## createAnalyticsVisitor
 
-Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsVisitor.
+Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsVisitor.
 
 ### Example Usage
 
@@ -44,13 +44,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
                     .email("madisen.jenkins@icloud.com")
                     .firstSeenAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
-                    .id("8153fcb0-ca1e-4720-97c9-a4120fd48043")
-                    .lastSeenAt(OffsetDateTime.parse("2025-02-22T11:47:02.406Z"))
+                    .id("a0b14b9d-11e4-4ed4-9773-ea6d15ae3f81")
+                    .lastSeenAt(OffsetDateTime.parse("2025-02-23T05:26:25.182Z"))
                     .metadata(Map.ofEntries(
                         Map.entry("segment", PropertyAnalyticsVisitorMetadata.builder()
                             .build())))
                     .totalEvents(2916d)
-                    .updatedAt(OffsetDateTime.parse("2025-08-15T00:35:43.836Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-15T19:58:49.144Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -199,7 +199,7 @@ public class Application {
 
 ## patchAnalyticsVisitor
 
-Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -230,13 +230,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
                     .email("madisen.jenkins@icloud.com")
                     .firstSeenAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
-                    .id("41c13775-e324-4368-90ac-e0d3018483a1")
-                    .lastSeenAt(OffsetDateTime.parse("2025-02-22T11:47:02.413Z"))
+                    .id("e3308552-9b64-4d81-b6b4-43e5da1fe540")
+                    .lastSeenAt(OffsetDateTime.parse("2025-02-23T05:26:25.188Z"))
                     .metadata(Map.ofEntries(
                         Map.entry("segment", PropertyAnalyticsVisitorMetadata.builder()
                             .build())))
                     .totalEvents(2916d)
-                    .updatedAt(OffsetDateTime.parse("2025-08-15T00:35:43.844Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-15T19:58:49.151Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -327,7 +327,7 @@ public class Application {
 
 ## updateAnalyticsVisitor
 
-Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -358,13 +358,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
                     .email("madisen.jenkins@icloud.com")
                     .firstSeenAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
-                    .id("41c13775-e324-4368-90ac-e0d3018483a1")
-                    .lastSeenAt(OffsetDateTime.parse("2025-02-22T11:47:02.413Z"))
+                    .id("e3308552-9b64-4d81-b6b4-43e5da1fe540")
+                    .lastSeenAt(OffsetDateTime.parse("2025-02-23T05:26:25.188Z"))
                     .metadata(Map.ofEntries(
                         Map.entry("segment", PropertyAnalyticsVisitorMetadata.builder()
                             .build())))
                     .totalEvents(2916d)
-                    .updatedAt(OffsetDateTime.parse("2025-08-15T00:35:43.844Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-15T19:58:49.151Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

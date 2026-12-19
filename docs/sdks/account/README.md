@@ -13,7 +13,7 @@
 
 ## createAccountingAccount
 
-Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingAccount.
+Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingAccount.
 
 ### Example Usage
 
@@ -46,7 +46,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("6a4c8653-1782-4abb-9cc4-b9d8ff3556db")
+                    .id("2aa6723a-d41e-40fd-a7f6-ddd19bd53417")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -58,7 +58,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-21T15:18:15.146Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-21T21:28:20.465Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -207,7 +207,7 @@ public class Application {
 
 ## patchAccountingAccount
 
-Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -240,7 +240,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("71c094d3-1f51-4737-b71a-24c8c8781577")
+                    .id("720d433b-27d0-4bb0-aa44-9e98514050bc")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -252,7 +252,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-21T15:18:15.148Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-21T21:28:20.466Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -343,7 +343,7 @@ public class Application {
 
 ## updateAccountingAccount
 
-Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -376,7 +376,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("71c094d3-1f51-4737-b71a-24c8c8781577")
+                    .id("720d433b-27d0-4bb0-aa44-9e98514050bc")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -388,7 +388,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-21T15:18:15.148Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-21T21:28:20.466Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

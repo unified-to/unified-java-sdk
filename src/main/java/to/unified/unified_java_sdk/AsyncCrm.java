@@ -184,7 +184,10 @@ public class AsyncCrm {
      * Create a company
      * 
      * <p>Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmCompany.
      * 
      * @return The async call builder
      */
@@ -196,7 +199,10 @@ public class AsyncCrm {
      * Create a company
      * 
      * <p>Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCrmCompanyResponse>} - The async response
@@ -209,7 +215,10 @@ public class AsyncCrm {
      * Create a company
      * 
      * <p>Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -227,7 +236,10 @@ public class AsyncCrm {
      * Create a contact
      * 
      * <p>Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmContact.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmContact.
      * 
      * @return The async call builder
      */
@@ -239,7 +251,10 @@ public class AsyncCrm {
      * Create a contact
      * 
      * <p>Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmContact.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmContact.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCrmContactResponse>} - The async response
@@ -252,7 +267,10 @@ public class AsyncCrm {
      * Create a contact
      * 
      * <p>Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmContact.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmContact.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -270,7 +288,10 @@ public class AsyncCrm {
      * Create a deal
      * 
      * <p>Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmDeal.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmDeal.
      * 
      * @return The async call builder
      */
@@ -282,7 +303,10 @@ public class AsyncCrm {
      * Create a deal
      * 
      * <p>Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmDeal.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmDeal.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCrmDealResponse>} - The async response
@@ -295,7 +319,10 @@ public class AsyncCrm {
      * Create a deal
      * 
      * <p>Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmDeal.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmDeal.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -313,7 +340,10 @@ public class AsyncCrm {
      * Create an event
      * 
      * <p>Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmEvent.
      * 
      * @return The async call builder
      */
@@ -325,7 +355,10 @@ public class AsyncCrm {
      * Create an event
      * 
      * <p>Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCrmEventResponse>} - The async response
@@ -338,7 +371,10 @@ public class AsyncCrm {
      * Create an event
      * 
      * <p>Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -356,7 +392,10 @@ public class AsyncCrm {
      * Create a lead
      * 
      * <p>Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmLead.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmLead.
      * 
      * @return The async call builder
      */
@@ -368,7 +407,10 @@ public class AsyncCrm {
      * Create a lead
      * 
      * <p>Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmLead.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmLead.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCrmLeadResponse>} - The async response
@@ -381,7 +423,10 @@ public class AsyncCrm {
      * Create a lead
      * 
      * <p>Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmLead.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmLead.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -399,7 +444,10 @@ public class AsyncCrm {
      * Create a pipeline
      * 
      * <p>Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped
-     * to the provider's API. Returns the created CrmPipeline.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmPipeline.
      * 
      * @return The async call builder
      */
@@ -411,7 +459,10 @@ public class AsyncCrm {
      * Create a pipeline
      * 
      * <p>Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped
-     * to the provider's API. Returns the created CrmPipeline.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmPipeline.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCrmPipelineResponse>} - The async response
@@ -424,7 +475,10 @@ public class AsyncCrm {
      * Create a pipeline
      * 
      * <p>Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped
-     * to the provider's API. Returns the created CrmPipeline.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmPipeline.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1106,7 +1160,8 @@ public class AsyncCrm {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1118,7 +1173,8 @@ public class AsyncCrm {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCrmCompanyResponse>} - The async response
@@ -1131,7 +1187,8 @@ public class AsyncCrm {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1149,7 +1206,8 @@ public class AsyncCrm {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1161,7 +1219,8 @@ public class AsyncCrm {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCrmContactResponse>} - The async response
@@ -1174,7 +1233,8 @@ public class AsyncCrm {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1192,7 +1252,8 @@ public class AsyncCrm {
      * Update a deal
      * 
      * <p>Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1204,7 +1265,8 @@ public class AsyncCrm {
      * Update a deal
      * 
      * <p>Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCrmDealResponse>} - The async response
@@ -1217,7 +1279,8 @@ public class AsyncCrm {
      * Update a deal
      * 
      * <p>Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1235,7 +1298,8 @@ public class AsyncCrm {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1247,7 +1311,8 @@ public class AsyncCrm {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCrmEventResponse>} - The async response
@@ -1260,7 +1325,8 @@ public class AsyncCrm {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1278,7 +1344,8 @@ public class AsyncCrm {
      * Update a lead
      * 
      * <p>Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1290,7 +1357,8 @@ public class AsyncCrm {
      * Update a lead
      * 
      * <p>Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCrmLeadResponse>} - The async response
@@ -1303,7 +1371,8 @@ public class AsyncCrm {
      * Update a lead
      * 
      * <p>Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1321,7 +1390,8 @@ public class AsyncCrm {
      * Update a pipeline
      * 
      * <p>Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1333,7 +1403,8 @@ public class AsyncCrm {
      * Update a pipeline
      * 
      * <p>Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCrmPipelineResponse>} - The async response
@@ -1346,7 +1417,8 @@ public class AsyncCrm {
      * Update a pipeline
      * 
      * <p>Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1604,7 +1676,8 @@ public class AsyncCrm {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1616,7 +1689,8 @@ public class AsyncCrm {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCrmCompanyResponse>} - The async response
@@ -1629,7 +1703,8 @@ public class AsyncCrm {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1647,7 +1722,8 @@ public class AsyncCrm {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1659,7 +1735,8 @@ public class AsyncCrm {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCrmContactResponse>} - The async response
@@ -1672,7 +1749,8 @@ public class AsyncCrm {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1690,7 +1768,8 @@ public class AsyncCrm {
      * Update a deal
      * 
      * <p>Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1702,7 +1781,8 @@ public class AsyncCrm {
      * Update a deal
      * 
      * <p>Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCrmDealResponse>} - The async response
@@ -1715,7 +1795,8 @@ public class AsyncCrm {
      * Update a deal
      * 
      * <p>Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1733,7 +1814,8 @@ public class AsyncCrm {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1745,7 +1827,8 @@ public class AsyncCrm {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCrmEventResponse>} - The async response
@@ -1758,7 +1841,8 @@ public class AsyncCrm {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1776,7 +1860,8 @@ public class AsyncCrm {
      * Update a lead
      * 
      * <p>Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1788,7 +1873,8 @@ public class AsyncCrm {
      * Update a lead
      * 
      * <p>Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCrmLeadResponse>} - The async response
@@ -1801,7 +1887,8 @@ public class AsyncCrm {
      * Update a lead
      * 
      * <p>Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1819,7 +1906,8 @@ public class AsyncCrm {
      * Update a pipeline
      * 
      * <p>Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1831,7 +1919,8 @@ public class AsyncCrm {
      * Update a pipeline
      * 
      * <p>Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCrmPipelineResponse>} - The async response
@@ -1844,7 +1933,8 @@ public class AsyncCrm {
      * Update a pipeline
      * 
      * <p>Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

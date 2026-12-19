@@ -58,7 +58,10 @@ public class Itemvariant {
      * Create an itemvariant
      * 
      * <p>Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body;
-     * they are mapped to the provider's API. Returns the created CommerceItemvariant.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceItemvariant.
      * 
      * @return The call builder
      */
@@ -70,7 +73,10 @@ public class Itemvariant {
      * Create an itemvariant
      * 
      * <p>Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body;
-     * they are mapped to the provider's API. Returns the created CommerceItemvariant.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceItemvariant.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -84,7 +90,10 @@ public class Itemvariant {
      * Create an itemvariant
      * 
      * <p>Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body;
-     * they are mapped to the provider's API. Returns the created CommerceItemvariant.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceItemvariant.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -202,7 +211,8 @@ public class Itemvariant {
      * Update an itemvariant
      * 
      * <p>Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -214,7 +224,8 @@ public class Itemvariant {
      * Update an itemvariant
      * 
      * <p>Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -228,7 +239,8 @@ public class Itemvariant {
      * Update an itemvariant
      * 
      * <p>Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -285,7 +297,8 @@ public class Itemvariant {
      * Update an itemvariant
      * 
      * <p>Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -297,7 +310,8 @@ public class Itemvariant {
      * Update an itemvariant
      * 
      * <p>Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -311,7 +325,8 @@ public class Itemvariant {
      * Update an itemvariant
      * 
      * <p>Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -19,7 +19,7 @@
 
 ## createCommerceCollection
 
-Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Returns the created CommerceCollection.
+Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceCollection.
 
 ### Example Usage
 
@@ -50,7 +50,7 @@ public class Application {
                     .name("Rustic Gold Mouse")
                     .createdAt(OffsetDateTime.parse("2023-07-14T00:42:54.742Z"))
                     .description("Ward - Hudson's most advanced Computer technology increases graceful capabilities")
-                    .id("fb42e89f-7b6f-47ff-978c-2132bd8aede3")
+                    .id("c3c3f3a2-3565-4838-93f8-a8e6467a2823")
                     .isActive(true)
                     .isFeatured(false)
                     .isVisible(false)
@@ -60,10 +60,10 @@ public class Application {
                             .url("https://picsum.photos/seed/62m4msPNw/3209/1074")
                             .alt("Armarium amiculum amet defendo.")
                             .height(759d)
-                            .id("3f834380-cae5-428e-be91-8d75def6b253")
+                            .id("ce68625c-0cad-4cbd-92d8-3f14818325cf")
                             .metadata(List.of(
                                 CommerceMetadata.builder()
-                                    .id("7a91202c-c32b-49e7-bcb4-9d8344a73449")
+                                    .id("aa4765b1-0a62-403d-a106-3bd282b63bad")
                                     .slug("cernuus")
                                     .value(CommerceMetadataValue.of("torrens"))
                                     .build()))
@@ -73,7 +73,7 @@ public class Application {
                             .build()))
                     .metadata(List.of(
                         CommerceMetadata.builder()
-                            .id("cba8e929-d235-4e57-9298-28de1c92874d")
+                            .id("2028535d-b60e-44af-a309-2266bfcc4531")
                             .slug("velit")
                             .value(CommerceMetadataValue.of("aureus"))
                             .build()))
@@ -84,7 +84,7 @@ public class Application {
                         "deserunt",
                         "comparo"))
                     .type(CommerceCollectionType.COLLECTION)
-                    .updatedAt(OffsetDateTime.parse("2025-04-13T15:28:11.903Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-04-14T03:51:25.731Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -118,7 +118,7 @@ public class Application {
 
 ## createLmsCollection
 
-Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Returns the created LmsCollection.
+Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCollection.
 
 ### Example Usage
 
@@ -148,7 +148,7 @@ public class Application {
                 .lmsCollection(LmsCollection.builder()
                     .createdAt(OffsetDateTime.parse("2019-08-19T14:40:29.227Z"))
                     .description("Defluo.")
-                    .id("49a09795-32bc-4114-b66a-abfb8890aa0c")
+                    .id("2461d7a6-5d5f-4efc-ae5f-1b9df56fc60d")
                     .isActive(true)
                     .media(List.of(
                         LmsMedia.builder()
@@ -163,7 +163,7 @@ public class Application {
                             .build()))
                     .metadata(List.of())
                     .name("spargo")
-                    .updatedAt(OffsetDateTime.parse("2026-09-24T10:16:57.065Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-09-25T09:46:52.440Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -427,7 +427,7 @@ public class Application {
 
 ## patchCommerceCollection
 
-Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -458,7 +458,7 @@ public class Application {
                     .name("Rustic Gold Mouse")
                     .createdAt(OffsetDateTime.parse("2023-07-14T00:42:54.742Z"))
                     .description("Ward - Hudson's most advanced Computer technology increases graceful capabilities")
-                    .id("6d1aca02-640e-40dc-81fc-3fdc242af81f")
+                    .id("e514cf4a-f2e5-43c0-b5ec-25956e0b2889")
                     .isActive(true)
                     .isFeatured(false)
                     .isVisible(false)
@@ -468,10 +468,10 @@ public class Application {
                             .url("https://picsum.photos/seed/62m4msPNw/3209/1074")
                             .alt("Armarium amiculum amet defendo.")
                             .height(759d)
-                            .id("b46038db-bb6e-43d2-95ce-cf28627633c2")
+                            .id("29a25bd0-0a39-4b01-bca4-c8e416353358")
                             .metadata(List.of(
                                 CommerceMetadata.builder()
-                                    .id("e7610bd9-7323-4351-83ca-fe1cde7414da")
+                                    .id("84ecb9fd-d7c7-4031-8690-07baf220241c")
                                     .slug("cernuus")
                                     .value(CommerceMetadataValue.of("torrens"))
                                     .build()))
@@ -481,7 +481,7 @@ public class Application {
                             .build()))
                     .metadata(List.of(
                         CommerceMetadata.builder()
-                            .id("b05f2ca2-377e-4794-8003-d18c34424fd7")
+                            .id("2df7a9cb-1ad2-4c32-987b-dbda05b5d09d")
                             .slug("velit")
                             .value(CommerceMetadataValue.of("aureus"))
                             .build()))
@@ -492,7 +492,7 @@ public class Application {
                         "deserunt",
                         "comparo"))
                     .type(CommerceCollectionType.COLLECTION)
-                    .updatedAt(OffsetDateTime.parse("2025-04-13T15:28:11.911Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-04-14T03:51:25.738Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -527,7 +527,7 @@ public class Application {
 
 ## patchLmsCollection
 
-Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -557,7 +557,7 @@ public class Application {
                 .lmsCollection(LmsCollection.builder()
                     .createdAt(OffsetDateTime.parse("2019-08-19T14:40:29.227Z"))
                     .description("Defluo.")
-                    .id("2c055126-a936-4f57-9b16-d05a9df9f480")
+                    .id("a1d413d7-5ec1-4dff-bcca-da4e6d6faa56")
                     .isActive(true)
                     .media(List.of(
                         LmsMedia.builder()
@@ -572,7 +572,7 @@ public class Application {
                             .build()))
                     .metadata(List.of())
                     .name("spargo")
-                    .updatedAt(OffsetDateTime.parse("2026-09-24T10:16:57.075Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-09-25T09:46:52.449Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -719,7 +719,7 @@ public class Application {
 
 ## updateCommerceCollection
 
-Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -750,7 +750,7 @@ public class Application {
                     .name("Rustic Gold Mouse")
                     .createdAt(OffsetDateTime.parse("2023-07-14T00:42:54.742Z"))
                     .description("Ward - Hudson's most advanced Computer technology increases graceful capabilities")
-                    .id("6d1aca02-640e-40dc-81fc-3fdc242af81f")
+                    .id("e514cf4a-f2e5-43c0-b5ec-25956e0b2889")
                     .isActive(true)
                     .isFeatured(false)
                     .isVisible(false)
@@ -760,10 +760,10 @@ public class Application {
                             .url("https://picsum.photos/seed/62m4msPNw/3209/1074")
                             .alt("Armarium amiculum amet defendo.")
                             .height(759d)
-                            .id("b46038db-bb6e-43d2-95ce-cf28627633c2")
+                            .id("29a25bd0-0a39-4b01-bca4-c8e416353358")
                             .metadata(List.of(
                                 CommerceMetadata.builder()
-                                    .id("e7610bd9-7323-4351-83ca-fe1cde7414da")
+                                    .id("84ecb9fd-d7c7-4031-8690-07baf220241c")
                                     .slug("cernuus")
                                     .value(CommerceMetadataValue.of("torrens"))
                                     .build()))
@@ -773,7 +773,7 @@ public class Application {
                             .build()))
                     .metadata(List.of(
                         CommerceMetadata.builder()
-                            .id("b05f2ca2-377e-4794-8003-d18c34424fd7")
+                            .id("2df7a9cb-1ad2-4c32-987b-dbda05b5d09d")
                             .slug("velit")
                             .value(CommerceMetadataValue.of("aureus"))
                             .build()))
@@ -784,7 +784,7 @@ public class Application {
                         "deserunt",
                         "comparo"))
                     .type(CommerceCollectionType.COLLECTION)
-                    .updatedAt(OffsetDateTime.parse("2025-04-13T15:28:11.911Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-04-14T03:51:25.738Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -819,7 +819,7 @@ public class Application {
 
 ## updateLmsCollection
 
-Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -849,7 +849,7 @@ public class Application {
                 .lmsCollection(LmsCollection.builder()
                     .createdAt(OffsetDateTime.parse("2019-08-19T14:40:29.227Z"))
                     .description("Defluo.")
-                    .id("2c055126-a936-4f57-9b16-d05a9df9f480")
+                    .id("a1d413d7-5ec1-4dff-bcca-da4e6d6faa56")
                     .isActive(true)
                     .media(List.of(
                         LmsMedia.builder()
@@ -864,7 +864,7 @@ public class Application {
                             .build()))
                     .metadata(List.of())
                     .name("spargo")
-                    .updatedAt(OffsetDateTime.parse("2026-09-24T10:16:57.075Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-09-25T09:46:52.449Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

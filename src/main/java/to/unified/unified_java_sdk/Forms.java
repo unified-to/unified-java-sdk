@@ -66,7 +66,10 @@ public class Forms {
      * Create a form
      * 
      * <p>Creates a FormsForm. Provide the unified FormsForm fields in the request body; they are mapped to
-     * the provider's API. Returns the created FormsForm.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created FormsForm.
      * 
      * @return The call builder
      */
@@ -78,7 +81,10 @@ public class Forms {
      * Create a form
      * 
      * <p>Creates a FormsForm. Provide the unified FormsForm fields in the request body; they are mapped to
-     * the provider's API. Returns the created FormsForm.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created FormsForm.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -92,7 +98,10 @@ public class Forms {
      * Create a form
      * 
      * <p>Creates a FormsForm. Provide the unified FormsForm fields in the request body; they are mapped to
-     * the provider's API. Returns the created FormsForm.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created FormsForm.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -311,7 +320,8 @@ public class Forms {
      * Update a form
      * 
      * <p>Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -323,7 +333,8 @@ public class Forms {
      * Update a form
      * 
      * <p>Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -337,7 +348,8 @@ public class Forms {
      * Update a form
      * 
      * <p>Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -394,7 +406,8 @@ public class Forms {
      * Update a form
      * 
      * <p>Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -406,7 +419,8 @@ public class Forms {
      * Update a form
      * 
      * <p>Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -420,7 +434,8 @@ public class Forms {
      * Update a form
      * 
      * <p>Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

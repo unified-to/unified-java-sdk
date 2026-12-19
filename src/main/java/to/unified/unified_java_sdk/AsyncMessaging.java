@@ -92,7 +92,10 @@ public class AsyncMessaging {
      * Create a channel
      * 
      * <p>Creates a MessagingChannel. Provide the unified MessagingChannel fields in the request body; they
-     * are mapped to the provider's API. Returns the created MessagingChannel.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MessagingChannel.
      * 
      * @return The async call builder
      */
@@ -104,7 +107,10 @@ public class AsyncMessaging {
      * Create a channel
      * 
      * <p>Creates a MessagingChannel. Provide the unified MessagingChannel fields in the request body; they
-     * are mapped to the provider's API. Returns the created MessagingChannel.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MessagingChannel.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateMessagingChannelResponse>} - The async response
@@ -117,7 +123,10 @@ public class AsyncMessaging {
      * Create a channel
      * 
      * <p>Creates a MessagingChannel. Provide the unified MessagingChannel fields in the request body; they
-     * are mapped to the provider's API. Returns the created MessagingChannel.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MessagingChannel.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -135,7 +144,10 @@ public class AsyncMessaging {
      * Create a message
      * 
      * <p>Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they
-     * are mapped to the provider's API. Returns the created MessagingMessage.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MessagingMessage.
      * 
      * @return The async call builder
      */
@@ -147,7 +159,10 @@ public class AsyncMessaging {
      * Create a message
      * 
      * <p>Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they
-     * are mapped to the provider's API. Returns the created MessagingMessage.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MessagingMessage.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateMessagingMessageResponse>} - The async response
@@ -160,7 +175,10 @@ public class AsyncMessaging {
      * Create a message
      * 
      * <p>Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they
-     * are mapped to the provider's API. Returns the created MessagingMessage.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MessagingMessage.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -380,7 +398,8 @@ public class AsyncMessaging {
      * Update a channel
      * 
      * <p>Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -392,7 +411,8 @@ public class AsyncMessaging {
      * Update a channel
      * 
      * <p>Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchMessagingChannelResponse>} - The async response
@@ -405,7 +425,8 @@ public class AsyncMessaging {
      * Update a channel
      * 
      * <p>Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -423,7 +444,8 @@ public class AsyncMessaging {
      * Update an event
      * 
      * <p>Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -435,7 +457,8 @@ public class AsyncMessaging {
      * Update an event
      * 
      * <p>Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchMessagingEventResponse>} - The async response
@@ -448,7 +471,8 @@ public class AsyncMessaging {
      * Update an event
      * 
      * <p>Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -466,7 +490,8 @@ public class AsyncMessaging {
      * Update a message
      * 
      * <p>Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -478,7 +503,8 @@ public class AsyncMessaging {
      * Update a message
      * 
      * <p>Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchMessagingMessageResponse>} - The async response
@@ -491,7 +517,8 @@ public class AsyncMessaging {
      * Update a message
      * 
      * <p>Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -589,7 +616,8 @@ public class AsyncMessaging {
      * Update a channel
      * 
      * <p>Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -601,7 +629,8 @@ public class AsyncMessaging {
      * Update a channel
      * 
      * <p>Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateMessagingChannelResponse>} - The async response
@@ -614,7 +643,8 @@ public class AsyncMessaging {
      * Update a channel
      * 
      * <p>Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -632,7 +662,8 @@ public class AsyncMessaging {
      * Update an event
      * 
      * <p>Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -644,7 +675,8 @@ public class AsyncMessaging {
      * Update an event
      * 
      * <p>Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateMessagingEventResponse>} - The async response
@@ -657,7 +689,8 @@ public class AsyncMessaging {
      * Update an event
      * 
      * <p>Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -675,7 +708,8 @@ public class AsyncMessaging {
      * Update a message
      * 
      * <p>Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -687,7 +721,8 @@ public class AsyncMessaging {
      * Update a message
      * 
      * <p>Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateMessagingMessageResponse>} - The async response
@@ -700,7 +735,8 @@ public class AsyncMessaging {
      * Update a message
      * 
      * <p>Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

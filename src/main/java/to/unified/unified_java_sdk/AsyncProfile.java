@@ -68,7 +68,10 @@ public class AsyncProfile {
      * Create a profile
      * 
      * <p>Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpProfile.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpProfile.
      * 
      * @return The async call builder
      */
@@ -80,7 +83,10 @@ public class AsyncProfile {
      * Create a profile
      * 
      * <p>Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpProfile.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpProfile.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCdpProfileResponse>} - The async response
@@ -93,7 +99,10 @@ public class AsyncProfile {
      * Create a profile
      * 
      * <p>Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpProfile.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpProfile.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -313,7 +322,8 @@ public class AsyncProfile {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -325,7 +335,8 @@ public class AsyncProfile {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCdpProfileResponse>} - The async response
@@ -338,7 +349,8 @@ public class AsyncProfile {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -396,7 +408,8 @@ public class AsyncProfile {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -408,7 +421,8 @@ public class AsyncProfile {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCdpProfileResponse>} - The async response
@@ -421,7 +435,8 @@ public class AsyncProfile {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

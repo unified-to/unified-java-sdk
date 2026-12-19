@@ -140,7 +140,10 @@ public class AsyncTask {
      * Create a task
      * 
      * <p>Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to
-     * the provider's API. Returns the created GenaiTask.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiTask.
      * 
      * @return The async call builder
      */
@@ -152,7 +155,10 @@ public class AsyncTask {
      * Create a task
      * 
      * <p>Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to
-     * the provider's API. Returns the created GenaiTask.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiTask.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateGenaiTaskResponse>} - The async response
@@ -165,7 +171,10 @@ public class AsyncTask {
      * Create a task
      * 
      * <p>Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to
-     * the provider's API. Returns the created GenaiTask.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiTask.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -183,7 +192,10 @@ public class AsyncTask {
      * Create a comment
      * 
      * <p>Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskComment.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskComment.
      * 
      * @return The async call builder
      */
@@ -195,7 +207,10 @@ public class AsyncTask {
      * Create a comment
      * 
      * <p>Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskComment.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateTaskCommentResponse>} - The async response
@@ -208,7 +223,10 @@ public class AsyncTask {
      * Create a comment
      * 
      * <p>Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskComment.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -226,7 +244,10 @@ public class AsyncTask {
      * Create a project
      * 
      * <p>Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskProject.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskProject.
      * 
      * @return The async call builder
      */
@@ -238,7 +259,10 @@ public class AsyncTask {
      * Create a project
      * 
      * <p>Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskProject.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskProject.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateTaskProjectResponse>} - The async response
@@ -251,7 +275,10 @@ public class AsyncTask {
      * Create a project
      * 
      * <p>Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskProject.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskProject.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -269,7 +296,10 @@ public class AsyncTask {
      * Create a task
      * 
      * <p>Creates a TaskTask. Provide the unified TaskTask fields in the request body; they are mapped to the
-     * provider's API. Returns the created TaskTask.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskTask.
      * 
      * @return The async call builder
      */
@@ -281,7 +311,10 @@ public class AsyncTask {
      * Create a task
      * 
      * <p>Creates a TaskTask. Provide the unified TaskTask fields in the request body; they are mapped to the
-     * provider's API. Returns the created TaskTask.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskTask.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateTaskTaskResponse>} - The async response
@@ -294,7 +327,10 @@ public class AsyncTask {
      * Create a task
      * 
      * <p>Creates a TaskTask. Provide the unified TaskTask fields in the request body; they are mapped to the
-     * provider's API. Returns the created TaskTask.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskTask.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -817,7 +853,8 @@ public class AsyncTask {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -829,7 +866,8 @@ public class AsyncTask {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchGenaiTaskResponse>} - The async response
@@ -842,7 +880,8 @@ public class AsyncTask {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -860,7 +899,8 @@ public class AsyncTask {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -872,7 +912,8 @@ public class AsyncTask {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchTaskCommentResponse>} - The async response
@@ -885,7 +926,8 @@ public class AsyncTask {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -903,7 +945,8 @@ public class AsyncTask {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -915,7 +958,8 @@ public class AsyncTask {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchTaskProjectResponse>} - The async response
@@ -928,7 +972,8 @@ public class AsyncTask {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -946,7 +991,8 @@ public class AsyncTask {
      * Update a task
      * 
      * <p>Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -958,7 +1004,8 @@ public class AsyncTask {
      * Update a task
      * 
      * <p>Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchTaskTaskResponse>} - The async response
@@ -971,7 +1018,8 @@ public class AsyncTask {
      * Update a task
      * 
      * <p>Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1149,7 +1197,8 @@ public class AsyncTask {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1161,7 +1210,8 @@ public class AsyncTask {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateGenaiTaskResponse>} - The async response
@@ -1174,7 +1224,8 @@ public class AsyncTask {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1192,7 +1243,8 @@ public class AsyncTask {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1204,7 +1256,8 @@ public class AsyncTask {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateTaskCommentResponse>} - The async response
@@ -1217,7 +1270,8 @@ public class AsyncTask {
      * Update a comment
      * 
      * <p>Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1235,7 +1289,8 @@ public class AsyncTask {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1247,7 +1302,8 @@ public class AsyncTask {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateTaskProjectResponse>} - The async response
@@ -1260,7 +1316,8 @@ public class AsyncTask {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1278,7 +1335,8 @@ public class AsyncTask {
      * Update a task
      * 
      * <p>Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1290,7 +1348,8 @@ public class AsyncTask {
      * Update a task
      * 
      * <p>Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateTaskTaskResponse>} - The async response
@@ -1303,7 +1362,8 @@ public class AsyncTask {
      * Update a task
      * 
      * <p>Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

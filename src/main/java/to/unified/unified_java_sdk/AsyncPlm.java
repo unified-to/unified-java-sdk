@@ -132,7 +132,10 @@ public class AsyncPlm {
      * Create a bomline
      * 
      * <p>Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to
-     * the provider's API. Returns the created PlmBomline.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmBomline.
      * 
      * @return The async call builder
      */
@@ -144,7 +147,10 @@ public class AsyncPlm {
      * Create a bomline
      * 
      * <p>Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to
-     * the provider's API. Returns the created PlmBomline.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmBomline.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreatePlmBomlineResponse>} - The async response
@@ -157,7 +163,10 @@ public class AsyncPlm {
      * Create a bomline
      * 
      * <p>Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to
-     * the provider's API. Returns the created PlmBomline.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmBomline.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -175,7 +184,10 @@ public class AsyncPlm {
      * Create a change
      * 
      * <p>Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to
-     * the provider's API. Returns the created PlmChange.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmChange.
      * 
      * @return The async call builder
      */
@@ -187,7 +199,10 @@ public class AsyncPlm {
      * Create a change
      * 
      * <p>Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to
-     * the provider's API. Returns the created PlmChange.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmChange.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreatePlmChangeResponse>} - The async response
@@ -200,7 +215,10 @@ public class AsyncPlm {
      * Create a change
      * 
      * <p>Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to
-     * the provider's API. Returns the created PlmChange.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmChange.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -218,7 +236,10 @@ public class AsyncPlm {
      * Create a document
      * 
      * <p>Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created PlmDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmDocument.
      * 
      * @return The async call builder
      */
@@ -230,7 +251,10 @@ public class AsyncPlm {
      * Create a document
      * 
      * <p>Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created PlmDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreatePlmDocumentResponse>} - The async response
@@ -243,7 +267,10 @@ public class AsyncPlm {
      * Create a document
      * 
      * <p>Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created PlmDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -261,7 +288,10 @@ public class AsyncPlm {
      * Create a part
      * 
      * <p>Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the
-     * provider's API. Returns the created PlmPart.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmPart.
      * 
      * @return The async call builder
      */
@@ -273,7 +303,10 @@ public class AsyncPlm {
      * Create a part
      * 
      * <p>Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the
-     * provider's API. Returns the created PlmPart.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmPart.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreatePlmPartResponse>} - The async response
@@ -286,7 +319,10 @@ public class AsyncPlm {
      * Create a part
      * 
      * <p>Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the
-     * provider's API. Returns the created PlmPart.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmPart.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -809,7 +845,8 @@ public class AsyncPlm {
      * Update a bomline
      * 
      * <p>Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -821,7 +858,8 @@ public class AsyncPlm {
      * Update a bomline
      * 
      * <p>Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchPlmBomlineResponse>} - The async response
@@ -834,7 +872,8 @@ public class AsyncPlm {
      * Update a bomline
      * 
      * <p>Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -852,7 +891,8 @@ public class AsyncPlm {
      * Update a change
      * 
      * <p>Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -864,7 +904,8 @@ public class AsyncPlm {
      * Update a change
      * 
      * <p>Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchPlmChangeResponse>} - The async response
@@ -877,7 +918,8 @@ public class AsyncPlm {
      * Update a change
      * 
      * <p>Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -895,7 +937,8 @@ public class AsyncPlm {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -907,7 +950,8 @@ public class AsyncPlm {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchPlmDocumentResponse>} - The async response
@@ -920,7 +964,8 @@ public class AsyncPlm {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -938,7 +983,8 @@ public class AsyncPlm {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -950,7 +996,8 @@ public class AsyncPlm {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchPlmPartResponse>} - The async response
@@ -963,7 +1010,8 @@ public class AsyncPlm {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1061,7 +1109,8 @@ public class AsyncPlm {
      * Update a bomline
      * 
      * <p>Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1073,7 +1122,8 @@ public class AsyncPlm {
      * Update a bomline
      * 
      * <p>Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdatePlmBomlineResponse>} - The async response
@@ -1086,7 +1136,8 @@ public class AsyncPlm {
      * Update a bomline
      * 
      * <p>Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1104,7 +1155,8 @@ public class AsyncPlm {
      * Update a change
      * 
      * <p>Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1116,7 +1168,8 @@ public class AsyncPlm {
      * Update a change
      * 
      * <p>Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdatePlmChangeResponse>} - The async response
@@ -1129,7 +1182,8 @@ public class AsyncPlm {
      * Update a change
      * 
      * <p>Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1147,7 +1201,8 @@ public class AsyncPlm {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1159,7 +1214,8 @@ public class AsyncPlm {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdatePlmDocumentResponse>} - The async response
@@ -1172,7 +1228,8 @@ public class AsyncPlm {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1190,7 +1247,8 @@ public class AsyncPlm {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1202,7 +1260,8 @@ public class AsyncPlm {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdatePlmPartResponse>} - The async response
@@ -1215,7 +1274,8 @@ public class AsyncPlm {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -848,6 +848,11 @@ public class IntegrationSupport {
 
 
     @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("search_country")
+    private SearchCountry searchCountry;
+
+
+    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("search_domain")
     private SearchDomain searchDomain;
 
@@ -1969,6 +1974,10 @@ public class IntegrationSupport {
      */
     public List<String> rawObjects() {
         return this.rawObjects;
+    }
+
+    public Optional<SearchCountry> searchCountry() {
+        return Optional.ofNullable(this.searchCountry);
     }
 
     public Optional<SearchDomain> searchDomain() {
@@ -3335,6 +3344,12 @@ public class IntegrationSupport {
     }
 
 
+    public IntegrationSupport withSearchCountry(@Nullable SearchCountry searchCountry) {
+        this.searchCountry = searchCountry;
+        return this;
+    }
+
+
     public IntegrationSupport withSearchDomain(@Nullable SearchDomain searchDomain) {
         this.searchDomain = searchDomain;
         return this;
@@ -4061,6 +4076,7 @@ public class IntegrationSupport {
             Utils.enhancedDeepEquals(this.nativeWebhookVisitorId, other.nativeWebhookVisitorId) &&
             Utils.enhancedDeepEquals(this.outboundFields, other.outboundFields) &&
             Utils.enhancedDeepEquals(this.rawObjects, other.rawObjects) &&
+            Utils.enhancedDeepEquals(this.searchCountry, other.searchCountry) &&
             Utils.enhancedDeepEquals(this.searchDomain, other.searchDomain) &&
             Utils.enhancedDeepEquals(this.searchEmail, other.searchEmail) &&
             Utils.enhancedDeepEquals(this.searchId, other.searchId) &&
@@ -4212,38 +4228,38 @@ public class IntegrationSupport {
             nativeWebhookSessionId, nativeWebhookShipmentId, nativeWebhookStudentId,
             nativeWebhookTableId, nativeWebhookTaskId, nativeWebhookTemplateId,
             nativeWebhookType, nativeWebhookUpdatedGte, nativeWebhookVisitorId,
-            outboundFields, rawObjects, searchDomain,
-            searchEmail, searchId, searchLinkedinurl,
-            searchName, searchTwitter, slowFields,
-            virtualWebhookAccountId, virtualWebhookAdId, virtualWebhookApplicationId,
-            virtualWebhookApproverUserId, virtualWebhookAssignedUserId, virtualWebhookBankfeedaccountId,
-            virtualWebhookBenefitId, virtualWebhookBillId, virtualWebhookBranchId,
-            virtualWebhookBuildingId, virtualWebhookCalendarId, virtualWebhookCallId,
-            virtualWebhookCampaignId, virtualWebhookCandidateId, virtualWebhookCarrierId,
-            virtualWebhookChannelId, virtualWebhookCollectionId, virtualWebhookCompanyId,
-            virtualWebhookContactId, virtualWebhookCourseId, virtualWebhookCustomerId,
-            virtualWebhookCycleId, virtualWebhookDatabaseId, virtualWebhookDealId,
-            virtualWebhookEffectiveStatus, virtualWebhookEndLt, virtualWebhookEventId,
-            virtualWebhookExpand, virtualWebhookFields, virtualWebhookFormId,
-            virtualWebhookGroupId, virtualWebhookGuestId, virtualWebhookInvoiceId,
-            virtualWebhookIoId, virtualWebhookIssueId, virtualWebhookItemId,
-            virtualWebhookItemVariantId, virtualWebhookJobId, virtualWebhookLabelId,
-            virtualWebhookLeadId, virtualWebhookLeaseId, virtualWebhookLimit,
-            virtualWebhookLinkId, virtualWebhookListId, virtualWebhookListingId,
-            virtualWebhookLocationId, virtualWebhookMatterId, virtualWebhookMemberId,
-            virtualWebhookOrderId, virtualWebhookOrgId, virtualWebhookPageId,
-            virtualWebhookParentId, virtualWebhookPartId, virtualWebhookPatientId,
-            virtualWebhookPaymentId, virtualWebhookPipelineId, virtualWebhookPostId,
-            virtualWebhookPracticeareaId, virtualWebhookPractitionerId, virtualWebhookProfileId,
-            virtualWebhookProjectId, virtualWebhookPropertyId, virtualWebhookReference,
-            virtualWebhookRepoId, virtualWebhookReservationId, virtualWebhookResidentId,
-            virtualWebhookSaleschannelId, virtualWebhookSessionId, virtualWebhookShipmentId,
-            virtualWebhookSpaceId, virtualWebhookStartGte, virtualWebhookStatus,
-            virtualWebhookStudentId, virtualWebhookTableId, virtualWebhookTaskId,
-            virtualWebhookTemplateId, virtualWebhookTicketId, virtualWebhookType,
-            virtualWebhookUnitId, virtualWebhookUpdatedGte, virtualWebhookUserId,
-            virtualWebhookUserMentionedId, virtualWebhookVehicleId, virtualWebhookVisitorId,
-            webhookEvents);
+            outboundFields, rawObjects, searchCountry,
+            searchDomain, searchEmail, searchId,
+            searchLinkedinurl, searchName, searchTwitter,
+            slowFields, virtualWebhookAccountId, virtualWebhookAdId,
+            virtualWebhookApplicationId, virtualWebhookApproverUserId, virtualWebhookAssignedUserId,
+            virtualWebhookBankfeedaccountId, virtualWebhookBenefitId, virtualWebhookBillId,
+            virtualWebhookBranchId, virtualWebhookBuildingId, virtualWebhookCalendarId,
+            virtualWebhookCallId, virtualWebhookCampaignId, virtualWebhookCandidateId,
+            virtualWebhookCarrierId, virtualWebhookChannelId, virtualWebhookCollectionId,
+            virtualWebhookCompanyId, virtualWebhookContactId, virtualWebhookCourseId,
+            virtualWebhookCustomerId, virtualWebhookCycleId, virtualWebhookDatabaseId,
+            virtualWebhookDealId, virtualWebhookEffectiveStatus, virtualWebhookEndLt,
+            virtualWebhookEventId, virtualWebhookExpand, virtualWebhookFields,
+            virtualWebhookFormId, virtualWebhookGroupId, virtualWebhookGuestId,
+            virtualWebhookInvoiceId, virtualWebhookIoId, virtualWebhookIssueId,
+            virtualWebhookItemId, virtualWebhookItemVariantId, virtualWebhookJobId,
+            virtualWebhookLabelId, virtualWebhookLeadId, virtualWebhookLeaseId,
+            virtualWebhookLimit, virtualWebhookLinkId, virtualWebhookListId,
+            virtualWebhookListingId, virtualWebhookLocationId, virtualWebhookMatterId,
+            virtualWebhookMemberId, virtualWebhookOrderId, virtualWebhookOrgId,
+            virtualWebhookPageId, virtualWebhookParentId, virtualWebhookPartId,
+            virtualWebhookPatientId, virtualWebhookPaymentId, virtualWebhookPipelineId,
+            virtualWebhookPostId, virtualWebhookPracticeareaId, virtualWebhookPractitionerId,
+            virtualWebhookProfileId, virtualWebhookProjectId, virtualWebhookPropertyId,
+            virtualWebhookReference, virtualWebhookRepoId, virtualWebhookReservationId,
+            virtualWebhookResidentId, virtualWebhookSaleschannelId, virtualWebhookSessionId,
+            virtualWebhookShipmentId, virtualWebhookSpaceId, virtualWebhookStartGte,
+            virtualWebhookStatus, virtualWebhookStudentId, virtualWebhookTableId,
+            virtualWebhookTaskId, virtualWebhookTemplateId, virtualWebhookTicketId,
+            virtualWebhookType, virtualWebhookUnitId, virtualWebhookUpdatedGte,
+            virtualWebhookUserId, virtualWebhookUserMentionedId, virtualWebhookVehicleId,
+            virtualWebhookVisitorId, webhookEvents);
     }
     
     @Override
@@ -4413,6 +4429,7 @@ public class IntegrationSupport {
                 "nativeWebhookVisitorId", nativeWebhookVisitorId,
                 "outboundFields", outboundFields,
                 "rawObjects", rawObjects,
+                "searchCountry", searchCountry,
                 "searchDomain", searchDomain,
                 "searchEmail", searchEmail,
                 "searchId", searchId,
@@ -4839,6 +4856,8 @@ public class IntegrationSupport {
         private Map<String, String> outboundFields;
 
         private List<String> rawObjects;
+
+        private SearchCountry searchCountry;
 
         private SearchDomain searchDomain;
 
@@ -6019,6 +6038,12 @@ public class IntegrationSupport {
             return this;
         }
 
+        @JsonProperty("search_country")
+        public Builder searchCountry(@Nullable SearchCountry searchCountry) {
+            this.searchCountry = searchCountry;
+            return this;
+        }
+
         @JsonProperty("search_domain")
         public Builder searchDomain(@Nullable SearchDomain searchDomain) {
             this.searchDomain = searchDomain;
@@ -6737,6 +6762,7 @@ public class IntegrationSupport {
             _instance.outboundFields = outboundFields;
             _instance.rawObjects = Optional.ofNullable(rawObjects)
                         .orElseThrow(() -> new IllegalArgumentException("rawObjects cannot be null"));
+            _instance.searchCountry = searchCountry;
             _instance.searchDomain = searchDomain;
             _instance.searchEmail = searchEmail;
             _instance.searchId = searchId;

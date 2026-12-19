@@ -32,7 +32,7 @@
 
 ## createAnalyticsEvent
 
-Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsEvent.
+Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsEvent.
 
 ### Example Usage
 
@@ -62,13 +62,13 @@ public class Application {
                 .analyticsEvent(AnalyticsEvent.builder()
                     .createdAt(OffsetDateTime.parse("2023-06-21T03:13:22.954Z"))
                     .eventType(EventType.SCREEN_VIEW)
-                    .id("a470cadb-a284-49c7-82af-140248cf59a9")
+                    .id("705e72a9-01fb-4143-a8ec-1eea886ef849")
                     .metadata(Map.ofEntries(
                         Map.entry("key", PropertyAnalyticsEventMetadata.builder()
                             .build())))
                     .name("page_view")
                     .pageUrl("https://colossal-intellect.info/")
-                    .updatedAt(OffsetDateTime.parse("2023-09-29T05:31:35.161Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-09-29T07:25:48.563Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -102,7 +102,7 @@ public class Application {
 
 ## createCalendarEvent
 
-Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Returns the created CalendarEvent.
+Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarEvent.
 
 ### Example Usage
 
@@ -133,9 +133,9 @@ public class Application {
                     .attachments(List.of())
                     .conference(List.of())
                     .createdAt("2019-08-04T14:33:51.814Z")
-                    .endAt("2020-05-30T18:06:12.532Z")
+                    .endAt("2020-05-30T20:48:30.842Z")
                     .hasConference(false)
-                    .id("47b1e5c8-410c-4108-9f4b-2f9279ce049b")
+                    .id("80577976-5790-48cf-8753-4c2945c756b9")
                     .isAllDay(false)
                     .isFree(false)
                     .isPrivate(false)
@@ -145,14 +145,14 @@ public class Application {
                     .recurrence(List.of(
                         CalendarEventRecurrence.builder()
                             .count(4d)
-                            .endAt(OffsetDateTime.parse("2025-05-08T22:59:21.451Z"))
+                            .endAt(OffsetDateTime.parse("2025-05-09T17:57:17.294Z"))
                             .excludedDates(List.of(
-                                "2024-03-09T22:27:31.412Z"))
+                                "2024-03-10T13:35:37.378Z"))
                             .frequency(CalendarEventRecurrenceFrequency.YEARLY)
                             .includedDates(List.of(
-                                "2023-08-07T13:53:39.507Z",
-                                "2025-03-08T21:25:35.159Z",
-                                "2024-05-09T10:38:57.841Z"))
+                                "2023-08-08T03:05:18.202Z",
+                                "2025-03-09T15:50:29.740Z",
+                                "2024-05-10T02:19:46.992Z"))
                             .interval(7d)
                             .onDays(List.of(
                                 PropertyCalendarEventRecurrenceOnDays.TU,
@@ -482,11 +482,11 @@ public class Application {
                             .timezone("Pacific/Marquesas")
                             .weekStart(WeekStart.TU)
                             .build()))
-                    .startAt("2020-05-30T08:40:24.440Z")
+                    .startAt("2020-05-30T11:22:30.001Z")
                     .status(CalendarEventStatus.CONFIRMED)
                     .subject("Bestia vigor credo coadunatio appello error centum aegre.")
                     .timezone("Europe/Moscow")
-                    .updatedAt("2020-07-07T11:58:58.338Z")
+                    .updatedAt("2020-07-07T15:01:41.286Z")
                     .webUrl("https://good-natured-numeracy.net")
                     .build())
                 .connectionId("<id>")
@@ -521,7 +521,7 @@ public class Application {
 
 ## createCdpEvent
 
-Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Returns the created CdpEvent.
+Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpEvent.
 
 ### Example Usage
 
@@ -581,7 +581,7 @@ public class Application {
 
 ## createCrmEvent
 
-Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Returns the created CrmEvent.
+Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmEvent.
 
 ### Example Usage
 
@@ -612,13 +612,13 @@ public class Application {
                     .call(PropertyCrmEventCall.builder()
                         .description("Accusantium attero deludo.")
                         .duration(64d)
-                        .startAt(OffsetDateTime.parse("2025-01-20T19:26:12.618Z"))
+                        .startAt(OffsetDateTime.parse("2025-01-21T12:30:24.783Z"))
                         .build())
                     .createdAt(OffsetDateTime.parse("2020-07-14T04:53:23.784Z"))
-                    .id("438a3cf7-4193-4014-8bff-87b93aaf5d52")
+                    .id("91957d92-2cdd-4d44-8b99-81737aaf43a9")
                     .metadata(List.of())
                     .type(CrmEventType.CALL)
-                    .updatedAt(OffsetDateTime.parse("2026-12-08T06:18:22.285Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-12-09T06:28:15.658Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1227,7 +1227,7 @@ public class Application {
 
 ## patchCalendarEvent
 
-Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1258,9 +1258,9 @@ public class Application {
                     .attachments(List.of())
                     .conference(List.of())
                     .createdAt("2019-08-04T14:33:51.814Z")
-                    .endAt("2020-05-30T18:06:12.534Z")
+                    .endAt("2020-05-30T20:48:30.844Z")
                     .hasConference(false)
-                    .id("3c8420f6-e429-4a42-8c34-9357bc9fbbe2")
+                    .id("2928ed59-115b-4e04-8ef4-402bf2b6f929")
                     .isAllDay(false)
                     .isFree(false)
                     .isPrivate(false)
@@ -1270,14 +1270,14 @@ public class Application {
                     .recurrence(List.of(
                         CalendarEventRecurrence.builder()
                             .count(4d)
-                            .endAt(OffsetDateTime.parse("2025-05-08T22:59:21.469Z"))
+                            .endAt(OffsetDateTime.parse("2025-05-09T17:57:17.309Z"))
                             .excludedDates(List.of(
-                                "2024-03-09T22:27:31.426Z"))
+                                "2024-03-10T13:35:37.390Z"))
                             .frequency(CalendarEventRecurrenceFrequency.YEARLY)
                             .includedDates(List.of(
-                                "2023-08-07T13:53:39.519Z",
-                                "2025-03-08T21:25:35.176Z",
-                                "2024-05-09T10:38:57.856Z"))
+                                "2023-08-08T03:05:18.212Z",
+                                "2025-03-09T15:50:29.754Z",
+                                "2024-05-10T02:19:47.005Z"))
                             .interval(7d)
                             .onDays(List.of(
                                 PropertyCalendarEventRecurrenceOnDays.TU,
@@ -1607,11 +1607,11 @@ public class Application {
                             .timezone("Pacific/Marquesas")
                             .weekStart(WeekStart.TU)
                             .build()))
-                    .startAt("2020-05-30T08:40:24.442Z")
+                    .startAt("2020-05-30T11:22:30.003Z")
                     .status(CalendarEventStatus.CONFIRMED)
                     .subject("Bestia vigor credo coadunatio appello error centum aegre.")
                     .timezone("Europe/Moscow")
-                    .updatedAt("2020-07-07T11:58:58.341Z")
+                    .updatedAt("2020-07-07T15:01:41.288Z")
                     .webUrl("https://good-natured-numeracy.net")
                     .build())
                 .connectionId("<id>")
@@ -1647,7 +1647,7 @@ public class Application {
 
 ## patchCdpEvent
 
-Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1708,7 +1708,7 @@ public class Application {
 
 ## patchCrmEvent
 
-Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1739,13 +1739,13 @@ public class Application {
                     .call(PropertyCrmEventCall.builder()
                         .description("Accusantium attero deludo.")
                         .duration(64d)
-                        .startAt(OffsetDateTime.parse("2025-01-20T19:26:12.632Z"))
+                        .startAt(OffsetDateTime.parse("2025-01-21T12:30:24.795Z"))
                         .build())
                     .createdAt(OffsetDateTime.parse("2020-07-14T04:53:23.784Z"))
-                    .id("d48b7f0f-0af0-48c0-96f6-d4d4b007cbcb")
+                    .id("95f8240b-cc16-4b5a-9157-3f15b1c62ef6")
                     .metadata(List.of())
                     .type(CrmEventType.CALL)
-                    .updatedAt(OffsetDateTime.parse("2026-12-08T06:18:22.305Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-12-09T06:28:15.675Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1780,7 +1780,7 @@ public class Application {
 
 ## patchMessagingEvent
 
-Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1813,7 +1813,7 @@ public class Application {
                         .name("")
                         .build())
                     .createdAt(OffsetDateTime.parse("2019-05-30T19:44:46.461Z"))
-                    .id("d6b5b1b8-25ca-4524-a0dd-40a388fd3af1")
+                    .id("5785c6b1-b95d-4c2d-a8b6-f7fbd3eaebf0")
                     .isReplacingOriginal(false)
                     .metadata(List.of())
                     .type(MessagingEventType.BUTTON_CLICK)
@@ -2019,7 +2019,7 @@ public class Application {
 
 ## updateCalendarEvent
 
-Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2050,9 +2050,9 @@ public class Application {
                     .attachments(List.of())
                     .conference(List.of())
                     .createdAt("2019-08-04T14:33:51.814Z")
-                    .endAt("2020-05-30T18:06:12.534Z")
+                    .endAt("2020-05-30T20:48:30.844Z")
                     .hasConference(false)
-                    .id("3c8420f6-e429-4a42-8c34-9357bc9fbbe2")
+                    .id("2928ed59-115b-4e04-8ef4-402bf2b6f929")
                     .isAllDay(false)
                     .isFree(false)
                     .isPrivate(false)
@@ -2062,14 +2062,14 @@ public class Application {
                     .recurrence(List.of(
                         CalendarEventRecurrence.builder()
                             .count(4d)
-                            .endAt(OffsetDateTime.parse("2025-05-08T22:59:21.469Z"))
+                            .endAt(OffsetDateTime.parse("2025-05-09T17:57:17.309Z"))
                             .excludedDates(List.of(
-                                "2024-03-09T22:27:31.426Z"))
+                                "2024-03-10T13:35:37.390Z"))
                             .frequency(CalendarEventRecurrenceFrequency.YEARLY)
                             .includedDates(List.of(
-                                "2023-08-07T13:53:39.519Z",
-                                "2025-03-08T21:25:35.176Z",
-                                "2024-05-09T10:38:57.856Z"))
+                                "2023-08-08T03:05:18.212Z",
+                                "2025-03-09T15:50:29.754Z",
+                                "2024-05-10T02:19:47.005Z"))
                             .interval(7d)
                             .onDays(List.of(
                                 PropertyCalendarEventRecurrenceOnDays.TU,
@@ -2399,11 +2399,11 @@ public class Application {
                             .timezone("Pacific/Marquesas")
                             .weekStart(WeekStart.TU)
                             .build()))
-                    .startAt("2020-05-30T08:40:24.442Z")
+                    .startAt("2020-05-30T11:22:30.003Z")
                     .status(CalendarEventStatus.CONFIRMED)
                     .subject("Bestia vigor credo coadunatio appello error centum aegre.")
                     .timezone("Europe/Moscow")
-                    .updatedAt("2020-07-07T11:58:58.341Z")
+                    .updatedAt("2020-07-07T15:01:41.288Z")
                     .webUrl("https://good-natured-numeracy.net")
                     .build())
                 .connectionId("<id>")
@@ -2439,7 +2439,7 @@ public class Application {
 
 ## updateCdpEvent
 
-Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2500,7 +2500,7 @@ public class Application {
 
 ## updateCrmEvent
 
-Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2531,13 +2531,13 @@ public class Application {
                     .call(PropertyCrmEventCall.builder()
                         .description("Accusantium attero deludo.")
                         .duration(64d)
-                        .startAt(OffsetDateTime.parse("2025-01-20T19:26:12.632Z"))
+                        .startAt(OffsetDateTime.parse("2025-01-21T12:30:24.795Z"))
                         .build())
                     .createdAt(OffsetDateTime.parse("2020-07-14T04:53:23.784Z"))
-                    .id("d48b7f0f-0af0-48c0-96f6-d4d4b007cbcb")
+                    .id("95f8240b-cc16-4b5a-9157-3f15b1c62ef6")
                     .metadata(List.of())
                     .type(CrmEventType.CALL)
-                    .updatedAt(OffsetDateTime.parse("2026-12-08T06:18:22.305Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-12-09T06:28:15.675Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2572,7 +2572,7 @@ public class Application {
 
 ## updateMessagingEvent
 
-Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2605,7 +2605,7 @@ public class Application {
                         .name("")
                         .build())
                     .createdAt(OffsetDateTime.parse("2019-05-30T19:44:46.461Z"))
-                    .id("d6b5b1b8-25ca-4524-a0dd-40a388fd3af1")
+                    .id("5785c6b1-b95d-4c2d-a8b6-f7fbd3eaebf0")
                     .isReplacingOriginal(false)
                     .metadata(List.of())
                     .type(MessagingEventType.BUTTON_CLICK)

@@ -112,7 +112,10 @@ public class AsyncMartech {
      * Create a campaign
      * 
      * <p>Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they
-     * are mapped to the provider's API. Returns the created MarketingCampaign.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MarketingCampaign.
      * 
      * @return The async call builder
      */
@@ -124,7 +127,10 @@ public class AsyncMartech {
      * Create a campaign
      * 
      * <p>Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they
-     * are mapped to the provider's API. Returns the created MarketingCampaign.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MarketingCampaign.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateMartechCampaignResponse>} - The async response
@@ -137,7 +143,10 @@ public class AsyncMartech {
      * Create a campaign
      * 
      * <p>Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they
-     * are mapped to the provider's API. Returns the created MarketingCampaign.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MarketingCampaign.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -155,7 +164,10 @@ public class AsyncMartech {
      * Create a list
      * 
      * <p>Creates a MarketingList. Provide the unified MarketingList fields in the request body; they are
-     * mapped to the provider's API. Returns the created MarketingList.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MarketingList.
      * 
      * @return The async call builder
      */
@@ -167,7 +179,10 @@ public class AsyncMartech {
      * Create a list
      * 
      * <p>Creates a MarketingList. Provide the unified MarketingList fields in the request body; they are
-     * mapped to the provider's API. Returns the created MarketingList.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MarketingList.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateMartechListResponse>} - The async response
@@ -180,7 +195,10 @@ public class AsyncMartech {
      * Create a list
      * 
      * <p>Creates a MarketingList. Provide the unified MarketingList fields in the request body; they are
-     * mapped to the provider's API. Returns the created MarketingList.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MarketingList.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -198,7 +216,10 @@ public class AsyncMartech {
      * Create a member
      * 
      * <p>Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are
-     * mapped to the provider's API. Returns the created MarketingMember.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MarketingMember.
      * 
      * @return The async call builder
      */
@@ -210,7 +231,10 @@ public class AsyncMartech {
      * Create a member
      * 
      * <p>Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are
-     * mapped to the provider's API. Returns the created MarketingMember.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MarketingMember.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateMartechMemberResponse>} - The async response
@@ -223,7 +247,10 @@ public class AsyncMartech {
      * Create a member
      * 
      * <p>Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are
-     * mapped to the provider's API. Returns the created MarketingMember.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MarketingMember.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -602,7 +629,8 @@ public class AsyncMartech {
      * Update a campaign
      * 
      * <p>Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -614,7 +642,8 @@ public class AsyncMartech {
      * Update a campaign
      * 
      * <p>Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchMartechCampaignResponse>} - The async response
@@ -627,7 +656,8 @@ public class AsyncMartech {
      * Update a campaign
      * 
      * <p>Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -645,7 +675,8 @@ public class AsyncMartech {
      * Update a list
      * 
      * <p>Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -657,7 +688,8 @@ public class AsyncMartech {
      * Update a list
      * 
      * <p>Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchMartechListResponse>} - The async response
@@ -670,7 +702,8 @@ public class AsyncMartech {
      * Update a list
      * 
      * <p>Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -688,7 +721,8 @@ public class AsyncMartech {
      * Update a member
      * 
      * <p>Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -700,7 +734,8 @@ public class AsyncMartech {
      * Update a member
      * 
      * <p>Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchMartechMemberResponse>} - The async response
@@ -713,7 +748,8 @@ public class AsyncMartech {
      * Update a member
      * 
      * <p>Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -851,7 +887,8 @@ public class AsyncMartech {
      * Update a campaign
      * 
      * <p>Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -863,7 +900,8 @@ public class AsyncMartech {
      * Update a campaign
      * 
      * <p>Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateMartechCampaignResponse>} - The async response
@@ -876,7 +914,8 @@ public class AsyncMartech {
      * Update a campaign
      * 
      * <p>Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -894,7 +933,8 @@ public class AsyncMartech {
      * Update a list
      * 
      * <p>Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -906,7 +946,8 @@ public class AsyncMartech {
      * Update a list
      * 
      * <p>Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateMartechListResponse>} - The async response
@@ -919,7 +960,8 @@ public class AsyncMartech {
      * Update a list
      * 
      * <p>Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -937,7 +979,8 @@ public class AsyncMartech {
      * Update a member
      * 
      * <p>Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -949,7 +992,8 @@ public class AsyncMartech {
      * Update a member
      * 
      * <p>Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateMartechMemberResponse>} - The async response
@@ -962,7 +1006,8 @@ public class AsyncMartech {
      * Update a member
      * 
      * <p>Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

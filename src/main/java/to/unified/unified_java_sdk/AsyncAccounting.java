@@ -589,7 +589,10 @@ public class AsyncAccounting {
      * Create an account
      * 
      * <p>Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingAccount.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingAccount.
      * 
      * @return The async call builder
      */
@@ -601,7 +604,10 @@ public class AsyncAccounting {
      * Create an account
      * 
      * <p>Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingAccount.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingAccount.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingAccountResponse>} - The async response
@@ -614,7 +620,10 @@ public class AsyncAccounting {
      * Create an account
      * 
      * <p>Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingAccount.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingAccount.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -632,7 +641,10 @@ public class AsyncAccounting {
      * Create a bankfeedaccount
      * 
      * <p>Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the
-     * request body; they are mapped to the provider's API. Returns the created AccountingBankfeedaccount.
+     * request body; they are mapped to the provider's API. Fields the integration does not support are not
+     * sent to it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingBankfeedaccount.
      * 
      * @return The async call builder
      */
@@ -644,7 +656,10 @@ public class AsyncAccounting {
      * Create a bankfeedaccount
      * 
      * <p>Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the
-     * request body; they are mapped to the provider's API. Returns the created AccountingBankfeedaccount.
+     * request body; they are mapped to the provider's API. Fields the integration does not support are not
+     * sent to it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingBankfeedaccount.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingBankfeedaccountResponse>} - The async response
@@ -657,7 +672,10 @@ public class AsyncAccounting {
      * Create a bankfeedaccount
      * 
      * <p>Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the
-     * request body; they are mapped to the provider's API. Returns the created AccountingBankfeedaccount.
+     * request body; they are mapped to the provider's API. Fields the integration does not support are not
+     * sent to it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingBankfeedaccount.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -675,8 +693,10 @@ public class AsyncAccounting {
      * Create a bankfeedtransaction
      * 
      * <p>Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in
-     * the request body; they are mapped to the provider's API. Returns the created
-     * AccountingBankfeedtransaction.
+     * the request body; they are mapped to the provider's API. Fields the integration does not support are
+     * not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingBankfeedtransaction.
      * 
      * @return The async call builder
      */
@@ -688,8 +708,10 @@ public class AsyncAccounting {
      * Create a bankfeedtransaction
      * 
      * <p>Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in
-     * the request body; they are mapped to the provider's API. Returns the created
-     * AccountingBankfeedtransaction.
+     * the request body; they are mapped to the provider's API. Fields the integration does not support are
+     * not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingBankfeedtransaction.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingBankfeedtransactionResponse>} - The async response
@@ -702,8 +724,10 @@ public class AsyncAccounting {
      * Create a bankfeedtransaction
      * 
      * <p>Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in
-     * the request body; they are mapped to the provider's API. Returns the created
-     * AccountingBankfeedtransaction.
+     * the request body; they are mapped to the provider's API. Fields the integration does not support are
+     * not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingBankfeedtransaction.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -721,7 +745,10 @@ public class AsyncAccounting {
      * Create a bill
      * 
      * <p>Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingBill.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingBill.
      * 
      * @return The async call builder
      */
@@ -733,7 +760,10 @@ public class AsyncAccounting {
      * Create a bill
      * 
      * <p>Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingBill.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingBill.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingBillResponse>} - The async response
@@ -746,7 +776,10 @@ public class AsyncAccounting {
      * Create a bill
      * 
      * <p>Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingBill.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingBill.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -764,7 +797,10 @@ public class AsyncAccounting {
      * Create a category
      * 
      * <p>Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body;
-     * they are mapped to the provider's API. Returns the created AccountingCategory.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingCategory.
      * 
      * @return The async call builder
      */
@@ -776,7 +812,10 @@ public class AsyncAccounting {
      * Create a category
      * 
      * <p>Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body;
-     * they are mapped to the provider's API. Returns the created AccountingCategory.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingCategory.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingCategoryResponse>} - The async response
@@ -789,7 +828,10 @@ public class AsyncAccounting {
      * Create a category
      * 
      * <p>Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body;
-     * they are mapped to the provider's API. Returns the created AccountingCategory.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingCategory.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -807,7 +849,10 @@ public class AsyncAccounting {
      * Create a contact
      * 
      * <p>Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingContact.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingContact.
      * 
      * @return The async call builder
      */
@@ -819,7 +864,10 @@ public class AsyncAccounting {
      * Create a contact
      * 
      * <p>Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingContact.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingContact.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingContactResponse>} - The async response
@@ -832,7 +880,10 @@ public class AsyncAccounting {
      * Create a contact
      * 
      * <p>Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingContact.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingContact.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -850,7 +901,10 @@ public class AsyncAccounting {
      * Create a creditmemo
      * 
      * <p>Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body;
-     * they are mapped to the provider's API. Returns the created AccountingCreditmemo.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingCreditmemo.
      * 
      * @return The async call builder
      */
@@ -862,7 +916,10 @@ public class AsyncAccounting {
      * Create a creditmemo
      * 
      * <p>Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body;
-     * they are mapped to the provider's API. Returns the created AccountingCreditmemo.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingCreditmemo.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingCreditmemoResponse>} - The async response
@@ -875,7 +932,10 @@ public class AsyncAccounting {
      * Create a creditmemo
      * 
      * <p>Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body;
-     * they are mapped to the provider's API. Returns the created AccountingCreditmemo.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingCreditmemo.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -893,7 +953,10 @@ public class AsyncAccounting {
      * Create an expense
      * 
      * <p>Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingExpense.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingExpense.
      * 
      * @return The async call builder
      */
@@ -905,7 +968,10 @@ public class AsyncAccounting {
      * Create an expense
      * 
      * <p>Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingExpense.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingExpense.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingExpenseResponse>} - The async response
@@ -918,7 +984,10 @@ public class AsyncAccounting {
      * Create an expense
      * 
      * <p>Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingExpense.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingExpense.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -936,7 +1005,10 @@ public class AsyncAccounting {
      * Create an expensereport
      * 
      * <p>Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request
-     * body; they are mapped to the provider's API. Returns the created AccountingExpensereport.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingExpensereport.
      * 
      * @return The async call builder
      */
@@ -948,7 +1020,10 @@ public class AsyncAccounting {
      * Create an expensereport
      * 
      * <p>Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request
-     * body; they are mapped to the provider's API. Returns the created AccountingExpensereport.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingExpensereport.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingExpensereportResponse>} - The async response
@@ -961,7 +1036,10 @@ public class AsyncAccounting {
      * Create an expensereport
      * 
      * <p>Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request
-     * body; they are mapped to the provider's API. Returns the created AccountingExpensereport.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingExpensereport.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -979,7 +1057,10 @@ public class AsyncAccounting {
      * Create an invoice
      * 
      * <p>Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingInvoice.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingInvoice.
      * 
      * @return The async call builder
      */
@@ -991,7 +1072,10 @@ public class AsyncAccounting {
      * Create an invoice
      * 
      * <p>Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingInvoice.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingInvoice.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingInvoiceResponse>} - The async response
@@ -1004,7 +1088,10 @@ public class AsyncAccounting {
      * Create an invoice
      * 
      * <p>Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingInvoice.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingInvoice.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1022,7 +1109,10 @@ public class AsyncAccounting {
      * Create a journal
      * 
      * <p>Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingJournal.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingJournal.
      * 
      * @return The async call builder
      */
@@ -1034,7 +1124,10 @@ public class AsyncAccounting {
      * Create a journal
      * 
      * <p>Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingJournal.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingJournal.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingJournalResponse>} - The async response
@@ -1047,7 +1140,10 @@ public class AsyncAccounting {
      * Create a journal
      * 
      * <p>Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingJournal.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingJournal.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1065,7 +1161,10 @@ public class AsyncAccounting {
      * Create an order
      * 
      * <p>Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingOrder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingOrder.
      * 
      * @return The async call builder
      * @deprecated method: This will be removed in a future release, please migrate away from it as soon as possible.
@@ -1079,7 +1178,10 @@ public class AsyncAccounting {
      * Create an order
      * 
      * <p>Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingOrder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingOrder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingOrderResponse>} - The async response
@@ -1094,7 +1196,10 @@ public class AsyncAccounting {
      * Create an order
      * 
      * <p>Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingOrder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingOrder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1114,7 +1219,10 @@ public class AsyncAccounting {
      * Create a paymentterm
      * 
      * <p>Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request
-     * body; they are mapped to the provider's API. Returns the created AccountingPaymentterm.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingPaymentterm.
      * 
      * @return The async call builder
      */
@@ -1126,7 +1234,10 @@ public class AsyncAccounting {
      * Create a paymentterm
      * 
      * <p>Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request
-     * body; they are mapped to the provider's API. Returns the created AccountingPaymentterm.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingPaymentterm.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingPaymenttermResponse>} - The async response
@@ -1139,7 +1250,10 @@ public class AsyncAccounting {
      * Create a paymentterm
      * 
      * <p>Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request
-     * body; they are mapped to the provider's API. Returns the created AccountingPaymentterm.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingPaymentterm.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1157,7 +1271,10 @@ public class AsyncAccounting {
      * Create a project
      * 
      * <p>Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingProject.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingProject.
      * 
      * @return The async call builder
      */
@@ -1169,7 +1286,10 @@ public class AsyncAccounting {
      * Create a project
      * 
      * <p>Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingProject.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingProject.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingProjectResponse>} - The async response
@@ -1182,7 +1302,10 @@ public class AsyncAccounting {
      * Create a project
      * 
      * <p>Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingProject.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingProject.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1200,7 +1323,10 @@ public class AsyncAccounting {
      * Create a purchaseorder
      * 
      * <p>Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request
-     * body; they are mapped to the provider's API. Returns the created AccountingPurchaseorder.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingPurchaseorder.
      * 
      * @return The async call builder
      */
@@ -1212,7 +1338,10 @@ public class AsyncAccounting {
      * Create a purchaseorder
      * 
      * <p>Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request
-     * body; they are mapped to the provider's API. Returns the created AccountingPurchaseorder.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingPurchaseorder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingPurchaseorderResponse>} - The async response
@@ -1225,7 +1354,10 @@ public class AsyncAccounting {
      * Create a purchaseorder
      * 
      * <p>Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request
-     * body; they are mapped to the provider's API. Returns the created AccountingPurchaseorder.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingPurchaseorder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1243,7 +1375,10 @@ public class AsyncAccounting {
      * Create a quote
      * 
      * <p>Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingQuote.
      * 
      * @return The async call builder
      */
@@ -1255,7 +1390,10 @@ public class AsyncAccounting {
      * Create a quote
      * 
      * <p>Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingQuoteResponse>} - The async response
@@ -1268,7 +1406,10 @@ public class AsyncAccounting {
      * Create a quote
      * 
      * <p>Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1286,7 +1427,10 @@ public class AsyncAccounting {
      * Create a salesorder
      * 
      * <p>Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body;
-     * they are mapped to the provider's API. Returns the created AccountingSalesorder.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingSalesorder.
      * 
      * @return The async call builder
      */
@@ -1298,7 +1442,10 @@ public class AsyncAccounting {
      * Create a salesorder
      * 
      * <p>Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body;
-     * they are mapped to the provider's API. Returns the created AccountingSalesorder.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingSalesorder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingSalesorderResponse>} - The async response
@@ -1311,7 +1458,10 @@ public class AsyncAccounting {
      * Create a salesorder
      * 
      * <p>Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body;
-     * they are mapped to the provider's API. Returns the created AccountingSalesorder.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingSalesorder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1329,7 +1479,10 @@ public class AsyncAccounting {
      * Create a taxrate
      * 
      * <p>Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingTaxrate.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingTaxrate.
      * 
      * @return The async call builder
      */
@@ -1341,7 +1494,10 @@ public class AsyncAccounting {
      * Create a taxrate
      * 
      * <p>Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingTaxrate.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingTaxrate.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingTaxrateResponse>} - The async response
@@ -1354,7 +1510,10 @@ public class AsyncAccounting {
      * Create a taxrate
      * 
      * <p>Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingTaxrate.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingTaxrate.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1372,7 +1531,10 @@ public class AsyncAccounting {
      * Create a transaction
      * 
      * <p>Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request
-     * body; they are mapped to the provider's API. Returns the created AccountingTransaction.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingTransaction.
      * 
      * @return The async call builder
      */
@@ -1384,7 +1546,10 @@ public class AsyncAccounting {
      * Create a transaction
      * 
      * <p>Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request
-     * body; they are mapped to the provider's API. Returns the created AccountingTransaction.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingTransaction.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingTransactionResponse>} - The async response
@@ -1397,7 +1562,10 @@ public class AsyncAccounting {
      * Create a transaction
      * 
      * <p>Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request
-     * body; they are mapped to the provider's API. Returns the created AccountingTransaction.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingTransaction.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1415,7 +1583,10 @@ public class AsyncAccounting {
      * Create a vendorcredit
      * 
      * <p>Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request
-     * body; they are mapped to the provider's API. Returns the created AccountingVendorcredit.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingVendorcredit.
      * 
      * @return The async call builder
      */
@@ -1427,7 +1598,10 @@ public class AsyncAccounting {
      * Create a vendorcredit
      * 
      * <p>Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request
-     * body; they are mapped to the provider's API. Returns the created AccountingVendorcredit.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingVendorcredit.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingVendorcreditResponse>} - The async response
@@ -1440,7 +1614,10 @@ public class AsyncAccounting {
      * Create a vendorcredit
      * 
      * <p>Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request
-     * body; they are mapped to the provider's API. Returns the created AccountingVendorcredit.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingVendorcredit.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4402,7 +4579,8 @@ public class AsyncAccounting {
      * Update an account
      * 
      * <p>Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4414,7 +4592,8 @@ public class AsyncAccounting {
      * Update an account
      * 
      * <p>Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingAccountResponse>} - The async response
@@ -4427,7 +4606,8 @@ public class AsyncAccounting {
      * Update an account
      * 
      * <p>Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4445,7 +4625,8 @@ public class AsyncAccounting {
      * Update a bankfeedaccount
      * 
      * <p>Updates the AccountingBankfeedaccount identified by `id`. Provide the unified
-     * AccountingBankfeedaccount fields to change in the request body.
+     * AccountingBankfeedaccount fields to change in the request body. Fields the integration does not
+     * support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4457,7 +4638,8 @@ public class AsyncAccounting {
      * Update a bankfeedaccount
      * 
      * <p>Updates the AccountingBankfeedaccount identified by `id`. Provide the unified
-     * AccountingBankfeedaccount fields to change in the request body.
+     * AccountingBankfeedaccount fields to change in the request body. Fields the integration does not
+     * support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingBankfeedaccountResponse>} - The async response
@@ -4470,7 +4652,8 @@ public class AsyncAccounting {
      * Update a bankfeedaccount
      * 
      * <p>Updates the AccountingBankfeedaccount identified by `id`. Provide the unified
-     * AccountingBankfeedaccount fields to change in the request body.
+     * AccountingBankfeedaccount fields to change in the request body. Fields the integration does not
+     * support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4488,7 +4671,8 @@ public class AsyncAccounting {
      * Update a bankfeedtransaction
      * 
      * <p>Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified
-     * AccountingBankfeedtransaction fields to change in the request body.
+     * AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not
+     * support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4500,7 +4684,8 @@ public class AsyncAccounting {
      * Update a bankfeedtransaction
      * 
      * <p>Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified
-     * AccountingBankfeedtransaction fields to change in the request body.
+     * AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not
+     * support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingBankfeedtransactionResponse>} - The async response
@@ -4513,7 +4698,8 @@ public class AsyncAccounting {
      * Update a bankfeedtransaction
      * 
      * <p>Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified
-     * AccountingBankfeedtransaction fields to change in the request body.
+     * AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not
+     * support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4531,7 +4717,8 @@ public class AsyncAccounting {
      * Update a bill
      * 
      * <p>Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4543,7 +4730,8 @@ public class AsyncAccounting {
      * Update a bill
      * 
      * <p>Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingBillResponse>} - The async response
@@ -4556,7 +4744,8 @@ public class AsyncAccounting {
      * Update a bill
      * 
      * <p>Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4574,7 +4763,8 @@ public class AsyncAccounting {
      * Update a category
      * 
      * <p>Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4586,7 +4776,8 @@ public class AsyncAccounting {
      * Update a category
      * 
      * <p>Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingCategoryResponse>} - The async response
@@ -4599,7 +4790,8 @@ public class AsyncAccounting {
      * Update a category
      * 
      * <p>Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4617,7 +4809,8 @@ public class AsyncAccounting {
      * Update a contact
      * 
      * <p>Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4629,7 +4822,8 @@ public class AsyncAccounting {
      * Update a contact
      * 
      * <p>Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingContactResponse>} - The async response
@@ -4642,7 +4836,8 @@ public class AsyncAccounting {
      * Update a contact
      * 
      * <p>Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4660,7 +4855,8 @@ public class AsyncAccounting {
      * Update a creditmemo
      * 
      * <p>Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4672,7 +4868,8 @@ public class AsyncAccounting {
      * Update a creditmemo
      * 
      * <p>Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingCreditmemoResponse>} - The async response
@@ -4685,7 +4882,8 @@ public class AsyncAccounting {
      * Update a creditmemo
      * 
      * <p>Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4703,7 +4901,8 @@ public class AsyncAccounting {
      * Update an expense
      * 
      * <p>Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4715,7 +4914,8 @@ public class AsyncAccounting {
      * Update an expense
      * 
      * <p>Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingExpenseResponse>} - The async response
@@ -4728,7 +4928,8 @@ public class AsyncAccounting {
      * Update an expense
      * 
      * <p>Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4746,7 +4947,8 @@ public class AsyncAccounting {
      * Update an expensereport
      * 
      * <p>Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4758,7 +4960,8 @@ public class AsyncAccounting {
      * Update an expensereport
      * 
      * <p>Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingExpensereportResponse>} - The async response
@@ -4771,7 +4974,8 @@ public class AsyncAccounting {
      * Update an expensereport
      * 
      * <p>Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4789,7 +4993,8 @@ public class AsyncAccounting {
      * Update an invoice
      * 
      * <p>Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4801,7 +5006,8 @@ public class AsyncAccounting {
      * Update an invoice
      * 
      * <p>Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingInvoiceResponse>} - The async response
@@ -4814,7 +5020,8 @@ public class AsyncAccounting {
      * Update an invoice
      * 
      * <p>Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4832,7 +5039,8 @@ public class AsyncAccounting {
      * Update a journal
      * 
      * <p>Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4844,7 +5052,8 @@ public class AsyncAccounting {
      * Update a journal
      * 
      * <p>Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingJournalResponse>} - The async response
@@ -4857,7 +5066,8 @@ public class AsyncAccounting {
      * Update a journal
      * 
      * <p>Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4875,7 +5085,8 @@ public class AsyncAccounting {
      * Update an order
      * 
      * <p>Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      * @deprecated method: This will be removed in a future release, please migrate away from it as soon as possible.
@@ -4889,7 +5100,8 @@ public class AsyncAccounting {
      * Update an order
      * 
      * <p>Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingOrderResponse>} - The async response
@@ -4904,7 +5116,8 @@ public class AsyncAccounting {
      * Update an order
      * 
      * <p>Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4924,7 +5137,8 @@ public class AsyncAccounting {
      * Update a paymentterm
      * 
      * <p>Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4936,7 +5150,8 @@ public class AsyncAccounting {
      * Update a paymentterm
      * 
      * <p>Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingPaymenttermResponse>} - The async response
@@ -4949,7 +5164,8 @@ public class AsyncAccounting {
      * Update a paymentterm
      * 
      * <p>Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4967,7 +5183,8 @@ public class AsyncAccounting {
      * Update a project
      * 
      * <p>Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -4979,7 +5196,8 @@ public class AsyncAccounting {
      * Update a project
      * 
      * <p>Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingProjectResponse>} - The async response
@@ -4992,7 +5210,8 @@ public class AsyncAccounting {
      * Update a project
      * 
      * <p>Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -5010,7 +5229,8 @@ public class AsyncAccounting {
      * Update a purchaseorder
      * 
      * <p>Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -5022,7 +5242,8 @@ public class AsyncAccounting {
      * Update a purchaseorder
      * 
      * <p>Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingPurchaseorderResponse>} - The async response
@@ -5035,7 +5256,8 @@ public class AsyncAccounting {
      * Update a purchaseorder
      * 
      * <p>Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -5053,7 +5275,8 @@ public class AsyncAccounting {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -5065,7 +5288,8 @@ public class AsyncAccounting {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingQuoteResponse>} - The async response
@@ -5078,7 +5302,8 @@ public class AsyncAccounting {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -5096,7 +5321,8 @@ public class AsyncAccounting {
      * Update a salesorder
      * 
      * <p>Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -5108,7 +5334,8 @@ public class AsyncAccounting {
      * Update a salesorder
      * 
      * <p>Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingSalesorderResponse>} - The async response
@@ -5121,7 +5348,8 @@ public class AsyncAccounting {
      * Update a salesorder
      * 
      * <p>Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -5139,7 +5367,8 @@ public class AsyncAccounting {
      * Update a taxrate
      * 
      * <p>Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -5151,7 +5380,8 @@ public class AsyncAccounting {
      * Update a taxrate
      * 
      * <p>Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingTaxrateResponse>} - The async response
@@ -5164,7 +5394,8 @@ public class AsyncAccounting {
      * Update a taxrate
      * 
      * <p>Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -5182,7 +5413,8 @@ public class AsyncAccounting {
      * Update a transaction
      * 
      * <p>Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -5194,7 +5426,8 @@ public class AsyncAccounting {
      * Update a transaction
      * 
      * <p>Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingTransactionResponse>} - The async response
@@ -5207,7 +5440,8 @@ public class AsyncAccounting {
      * Update a transaction
      * 
      * <p>Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -5225,7 +5459,8 @@ public class AsyncAccounting {
      * Update a vendorcredit
      * 
      * <p>Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -5237,7 +5472,8 @@ public class AsyncAccounting {
      * Update a vendorcredit
      * 
      * <p>Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingVendorcreditResponse>} - The async response
@@ -5250,7 +5486,8 @@ public class AsyncAccounting {
      * Update a vendorcredit
      * 
      * <p>Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6074,7 +6311,8 @@ public class AsyncAccounting {
      * Update an account
      * 
      * <p>Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6086,7 +6324,8 @@ public class AsyncAccounting {
      * Update an account
      * 
      * <p>Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingAccountResponse>} - The async response
@@ -6099,7 +6338,8 @@ public class AsyncAccounting {
      * Update an account
      * 
      * <p>Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6117,7 +6357,8 @@ public class AsyncAccounting {
      * Update a bankfeedaccount
      * 
      * <p>Updates the AccountingBankfeedaccount identified by `id`. Provide the unified
-     * AccountingBankfeedaccount fields to change in the request body.
+     * AccountingBankfeedaccount fields to change in the request body. Fields the integration does not
+     * support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6129,7 +6370,8 @@ public class AsyncAccounting {
      * Update a bankfeedaccount
      * 
      * <p>Updates the AccountingBankfeedaccount identified by `id`. Provide the unified
-     * AccountingBankfeedaccount fields to change in the request body.
+     * AccountingBankfeedaccount fields to change in the request body. Fields the integration does not
+     * support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingBankfeedaccountResponse>} - The async response
@@ -6142,7 +6384,8 @@ public class AsyncAccounting {
      * Update a bankfeedaccount
      * 
      * <p>Updates the AccountingBankfeedaccount identified by `id`. Provide the unified
-     * AccountingBankfeedaccount fields to change in the request body.
+     * AccountingBankfeedaccount fields to change in the request body. Fields the integration does not
+     * support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6160,7 +6403,8 @@ public class AsyncAccounting {
      * Update a bankfeedtransaction
      * 
      * <p>Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified
-     * AccountingBankfeedtransaction fields to change in the request body.
+     * AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not
+     * support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6172,7 +6416,8 @@ public class AsyncAccounting {
      * Update a bankfeedtransaction
      * 
      * <p>Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified
-     * AccountingBankfeedtransaction fields to change in the request body.
+     * AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not
+     * support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingBankfeedtransactionResponse>} - The async response
@@ -6185,7 +6430,8 @@ public class AsyncAccounting {
      * Update a bankfeedtransaction
      * 
      * <p>Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified
-     * AccountingBankfeedtransaction fields to change in the request body.
+     * AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not
+     * support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6203,7 +6449,8 @@ public class AsyncAccounting {
      * Update a bill
      * 
      * <p>Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6215,7 +6462,8 @@ public class AsyncAccounting {
      * Update a bill
      * 
      * <p>Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingBillResponse>} - The async response
@@ -6228,7 +6476,8 @@ public class AsyncAccounting {
      * Update a bill
      * 
      * <p>Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6246,7 +6495,8 @@ public class AsyncAccounting {
      * Update a category
      * 
      * <p>Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6258,7 +6508,8 @@ public class AsyncAccounting {
      * Update a category
      * 
      * <p>Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingCategoryResponse>} - The async response
@@ -6271,7 +6522,8 @@ public class AsyncAccounting {
      * Update a category
      * 
      * <p>Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6289,7 +6541,8 @@ public class AsyncAccounting {
      * Update a contact
      * 
      * <p>Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6301,7 +6554,8 @@ public class AsyncAccounting {
      * Update a contact
      * 
      * <p>Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingContactResponse>} - The async response
@@ -6314,7 +6568,8 @@ public class AsyncAccounting {
      * Update a contact
      * 
      * <p>Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6332,7 +6587,8 @@ public class AsyncAccounting {
      * Update a creditmemo
      * 
      * <p>Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6344,7 +6600,8 @@ public class AsyncAccounting {
      * Update a creditmemo
      * 
      * <p>Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingCreditmemoResponse>} - The async response
@@ -6357,7 +6614,8 @@ public class AsyncAccounting {
      * Update a creditmemo
      * 
      * <p>Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6375,7 +6633,8 @@ public class AsyncAccounting {
      * Update an expense
      * 
      * <p>Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6387,7 +6646,8 @@ public class AsyncAccounting {
      * Update an expense
      * 
      * <p>Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingExpenseResponse>} - The async response
@@ -6400,7 +6660,8 @@ public class AsyncAccounting {
      * Update an expense
      * 
      * <p>Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6418,7 +6679,8 @@ public class AsyncAccounting {
      * Update an expensereport
      * 
      * <p>Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6430,7 +6692,8 @@ public class AsyncAccounting {
      * Update an expensereport
      * 
      * <p>Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingExpensereportResponse>} - The async response
@@ -6443,7 +6706,8 @@ public class AsyncAccounting {
      * Update an expensereport
      * 
      * <p>Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6461,7 +6725,8 @@ public class AsyncAccounting {
      * Update an invoice
      * 
      * <p>Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6473,7 +6738,8 @@ public class AsyncAccounting {
      * Update an invoice
      * 
      * <p>Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingInvoiceResponse>} - The async response
@@ -6486,7 +6752,8 @@ public class AsyncAccounting {
      * Update an invoice
      * 
      * <p>Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6504,7 +6771,8 @@ public class AsyncAccounting {
      * Update a journal
      * 
      * <p>Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6516,7 +6784,8 @@ public class AsyncAccounting {
      * Update a journal
      * 
      * <p>Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingJournalResponse>} - The async response
@@ -6529,7 +6798,8 @@ public class AsyncAccounting {
      * Update a journal
      * 
      * <p>Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6547,7 +6817,8 @@ public class AsyncAccounting {
      * Update an order
      * 
      * <p>Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      * @deprecated method: This will be removed in a future release, please migrate away from it as soon as possible.
@@ -6561,7 +6832,8 @@ public class AsyncAccounting {
      * Update an order
      * 
      * <p>Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingOrderResponse>} - The async response
@@ -6576,7 +6848,8 @@ public class AsyncAccounting {
      * Update an order
      * 
      * <p>Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6596,7 +6869,8 @@ public class AsyncAccounting {
      * Update a paymentterm
      * 
      * <p>Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6608,7 +6882,8 @@ public class AsyncAccounting {
      * Update a paymentterm
      * 
      * <p>Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingPaymenttermResponse>} - The async response
@@ -6621,7 +6896,8 @@ public class AsyncAccounting {
      * Update a paymentterm
      * 
      * <p>Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6639,7 +6915,8 @@ public class AsyncAccounting {
      * Update a project
      * 
      * <p>Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6651,7 +6928,8 @@ public class AsyncAccounting {
      * Update a project
      * 
      * <p>Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingProjectResponse>} - The async response
@@ -6664,7 +6942,8 @@ public class AsyncAccounting {
      * Update a project
      * 
      * <p>Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6682,7 +6961,8 @@ public class AsyncAccounting {
      * Update a purchaseorder
      * 
      * <p>Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6694,7 +6974,8 @@ public class AsyncAccounting {
      * Update a purchaseorder
      * 
      * <p>Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingPurchaseorderResponse>} - The async response
@@ -6707,7 +6988,8 @@ public class AsyncAccounting {
      * Update a purchaseorder
      * 
      * <p>Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6725,7 +7007,8 @@ public class AsyncAccounting {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6737,7 +7020,8 @@ public class AsyncAccounting {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingQuoteResponse>} - The async response
@@ -6750,7 +7034,8 @@ public class AsyncAccounting {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6768,7 +7053,8 @@ public class AsyncAccounting {
      * Update a salesorder
      * 
      * <p>Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6780,7 +7066,8 @@ public class AsyncAccounting {
      * Update a salesorder
      * 
      * <p>Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingSalesorderResponse>} - The async response
@@ -6793,7 +7080,8 @@ public class AsyncAccounting {
      * Update a salesorder
      * 
      * <p>Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6811,7 +7099,8 @@ public class AsyncAccounting {
      * Update a taxrate
      * 
      * <p>Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6823,7 +7112,8 @@ public class AsyncAccounting {
      * Update a taxrate
      * 
      * <p>Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingTaxrateResponse>} - The async response
@@ -6836,7 +7126,8 @@ public class AsyncAccounting {
      * Update a taxrate
      * 
      * <p>Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6854,7 +7145,8 @@ public class AsyncAccounting {
      * Update a transaction
      * 
      * <p>Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6866,7 +7158,8 @@ public class AsyncAccounting {
      * Update a transaction
      * 
      * <p>Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingTransactionResponse>} - The async response
@@ -6879,7 +7172,8 @@ public class AsyncAccounting {
      * Update a transaction
      * 
      * <p>Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -6897,7 +7191,8 @@ public class AsyncAccounting {
      * Update a vendorcredit
      * 
      * <p>Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -6909,7 +7204,8 @@ public class AsyncAccounting {
      * Update a vendorcredit
      * 
      * <p>Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingVendorcreditResponse>} - The async response
@@ -6922,7 +7218,8 @@ public class AsyncAccounting {
      * Update a vendorcredit
      * 
      * <p>Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

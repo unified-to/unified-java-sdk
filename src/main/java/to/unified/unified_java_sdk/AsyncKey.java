@@ -60,7 +60,10 @@ public class AsyncKey {
      * Create a key
      * 
      * <p>Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to
-     * the provider's API. Returns the created ComputeKey.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeKey.
      * 
      * @return The async call builder
      */
@@ -72,7 +75,10 @@ public class AsyncKey {
      * Create a key
      * 
      * <p>Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to
-     * the provider's API. Returns the created ComputeKey.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeKey.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateComputeKeyResponse>} - The async response
@@ -85,7 +91,10 @@ public class AsyncKey {
      * Create a key
      * 
      * <p>Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to
-     * the provider's API. Returns the created ComputeKey.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ComputeKey.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -204,7 +213,8 @@ public class AsyncKey {
      * Update a key
      * 
      * <p>Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -216,7 +226,8 @@ public class AsyncKey {
      * Update a key
      * 
      * <p>Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchComputeKeyResponse>} - The async response
@@ -229,7 +240,8 @@ public class AsyncKey {
      * Update a key
      * 
      * <p>Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -287,7 +299,8 @@ public class AsyncKey {
      * Update a key
      * 
      * <p>Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -299,7 +312,8 @@ public class AsyncKey {
      * Update a key
      * 
      * <p>Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateComputeKeyResponse>} - The async response
@@ -312,7 +326,8 @@ public class AsyncKey {
      * Update a key
      * 
      * <p>Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

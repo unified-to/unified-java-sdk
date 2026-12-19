@@ -162,7 +162,10 @@ public class Genai {
      * Create an agent
      * 
      * <p>Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to
-     * the provider's API. Returns the created GenaiAgent.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiAgent.
      * 
      * @return The call builder
      */
@@ -174,7 +177,10 @@ public class Genai {
      * Create an agent
      * 
      * <p>Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to
-     * the provider's API. Returns the created GenaiAgent.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiAgent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -188,7 +194,10 @@ public class Genai {
      * Create an agent
      * 
      * <p>Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to
-     * the provider's API. Returns the created GenaiAgent.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiAgent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -205,7 +214,10 @@ public class Genai {
      * Create a decision
      * 
      * <p>Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are
-     * mapped to the provider's API. Returns the created GenaiDecision.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiDecision.
      * 
      * @return The call builder
      */
@@ -217,7 +229,10 @@ public class Genai {
      * Create a decision
      * 
      * <p>Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are
-     * mapped to the provider's API. Returns the created GenaiDecision.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiDecision.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -231,7 +246,10 @@ public class Genai {
      * Create a decision
      * 
      * <p>Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are
-     * mapped to the provider's API. Returns the created GenaiDecision.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiDecision.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -248,7 +266,10 @@ public class Genai {
      * Create an embedding
      * 
      * <p>Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are
-     * mapped to the provider's API. Returns the created GenaiEmbedding.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiEmbedding.
      * 
      * @return The call builder
      */
@@ -260,7 +281,10 @@ public class Genai {
      * Create an embedding
      * 
      * <p>Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are
-     * mapped to the provider's API. Returns the created GenaiEmbedding.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiEmbedding.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -274,7 +298,10 @@ public class Genai {
      * Create an embedding
      * 
      * <p>Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are
-     * mapped to the provider's API. Returns the created GenaiEmbedding.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiEmbedding.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -291,7 +318,10 @@ public class Genai {
      * Create a memory
      * 
      * <p>Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped
-     * to the provider's API. Returns the created GenaiMemory.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiMemory.
      * 
      * @return The call builder
      */
@@ -303,7 +333,10 @@ public class Genai {
      * Create a memory
      * 
      * <p>Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped
-     * to the provider's API. Returns the created GenaiMemory.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiMemory.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -317,7 +350,10 @@ public class Genai {
      * Create a memory
      * 
      * <p>Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped
-     * to the provider's API. Returns the created GenaiMemory.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiMemory.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -334,7 +370,10 @@ public class Genai {
      * Create an organization
      * 
      * <p>Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they
-     * are mapped to the provider's API. Returns the created GenaiOrganization.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiOrganization.
      * 
      * @return The call builder
      */
@@ -346,7 +385,10 @@ public class Genai {
      * Create an organization
      * 
      * <p>Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they
-     * are mapped to the provider's API. Returns the created GenaiOrganization.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiOrganization.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -360,7 +402,10 @@ public class Genai {
      * Create an organization
      * 
      * <p>Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they
-     * are mapped to the provider's API. Returns the created GenaiOrganization.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiOrganization.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -377,7 +422,10 @@ public class Genai {
      * Create a prompt
      * 
      * <p>Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped
-     * to the provider's API. Returns the created GenaiPrompt.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiPrompt.
      * 
      * @return The call builder
      */
@@ -389,7 +437,10 @@ public class Genai {
      * Create a prompt
      * 
      * <p>Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped
-     * to the provider's API. Returns the created GenaiPrompt.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiPrompt.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -403,7 +454,10 @@ public class Genai {
      * Create a prompt
      * 
      * <p>Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped
-     * to the provider's API. Returns the created GenaiPrompt.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiPrompt.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -420,7 +474,10 @@ public class Genai {
      * Create a task
      * 
      * <p>Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to
-     * the provider's API. Returns the created GenaiTask.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiTask.
      * 
      * @return The call builder
      */
@@ -432,7 +489,10 @@ public class Genai {
      * Create a task
      * 
      * <p>Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to
-     * the provider's API. Returns the created GenaiTask.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiTask.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -446,7 +506,10 @@ public class Genai {
      * Create a task
      * 
      * <p>Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to
-     * the provider's API. Returns the created GenaiTask.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiTask.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1069,7 +1132,8 @@ public class Genai {
      * Update an agent
      * 
      * <p>Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1081,7 +1145,8 @@ public class Genai {
      * Update an agent
      * 
      * <p>Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1095,7 +1160,8 @@ public class Genai {
      * Update an agent
      * 
      * <p>Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1112,7 +1178,8 @@ public class Genai {
      * Update a memory
      * 
      * <p>Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1124,7 +1191,8 @@ public class Genai {
      * Update a memory
      * 
      * <p>Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1138,7 +1206,8 @@ public class Genai {
      * Update a memory
      * 
      * <p>Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1155,7 +1224,8 @@ public class Genai {
      * Update an organization
      * 
      * <p>Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1167,7 +1237,8 @@ public class Genai {
      * Update an organization
      * 
      * <p>Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1181,7 +1252,8 @@ public class Genai {
      * Update an organization
      * 
      * <p>Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1198,7 +1270,8 @@ public class Genai {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1210,7 +1283,8 @@ public class Genai {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1224,7 +1298,8 @@ public class Genai {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1441,7 +1516,8 @@ public class Genai {
      * Update an agent
      * 
      * <p>Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1453,7 +1529,8 @@ public class Genai {
      * Update an agent
      * 
      * <p>Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1467,7 +1544,8 @@ public class Genai {
      * Update an agent
      * 
      * <p>Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1484,7 +1562,8 @@ public class Genai {
      * Update a memory
      * 
      * <p>Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1496,7 +1575,8 @@ public class Genai {
      * Update a memory
      * 
      * <p>Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1510,7 +1590,8 @@ public class Genai {
      * Update a memory
      * 
      * <p>Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1527,7 +1608,8 @@ public class Genai {
      * Update an organization
      * 
      * <p>Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1539,7 +1621,8 @@ public class Genai {
      * Update an organization
      * 
      * <p>Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1553,7 +1636,8 @@ public class Genai {
      * Update an organization
      * 
      * <p>Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1570,7 +1654,8 @@ public class Genai {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1582,7 +1667,8 @@ public class Genai {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1596,7 +1682,8 @@ public class Genai {
      * Update a task
      * 
      * <p>Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

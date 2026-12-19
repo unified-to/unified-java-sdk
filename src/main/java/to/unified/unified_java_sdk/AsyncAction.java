@@ -56,7 +56,10 @@ public class AsyncAction {
      * Create an action
      * 
      * <p>Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to
-     * the provider's API. Returns the created QmsAction.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created QmsAction.
      * 
      * @return The async call builder
      */
@@ -68,7 +71,10 @@ public class AsyncAction {
      * Create an action
      * 
      * <p>Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to
-     * the provider's API. Returns the created QmsAction.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created QmsAction.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateQmsActionResponse>} - The async response
@@ -81,7 +87,10 @@ public class AsyncAction {
      * Create an action
      * 
      * <p>Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to
-     * the provider's API. Returns the created QmsAction.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created QmsAction.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -200,7 +209,8 @@ public class AsyncAction {
      * Update an action
      * 
      * <p>Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -212,7 +222,8 @@ public class AsyncAction {
      * Update an action
      * 
      * <p>Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchQmsActionResponse>} - The async response
@@ -225,7 +236,8 @@ public class AsyncAction {
      * Update an action
      * 
      * <p>Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -243,7 +255,8 @@ public class AsyncAction {
      * Update an action
      * 
      * <p>Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -255,7 +268,8 @@ public class AsyncAction {
      * Update an action
      * 
      * <p>Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateQmsActionResponse>} - The async response
@@ -268,7 +282,8 @@ public class AsyncAction {
      * Update an action
      * 
      * <p>Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -54,7 +54,10 @@ public class Observation {
      * Create an observation
      * 
      * <p>Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request
-     * body; they are mapped to the provider's API. Returns the created HealthcareObservation.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HealthcareObservation.
      * 
      * @return The call builder
      */
@@ -66,7 +69,10 @@ public class Observation {
      * Create an observation
      * 
      * <p>Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request
-     * body; they are mapped to the provider's API. Returns the created HealthcareObservation.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HealthcareObservation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -80,7 +86,10 @@ public class Observation {
      * Create an observation
      * 
      * <p>Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request
-     * body; they are mapped to the provider's API. Returns the created HealthcareObservation.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HealthcareObservation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

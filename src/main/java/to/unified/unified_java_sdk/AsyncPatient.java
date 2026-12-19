@@ -72,7 +72,10 @@ public class AsyncPatient {
      * Create a patient
      * 
      * <p>Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they
-     * are mapped to the provider's API. Returns the created HealthcarePatient.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HealthcarePatient.
      * 
      * @return The async call builder
      */
@@ -84,7 +87,10 @@ public class AsyncPatient {
      * Create a patient
      * 
      * <p>Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they
-     * are mapped to the provider's API. Returns the created HealthcarePatient.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HealthcarePatient.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHealthcarePatientResponse>} - The async response
@@ -97,7 +103,10 @@ public class AsyncPatient {
      * Create a patient
      * 
      * <p>Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they
-     * are mapped to the provider's API. Returns the created HealthcarePatient.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HealthcarePatient.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -433,7 +442,8 @@ public class AsyncPatient {
      * Update a patient
      * 
      * <p>Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -445,7 +455,8 @@ public class AsyncPatient {
      * Update a patient
      * 
      * <p>Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHealthcarePatientResponse>} - The async response
@@ -458,7 +469,8 @@ public class AsyncPatient {
      * Update a patient
      * 
      * <p>Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -476,7 +488,8 @@ public class AsyncPatient {
      * Update a patient
      * 
      * <p>Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -488,7 +501,8 @@ public class AsyncPatient {
      * Update a patient
      * 
      * <p>Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHealthcarePatientResponse>} - The async response
@@ -501,7 +515,8 @@ public class AsyncPatient {
      * Update a patient
      * 
      * <p>Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

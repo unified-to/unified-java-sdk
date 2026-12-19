@@ -27,7 +27,7 @@
 
 ## createQmsAction
 
-Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Returns the created QmsAction.
+Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAction.
 
 ### Example Usage
 
@@ -60,7 +60,7 @@ public class Application {
                     .description("Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.")
                     .dueAt(OffsetDateTime.parse("2022-04-25T11:37:43.155Z"))
                     .fileIds(List.of())
-                    .id("f6a561c7-eecc-42c1-9d8d-e2a13babcff2")
+                    .id("e7d79ce4-9ef9-4768-9518-7805424615bc")
                     .issueIds(List.of())
                     .lifecycleState("Cancelled")
                     .metadata(List.of())
@@ -71,7 +71,7 @@ public class Application {
                     .rootCause("Worn tooling")
                     .status(QmsActionStatus.CANCELLED)
                     .type(QmsActionType.CORRECTIVE)
-                    .updatedAt(OffsetDateTime.parse("2025-03-10T09:34:19.241Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-03-11T00:50:30.101Z"))
                     .url("https://scientific-kiss.biz")
                     .build())
                 .connectionId("<id>")
@@ -106,7 +106,7 @@ public class Application {
 
 ## createQmsAudit
 
-Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Returns the created QmsAudit.
+Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAudit.
 
 ### Example Usage
 
@@ -135,9 +135,9 @@ public class Application {
         CreateQmsAuditRequest req = CreateQmsAuditRequest.builder()
                 .qmsAudit(QmsAudit.builder()
                     .createdAt(OffsetDateTime.parse("2021-02-20T23:02:37.667Z"))
-                    .endAt(OffsetDateTime.parse("2026-04-26T16:43:32.066Z"))
+                    .endAt(OffsetDateTime.parse("2026-04-27T14:18:18.645Z"))
                     .fileIds(List.of())
-                    .id("d23599cf-9e46-40b3-917f-2e2853672788")
+                    .id("a014aae7-b3b1-40ba-9198-c9febe8c1924")
                     .issueIds(List.of())
                     .lifecycleState("In Review")
                     .metadata(List.of())
@@ -146,10 +146,10 @@ public class Application {
                     .scheduledAt(OffsetDateTime.parse("2021-02-20T23:02:37.667Z"))
                     .scope("Calibration")
                     .standard("ISO 9001:2015")
-                    .startAt(OffsetDateTime.parse("2023-02-05T11:32:21.527Z"))
+                    .startAt(OffsetDateTime.parse("2023-02-05T19:41:39.747Z"))
                     .status(QmsAuditStatus.IN_REVIEW)
                     .type(QmsAuditType.CERTIFICATION)
-                    .updatedAt(OffsetDateTime.parse("2024-02-26T04:36:27.470Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-02-26T17:09:53.787Z"))
                     .url("https://mushy-obesity.name/")
                     .build())
                 .connectionId("<id>")
@@ -184,7 +184,7 @@ public class Application {
 
 ## createQmsInspection
 
-Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Returns the created QmsInspection.
+Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsInspection.
 
 ### Example Usage
 
@@ -242,8 +242,8 @@ public class Application {
                             .build()))
                     .createdAt(OffsetDateTime.parse("2020-04-18T21:23:54.000Z"))
                     .fileIds(List.of())
-                    .id("f925aa57-d9c7-4d03-991e-caa46ada4075")
-                    .inspectedAt(OffsetDateTime.parse("2021-02-11T13:00:39.555Z"))
+                    .id("962e18bc-e74e-49e9-b7e2-bb7343e2b185")
+                    .inspectedAt(OffsetDateTime.parse("2021-02-11T15:59:17.423Z"))
                     .issueIds(List.of())
                     .lifecycleState("Complete")
                     .metadata(List.of())
@@ -258,7 +258,7 @@ public class Application {
                     .status(QmsInspectionStatus.CLOSED)
                     .supplierName("Lehner Inc")
                     .type(QmsInspectionType.SOURCE)
-                    .updatedAt(OffsetDateTime.parse("2026-06-08T22:43:11.091Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-09T21:04:13.198Z"))
                     .url("https://willing-petal.name/")
                     .build())
                 .connectionId("<id>")
@@ -293,7 +293,7 @@ public class Application {
 
 ## createQmsIssue
 
-Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Returns the created QmsIssue.
+Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsIssue.
 
 ### Example Usage
 
@@ -332,20 +332,20 @@ public class Application {
                     .changeIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-06-10T05:10:42.904Z"))
                     .description("Contabesco convoco uxor avaritia volaticus dens casso.")
-                    .dueAt(OffsetDateTime.parse("2024-08-09T18:45:43.866Z"))
+                    .dueAt(OffsetDateTime.parse("2024-08-10T10:09:33.981Z"))
                     .fileIds(List.of())
-                    .id("b15b7430-5ea7-4575-b7dc-35784cde21c3")
+                    .id("24a94a59-9be6-4f71-b30c-dd5310ca19ec")
                     .lifecycleState("In Progress")
                     .metadata(List.of())
                     .name("Labeling error on individual")
                     .number("CMP-5154")
-                    .openedAt(OffsetDateTime.parse("2024-07-30T13:23:53.837Z"))
+                    .openedAt(OffsetDateTime.parse("2024-07-31T04:47:43.952Z"))
                     .originalType("Customer Complaint")
                     .severity(Severity.MEDIUM)
                     .source(QmsIssueSource.CUSTOMER)
                     .status(QmsIssueStatus.IN_PROGRESS)
                     .type(QmsIssueType.COMPLAINT)
-                    .updatedAt(OffsetDateTime.parse("2021-03-17T04:44:03.456Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-03-17T07:35:12.078Z"))
                     .url("https://edible-vicinity.com/")
                     .build())
                 .connectionId("<id>")
@@ -840,7 +840,7 @@ public class Application {
 
 ## patchQmsAction
 
-Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -873,7 +873,7 @@ public class Application {
                     .description("Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.")
                     .dueAt(OffsetDateTime.parse("2022-04-25T11:37:43.155Z"))
                     .fileIds(List.of())
-                    .id("5315589b-3f4d-4adc-971b-5d1b3a468ab2")
+                    .id("a614b8f0-8fab-4fcd-8685-41fcb3d2d98c")
                     .issueIds(List.of())
                     .lifecycleState("Cancelled")
                     .metadata(List.of())
@@ -884,7 +884,7 @@ public class Application {
                     .rootCause("Worn tooling")
                     .status(QmsActionStatus.CANCELLED)
                     .type(QmsActionType.CORRECTIVE)
-                    .updatedAt(OffsetDateTime.parse("2025-03-10T09:34:19.248Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-03-11T00:50:30.107Z"))
                     .url("https://scientific-kiss.biz")
                     .build())
                 .connectionId("<id>")
@@ -920,7 +920,7 @@ public class Application {
 
 ## patchQmsAudit
 
-Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -949,9 +949,9 @@ public class Application {
         PatchQmsAuditRequest req = PatchQmsAuditRequest.builder()
                 .qmsAudit(QmsAudit.builder()
                     .createdAt(OffsetDateTime.parse("2021-02-20T23:02:37.667Z"))
-                    .endAt(OffsetDateTime.parse("2026-04-26T16:43:32.074Z"))
+                    .endAt(OffsetDateTime.parse("2026-04-27T14:18:18.651Z"))
                     .fileIds(List.of())
-                    .id("131c2d8b-3f45-416c-9a40-174d4c5e911d")
+                    .id("18c4dac6-e242-49e4-9f8d-a2124e935ac3")
                     .issueIds(List.of())
                     .lifecycleState("In Review")
                     .metadata(List.of())
@@ -960,10 +960,10 @@ public class Application {
                     .scheduledAt(OffsetDateTime.parse("2021-02-20T23:02:37.667Z"))
                     .scope("Calibration")
                     .standard("ISO 9001:2015")
-                    .startAt(OffsetDateTime.parse("2023-02-05T11:32:21.530Z"))
+                    .startAt(OffsetDateTime.parse("2023-02-05T19:41:39.749Z"))
                     .status(QmsAuditStatus.IN_REVIEW)
                     .type(QmsAuditType.CERTIFICATION)
-                    .updatedAt(OffsetDateTime.parse("2024-02-26T04:36:27.474Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-02-26T17:09:53.791Z"))
                     .url("https://mushy-obesity.name/")
                     .build())
                 .connectionId("<id>")
@@ -999,7 +999,7 @@ public class Application {
 
 ## patchQmsInspection
 
-Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1057,8 +1057,8 @@ public class Application {
                             .build()))
                     .createdAt(OffsetDateTime.parse("2020-04-18T21:23:54.000Z"))
                     .fileIds(List.of())
-                    .id("1f6d70b7-7dde-4100-81f1-bc96fe2a3471")
-                    .inspectedAt(OffsetDateTime.parse("2021-02-11T13:00:39.556Z"))
+                    .id("c2a03d98-2bee-41aa-8b68-633d4966e944")
+                    .inspectedAt(OffsetDateTime.parse("2021-02-11T15:59:17.424Z"))
                     .issueIds(List.of())
                     .lifecycleState("Complete")
                     .metadata(List.of())
@@ -1073,7 +1073,7 @@ public class Application {
                     .status(QmsInspectionStatus.CLOSED)
                     .supplierName("Lehner Inc")
                     .type(QmsInspectionType.SOURCE)
-                    .updatedAt(OffsetDateTime.parse("2026-06-08T22:43:11.102Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-09T21:04:13.206Z"))
                     .url("https://willing-petal.name/")
                     .build())
                 .connectionId("<id>")
@@ -1109,7 +1109,7 @@ public class Application {
 
 ## patchQmsIssue
 
-Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1148,20 +1148,20 @@ public class Application {
                     .changeIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-06-10T05:10:42.904Z"))
                     .description("Contabesco convoco uxor avaritia volaticus dens casso.")
-                    .dueAt(OffsetDateTime.parse("2024-08-09T18:45:43.875Z"))
+                    .dueAt(OffsetDateTime.parse("2024-08-10T10:09:33.987Z"))
                     .fileIds(List.of())
-                    .id("03ff17b1-75d6-432a-9015-005f58063fd8")
+                    .id("8e0a3069-c4a3-4245-a9c4-c786af2b6be2")
                     .lifecycleState("In Progress")
                     .metadata(List.of())
                     .name("Labeling error on individual")
                     .number("CMP-5154")
-                    .openedAt(OffsetDateTime.parse("2024-07-30T13:23:53.846Z"))
+                    .openedAt(OffsetDateTime.parse("2024-07-31T04:47:43.958Z"))
                     .originalType("Customer Complaint")
                     .severity(Severity.MEDIUM)
                     .source(QmsIssueSource.CUSTOMER)
                     .status(QmsIssueStatus.IN_PROGRESS)
                     .type(QmsIssueType.COMPLAINT)
-                    .updatedAt(OffsetDateTime.parse("2021-03-17T04:44:03.457Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-03-17T07:35:12.080Z"))
                     .url("https://edible-vicinity.com/")
                     .build())
                 .connectionId("<id>")
@@ -1197,7 +1197,7 @@ public class Application {
 
 ## updateQmsAction
 
-Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1230,7 +1230,7 @@ public class Application {
                     .description("Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.")
                     .dueAt(OffsetDateTime.parse("2022-04-25T11:37:43.155Z"))
                     .fileIds(List.of())
-                    .id("5315589b-3f4d-4adc-971b-5d1b3a468ab2")
+                    .id("a614b8f0-8fab-4fcd-8685-41fcb3d2d98c")
                     .issueIds(List.of())
                     .lifecycleState("Cancelled")
                     .metadata(List.of())
@@ -1241,7 +1241,7 @@ public class Application {
                     .rootCause("Worn tooling")
                     .status(QmsActionStatus.CANCELLED)
                     .type(QmsActionType.CORRECTIVE)
-                    .updatedAt(OffsetDateTime.parse("2025-03-10T09:34:19.248Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-03-11T00:50:30.107Z"))
                     .url("https://scientific-kiss.biz")
                     .build())
                 .connectionId("<id>")
@@ -1277,7 +1277,7 @@ public class Application {
 
 ## updateQmsAudit
 
-Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1306,9 +1306,9 @@ public class Application {
         UpdateQmsAuditRequest req = UpdateQmsAuditRequest.builder()
                 .qmsAudit(QmsAudit.builder()
                     .createdAt(OffsetDateTime.parse("2021-02-20T23:02:37.667Z"))
-                    .endAt(OffsetDateTime.parse("2026-04-26T16:43:32.074Z"))
+                    .endAt(OffsetDateTime.parse("2026-04-27T14:18:18.651Z"))
                     .fileIds(List.of())
-                    .id("131c2d8b-3f45-416c-9a40-174d4c5e911d")
+                    .id("18c4dac6-e242-49e4-9f8d-a2124e935ac3")
                     .issueIds(List.of())
                     .lifecycleState("In Review")
                     .metadata(List.of())
@@ -1317,10 +1317,10 @@ public class Application {
                     .scheduledAt(OffsetDateTime.parse("2021-02-20T23:02:37.667Z"))
                     .scope("Calibration")
                     .standard("ISO 9001:2015")
-                    .startAt(OffsetDateTime.parse("2023-02-05T11:32:21.530Z"))
+                    .startAt(OffsetDateTime.parse("2023-02-05T19:41:39.749Z"))
                     .status(QmsAuditStatus.IN_REVIEW)
                     .type(QmsAuditType.CERTIFICATION)
-                    .updatedAt(OffsetDateTime.parse("2024-02-26T04:36:27.474Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-02-26T17:09:53.791Z"))
                     .url("https://mushy-obesity.name/")
                     .build())
                 .connectionId("<id>")
@@ -1356,7 +1356,7 @@ public class Application {
 
 ## updateQmsInspection
 
-Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1414,8 +1414,8 @@ public class Application {
                             .build()))
                     .createdAt(OffsetDateTime.parse("2020-04-18T21:23:54.000Z"))
                     .fileIds(List.of())
-                    .id("1f6d70b7-7dde-4100-81f1-bc96fe2a3471")
-                    .inspectedAt(OffsetDateTime.parse("2021-02-11T13:00:39.556Z"))
+                    .id("c2a03d98-2bee-41aa-8b68-633d4966e944")
+                    .inspectedAt(OffsetDateTime.parse("2021-02-11T15:59:17.424Z"))
                     .issueIds(List.of())
                     .lifecycleState("Complete")
                     .metadata(List.of())
@@ -1430,7 +1430,7 @@ public class Application {
                     .status(QmsInspectionStatus.CLOSED)
                     .supplierName("Lehner Inc")
                     .type(QmsInspectionType.SOURCE)
-                    .updatedAt(OffsetDateTime.parse("2026-06-08T22:43:11.102Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-09T21:04:13.206Z"))
                     .url("https://willing-petal.name/")
                     .build())
                 .connectionId("<id>")
@@ -1466,7 +1466,7 @@ public class Application {
 
 ## updateQmsIssue
 
-Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1505,20 +1505,20 @@ public class Application {
                     .changeIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-06-10T05:10:42.904Z"))
                     .description("Contabesco convoco uxor avaritia volaticus dens casso.")
-                    .dueAt(OffsetDateTime.parse("2024-08-09T18:45:43.875Z"))
+                    .dueAt(OffsetDateTime.parse("2024-08-10T10:09:33.987Z"))
                     .fileIds(List.of())
-                    .id("03ff17b1-75d6-432a-9015-005f58063fd8")
+                    .id("8e0a3069-c4a3-4245-a9c4-c786af2b6be2")
                     .lifecycleState("In Progress")
                     .metadata(List.of())
                     .name("Labeling error on individual")
                     .number("CMP-5154")
-                    .openedAt(OffsetDateTime.parse("2024-07-30T13:23:53.846Z"))
+                    .openedAt(OffsetDateTime.parse("2024-07-31T04:47:43.958Z"))
                     .originalType("Customer Complaint")
                     .severity(Severity.MEDIUM)
                     .source(QmsIssueSource.CUSTOMER)
                     .status(QmsIssueStatus.IN_PROGRESS)
                     .type(QmsIssueType.COMPLAINT)
-                    .updatedAt(OffsetDateTime.parse("2021-03-17T04:44:03.457Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-03-17T07:35:12.080Z"))
                     .url("https://edible-vicinity.com/")
                     .build())
                 .connectionId("<id>")

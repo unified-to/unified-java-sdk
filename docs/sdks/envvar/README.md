@@ -13,7 +13,7 @@
 
 ## createComputeEnvvar
 
-Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Returns the created ComputeEnvvar.
+Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeEnvvar.
 
 ### Example Usage
 
@@ -44,11 +44,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-08-16T07:52:27.306Z"))
                     .environments(List.of(
                         PropertyComputeEnvvarEnvironments.PREVIEW))
-                    .id("a48214b3-7884-4045-bc38-b2db59495be5")
+                    .id("2831d16e-8d76-4e41-862c-d4d9cb200e27")
                     .isSecret(true)
                     .metadata(List.of())
                     .name("CLAMO_TOLLO")
-                    .updatedAt(OffsetDateTime.parse("2025-08-16T00:37:19.619Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-16T18:48:06.195Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -197,7 +197,7 @@ public class Application {
 
 ## patchComputeEnvvar
 
-Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -228,11 +228,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-08-16T07:52:27.306Z"))
                     .environments(List.of(
                         PropertyComputeEnvvarEnvironments.PREVIEW))
-                    .id("eeb217be-e0b2-4243-98ce-fba500a15b82")
+                    .id("171f9edd-cbb6-4b1f-b263-9ac8ff602c17")
                     .isSecret(true)
                     .metadata(List.of())
                     .name("CLAMO_TOLLO")
-                    .updatedAt(OffsetDateTime.parse("2025-08-16T00:37:19.623Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-16T18:48:06.198Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -323,7 +323,7 @@ public class Application {
 
 ## updateComputeEnvvar
 
-Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -354,11 +354,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-08-16T07:52:27.306Z"))
                     .environments(List.of(
                         PropertyComputeEnvvarEnvironments.PREVIEW))
-                    .id("eeb217be-e0b2-4243-98ce-fba500a15b82")
+                    .id("171f9edd-cbb6-4b1f-b263-9ac8ff602c17")
                     .isSecret(true)
                     .metadata(List.of())
                     .name("CLAMO_TOLLO")
-                    .updatedAt(OffsetDateTime.parse("2025-08-16T00:37:19.623Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-16T18:48:06.198Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

@@ -48,7 +48,10 @@ public class AsyncFeedback {
      * Create a feedback
      * 
      * <p>Creates a PerformanceFeedback. Provide the unified PerformanceFeedback fields in the request body;
-     * they are mapped to the provider's API. Returns the created PerformanceFeedback.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PerformanceFeedback.
      * 
      * @return The async call builder
      */
@@ -60,7 +63,10 @@ public class AsyncFeedback {
      * Create a feedback
      * 
      * <p>Creates a PerformanceFeedback. Provide the unified PerformanceFeedback fields in the request body;
-     * they are mapped to the provider's API. Returns the created PerformanceFeedback.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PerformanceFeedback.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreatePerformanceFeedbackResponse>} - The async response
@@ -73,7 +79,10 @@ public class AsyncFeedback {
      * Create a feedback
      * 
      * <p>Creates a PerformanceFeedback. Provide the unified PerformanceFeedback fields in the request body;
-     * they are mapped to the provider's API. Returns the created PerformanceFeedback.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PerformanceFeedback.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

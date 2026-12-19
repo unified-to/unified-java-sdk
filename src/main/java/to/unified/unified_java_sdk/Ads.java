@@ -306,7 +306,10 @@ public class Ads {
      * Create an ad
      * 
      * <p>Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the
-     * provider's API. Returns the created AdsAd.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsAd.
      * 
      * @return The call builder
      */
@@ -318,7 +321,10 @@ public class Ads {
      * Create an ad
      * 
      * <p>Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the
-     * provider's API. Returns the created AdsAd.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsAd.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -332,7 +338,10 @@ public class Ads {
      * Create an ad
      * 
      * <p>Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the
-     * provider's API. Returns the created AdsAd.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsAd.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -349,7 +358,10 @@ public class Ads {
      * Create an asset
      * 
      * <p>Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the
-     * provider's API. Returns the created AdsAsset.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsAsset.
      * 
      * @return The call builder
      */
@@ -361,7 +373,10 @@ public class Ads {
      * Create an asset
      * 
      * <p>Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the
-     * provider's API. Returns the created AdsAsset.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsAsset.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -375,7 +390,10 @@ public class Ads {
      * Create an asset
      * 
      * <p>Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the
-     * provider's API. Returns the created AdsAsset.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsAsset.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -392,7 +410,10 @@ public class Ads {
      * Create an audience
      * 
      * <p>Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped
-     * to the provider's API. Returns the created AdsAudience.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsAudience.
      * 
      * @return The call builder
      */
@@ -404,7 +425,10 @@ public class Ads {
      * Create an audience
      * 
      * <p>Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped
-     * to the provider's API. Returns the created AdsAudience.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsAudience.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -418,7 +442,10 @@ public class Ads {
      * Create an audience
      * 
      * <p>Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped
-     * to the provider's API. Returns the created AdsAudience.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsAudience.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -435,7 +462,10 @@ public class Ads {
      * Create an audiencemember
      * 
      * <p>Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they
-     * are mapped to the provider's API. Returns the created AdsAudiencemember.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsAudiencemember.
      * 
      * @return The call builder
      */
@@ -447,7 +477,10 @@ public class Ads {
      * Create an audiencemember
      * 
      * <p>Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they
-     * are mapped to the provider's API. Returns the created AdsAudiencemember.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsAudiencemember.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -461,7 +494,10 @@ public class Ads {
      * Create an audiencemember
      * 
      * <p>Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they
-     * are mapped to the provider's API. Returns the created AdsAudiencemember.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsAudiencemember.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -478,7 +514,10 @@ public class Ads {
      * Create a campaign
      * 
      * <p>Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped
-     * to the provider's API. Returns the created AdsCampaign.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsCampaign.
      * 
      * @return The call builder
      */
@@ -490,7 +529,10 @@ public class Ads {
      * Create a campaign
      * 
      * <p>Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped
-     * to the provider's API. Returns the created AdsCampaign.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsCampaign.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -504,7 +546,10 @@ public class Ads {
      * Create a campaign
      * 
      * <p>Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped
-     * to the provider's API. Returns the created AdsCampaign.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsCampaign.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -521,7 +566,10 @@ public class Ads {
      * Create a conversion
      * 
      * <p>Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are
-     * mapped to the provider's API. Returns the created AdsConversion.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsConversion.
      * 
      * @return The call builder
      */
@@ -533,7 +581,10 @@ public class Ads {
      * Create a conversion
      * 
      * <p>Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are
-     * mapped to the provider's API. Returns the created AdsConversion.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsConversion.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -547,7 +598,10 @@ public class Ads {
      * Create a conversion
      * 
      * <p>Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are
-     * mapped to the provider's API. Returns the created AdsConversion.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsConversion.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -564,7 +618,10 @@ public class Ads {
      * Create a conversionevent
      * 
      * <p>Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body;
-     * they are mapped to the provider's API. Returns the created AdsConversionevent.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsConversionevent.
      * 
      * @return The call builder
      */
@@ -576,7 +633,10 @@ public class Ads {
      * Create a conversionevent
      * 
      * <p>Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body;
-     * they are mapped to the provider's API. Returns the created AdsConversionevent.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsConversionevent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -590,7 +650,10 @@ public class Ads {
      * Create a conversionevent
      * 
      * <p>Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body;
-     * they are mapped to the provider's API. Returns the created AdsConversionevent.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsConversionevent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -607,7 +670,10 @@ public class Ads {
      * Create a creative
      * 
      * <p>Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped
-     * to the provider's API. Returns the created AdsCreative.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsCreative.
      * 
      * @return The call builder
      */
@@ -619,7 +685,10 @@ public class Ads {
      * Create a creative
      * 
      * <p>Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped
-     * to the provider's API. Returns the created AdsCreative.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsCreative.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -633,7 +702,10 @@ public class Ads {
      * Create a creative
      * 
      * <p>Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped
-     * to the provider's API. Returns the created AdsCreative.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsCreative.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -650,7 +722,10 @@ public class Ads {
      * Create a group
      * 
      * <p>Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the
-     * provider's API. Returns the created AdsGroup.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsGroup.
      * 
      * @return The call builder
      */
@@ -662,7 +737,10 @@ public class Ads {
      * Create a group
      * 
      * <p>Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the
-     * provider's API. Returns the created AdsGroup.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsGroup.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -676,7 +754,10 @@ public class Ads {
      * Create a group
      * 
      * <p>Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the
-     * provider's API. Returns the created AdsGroup.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsGroup.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -693,7 +774,10 @@ public class Ads {
      * Create an insertionorder
      * 
      * <p>Creates a AdsInsertionorder. Provide the unified AdsInsertionorder fields in the request body; they
-     * are mapped to the provider's API. Returns the created AdsInsertionorder.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsInsertionorder.
      * 
      * @return The call builder
      */
@@ -705,7 +789,10 @@ public class Ads {
      * Create an insertionorder
      * 
      * <p>Creates a AdsInsertionorder. Provide the unified AdsInsertionorder fields in the request body; they
-     * are mapped to the provider's API. Returns the created AdsInsertionorder.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsInsertionorder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -719,7 +806,10 @@ public class Ads {
      * Create an insertionorder
      * 
      * <p>Creates a AdsInsertionorder. Provide the unified AdsInsertionorder fields in the request body; they
-     * are mapped to the provider's API. Returns the created AdsInsertionorder.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsInsertionorder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -736,7 +826,10 @@ public class Ads {
      * Create a keyword
      * 
      * <p>Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to
-     * the provider's API. Returns the created AdsKeyword.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsKeyword.
      * 
      * @return The call builder
      */
@@ -748,7 +841,10 @@ public class Ads {
      * Create a keyword
      * 
      * <p>Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to
-     * the provider's API. Returns the created AdsKeyword.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsKeyword.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -762,7 +858,10 @@ public class Ads {
      * Create a keyword
      * 
      * <p>Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to
-     * the provider's API. Returns the created AdsKeyword.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsKeyword.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -779,7 +878,10 @@ public class Ads {
      * Create an organization
      * 
      * <p>Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are
-     * mapped to the provider's API. Returns the created AdsOrganization.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsOrganization.
      * 
      * @return The call builder
      */
@@ -791,7 +893,10 @@ public class Ads {
      * Create an organization
      * 
      * <p>Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are
-     * mapped to the provider's API. Returns the created AdsOrganization.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsOrganization.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -805,7 +910,10 @@ public class Ads {
      * Create an organization
      * 
      * <p>Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are
-     * mapped to the provider's API. Returns the created AdsOrganization.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsOrganization.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2193,7 +2301,8 @@ public class Ads {
      * Update an ad
      * 
      * <p>Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2205,7 +2314,8 @@ public class Ads {
      * Update an ad
      * 
      * <p>Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2219,7 +2329,8 @@ public class Ads {
      * Update an ad
      * 
      * <p>Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2236,7 +2347,8 @@ public class Ads {
      * Update an asset
      * 
      * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2248,7 +2360,8 @@ public class Ads {
      * Update an asset
      * 
      * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2262,7 +2375,8 @@ public class Ads {
      * Update an asset
      * 
      * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2279,7 +2393,8 @@ public class Ads {
      * Update an audience
      * 
      * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2291,7 +2406,8 @@ public class Ads {
      * Update an audience
      * 
      * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2305,7 +2421,8 @@ public class Ads {
      * Update an audience
      * 
      * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2322,7 +2439,8 @@ public class Ads {
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2334,7 +2452,8 @@ public class Ads {
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2348,7 +2467,8 @@ public class Ads {
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2365,7 +2485,8 @@ public class Ads {
      * Update a conversion
      * 
      * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2377,7 +2498,8 @@ public class Ads {
      * Update a conversion
      * 
      * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2391,7 +2513,8 @@ public class Ads {
      * Update a conversion
      * 
      * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2408,7 +2531,8 @@ public class Ads {
      * Update a creative
      * 
      * <p>Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2420,7 +2544,8 @@ public class Ads {
      * Update a creative
      * 
      * <p>Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2434,7 +2559,8 @@ public class Ads {
      * Update a creative
      * 
      * <p>Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2451,7 +2577,8 @@ public class Ads {
      * Update a group
      * 
      * <p>Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2463,7 +2590,8 @@ public class Ads {
      * Update a group
      * 
      * <p>Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2477,7 +2605,8 @@ public class Ads {
      * Update a group
      * 
      * <p>Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2494,7 +2623,8 @@ public class Ads {
      * Update an insertionorder
      * 
      * <p>Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2506,7 +2636,8 @@ public class Ads {
      * Update an insertionorder
      * 
      * <p>Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2520,7 +2651,8 @@ public class Ads {
      * Update an insertionorder
      * 
      * <p>Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2537,7 +2669,8 @@ public class Ads {
      * Update a keyword
      * 
      * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2549,7 +2682,8 @@ public class Ads {
      * Update a keyword
      * 
      * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2563,7 +2697,8 @@ public class Ads {
      * Update a keyword
      * 
      * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2580,7 +2715,8 @@ public class Ads {
      * Update an organization
      * 
      * <p>Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2592,7 +2728,8 @@ public class Ads {
      * Update an organization
      * 
      * <p>Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2606,7 +2743,8 @@ public class Ads {
      * Update an organization
      * 
      * <p>Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2983,7 +3121,8 @@ public class Ads {
      * Update an ad
      * 
      * <p>Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2995,7 +3134,8 @@ public class Ads {
      * Update an ad
      * 
      * <p>Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3009,7 +3149,8 @@ public class Ads {
      * Update an ad
      * 
      * <p>Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3026,7 +3167,8 @@ public class Ads {
      * Update an asset
      * 
      * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3038,7 +3180,8 @@ public class Ads {
      * Update an asset
      * 
      * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3052,7 +3195,8 @@ public class Ads {
      * Update an asset
      * 
      * <p>Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3069,7 +3213,8 @@ public class Ads {
      * Update an audience
      * 
      * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3081,7 +3226,8 @@ public class Ads {
      * Update an audience
      * 
      * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3095,7 +3241,8 @@ public class Ads {
      * Update an audience
      * 
      * <p>Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3112,7 +3259,8 @@ public class Ads {
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3124,7 +3272,8 @@ public class Ads {
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3138,7 +3287,8 @@ public class Ads {
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3155,7 +3305,8 @@ public class Ads {
      * Update a conversion
      * 
      * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3167,7 +3318,8 @@ public class Ads {
      * Update a conversion
      * 
      * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3181,7 +3333,8 @@ public class Ads {
      * Update a conversion
      * 
      * <p>Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3198,7 +3351,8 @@ public class Ads {
      * Update a creative
      * 
      * <p>Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3210,7 +3364,8 @@ public class Ads {
      * Update a creative
      * 
      * <p>Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3224,7 +3379,8 @@ public class Ads {
      * Update a creative
      * 
      * <p>Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3241,7 +3397,8 @@ public class Ads {
      * Update a group
      * 
      * <p>Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3253,7 +3410,8 @@ public class Ads {
      * Update a group
      * 
      * <p>Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3267,7 +3425,8 @@ public class Ads {
      * Update a group
      * 
      * <p>Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3284,7 +3443,8 @@ public class Ads {
      * Update an insertionorder
      * 
      * <p>Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3296,7 +3456,8 @@ public class Ads {
      * Update an insertionorder
      * 
      * <p>Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3310,7 +3471,8 @@ public class Ads {
      * Update an insertionorder
      * 
      * <p>Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3327,7 +3489,8 @@ public class Ads {
      * Update a keyword
      * 
      * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3339,7 +3502,8 @@ public class Ads {
      * Update a keyword
      * 
      * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3353,7 +3517,8 @@ public class Ads {
      * Update a keyword
      * 
      * <p>Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3370,7 +3535,8 @@ public class Ads {
      * Update an organization
      * 
      * <p>Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3382,7 +3548,8 @@ public class Ads {
      * Update an organization
      * 
      * <p>Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3396,7 +3563,8 @@ public class Ads {
      * Update an organization
      * 
      * <p>Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

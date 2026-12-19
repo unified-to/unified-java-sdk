@@ -234,7 +234,10 @@ public class Ats {
      * Create an activity
      * 
      * <p>Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsActivity.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsActivity.
      * 
      * @return The call builder
      */
@@ -246,7 +249,10 @@ public class Ats {
      * Create an activity
      * 
      * <p>Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsActivity.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsActivity.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -260,7 +266,10 @@ public class Ats {
      * Create an activity
      * 
      * <p>Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsActivity.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsActivity.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -277,7 +286,10 @@ public class Ats {
      * Create an application
      * 
      * <p>Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are
-     * mapped to the provider's API. Returns the created AtsApplication.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsApplication.
      * 
      * @return The call builder
      */
@@ -289,7 +301,10 @@ public class Ats {
      * Create an application
      * 
      * <p>Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are
-     * mapped to the provider's API. Returns the created AtsApplication.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsApplication.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -303,7 +318,10 @@ public class Ats {
      * Create an application
      * 
      * <p>Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are
-     * mapped to the provider's API. Returns the created AtsApplication.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsApplication.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -320,7 +338,10 @@ public class Ats {
      * Create a candidate
      * 
      * <p>Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsCandidate.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCandidate.
      * 
      * @return The call builder
      */
@@ -332,7 +353,10 @@ public class Ats {
      * Create a candidate
      * 
      * <p>Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsCandidate.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCandidate.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -346,7 +370,10 @@ public class Ats {
      * Create a candidate
      * 
      * <p>Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsCandidate.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCandidate.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -363,7 +390,10 @@ public class Ats {
      * Create a company
      * 
      * <p>Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created AtsCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCompany.
      * 
      * @return The call builder
      */
@@ -375,7 +405,10 @@ public class Ats {
      * Create a company
      * 
      * <p>Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created AtsCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -389,7 +422,10 @@ public class Ats {
      * Create a company
      * 
      * <p>Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created AtsCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -406,7 +442,10 @@ public class Ats {
      * Create a document
      * 
      * <p>Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsDocument.
      * 
      * @return The call builder
      */
@@ -418,7 +457,10 @@ public class Ats {
      * Create a document
      * 
      * <p>Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -432,7 +474,10 @@ public class Ats {
      * Create a document
      * 
      * <p>Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -449,7 +494,10 @@ public class Ats {
      * Create an interview
      * 
      * <p>Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsInterview.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsInterview.
      * 
      * @return The call builder
      */
@@ -461,7 +509,10 @@ public class Ats {
      * Create an interview
      * 
      * <p>Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsInterview.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsInterview.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -475,7 +526,10 @@ public class Ats {
      * Create an interview
      * 
      * <p>Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsInterview.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsInterview.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -492,7 +546,10 @@ public class Ats {
      * Create a job
      * 
      * <p>Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created AtsJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsJob.
      * 
      * @return The call builder
      */
@@ -504,7 +561,10 @@ public class Ats {
      * Create a job
      * 
      * <p>Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created AtsJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsJob.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -518,7 +578,10 @@ public class Ats {
      * Create a job
      * 
      * <p>Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created AtsJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsJob.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -535,7 +598,10 @@ public class Ats {
      * Create a scorecard
      * 
      * <p>Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsScorecard.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsScorecard.
      * 
      * @return The call builder
      */
@@ -547,7 +613,10 @@ public class Ats {
      * Create a scorecard
      * 
      * <p>Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsScorecard.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsScorecard.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -561,7 +630,10 @@ public class Ats {
      * Create a scorecard
      * 
      * <p>Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsScorecard.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsScorecard.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1487,7 +1559,8 @@ public class Ats {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1499,7 +1572,8 @@ public class Ats {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1513,7 +1587,8 @@ public class Ats {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1530,7 +1605,8 @@ public class Ats {
      * Update an application
      * 
      * <p>Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1542,7 +1618,8 @@ public class Ats {
      * Update an application
      * 
      * <p>Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1556,7 +1633,8 @@ public class Ats {
      * Update an application
      * 
      * <p>Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1573,7 +1651,8 @@ public class Ats {
      * Update a candidate
      * 
      * <p>Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1585,7 +1664,8 @@ public class Ats {
      * Update a candidate
      * 
      * <p>Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1599,7 +1679,8 @@ public class Ats {
      * Update a candidate
      * 
      * <p>Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1616,7 +1697,8 @@ public class Ats {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1628,7 +1710,8 @@ public class Ats {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1642,7 +1725,8 @@ public class Ats {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1659,7 +1743,8 @@ public class Ats {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1671,7 +1756,8 @@ public class Ats {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1685,7 +1771,8 @@ public class Ats {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1702,7 +1789,8 @@ public class Ats {
      * Update an interview
      * 
      * <p>Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1714,7 +1802,8 @@ public class Ats {
      * Update an interview
      * 
      * <p>Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1728,7 +1817,8 @@ public class Ats {
      * Update an interview
      * 
      * <p>Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1745,7 +1835,8 @@ public class Ats {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1757,7 +1848,8 @@ public class Ats {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1771,7 +1863,8 @@ public class Ats {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1788,7 +1881,8 @@ public class Ats {
      * Update a scorecard
      * 
      * <p>Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1800,7 +1894,8 @@ public class Ats {
      * Update a scorecard
      * 
      * <p>Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1814,7 +1909,8 @@ public class Ats {
      * Update a scorecard
      * 
      * <p>Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2151,7 +2247,8 @@ public class Ats {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2163,7 +2260,8 @@ public class Ats {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2177,7 +2275,8 @@ public class Ats {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2194,7 +2293,8 @@ public class Ats {
      * Update an application
      * 
      * <p>Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2206,7 +2306,8 @@ public class Ats {
      * Update an application
      * 
      * <p>Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2220,7 +2321,8 @@ public class Ats {
      * Update an application
      * 
      * <p>Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2237,7 +2339,8 @@ public class Ats {
      * Update a candidate
      * 
      * <p>Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2249,7 +2352,8 @@ public class Ats {
      * Update a candidate
      * 
      * <p>Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2263,7 +2367,8 @@ public class Ats {
      * Update a candidate
      * 
      * <p>Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2280,7 +2385,8 @@ public class Ats {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2292,7 +2398,8 @@ public class Ats {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2306,7 +2413,8 @@ public class Ats {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2323,7 +2431,8 @@ public class Ats {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2335,7 +2444,8 @@ public class Ats {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2349,7 +2459,8 @@ public class Ats {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2366,7 +2477,8 @@ public class Ats {
      * Update an interview
      * 
      * <p>Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2378,7 +2490,8 @@ public class Ats {
      * Update an interview
      * 
      * <p>Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2392,7 +2505,8 @@ public class Ats {
      * Update an interview
      * 
      * <p>Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2409,7 +2523,8 @@ public class Ats {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2421,7 +2536,8 @@ public class Ats {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2435,7 +2551,8 @@ public class Ats {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2452,7 +2569,8 @@ public class Ats {
      * Update a scorecard
      * 
      * <p>Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2464,7 +2582,8 @@ public class Ats {
      * Update a scorecard
      * 
      * <p>Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2478,7 +2597,8 @@ public class Ats {
      * Update a scorecard
      * 
      * <p>Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -12,7 +12,7 @@
 
 ## createDmsPartsale
 
-Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Returns the created DmsPartsale.
+Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPartsale.
 
 ### Example Usage
 
@@ -45,10 +45,10 @@ public class Application {
                     .currency("USD")
                     .discountAmount(0d)
                     .freightAmount(0d)
-                    .id("037f1b5a-bdd8-445f-94db-a4f188edaa19")
+                    .id("0b998ad0-da63-4572-8892-d4896d95505b")
                     .lines(List.of(
                         DmsPartline.builder()
-                            .id("7dc23e59-2ad8-4edc-be74-a57eecf2047a")
+                            .id("4d0f5888-a2da-4017-8b5a-aec69559dfd2")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(5d)
                             .quantityOrdered(5d)
@@ -56,7 +56,7 @@ public class Application {
                             .unitPriceAmount(98.29)
                             .build(),
                         DmsPartline.builder()
-                            .id("5dd5424d-5229-4aa8-9004-03de0b0f3c2f")
+                            .id("d66aaa1a-fb9f-4e45-80e4-a437bd1413fa")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(2d)
                             .quantityOrdered(2d)
@@ -64,7 +64,7 @@ public class Application {
                             .unitPriceAmount(120.45)
                             .build(),
                         DmsPartline.builder()
-                            .id("09ceec5a-c9ec-4772-ba4d-2fa4af0c2ce4")
+                            .id("8bc71386-a6f8-4582-afb0-8367170fe479")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(3d)
                             .quantityOrdered(3d)
@@ -79,7 +79,7 @@ public class Application {
                     .taxAmount(68.73)
                     .totalAmount(1050.62)
                     .type(DmsPartsaleType.SALE)
-                    .updatedAt(OffsetDateTime.parse("2026-05-05T20:57:11.242Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-06T17:01:00.230Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -228,7 +228,7 @@ public class Application {
 
 ## patchDmsPartsale
 
-Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -261,10 +261,10 @@ public class Application {
                     .currency("USD")
                     .discountAmount(0d)
                     .freightAmount(0d)
-                    .id("2307b5bc-fd46-4c51-9544-15586312a5ec")
+                    .id("c1a239c9-87f0-49a1-9406-83a3c3d6a305")
                     .lines(List.of(
                         DmsPartline.builder()
-                            .id("a7f33549-c8d4-4ac9-89b2-481ea95dfd0f")
+                            .id("8a09fe1f-d779-45c2-bf7e-e89f030f688c")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(5d)
                             .quantityOrdered(5d)
@@ -272,7 +272,7 @@ public class Application {
                             .unitPriceAmount(98.29)
                             .build(),
                         DmsPartline.builder()
-                            .id("428f53e8-b8a9-40f8-8103-c604f189f38d")
+                            .id("92fc879a-f791-42ad-a911-557b1fd84fb0")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(2d)
                             .quantityOrdered(2d)
@@ -280,7 +280,7 @@ public class Application {
                             .unitPriceAmount(120.45)
                             .build(),
                         DmsPartline.builder()
-                            .id("6f1a34dc-da00-4c57-897b-0b1997facabc")
+                            .id("10d181c8-26e7-435d-baed-877e44643d48")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(3d)
                             .quantityOrdered(3d)
@@ -295,7 +295,7 @@ public class Application {
                     .taxAmount(68.73)
                     .totalAmount(1050.62)
                     .type(DmsPartsaleType.SALE)
-                    .updatedAt(OffsetDateTime.parse("2026-05-05T20:57:11.259Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-06T17:01:00.244Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -330,7 +330,7 @@ public class Application {
 
 ## updateDmsPartsale
 
-Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -363,10 +363,10 @@ public class Application {
                     .currency("USD")
                     .discountAmount(0d)
                     .freightAmount(0d)
-                    .id("2307b5bc-fd46-4c51-9544-15586312a5ec")
+                    .id("c1a239c9-87f0-49a1-9406-83a3c3d6a305")
                     .lines(List.of(
                         DmsPartline.builder()
-                            .id("a7f33549-c8d4-4ac9-89b2-481ea95dfd0f")
+                            .id("8a09fe1f-d779-45c2-bf7e-e89f030f688c")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(5d)
                             .quantityOrdered(5d)
@@ -374,7 +374,7 @@ public class Application {
                             .unitPriceAmount(98.29)
                             .build(),
                         DmsPartline.builder()
-                            .id("428f53e8-b8a9-40f8-8103-c604f189f38d")
+                            .id("92fc879a-f791-42ad-a911-557b1fd84fb0")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(2d)
                             .quantityOrdered(2d)
@@ -382,7 +382,7 @@ public class Application {
                             .unitPriceAmount(120.45)
                             .build(),
                         DmsPartline.builder()
-                            .id("6f1a34dc-da00-4c57-897b-0b1997facabc")
+                            .id("10d181c8-26e7-435d-baed-877e44643d48")
                             .payType(DmsPartlinePayType.CUSTOMER)
                             .quantity(3d)
                             .quantityOrdered(3d)
@@ -397,7 +397,7 @@ public class Application {
                     .taxAmount(68.73)
                     .totalAmount(1050.62)
                     .type(DmsPartsaleType.SALE)
-                    .updatedAt(OffsetDateTime.parse("2026-05-05T20:57:11.259Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-06T17:01:00.244Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

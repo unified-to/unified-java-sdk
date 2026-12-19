@@ -180,7 +180,10 @@ public class AsyncDms {
      * Create an appointment
      * 
      * <p>Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are
-     * mapped to the provider's API. Returns the created DmsAppointment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsAppointment.
      * 
      * @return The async call builder
      */
@@ -192,7 +195,10 @@ public class AsyncDms {
      * Create an appointment
      * 
      * <p>Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are
-     * mapped to the provider's API. Returns the created DmsAppointment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsAppointment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateDmsAppointmentResponse>} - The async response
@@ -205,7 +211,10 @@ public class AsyncDms {
      * Create an appointment
      * 
      * <p>Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are
-     * mapped to the provider's API. Returns the created DmsAppointment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsAppointment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -223,7 +232,10 @@ public class AsyncDms {
      * Create an opcode
      * 
      * <p>Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to
-     * the provider's API. Returns the created DmsOpcode.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsOpcode.
      * 
      * @return The async call builder
      */
@@ -235,7 +247,10 @@ public class AsyncDms {
      * Create an opcode
      * 
      * <p>Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to
-     * the provider's API. Returns the created DmsOpcode.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsOpcode.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateDmsOpcodeResponse>} - The async response
@@ -248,7 +263,10 @@ public class AsyncDms {
      * Create an opcode
      * 
      * <p>Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to
-     * the provider's API. Returns the created DmsOpcode.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsOpcode.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -266,7 +284,10 @@ public class AsyncDms {
      * Create a part
      * 
      * <p>Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the
-     * provider's API. Returns the created DmsPart.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsPart.
      * 
      * @return The async call builder
      */
@@ -278,7 +299,10 @@ public class AsyncDms {
      * Create a part
      * 
      * <p>Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the
-     * provider's API. Returns the created DmsPart.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsPart.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateDmsPartResponse>} - The async response
@@ -291,7 +315,10 @@ public class AsyncDms {
      * Create a part
      * 
      * <p>Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the
-     * provider's API. Returns the created DmsPart.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsPart.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -309,7 +336,10 @@ public class AsyncDms {
      * Create a partsale
      * 
      * <p>Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped
-     * to the provider's API. Returns the created DmsPartsale.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsPartsale.
      * 
      * @return The async call builder
      */
@@ -321,7 +351,10 @@ public class AsyncDms {
      * Create a partsale
      * 
      * <p>Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped
-     * to the provider's API. Returns the created DmsPartsale.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsPartsale.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateDmsPartsaleResponse>} - The async response
@@ -334,7 +367,10 @@ public class AsyncDms {
      * Create a partsale
      * 
      * <p>Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped
-     * to the provider's API. Returns the created DmsPartsale.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsPartsale.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -352,7 +388,10 @@ public class AsyncDms {
      * Create a repairorder
      * 
      * <p>Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are
-     * mapped to the provider's API. Returns the created DmsRepairorder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsRepairorder.
      * 
      * @return The async call builder
      */
@@ -364,7 +403,10 @@ public class AsyncDms {
      * Create a repairorder
      * 
      * <p>Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are
-     * mapped to the provider's API. Returns the created DmsRepairorder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsRepairorder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateDmsRepairorderResponse>} - The async response
@@ -377,7 +419,10 @@ public class AsyncDms {
      * Create a repairorder
      * 
      * <p>Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are
-     * mapped to the provider's API. Returns the created DmsRepairorder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsRepairorder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -395,7 +440,10 @@ public class AsyncDms {
      * Create a vehicle
      * 
      * <p>Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to
-     * the provider's API. Returns the created DmsVehicle.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsVehicle.
      * 
      * @return The async call builder
      */
@@ -407,7 +455,10 @@ public class AsyncDms {
      * Create a vehicle
      * 
      * <p>Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to
-     * the provider's API. Returns the created DmsVehicle.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsVehicle.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateDmsVehicleResponse>} - The async response
@@ -420,7 +471,10 @@ public class AsyncDms {
      * Create a vehicle
      * 
      * <p>Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to
-     * the provider's API. Returns the created DmsVehicle.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsVehicle.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -438,7 +492,10 @@ public class AsyncDms {
      * Create a vehiclesale
      * 
      * <p>Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are
-     * mapped to the provider's API. Returns the created DmsVehiclesale.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsVehiclesale.
      * 
      * @return The async call builder
      */
@@ -450,7 +507,10 @@ public class AsyncDms {
      * Create a vehiclesale
      * 
      * <p>Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are
-     * mapped to the provider's API. Returns the created DmsVehiclesale.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsVehiclesale.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateDmsVehiclesaleResponse>} - The async response
@@ -463,7 +523,10 @@ public class AsyncDms {
      * Create a vehiclesale
      * 
      * <p>Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are
-     * mapped to the provider's API. Returns the created DmsVehiclesale.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsVehiclesale.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1188,7 +1251,8 @@ public class AsyncDms {
      * Update an appointment
      * 
      * <p>Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1200,7 +1264,8 @@ public class AsyncDms {
      * Update an appointment
      * 
      * <p>Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchDmsAppointmentResponse>} - The async response
@@ -1213,7 +1278,8 @@ public class AsyncDms {
      * Update an appointment
      * 
      * <p>Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1231,7 +1297,8 @@ public class AsyncDms {
      * Update an opcode
      * 
      * <p>Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1243,7 +1310,8 @@ public class AsyncDms {
      * Update an opcode
      * 
      * <p>Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchDmsOpcodeResponse>} - The async response
@@ -1256,7 +1324,8 @@ public class AsyncDms {
      * Update an opcode
      * 
      * <p>Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1274,7 +1343,8 @@ public class AsyncDms {
      * Update a part
      * 
      * <p>Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1286,7 +1356,8 @@ public class AsyncDms {
      * Update a part
      * 
      * <p>Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchDmsPartResponse>} - The async response
@@ -1299,7 +1370,8 @@ public class AsyncDms {
      * Update a part
      * 
      * <p>Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1317,7 +1389,8 @@ public class AsyncDms {
      * Update a partsale
      * 
      * <p>Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1329,7 +1402,8 @@ public class AsyncDms {
      * Update a partsale
      * 
      * <p>Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchDmsPartsaleResponse>} - The async response
@@ -1342,7 +1416,8 @@ public class AsyncDms {
      * Update a partsale
      * 
      * <p>Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1360,7 +1435,8 @@ public class AsyncDms {
      * Update a repairorder
      * 
      * <p>Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1372,7 +1448,8 @@ public class AsyncDms {
      * Update a repairorder
      * 
      * <p>Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchDmsRepairorderResponse>} - The async response
@@ -1385,7 +1462,8 @@ public class AsyncDms {
      * Update a repairorder
      * 
      * <p>Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1403,7 +1481,8 @@ public class AsyncDms {
      * Update a vehicle
      * 
      * <p>Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1415,7 +1494,8 @@ public class AsyncDms {
      * Update a vehicle
      * 
      * <p>Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchDmsVehicleResponse>} - The async response
@@ -1428,7 +1508,8 @@ public class AsyncDms {
      * Update a vehicle
      * 
      * <p>Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1446,7 +1527,8 @@ public class AsyncDms {
      * Update a vehiclesale
      * 
      * <p>Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1458,7 +1540,8 @@ public class AsyncDms {
      * Update a vehiclesale
      * 
      * <p>Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchDmsVehiclesaleResponse>} - The async response
@@ -1471,7 +1554,8 @@ public class AsyncDms {
      * Update a vehiclesale
      * 
      * <p>Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1529,7 +1613,8 @@ public class AsyncDms {
      * Update an appointment
      * 
      * <p>Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1541,7 +1626,8 @@ public class AsyncDms {
      * Update an appointment
      * 
      * <p>Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateDmsAppointmentResponse>} - The async response
@@ -1554,7 +1640,8 @@ public class AsyncDms {
      * Update an appointment
      * 
      * <p>Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1572,7 +1659,8 @@ public class AsyncDms {
      * Update an opcode
      * 
      * <p>Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1584,7 +1672,8 @@ public class AsyncDms {
      * Update an opcode
      * 
      * <p>Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateDmsOpcodeResponse>} - The async response
@@ -1597,7 +1686,8 @@ public class AsyncDms {
      * Update an opcode
      * 
      * <p>Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1615,7 +1705,8 @@ public class AsyncDms {
      * Update a part
      * 
      * <p>Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1627,7 +1718,8 @@ public class AsyncDms {
      * Update a part
      * 
      * <p>Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateDmsPartResponse>} - The async response
@@ -1640,7 +1732,8 @@ public class AsyncDms {
      * Update a part
      * 
      * <p>Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1658,7 +1751,8 @@ public class AsyncDms {
      * Update a partsale
      * 
      * <p>Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1670,7 +1764,8 @@ public class AsyncDms {
      * Update a partsale
      * 
      * <p>Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateDmsPartsaleResponse>} - The async response
@@ -1683,7 +1778,8 @@ public class AsyncDms {
      * Update a partsale
      * 
      * <p>Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1701,7 +1797,8 @@ public class AsyncDms {
      * Update a repairorder
      * 
      * <p>Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1713,7 +1810,8 @@ public class AsyncDms {
      * Update a repairorder
      * 
      * <p>Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateDmsRepairorderResponse>} - The async response
@@ -1726,7 +1824,8 @@ public class AsyncDms {
      * Update a repairorder
      * 
      * <p>Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1744,7 +1843,8 @@ public class AsyncDms {
      * Update a vehicle
      * 
      * <p>Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1756,7 +1856,8 @@ public class AsyncDms {
      * Update a vehicle
      * 
      * <p>Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateDmsVehicleResponse>} - The async response
@@ -1769,7 +1870,8 @@ public class AsyncDms {
      * Update a vehicle
      * 
      * <p>Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1787,7 +1889,8 @@ public class AsyncDms {
      * Update a vehiclesale
      * 
      * <p>Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1799,7 +1902,8 @@ public class AsyncDms {
      * Update a vehiclesale
      * 
      * <p>Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateDmsVehiclesaleResponse>} - The async response
@@ -1812,7 +1916,8 @@ public class AsyncDms {
      * Update a vehiclesale
      * 
      * <p>Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -13,7 +13,7 @@
 
 ## createHrisAttendance
 
-Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Returns the created HrisAttendance.
+Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisAttendance.
 
 ### Example Usage
 
@@ -42,8 +42,8 @@ public class Application {
         CreateHrisAttendanceRequest req = CreateHrisAttendanceRequest.builder()
                 .hrisAttendance(HrisAttendance.builder()
                     .employeeUserId("<id>")
-                    .endAt(OffsetDateTime.parse("2024-05-23T11:10:03.194Z"))
-                    .startAt(OffsetDateTime.parse("2021-11-13T20:33:11.078Z"))
+                    .endAt(OffsetDateTime.parse("2024-05-23T23:47:06.024Z"))
+                    .startAt(OffsetDateTime.parse("2021-11-13T21:43:57.151Z"))
                     .address(PropertyHrisAttendanceAddress.builder()
                         .address1("18002 Elm Street")
                         .city("Port Gaetano")
@@ -52,28 +52,28 @@ public class Application {
                         .region("Vermont")
                         .regionCode("MI")
                         .build())
-                    .approvedAt(OffsetDateTime.parse("2021-09-20T19:16:02.778Z"))
+                    .approvedAt(OffsetDateTime.parse("2021-09-20T19:46:33.780Z"))
                     .breaks(List.of(
                         HrisAttendanceBreak.builder()
                             .durationMinutes(51d)
-                            .endAt(OffsetDateTime.parse("2024-03-13T14:12:10.833Z"))
-                            .id("dedf0c9e-e287-47ea-832a-a0afee739028")
+                            .endAt(OffsetDateTime.parse("2024-03-14T01:56:27.090Z"))
+                            .id("3d8c2d8c-da4f-4d66-8551-55e2acb3bc14")
                             .isPaid(false)
                             .name("Lunch")
-                            .startAt(OffsetDateTime.parse("2023-11-23T17:05:34.960Z"))
+                            .startAt(OffsetDateTime.parse("2023-11-24T03:27:17.206Z"))
                             .build()))
                     .createdAt(OffsetDateTime.parse("2021-08-10T19:43:18.452Z"))
                     .currency("EUR")
                     .declaredTipsAmount(54d)
                     .hourlyRate(16d)
                     .hours(10d)
-                    .id("60f0f110-f30a-4498-80f8-9beb70a7e233")
+                    .id("9a93865c-ee7d-4be4-9d3d-ab0c557db47d")
                     .jobName("Human Accountability Administrator")
                     .metadata(List.of())
                     .nonCashTipsAmount(167d)
                     .status(HrisAttendanceStatus.OPEN)
                     .timezone("Africa/Ouagadougou")
-                    .updatedAt(OffsetDateTime.parse("2022-01-24T19:54:21.490Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-01-24T21:58:43.260Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -222,7 +222,7 @@ public class Application {
 
 ## patchHrisAttendance
 
-Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -251,8 +251,8 @@ public class Application {
         PatchHrisAttendanceRequest req = PatchHrisAttendanceRequest.builder()
                 .hrisAttendance(HrisAttendance.builder()
                     .employeeUserId("<id>")
-                    .endAt(OffsetDateTime.parse("2024-05-23T11:10:03.202Z"))
-                    .startAt(OffsetDateTime.parse("2021-11-13T20:33:11.079Z"))
+                    .endAt(OffsetDateTime.parse("2024-05-23T23:47:06.029Z"))
+                    .startAt(OffsetDateTime.parse("2021-11-13T21:43:57.151Z"))
                     .address(PropertyHrisAttendanceAddress.builder()
                         .address1("18002 Elm Street")
                         .city("Port Gaetano")
@@ -261,28 +261,28 @@ public class Application {
                         .region("Vermont")
                         .regionCode("MI")
                         .build())
-                    .approvedAt(OffsetDateTime.parse("2021-09-20T19:16:02.778Z"))
+                    .approvedAt(OffsetDateTime.parse("2021-09-20T19:46:33.780Z"))
                     .breaks(List.of(
                         HrisAttendanceBreak.builder()
                             .durationMinutes(51d)
-                            .endAt(OffsetDateTime.parse("2024-03-13T14:12:10.841Z"))
-                            .id("7fc0cf68-e06a-48e7-bb8a-7931f08f0e95")
+                            .endAt(OffsetDateTime.parse("2024-03-14T01:56:27.095Z"))
+                            .id("90753278-6630-4382-8843-170009a1bf33")
                             .isPaid(false)
                             .name("Lunch")
-                            .startAt(OffsetDateTime.parse("2023-11-23T17:05:34.967Z"))
+                            .startAt(OffsetDateTime.parse("2023-11-24T03:27:17.210Z"))
                             .build()))
                     .createdAt(OffsetDateTime.parse("2021-08-10T19:43:18.452Z"))
                     .currency("EUR")
                     .declaredTipsAmount(54d)
                     .hourlyRate(16d)
                     .hours(10d)
-                    .id("e134c1fb-8d0d-482b-a1ce-50e6e3ee556b")
+                    .id("a1f8de9d-f5f4-4718-8fe1-bf2524bebbe0")
                     .jobName("Human Accountability Administrator")
                     .metadata(List.of())
                     .nonCashTipsAmount(167d)
                     .status(HrisAttendanceStatus.OPEN)
                     .timezone("Africa/Ouagadougou")
-                    .updatedAt(OffsetDateTime.parse("2022-01-24T19:54:21.491Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-01-24T21:58:43.261Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -373,7 +373,7 @@ public class Application {
 
 ## updateHrisAttendance
 
-Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -402,8 +402,8 @@ public class Application {
         UpdateHrisAttendanceRequest req = UpdateHrisAttendanceRequest.builder()
                 .hrisAttendance(HrisAttendance.builder()
                     .employeeUserId("<id>")
-                    .endAt(OffsetDateTime.parse("2024-05-23T11:10:03.202Z"))
-                    .startAt(OffsetDateTime.parse("2021-11-13T20:33:11.079Z"))
+                    .endAt(OffsetDateTime.parse("2024-05-23T23:47:06.029Z"))
+                    .startAt(OffsetDateTime.parse("2021-11-13T21:43:57.151Z"))
                     .address(PropertyHrisAttendanceAddress.builder()
                         .address1("18002 Elm Street")
                         .city("Port Gaetano")
@@ -412,28 +412,28 @@ public class Application {
                         .region("Vermont")
                         .regionCode("MI")
                         .build())
-                    .approvedAt(OffsetDateTime.parse("2021-09-20T19:16:02.778Z"))
+                    .approvedAt(OffsetDateTime.parse("2021-09-20T19:46:33.780Z"))
                     .breaks(List.of(
                         HrisAttendanceBreak.builder()
                             .durationMinutes(51d)
-                            .endAt(OffsetDateTime.parse("2024-03-13T14:12:10.841Z"))
-                            .id("7fc0cf68-e06a-48e7-bb8a-7931f08f0e95")
+                            .endAt(OffsetDateTime.parse("2024-03-14T01:56:27.095Z"))
+                            .id("90753278-6630-4382-8843-170009a1bf33")
                             .isPaid(false)
                             .name("Lunch")
-                            .startAt(OffsetDateTime.parse("2023-11-23T17:05:34.967Z"))
+                            .startAt(OffsetDateTime.parse("2023-11-24T03:27:17.210Z"))
                             .build()))
                     .createdAt(OffsetDateTime.parse("2021-08-10T19:43:18.452Z"))
                     .currency("EUR")
                     .declaredTipsAmount(54d)
                     .hourlyRate(16d)
                     .hours(10d)
-                    .id("e134c1fb-8d0d-482b-a1ce-50e6e3ee556b")
+                    .id("a1f8de9d-f5f4-4718-8fe1-bf2524bebbe0")
                     .jobName("Human Accountability Administrator")
                     .metadata(List.of())
                     .nonCashTipsAmount(167d)
                     .status(HrisAttendanceStatus.OPEN)
                     .timezone("Africa/Ouagadougou")
-                    .updatedAt(OffsetDateTime.parse("2022-01-24T19:54:21.491Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-01-24T21:58:43.261Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

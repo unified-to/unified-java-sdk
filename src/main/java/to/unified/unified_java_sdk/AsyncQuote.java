@@ -68,7 +68,10 @@ public class AsyncQuote {
      * Create a quote
      * 
      * <p>Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingQuote.
      * 
      * @return The async call builder
      */
@@ -80,7 +83,10 @@ public class AsyncQuote {
      * Create a quote
      * 
      * <p>Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingQuoteResponse>} - The async response
@@ -93,7 +99,10 @@ public class AsyncQuote {
      * Create a quote
      * 
      * <p>Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -111,7 +120,10 @@ public class AsyncQuote {
      * Create a quote
      * 
      * <p>Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PrintingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingQuote.
      * 
      * @return The async call builder
      */
@@ -123,7 +135,10 @@ public class AsyncQuote {
      * Create a quote
      * 
      * <p>Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PrintingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreatePrintingQuoteResponse>} - The async response
@@ -136,7 +151,10 @@ public class AsyncQuote {
      * Create a quote
      * 
      * <p>Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PrintingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -154,7 +172,10 @@ public class AsyncQuote {
      * Create a quote
      * 
      * <p>Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyQuote.
      * 
      * @return The async call builder
      */
@@ -166,7 +187,10 @@ public class AsyncQuote {
      * Create a quote
      * 
      * <p>Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreatePropertyQuoteResponse>} - The async response
@@ -179,7 +203,10 @@ public class AsyncQuote {
      * Create a quote
      * 
      * <p>Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -298,7 +325,8 @@ public class AsyncQuote {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -310,7 +338,8 @@ public class AsyncQuote {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingQuoteResponse>} - The async response
@@ -323,7 +352,8 @@ public class AsyncQuote {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -381,7 +411,8 @@ public class AsyncQuote {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -393,7 +424,8 @@ public class AsyncQuote {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingQuoteResponse>} - The async response
@@ -406,7 +438,8 @@ public class AsyncQuote {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

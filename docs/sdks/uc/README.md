@@ -38,7 +38,7 @@
 
 ## createUcCall
 
-Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Returns the created UcCall.
+Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcCall.
 
 ### Example Usage
 
@@ -67,30 +67,30 @@ public class Application {
 
         CreateUcCallRequest req = CreateUcCallRequest.builder()
                 .ucCall(UcCall.builder()
-                    .answerAt(OffsetDateTime.parse("2025-06-16T18:15:11.353Z"))
+                    .answerAt(OffsetDateTime.parse("2025-06-17T08:32:13.885Z"))
                     .contacts(List.of())
-                    .conversationIdentifier("36d08299-9d76-4cf5-ab65-ce033bed2f0d")
+                    .conversationIdentifier("251b2d01-24c5-457e-ace7-b3be84e7421f")
                     .costAmount(2.7016)
                     .createdAt(OffsetDateTime.parse("2023-04-22T19:05:34.882Z"))
                     .currency("USD")
                     .disposition("CALLBACK")
                     .durationSeconds(2132d)
-                    .endAt(OffsetDateTime.parse("2024-06-17T08:49:27.277Z"))
-                    .id("36d08299-9d76-4cf5-ab65-ce033bed2f0d")
+                    .endAt(OffsetDateTime.parse("2024-06-17T16:29:09.048Z"))
+                    .id("251b2d01-24c5-457e-ace7-b3be84e7421f")
                     .isPrivate(false)
                     .metadata(List.of(
                         UcMetadata.builder()
                             .extraData(UcMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(UcMetadataFormat.TEXT)
-                            .id("32cfcf8a-3c25-4d59-8cd1-e9fdb98a4049")
+                            .id("e3766429-1150-4b0b-b144-ce4f3a214d06")
                             .namespace("custom")
                             .slug("custom_field")
                             .value(UcMetadataValue.of("curo"))
                             .build()))
                     .notes("Torrens est arbor audentia laboriosam.")
                     .queueIdentifier("YvIYeD8s")
-                    .startAt(OffsetDateTime.parse("2023-12-28T05:55:57.623Z"))
+                    .startAt(OffsetDateTime.parse("2023-12-28T10:27:58.242Z"))
                     .status(UcCallStatus.IN_PROGRESS)
                     .tags(List.of(
                         "ratione"))
@@ -99,7 +99,7 @@ public class Application {
                         .type(PropertyUcCallTelephoneType.MOBILE)
                         .build())
                     .type(UcCallType.INBOUND)
-                    .updatedAt(OffsetDateTime.parse("2023-08-08T00:17:15.961Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-08T02:14:10.702Z"))
                     .userPhone("1-894-431-7163 x39343")
                     .build())
                 .connectionId("<id>")
@@ -134,7 +134,7 @@ public class Application {
 
 ## createUcComment
 
-Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Returns the created UcComment.
+Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcComment.
 
 ### Example Usage
 
@@ -164,9 +164,9 @@ public class Application {
                 .ucComment(UcComment.builder()
                     .content("Aestivus odit ducimus nulla talis.")
                     .createdAt("2023-04-02T23:42:31.571Z")
-                    .id("069c3d50-ded4-47a7-92e6-70620197c3f4")
+                    .id("e85d8790-35a1-4b46-a891-0793fcf09631")
                     .metadata(List.of())
-                    .updatedAt("2024-02-23T17:58:53.538Z")
+                    .updatedAt("2024-02-23T23:49:59.692Z")
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -200,7 +200,7 @@ public class Application {
 
 ## createUcContact
 
-Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Returns the created UcContact.
+Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcContact.
 
 ### Example Usage
 
@@ -236,7 +236,7 @@ public class Application {
                             .type(UcEmailType.WORK)
                             .build()))
                     .firstName("Norval")
-                    .id("0a76808f-d02d-4b9a-aec7-4ce92e230429")
+                    .id("5194410c-01af-45f7-9ade-2602483440c3")
                     .lastName("Brekke")
                     .metadata(List.of())
                     .name("Norval Brekke")
@@ -254,7 +254,7 @@ public class Application {
                             .type(UcTelephoneType.MOBILE)
                             .build()))
                     .title("Internal Creative Director")
-                    .updatedAt(OffsetDateTime.parse("2024-01-11T12:36:49.192Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-01-12T02:54:29.022Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -288,7 +288,7 @@ public class Application {
 
 ## createUcFax
 
-Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Returns the created UcFax.
+Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcFax.
 
 ### Example Usage
 
@@ -320,14 +320,14 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-10-25T13:37:51.431Z"))
                     .currency("USD")
                     .fromTelephone("+15108540908")
-                    .id("83592aec-34b9-40e3-b832-207ed763f547")
+                    .id("72ee6a08-0eed-435c-a482-b0aecd5cff1d")
                     .mediaUrl("https://pitiful-stranger.net/")
                     .metadata(List.of())
                     .pages(10d)
                     .status(UcFaxStatus.DELIVERED)
                     .toTelephone("+13999866972")
                     .type(UcFaxType.INBOUND)
-                    .updatedAt(OffsetDateTime.parse("2023-04-20T13:38:23.850Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-04-20T16:28:33.724Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -361,7 +361,7 @@ public class Application {
 
 ## createUcRecording
 
-Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Returns the created UcRecording.
+Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcRecording.
 
 ### Example Usage
 
@@ -390,34 +390,34 @@ public class Application {
         CreateUcRecordingRequest req = CreateUcRecordingRequest.builder()
                 .ucRecording(UcRecording.builder()
                     .contacts(List.of())
-                    .conversationIdentifier("ae8b6091-6a76-4131-b9ae-63460132499e")
+                    .conversationIdentifier("c94d7af6-ceea-4db8-9aff-92bafa70d49a")
                     .createdAt(OffsetDateTime.parse("2022-09-17T19:41:46.956Z"))
-                    .endAt(OffsetDateTime.parse("2024-05-28T02:03:29.736Z"))
-                    .expiresAt(OffsetDateTime.parse("2026-06-16T20:36:12.064Z"))
-                    .id("ae8b6091-6a76-4131-b9ae-63460132499e")
+                    .endAt(OffsetDateTime.parse("2024-05-28T11:43:25.667Z"))
+                    .expiresAt(OffsetDateTime.parse("2026-06-17T17:59:25.170Z"))
+                    .id("c94d7af6-ceea-4db8-9aff-92bafa70d49a")
                     .media(List.of(
                         UcRecordingMedia.builder()
-                            .endAt(OffsetDateTime.parse("2024-04-23T14:50:03.971Z"))
+                            .endAt(OffsetDateTime.parse("2024-04-23T23:57:40.064Z"))
                             .language("en")
                             .recordingDownloadUrl("https://parched-wasabi.com/")
-                            .startAt(OffsetDateTime.parse("2026-07-06T06:03:00.793Z"))
+                            .startAt(OffsetDateTime.parse("2026-07-07T03:44:25.372Z"))
                             .transcriptDownloadUrl("https://colossal-cuckoo.name")
                             .transcripts(List.of(
                                 UcRecordingTranscript.builder()
                                     .text("Turpis maiores ducimus tero speculum.")
-                                    .endAt(OffsetDateTime.parse("2026-04-14T05:23:34.910Z"))
-                                    .startAt(OffsetDateTime.parse("2024-06-26T10:30:28.894Z"))
+                                    .endAt(OffsetDateTime.parse("2026-04-15T01:47:06.712Z"))
+                                    .startAt(OffsetDateTime.parse("2024-06-26T20:37:56.759Z"))
                                     .build(),
                                 UcRecordingTranscript.builder()
                                     .text("Magnam consuasor uxor tergiversatio subseco.")
-                                    .endAt(OffsetDateTime.parse("2024-11-10T20:49:05.950Z"))
-                                    .startAt(OffsetDateTime.parse("2026-09-26T18:35:28.976Z"))
+                                    .endAt(OffsetDateTime.parse("2024-11-11T09:05:28.347Z"))
+                                    .startAt(OffsetDateTime.parse("2026-09-27T17:34:17.920Z"))
                                     .build()))
                             .build()))
                     .metadata(List.of())
-                    .startAt(OffsetDateTime.parse("2023-05-06T08:41:52.468Z"))
+                    .startAt(OffsetDateTime.parse("2023-05-06T12:18:07.347Z"))
                     .type(UcRecordingType.OUTBOUND)
-                    .updatedAt(OffsetDateTime.parse("2025-04-20T18:58:38.681Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-04-21T09:45:57.833Z"))
                     .userPhone("(327) 242-9509")
                     .webUrl("https://ignorant-tuba.biz")
                     .build())
@@ -1258,7 +1258,7 @@ public class Application {
 
 ## patchUcCall
 
-Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1287,30 +1287,30 @@ public class Application {
 
         PatchUcCallRequest req = PatchUcCallRequest.builder()
                 .ucCall(UcCall.builder()
-                    .answerAt(OffsetDateTime.parse("2025-06-16T18:15:11.366Z"))
+                    .answerAt(OffsetDateTime.parse("2025-06-17T08:32:13.894Z"))
                     .contacts(List.of())
-                    .conversationIdentifier("f7336158-504d-4665-b5a1-e70106ebe4da")
+                    .conversationIdentifier("68b435fa-cecc-4781-b2cb-4abb8c7fe6a3")
                     .costAmount(2.7016)
                     .createdAt(OffsetDateTime.parse("2023-04-22T19:05:34.882Z"))
                     .currency("USD")
                     .disposition("CALLBACK")
                     .durationSeconds(2132d)
-                    .endAt(OffsetDateTime.parse("2024-06-17T08:49:27.284Z"))
-                    .id("f7336158-504d-4665-b5a1-e70106ebe4da")
+                    .endAt(OffsetDateTime.parse("2024-06-17T16:29:09.053Z"))
+                    .id("68b435fa-cecc-4781-b2cb-4abb8c7fe6a3")
                     .isPrivate(false)
                     .metadata(List.of(
                         UcMetadata.builder()
                             .extraData(UcMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(UcMetadataFormat.TEXT)
-                            .id("2aabeecc-4440-435c-ad86-5da034cd742d")
+                            .id("428ee12e-bd0a-44be-b722-a5672911a343")
                             .namespace("custom")
                             .slug("custom_field")
                             .value(UcMetadataValue.of("curo"))
                             .build()))
                     .notes("Torrens est arbor audentia laboriosam.")
                     .queueIdentifier("YvIYeD8s")
-                    .startAt(OffsetDateTime.parse("2023-12-28T05:55:57.627Z"))
+                    .startAt(OffsetDateTime.parse("2023-12-28T10:27:58.245Z"))
                     .status(UcCallStatus.IN_PROGRESS)
                     .tags(List.of(
                         "ratione"))
@@ -1319,7 +1319,7 @@ public class Application {
                         .type(PropertyUcCallTelephoneType.MOBILE)
                         .build())
                     .type(UcCallType.INBOUND)
-                    .updatedAt(OffsetDateTime.parse("2023-08-08T00:17:15.963Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-08T02:14:10.704Z"))
                     .userPhone("1-894-431-7163 x39343")
                     .build())
                 .connectionId("<id>")
@@ -1355,7 +1355,7 @@ public class Application {
 
 ## patchUcComment
 
-Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1385,9 +1385,9 @@ public class Application {
                 .ucComment(UcComment.builder()
                     .content("Aestivus odit ducimus nulla talis.")
                     .createdAt("2023-04-02T23:42:31.571Z")
-                    .id("f4d7a9a4-3197-4541-a6e7-6ae84d2dc441")
+                    .id("13269627-0e04-46ce-9528-479903a7aeb3")
                     .metadata(List.of())
-                    .updatedAt("2024-02-23T17:58:53.539Z")
+                    .updatedAt("2024-02-23T23:49:59.693Z")
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1422,7 +1422,7 @@ public class Application {
 
 ## patchUcContact
 
-Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1458,7 +1458,7 @@ public class Application {
                             .type(UcEmailType.WORK)
                             .build()))
                     .firstName("Norval")
-                    .id("13c4e1b2-dd28-4749-91a8-426bbbeda5ed")
+                    .id("e2db485d-0694-4f5e-b1ad-491dcd236eba")
                     .lastName("Brekke")
                     .metadata(List.of())
                     .name("Norval Brekke")
@@ -1476,7 +1476,7 @@ public class Application {
                             .type(UcTelephoneType.MOBILE)
                             .build()))
                     .title("Internal Creative Director")
-                    .updatedAt(OffsetDateTime.parse("2024-01-11T12:36:49.196Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-01-12T02:54:29.026Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1511,7 +1511,7 @@ public class Application {
 
 ## patchUcRecording
 
-Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1540,34 +1540,34 @@ public class Application {
         PatchUcRecordingRequest req = PatchUcRecordingRequest.builder()
                 .ucRecording(UcRecording.builder()
                     .contacts(List.of())
-                    .conversationIdentifier("08337e5c-e750-4852-8d18-ef115a078af9")
+                    .conversationIdentifier("2de59c9b-f30e-4a8e-ba9b-a09717876af3")
                     .createdAt(OffsetDateTime.parse("2022-09-17T19:41:46.956Z"))
-                    .endAt(OffsetDateTime.parse("2024-05-28T02:03:29.741Z"))
-                    .expiresAt(OffsetDateTime.parse("2026-06-16T20:36:12.076Z"))
-                    .id("08337e5c-e750-4852-8d18-ef115a078af9")
+                    .endAt(OffsetDateTime.parse("2024-05-28T11:43:25.673Z"))
+                    .expiresAt(OffsetDateTime.parse("2026-06-17T17:59:25.183Z"))
+                    .id("2de59c9b-f30e-4a8e-ba9b-a09717876af3")
                     .media(List.of(
                         UcRecordingMedia.builder()
-                            .endAt(OffsetDateTime.parse("2024-04-23T14:50:03.976Z"))
+                            .endAt(OffsetDateTime.parse("2024-04-23T23:57:40.070Z"))
                             .language("en")
                             .recordingDownloadUrl("https://parched-wasabi.com/")
-                            .startAt(OffsetDateTime.parse("2026-07-06T06:03:00.806Z"))
+                            .startAt(OffsetDateTime.parse("2026-07-07T03:44:25.385Z"))
                             .transcriptDownloadUrl("https://colossal-cuckoo.name")
                             .transcripts(List.of(
                                 UcRecordingTranscript.builder()
                                     .text("Turpis maiores ducimus tero speculum.")
-                                    .endAt(OffsetDateTime.parse("2026-04-14T05:23:34.922Z"))
-                                    .startAt(OffsetDateTime.parse("2024-06-26T10:30:28.900Z"))
+                                    .endAt(OffsetDateTime.parse("2026-04-15T01:47:06.724Z"))
+                                    .startAt(OffsetDateTime.parse("2024-06-26T20:37:56.766Z"))
                                     .build(),
                                 UcRecordingTranscript.builder()
                                     .text("Magnam consuasor uxor tergiversatio subseco.")
-                                    .endAt(OffsetDateTime.parse("2024-11-10T20:49:05.958Z"))
-                                    .startAt(OffsetDateTime.parse("2026-09-26T18:35:28.990Z"))
+                                    .endAt(OffsetDateTime.parse("2024-11-11T09:05:28.354Z"))
+                                    .startAt(OffsetDateTime.parse("2026-09-27T17:34:17.934Z"))
                                     .build()))
                             .build()))
                     .metadata(List.of())
-                    .startAt(OffsetDateTime.parse("2023-05-06T08:41:52.471Z"))
+                    .startAt(OffsetDateTime.parse("2023-05-06T12:18:07.349Z"))
                     .type(UcRecordingType.OUTBOUND)
-                    .updatedAt(OffsetDateTime.parse("2025-04-20T18:58:38.689Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-04-21T09:45:57.842Z"))
                     .userPhone("(327) 242-9509")
                     .webUrl("https://ignorant-tuba.biz")
                     .build())
@@ -1828,7 +1828,7 @@ public class Application {
 
 ## updateUcCall
 
-Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1857,30 +1857,30 @@ public class Application {
 
         UpdateUcCallRequest req = UpdateUcCallRequest.builder()
                 .ucCall(UcCall.builder()
-                    .answerAt(OffsetDateTime.parse("2025-06-16T18:15:11.366Z"))
+                    .answerAt(OffsetDateTime.parse("2025-06-17T08:32:13.894Z"))
                     .contacts(List.of())
-                    .conversationIdentifier("f7336158-504d-4665-b5a1-e70106ebe4da")
+                    .conversationIdentifier("68b435fa-cecc-4781-b2cb-4abb8c7fe6a3")
                     .costAmount(2.7016)
                     .createdAt(OffsetDateTime.parse("2023-04-22T19:05:34.882Z"))
                     .currency("USD")
                     .disposition("CALLBACK")
                     .durationSeconds(2132d)
-                    .endAt(OffsetDateTime.parse("2024-06-17T08:49:27.284Z"))
-                    .id("f7336158-504d-4665-b5a1-e70106ebe4da")
+                    .endAt(OffsetDateTime.parse("2024-06-17T16:29:09.053Z"))
+                    .id("68b435fa-cecc-4781-b2cb-4abb8c7fe6a3")
                     .isPrivate(false)
                     .metadata(List.of(
                         UcMetadata.builder()
                             .extraData(UcMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(UcMetadataFormat.TEXT)
-                            .id("2aabeecc-4440-435c-ad86-5da034cd742d")
+                            .id("428ee12e-bd0a-44be-b722-a5672911a343")
                             .namespace("custom")
                             .slug("custom_field")
                             .value(UcMetadataValue.of("curo"))
                             .build()))
                     .notes("Torrens est arbor audentia laboriosam.")
                     .queueIdentifier("YvIYeD8s")
-                    .startAt(OffsetDateTime.parse("2023-12-28T05:55:57.627Z"))
+                    .startAt(OffsetDateTime.parse("2023-12-28T10:27:58.245Z"))
                     .status(UcCallStatus.IN_PROGRESS)
                     .tags(List.of(
                         "ratione"))
@@ -1889,7 +1889,7 @@ public class Application {
                         .type(PropertyUcCallTelephoneType.MOBILE)
                         .build())
                     .type(UcCallType.INBOUND)
-                    .updatedAt(OffsetDateTime.parse("2023-08-08T00:17:15.963Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-08T02:14:10.704Z"))
                     .userPhone("1-894-431-7163 x39343")
                     .build())
                 .connectionId("<id>")
@@ -1925,7 +1925,7 @@ public class Application {
 
 ## updateUcComment
 
-Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1955,9 +1955,9 @@ public class Application {
                 .ucComment(UcComment.builder()
                     .content("Aestivus odit ducimus nulla talis.")
                     .createdAt("2023-04-02T23:42:31.571Z")
-                    .id("f4d7a9a4-3197-4541-a6e7-6ae84d2dc441")
+                    .id("13269627-0e04-46ce-9528-479903a7aeb3")
                     .metadata(List.of())
-                    .updatedAt("2024-02-23T17:58:53.539Z")
+                    .updatedAt("2024-02-23T23:49:59.693Z")
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1992,7 +1992,7 @@ public class Application {
 
 ## updateUcContact
 
-Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2028,7 +2028,7 @@ public class Application {
                             .type(UcEmailType.WORK)
                             .build()))
                     .firstName("Norval")
-                    .id("13c4e1b2-dd28-4749-91a8-426bbbeda5ed")
+                    .id("e2db485d-0694-4f5e-b1ad-491dcd236eba")
                     .lastName("Brekke")
                     .metadata(List.of())
                     .name("Norval Brekke")
@@ -2046,7 +2046,7 @@ public class Application {
                             .type(UcTelephoneType.MOBILE)
                             .build()))
                     .title("Internal Creative Director")
-                    .updatedAt(OffsetDateTime.parse("2024-01-11T12:36:49.196Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-01-12T02:54:29.026Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2081,7 +2081,7 @@ public class Application {
 
 ## updateUcRecording
 
-Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2110,34 +2110,34 @@ public class Application {
         UpdateUcRecordingRequest req = UpdateUcRecordingRequest.builder()
                 .ucRecording(UcRecording.builder()
                     .contacts(List.of())
-                    .conversationIdentifier("08337e5c-e750-4852-8d18-ef115a078af9")
+                    .conversationIdentifier("2de59c9b-f30e-4a8e-ba9b-a09717876af3")
                     .createdAt(OffsetDateTime.parse("2022-09-17T19:41:46.956Z"))
-                    .endAt(OffsetDateTime.parse("2024-05-28T02:03:29.741Z"))
-                    .expiresAt(OffsetDateTime.parse("2026-06-16T20:36:12.076Z"))
-                    .id("08337e5c-e750-4852-8d18-ef115a078af9")
+                    .endAt(OffsetDateTime.parse("2024-05-28T11:43:25.673Z"))
+                    .expiresAt(OffsetDateTime.parse("2026-06-17T17:59:25.183Z"))
+                    .id("2de59c9b-f30e-4a8e-ba9b-a09717876af3")
                     .media(List.of(
                         UcRecordingMedia.builder()
-                            .endAt(OffsetDateTime.parse("2024-04-23T14:50:03.976Z"))
+                            .endAt(OffsetDateTime.parse("2024-04-23T23:57:40.070Z"))
                             .language("en")
                             .recordingDownloadUrl("https://parched-wasabi.com/")
-                            .startAt(OffsetDateTime.parse("2026-07-06T06:03:00.806Z"))
+                            .startAt(OffsetDateTime.parse("2026-07-07T03:44:25.385Z"))
                             .transcriptDownloadUrl("https://colossal-cuckoo.name")
                             .transcripts(List.of(
                                 UcRecordingTranscript.builder()
                                     .text("Turpis maiores ducimus tero speculum.")
-                                    .endAt(OffsetDateTime.parse("2026-04-14T05:23:34.922Z"))
-                                    .startAt(OffsetDateTime.parse("2024-06-26T10:30:28.900Z"))
+                                    .endAt(OffsetDateTime.parse("2026-04-15T01:47:06.724Z"))
+                                    .startAt(OffsetDateTime.parse("2024-06-26T20:37:56.766Z"))
                                     .build(),
                                 UcRecordingTranscript.builder()
                                     .text("Magnam consuasor uxor tergiversatio subseco.")
-                                    .endAt(OffsetDateTime.parse("2024-11-10T20:49:05.958Z"))
-                                    .startAt(OffsetDateTime.parse("2026-09-26T18:35:28.990Z"))
+                                    .endAt(OffsetDateTime.parse("2024-11-11T09:05:28.354Z"))
+                                    .startAt(OffsetDateTime.parse("2026-09-27T17:34:17.934Z"))
                                     .build()))
                             .build()))
                     .metadata(List.of())
-                    .startAt(OffsetDateTime.parse("2023-05-06T08:41:52.471Z"))
+                    .startAt(OffsetDateTime.parse("2023-05-06T12:18:07.349Z"))
                     .type(UcRecordingType.OUTBOUND)
-                    .updatedAt(OffsetDateTime.parse("2025-04-20T18:58:38.689Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-04-21T09:45:57.842Z"))
                     .userPhone("(327) 242-9509")
                     .webUrl("https://ignorant-tuba.biz")
                     .build())

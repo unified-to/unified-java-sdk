@@ -13,7 +13,7 @@
 
 ## createRepoCommit
 
-Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Returns the created RepoCommit.
+Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoCommit.
 
 ### Example Usage
 
@@ -44,13 +44,13 @@ public class Application {
                 .repoCommit(RepoCommit.builder()
                     .repoId("<id>")
                     .createdAt(OffsetDateTime.parse("2020-07-12T16:20:42.520Z"))
-                    .id("135c90f0-7fce-4907-9fde-36f0f1f6bb6c")
+                    .id("305441c4-9273-4bcd-b371-27fb54043e90")
                     .linesAdded(313d)
                     .linesChanged(659d)
                     .linesDeleted(482d)
                     .message("input bluetooth circuit")
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2023-06-26T21:55:25.287Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-06-27T09:04:14.470Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -199,7 +199,7 @@ public class Application {
 
 ## patchRepoCommit
 
-Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -230,13 +230,13 @@ public class Application {
                 .repoCommit(RepoCommit.builder()
                     .repoId("<id>")
                     .createdAt(OffsetDateTime.parse("2020-07-12T16:20:42.520Z"))
-                    .id("87d3d20d-7f2b-4085-9bae-1c8d2505ddf3")
+                    .id("af51b83b-0ab8-4320-ac79-5d5129213cb5")
                     .linesAdded(313d)
                     .linesChanged(659d)
                     .linesDeleted(482d)
                     .message("input bluetooth circuit")
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2023-06-26T21:55:25.290Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-06-27T09:04:14.472Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -327,7 +327,7 @@ public class Application {
 
 ## updateRepoCommit
 
-Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -358,13 +358,13 @@ public class Application {
                 .repoCommit(RepoCommit.builder()
                     .repoId("<id>")
                     .createdAt(OffsetDateTime.parse("2020-07-12T16:20:42.520Z"))
-                    .id("87d3d20d-7f2b-4085-9bae-1c8d2505ddf3")
+                    .id("af51b83b-0ab8-4320-ac79-5d5129213cb5")
                     .linesAdded(313d)
                     .linesChanged(659d)
                     .linesDeleted(482d)
                     .message("input bluetooth circuit")
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2023-06-26T21:55:25.290Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-06-27T09:04:14.472Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

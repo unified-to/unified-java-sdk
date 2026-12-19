@@ -158,7 +158,10 @@ public class Uc {
      * Create a call
      * 
      * <p>Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the
-     * provider's API. Returns the created UcCall.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcCall.
      * 
      * @return The call builder
      */
@@ -170,7 +173,10 @@ public class Uc {
      * Create a call
      * 
      * <p>Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the
-     * provider's API. Returns the created UcCall.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcCall.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -184,7 +190,10 @@ public class Uc {
      * Create a call
      * 
      * <p>Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the
-     * provider's API. Returns the created UcCall.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcCall.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -201,7 +210,10 @@ public class Uc {
      * Create a comment
      * 
      * <p>Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to
-     * the provider's API. Returns the created UcComment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcComment.
      * 
      * @return The call builder
      */
@@ -213,7 +225,10 @@ public class Uc {
      * Create a comment
      * 
      * <p>Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to
-     * the provider's API. Returns the created UcComment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -227,7 +242,10 @@ public class Uc {
      * Create a comment
      * 
      * <p>Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to
-     * the provider's API. Returns the created UcComment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -244,7 +262,10 @@ public class Uc {
      * Create a contact
      * 
      * <p>Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to
-     * the provider's API. Returns the created UcContact.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcContact.
      * 
      * @return The call builder
      */
@@ -256,7 +277,10 @@ public class Uc {
      * Create a contact
      * 
      * <p>Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to
-     * the provider's API. Returns the created UcContact.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcContact.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -270,7 +294,10 @@ public class Uc {
      * Create a contact
      * 
      * <p>Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to
-     * the provider's API. Returns the created UcContact.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcContact.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -287,7 +314,10 @@ public class Uc {
      * Create a fax
      * 
      * <p>Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the
-     * provider's API. Returns the created UcFax.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcFax.
      * 
      * @return The call builder
      */
@@ -299,7 +329,10 @@ public class Uc {
      * Create a fax
      * 
      * <p>Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the
-     * provider's API. Returns the created UcFax.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcFax.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -313,7 +346,10 @@ public class Uc {
      * Create a fax
      * 
      * <p>Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the
-     * provider's API. Returns the created UcFax.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcFax.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -330,7 +366,10 @@ public class Uc {
      * Create a recording
      * 
      * <p>Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped
-     * to the provider's API. Returns the created UcRecording.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcRecording.
      * 
      * @return The call builder
      */
@@ -342,7 +381,10 @@ public class Uc {
      * Create a recording
      * 
      * <p>Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped
-     * to the provider's API. Returns the created UcRecording.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcRecording.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -356,7 +398,10 @@ public class Uc {
      * Create a recording
      * 
      * <p>Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped
-     * to the provider's API. Returns the created UcRecording.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcRecording.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1080,7 +1125,8 @@ public class Uc {
      * Update a call
      * 
      * <p>Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1092,7 +1138,8 @@ public class Uc {
      * Update a call
      * 
      * <p>Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1106,7 +1153,8 @@ public class Uc {
      * Update a call
      * 
      * <p>Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1123,7 +1171,8 @@ public class Uc {
      * Update a comment
      * 
      * <p>Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1135,7 +1184,8 @@ public class Uc {
      * Update a comment
      * 
      * <p>Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1149,7 +1199,8 @@ public class Uc {
      * Update a comment
      * 
      * <p>Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1166,7 +1217,8 @@ public class Uc {
      * Update a contact
      * 
      * <p>Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1178,7 +1230,8 @@ public class Uc {
      * Update a contact
      * 
      * <p>Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1192,7 +1245,8 @@ public class Uc {
      * Update a contact
      * 
      * <p>Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1209,7 +1263,8 @@ public class Uc {
      * Update a recording
      * 
      * <p>Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1221,7 +1276,8 @@ public class Uc {
      * Update a recording
      * 
      * <p>Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1235,7 +1291,8 @@ public class Uc {
      * Update a recording
      * 
      * <p>Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1412,7 +1469,8 @@ public class Uc {
      * Update a call
      * 
      * <p>Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1424,7 +1482,8 @@ public class Uc {
      * Update a call
      * 
      * <p>Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1438,7 +1497,8 @@ public class Uc {
      * Update a call
      * 
      * <p>Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1455,7 +1515,8 @@ public class Uc {
      * Update a comment
      * 
      * <p>Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1467,7 +1528,8 @@ public class Uc {
      * Update a comment
      * 
      * <p>Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1481,7 +1543,8 @@ public class Uc {
      * Update a comment
      * 
      * <p>Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1498,7 +1561,8 @@ public class Uc {
      * Update a contact
      * 
      * <p>Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1510,7 +1574,8 @@ public class Uc {
      * Update a contact
      * 
      * <p>Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1524,7 +1589,8 @@ public class Uc {
      * Update a contact
      * 
      * <p>Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1541,7 +1607,8 @@ public class Uc {
      * Update a recording
      * 
      * <p>Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1553,7 +1620,8 @@ public class Uc {
      * Update a recording
      * 
      * <p>Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1567,7 +1635,8 @@ public class Uc {
      * Update a recording
      * 
      * <p>Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

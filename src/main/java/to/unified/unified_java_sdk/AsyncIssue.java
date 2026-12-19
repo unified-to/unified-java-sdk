@@ -64,7 +64,10 @@ public class AsyncIssue {
      * Create an issue
      * 
      * <p>Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the
-     * provider's API. Returns the created QmsIssue.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created QmsIssue.
      * 
      * @return The async call builder
      */
@@ -76,7 +79,10 @@ public class AsyncIssue {
      * Create an issue
      * 
      * <p>Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the
-     * provider's API. Returns the created QmsIssue.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created QmsIssue.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateQmsIssueResponse>} - The async response
@@ -89,7 +95,10 @@ public class AsyncIssue {
      * Create an issue
      * 
      * <p>Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the
-     * provider's API. Returns the created QmsIssue.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created QmsIssue.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -276,7 +285,8 @@ public class AsyncIssue {
      * Update an issue
      * 
      * <p>Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -288,7 +298,8 @@ public class AsyncIssue {
      * Update an issue
      * 
      * <p>Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchQmsIssueResponse>} - The async response
@@ -301,7 +312,8 @@ public class AsyncIssue {
      * Update an issue
      * 
      * <p>Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -319,7 +331,8 @@ public class AsyncIssue {
      * Update an issue
      * 
      * <p>Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -331,7 +344,8 @@ public class AsyncIssue {
      * Update an issue
      * 
      * <p>Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateQmsIssueResponse>} - The async response
@@ -344,7 +358,8 @@ public class AsyncIssue {
      * Update an issue
      * 
      * <p>Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -17,7 +17,7 @@
 
 ## createAssessmentOrder
 
-Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Returns the created AssessmentOrder.
+Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AssessmentOrder.
 
 ### Example Usage
 
@@ -48,7 +48,7 @@ public class Application {
                     .connectionId("")
                     .workspaceId("<id>")
                     .createdAt(OffsetDateTime.parse("2021-09-18T10:33:57.803Z"))
-                    .id("9e73f681-eb7a-4f24-94bf-887d20072fad")
+                    .id("c82740e8-d138-445f-9ded-a0f410b7dc6c")
                     .metadata(List.of())
                     .parameters(List.of())
                     .profileAddresses(List.of())
@@ -73,7 +73,7 @@ public class Application {
                     .responseUrl("https://nervous-daughter.info/")
                     .status(AssessmentOrderStatus.REJECTED)
                     .targetUrl("https://idolized-suv.info")
-                    .updatedAt(OffsetDateTime.parse("2023-02-10T06:38:57.821Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-10T13:06:16.012Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -142,7 +142,7 @@ public class Application {
                     .description("Urbs tergiversatio admitto summa accusator.")
                     .hasRedirectUrl(true)
                     .hasTargetUrl(false)
-                    .id("307ff4a9-b89c-49ce-ab2e-8dea322a13a3")
+                    .id("61910f10-a5dc-4786-848a-ba2d145a852a")
                     .infoUrl("https://unkempt-habit.net")
                     .integrationTypes(List.of(
                         "tabesco"))
@@ -154,7 +154,7 @@ public class Application {
                     .regions(List.of())
                     .tags(List.of(
                         "eos"))
-                    .updatedAt(OffsetDateTime.parse("2023-10-07T22:54:07.519Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-08T04:09:49.930Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -361,7 +361,7 @@ public class Application {
 
 ## patchAssessmentOrder
 
-Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -392,7 +392,7 @@ public class Application {
                     .connectionId("")
                     .workspaceId("<id>")
                     .createdAt(OffsetDateTime.parse("2021-09-18T10:33:57.803Z"))
-                    .id("0d609789-b0a4-420f-89c7-e2a2cb0102ad")
+                    .id("e47c15e7-c3bf-4611-aefb-c46c5763102d")
                     .metadata(List.of())
                     .parameters(List.of())
                     .profileAddresses(List.of())
@@ -417,7 +417,7 @@ public class Application {
                     .responseUrl("https://nervous-daughter.info/")
                     .status(AssessmentOrderStatus.REJECTED)
                     .targetUrl("https://idolized-suv.info")
-                    .updatedAt(OffsetDateTime.parse("2023-02-10T06:38:57.827Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-10T13:06:16.019Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -487,7 +487,7 @@ public class Application {
                     .description("Urbs tergiversatio admitto summa accusator.")
                     .hasRedirectUrl(true)
                     .hasTargetUrl(false)
-                    .id("f7f1af99-a16b-4c18-94f0-314c3d486d05")
+                    .id("4c14e5d8-f1a0-42f5-bf41-1ee753d360d1")
                     .infoUrl("https://unkempt-habit.net")
                     .integrationTypes(List.of(
                         "tabesco"))
@@ -499,7 +499,7 @@ public class Application {
                     .regions(List.of())
                     .tags(List.of(
                         "eos"))
-                    .updatedAt(OffsetDateTime.parse("2023-10-07T22:54:07.521Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-08T04:09:49.933Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -590,7 +590,7 @@ public class Application {
 
 ## updateAssessmentOrder
 
-Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -621,7 +621,7 @@ public class Application {
                     .connectionId("")
                     .workspaceId("<id>")
                     .createdAt(OffsetDateTime.parse("2021-09-18T10:33:57.803Z"))
-                    .id("0d609789-b0a4-420f-89c7-e2a2cb0102ad")
+                    .id("e47c15e7-c3bf-4611-aefb-c46c5763102d")
                     .metadata(List.of())
                     .parameters(List.of())
                     .profileAddresses(List.of())
@@ -646,7 +646,7 @@ public class Application {
                     .responseUrl("https://nervous-daughter.info/")
                     .status(AssessmentOrderStatus.REJECTED)
                     .targetUrl("https://idolized-suv.info")
-                    .updatedAt(OffsetDateTime.parse("2023-02-10T06:38:57.827Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-10T13:06:16.019Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -716,7 +716,7 @@ public class Application {
                     .description("Urbs tergiversatio admitto summa accusator.")
                     .hasRedirectUrl(true)
                     .hasTargetUrl(false)
-                    .id("f7f1af99-a16b-4c18-94f0-314c3d486d05")
+                    .id("4c14e5d8-f1a0-42f5-bf41-1ee753d360d1")
                     .infoUrl("https://unkempt-habit.net")
                     .integrationTypes(List.of(
                         "tabesco"))
@@ -728,7 +728,7 @@ public class Application {
                     .regions(List.of())
                     .tags(List.of(
                         "eos"))
-                    .updatedAt(OffsetDateTime.parse("2023-10-07T22:54:07.521Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-08T04:09:49.933Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

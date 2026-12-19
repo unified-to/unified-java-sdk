@@ -182,7 +182,10 @@ public class Calendar {
      * Create a bot
      * 
      * <p>Creates a CalendarBot. Provide the unified CalendarBot fields in the request body; they are mapped
-     * to the provider's API. Returns the created CalendarBot.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarBot.
      * 
      * @return The call builder
      */
@@ -194,7 +197,10 @@ public class Calendar {
      * Create a bot
      * 
      * <p>Creates a CalendarBot. Provide the unified CalendarBot fields in the request body; they are mapped
-     * to the provider's API. Returns the created CalendarBot.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarBot.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -208,7 +214,10 @@ public class Calendar {
      * Create a bot
      * 
      * <p>Creates a CalendarBot. Provide the unified CalendarBot fields in the request body; they are mapped
-     * to the provider's API. Returns the created CalendarBot.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarBot.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -225,7 +234,10 @@ public class Calendar {
      * Create a calendar
      * 
      * <p>Creates a CalendarCalendar. Provide the unified CalendarCalendar fields in the request body; they
-     * are mapped to the provider's API. Returns the created CalendarCalendar.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarCalendar.
      * 
      * @return The call builder
      */
@@ -237,7 +249,10 @@ public class Calendar {
      * Create a calendar
      * 
      * <p>Creates a CalendarCalendar. Provide the unified CalendarCalendar fields in the request body; they
-     * are mapped to the provider's API. Returns the created CalendarCalendar.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarCalendar.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -251,7 +266,10 @@ public class Calendar {
      * Create a calendar
      * 
      * <p>Creates a CalendarCalendar. Provide the unified CalendarCalendar fields in the request body; they
-     * are mapped to the provider's API. Returns the created CalendarCalendar.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarCalendar.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -268,7 +286,10 @@ public class Calendar {
      * Create an event
      * 
      * <p>Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are
-     * mapped to the provider's API. Returns the created CalendarEvent.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarEvent.
      * 
      * @return The call builder
      */
@@ -280,7 +301,10 @@ public class Calendar {
      * Create an event
      * 
      * <p>Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are
-     * mapped to the provider's API. Returns the created CalendarEvent.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -294,7 +318,10 @@ public class Calendar {
      * Create an event
      * 
      * <p>Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are
-     * mapped to the provider's API. Returns the created CalendarEvent.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -311,7 +338,10 @@ public class Calendar {
      * Create a link
      * 
      * <p>Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped
-     * to the provider's API. Returns the created CalendarLink.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarLink.
      * 
      * @return The call builder
      */
@@ -323,7 +353,10 @@ public class Calendar {
      * Create a link
      * 
      * <p>Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped
-     * to the provider's API. Returns the created CalendarLink.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarLink.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -337,7 +370,10 @@ public class Calendar {
      * Create a link
      * 
      * <p>Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped
-     * to the provider's API. Returns the created CalendarLink.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarLink.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -354,7 +390,10 @@ public class Calendar {
      * Create a webinar
      * 
      * <p>Creates a CalendarWebinar. Provide the unified CalendarWebinar fields in the request body; they are
-     * mapped to the provider's API. Returns the created CalendarWebinar.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarWebinar.
      * 
      * @return The call builder
      */
@@ -366,7 +405,10 @@ public class Calendar {
      * Create a webinar
      * 
      * <p>Creates a CalendarWebinar. Provide the unified CalendarWebinar fields in the request body; they are
-     * mapped to the provider's API. Returns the created CalendarWebinar.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarWebinar.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -380,7 +422,10 @@ public class Calendar {
      * Create a webinar
      * 
      * <p>Creates a CalendarWebinar. Provide the unified CalendarWebinar fields in the request body; they are
-     * mapped to the provider's API. Returns the created CalendarWebinar.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CalendarWebinar.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1263,7 +1308,8 @@ public class Calendar {
      * Update a bot
      * 
      * <p>Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1275,7 +1321,8 @@ public class Calendar {
      * Update a bot
      * 
      * <p>Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1289,7 +1336,8 @@ public class Calendar {
      * Update a bot
      * 
      * <p>Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1306,7 +1354,8 @@ public class Calendar {
      * Update a calendar
      * 
      * <p>Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1318,7 +1367,8 @@ public class Calendar {
      * Update a calendar
      * 
      * <p>Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1332,7 +1382,8 @@ public class Calendar {
      * Update a calendar
      * 
      * <p>Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1349,7 +1400,8 @@ public class Calendar {
      * Update an event
      * 
      * <p>Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1361,7 +1413,8 @@ public class Calendar {
      * Update an event
      * 
      * <p>Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1375,7 +1428,8 @@ public class Calendar {
      * Update an event
      * 
      * <p>Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1392,7 +1446,8 @@ public class Calendar {
      * Update a link
      * 
      * <p>Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1404,7 +1459,8 @@ public class Calendar {
      * Update a link
      * 
      * <p>Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1418,7 +1474,8 @@ public class Calendar {
      * Update a link
      * 
      * <p>Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1435,7 +1492,8 @@ public class Calendar {
      * Update a webinar
      * 
      * <p>Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1447,7 +1505,8 @@ public class Calendar {
      * Update a webinar
      * 
      * <p>Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1461,7 +1520,8 @@ public class Calendar {
      * Update a webinar
      * 
      * <p>Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1678,7 +1738,8 @@ public class Calendar {
      * Update a bot
      * 
      * <p>Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1690,7 +1751,8 @@ public class Calendar {
      * Update a bot
      * 
      * <p>Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1704,7 +1766,8 @@ public class Calendar {
      * Update a bot
      * 
      * <p>Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1721,7 +1784,8 @@ public class Calendar {
      * Update a calendar
      * 
      * <p>Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1733,7 +1797,8 @@ public class Calendar {
      * Update a calendar
      * 
      * <p>Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1747,7 +1812,8 @@ public class Calendar {
      * Update a calendar
      * 
      * <p>Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1764,7 +1830,8 @@ public class Calendar {
      * Update an event
      * 
      * <p>Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1776,7 +1843,8 @@ public class Calendar {
      * Update an event
      * 
      * <p>Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1790,7 +1858,8 @@ public class Calendar {
      * Update an event
      * 
      * <p>Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1807,7 +1876,8 @@ public class Calendar {
      * Update a link
      * 
      * <p>Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1819,7 +1889,8 @@ public class Calendar {
      * Update a link
      * 
      * <p>Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1833,7 +1904,8 @@ public class Calendar {
      * Update a link
      * 
      * <p>Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1850,7 +1922,8 @@ public class Calendar {
      * Update a webinar
      * 
      * <p>Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1862,7 +1935,8 @@ public class Calendar {
      * Update a webinar
      * 
      * <p>Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1876,7 +1950,8 @@ public class Calendar {
      * Update a webinar
      * 
      * <p>Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

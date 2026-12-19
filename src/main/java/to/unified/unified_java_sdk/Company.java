@@ -114,7 +114,10 @@ public class Company {
      * Create a company
      * 
      * <p>Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created AtsCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCompany.
      * 
      * @return The call builder
      */
@@ -126,7 +129,10 @@ public class Company {
      * Create a company
      * 
      * <p>Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created AtsCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -140,7 +146,10 @@ public class Company {
      * Create a company
      * 
      * <p>Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created AtsCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -157,7 +166,10 @@ public class Company {
      * Create a company
      * 
      * <p>Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmCompany.
      * 
      * @return The call builder
      */
@@ -169,7 +181,10 @@ public class Company {
      * Create a company
      * 
      * <p>Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -183,7 +198,10 @@ public class Company {
      * Create a company
      * 
      * <p>Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -200,7 +218,10 @@ public class Company {
      * Create a company
      * 
      * <p>Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisCompany.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisCompany.
      * 
      * @return The call builder
      */
@@ -212,7 +233,10 @@ public class Company {
      * Create a company
      * 
      * <p>Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisCompany.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -226,7 +250,10 @@ public class Company {
      * Create a company
      * 
      * <p>Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisCompany.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -580,7 +607,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -592,7 +620,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -606,7 +635,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -623,7 +653,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -635,7 +666,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -649,7 +681,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -666,7 +699,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -678,7 +712,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -692,7 +727,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -872,7 +908,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -884,7 +921,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -898,7 +936,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -915,7 +954,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -927,7 +967,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -941,7 +982,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -958,7 +1000,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -970,7 +1013,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -984,7 +1028,8 @@ public class Company {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -90,7 +90,10 @@ public class Appointment {
      * Create an appointment
      * 
      * <p>Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are
-     * mapped to the provider's API. Returns the created DmsAppointment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsAppointment.
      * 
      * @return The call builder
      */
@@ -102,7 +105,10 @@ public class Appointment {
      * Create an appointment
      * 
      * <p>Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are
-     * mapped to the provider's API. Returns the created DmsAppointment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsAppointment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -116,7 +122,10 @@ public class Appointment {
      * Create an appointment
      * 
      * <p>Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are
-     * mapped to the provider's API. Returns the created DmsAppointment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsAppointment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -133,7 +142,10 @@ public class Appointment {
      * Create an appointment
      * 
      * <p>Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request
-     * body; they are mapped to the provider's API. Returns the created HealthcareAppointment.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HealthcareAppointment.
      * 
      * @return The call builder
      */
@@ -145,7 +157,10 @@ public class Appointment {
      * Create an appointment
      * 
      * <p>Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request
-     * body; they are mapped to the provider's API. Returns the created HealthcareAppointment.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HealthcareAppointment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -159,7 +174,10 @@ public class Appointment {
      * Create an appointment
      * 
      * <p>Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request
-     * body; they are mapped to the provider's API. Returns the created HealthcareAppointment.
+     * body; they are mapped to the provider's API. Fields the integration does not support are not sent to
+     * it and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HealthcareAppointment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -464,7 +482,8 @@ public class Appointment {
      * Update an appointment
      * 
      * <p>Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -476,7 +495,8 @@ public class Appointment {
      * Update an appointment
      * 
      * <p>Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -490,7 +510,8 @@ public class Appointment {
      * Update an appointment
      * 
      * <p>Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -507,7 +528,8 @@ public class Appointment {
      * Update an appointment
      * 
      * <p>Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -519,7 +541,8 @@ public class Appointment {
      * Update an appointment
      * 
      * <p>Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -533,7 +556,8 @@ public class Appointment {
      * Update an appointment
      * 
      * <p>Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -630,7 +654,8 @@ public class Appointment {
      * Update an appointment
      * 
      * <p>Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -642,7 +667,8 @@ public class Appointment {
      * Update an appointment
      * 
      * <p>Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -656,7 +682,8 @@ public class Appointment {
      * Update an appointment
      * 
      * <p>Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -673,7 +700,8 @@ public class Appointment {
      * Update an appointment
      * 
      * <p>Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -685,7 +713,8 @@ public class Appointment {
      * Update an appointment
      * 
      * <p>Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -699,7 +728,8 @@ public class Appointment {
      * Update an appointment
      * 
      * <p>Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment
-     * fields to change in the request body.
+     * fields to change in the request body. Fields the integration does not support are not sent to it and
+     * are named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

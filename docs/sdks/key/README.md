@@ -13,7 +13,7 @@
 
 ## createComputeKey
 
-Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Returns the created ComputeKey.
+Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeKey.
 
 ### Example Usage
 
@@ -42,11 +42,11 @@ public class Application {
         CreateComputeKeyRequest req = CreateComputeKeyRequest.builder()
                 .computeKey(ComputeKey.builder()
                     .createdAt(OffsetDateTime.parse("2023-08-19T14:31:46.492Z"))
-                    .id("976762c9-71b8-4e65-89af-d8d63a2c9359")
+                    .id("a2e45a30-9ff0-45d6-875f-f878feeca4fc")
                     .metadata(List.of())
                     .name("huels-secret")
                     .type(ComputeKeyType.SECRET)
-                    .updatedAt(OffsetDateTime.parse("2024-10-27T16:57:54.329Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-10-28T01:38:41.522Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -195,7 +195,7 @@ public class Application {
 
 ## patchComputeKey
 
-Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -224,11 +224,11 @@ public class Application {
         PatchComputeKeyRequest req = PatchComputeKeyRequest.builder()
                 .computeKey(ComputeKey.builder()
                     .createdAt(OffsetDateTime.parse("2023-08-19T14:31:46.492Z"))
-                    .id("f3eeb111-b866-4df9-a5e8-1827728835f0")
+                    .id("d0c04b69-bbaa-44b0-afeb-0b31f8e2f696")
                     .metadata(List.of())
                     .name("huels-secret")
                     .type(ComputeKeyType.SECRET)
-                    .updatedAt(OffsetDateTime.parse("2024-10-27T16:57:54.331Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-10-28T01:38:41.524Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -319,7 +319,7 @@ public class Application {
 
 ## updateComputeKey
 
-Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -348,11 +348,11 @@ public class Application {
         UpdateComputeKeyRequest req = UpdateComputeKeyRequest.builder()
                 .computeKey(ComputeKey.builder()
                     .createdAt(OffsetDateTime.parse("2023-08-19T14:31:46.492Z"))
-                    .id("f3eeb111-b866-4df9-a5e8-1827728835f0")
+                    .id("d0c04b69-bbaa-44b0-afeb-0b31f8e2f696")
                     .metadata(List.of())
                     .name("huels-secret")
                     .type(ComputeKeyType.SECRET)
-                    .updatedAt(OffsetDateTime.parse("2024-10-27T16:57:54.331Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-10-28T01:38:41.524Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

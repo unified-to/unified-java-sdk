@@ -56,7 +56,10 @@ public class AsyncInspection {
      * Create an inspection
      * 
      * <p>Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are
-     * mapped to the provider's API. Returns the created QmsInspection.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created QmsInspection.
      * 
      * @return The async call builder
      */
@@ -68,7 +71,10 @@ public class AsyncInspection {
      * Create an inspection
      * 
      * <p>Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are
-     * mapped to the provider's API. Returns the created QmsInspection.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created QmsInspection.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateQmsInspectionResponse>} - The async response
@@ -81,7 +87,10 @@ public class AsyncInspection {
      * Create an inspection
      * 
      * <p>Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are
-     * mapped to the provider's API. Returns the created QmsInspection.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created QmsInspection.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -200,7 +209,8 @@ public class AsyncInspection {
      * Update an inspection
      * 
      * <p>Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -212,7 +222,8 @@ public class AsyncInspection {
      * Update an inspection
      * 
      * <p>Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchQmsInspectionResponse>} - The async response
@@ -225,7 +236,8 @@ public class AsyncInspection {
      * Update an inspection
      * 
      * <p>Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -243,7 +255,8 @@ public class AsyncInspection {
      * Update an inspection
      * 
      * <p>Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -255,7 +268,8 @@ public class AsyncInspection {
      * Update an inspection
      * 
      * <p>Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateQmsInspectionResponse>} - The async response
@@ -268,7 +282,8 @@ public class AsyncInspection {
      * Update an inspection
      * 
      * <p>Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

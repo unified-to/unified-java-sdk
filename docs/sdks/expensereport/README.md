@@ -13,7 +13,7 @@
 
 ## createAccountingExpensereport
 
-Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpensereport.
+Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpensereport.
 
 ### Example Usage
 
@@ -41,16 +41,16 @@ public class Application {
 
         CreateAccountingExpensereportRequest req = CreateAccountingExpensereportRequest.builder()
                 .accountingExpensereport(AccountingExpensereport.builder()
-                    .approvedAt(OffsetDateTime.parse("2021-04-27T13:16:12.931Z"))
+                    .approvedAt(OffsetDateTime.parse("2021-04-27T16:39:01.301Z"))
                     .attachments(List.of())
                     .categoryIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .currency("GBP")
                     .externalNumber("ER-31240")
-                    .id("5c901876-39b4-42d9-a849-918b49c42ab4")
+                    .id("53cd309b-fca2-46c2-993d-aeddffdf2603")
                     .lineitems(List.of(
                         AccountingLineitem.builder()
-                            .id("c50eabe2-86e0-4e07-bb71-e9b593eec1b7")
+                            .id("adff0ce8-1425-44e1-9c6e-cdcabeb6c992")
                             .itemName("Conference ticket")
                             .taxAmount(0d)
                             .totalAmount(39.9)
@@ -58,7 +58,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("f0a68e43-cff2-48a0-9421-37c511f957ff")
+                            .id("63953f34-6e78-4e2a-83eb-7403931ed7ec")
                             .itemName("Flight")
                             .notes("Aliquam soluta omnis dolor.")
                             .taxAmount(0d)
@@ -67,7 +67,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("2da8203b-1b29-40b3-881b-3d92555687d3")
+                            .id("e3b5e76b-cf89-4503-a679-20b7289253ab")
                             .itemName("Client dinner")
                             .notes("Altus caveo capio.")
                             .taxAmount(0d)
@@ -76,7 +76,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("f9f4952d-64c7-47af-80d5-51bf883b7458")
+                            .id("0f4887bd-0ec8-42e9-ae71-56fdb410002a")
                             .itemName("Flight")
                             .taxAmount(0d)
                             .totalAmount(445.27)
@@ -87,11 +87,11 @@ public class Application {
                     .name("Jamil Christiansen - October expenses")
                     .postedAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .reimbursedAmount(908.46)
-                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T13:16:12.931Z"))
+                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T16:39:01.301Z"))
                     .status(AccountingExpensereportStatus.PAID)
                     .taxAmount(0d)
                     .totalAmount(908.46)
-                    .updatedAt(OffsetDateTime.parse("2021-04-27T13:16:12.931Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-27T16:39:01.301Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -240,7 +240,7 @@ public class Application {
 
 ## patchAccountingExpensereport
 
-Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -268,16 +268,16 @@ public class Application {
 
         PatchAccountingExpensereportRequest req = PatchAccountingExpensereportRequest.builder()
                 .accountingExpensereport(AccountingExpensereport.builder()
-                    .approvedAt(OffsetDateTime.parse("2021-04-27T13:16:12.933Z"))
+                    .approvedAt(OffsetDateTime.parse("2021-04-27T16:39:01.304Z"))
                     .attachments(List.of())
                     .categoryIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .currency("GBP")
                     .externalNumber("ER-31240")
-                    .id("c276a852-2be3-45d3-8339-dcd6586cc5d8")
+                    .id("edfcd0c8-34b3-4a49-8121-d6df81904f57")
                     .lineitems(List.of(
                         AccountingLineitem.builder()
-                            .id("446b423d-47da-44d6-bdb9-666037231b0f")
+                            .id("1cbfcf81-6c13-4842-8d56-c97c778c3934")
                             .itemName("Conference ticket")
                             .taxAmount(0d)
                             .totalAmount(39.9)
@@ -285,7 +285,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("98cbac9a-8f46-4236-adb5-5e07c53ae7ac")
+                            .id("1972c76b-94f5-4786-b6c5-325f31d417e2")
                             .itemName("Flight")
                             .notes("Aliquam soluta omnis dolor.")
                             .taxAmount(0d)
@@ -294,7 +294,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("dd369a83-28ca-4b91-b669-f5d0f921496b")
+                            .id("b4d0dbfe-1c07-4a5b-b65a-38407973c483")
                             .itemName("Client dinner")
                             .notes("Altus caveo capio.")
                             .taxAmount(0d)
@@ -303,7 +303,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("9cd1dc27-1304-4266-928f-6b1b469fb7a9")
+                            .id("e19029ab-e617-49b1-81a0-af7c99677bae")
                             .itemName("Flight")
                             .taxAmount(0d)
                             .totalAmount(445.27)
@@ -314,11 +314,11 @@ public class Application {
                     .name("Jamil Christiansen - October expenses")
                     .postedAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .reimbursedAmount(908.46)
-                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T13:16:12.933Z"))
+                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T16:39:01.304Z"))
                     .status(AccountingExpensereportStatus.PAID)
                     .taxAmount(0d)
                     .totalAmount(908.46)
-                    .updatedAt(OffsetDateTime.parse("2021-04-27T13:16:12.933Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-27T16:39:01.304Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -409,7 +409,7 @@ public class Application {
 
 ## updateAccountingExpensereport
 
-Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -437,16 +437,16 @@ public class Application {
 
         UpdateAccountingExpensereportRequest req = UpdateAccountingExpensereportRequest.builder()
                 .accountingExpensereport(AccountingExpensereport.builder()
-                    .approvedAt(OffsetDateTime.parse("2021-04-27T13:16:12.933Z"))
+                    .approvedAt(OffsetDateTime.parse("2021-04-27T16:39:01.304Z"))
                     .attachments(List.of())
                     .categoryIds(List.of())
                     .createdAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .currency("GBP")
                     .externalNumber("ER-31240")
-                    .id("c276a852-2be3-45d3-8339-dcd6586cc5d8")
+                    .id("edfcd0c8-34b3-4a49-8121-d6df81904f57")
                     .lineitems(List.of(
                         AccountingLineitem.builder()
-                            .id("446b423d-47da-44d6-bdb9-666037231b0f")
+                            .id("1cbfcf81-6c13-4842-8d56-c97c778c3934")
                             .itemName("Conference ticket")
                             .taxAmount(0d)
                             .totalAmount(39.9)
@@ -454,7 +454,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("98cbac9a-8f46-4236-adb5-5e07c53ae7ac")
+                            .id("1972c76b-94f5-4786-b6c5-325f31d417e2")
                             .itemName("Flight")
                             .notes("Aliquam soluta omnis dolor.")
                             .taxAmount(0d)
@@ -463,7 +463,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("dd369a83-28ca-4b91-b669-f5d0f921496b")
+                            .id("b4d0dbfe-1c07-4a5b-b65a-38407973c483")
                             .itemName("Client dinner")
                             .notes("Altus caveo capio.")
                             .taxAmount(0d)
@@ -472,7 +472,7 @@ public class Application {
                             .unitQuantity(1d)
                             .build(),
                         AccountingLineitem.builder()
-                            .id("9cd1dc27-1304-4266-928f-6b1b469fb7a9")
+                            .id("e19029ab-e617-49b1-81a0-af7c99677bae")
                             .itemName("Flight")
                             .taxAmount(0d)
                             .totalAmount(445.27)
@@ -483,11 +483,11 @@ public class Application {
                     .name("Jamil Christiansen - October expenses")
                     .postedAt(OffsetDateTime.parse("2020-05-29T02:04:59.078Z"))
                     .reimbursedAmount(908.46)
-                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T13:16:12.933Z"))
+                    .reimbursedAt(OffsetDateTime.parse("2021-04-27T16:39:01.304Z"))
                     .status(AccountingExpensereportStatus.PAID)
                     .taxAmount(0d)
                     .totalAmount(908.46)
-                    .updatedAt(OffsetDateTime.parse("2021-04-27T13:16:12.933Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-04-27T16:39:01.304Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

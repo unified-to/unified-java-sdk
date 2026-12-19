@@ -52,7 +52,10 @@ public class AsyncFax {
      * Create a fax
      * 
      * <p>Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the
-     * provider's API. Returns the created UcFax.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcFax.
      * 
      * @return The async call builder
      */
@@ -64,7 +67,10 @@ public class AsyncFax {
      * Create a fax
      * 
      * <p>Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the
-     * provider's API. Returns the created UcFax.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcFax.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateUcFaxResponse>} - The async response
@@ -77,7 +83,10 @@ public class AsyncFax {
      * Create a fax
      * 
      * <p>Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the
-     * provider's API. Returns the created UcFax.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcFax.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

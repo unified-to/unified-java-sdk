@@ -13,7 +13,7 @@
 
 ## createShippingLabel
 
-Creates a ShippingLabel. Provide the unified ShippingLabel fields in the request body; they are mapped to the provider's API. Returns the created ShippingLabel.
+Creates a ShippingLabel. Provide the unified ShippingLabel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingLabel.
 
 ### Example Usage
 
@@ -42,17 +42,17 @@ public class Application {
         CreateShippingLabelRequest req = CreateShippingLabelRequest.builder()
                 .shippingLabel(ShippingLabel.builder()
                     .createdAt(OffsetDateTime.parse("2022-11-18T16:45:38.067Z"))
-                    .id("73a7ba7f-095c-4ff1-b5ff-910086b8589d")
+                    .id("b89312ae-394c-43dc-ac39-e742dab6df7a")
                     .isVoided(false)
                     .labelCost(40.83653403213248)
                     .labelCostCurrency("USD")
                     .labelFormat(LabelFormat.PNG)
-                    .labelUrl("https://labels.example.com/73a7ba7f-095c-4ff1-b5ff-910086b8589d.pdf")
+                    .labelUrl("https://labels.example.com/b89312ae-394c-43dc-ac39-e742dab6df7a.pdf")
                     .metadata(List.of())
                     .serviceCode("GIz")
                     .status(ShippingLabelStatus.EXCEPTION)
                     .trackingNumber("0FOIBUJ6DZYJ")
-                    .updatedAt(OffsetDateTime.parse("2024-05-20T05:57:22.879Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-20T14:53:16.832Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -201,7 +201,7 @@ public class Application {
 
 ## patchShippingLabel
 
-Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body.
+Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -230,17 +230,17 @@ public class Application {
         PatchShippingLabelRequest req = PatchShippingLabelRequest.builder()
                 .shippingLabel(ShippingLabel.builder()
                     .createdAt(OffsetDateTime.parse("2022-11-18T16:45:38.067Z"))
-                    .id("cbe062ae-c53f-4e65-804c-96df1954bc7a")
+                    .id("efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10")
                     .isVoided(false)
                     .labelCost(40.83653403213248)
                     .labelCostCurrency("USD")
                     .labelFormat(LabelFormat.PNG)
-                    .labelUrl("https://labels.example.com/cbe062ae-c53f-4e65-804c-96df1954bc7a.pdf")
+                    .labelUrl("https://labels.example.com/efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10.pdf")
                     .metadata(List.of())
                     .serviceCode("GIz")
                     .status(ShippingLabelStatus.EXCEPTION)
                     .trackingNumber("0FOIBUJ6DZYJ")
-                    .updatedAt(OffsetDateTime.parse("2024-05-20T05:57:22.882Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-20T14:53:16.834Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -331,7 +331,7 @@ public class Application {
 
 ## updateShippingLabel
 
-Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body.
+Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -360,17 +360,17 @@ public class Application {
         UpdateShippingLabelRequest req = UpdateShippingLabelRequest.builder()
                 .shippingLabel(ShippingLabel.builder()
                     .createdAt(OffsetDateTime.parse("2022-11-18T16:45:38.067Z"))
-                    .id("cbe062ae-c53f-4e65-804c-96df1954bc7a")
+                    .id("efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10")
                     .isVoided(false)
                     .labelCost(40.83653403213248)
                     .labelCostCurrency("USD")
                     .labelFormat(LabelFormat.PNG)
-                    .labelUrl("https://labels.example.com/cbe062ae-c53f-4e65-804c-96df1954bc7a.pdf")
+                    .labelUrl("https://labels.example.com/efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10.pdf")
                     .metadata(List.of())
                     .serviceCode("GIz")
                     .status(ShippingLabelStatus.EXCEPTION)
                     .trackingNumber("0FOIBUJ6DZYJ")
-                    .updatedAt(OffsetDateTime.parse("2024-05-20T05:57:22.882Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-20T14:53:16.834Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

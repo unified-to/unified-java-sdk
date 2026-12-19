@@ -21,6 +21,13 @@ public class ListEnrichCompaniesRequest {
     private String connectionId;
 
     /**
+     * The company's country (an ISO 3166-1 alpha-2 code or a name), to narrow the lookup; required by some
+     * integrations
+     */
+    @SpeakeasyMetadata("queryParam:style=form,explode=true,name=country")
+    private String country;
+
+    /**
      * The domain of the company to search
      */
     @SpeakeasyMetadata("queryParam:style=form,explode=true,name=domain")
@@ -35,17 +42,20 @@ public class ListEnrichCompaniesRequest {
     @JsonCreator
     public ListEnrichCompaniesRequest(
             @Nonnull String connectionId,
+            @Nullable String country,
             @Nullable String domain,
             @Nullable String name) {
         this.connectionId = Optional.ofNullable(connectionId)
             .orElseThrow(() -> new IllegalArgumentException("connectionId cannot be null"));
+        this.country = country;
         this.domain = domain;
         this.name = name;
     }
     
     public ListEnrichCompaniesRequest(
             @Nonnull String connectionId) {
-        this(connectionId, null, null);
+        this(connectionId, null, null,
+            null);
     }
 
     /**
@@ -53,6 +63,14 @@ public class ListEnrichCompaniesRequest {
      */
     public String connectionId() {
         return this.connectionId;
+    }
+
+    /**
+     * The company's country (an ISO 3166-1 alpha-2 code or a name), to narrow the lookup; required by some
+     * integrations
+     */
+    public Optional<String> country() {
+        return Optional.ofNullable(this.country);
     }
 
     /**
@@ -79,6 +97,16 @@ public class ListEnrichCompaniesRequest {
      */
     public ListEnrichCompaniesRequest withConnectionId(@Nonnull String connectionId) {
         this.connectionId = Utils.checkNotNull(connectionId, "connectionId");
+        return this;
+    }
+
+
+    /**
+     * The company's country (an ISO 3166-1 alpha-2 code or a name), to narrow the lookup; required by some
+     * integrations
+     */
+    public ListEnrichCompaniesRequest withCountry(@Nullable String country) {
+        this.country = country;
         return this;
     }
 
@@ -112,6 +140,7 @@ public class ListEnrichCompaniesRequest {
         ListEnrichCompaniesRequest other = (ListEnrichCompaniesRequest) o;
         return 
             Utils.enhancedDeepEquals(this.connectionId, other.connectionId) &&
+            Utils.enhancedDeepEquals(this.country, other.country) &&
             Utils.enhancedDeepEquals(this.domain, other.domain) &&
             Utils.enhancedDeepEquals(this.name, other.name);
     }
@@ -119,13 +148,15 @@ public class ListEnrichCompaniesRequest {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            connectionId, domain, name);
+            connectionId, country, domain,
+            name);
     }
     
     @Override
     public String toString() {
         return Utils.toString(ListEnrichCompaniesRequest.class,
                 "connectionId", connectionId,
+                "country", country,
                 "domain", domain,
                 "name", name);
     }
@@ -134,6 +165,8 @@ public class ListEnrichCompaniesRequest {
     public final static class Builder {
 
         private String connectionId;
+
+        private String country;
 
         private String domain;
 
@@ -148,6 +181,15 @@ public class ListEnrichCompaniesRequest {
          */
         public Builder connectionId(@Nonnull String connectionId) {
             this.connectionId = Utils.checkNotNull(connectionId, "connectionId");
+            return this;
+        }
+
+        /**
+         * The company's country (an ISO 3166-1 alpha-2 code or a name), to narrow the lookup; required by some
+         * integrations
+         */
+        public Builder country(@Nullable String country) {
+            this.country = country;
             return this;
         }
 
@@ -169,7 +211,8 @@ public class ListEnrichCompaniesRequest {
 
         public ListEnrichCompaniesRequest build() {
             return new ListEnrichCompaniesRequest(
-                connectionId, domain, name);
+                connectionId, country, domain,
+                name);
         }
 
     }

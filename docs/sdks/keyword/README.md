@@ -13,7 +13,7 @@
 
 ## createAdsKeyword
 
-Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Returns the created AdsKeyword.
+Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsKeyword.
 
 ### Example Usage
 
@@ -46,13 +46,13 @@ public class Application {
                     .bidAmount(1.4326869390904902)
                     .createdAt(OffsetDateTime.parse("2019-02-09T06:31:13.682Z"))
                     .finalUrl("https://focused-utilization.info/")
-                    .id("a8c2cb06-ffb4-4ba6-87ac-a94064bef25b")
+                    .id("7045976e-2bad-4b22-9748-5b0148d1bc81")
                     .isNegative(false)
                     .matchType(AdsKeywordMatchType.PHRASE)
                     .metadata(List.of())
                     .qualityScore(10d)
                     .status(AdsKeywordStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2020-12-16T21:13:57.314Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-12-17T02:57:20.621Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -201,7 +201,7 @@ public class Application {
 
 ## patchAdsKeyword
 
-Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -233,14 +233,14 @@ public class Application {
                     .bidAmount(1.4326869390904902)
                     .createdAt(OffsetDateTime.parse("2019-02-09T06:31:13.682Z"))
                     .finalUrl("https://focused-utilization.info/")
-                    .id("97d91737-8aa2-4d28-b9c3-00c8999cdbc5")
+                    .id("e0086070-ae6e-4993-95e7-b823574ef5e7")
                     .isNegative(false)
                     .matchType(AdsKeywordPatchMatchType.PHRASE)
                     .metadata(List.of())
                     .qualityScore(10d)
                     .status(AdsKeywordPatchStatus.PAUSED)
                     .text("trail running shoes")
-                    .updatedAt(OffsetDateTime.parse("2020-12-16T21:13:57.317Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-12-17T02:57:20.624Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -331,7 +331,7 @@ public class Application {
 
 ## updateAdsKeyword
 
-Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -364,13 +364,13 @@ public class Application {
                     .bidAmount(1.4326869390904902)
                     .createdAt(OffsetDateTime.parse("2019-02-09T06:31:13.682Z"))
                     .finalUrl("https://focused-utilization.info/")
-                    .id("caa75e73-f095-41a9-867c-043934aeb130")
+                    .id("552980ec-9e60-490b-b945-29282b975985")
                     .isNegative(false)
                     .matchType(AdsKeywordMatchType.PHRASE)
                     .metadata(List.of())
                     .qualityScore(10d)
                     .status(AdsKeywordStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2020-12-16T21:13:57.316Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-12-17T02:57:20.623Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

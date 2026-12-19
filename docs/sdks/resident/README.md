@@ -13,7 +13,7 @@
 
 ## createPropertyResident
 
-Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Returns the created PropertyResident.
+Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyResident.
 
 ### Example Usage
 
@@ -50,7 +50,7 @@ public class Application {
                             .type(PropertyEmailType.HOME)
                             .build()))
                     .firstName("Sallie")
-                    .id("72934e24-94a0-4083-9c8b-30243e60cd5e")
+                    .id("d601c741-0575-4f98-b0aa-7bb740d03abb")
                     .lastName("Daniel")
                     .metadata(List.of())
                     .moveInAt(OffsetDateTime.parse("2022-12-15T17:17:10.101Z"))
@@ -63,7 +63,7 @@ public class Application {
                             .type(PropertyTelephoneType.MOBILE)
                             .build()))
                     .type(PropertyResidentType.CO_RESIDENT)
-                    .updatedAt(OffsetDateTime.parse("2021-12-31T12:29:37.274Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-12-31T18:03:59.418Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -212,7 +212,7 @@ public class Application {
 
 ## patchPropertyResident
 
-Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -249,7 +249,7 @@ public class Application {
                             .type(PropertyEmailType.HOME)
                             .build()))
                     .firstName("Sallie")
-                    .id("7ec14b44-0816-4233-9e8b-2ae14abfc544")
+                    .id("2b115fc6-a9b4-4b9a-a03e-1620c20ebfdd")
                     .lastName("Daniel")
                     .metadata(List.of())
                     .moveInAt(OffsetDateTime.parse("2022-12-15T17:17:10.101Z"))
@@ -262,7 +262,7 @@ public class Application {
                             .type(PropertyTelephoneType.MOBILE)
                             .build()))
                     .type(PropertyResidentType.CO_RESIDENT)
-                    .updatedAt(OffsetDateTime.parse("2021-12-31T12:29:37.277Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-12-31T18:03:59.421Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -353,7 +353,7 @@ public class Application {
 
 ## updatePropertyResident
 
-Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -390,7 +390,7 @@ public class Application {
                             .type(PropertyEmailType.HOME)
                             .build()))
                     .firstName("Sallie")
-                    .id("7ec14b44-0816-4233-9e8b-2ae14abfc544")
+                    .id("2b115fc6-a9b4-4b9a-a03e-1620c20ebfdd")
                     .lastName("Daniel")
                     .metadata(List.of())
                     .moveInAt(OffsetDateTime.parse("2022-12-15T17:17:10.101Z"))
@@ -403,7 +403,7 @@ public class Application {
                             .type(PropertyTelephoneType.MOBILE)
                             .build()))
                     .type(PropertyResidentType.CO_RESIDENT)
-                    .updatedAt(OffsetDateTime.parse("2021-12-31T12:29:37.277Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-12-31T18:03:59.421Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

@@ -31,7 +31,7 @@
 
 ## createKmsComment
 
-Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Returns the created KmsComment.
+Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsComment.
 
 ### Example Usage
 
@@ -62,10 +62,10 @@ public class Application {
                     .content("Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.")
                     .contentType(KmsCommentContentType.HTML)
                     .createdAt(OffsetDateTime.parse("2022-08-26T14:40:49.732Z"))
-                    .id("667cdfae-731a-4798-a38a-92027f0f4925")
+                    .id("7c30f828-adcf-4c02-8441-ba93beb1f914")
                     .metadata(List.of())
                     .type(KmsCommentType.PAGE)
-                    .updatedAt(OffsetDateTime.parse("2023-12-13T17:44:34.668Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-12-14T01:03:01.981Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -99,7 +99,7 @@ public class Application {
 
 ## createSocialComment
 
-Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Returns the created SocialComment.
+Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialComment.
 
 ### Example Usage
 
@@ -159,7 +159,7 @@ public class Application {
 
 ## createTaskComment
 
-Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Returns the created TaskComment.
+Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskComment.
 
 ### Example Usage
 
@@ -190,10 +190,10 @@ public class Application {
                 .taskComment(TaskComment.builder()
                     .createdAt(OffsetDateTime.parse("2019-10-12T20:33:37.879Z"))
                     .hasChildren(false)
-                    .id("a992511a-c854-437a-998c-d982d96e52cb")
+                    .id("890d184e-45c6-4e9e-b802-6a4b49f9b4dc")
                     .metadata(List.of())
                     .text("Tabernus circumvenio demens placeat.")
-                    .updatedAt(OffsetDateTime.parse("2021-10-19T15:15:46.247Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-10-19T22:05:15.505Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -227,7 +227,7 @@ public class Application {
 
 ## createUcComment
 
-Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Returns the created UcComment.
+Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcComment.
 
 ### Example Usage
 
@@ -257,9 +257,9 @@ public class Application {
                 .ucComment(UcComment.builder()
                     .content("Aestivus odit ducimus nulla talis.")
                     .createdAt("2023-04-02T23:42:31.571Z")
-                    .id("069c3d50-ded4-47a7-92e6-70620197c3f4")
+                    .id("e85d8790-35a1-4b46-a891-0793fcf09631")
                     .metadata(List.of())
-                    .updatedAt("2024-02-23T17:58:53.538Z")
+                    .updatedAt("2024-02-23T23:49:59.692Z")
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -753,7 +753,7 @@ public class Application {
 
 ## patchKmsComment
 
-Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -784,10 +784,10 @@ public class Application {
                     .content("Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.")
                     .contentType(KmsCommentContentType.HTML)
                     .createdAt(OffsetDateTime.parse("2022-08-26T14:40:49.732Z"))
-                    .id("f1b18f2c-a1dc-4204-ac62-65ca6b81961c")
+                    .id("35f2d10a-e22b-49bf-8fc2-6d7822e7a1a1")
                     .metadata(List.of())
                     .type(KmsCommentType.PAGE)
-                    .updatedAt(OffsetDateTime.parse("2023-12-13T17:44:34.671Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-12-14T01:03:01.983Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -822,7 +822,7 @@ public class Application {
 
 ## patchSocialComment
 
-Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -883,7 +883,7 @@ public class Application {
 
 ## patchTaskComment
 
-Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -914,10 +914,10 @@ public class Application {
                 .taskComment(TaskComment.builder()
                     .createdAt(OffsetDateTime.parse("2019-10-12T20:33:37.879Z"))
                     .hasChildren(false)
-                    .id("8826ef3f-6238-447e-b689-f59f32fd67a4")
+                    .id("84b12dd4-1484-4ba9-bc56-b453f960d8d5")
                     .metadata(List.of())
                     .text("Tabernus circumvenio demens placeat.")
-                    .updatedAt(OffsetDateTime.parse("2021-10-19T15:15:46.249Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-10-19T22:05:15.506Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -952,7 +952,7 @@ public class Application {
 
 ## patchUcComment
 
-Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -982,9 +982,9 @@ public class Application {
                 .ucComment(UcComment.builder()
                     .content("Aestivus odit ducimus nulla talis.")
                     .createdAt("2023-04-02T23:42:31.571Z")
-                    .id("f4d7a9a4-3197-4541-a6e7-6ae84d2dc441")
+                    .id("13269627-0e04-46ce-9528-479903a7aeb3")
                     .metadata(List.of())
-                    .updatedAt("2024-02-23T17:58:53.539Z")
+                    .updatedAt("2024-02-23T23:49:59.693Z")
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1243,7 +1243,7 @@ public class Application {
 
 ## updateKmsComment
 
-Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1274,10 +1274,10 @@ public class Application {
                     .content("Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.")
                     .contentType(KmsCommentContentType.HTML)
                     .createdAt(OffsetDateTime.parse("2022-08-26T14:40:49.732Z"))
-                    .id("f1b18f2c-a1dc-4204-ac62-65ca6b81961c")
+                    .id("35f2d10a-e22b-49bf-8fc2-6d7822e7a1a1")
                     .metadata(List.of())
                     .type(KmsCommentType.PAGE)
-                    .updatedAt(OffsetDateTime.parse("2023-12-13T17:44:34.671Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-12-14T01:03:01.983Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1312,7 +1312,7 @@ public class Application {
 
 ## updateSocialComment
 
-Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1373,7 +1373,7 @@ public class Application {
 
 ## updateTaskComment
 
-Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1404,10 +1404,10 @@ public class Application {
                 .taskComment(TaskComment.builder()
                     .createdAt(OffsetDateTime.parse("2019-10-12T20:33:37.879Z"))
                     .hasChildren(false)
-                    .id("8826ef3f-6238-447e-b689-f59f32fd67a4")
+                    .id("84b12dd4-1484-4ba9-bc56-b453f960d8d5")
                     .metadata(List.of())
                     .text("Tabernus circumvenio demens placeat.")
-                    .updatedAt(OffsetDateTime.parse("2021-10-19T15:15:46.249Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-10-19T22:05:15.506Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1442,7 +1442,7 @@ public class Application {
 
 ## updateUcComment
 
-Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1472,9 +1472,9 @@ public class Application {
                 .ucComment(UcComment.builder()
                     .content("Aestivus odit ducimus nulla talis.")
                     .createdAt("2023-04-02T23:42:31.571Z")
-                    .id("f4d7a9a4-3197-4541-a6e7-6ae84d2dc441")
+                    .id("13269627-0e04-46ce-9528-479903a7aeb3")
                     .metadata(List.of())
-                    .updatedAt("2024-02-23T17:58:53.539Z")
+                    .updatedAt("2024-02-23T23:49:59.693Z")
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

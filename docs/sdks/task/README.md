@@ -33,7 +33,7 @@
 
 ## createGenaiTask
 
-Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Returns the created GenaiTask.
+Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiTask.
 
 ### Example Usage
 
@@ -61,10 +61,10 @@ public class Application {
 
         CreateGenaiTaskRequest req = CreateGenaiTaskRequest.builder()
                 .genaiTask(GenaiTask.builder()
-                    .completedAt(OffsetDateTime.parse("2025-11-18T00:59:07.880Z"))
+                    .completedAt(OffsetDateTime.parse("2025-11-18T20:58:49.067Z"))
                     .createdAt(OffsetDateTime.parse("2020-10-25T20:19:33.247Z"))
                     .filesChanged(19d)
-                    .id("85e63283-899b-44ef-baa5-592bf622f79a")
+                    .id("38efeb32-5869-424c-8b34-e1a083350b90")
                     .instructions("Angustus cubo cupio abundans admoveo sumptus.")
                     .linesAdded(244d)
                     .linesDeleted(118d)
@@ -78,12 +78,12 @@ public class Application {
                     .pullrequestUrl("https://github.com/felicity.rowe61/eek-save/pull/383")
                     .repoUrl("https://github.com/felicity.rowe61/eek-save")
                     .sourceBranchIdentifier("main")
-                    .startedAt(OffsetDateTime.parse("2024-06-25T00:01:06.210Z"))
+                    .startedAt(OffsetDateTime.parse("2024-06-25T14:29:14.792Z"))
                     .status(GenaiTaskStatus.BLOCKED)
                     .summary("Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.")
                     .targetBranchIdentifier("agent/eek-save")
                     .tokensUsed(2165d)
-                    .updatedAt(OffsetDateTime.parse("2023-03-20T22:20:10.768Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-03-21T07:48:32.947Z"))
                     .webUrl("https://monstrous-honesty.net")
                     .build())
                 .connectionId("<id>")
@@ -118,7 +118,7 @@ public class Application {
 
 ## createTaskComment
 
-Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Returns the created TaskComment.
+Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskComment.
 
 ### Example Usage
 
@@ -149,10 +149,10 @@ public class Application {
                 .taskComment(TaskComment.builder()
                     .createdAt(OffsetDateTime.parse("2019-10-12T20:33:37.879Z"))
                     .hasChildren(false)
-                    .id("a992511a-c854-437a-998c-d982d96e52cb")
+                    .id("890d184e-45c6-4e9e-b802-6a4b49f9b4dc")
                     .metadata(List.of())
                     .text("Tabernus circumvenio demens placeat.")
-                    .updatedAt(OffsetDateTime.parse("2021-10-19T15:15:46.247Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-10-19T22:05:15.505Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -186,7 +186,7 @@ public class Application {
 
 ## createTaskProject
 
-Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Returns the created TaskProject.
+Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskProject.
 
 ### Example Usage
 
@@ -219,13 +219,13 @@ public class Application {
                     .description("Curiositas.")
                     .hasChildren(false)
                     .hasTasks(false)
-                    .id("b6404704-8142-45a9-b9bc-02180b9102b5")
+                    .id("84a98265-4dad-4bcc-abcc-c9902bf5eafc")
                     .metadata(List.of(
                         TaskMetadata.builder()
                             .extraData(TaskMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(TaskMetadataFormat.TEXT)
-                            .id("305060c2-746a-4b3f-b6c8-eaa20f1deb1c")
+                            .id("f42ffa3b-5501-4c21-a323-060c7df6089b")
                             .namespace("custom")
                             .slug("vox")
                             .value(TaskMetadataValue.of("decens"))
@@ -234,13 +234,13 @@ public class Application {
                             .extraData(TaskMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(TaskMetadataFormat.TEXT)
-                            .id("9bf7e224-2ede-4670-9c53-1a594be8f950")
+                            .id("0eb81916-8b05-41b4-b568-bdfc9eb8b4f1")
                             .namespace("custom")
                             .slug("uterque")
                             .value(TaskMetadataValue.of("benevolentia"))
                             .build()))
                     .name("Baby")
-                    .updatedAt(OffsetDateTime.parse("2023-10-16T20:19:15.488Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-16T22:30:55.669Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -274,7 +274,7 @@ public class Application {
 
 ## createTaskTask
 
-Creates a TaskTask. Provide the unified TaskTask fields in the request body; they are mapped to the provider's API. Returns the created TaskTask.
+Creates a TaskTask. Provide the unified TaskTask fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskTask.
 
 ### Example Usage
 
@@ -304,16 +304,16 @@ public class Application {
                 .taskTask(TaskTask.builder()
                     .attachmentIds(List.of())
                     .createdAt(OffsetDateTime.parse("2019-01-31T08:34:55.626Z"))
-                    .dueAt(OffsetDateTime.parse("2025-10-30T19:47:39.966Z"))
+                    .dueAt(OffsetDateTime.parse("2025-10-31T16:20:09.835Z"))
                     .hasChildren(true)
-                    .id("a41d48a2-b1f7-40ed-a6d9-148b380aeb4e")
+                    .id("1e8ff570-d796-412e-bd1c-dc89e9e99583")
                     .metadata(List.of())
                     .name("We need to connect the bluetooth IP sensor!")
                     .notes("Neque thymbra titulus absconditus peccatus crustulum tollo cometes. Vacuus eos cedo spero somnus utpote coadunatio denuncio adopto autus. Atrocitas vulnero concido rerum cura aveho torqueo tempore. Vomer tempore suscipit tutis clibanus valetudo vulnero pauper caput.")
                     .originalStatus("To Do")
                     .priority("MEDIUM")
                     .progress(33d)
-                    .startAt(OffsetDateTime.parse("2025-10-02T09:56:11.004Z"))
+                    .startAt(OffsetDateTime.parse("2025-10-03T06:28:40.873Z"))
                     .status(TaskTaskStatus.OPENED)
                     .storyPoints(0d)
                     .tags(List.of(
@@ -322,7 +322,7 @@ public class Application {
                     .timeSpent(5359d)
                     .timeSpentUnit("SECONDS")
                     .type("antiquus")
-                    .updatedAt(OffsetDateTime.parse("2022-04-30T23:21:45.437Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-05-01T09:21:36.449Z"))
                     .url("https://knotty-heroine.info")
                     .build())
                 .connectionId("<id>")
@@ -932,7 +932,7 @@ public class Application {
 
 ## patchGenaiTask
 
-Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -960,10 +960,10 @@ public class Application {
 
         PatchGenaiTaskRequest req = PatchGenaiTaskRequest.builder()
                 .genaiTask(GenaiTask.builder()
-                    .completedAt(OffsetDateTime.parse("2025-11-18T00:59:07.887Z"))
+                    .completedAt(OffsetDateTime.parse("2025-11-18T20:58:49.072Z"))
                     .createdAt(OffsetDateTime.parse("2020-10-25T20:19:33.247Z"))
                     .filesChanged(19d)
-                    .id("9f713339-88bf-46a0-b3dc-a1548bbaa72e")
+                    .id("b3123ea0-95cf-423b-953c-89149129124e")
                     .instructions("Angustus cubo cupio abundans admoveo sumptus.")
                     .linesAdded(244d)
                     .linesDeleted(118d)
@@ -977,12 +977,12 @@ public class Application {
                     .pullrequestUrl("https://github.com/felicity.rowe61/eek-save/pull/383")
                     .repoUrl("https://github.com/felicity.rowe61/eek-save")
                     .sourceBranchIdentifier("main")
-                    .startedAt(OffsetDateTime.parse("2024-06-25T00:01:06.215Z"))
+                    .startedAt(OffsetDateTime.parse("2024-06-25T14:29:14.796Z"))
                     .status(GenaiTaskStatus.BLOCKED)
                     .summary("Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.")
                     .targetBranchIdentifier("agent/eek-save")
                     .tokensUsed(2165d)
-                    .updatedAt(OffsetDateTime.parse("2023-03-20T22:20:10.771Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-03-21T07:48:32.949Z"))
                     .webUrl("https://monstrous-honesty.net")
                     .build())
                 .connectionId("<id>")
@@ -1018,7 +1018,7 @@ public class Application {
 
 ## patchTaskComment
 
-Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1049,10 +1049,10 @@ public class Application {
                 .taskComment(TaskComment.builder()
                     .createdAt(OffsetDateTime.parse("2019-10-12T20:33:37.879Z"))
                     .hasChildren(false)
-                    .id("8826ef3f-6238-447e-b689-f59f32fd67a4")
+                    .id("84b12dd4-1484-4ba9-bc56-b453f960d8d5")
                     .metadata(List.of())
                     .text("Tabernus circumvenio demens placeat.")
-                    .updatedAt(OffsetDateTime.parse("2021-10-19T15:15:46.249Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-10-19T22:05:15.506Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1087,7 +1087,7 @@ public class Application {
 
 ## patchTaskProject
 
-Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1120,13 +1120,13 @@ public class Application {
                     .description("Curiositas.")
                     .hasChildren(false)
                     .hasTasks(false)
-                    .id("b498e2e3-e71b-4513-b0ec-792635584db3")
+                    .id("4c105604-7e20-4e8f-a6ea-2497b13a4f61")
                     .metadata(List.of(
                         TaskMetadata.builder()
                             .extraData(TaskMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(TaskMetadataFormat.TEXT)
-                            .id("c1cbf66e-9d3c-4b75-a9be-b72320437044")
+                            .id("f690d1f4-f4e3-4fea-ac1a-6274cf327cea")
                             .namespace("custom")
                             .slug("vox")
                             .value(TaskMetadataValue.of("decens"))
@@ -1135,13 +1135,13 @@ public class Application {
                             .extraData(TaskMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(TaskMetadataFormat.TEXT)
-                            .id("af759eeb-a721-4183-937e-fcacbc14cf33")
+                            .id("81f9c9c8-3786-4cd5-8815-199504575d25")
                             .namespace("custom")
                             .slug("uterque")
                             .value(TaskMetadataValue.of("benevolentia"))
                             .build()))
                     .name("Baby")
-                    .updatedAt(OffsetDateTime.parse("2023-10-16T20:19:15.489Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-16T22:30:55.672Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1176,7 +1176,7 @@ public class Application {
 
 ## patchTaskTask
 
-Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body.
+Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1206,16 +1206,16 @@ public class Application {
                 .taskTask(TaskTask.builder()
                     .attachmentIds(List.of())
                     .createdAt(OffsetDateTime.parse("2019-01-31T08:34:55.626Z"))
-                    .dueAt(OffsetDateTime.parse("2025-10-30T19:47:39.974Z"))
+                    .dueAt(OffsetDateTime.parse("2025-10-31T16:20:09.841Z"))
                     .hasChildren(true)
-                    .id("6274550a-439f-4477-bb1e-6594b194f36b")
+                    .id("6cff3813-c610-4b91-b1fc-e9f394897bfc")
                     .metadata(List.of())
                     .name("We need to connect the bluetooth IP sensor!")
                     .notes("Neque thymbra titulus absconditus peccatus crustulum tollo cometes. Vacuus eos cedo spero somnus utpote coadunatio denuncio adopto autus. Atrocitas vulnero concido rerum cura aveho torqueo tempore. Vomer tempore suscipit tutis clibanus valetudo vulnero pauper caput.")
                     .originalStatus("To Do")
                     .priority("MEDIUM")
                     .progress(33d)
-                    .startAt(OffsetDateTime.parse("2025-10-02T09:56:11.012Z"))
+                    .startAt(OffsetDateTime.parse("2025-10-03T06:28:40.879Z"))
                     .status(TaskTaskStatus.OPENED)
                     .storyPoints(0d)
                     .tags(List.of(
@@ -1224,7 +1224,7 @@ public class Application {
                     .timeSpent(5359d)
                     .timeSpentUnit("SECONDS")
                     .type("antiquus")
-                    .updatedAt(OffsetDateTime.parse("2022-04-30T23:21:45.441Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-05-01T09:21:36.452Z"))
                     .url("https://knotty-heroine.info")
                     .build())
                 .connectionId("<id>")
@@ -1484,7 +1484,7 @@ public class Application {
 
 ## updateGenaiTask
 
-Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1512,10 +1512,10 @@ public class Application {
 
         UpdateGenaiTaskRequest req = UpdateGenaiTaskRequest.builder()
                 .genaiTask(GenaiTask.builder()
-                    .completedAt(OffsetDateTime.parse("2025-11-18T00:59:07.887Z"))
+                    .completedAt(OffsetDateTime.parse("2025-11-18T20:58:49.072Z"))
                     .createdAt(OffsetDateTime.parse("2020-10-25T20:19:33.247Z"))
                     .filesChanged(19d)
-                    .id("9f713339-88bf-46a0-b3dc-a1548bbaa72e")
+                    .id("b3123ea0-95cf-423b-953c-89149129124e")
                     .instructions("Angustus cubo cupio abundans admoveo sumptus.")
                     .linesAdded(244d)
                     .linesDeleted(118d)
@@ -1529,12 +1529,12 @@ public class Application {
                     .pullrequestUrl("https://github.com/felicity.rowe61/eek-save/pull/383")
                     .repoUrl("https://github.com/felicity.rowe61/eek-save")
                     .sourceBranchIdentifier("main")
-                    .startedAt(OffsetDateTime.parse("2024-06-25T00:01:06.215Z"))
+                    .startedAt(OffsetDateTime.parse("2024-06-25T14:29:14.796Z"))
                     .status(GenaiTaskStatus.BLOCKED)
                     .summary("Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.")
                     .targetBranchIdentifier("agent/eek-save")
                     .tokensUsed(2165d)
-                    .updatedAt(OffsetDateTime.parse("2023-03-20T22:20:10.771Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-03-21T07:48:32.949Z"))
                     .webUrl("https://monstrous-honesty.net")
                     .build())
                 .connectionId("<id>")
@@ -1570,7 +1570,7 @@ public class Application {
 
 ## updateTaskComment
 
-Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1601,10 +1601,10 @@ public class Application {
                 .taskComment(TaskComment.builder()
                     .createdAt(OffsetDateTime.parse("2019-10-12T20:33:37.879Z"))
                     .hasChildren(false)
-                    .id("8826ef3f-6238-447e-b689-f59f32fd67a4")
+                    .id("84b12dd4-1484-4ba9-bc56-b453f960d8d5")
                     .metadata(List.of())
                     .text("Tabernus circumvenio demens placeat.")
-                    .updatedAt(OffsetDateTime.parse("2021-10-19T15:15:46.249Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-10-19T22:05:15.506Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1639,7 +1639,7 @@ public class Application {
 
 ## updateTaskProject
 
-Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1672,13 +1672,13 @@ public class Application {
                     .description("Curiositas.")
                     .hasChildren(false)
                     .hasTasks(false)
-                    .id("b498e2e3-e71b-4513-b0ec-792635584db3")
+                    .id("4c105604-7e20-4e8f-a6ea-2497b13a4f61")
                     .metadata(List.of(
                         TaskMetadata.builder()
                             .extraData(TaskMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(TaskMetadataFormat.TEXT)
-                            .id("c1cbf66e-9d3c-4b75-a9be-b72320437044")
+                            .id("f690d1f4-f4e3-4fea-ac1a-6274cf327cea")
                             .namespace("custom")
                             .slug("vox")
                             .value(TaskMetadataValue.of("decens"))
@@ -1687,13 +1687,13 @@ public class Application {
                             .extraData(TaskMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(TaskMetadataFormat.TEXT)
-                            .id("af759eeb-a721-4183-937e-fcacbc14cf33")
+                            .id("81f9c9c8-3786-4cd5-8815-199504575d25")
                             .namespace("custom")
                             .slug("uterque")
                             .value(TaskMetadataValue.of("benevolentia"))
                             .build()))
                     .name("Baby")
-                    .updatedAt(OffsetDateTime.parse("2023-10-16T20:19:15.489Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-16T22:30:55.672Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1728,7 +1728,7 @@ public class Application {
 
 ## updateTaskTask
 
-Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body.
+Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1758,16 +1758,16 @@ public class Application {
                 .taskTask(TaskTask.builder()
                     .attachmentIds(List.of())
                     .createdAt(OffsetDateTime.parse("2019-01-31T08:34:55.626Z"))
-                    .dueAt(OffsetDateTime.parse("2025-10-30T19:47:39.974Z"))
+                    .dueAt(OffsetDateTime.parse("2025-10-31T16:20:09.841Z"))
                     .hasChildren(true)
-                    .id("6274550a-439f-4477-bb1e-6594b194f36b")
+                    .id("6cff3813-c610-4b91-b1fc-e9f394897bfc")
                     .metadata(List.of())
                     .name("We need to connect the bluetooth IP sensor!")
                     .notes("Neque thymbra titulus absconditus peccatus crustulum tollo cometes. Vacuus eos cedo spero somnus utpote coadunatio denuncio adopto autus. Atrocitas vulnero concido rerum cura aveho torqueo tempore. Vomer tempore suscipit tutis clibanus valetudo vulnero pauper caput.")
                     .originalStatus("To Do")
                     .priority("MEDIUM")
                     .progress(33d)
-                    .startAt(OffsetDateTime.parse("2025-10-02T09:56:11.012Z"))
+                    .startAt(OffsetDateTime.parse("2025-10-03T06:28:40.879Z"))
                     .status(TaskTaskStatus.OPENED)
                     .storyPoints(0d)
                     .tags(List.of(
@@ -1776,7 +1776,7 @@ public class Application {
                     .timeSpent(5359d)
                     .timeSpentUnit("SECONDS")
                     .type("antiquus")
-                    .updatedAt(OffsetDateTime.parse("2022-04-30T23:21:45.441Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-05-01T09:21:36.452Z"))
                     .url("https://knotty-heroine.info")
                     .build())
                 .connectionId("<id>")

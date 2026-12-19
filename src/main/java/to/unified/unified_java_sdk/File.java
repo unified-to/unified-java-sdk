@@ -70,7 +70,10 @@ public class File {
      * Create a file
      * 
      * <p>Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped
-     * to the provider's API. Returns the created PrintingFile.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingFile.
      * 
      * @return The call builder
      */
@@ -82,7 +85,10 @@ public class File {
      * Create a file
      * 
      * <p>Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped
-     * to the provider's API. Returns the created PrintingFile.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingFile.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -96,7 +102,10 @@ public class File {
      * Create a file
      * 
      * <p>Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped
-     * to the provider's API. Returns the created PrintingFile.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingFile.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -113,7 +122,10 @@ public class File {
      * Create a file
      * 
      * <p>Creates a StorageFile. Provide the unified StorageFile fields in the request body; they are mapped
-     * to the provider's API. Returns the created StorageFile.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created StorageFile.
      * 
      * @return The call builder
      */
@@ -125,7 +137,10 @@ public class File {
      * Create a file
      * 
      * <p>Creates a StorageFile. Provide the unified StorageFile fields in the request body; they are mapped
-     * to the provider's API. Returns the created StorageFile.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created StorageFile.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -139,7 +154,10 @@ public class File {
      * Create a file
      * 
      * <p>Creates a StorageFile. Provide the unified StorageFile fields in the request body; they are mapped
-     * to the provider's API. Returns the created StorageFile.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created StorageFile.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -358,7 +376,8 @@ public class File {
      * Update a file
      * 
      * <p>Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -370,7 +389,8 @@ public class File {
      * Update a file
      * 
      * <p>Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -384,7 +404,8 @@ public class File {
      * Update a file
      * 
      * <p>Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -441,7 +462,8 @@ public class File {
      * Update a file
      * 
      * <p>Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -453,7 +475,8 @@ public class File {
      * Update a file
      * 
      * <p>Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -467,7 +490,8 @@ public class File {
      * Update a file
      * 
      * <p>Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

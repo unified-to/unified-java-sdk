@@ -14,7 +14,7 @@
 
 ## createMetadataMetadata
 
-Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider's API. Returns the created MetadataMetadata.
+Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MetadataMetadata.
 
 ### Example Usage
 
@@ -47,14 +47,14 @@ public class Application {
                     .objectType("property_listing")
                     .createdAt(OffsetDateTime.parse("2021-03-25T03:02:17.656Z"))
                     .format(MetadataMetadataFormat.PRICE)
-                    .id("1ee6f806-89cd-499d-b758-be82053ea519")
+                    .id("98b1abc8-43c6-41b2-a01e-ee0a057bdd67")
                     .isRequired(false)
                     .objects(Map.ofEntries(
                     ))
                     .options(List.of())
                     .originalFormat("deputo")
                     .slug("acidus")
-                    .updatedAt(OffsetDateTime.parse("2025-05-02T11:20:42.269Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-05-03T04:43:14.083Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -260,7 +260,7 @@ public class Application {
 
 ## patchMetadataMetadata
 
-Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body.
+Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -293,14 +293,14 @@ public class Application {
                     .objectType("property_listing")
                     .createdAt(OffsetDateTime.parse("2021-03-25T03:02:17.656Z"))
                     .format(MetadataMetadataFormat.PRICE)
-                    .id("ed7cda2a-d65b-44d9-9d8f-a71eae566814")
+                    .id("c7e16697-93f1-4952-b62d-b1d793d19a33")
                     .isRequired(false)
                     .objects(Map.ofEntries(
                     ))
                     .options(List.of())
                     .originalFormat("deputo")
                     .slug("acidus")
-                    .updatedAt(OffsetDateTime.parse("2025-05-02T11:20:42.272Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-05-03T04:43:14.086Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -391,7 +391,7 @@ public class Application {
 
 ## updateMetadataMetadata
 
-Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body.
+Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -424,14 +424,14 @@ public class Application {
                     .objectType("property_listing")
                     .createdAt(OffsetDateTime.parse("2021-03-25T03:02:17.656Z"))
                     .format(MetadataMetadataFormat.PRICE)
-                    .id("ed7cda2a-d65b-44d9-9d8f-a71eae566814")
+                    .id("c7e16697-93f1-4952-b62d-b1d793d19a33")
                     .isRequired(false)
                     .objects(Map.ofEntries(
                     ))
                     .options(List.of())
                     .originalFormat("deputo")
                     .slug("acidus")
-                    .updatedAt(OffsetDateTime.parse("2025-05-02T11:20:42.272Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-05-03T04:43:14.086Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

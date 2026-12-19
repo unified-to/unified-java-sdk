@@ -108,7 +108,10 @@ public class AsyncContact {
      * Create a contact
      * 
      * <p>Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingContact.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingContact.
      * 
      * @return The async call builder
      */
@@ -120,7 +123,10 @@ public class AsyncContact {
      * Create a contact
      * 
      * <p>Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingContact.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingContact.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingContactResponse>} - The async response
@@ -133,7 +139,10 @@ public class AsyncContact {
      * Create a contact
      * 
      * <p>Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingContact.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingContact.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -151,7 +160,10 @@ public class AsyncContact {
      * Create a contact
      * 
      * <p>Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmContact.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmContact.
      * 
      * @return The async call builder
      */
@@ -163,7 +175,10 @@ public class AsyncContact {
      * Create a contact
      * 
      * <p>Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmContact.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmContact.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCrmContactResponse>} - The async response
@@ -176,7 +191,10 @@ public class AsyncContact {
      * Create a contact
      * 
      * <p>Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmContact.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmContact.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -194,7 +212,10 @@ public class AsyncContact {
      * Create a contact
      * 
      * <p>Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to
-     * the provider's API. Returns the created UcContact.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcContact.
      * 
      * @return The async call builder
      */
@@ -206,7 +227,10 @@ public class AsyncContact {
      * Create a contact
      * 
      * <p>Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to
-     * the provider's API. Returns the created UcContact.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcContact.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateUcContactResponse>} - The async response
@@ -219,7 +243,10 @@ public class AsyncContact {
      * Create a contact
      * 
      * <p>Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to
-     * the provider's API. Returns the created UcContact.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcContact.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -540,7 +567,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -552,7 +580,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingContactResponse>} - The async response
@@ -565,7 +594,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -583,7 +613,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -595,7 +626,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCrmContactResponse>} - The async response
@@ -608,7 +640,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -626,7 +659,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -638,7 +672,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchUcContactResponse>} - The async response
@@ -651,7 +686,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -789,7 +825,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -801,7 +838,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingContactResponse>} - The async response
@@ -814,7 +852,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -832,7 +871,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -844,7 +884,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCrmContactResponse>} - The async response
@@ -857,7 +898,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -875,7 +917,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -887,7 +930,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateUcContactResponse>} - The async response
@@ -900,7 +944,8 @@ public class AsyncContact {
      * Update a contact
      * 
      * <p>Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

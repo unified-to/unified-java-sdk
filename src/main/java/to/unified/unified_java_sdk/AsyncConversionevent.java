@@ -40,7 +40,10 @@ public class AsyncConversionevent {
      * Create a conversionevent
      * 
      * <p>Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body;
-     * they are mapped to the provider's API. Returns the created AdsConversionevent.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsConversionevent.
      * 
      * @return The async call builder
      */
@@ -52,7 +55,10 @@ public class AsyncConversionevent {
      * Create a conversionevent
      * 
      * <p>Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body;
-     * they are mapped to the provider's API. Returns the created AdsConversionevent.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsConversionevent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAdsConversioneventResponse>} - The async response
@@ -65,7 +71,10 @@ public class AsyncConversionevent {
      * Create a conversionevent
      * 
      * <p>Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body;
-     * they are mapped to the provider's API. Returns the created AdsConversionevent.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsConversionevent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -140,7 +140,10 @@ public class AsyncDocument {
      * Create a document
      * 
      * <p>Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsDocument.
      * 
      * @return The async call builder
      */
@@ -152,7 +155,10 @@ public class AsyncDocument {
      * Create a document
      * 
      * <p>Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAtsDocumentResponse>} - The async response
@@ -165,7 +171,10 @@ public class AsyncDocument {
      * Create a document
      * 
      * <p>Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -183,7 +192,10 @@ public class AsyncDocument {
      * Create a document
      * 
      * <p>Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body;
-     * they are mapped to the provider's API. Returns the created HealthcareDocument.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HealthcareDocument.
      * 
      * @return The async call builder
      */
@@ -195,7 +207,10 @@ public class AsyncDocument {
      * Create a document
      * 
      * <p>Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body;
-     * they are mapped to the provider's API. Returns the created HealthcareDocument.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HealthcareDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHealthcareDocumentResponse>} - The async response
@@ -208,7 +223,10 @@ public class AsyncDocument {
      * Create a document
      * 
      * <p>Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body;
-     * they are mapped to the provider's API. Returns the created HealthcareDocument.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HealthcareDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -226,7 +244,10 @@ public class AsyncDocument {
      * Create a document
      * 
      * <p>Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDocument.
      * 
      * @return The async call builder
      */
@@ -238,7 +259,10 @@ public class AsyncDocument {
      * Create a document
      * 
      * <p>Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisDocumentResponse>} - The async response
@@ -251,7 +275,10 @@ public class AsyncDocument {
      * Create a document
      * 
      * <p>Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -269,7 +296,10 @@ public class AsyncDocument {
      * Create a document
      * 
      * <p>Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created PlmDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmDocument.
      * 
      * @return The async call builder
      */
@@ -281,7 +311,10 @@ public class AsyncDocument {
      * Create a document
      * 
      * <p>Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created PlmDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreatePlmDocumentResponse>} - The async response
@@ -294,7 +327,10 @@ public class AsyncDocument {
      * Create a document
      * 
      * <p>Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created PlmDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -312,7 +348,10 @@ public class AsyncDocument {
      * Create a document
      * 
      * <p>Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are
-     * mapped to the provider's API. Returns the created SigningDocument.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SigningDocument.
      * 
      * @return The async call builder
      */
@@ -324,7 +363,10 @@ public class AsyncDocument {
      * Create a document
      * 
      * <p>Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are
-     * mapped to the provider's API. Returns the created SigningDocument.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SigningDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateSigningDocumentResponse>} - The async response
@@ -337,7 +379,10 @@ public class AsyncDocument {
      * Create a document
      * 
      * <p>Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are
-     * mapped to the provider's API. Returns the created SigningDocument.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SigningDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -860,7 +905,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -872,7 +918,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAtsDocumentResponse>} - The async response
@@ -885,7 +932,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -903,7 +951,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -915,7 +964,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisDocumentResponse>} - The async response
@@ -928,7 +978,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -946,7 +997,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -958,7 +1010,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchPlmDocumentResponse>} - The async response
@@ -971,7 +1024,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -989,7 +1043,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1001,7 +1056,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchSigningDocumentResponse>} - The async response
@@ -1014,7 +1070,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1152,7 +1209,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1164,7 +1222,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAtsDocumentResponse>} - The async response
@@ -1177,7 +1236,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1195,7 +1255,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1207,7 +1268,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisDocumentResponse>} - The async response
@@ -1220,7 +1282,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1238,7 +1301,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1250,7 +1314,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdatePlmDocumentResponse>} - The async response
@@ -1263,7 +1328,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1281,7 +1347,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1293,7 +1360,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateSigningDocumentResponse>} - The async response
@@ -1306,7 +1374,8 @@ public class AsyncDocument {
      * Update a document
      * 
      * <p>Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

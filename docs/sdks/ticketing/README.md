@@ -31,7 +31,7 @@
 
 ## createTicketingCategory
 
-Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Returns the created TicketingCategory.
+Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCategory.
 
 ### Example Usage
 
@@ -62,11 +62,11 @@ public class Application {
                 .ticketingCategory(TicketingCategory.builder()
                     .createdAt(OffsetDateTime.parse("2019-10-19T22:02:51.067Z"))
                     .description("Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.")
-                    .id("a2087f59-c254-4600-950a-fb857f9f62e3")
+                    .id("f37be81a-b9f3-4261-b8c5-15ee623b3239")
                     .isActive(true)
                     .metadata(List.of())
                     .name("tempus")
-                    .updatedAt(OffsetDateTime.parse("2026-03-06T15:26:09.546Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-03-07T13:02:43.045Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -100,7 +100,7 @@ public class Application {
 
 ## createTicketingCustomer
 
-Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Returns the created TicketingCustomer.
+Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCustomer.
 
 ### Example Usage
 
@@ -134,7 +134,7 @@ public class Application {
                             .email("veronica.waters@gmail.com")
                             .type(TicketingEmailType.HOME)
                             .build()))
-                    .id("ea74961b-d21c-42a7-a831-39fc2153afa9")
+                    .id("e62939c5-e177-42e5-94b4-d498c430a3fd")
                     .metadata(List.of())
                     .name("Veronica Waters")
                     .tags(List.of(
@@ -153,7 +153,7 @@ public class Application {
                             .telephone("(328) 421-4682")
                             .type(TicketingTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-07-28T02:35:07.303Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-07-29T01:12:08.952Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -187,7 +187,7 @@ public class Application {
 
 ## createTicketingNote
 
-Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Returns the created TicketingNote.
+Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingNote.
 
 ### Example Usage
 
@@ -218,10 +218,10 @@ public class Application {
                 .ticketingNote(TicketingNote.builder()
                     .createdAt(OffsetDateTime.parse("2019-07-23T15:05:03.241Z"))
                     .description("Vitiosus recusandae tristis.")
-                    .id("6fd462ee-72da-40b4-ae00-e364be02906d")
+                    .id("a86ab87e-cdc8-4602-a2ba-08c2cd38b3f1")
                     .isPrivate(true)
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2024-11-09T18:41:17.110Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-11-10T12:03:37.762Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -255,7 +255,7 @@ public class Application {
 
 ## createTicketingTicket
 
-Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider's API. Returns the created TicketingTicket.
+Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingTicket.
 
 ### Example Usage
 
@@ -287,7 +287,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-06-25T19:19:31.279Z"))
                     .description("Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.")
                     .dueAt(OffsetDateTime.parse("2021-07-07T17:39:49.813Z"))
-                    .id("b8603dd6-f06d-4444-b162-ba6aa936edd9")
+                    .id("91877b3a-e126-427b-b6cc-94461de52669")
                     .metadata(List.of())
                     .originalStatus("Pending")
                     .priority("MEDIUM")
@@ -296,7 +296,7 @@ public class Application {
                     .subject("Arbitro tricesimus cetera validus solium defendo.")
                     .tags(List.of(
                         "cotidie"))
-                    .updatedAt(OffsetDateTime.parse("2021-07-04T00:11:04.062Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-04T00:17:02.115Z"))
                     .url("https://royal-flu.com")
                     .build())
                 .connectionId("<id>")
@@ -791,7 +791,7 @@ public class Application {
 
 ## patchTicketingCategory
 
-Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -822,11 +822,11 @@ public class Application {
                 .ticketingCategory(TicketingCategory.builder()
                     .createdAt(OffsetDateTime.parse("2019-10-19T22:02:51.067Z"))
                     .description("Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.")
-                    .id("7c13cb6c-3aa9-4f10-bddd-13572b1c6b26")
+                    .id("ebbef4e9-f50f-429b-a161-1c8ed2b14d02")
                     .isActive(true)
                     .metadata(List.of())
                     .name("tempus")
-                    .updatedAt(OffsetDateTime.parse("2026-03-06T15:26:09.551Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-03-07T13:02:43.048Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -861,7 +861,7 @@ public class Application {
 
 ## patchTicketingCustomer
 
-Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -895,7 +895,7 @@ public class Application {
                             .email("veronica.waters@gmail.com")
                             .type(TicketingEmailType.HOME)
                             .build()))
-                    .id("c4a50871-49ba-4f6a-849d-da5d89532bf9")
+                    .id("36ca2195-e5f4-4997-a787-85817fa27a34")
                     .metadata(List.of())
                     .name("Veronica Waters")
                     .tags(List.of(
@@ -914,7 +914,7 @@ public class Application {
                             .telephone("(328) 421-4682")
                             .type(TicketingTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-07-28T02:35:07.314Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-07-29T01:12:08.962Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -949,7 +949,7 @@ public class Application {
 
 ## patchTicketingNote
 
-Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -980,10 +980,10 @@ public class Application {
                 .ticketingNote(TicketingNote.builder()
                     .createdAt(OffsetDateTime.parse("2019-07-23T15:05:03.241Z"))
                     .description("Vitiosus recusandae tristis.")
-                    .id("3fd024bb-eb9e-4478-a049-3de81048745d")
+                    .id("0904d41c-c0b7-431e-b5ab-6d6bb10d13b8")
                     .isPrivate(true)
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2024-11-09T18:41:17.114Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-11-10T12:03:37.765Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1018,7 +1018,7 @@ public class Application {
 
 ## patchTicketingTicket
 
-Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body.
+Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1050,7 +1050,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-06-25T19:19:31.279Z"))
                     .description("Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.")
                     .dueAt(OffsetDateTime.parse("2021-07-07T17:39:49.813Z"))
-                    .id("5c71482c-42fc-473b-b141-f03c1060e904")
+                    .id("b9235cb8-ed12-4869-94ae-45c5b2dba255")
                     .metadata(List.of())
                     .originalStatus("Pending")
                     .priority("MEDIUM")
@@ -1059,7 +1059,7 @@ public class Application {
                     .subject("Arbitro tricesimus cetera validus solium defendo.")
                     .tags(List.of(
                         "cotidie"))
-                    .updatedAt(OffsetDateTime.parse("2021-07-04T00:11:04.062Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-04T00:17:02.115Z"))
                     .url("https://royal-flu.com")
                     .build())
                 .connectionId("<id>")
@@ -1319,7 +1319,7 @@ public class Application {
 
 ## updateTicketingCategory
 
-Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1350,11 +1350,11 @@ public class Application {
                 .ticketingCategory(TicketingCategory.builder()
                     .createdAt(OffsetDateTime.parse("2019-10-19T22:02:51.067Z"))
                     .description("Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.")
-                    .id("7c13cb6c-3aa9-4f10-bddd-13572b1c6b26")
+                    .id("ebbef4e9-f50f-429b-a161-1c8ed2b14d02")
                     .isActive(true)
                     .metadata(List.of())
                     .name("tempus")
-                    .updatedAt(OffsetDateTime.parse("2026-03-06T15:26:09.551Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-03-07T13:02:43.048Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1389,7 +1389,7 @@ public class Application {
 
 ## updateTicketingCustomer
 
-Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1423,7 +1423,7 @@ public class Application {
                             .email("veronica.waters@gmail.com")
                             .type(TicketingEmailType.HOME)
                             .build()))
-                    .id("c4a50871-49ba-4f6a-849d-da5d89532bf9")
+                    .id("36ca2195-e5f4-4997-a787-85817fa27a34")
                     .metadata(List.of())
                     .name("Veronica Waters")
                     .tags(List.of(
@@ -1442,7 +1442,7 @@ public class Application {
                             .telephone("(328) 421-4682")
                             .type(TicketingTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-07-28T02:35:07.314Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-07-29T01:12:08.962Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1477,7 +1477,7 @@ public class Application {
 
 ## updateTicketingNote
 
-Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1508,10 +1508,10 @@ public class Application {
                 .ticketingNote(TicketingNote.builder()
                     .createdAt(OffsetDateTime.parse("2019-07-23T15:05:03.241Z"))
                     .description("Vitiosus recusandae tristis.")
-                    .id("3fd024bb-eb9e-4478-a049-3de81048745d")
+                    .id("0904d41c-c0b7-431e-b5ab-6d6bb10d13b8")
                     .isPrivate(true)
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2024-11-09T18:41:17.114Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-11-10T12:03:37.765Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1546,7 +1546,7 @@ public class Application {
 
 ## updateTicketingTicket
 
-Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body.
+Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1578,7 +1578,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-06-25T19:19:31.279Z"))
                     .description("Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.")
                     .dueAt(OffsetDateTime.parse("2021-07-07T17:39:49.813Z"))
-                    .id("5c71482c-42fc-473b-b141-f03c1060e904")
+                    .id("b9235cb8-ed12-4869-94ae-45c5b2dba255")
                     .metadata(List.of())
                     .originalStatus("Pending")
                     .priority("MEDIUM")
@@ -1587,7 +1587,7 @@ public class Application {
                     .subject("Arbitro tricesimus cetera validus solium defendo.")
                     .tags(List.of(
                         "cotidie"))
-                    .updatedAt(OffsetDateTime.parse("2021-07-04T00:11:04.062Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-04T00:17:02.115Z"))
                     .url("https://royal-flu.com")
                     .build())
                 .connectionId("<id>")

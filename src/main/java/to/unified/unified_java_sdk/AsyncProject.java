@@ -84,7 +84,10 @@ public class AsyncProject {
      * Create a project
      * 
      * <p>Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingProject.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingProject.
      * 
      * @return The async call builder
      */
@@ -96,7 +99,10 @@ public class AsyncProject {
      * Create a project
      * 
      * <p>Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingProject.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingProject.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingProjectResponse>} - The async response
@@ -109,7 +115,10 @@ public class AsyncProject {
      * Create a project
      * 
      * <p>Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they
-     * are mapped to the provider's API. Returns the created AccountingProject.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingProject.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -127,7 +136,10 @@ public class AsyncProject {
      * Create a project
      * 
      * <p>Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskProject.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskProject.
      * 
      * @return The async call builder
      */
@@ -139,7 +151,10 @@ public class AsyncProject {
      * Create a project
      * 
      * <p>Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskProject.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskProject.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateTaskProjectResponse>} - The async response
@@ -152,7 +167,10 @@ public class AsyncProject {
      * Create a project
      * 
      * <p>Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped
-     * to the provider's API. Returns the created TaskProject.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TaskProject.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -372,7 +390,8 @@ public class AsyncProject {
      * Update a project
      * 
      * <p>Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -384,7 +403,8 @@ public class AsyncProject {
      * Update a project
      * 
      * <p>Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingProjectResponse>} - The async response
@@ -397,7 +417,8 @@ public class AsyncProject {
      * Update a project
      * 
      * <p>Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -415,7 +436,8 @@ public class AsyncProject {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -427,7 +449,8 @@ public class AsyncProject {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchTaskProjectResponse>} - The async response
@@ -440,7 +463,8 @@ public class AsyncProject {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -538,7 +562,8 @@ public class AsyncProject {
      * Update a project
      * 
      * <p>Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -550,7 +575,8 @@ public class AsyncProject {
      * Update a project
      * 
      * <p>Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingProjectResponse>} - The async response
@@ -563,7 +589,8 @@ public class AsyncProject {
      * Update a project
      * 
      * <p>Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -581,7 +608,8 @@ public class AsyncProject {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -593,7 +621,8 @@ public class AsyncProject {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateTaskProjectResponse>} - The async response
@@ -606,7 +635,8 @@ public class AsyncProject {
      * Update a project
      * 
      * <p>Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

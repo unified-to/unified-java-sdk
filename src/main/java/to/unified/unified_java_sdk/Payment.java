@@ -146,7 +146,10 @@ public class Payment {
      * Create a link
      * 
      * <p>Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped
-     * to the provider's API. Returns the created PaymentLink.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PaymentLink.
      * 
      * @return The call builder
      */
@@ -158,7 +161,10 @@ public class Payment {
      * Create a link
      * 
      * <p>Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped
-     * to the provider's API. Returns the created PaymentLink.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PaymentLink.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -172,7 +178,10 @@ public class Payment {
      * Create a link
      * 
      * <p>Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped
-     * to the provider's API. Returns the created PaymentLink.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PaymentLink.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -189,7 +198,10 @@ public class Payment {
      * Create a payment
      * 
      * <p>Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are
-     * mapped to the provider's API. Returns the created PaymentPayment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PaymentPayment.
      * 
      * @return The call builder
      */
@@ -201,7 +213,10 @@ public class Payment {
      * Create a payment
      * 
      * <p>Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are
-     * mapped to the provider's API. Returns the created PaymentPayment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PaymentPayment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -215,7 +230,10 @@ public class Payment {
      * Create a payment
      * 
      * <p>Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are
-     * mapped to the provider's API. Returns the created PaymentPayment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PaymentPayment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -232,7 +250,10 @@ public class Payment {
      * Create a subscription
      * 
      * <p>Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body;
-     * they are mapped to the provider's API. Returns the created PaymentSubscription.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PaymentSubscription.
      * 
      * @return The call builder
      */
@@ -244,7 +265,10 @@ public class Payment {
      * Create a subscription
      * 
      * <p>Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body;
-     * they are mapped to the provider's API. Returns the created PaymentSubscription.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PaymentSubscription.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -258,7 +282,10 @@ public class Payment {
      * Create a subscription
      * 
      * <p>Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body;
-     * they are mapped to the provider's API. Returns the created PaymentSubscription.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PaymentSubscription.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -275,7 +302,10 @@ public class Payment {
      * Create a payment
      * 
      * <p>Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyPayment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyPayment.
      * 
      * @return The call builder
      */
@@ -287,7 +317,10 @@ public class Payment {
      * Create a payment
      * 
      * <p>Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyPayment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyPayment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -301,7 +334,10 @@ public class Payment {
      * Create a payment
      * 
      * <p>Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyPayment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyPayment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -924,7 +960,8 @@ public class Payment {
      * Update a link
      * 
      * <p>Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -936,7 +973,8 @@ public class Payment {
      * Update a link
      * 
      * <p>Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -950,7 +988,8 @@ public class Payment {
      * Update a link
      * 
      * <p>Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -967,7 +1006,8 @@ public class Payment {
      * Update a payment
      * 
      * <p>Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -979,7 +1019,8 @@ public class Payment {
      * Update a payment
      * 
      * <p>Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -993,7 +1034,8 @@ public class Payment {
      * Update a payment
      * 
      * <p>Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1010,7 +1052,8 @@ public class Payment {
      * Update a subscription
      * 
      * <p>Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1022,7 +1065,8 @@ public class Payment {
      * Update a subscription
      * 
      * <p>Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1036,7 +1080,8 @@ public class Payment {
      * Update a subscription
      * 
      * <p>Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1053,7 +1098,8 @@ public class Payment {
      * Update a payment
      * 
      * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1065,7 +1111,8 @@ public class Payment {
      * Update a payment
      * 
      * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1079,7 +1126,8 @@ public class Payment {
      * Update a payment
      * 
      * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1256,7 +1304,8 @@ public class Payment {
      * Update a link
      * 
      * <p>Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1268,7 +1317,8 @@ public class Payment {
      * Update a link
      * 
      * <p>Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1282,7 +1332,8 @@ public class Payment {
      * Update a link
      * 
      * <p>Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1299,7 +1350,8 @@ public class Payment {
      * Update a payment
      * 
      * <p>Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1311,7 +1363,8 @@ public class Payment {
      * Update a payment
      * 
      * <p>Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1325,7 +1378,8 @@ public class Payment {
      * Update a payment
      * 
      * <p>Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1342,7 +1396,8 @@ public class Payment {
      * Update a subscription
      * 
      * <p>Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1354,7 +1409,8 @@ public class Payment {
      * Update a subscription
      * 
      * <p>Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1368,7 +1424,8 @@ public class Payment {
      * Update a subscription
      * 
      * <p>Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1385,7 +1442,8 @@ public class Payment {
      * Update a payment
      * 
      * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1397,7 +1455,8 @@ public class Payment {
      * Update a payment
      * 
      * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1411,7 +1470,8 @@ public class Payment {
      * Update a payment
      * 
      * <p>Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

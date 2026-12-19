@@ -246,7 +246,10 @@ public class Commerce {
      * Create a collection
      * 
      * <p>Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body;
-     * they are mapped to the provider's API. Returns the created CommerceCollection.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceCollection.
      * 
      * @return The call builder
      */
@@ -258,7 +261,10 @@ public class Commerce {
      * Create a collection
      * 
      * <p>Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body;
-     * they are mapped to the provider's API. Returns the created CommerceCollection.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceCollection.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -272,7 +278,10 @@ public class Commerce {
      * Create a collection
      * 
      * <p>Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body;
-     * they are mapped to the provider's API. Returns the created CommerceCollection.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceCollection.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -289,7 +298,10 @@ public class Commerce {
      * Create an inventory
      * 
      * <p>Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they
-     * are mapped to the provider's API. Returns the created CommerceInventory.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceInventory.
      * 
      * @return The call builder
      */
@@ -301,7 +313,10 @@ public class Commerce {
      * Create an inventory
      * 
      * <p>Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they
-     * are mapped to the provider's API. Returns the created CommerceInventory.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceInventory.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -315,7 +330,10 @@ public class Commerce {
      * Create an inventory
      * 
      * <p>Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they
-     * are mapped to the provider's API. Returns the created CommerceInventory.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceInventory.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -332,7 +350,10 @@ public class Commerce {
      * Create an item
      * 
      * <p>Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped
-     * to the provider's API. Returns the created CommerceItem.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceItem.
      * 
      * @return The call builder
      */
@@ -344,7 +365,10 @@ public class Commerce {
      * Create an item
      * 
      * <p>Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped
-     * to the provider's API. Returns the created CommerceItem.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceItem.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -358,7 +382,10 @@ public class Commerce {
      * Create an item
      * 
      * <p>Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped
-     * to the provider's API. Returns the created CommerceItem.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceItem.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -375,7 +402,10 @@ public class Commerce {
      * Create an itemvariant
      * 
      * <p>Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body;
-     * they are mapped to the provider's API. Returns the created CommerceItemvariant.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceItemvariant.
      * 
      * @return The call builder
      */
@@ -387,7 +417,10 @@ public class Commerce {
      * Create an itemvariant
      * 
      * <p>Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body;
-     * they are mapped to the provider's API. Returns the created CommerceItemvariant.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceItemvariant.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -401,7 +434,10 @@ public class Commerce {
      * Create an itemvariant
      * 
      * <p>Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body;
-     * they are mapped to the provider's API. Returns the created CommerceItemvariant.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceItemvariant.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -418,7 +454,10 @@ public class Commerce {
      * Create a location
      * 
      * <p>Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they
-     * are mapped to the provider's API. Returns the created CommerceLocation.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceLocation.
      * 
      * @return The call builder
      */
@@ -430,7 +469,10 @@ public class Commerce {
      * Create a location
      * 
      * <p>Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they
-     * are mapped to the provider's API. Returns the created CommerceLocation.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceLocation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -444,7 +486,10 @@ public class Commerce {
      * Create a location
      * 
      * <p>Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they
-     * are mapped to the provider's API. Returns the created CommerceLocation.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceLocation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -461,7 +506,10 @@ public class Commerce {
      * Create a reservation
      * 
      * <p>Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body;
-     * they are mapped to the provider's API. Returns the created CommerceReservation.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceReservation.
      * 
      * @return The call builder
      */
@@ -473,7 +521,10 @@ public class Commerce {
      * Create a reservation
      * 
      * <p>Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body;
-     * they are mapped to the provider's API. Returns the created CommerceReservation.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceReservation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -487,7 +538,10 @@ public class Commerce {
      * Create a reservation
      * 
      * <p>Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body;
-     * they are mapped to the provider's API. Returns the created CommerceReservation.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceReservation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -504,7 +558,10 @@ public class Commerce {
      * Create a review
      * 
      * <p>Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are
-     * mapped to the provider's API. Returns the created CommerceReview.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceReview.
      * 
      * @return The call builder
      */
@@ -516,7 +573,10 @@ public class Commerce {
      * Create a review
      * 
      * <p>Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are
-     * mapped to the provider's API. Returns the created CommerceReview.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceReview.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -530,7 +590,10 @@ public class Commerce {
      * Create a review
      * 
      * <p>Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are
-     * mapped to the provider's API. Returns the created CommerceReview.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceReview.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -547,7 +610,10 @@ public class Commerce {
      * Create a saleschannel
      * 
      * <p>Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body;
-     * they are mapped to the provider's API. Returns the created CommerceSaleschannel.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceSaleschannel.
      * 
      * @return The call builder
      */
@@ -559,7 +625,10 @@ public class Commerce {
      * Create a saleschannel
      * 
      * <p>Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body;
-     * they are mapped to the provider's API. Returns the created CommerceSaleschannel.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceSaleschannel.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -573,7 +642,10 @@ public class Commerce {
      * Create a saleschannel
      * 
      * <p>Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body;
-     * they are mapped to the provider's API. Returns the created CommerceSaleschannel.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CommerceSaleschannel.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1658,7 +1730,8 @@ public class Commerce {
      * Update a collection
      * 
      * <p>Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1670,7 +1743,8 @@ public class Commerce {
      * Update a collection
      * 
      * <p>Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1684,7 +1758,8 @@ public class Commerce {
      * Update a collection
      * 
      * <p>Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1701,7 +1776,8 @@ public class Commerce {
      * Update an inventory
      * 
      * <p>Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1713,7 +1789,8 @@ public class Commerce {
      * Update an inventory
      * 
      * <p>Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1727,7 +1804,8 @@ public class Commerce {
      * Update an inventory
      * 
      * <p>Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1744,7 +1822,8 @@ public class Commerce {
      * Update an item
      * 
      * <p>Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1756,7 +1835,8 @@ public class Commerce {
      * Update an item
      * 
      * <p>Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1770,7 +1850,8 @@ public class Commerce {
      * Update an item
      * 
      * <p>Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1787,7 +1868,8 @@ public class Commerce {
      * Update an itemvariant
      * 
      * <p>Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1799,7 +1881,8 @@ public class Commerce {
      * Update an itemvariant
      * 
      * <p>Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1813,7 +1896,8 @@ public class Commerce {
      * Update an itemvariant
      * 
      * <p>Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1830,7 +1914,8 @@ public class Commerce {
      * Update a location
      * 
      * <p>Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1842,7 +1927,8 @@ public class Commerce {
      * Update a location
      * 
      * <p>Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1856,7 +1942,8 @@ public class Commerce {
      * Update a location
      * 
      * <p>Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1873,7 +1960,8 @@ public class Commerce {
      * Update a reservation
      * 
      * <p>Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1885,7 +1973,8 @@ public class Commerce {
      * Update a reservation
      * 
      * <p>Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1899,7 +1988,8 @@ public class Commerce {
      * Update a reservation
      * 
      * <p>Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1916,7 +2006,8 @@ public class Commerce {
      * Update a review
      * 
      * <p>Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1928,7 +2019,8 @@ public class Commerce {
      * Update a review
      * 
      * <p>Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1942,7 +2034,8 @@ public class Commerce {
      * Update a review
      * 
      * <p>Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1959,7 +2052,8 @@ public class Commerce {
      * Update a saleschannel
      * 
      * <p>Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1971,7 +2065,8 @@ public class Commerce {
      * Update a saleschannel
      * 
      * <p>Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1985,7 +2080,8 @@ public class Commerce {
      * Update a saleschannel
      * 
      * <p>Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2322,7 +2418,8 @@ public class Commerce {
      * Update a collection
      * 
      * <p>Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2334,7 +2431,8 @@ public class Commerce {
      * Update a collection
      * 
      * <p>Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2348,7 +2446,8 @@ public class Commerce {
      * Update a collection
      * 
      * <p>Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2365,7 +2464,8 @@ public class Commerce {
      * Update an inventory
      * 
      * <p>Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2377,7 +2477,8 @@ public class Commerce {
      * Update an inventory
      * 
      * <p>Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2391,7 +2492,8 @@ public class Commerce {
      * Update an inventory
      * 
      * <p>Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2408,7 +2510,8 @@ public class Commerce {
      * Update an item
      * 
      * <p>Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2420,7 +2523,8 @@ public class Commerce {
      * Update an item
      * 
      * <p>Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2434,7 +2538,8 @@ public class Commerce {
      * Update an item
      * 
      * <p>Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2451,7 +2556,8 @@ public class Commerce {
      * Update an itemvariant
      * 
      * <p>Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2463,7 +2569,8 @@ public class Commerce {
      * Update an itemvariant
      * 
      * <p>Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2477,7 +2584,8 @@ public class Commerce {
      * Update an itemvariant
      * 
      * <p>Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2494,7 +2602,8 @@ public class Commerce {
      * Update a location
      * 
      * <p>Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2506,7 +2615,8 @@ public class Commerce {
      * Update a location
      * 
      * <p>Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2520,7 +2630,8 @@ public class Commerce {
      * Update a location
      * 
      * <p>Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2537,7 +2648,8 @@ public class Commerce {
      * Update a reservation
      * 
      * <p>Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2549,7 +2661,8 @@ public class Commerce {
      * Update a reservation
      * 
      * <p>Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2563,7 +2676,8 @@ public class Commerce {
      * Update a reservation
      * 
      * <p>Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2580,7 +2694,8 @@ public class Commerce {
      * Update a review
      * 
      * <p>Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2592,7 +2707,8 @@ public class Commerce {
      * Update a review
      * 
      * <p>Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2606,7 +2722,8 @@ public class Commerce {
      * Update a review
      * 
      * <p>Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2623,7 +2740,8 @@ public class Commerce {
      * Update a saleschannel
      * 
      * <p>Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -2635,7 +2753,8 @@ public class Commerce {
      * Update a saleschannel
      * 
      * <p>Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -2649,7 +2768,8 @@ public class Commerce {
      * Update a saleschannel
      * 
      * <p>Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

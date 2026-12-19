@@ -84,7 +84,10 @@ public class AsyncCampaign {
      * Create a campaign
      * 
      * <p>Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped
-     * to the provider's API. Returns the created AdsCampaign.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsCampaign.
      * 
      * @return The async call builder
      */
@@ -96,7 +99,10 @@ public class AsyncCampaign {
      * Create a campaign
      * 
      * <p>Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped
-     * to the provider's API. Returns the created AdsCampaign.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsCampaign.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAdsCampaignResponse>} - The async response
@@ -109,7 +115,10 @@ public class AsyncCampaign {
      * Create a campaign
      * 
      * <p>Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped
-     * to the provider's API. Returns the created AdsCampaign.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsCampaign.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -127,7 +136,10 @@ public class AsyncCampaign {
      * Create a campaign
      * 
      * <p>Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they
-     * are mapped to the provider's API. Returns the created MarketingCampaign.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MarketingCampaign.
      * 
      * @return The async call builder
      */
@@ -139,7 +151,10 @@ public class AsyncCampaign {
      * Create a campaign
      * 
      * <p>Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they
-     * are mapped to the provider's API. Returns the created MarketingCampaign.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MarketingCampaign.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateMartechCampaignResponse>} - The async response
@@ -152,7 +167,10 @@ public class AsyncCampaign {
      * Create a campaign
      * 
      * <p>Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they
-     * are mapped to the provider's API. Returns the created MarketingCampaign.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created MarketingCampaign.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -372,7 +390,8 @@ public class AsyncCampaign {
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -384,7 +403,8 @@ public class AsyncCampaign {
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAdsCampaignResponse>} - The async response
@@ -397,7 +417,8 @@ public class AsyncCampaign {
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -415,7 +436,8 @@ public class AsyncCampaign {
      * Update a campaign
      * 
      * <p>Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -427,7 +449,8 @@ public class AsyncCampaign {
      * Update a campaign
      * 
      * <p>Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchMartechCampaignResponse>} - The async response
@@ -440,7 +463,8 @@ public class AsyncCampaign {
      * Update a campaign
      * 
      * <p>Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -538,7 +562,8 @@ public class AsyncCampaign {
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -550,7 +575,8 @@ public class AsyncCampaign {
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAdsCampaignResponse>} - The async response
@@ -563,7 +589,8 @@ public class AsyncCampaign {
      * Update a campaign
      * 
      * <p>Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -581,7 +608,8 @@ public class AsyncCampaign {
      * Update a campaign
      * 
      * <p>Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -593,7 +621,8 @@ public class AsyncCampaign {
      * Update a campaign
      * 
      * <p>Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateMartechCampaignResponse>} - The async response
@@ -606,7 +635,8 @@ public class AsyncCampaign {
      * Update a campaign
      * 
      * <p>Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -13,7 +13,7 @@
 
 ## createLmsCourse
 
-Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Returns the created LmsCourse.
+Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCourse.
 
 ### Example Usage
 
@@ -48,7 +48,7 @@ public class Application {
                     .currency("DZD")
                     .description("Aut.")
                     .durationMinutes(148d)
-                    .id("e9945466-fd97-4525-ae8e-29ca37601e8b")
+                    .id("848166d7-2836-4d0a-8ccd-f41865b19dbc")
                     .instructors(List.of())
                     .isActive(true)
                     .isPrivate(false)
@@ -72,13 +72,13 @@ public class Application {
                     .name("vinco")
                     .priceAmount(84d)
                     .providerName("Roberts Group")
-                    .publishedAt(OffsetDateTime.parse("2022-11-06T22:47:24.865Z"))
+                    .publishedAt(OffsetDateTime.parse("2022-11-06T23:17:21.085Z"))
                     .skills(List.of(
                         "aveho",
                         "via"))
                     .students(List.of())
                     .timeEstimateMinutes(100d)
-                    .updatedAt(OffsetDateTime.parse("2023-02-14T17:27:08.294Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-14T19:31:48.038Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -227,7 +227,7 @@ public class Application {
 
 ## patchLmsCourse
 
-Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -262,7 +262,7 @@ public class Application {
                     .currency("DZD")
                     .description("Aut.")
                     .durationMinutes(148d)
-                    .id("18e92dd4-1165-4133-8caa-1ab750ba3fcb")
+                    .id("b7e8623c-7a1d-4973-808d-e059229f3acb")
                     .instructors(List.of())
                     .isActive(true)
                     .isPrivate(false)
@@ -286,13 +286,13 @@ public class Application {
                     .name("vinco")
                     .priceAmount(84d)
                     .providerName("Roberts Group")
-                    .publishedAt(OffsetDateTime.parse("2022-11-06T22:47:24.865Z"))
+                    .publishedAt(OffsetDateTime.parse("2022-11-06T23:17:21.086Z"))
                     .skills(List.of(
                         "aveho",
                         "via"))
                     .students(List.of())
                     .timeEstimateMinutes(100d)
-                    .updatedAt(OffsetDateTime.parse("2023-02-14T17:27:08.295Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-14T19:31:48.039Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -383,7 +383,7 @@ public class Application {
 
 ## updateLmsCourse
 
-Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -418,7 +418,7 @@ public class Application {
                     .currency("DZD")
                     .description("Aut.")
                     .durationMinutes(148d)
-                    .id("18e92dd4-1165-4133-8caa-1ab750ba3fcb")
+                    .id("b7e8623c-7a1d-4973-808d-e059229f3acb")
                     .instructors(List.of())
                     .isActive(true)
                     .isPrivate(false)
@@ -442,13 +442,13 @@ public class Application {
                     .name("vinco")
                     .priceAmount(84d)
                     .providerName("Roberts Group")
-                    .publishedAt(OffsetDateTime.parse("2022-11-06T22:47:24.865Z"))
+                    .publishedAt(OffsetDateTime.parse("2022-11-06T23:17:21.086Z"))
                     .skills(List.of(
                         "aveho",
                         "via"))
                     .students(List.of())
                     .timeEstimateMinutes(100d)
-                    .updatedAt(OffsetDateTime.parse("2023-02-14T17:27:08.295Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-14T19:31:48.039Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

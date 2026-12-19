@@ -32,7 +32,7 @@ generation:
   baseServerURL: ""
   flattenGlobalSecurity: true
 java:
-  version: 0.50.48
+  version: 0.50.49
   additionalDependencies: []
   additionalPlugins: []
   artifactID: unified-java-sdk

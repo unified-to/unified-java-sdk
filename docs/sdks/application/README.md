@@ -13,7 +13,7 @@
 
 ## createAtsApplication
 
-Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Returns the created AtsApplication.
+Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsApplication.
 
 ### Example Usage
 
@@ -43,16 +43,16 @@ public class Application {
         CreateAtsApplicationRequest req = CreateAtsApplicationRequest.builder()
                 .atsApplication(AtsApplication.builder()
                     .answers(List.of())
-                    .appliedAt(OffsetDateTime.parse("2025-11-06T09:15:10.777Z"))
+                    .appliedAt(OffsetDateTime.parse("2025-11-07T00:59:45.916Z"))
                     .createdAt(OffsetDateTime.parse("2023-10-17T07:19:48.787Z"))
-                    .hiredAt(OffsetDateTime.parse("2026-07-01T05:41:11.158Z"))
-                    .id("ec847cf2-dba4-4d82-bdaa-3be2e634d032")
+                    .hiredAt(OffsetDateTime.parse("2026-07-02T02:23:38.672Z"))
+                    .id("bb5b7fa0-69fd-4c2b-9c63-c2c11d6d8a2c")
                     .metadata(List.of(
                         AtsMetadata.builder()
                             .extraData(AtsMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(AtsMetadataFormat.TEXT)
-                            .id("cdbf7ffc-ade7-43b1-b007-87ba3de8fe1b")
+                            .id("40b6fa24-1f41-4b0b-92a7-160be6cac201")
                             .namespace("application")
                             .slug("arguo")
                             .value(AtsMetadataValue.of("Defessus occaecati adflicto caecus claustrum annus addo."))
@@ -60,12 +60,12 @@ public class Application {
                     .offers(List.of())
                     .originalStatus("caput")
                     .originalSubstatus("admiratio")
-                    .rejectedAt(OffsetDateTime.parse("2026-12-08T00:17:36.467Z"))
+                    .rejectedAt(OffsetDateTime.parse("2026-12-09T00:21:00.335Z"))
                     .rejectedReason("Talio credo vomica allatus stella.")
                     .source("alii")
                     .status(AtsApplicationStatus.REVIEWING)
                     .summary("Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.")
-                    .updatedAt(OffsetDateTime.parse("2026-12-15T05:11:17.381Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-12-16T05:23:44.846Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -214,7 +214,7 @@ public class Application {
 
 ## patchAtsApplication
 
-Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -244,16 +244,16 @@ public class Application {
         PatchAtsApplicationRequest req = PatchAtsApplicationRequest.builder()
                 .atsApplication(AtsApplication.builder()
                     .answers(List.of())
-                    .appliedAt(OffsetDateTime.parse("2025-11-06T09:15:10.785Z"))
+                    .appliedAt(OffsetDateTime.parse("2025-11-07T00:59:45.923Z"))
                     .createdAt(OffsetDateTime.parse("2023-10-17T07:19:48.787Z"))
-                    .hiredAt(OffsetDateTime.parse("2026-07-01T05:41:11.169Z"))
-                    .id("6340f219-1ff1-417b-b04c-138921f6fd3e")
+                    .hiredAt(OffsetDateTime.parse("2026-07-02T02:23:38.682Z"))
+                    .id("3800ded8-adc6-4ec1-8aa6-750f1993dea1")
                     .metadata(List.of(
                         AtsMetadata.builder()
                             .extraData(AtsMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(AtsMetadataFormat.TEXT)
-                            .id("994eb94e-1888-4c89-a716-86e00ffb27af")
+                            .id("5121b5ef-98ea-4ea5-b881-5d7052372f23")
                             .namespace("application")
                             .slug("arguo")
                             .value(AtsMetadataValue.of("Defessus occaecati adflicto caecus claustrum annus addo."))
@@ -261,12 +261,12 @@ public class Application {
                     .offers(List.of())
                     .originalStatus("caput")
                     .originalSubstatus("admiratio")
-                    .rejectedAt(OffsetDateTime.parse("2026-12-08T00:17:36.480Z"))
+                    .rejectedAt(OffsetDateTime.parse("2026-12-09T00:21:00.346Z"))
                     .rejectedReason("Talio credo vomica allatus stella.")
                     .source("alii")
                     .status(AtsApplicationStatus.REVIEWING)
                     .summary("Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.")
-                    .updatedAt(OffsetDateTime.parse("2026-12-15T05:11:17.394Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-12-16T05:23:44.857Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -357,7 +357,7 @@ public class Application {
 
 ## updateAtsApplication
 
-Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -387,16 +387,16 @@ public class Application {
         UpdateAtsApplicationRequest req = UpdateAtsApplicationRequest.builder()
                 .atsApplication(AtsApplication.builder()
                     .answers(List.of())
-                    .appliedAt(OffsetDateTime.parse("2025-11-06T09:15:10.785Z"))
+                    .appliedAt(OffsetDateTime.parse("2025-11-07T00:59:45.923Z"))
                     .createdAt(OffsetDateTime.parse("2023-10-17T07:19:48.787Z"))
-                    .hiredAt(OffsetDateTime.parse("2026-07-01T05:41:11.169Z"))
-                    .id("6340f219-1ff1-417b-b04c-138921f6fd3e")
+                    .hiredAt(OffsetDateTime.parse("2026-07-02T02:23:38.682Z"))
+                    .id("3800ded8-adc6-4ec1-8aa6-750f1993dea1")
                     .metadata(List.of(
                         AtsMetadata.builder()
                             .extraData(AtsMetadataExtraData.of(Map.ofEntries(
                             )))
                             .format(AtsMetadataFormat.TEXT)
-                            .id("994eb94e-1888-4c89-a716-86e00ffb27af")
+                            .id("5121b5ef-98ea-4ea5-b881-5d7052372f23")
                             .namespace("application")
                             .slug("arguo")
                             .value(AtsMetadataValue.of("Defessus occaecati adflicto caecus claustrum annus addo."))
@@ -404,12 +404,12 @@ public class Application {
                     .offers(List.of())
                     .originalStatus("caput")
                     .originalSubstatus("admiratio")
-                    .rejectedAt(OffsetDateTime.parse("2026-12-08T00:17:36.480Z"))
+                    .rejectedAt(OffsetDateTime.parse("2026-12-09T00:21:00.346Z"))
                     .rejectedReason("Talio credo vomica allatus stella.")
                     .source("alii")
                     .status(AtsApplicationStatus.REVIEWING)
                     .summary("Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.")
-                    .updatedAt(OffsetDateTime.parse("2026-12-15T05:11:17.394Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-12-16T05:23:44.857Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

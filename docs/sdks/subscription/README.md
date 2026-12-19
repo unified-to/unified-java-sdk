@@ -13,7 +13,7 @@
 
 ## createPaymentSubscription
 
-Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Returns the created PaymentSubscription.
+Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentSubscription.
 
 ### Example Usage
 
@@ -47,7 +47,7 @@ public class Application {
                     .currentPeriodStartAt(OffsetDateTime.parse("2023-05-08T10:11:03.414Z"))
                     .dayOfMonth(8d)
                     .description("New Bike model with 94 GB RAM, 813 GB storage, and narrow features")
-                    .id("b30a3638-c196-4193-b6e8-164711c46d85")
+                    .id("50b4a76a-2596-4426-914b-092107ec6421")
                     .interval(1d)
                     .intervalUnit(IntervalUnit.YEAR)
                     .lineitems(List.of())
@@ -56,7 +56,7 @@ public class Application {
                     .startAt(OffsetDateTime.parse("2023-05-08T10:11:03.414Z"))
                     .status(PaymentSubscriptionStatus.ACTIVE)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-10-11T09:18:24.278Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-11T12:10:29.143Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -205,7 +205,7 @@ public class Application {
 
 ## patchPaymentSubscription
 
-Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -239,7 +239,7 @@ public class Application {
                     .currentPeriodStartAt(OffsetDateTime.parse("2023-05-08T10:11:03.414Z"))
                     .dayOfMonth(8d)
                     .description("New Bike model with 94 GB RAM, 813 GB storage, and narrow features")
-                    .id("a351f041-9ead-4317-86fd-e2733db7a14c")
+                    .id("b4f95440-c36f-402b-b963-147fa3f31be4")
                     .interval(1d)
                     .intervalUnit(IntervalUnit.YEAR)
                     .lineitems(List.of())
@@ -248,7 +248,7 @@ public class Application {
                     .startAt(OffsetDateTime.parse("2023-05-08T10:11:03.414Z"))
                     .status(PaymentSubscriptionStatus.ACTIVE)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-10-11T09:18:24.279Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-11T12:10:29.144Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -339,7 +339,7 @@ public class Application {
 
 ## updatePaymentSubscription
 
-Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -373,7 +373,7 @@ public class Application {
                     .currentPeriodStartAt(OffsetDateTime.parse("2023-05-08T10:11:03.414Z"))
                     .dayOfMonth(8d)
                     .description("New Bike model with 94 GB RAM, 813 GB storage, and narrow features")
-                    .id("a351f041-9ead-4317-86fd-e2733db7a14c")
+                    .id("b4f95440-c36f-402b-b963-147fa3f31be4")
                     .interval(1d)
                     .intervalUnit(IntervalUnit.YEAR)
                     .lineitems(List.of())
@@ -382,7 +382,7 @@ public class Application {
                     .startAt(OffsetDateTime.parse("2023-05-08T10:11:03.414Z"))
                     .status(PaymentSubscriptionStatus.ACTIVE)
                     .totalAmount(0d)
-                    .updatedAt(OffsetDateTime.parse("2023-10-11T09:18:24.279Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-10-11T12:10:29.144Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

@@ -40,7 +40,10 @@ public class AsyncRate {
      * Create a rate
      * 
      * <p>Creates a ShippingRate. Provide the unified ShippingRate fields in the request body; they are mapped
-     * to the provider's API. Returns the created ShippingRate.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ShippingRate.
      * 
      * @return The async call builder
      */
@@ -52,7 +55,10 @@ public class AsyncRate {
      * Create a rate
      * 
      * <p>Creates a ShippingRate. Provide the unified ShippingRate fields in the request body; they are mapped
-     * to the provider's API. Returns the created ShippingRate.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ShippingRate.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateShippingRateResponse>} - The async response
@@ -65,7 +71,10 @@ public class AsyncRate {
      * Create a rate
      * 
      * <p>Creates a ShippingRate. Provide the unified ShippingRate fields in the request body; they are mapped
-     * to the provider's API. Returns the created ShippingRate.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created ShippingRate.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

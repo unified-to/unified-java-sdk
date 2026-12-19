@@ -13,7 +13,7 @@
 
 ## createAccountingTaxrate
 
-Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Returns the created AccountingTaxrate.
+Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTaxrate.
 
 ### Example Usage
 
@@ -51,7 +51,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-01-04T10:37:56.894Z"))
                     .description("Exempt (0%)")
                     .effectiveRate(0d)
-                    .id("3a763830-b824-417a-a3a8-e024258d498e")
+                    .id("fc0c7deb-c10e-43e5-9028-5d7f2a762488")
                     .isActive(false)
                     .isCompound(false)
                     .metadata(List.of())
@@ -60,7 +60,7 @@ public class Application {
                     .region("FL")
                     .totalRate(0d)
                     .type(AccountingTaxrateType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2020-02-14T03:27:35.616Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-02-14T03:50:55.647Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -209,7 +209,7 @@ public class Application {
 
 ## patchAccountingTaxrate
 
-Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -247,7 +247,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-01-04T10:37:56.894Z"))
                     .description("Exempt (0%)")
                     .effectiveRate(0d)
-                    .id("61a31d7f-402f-40ac-b560-21fd67a51dc4")
+                    .id("762249da-35a6-4f32-8fe5-fba142931953")
                     .isActive(false)
                     .isCompound(false)
                     .metadata(List.of())
@@ -256,7 +256,7 @@ public class Application {
                     .region("FL")
                     .totalRate(0d)
                     .type(AccountingTaxrateType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2020-02-14T03:27:35.616Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-02-14T03:50:55.647Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -347,7 +347,7 @@ public class Application {
 
 ## updateAccountingTaxrate
 
-Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -385,7 +385,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-01-04T10:37:56.894Z"))
                     .description("Exempt (0%)")
                     .effectiveRate(0d)
-                    .id("61a31d7f-402f-40ac-b560-21fd67a51dc4")
+                    .id("762249da-35a6-4f32-8fe5-fba142931953")
                     .isActive(false)
                     .isCompound(false)
                     .metadata(List.of())
@@ -394,7 +394,7 @@ public class Application {
                     .region("FL")
                     .totalRate(0d)
                     .type(AccountingTaxrateType.SALES)
-                    .updatedAt(OffsetDateTime.parse("2020-02-14T03:27:35.616Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-02-14T03:50:55.647Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

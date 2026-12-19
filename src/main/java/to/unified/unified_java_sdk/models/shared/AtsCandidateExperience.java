@@ -8,6 +8,7 @@ import com.fasterxml.jackson.annotation.JsonInclude.Include;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.annotation.Nullable;
+import java.lang.Boolean;
 import java.lang.Override;
 import java.lang.String;
 import java.time.OffsetDateTime;
@@ -22,11 +23,25 @@ public class AtsCandidateExperience {
     private String companyName;
 
     /**
+     * The duties or summary of the candidate's work in this position
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("description")
+    private String description;
+
+    /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("end_at")
     private OffsetDateTime endAt;
+
+    /**
+     * Whether this is the candidate's current position, from the vendor's explicit flag
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("is_current")
+    private Boolean isCurrent;
 
     /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -43,18 +58,22 @@ public class AtsCandidateExperience {
     @JsonCreator
     public AtsCandidateExperience(
             @JsonProperty("company_name") @Nullable String companyName,
+            @JsonProperty("description") @Nullable String description,
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
+            @JsonProperty("is_current") @Nullable Boolean isCurrent,
             @JsonProperty("start_at") @Nullable OffsetDateTime startAt,
             @JsonProperty("title") @Nullable String title) {
         this.companyName = companyName;
+        this.description = description;
         this.endAt = endAt;
+        this.isCurrent = isCurrent;
         this.startAt = startAt;
         this.title = title;
     }
     
     public AtsCandidateExperience() {
         this(null, null, null,
-            null);
+            null, null, null);
     }
 
     public Optional<String> companyName() {
@@ -62,10 +81,24 @@ public class AtsCandidateExperience {
     }
 
     /**
+     * The duties or summary of the candidate's work in this position
+     */
+    public Optional<String> description() {
+        return Optional.ofNullable(this.description);
+    }
+
+    /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
     public Optional<OffsetDateTime> endAt() {
         return Optional.ofNullable(this.endAt);
+    }
+
+    /**
+     * Whether this is the candidate's current position, from the vendor's explicit flag
+     */
+    public Optional<Boolean> isCurrent() {
+        return Optional.ofNullable(this.isCurrent);
     }
 
     /**
@@ -91,10 +124,28 @@ public class AtsCandidateExperience {
 
 
     /**
+     * The duties or summary of the candidate's work in this position
+     */
+    public AtsCandidateExperience withDescription(@Nullable String description) {
+        this.description = description;
+        return this;
+    }
+
+
+    /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
     public AtsCandidateExperience withEndAt(@Nullable OffsetDateTime endAt) {
         this.endAt = endAt;
+        return this;
+    }
+
+
+    /**
+     * Whether this is the candidate's current position, from the vendor's explicit flag
+     */
+    public AtsCandidateExperience withIsCurrent(@Nullable Boolean isCurrent) {
+        this.isCurrent = isCurrent;
         return this;
     }
 
@@ -125,7 +176,9 @@ public class AtsCandidateExperience {
         AtsCandidateExperience other = (AtsCandidateExperience) o;
         return 
             Utils.enhancedDeepEquals(this.companyName, other.companyName) &&
+            Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
+            Utils.enhancedDeepEquals(this.isCurrent, other.isCurrent) &&
             Utils.enhancedDeepEquals(this.startAt, other.startAt) &&
             Utils.enhancedDeepEquals(this.title, other.title);
     }
@@ -133,15 +186,17 @@ public class AtsCandidateExperience {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            companyName, endAt, startAt,
-            title);
+            companyName, description, endAt,
+            isCurrent, startAt, title);
     }
     
     @Override
     public String toString() {
         return Utils.toString(AtsCandidateExperience.class,
                 "companyName", companyName,
+                "description", description,
                 "endAt", endAt,
+                "isCurrent", isCurrent,
                 "startAt", startAt,
                 "title", title);
     }
@@ -151,7 +206,11 @@ public class AtsCandidateExperience {
 
         private String companyName;
 
+        private String description;
+
         private OffsetDateTime endAt;
+
+        private Boolean isCurrent;
 
         private OffsetDateTime startAt;
 
@@ -167,10 +226,26 @@ public class AtsCandidateExperience {
         }
 
         /**
+         * The duties or summary of the candidate's work in this position
+         */
+        public Builder description(@Nullable String description) {
+            this.description = description;
+            return this;
+        }
+
+        /**
          * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
          */
         public Builder endAt(@Nullable OffsetDateTime endAt) {
             this.endAt = endAt;
+            return this;
+        }
+
+        /**
+         * Whether this is the candidate's current position, from the vendor's explicit flag
+         */
+        public Builder isCurrent(@Nullable Boolean isCurrent) {
+            this.isCurrent = isCurrent;
             return this;
         }
 
@@ -189,8 +264,8 @@ public class AtsCandidateExperience {
 
         public AtsCandidateExperience build() {
             return new AtsCandidateExperience(
-                companyName, endAt, startAt,
-                title);
+                companyName, description, endAt,
+                isCurrent, startAt, title);
         }
 
     }

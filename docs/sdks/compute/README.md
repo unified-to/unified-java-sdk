@@ -66,7 +66,7 @@
 
 ## createComputeDeployment
 
-Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Returns the created ComputeDeployment.
+Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDeployment.
 
 ### Example Usage
 
@@ -99,13 +99,13 @@ public class Application {
                     .commitMessage("transmit auxiliary microchip")
                     .createdAt(OffsetDateTime.parse("2022-06-07T03:52:04.613Z"))
                     .environment(Environment.PREVIEW)
-                    .finishedAt(OffsetDateTime.parse("2025-10-11T10:37:18.354Z"))
-                    .id("60c29acf-eb98-48fb-8718-2c2a744954d6")
+                    .finishedAt(OffsetDateTime.parse("2025-10-12T04:32:40.026Z"))
+                    .id("235e4af1-df03-4f20-921a-50a310b232db")
                     .metadata(List.of())
-                    .startedAt(OffsetDateTime.parse("2025-05-17T23:54:58.003Z"))
+                    .startedAt(OffsetDateTime.parse("2025-05-18T15:41:29.094Z"))
                     .status(ComputeDeploymentStatus.LIVE)
                     .trigger(Trigger.API)
-                    .updatedAt(OffsetDateTime.parse("2026-04-19T05:06:37.149Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-20T01:48:56.400Z"))
                     .url("https://dismal-creature.info")
                     .build())
                 .connectionId("<id>")
@@ -140,7 +140,7 @@ public class Application {
 
 ## createComputeDomain
 
-Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Returns the created ComputeDomain.
+Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDomain.
 
 ### Example Usage
 
@@ -169,12 +169,12 @@ public class Application {
         CreateComputeDomainRequest req = CreateComputeDomainRequest.builder()
                 .computeDomain(ComputeDomain.builder()
                     .createdAt(OffsetDateTime.parse("2019-11-22T16:38:26.009Z"))
-                    .id("c483fee0-bc26-4d70-9400-d51f1e744a4f")
+                    .id("13fe0582-1ff2-4e51-ab61-37159d07e8b3")
                     .isPrimary(false)
                     .metadata(List.of())
                     .name("steel-hovercraft.humiliating-lender.com")
                     .status(ComputeDomainStatus.PENDING)
-                    .updatedAt(OffsetDateTime.parse("2023-12-06T17:50:15.856Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-12-07T07:41:53.981Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -208,7 +208,7 @@ public class Application {
 
 ## createComputeEnvvar
 
-Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Returns the created ComputeEnvvar.
+Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeEnvvar.
 
 ### Example Usage
 
@@ -239,11 +239,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-08-16T07:52:27.306Z"))
                     .environments(List.of(
                         PropertyComputeEnvvarEnvironments.PREVIEW))
-                    .id("a48214b3-7884-4045-bc38-b2db59495be5")
+                    .id("2831d16e-8d76-4e41-862c-d4d9cb200e27")
                     .isSecret(true)
                     .metadata(List.of())
                     .name("CLAMO_TOLLO")
-                    .updatedAt(OffsetDateTime.parse("2025-08-16T00:37:19.619Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-16T18:48:06.195Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -277,7 +277,7 @@ public class Application {
 
 ## createComputeInstance
 
-Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Returns the created ComputeInstance.
+Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeInstance.
 
 ### Example Usage
 
@@ -321,7 +321,7 @@ public class Application {
                             .build()))
                     .gpuCount(0d)
                     .hasInternetAccess(true)
-                    .id("c1a70ae6-9660-49b3-ac5e-1197368c38f9")
+                    .id("41170d8f-cd94-4800-803d-f8d5f41944b4")
                     .image("ubuntu:24.04")
                     .market(Market.SPOT)
                     .memoryMb(2048d)
@@ -336,11 +336,11 @@ public class Application {
                         .port(22d)
                         .username("root")
                         .build())
-                    .startedAt(OffsetDateTime.parse("2025-04-28T06:56:13.288Z"))
+                    .startedAt(OffsetDateTime.parse("2025-04-28T21:43:19.077Z"))
                     .status(ComputeInstanceStatus.ERROR)
                     .statusReason("Alioqui reiciendis arca.")
                     .type(ComputeInstanceType.BAREMETAL)
-                    .updatedAt(OffsetDateTime.parse("2025-07-24T19:57:11.716Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-07-25T12:07:27.917Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -374,7 +374,7 @@ public class Application {
 
 ## createComputeKey
 
-Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Returns the created ComputeKey.
+Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeKey.
 
 ### Example Usage
 
@@ -403,11 +403,11 @@ public class Application {
         CreateComputeKeyRequest req = CreateComputeKeyRequest.builder()
                 .computeKey(ComputeKey.builder()
                     .createdAt(OffsetDateTime.parse("2023-08-19T14:31:46.492Z"))
-                    .id("976762c9-71b8-4e65-89af-d8d63a2c9359")
+                    .id("a2e45a30-9ff0-45d6-875f-f878feeca4fc")
                     .metadata(List.of())
                     .name("huels-secret")
                     .type(ComputeKeyType.SECRET)
-                    .updatedAt(OffsetDateTime.parse("2024-10-27T16:57:54.329Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-10-28T01:38:41.522Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -441,7 +441,7 @@ public class Application {
 
 ## createComputeService
 
-Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Returns the created ComputeService.
+Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeService.
 
 ### Example Usage
 
@@ -472,7 +472,7 @@ public class Application {
                     .branch("main")
                     .buildCommand("npm run build")
                     .createdAt(OffsetDateTime.parse("2023-10-04T02:06:29.391Z"))
-                    .id("338c54b7-dc2c-4e19-9a77-83dfa67a4f7a")
+                    .id("3a686003-1923-4e00-bdfa-18c631f7bbad")
                     .instanceCount(6d)
                     .maxInstanceCount(6d)
                     .metadata(List.of())
@@ -483,7 +483,7 @@ public class Application {
                     .runtime("python")
                     .status(ComputeServiceStatus.SUSPENDED)
                     .type(ComputeServiceType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2025-05-03T06:15:13.850Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-05-03T18:12:54.157Z"))
                     .url("https://infatuated-operating.warlike-publication.name")
                     .build())
                 .connectionId("<id>")
@@ -518,7 +518,7 @@ public class Application {
 
 ## createComputeSnapshot
 
-Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Returns the created ComputeSnapshot.
+Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeSnapshot.
 
 ### Example Usage
 
@@ -547,13 +547,13 @@ public class Application {
         CreateComputeSnapshotRequest req = CreateComputeSnapshotRequest.builder()
                 .computeSnapshot(ComputeSnapshot.builder()
                     .createdAt(OffsetDateTime.parse("2021-09-24T14:40:06.110Z"))
-                    .id("fe4e40ab-c5f6-4abb-89a2-b4a9bda14997")
+                    .id("8c0da5b9-e072-43dd-a504-104d13b1e402")
                     .metadata(List.of())
                     .name("snap-cito")
                     .sizeMb(169984d)
                     .status(ComputeSnapshotStatus.DELETING)
                     .type(ComputeSnapshotType.DISK)
-                    .updatedAt(OffsetDateTime.parse("2026-05-21T11:15:00.322Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-22T08:50:28.625Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -587,7 +587,7 @@ public class Application {
 
 ## createComputeTemplate
 
-Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Returns the created ComputeTemplate.
+Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeTemplate.
 
 ### Example Usage
 
@@ -621,17 +621,17 @@ public class Application {
                     .dockerfile("FROM ubuntu:24.04\nRUN apt-get update")
                     .gpuCount(2d)
                     .gpuModel(ComputeTemplateGpuModel.NVIDIA_GH200)
-                    .id("5c34c3e6-5de5-4deb-8fad-e239f18dd364")
+                    .id("09a8a2f5-4b71-49ad-b326-6aff52244b67")
                     .image("jaunty-tarragon/demum:5.2")
                     .isPublic(false)
-                    .lastUsedAt(OffsetDateTime.parse("2026-05-11T15:41:59.359Z"))
+                    .lastUsedAt(OffsetDateTime.parse("2026-05-12T12:07:45.791Z"))
                     .memoryMb(8192d)
                     .metadata(List.of())
                     .name("online-matrix")
                     .ports(List.of(
                         8080d))
                     .status(ComputeTemplateStatus.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2025-03-16T01:05:52.168Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-03-16T14:11:15.459Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -665,7 +665,7 @@ public class Application {
 
 ## createComputeVolume
 
-Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Returns the created ComputeVolume.
+Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeVolume.
 
 ### Example Usage
 
@@ -694,14 +694,14 @@ public class Application {
         CreateComputeVolumeRequest req = CreateComputeVolumeRequest.builder()
                 .computeVolume(ComputeVolume.builder()
                     .createdAt(OffsetDateTime.parse("2022-11-15T15:12:48.055Z"))
-                    .id("e3005657-21c6-4a59-8d7d-11b11b5d7942")
+                    .id("9086e711-06c4-461f-8d36-4307069bdf3b")
                     .instanceIds(List.of())
                     .metadata(List.of())
                     .name("vol-accommodo")
                     .sizeMb(1024000d)
                     .status(ComputeVolumeStatus.OTHER)
                     .type(ComputeVolumeType.HIGH_PERFORMANCE)
-                    .updatedAt(OffsetDateTime.parse("2024-02-28T03:13:19.845Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-02-28T10:51:03.687Z"))
                     .usedMb(524986d)
                     .build())
                 .connectionId("<id>")
@@ -2058,7 +2058,7 @@ public class Application {
 
 ## patchComputeDeployment
 
-Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2091,13 +2091,13 @@ public class Application {
                     .commitMessage("transmit auxiliary microchip")
                     .createdAt(OffsetDateTime.parse("2022-06-07T03:52:04.613Z"))
                     .environment(Environment.PREVIEW)
-                    .finishedAt(OffsetDateTime.parse("2025-10-11T10:37:18.360Z"))
-                    .id("ce2432d1-334d-44b2-a6a8-524b1a998c6f")
+                    .finishedAt(OffsetDateTime.parse("2025-10-12T04:32:40.031Z"))
+                    .id("02b00e8d-a024-43d3-96d8-79ceda283212")
                     .metadata(List.of())
-                    .startedAt(OffsetDateTime.parse("2025-05-17T23:54:58.008Z"))
+                    .startedAt(OffsetDateTime.parse("2025-05-18T15:41:29.098Z"))
                     .status(ComputeDeploymentStatus.LIVE)
                     .trigger(Trigger.API)
-                    .updatedAt(OffsetDateTime.parse("2026-04-19T05:06:37.156Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-20T01:48:56.406Z"))
                     .url("https://dismal-creature.info")
                     .build())
                 .connectionId("<id>")
@@ -2133,7 +2133,7 @@ public class Application {
 
 ## patchComputeDomain
 
-Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2162,12 +2162,12 @@ public class Application {
         PatchComputeDomainRequest req = PatchComputeDomainRequest.builder()
                 .computeDomain(ComputeDomain.builder()
                     .createdAt(OffsetDateTime.parse("2019-11-22T16:38:26.009Z"))
-                    .id("94b3b396-9539-47d1-8cda-ebcb3fb0d954")
+                    .id("e8f93526-817f-47b1-a7cb-51773b114c32")
                     .isPrimary(false)
                     .metadata(List.of())
                     .name("steel-hovercraft.humiliating-lender.com")
                     .status(ComputeDomainStatus.PENDING)
-                    .updatedAt(OffsetDateTime.parse("2023-12-06T17:50:15.859Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-12-07T07:41:53.984Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2202,7 +2202,7 @@ public class Application {
 
 ## patchComputeEnvvar
 
-Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2233,11 +2233,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-08-16T07:52:27.306Z"))
                     .environments(List.of(
                         PropertyComputeEnvvarEnvironments.PREVIEW))
-                    .id("eeb217be-e0b2-4243-98ce-fba500a15b82")
+                    .id("171f9edd-cbb6-4b1f-b263-9ac8ff602c17")
                     .isSecret(true)
                     .metadata(List.of())
                     .name("CLAMO_TOLLO")
-                    .updatedAt(OffsetDateTime.parse("2025-08-16T00:37:19.623Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-16T18:48:06.198Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2272,7 +2272,7 @@ public class Application {
 
 ## patchComputeInstance
 
-Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2316,7 +2316,7 @@ public class Application {
                             .build()))
                     .gpuCount(0d)
                     .hasInternetAccess(true)
-                    .id("36ea7031-bbe1-4dbe-a18e-d99de0f5717e")
+                    .id("ee26acad-e3ec-476a-a040-a2c98ebce25f")
                     .image("ubuntu:24.04")
                     .market(Market.SPOT)
                     .memoryMb(2048d)
@@ -2331,11 +2331,11 @@ public class Application {
                         .port(22d)
                         .username("root")
                         .build())
-                    .startedAt(OffsetDateTime.parse("2025-04-28T06:56:13.300Z"))
+                    .startedAt(OffsetDateTime.parse("2025-04-28T21:43:19.087Z"))
                     .status(ComputeInstanceStatus.ERROR)
                     .statusReason("Alioqui reiciendis arca.")
                     .type(ComputeInstanceType.BAREMETAL)
-                    .updatedAt(OffsetDateTime.parse("2025-07-24T19:57:11.730Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-07-25T12:07:27.928Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2370,7 +2370,7 @@ public class Application {
 
 ## patchComputeKey
 
-Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2399,11 +2399,11 @@ public class Application {
         PatchComputeKeyRequest req = PatchComputeKeyRequest.builder()
                 .computeKey(ComputeKey.builder()
                     .createdAt(OffsetDateTime.parse("2023-08-19T14:31:46.492Z"))
-                    .id("f3eeb111-b866-4df9-a5e8-1827728835f0")
+                    .id("d0c04b69-bbaa-44b0-afeb-0b31f8e2f696")
                     .metadata(List.of())
                     .name("huels-secret")
                     .type(ComputeKeyType.SECRET)
-                    .updatedAt(OffsetDateTime.parse("2024-10-27T16:57:54.331Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-10-28T01:38:41.524Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2438,7 +2438,7 @@ public class Application {
 
 ## patchComputeService
 
-Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2469,7 +2469,7 @@ public class Application {
                     .branch("main")
                     .buildCommand("npm run build")
                     .createdAt(OffsetDateTime.parse("2023-10-04T02:06:29.391Z"))
-                    .id("2f84ee55-353a-497c-b5ec-db90727a9e2c")
+                    .id("7227b4a0-80df-448c-85c2-a764df16a4cd")
                     .instanceCount(6d)
                     .maxInstanceCount(6d)
                     .metadata(List.of())
@@ -2480,7 +2480,7 @@ public class Application {
                     .runtime("python")
                     .status(ComputeServiceStatus.SUSPENDED)
                     .type(ComputeServiceType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2025-05-03T06:15:13.856Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-05-03T18:12:54.162Z"))
                     .url("https://infatuated-operating.warlike-publication.name")
                     .build())
                 .connectionId("<id>")
@@ -2516,7 +2516,7 @@ public class Application {
 
 ## patchComputeSnapshot
 
-Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2545,13 +2545,13 @@ public class Application {
         PatchComputeSnapshotRequest req = PatchComputeSnapshotRequest.builder()
                 .computeSnapshot(ComputeSnapshot.builder()
                     .createdAt(OffsetDateTime.parse("2021-09-24T14:40:06.110Z"))
-                    .id("6bb8a6fd-5111-4d68-8bc2-2ad6fbec253f")
+                    .id("0e300904-c586-4894-be5a-dd6b351886d0")
                     .metadata(List.of())
                     .name("snap-cito")
                     .sizeMb(169984d)
                     .status(ComputeSnapshotStatus.DELETING)
                     .type(ComputeSnapshotType.DISK)
-                    .updatedAt(OffsetDateTime.parse("2026-05-21T11:15:00.333Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-22T08:50:28.629Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2586,7 +2586,7 @@ public class Application {
 
 ## patchComputeTemplate
 
-Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2620,17 +2620,17 @@ public class Application {
                     .dockerfile("FROM ubuntu:24.04\nRUN apt-get update")
                     .gpuCount(2d)
                     .gpuModel(ComputeTemplateGpuModel.NVIDIA_GH200)
-                    .id("7b8710c0-7843-4a40-8f14-f8b93654566d")
+                    .id("9fce7058-17a6-49af-baa9-c864657c5828")
                     .image("jaunty-tarragon/demum:5.2")
                     .isPublic(false)
-                    .lastUsedAt(OffsetDateTime.parse("2026-05-11T15:41:59.369Z"))
+                    .lastUsedAt(OffsetDateTime.parse("2026-05-12T12:07:45.798Z"))
                     .memoryMb(8192d)
                     .metadata(List.of())
                     .name("online-matrix")
                     .ports(List.of(
                         8080d))
                     .status(ComputeTemplateStatus.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2025-03-16T01:05:52.175Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-03-16T14:11:15.463Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2665,7 +2665,7 @@ public class Application {
 
 ## patchComputeVolume
 
-Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2694,14 +2694,14 @@ public class Application {
         PatchComputeVolumeRequest req = PatchComputeVolumeRequest.builder()
                 .computeVolume(ComputeVolume.builder()
                     .createdAt(OffsetDateTime.parse("2022-11-15T15:12:48.055Z"))
-                    .id("b162d139-133f-4f84-a6b2-a76e0b8adc88")
+                    .id("763a758a-6346-4936-801b-23711bad3b9c")
                     .instanceIds(List.of())
                     .metadata(List.of())
                     .name("vol-accommodo")
                     .sizeMb(1024000d)
                     .status(ComputeVolumeStatus.OTHER)
                     .type(ComputeVolumeType.HIGH_PERFORMANCE)
-                    .updatedAt(OffsetDateTime.parse("2024-02-28T03:13:19.847Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-02-28T10:51:03.688Z"))
                     .usedMb(524986d)
                     .build())
                 .connectionId("<id>")
@@ -3241,7 +3241,7 @@ public class Application {
 
 ## updateComputeDeployment
 
-Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3274,13 +3274,13 @@ public class Application {
                     .commitMessage("transmit auxiliary microchip")
                     .createdAt(OffsetDateTime.parse("2022-06-07T03:52:04.613Z"))
                     .environment(Environment.PREVIEW)
-                    .finishedAt(OffsetDateTime.parse("2025-10-11T10:37:18.360Z"))
-                    .id("ce2432d1-334d-44b2-a6a8-524b1a998c6f")
+                    .finishedAt(OffsetDateTime.parse("2025-10-12T04:32:40.031Z"))
+                    .id("02b00e8d-a024-43d3-96d8-79ceda283212")
                     .metadata(List.of())
-                    .startedAt(OffsetDateTime.parse("2025-05-17T23:54:58.008Z"))
+                    .startedAt(OffsetDateTime.parse("2025-05-18T15:41:29.098Z"))
                     .status(ComputeDeploymentStatus.LIVE)
                     .trigger(Trigger.API)
-                    .updatedAt(OffsetDateTime.parse("2026-04-19T05:06:37.156Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-20T01:48:56.406Z"))
                     .url("https://dismal-creature.info")
                     .build())
                 .connectionId("<id>")
@@ -3316,7 +3316,7 @@ public class Application {
 
 ## updateComputeDomain
 
-Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3345,12 +3345,12 @@ public class Application {
         UpdateComputeDomainRequest req = UpdateComputeDomainRequest.builder()
                 .computeDomain(ComputeDomain.builder()
                     .createdAt(OffsetDateTime.parse("2019-11-22T16:38:26.009Z"))
-                    .id("94b3b396-9539-47d1-8cda-ebcb3fb0d954")
+                    .id("e8f93526-817f-47b1-a7cb-51773b114c32")
                     .isPrimary(false)
                     .metadata(List.of())
                     .name("steel-hovercraft.humiliating-lender.com")
                     .status(ComputeDomainStatus.PENDING)
-                    .updatedAt(OffsetDateTime.parse("2023-12-06T17:50:15.859Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-12-07T07:41:53.984Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3385,7 +3385,7 @@ public class Application {
 
 ## updateComputeEnvvar
 
-Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3416,11 +3416,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-08-16T07:52:27.306Z"))
                     .environments(List.of(
                         PropertyComputeEnvvarEnvironments.PREVIEW))
-                    .id("eeb217be-e0b2-4243-98ce-fba500a15b82")
+                    .id("171f9edd-cbb6-4b1f-b263-9ac8ff602c17")
                     .isSecret(true)
                     .metadata(List.of())
                     .name("CLAMO_TOLLO")
-                    .updatedAt(OffsetDateTime.parse("2025-08-16T00:37:19.623Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-16T18:48:06.198Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3455,7 +3455,7 @@ public class Application {
 
 ## updateComputeInstance
 
-Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3499,7 +3499,7 @@ public class Application {
                             .build()))
                     .gpuCount(0d)
                     .hasInternetAccess(true)
-                    .id("36ea7031-bbe1-4dbe-a18e-d99de0f5717e")
+                    .id("ee26acad-e3ec-476a-a040-a2c98ebce25f")
                     .image("ubuntu:24.04")
                     .market(Market.SPOT)
                     .memoryMb(2048d)
@@ -3514,11 +3514,11 @@ public class Application {
                         .port(22d)
                         .username("root")
                         .build())
-                    .startedAt(OffsetDateTime.parse("2025-04-28T06:56:13.300Z"))
+                    .startedAt(OffsetDateTime.parse("2025-04-28T21:43:19.087Z"))
                     .status(ComputeInstanceStatus.ERROR)
                     .statusReason("Alioqui reiciendis arca.")
                     .type(ComputeInstanceType.BAREMETAL)
-                    .updatedAt(OffsetDateTime.parse("2025-07-24T19:57:11.730Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-07-25T12:07:27.928Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3553,7 +3553,7 @@ public class Application {
 
 ## updateComputeKey
 
-Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3582,11 +3582,11 @@ public class Application {
         UpdateComputeKeyRequest req = UpdateComputeKeyRequest.builder()
                 .computeKey(ComputeKey.builder()
                     .createdAt(OffsetDateTime.parse("2023-08-19T14:31:46.492Z"))
-                    .id("f3eeb111-b866-4df9-a5e8-1827728835f0")
+                    .id("d0c04b69-bbaa-44b0-afeb-0b31f8e2f696")
                     .metadata(List.of())
                     .name("huels-secret")
                     .type(ComputeKeyType.SECRET)
-                    .updatedAt(OffsetDateTime.parse("2024-10-27T16:57:54.331Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-10-28T01:38:41.524Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3621,7 +3621,7 @@ public class Application {
 
 ## updateComputeService
 
-Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3652,7 +3652,7 @@ public class Application {
                     .branch("main")
                     .buildCommand("npm run build")
                     .createdAt(OffsetDateTime.parse("2023-10-04T02:06:29.391Z"))
-                    .id("2f84ee55-353a-497c-b5ec-db90727a9e2c")
+                    .id("7227b4a0-80df-448c-85c2-a764df16a4cd")
                     .instanceCount(6d)
                     .maxInstanceCount(6d)
                     .metadata(List.of())
@@ -3663,7 +3663,7 @@ public class Application {
                     .runtime("python")
                     .status(ComputeServiceStatus.SUSPENDED)
                     .type(ComputeServiceType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2025-05-03T06:15:13.856Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-05-03T18:12:54.162Z"))
                     .url("https://infatuated-operating.warlike-publication.name")
                     .build())
                 .connectionId("<id>")
@@ -3699,7 +3699,7 @@ public class Application {
 
 ## updateComputeSnapshot
 
-Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3728,13 +3728,13 @@ public class Application {
         UpdateComputeSnapshotRequest req = UpdateComputeSnapshotRequest.builder()
                 .computeSnapshot(ComputeSnapshot.builder()
                     .createdAt(OffsetDateTime.parse("2021-09-24T14:40:06.110Z"))
-                    .id("6bb8a6fd-5111-4d68-8bc2-2ad6fbec253f")
+                    .id("0e300904-c586-4894-be5a-dd6b351886d0")
                     .metadata(List.of())
                     .name("snap-cito")
                     .sizeMb(169984d)
                     .status(ComputeSnapshotStatus.DELETING)
                     .type(ComputeSnapshotType.DISK)
-                    .updatedAt(OffsetDateTime.parse("2026-05-21T11:15:00.333Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-05-22T08:50:28.629Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3769,7 +3769,7 @@ public class Application {
 
 ## updateComputeTemplate
 
-Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3803,17 +3803,17 @@ public class Application {
                     .dockerfile("FROM ubuntu:24.04\nRUN apt-get update")
                     .gpuCount(2d)
                     .gpuModel(ComputeTemplateGpuModel.NVIDIA_GH200)
-                    .id("7b8710c0-7843-4a40-8f14-f8b93654566d")
+                    .id("9fce7058-17a6-49af-baa9-c864657c5828")
                     .image("jaunty-tarragon/demum:5.2")
                     .isPublic(false)
-                    .lastUsedAt(OffsetDateTime.parse("2026-05-11T15:41:59.369Z"))
+                    .lastUsedAt(OffsetDateTime.parse("2026-05-12T12:07:45.798Z"))
                     .memoryMb(8192d)
                     .metadata(List.of())
                     .name("online-matrix")
                     .ports(List.of(
                         8080d))
                     .status(ComputeTemplateStatus.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2025-03-16T01:05:52.175Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-03-16T14:11:15.463Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -3848,7 +3848,7 @@ public class Application {
 
 ## updateComputeVolume
 
-Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3877,14 +3877,14 @@ public class Application {
         UpdateComputeVolumeRequest req = UpdateComputeVolumeRequest.builder()
                 .computeVolume(ComputeVolume.builder()
                     .createdAt(OffsetDateTime.parse("2022-11-15T15:12:48.055Z"))
-                    .id("b162d139-133f-4f84-a6b2-a76e0b8adc88")
+                    .id("763a758a-6346-4936-801b-23711bad3b9c")
                     .instanceIds(List.of())
                     .metadata(List.of())
                     .name("vol-accommodo")
                     .sizeMb(1024000d)
                     .status(ComputeVolumeStatus.OTHER)
                     .type(ComputeVolumeType.HIGH_PERFORMANCE)
-                    .updatedAt(OffsetDateTime.parse("2024-02-28T03:13:19.847Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-02-28T10:51:03.688Z"))
                     .usedMb(524986d)
                     .build())
                 .connectionId("<id>")

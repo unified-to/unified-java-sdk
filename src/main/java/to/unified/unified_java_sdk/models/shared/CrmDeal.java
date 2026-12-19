@@ -45,12 +45,16 @@ public class CrmDeal {
     @JsonProperty("closing_at")
     private OffsetDateTime closingAt;
 
-
+    /**
+     * IDs of the companies associated with this deal
+     */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("company_ids")
     private List<String> companyIds;
 
-
+    /**
+     * IDs of the contacts associated with this deal
+     */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("contact_ids")
     private List<String> contactIds;
@@ -69,7 +73,9 @@ public class CrmDeal {
     @JsonProperty("currency")
     private String currency;
 
-
+    /**
+     * A free-text description of this deal
+     */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("description")
     private String description;
@@ -81,7 +87,9 @@ public class CrmDeal {
     @JsonProperty("id")
     private String id;
 
-
+    /**
+     * Why the deal was lost
+     */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("lost_reason")
     private String lostReason;
@@ -98,12 +106,18 @@ public class CrmDeal {
     @JsonProperty("name")
     private String name;
 
-
+    /**
+     * The pipelines this deal is in (usually one; several where the integration supports it). Integrations
+     * without pipelines return a single pipeline with id `default` that holds their stages. Empty when the
+     * integration has no stages.
+     */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("pipelines")
     private List<CrmReference> pipelines;
 
-
+    /**
+     * The likelihood of winning the deal, as a percentage (0-100)
+     */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("probability")
     private Double probability;
@@ -122,12 +136,18 @@ public class CrmDeal {
     @JsonProperty("source")
     private String source;
 
-
+    /**
+     * The deal's current stages: one per pipeline in `pipelines` (usually one). Each stage `id` is one of
+     * its pipeline's `stages` ids (see crm_pipeline). To move the deal, update `stages` with the target
+     * stage `id`.
+     */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("stages")
     private List<CrmReference> stages;
 
-
+    /**
+     * Tags (labels) on this deal
+     */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("tags")
     private List<String> tags;
@@ -140,7 +160,7 @@ public class CrmDeal {
     private OffsetDateTime updatedAt;
 
     /**
-     * (reference to HrisEmployee)
+     * The ID of the user who owns this deal (reference to HrisEmployee)
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("user_id")
@@ -153,7 +173,9 @@ public class CrmDeal {
     @JsonProperty("vehicle_ids")
     private List<String> vehicleIds;
 
-
+    /**
+     * Why the deal was won
+     */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("won_reason")
     private String wonReason;
@@ -238,10 +260,16 @@ public class CrmDeal {
         return Optional.ofNullable(this.closingAt);
     }
 
+    /**
+     * IDs of the companies associated with this deal
+     */
     public Optional<List<String>> companyIds() {
         return Optional.ofNullable(this.companyIds);
     }
 
+    /**
+     * IDs of the contacts associated with this deal
+     */
     public Optional<List<String>> contactIds() {
         return Optional.ofNullable(this.contactIds);
     }
@@ -260,6 +288,9 @@ public class CrmDeal {
         return Optional.ofNullable(this.currency);
     }
 
+    /**
+     * A free-text description of this deal
+     */
     public Optional<String> description() {
         return Optional.ofNullable(this.description);
     }
@@ -271,6 +302,9 @@ public class CrmDeal {
         return Optional.ofNullable(this.id);
     }
 
+    /**
+     * Why the deal was lost
+     */
     public Optional<String> lostReason() {
         return Optional.ofNullable(this.lostReason);
     }
@@ -286,10 +320,18 @@ public class CrmDeal {
         return Optional.ofNullable(this.name);
     }
 
+    /**
+     * The pipelines this deal is in (usually one; several where the integration supports it). Integrations
+     * without pipelines return a single pipeline with id `default` that holds their stages. Empty when the
+     * integration has no stages.
+     */
     public Optional<List<CrmReference>> pipelines() {
         return Optional.ofNullable(this.pipelines);
     }
 
+    /**
+     * The likelihood of winning the deal, as a percentage (0-100)
+     */
     public Optional<Double> probability() {
         return Optional.ofNullable(this.probability);
     }
@@ -308,10 +350,18 @@ public class CrmDeal {
         return Optional.ofNullable(this.source);
     }
 
+    /**
+     * The deal's current stages: one per pipeline in `pipelines` (usually one). Each stage `id` is one of
+     * its pipeline's `stages` ids (see crm_pipeline). To move the deal, update `stages` with the target
+     * stage `id`.
+     */
     public Optional<List<CrmReference>> stages() {
         return Optional.ofNullable(this.stages);
     }
 
+    /**
+     * Tags (labels) on this deal
+     */
     public Optional<List<String>> tags() {
         return Optional.ofNullable(this.tags);
     }
@@ -324,7 +374,7 @@ public class CrmDeal {
     }
 
     /**
-     * (reference to HrisEmployee)
+     * The ID of the user who owns this deal (reference to HrisEmployee)
      */
     public Optional<String> userId() {
         return Optional.ofNullable(this.userId);
@@ -337,6 +387,9 @@ public class CrmDeal {
         return Optional.ofNullable(this.vehicleIds);
     }
 
+    /**
+     * Why the deal was won
+     */
     public Optional<String> wonReason() {
         return Optional.ofNullable(this.wonReason);
     }
@@ -373,12 +426,18 @@ public class CrmDeal {
     }
 
 
+    /**
+     * IDs of the companies associated with this deal
+     */
     public CrmDeal withCompanyIds(@Nullable List<String> companyIds) {
         this.companyIds = companyIds;
         return this;
     }
 
 
+    /**
+     * IDs of the contacts associated with this deal
+     */
     public CrmDeal withContactIds(@Nullable List<String> contactIds) {
         this.contactIds = contactIds;
         return this;
@@ -403,6 +462,9 @@ public class CrmDeal {
     }
 
 
+    /**
+     * A free-text description of this deal
+     */
     public CrmDeal withDescription(@Nullable String description) {
         this.description = description;
         return this;
@@ -418,6 +480,9 @@ public class CrmDeal {
     }
 
 
+    /**
+     * Why the deal was lost
+     */
     public CrmDeal withLostReason(@Nullable String lostReason) {
         this.lostReason = lostReason;
         return this;
@@ -439,12 +504,20 @@ public class CrmDeal {
     }
 
 
+    /**
+     * The pipelines this deal is in (usually one; several where the integration supports it). Integrations
+     * without pipelines return a single pipeline with id `default` that holds their stages. Empty when the
+     * integration has no stages.
+     */
     public CrmDeal withPipelines(@Nullable List<CrmReference> pipelines) {
         this.pipelines = pipelines;
         return this;
     }
 
 
+    /**
+     * The likelihood of winning the deal, as a percentage (0-100)
+     */
     public CrmDeal withProbability(@Nullable Double probability) {
         this.probability = probability;
         return this;
@@ -469,12 +542,20 @@ public class CrmDeal {
     }
 
 
+    /**
+     * The deal's current stages: one per pipeline in `pipelines` (usually one). Each stage `id` is one of
+     * its pipeline's `stages` ids (see crm_pipeline). To move the deal, update `stages` with the target
+     * stage `id`.
+     */
     public CrmDeal withStages(@Nullable List<CrmReference> stages) {
         this.stages = stages;
         return this;
     }
 
 
+    /**
+     * Tags (labels) on this deal
+     */
     public CrmDeal withTags(@Nullable List<String> tags) {
         this.tags = tags;
         return this;
@@ -491,7 +572,7 @@ public class CrmDeal {
 
 
     /**
-     * (reference to HrisEmployee)
+     * The ID of the user who owns this deal (reference to HrisEmployee)
      */
     public CrmDeal withUserId(@Nullable String userId) {
         this.userId = userId;
@@ -508,6 +589,9 @@ public class CrmDeal {
     }
 
 
+    /**
+     * Why the deal was won
+     */
     public CrmDeal withWonReason(@Nullable String wonReason) {
         this.wonReason = wonReason;
         return this;
@@ -663,11 +747,17 @@ public class CrmDeal {
             return this;
         }
 
+        /**
+         * IDs of the companies associated with this deal
+         */
         public Builder companyIds(@Nullable List<String> companyIds) {
             this.companyIds = companyIds;
             return this;
         }
 
+        /**
+         * IDs of the contacts associated with this deal
+         */
         public Builder contactIds(@Nullable List<String> contactIds) {
             this.contactIds = contactIds;
             return this;
@@ -689,6 +779,9 @@ public class CrmDeal {
             return this;
         }
 
+        /**
+         * A free-text description of this deal
+         */
         public Builder description(@Nullable String description) {
             this.description = description;
             return this;
@@ -702,6 +795,9 @@ public class CrmDeal {
             return this;
         }
 
+        /**
+         * Why the deal was lost
+         */
         public Builder lostReason(@Nullable String lostReason) {
             this.lostReason = lostReason;
             return this;
@@ -720,11 +816,19 @@ public class CrmDeal {
             return this;
         }
 
+        /**
+         * The pipelines this deal is in (usually one; several where the integration supports it). Integrations
+         * without pipelines return a single pipeline with id `default` that holds their stages. Empty when the
+         * integration has no stages.
+         */
         public Builder pipelines(@Nullable List<CrmReference> pipelines) {
             this.pipelines = pipelines;
             return this;
         }
 
+        /**
+         * The likelihood of winning the deal, as a percentage (0-100)
+         */
         public Builder probability(@Nullable Double probability) {
             this.probability = probability;
             return this;
@@ -746,11 +850,19 @@ public class CrmDeal {
             return this;
         }
 
+        /**
+         * The deal's current stages: one per pipeline in `pipelines` (usually one). Each stage `id` is one of
+         * its pipeline's `stages` ids (see crm_pipeline). To move the deal, update `stages` with the target
+         * stage `id`.
+         */
         public Builder stages(@Nullable List<CrmReference> stages) {
             this.stages = stages;
             return this;
         }
 
+        /**
+         * Tags (labels) on this deal
+         */
         public Builder tags(@Nullable List<String> tags) {
             this.tags = tags;
             return this;
@@ -765,7 +877,7 @@ public class CrmDeal {
         }
 
         /**
-         * (reference to HrisEmployee)
+         * The ID of the user who owns this deal (reference to HrisEmployee)
          */
         public Builder userId(@Nullable String userId) {
             this.userId = userId;
@@ -780,6 +892,9 @@ public class CrmDeal {
             return this;
         }
 
+        /**
+         * Why the deal was won
+         */
         public Builder wonReason(@Nullable String wonReason) {
             this.wonReason = wonReason;
             return this;

@@ -8,7 +8,7 @@
 
 ## createAdsAudiencemember
 
-Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Returns the created AdsAudiencemember.
+Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudiencemember.
 
 ### Example Usage
 
@@ -38,7 +38,7 @@ public class Application {
                 .adsAudiencemember(AdsAudiencemember.builder()
                     .action(Action.ADD)
                     .createdAt(OffsetDateTime.parse("2021-05-06T13:32:24.653Z"))
-                    .id("e8c4c509-0d9a-4221-8642-eb9ee176aaab")
+                    .id("18bcc98d-42d0-4db0-9f41-79cff24fa4ff")
                     .isHashed(false)
                     .memberCount(4d)
                     .members(List.of(
@@ -87,7 +87,7 @@ public class Application {
                             .postalCode("23737")
                             .build()))
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2025-07-05T12:59:52.031Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-07-06T06:59:19.052Z"))
                     .build())
                 .connectionId("<id>")
                 .build();

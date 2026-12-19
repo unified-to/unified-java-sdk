@@ -13,7 +13,7 @@
 
 ## createHrisDeduction
 
-Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Returns the created HrisDeduction.
+Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDeduction.
 
 ### Example Usage
 
@@ -48,15 +48,15 @@ public class Application {
                     .employerType(EmployerType.PERCENTAGE)
                     .frequency(HrisDeductionFrequency.ONE_TIME)
                     .garnishmentType(GarnishmentType.CHILD_SUPPORT)
-                    .id("1125001c-df42-4c0f-8d44-e43703df019a")
+                    .id("1bdf3773-9d31-44fa-aacb-f9c2baa18b1c")
                     .isActive(true)
                     .loanIdentifier("9M6VMN15")
                     .maxAmount(21794d)
                     .metadata(List.of())
                     .notes("Tepidus colligo.")
-                    .startAt(OffsetDateTime.parse("2025-04-28T10:48:33.426Z"))
+                    .startAt(OffsetDateTime.parse("2025-04-29T05:17:00.235Z"))
                     .type(HrisDeductionType.FIXED)
-                    .updatedAt(OffsetDateTime.parse("2024-04-26T22:49:30.346Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-04-27T13:45:11.363Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -205,7 +205,7 @@ public class Application {
 
 ## patchHrisDeduction
 
-Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -240,15 +240,15 @@ public class Application {
                     .employerType(EmployerType.PERCENTAGE)
                     .frequency(HrisDeductionFrequency.ONE_TIME)
                     .garnishmentType(GarnishmentType.CHILD_SUPPORT)
-                    .id("e7d1a4b4-9ed0-4097-8384-1f286f3bcdcc")
+                    .id("21ecb9e5-968b-48f1-8a7d-b120dae09511")
                     .isActive(true)
                     .loanIdentifier("9M6VMN15")
                     .maxAmount(21794d)
                     .metadata(List.of())
                     .notes("Tepidus colligo.")
-                    .startAt(OffsetDateTime.parse("2025-04-28T10:48:33.432Z"))
+                    .startAt(OffsetDateTime.parse("2025-04-29T05:17:00.241Z"))
                     .type(HrisDeductionType.FIXED)
-                    .updatedAt(OffsetDateTime.parse("2024-04-26T22:49:30.351Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-04-27T13:45:11.368Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -339,7 +339,7 @@ public class Application {
 
 ## updateHrisDeduction
 
-Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -374,15 +374,15 @@ public class Application {
                     .employerType(EmployerType.PERCENTAGE)
                     .frequency(HrisDeductionFrequency.ONE_TIME)
                     .garnishmentType(GarnishmentType.CHILD_SUPPORT)
-                    .id("e7d1a4b4-9ed0-4097-8384-1f286f3bcdcc")
+                    .id("21ecb9e5-968b-48f1-8a7d-b120dae09511")
                     .isActive(true)
                     .loanIdentifier("9M6VMN15")
                     .maxAmount(21794d)
                     .metadata(List.of())
                     .notes("Tepidus colligo.")
-                    .startAt(OffsetDateTime.parse("2025-04-28T10:48:33.432Z"))
+                    .startAt(OffsetDateTime.parse("2025-04-29T05:17:00.241Z"))
                     .type(HrisDeductionType.FIXED)
-                    .updatedAt(OffsetDateTime.parse("2024-04-26T22:49:30.351Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-04-27T13:45:11.368Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

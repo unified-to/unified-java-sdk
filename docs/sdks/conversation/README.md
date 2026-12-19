@@ -10,7 +10,7 @@
 
 ## createPropertyConversation
 
-Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Returns the created PropertyConversation.
+Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyConversation.
 
 ### Example Usage
 
@@ -40,13 +40,13 @@ public class Application {
                 .propertyConversation(PropertyConversation.builder()
                     .createdAt(OffsetDateTime.parse("2022-06-20T00:02:46.530Z"))
                     .guestName("Maida Funk")
-                    .id("82059d15-84d7-436c-a86b-6c38c4d51453")
+                    .id("a836e1f8-7cf9-4e30-9a38-0be381fd83be")
                     .isUnread(false)
                     .messages(List.of(
                         PropertyMessage.builder()
                             .attachments(List.of())
-                            .createdAt(OffsetDateTime.parse("2025-05-24T06:44:13.819Z"))
-                            .id("e8eff439-fd71-4413-af67-d383ee3fbebe")
+                            .createdAt(OffsetDateTime.parse("2025-05-24T22:32:20.172Z"))
+                            .id("6aa4f459-3129-4fb5-a542-14dc0ade3cc8")
                             .isAutomatic(false)
                             .message("Sophismata admitto colo.")
                             .senderName("Maida Funk")
@@ -54,15 +54,15 @@ public class Application {
                             .build(),
                         PropertyMessage.builder()
                             .attachments(List.of())
-                            .createdAt(OffsetDateTime.parse("2026-06-18T04:06:23.503Z"))
-                            .id("27248702-c486-4adb-8a0e-d3554dbee254")
+                            .createdAt(OffsetDateTime.parse("2026-06-19T01:40:12.288Z"))
+                            .id("8e692320-397a-4684-83a6-8eaa0d8a325a")
                             .message("Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.")
                             .senderName("Alysson Sanford")
                             .senderType(SenderType.HOST)
                             .build()))
                     .metadata(List.of())
                     .source("Airbnb")
-                    .updatedAt(OffsetDateTime.parse("2026-06-18T04:06:23.503Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-19T01:40:12.288Z"))
                     .build())
                 .connectionId("<id>")
                 .build();

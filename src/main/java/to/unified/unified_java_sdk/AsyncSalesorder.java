@@ -60,7 +60,10 @@ public class AsyncSalesorder {
      * Create a salesorder
      * 
      * <p>Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body;
-     * they are mapped to the provider's API. Returns the created AccountingSalesorder.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingSalesorder.
      * 
      * @return The async call builder
      */
@@ -72,7 +75,10 @@ public class AsyncSalesorder {
      * Create a salesorder
      * 
      * <p>Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body;
-     * they are mapped to the provider's API. Returns the created AccountingSalesorder.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingSalesorder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingSalesorderResponse>} - The async response
@@ -85,7 +91,10 @@ public class AsyncSalesorder {
      * Create a salesorder
      * 
      * <p>Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body;
-     * they are mapped to the provider's API. Returns the created AccountingSalesorder.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingSalesorder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -204,7 +213,8 @@ public class AsyncSalesorder {
      * Update a salesorder
      * 
      * <p>Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -216,7 +226,8 @@ public class AsyncSalesorder {
      * Update a salesorder
      * 
      * <p>Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingSalesorderResponse>} - The async response
@@ -229,7 +240,8 @@ public class AsyncSalesorder {
      * Update a salesorder
      * 
      * <p>Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -287,7 +299,8 @@ public class AsyncSalesorder {
      * Update a salesorder
      * 
      * <p>Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -299,7 +312,8 @@ public class AsyncSalesorder {
      * Update a salesorder
      * 
      * <p>Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingSalesorderResponse>} - The async response
@@ -312,7 +326,8 @@ public class AsyncSalesorder {
      * Update a salesorder
      * 
      * <p>Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields
-     * to change in the request body.
+     * to change in the request body. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

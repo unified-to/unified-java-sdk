@@ -13,7 +13,7 @@
 
 ## createTicketingCustomer
 
-Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Returns the created TicketingCustomer.
+Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCustomer.
 
 ### Example Usage
 
@@ -47,7 +47,7 @@ public class Application {
                             .email("veronica.waters@gmail.com")
                             .type(TicketingEmailType.HOME)
                             .build()))
-                    .id("ea74961b-d21c-42a7-a831-39fc2153afa9")
+                    .id("e62939c5-e177-42e5-94b4-d498c430a3fd")
                     .metadata(List.of())
                     .name("Veronica Waters")
                     .tags(List.of(
@@ -66,7 +66,7 @@ public class Application {
                             .telephone("(328) 421-4682")
                             .type(TicketingTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-07-28T02:35:07.303Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-07-29T01:12:08.952Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -215,7 +215,7 @@ public class Application {
 
 ## patchTicketingCustomer
 
-Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -249,7 +249,7 @@ public class Application {
                             .email("veronica.waters@gmail.com")
                             .type(TicketingEmailType.HOME)
                             .build()))
-                    .id("c4a50871-49ba-4f6a-849d-da5d89532bf9")
+                    .id("36ca2195-e5f4-4997-a787-85817fa27a34")
                     .metadata(List.of())
                     .name("Veronica Waters")
                     .tags(List.of(
@@ -268,7 +268,7 @@ public class Application {
                             .telephone("(328) 421-4682")
                             .type(TicketingTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-07-28T02:35:07.314Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-07-29T01:12:08.962Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -359,7 +359,7 @@ public class Application {
 
 ## updateTicketingCustomer
 
-Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -393,7 +393,7 @@ public class Application {
                             .email("veronica.waters@gmail.com")
                             .type(TicketingEmailType.HOME)
                             .build()))
-                    .id("c4a50871-49ba-4f6a-849d-da5d89532bf9")
+                    .id("36ca2195-e5f4-4997-a787-85817fa27a34")
                     .metadata(List.of())
                     .name("Veronica Waters")
                     .tags(List.of(
@@ -412,7 +412,7 @@ public class Application {
                             .telephone("(328) 421-4682")
                             .type(TicketingTelephoneType.MOBILE)
                             .build()))
-                    .updatedAt(OffsetDateTime.parse("2026-07-28T02:35:07.314Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-07-29T01:12:08.962Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

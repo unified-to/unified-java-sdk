@@ -64,7 +64,10 @@ public class AsyncTaxonomy {
      * Create a taxonomy
      * 
      * <p>Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisTaxonomy.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTaxonomy.
      * 
      * @return The async call builder
      */
@@ -76,7 +79,10 @@ public class AsyncTaxonomy {
      * Create a taxonomy
      * 
      * <p>Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisTaxonomy.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTaxonomy.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisTaxonomyResponse>} - The async response
@@ -89,7 +95,10 @@ public class AsyncTaxonomy {
      * Create a taxonomy
      * 
      * <p>Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisTaxonomy.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTaxonomy.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -266,7 +275,8 @@ public class AsyncTaxonomy {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -278,7 +288,8 @@ public class AsyncTaxonomy {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisTaxonomyResponse>} - The async response
@@ -291,7 +302,8 @@ public class AsyncTaxonomy {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -349,7 +361,8 @@ public class AsyncTaxonomy {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -361,7 +374,8 @@ public class AsyncTaxonomy {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisTaxonomyResponse>} - The async response
@@ -374,7 +388,8 @@ public class AsyncTaxonomy {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

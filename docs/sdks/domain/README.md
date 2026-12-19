@@ -13,7 +13,7 @@
 
 ## createComputeDomain
 
-Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Returns the created ComputeDomain.
+Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDomain.
 
 ### Example Usage
 
@@ -42,12 +42,12 @@ public class Application {
         CreateComputeDomainRequest req = CreateComputeDomainRequest.builder()
                 .computeDomain(ComputeDomain.builder()
                     .createdAt(OffsetDateTime.parse("2019-11-22T16:38:26.009Z"))
-                    .id("c483fee0-bc26-4d70-9400-d51f1e744a4f")
+                    .id("13fe0582-1ff2-4e51-ab61-37159d07e8b3")
                     .isPrimary(false)
                     .metadata(List.of())
                     .name("steel-hovercraft.humiliating-lender.com")
                     .status(ComputeDomainStatus.PENDING)
-                    .updatedAt(OffsetDateTime.parse("2023-12-06T17:50:15.856Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-12-07T07:41:53.981Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -196,7 +196,7 @@ public class Application {
 
 ## patchComputeDomain
 
-Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -225,12 +225,12 @@ public class Application {
         PatchComputeDomainRequest req = PatchComputeDomainRequest.builder()
                 .computeDomain(ComputeDomain.builder()
                     .createdAt(OffsetDateTime.parse("2019-11-22T16:38:26.009Z"))
-                    .id("94b3b396-9539-47d1-8cda-ebcb3fb0d954")
+                    .id("e8f93526-817f-47b1-a7cb-51773b114c32")
                     .isPrimary(false)
                     .metadata(List.of())
                     .name("steel-hovercraft.humiliating-lender.com")
                     .status(ComputeDomainStatus.PENDING)
-                    .updatedAt(OffsetDateTime.parse("2023-12-06T17:50:15.859Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-12-07T07:41:53.984Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -321,7 +321,7 @@ public class Application {
 
 ## updateComputeDomain
 
-Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -350,12 +350,12 @@ public class Application {
         UpdateComputeDomainRequest req = UpdateComputeDomainRequest.builder()
                 .computeDomain(ComputeDomain.builder()
                     .createdAt(OffsetDateTime.parse("2019-11-22T16:38:26.009Z"))
-                    .id("94b3b396-9539-47d1-8cda-ebcb3fb0d954")
+                    .id("e8f93526-817f-47b1-a7cb-51773b114c32")
                     .isPrimary(false)
                     .metadata(List.of())
                     .name("steel-hovercraft.humiliating-lender.com")
                     .status(ComputeDomainStatus.PENDING)
-                    .updatedAt(OffsetDateTime.parse("2023-12-06T17:50:15.859Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-12-07T07:41:53.984Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

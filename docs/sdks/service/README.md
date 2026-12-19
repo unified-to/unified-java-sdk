@@ -13,7 +13,7 @@
 
 ## createComputeService
 
-Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Returns the created ComputeService.
+Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeService.
 
 ### Example Usage
 
@@ -44,7 +44,7 @@ public class Application {
                     .branch("main")
                     .buildCommand("npm run build")
                     .createdAt(OffsetDateTime.parse("2023-10-04T02:06:29.391Z"))
-                    .id("338c54b7-dc2c-4e19-9a77-83dfa67a4f7a")
+                    .id("3a686003-1923-4e00-bdfa-18c631f7bbad")
                     .instanceCount(6d)
                     .maxInstanceCount(6d)
                     .metadata(List.of())
@@ -55,7 +55,7 @@ public class Application {
                     .runtime("python")
                     .status(ComputeServiceStatus.SUSPENDED)
                     .type(ComputeServiceType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2025-05-03T06:15:13.850Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-05-03T18:12:54.157Z"))
                     .url("https://infatuated-operating.warlike-publication.name")
                     .build())
                 .connectionId("<id>")
@@ -205,7 +205,7 @@ public class Application {
 
 ## patchComputeService
 
-Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -236,7 +236,7 @@ public class Application {
                     .branch("main")
                     .buildCommand("npm run build")
                     .createdAt(OffsetDateTime.parse("2023-10-04T02:06:29.391Z"))
-                    .id("2f84ee55-353a-497c-b5ec-db90727a9e2c")
+                    .id("7227b4a0-80df-448c-85c2-a764df16a4cd")
                     .instanceCount(6d)
                     .maxInstanceCount(6d)
                     .metadata(List.of())
@@ -247,7 +247,7 @@ public class Application {
                     .runtime("python")
                     .status(ComputeServiceStatus.SUSPENDED)
                     .type(ComputeServiceType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2025-05-03T06:15:13.856Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-05-03T18:12:54.162Z"))
                     .url("https://infatuated-operating.warlike-publication.name")
                     .build())
                 .connectionId("<id>")
@@ -339,7 +339,7 @@ public class Application {
 
 ## updateComputeService
 
-Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -370,7 +370,7 @@ public class Application {
                     .branch("main")
                     .buildCommand("npm run build")
                     .createdAt(OffsetDateTime.parse("2023-10-04T02:06:29.391Z"))
-                    .id("2f84ee55-353a-497c-b5ec-db90727a9e2c")
+                    .id("7227b4a0-80df-448c-85c2-a764df16a4cd")
                     .instanceCount(6d)
                     .maxInstanceCount(6d)
                     .metadata(List.of())
@@ -381,7 +381,7 @@ public class Application {
                     .runtime("python")
                     .status(ComputeServiceStatus.SUSPENDED)
                     .type(ComputeServiceType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2025-05-03T06:15:13.856Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-05-03T18:12:54.162Z"))
                     .url("https://infatuated-operating.warlike-publication.name")
                     .build())
                 .connectionId("<id>")

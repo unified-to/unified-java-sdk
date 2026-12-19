@@ -66,7 +66,10 @@ public class Quote {
      * Create a quote
      * 
      * <p>Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingQuote.
      * 
      * @return The call builder
      */
@@ -78,7 +81,10 @@ public class Quote {
      * Create a quote
      * 
      * <p>Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -92,7 +98,10 @@ public class Quote {
      * Create a quote
      * 
      * <p>Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -109,7 +118,10 @@ public class Quote {
      * Create a quote
      * 
      * <p>Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PrintingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingQuote.
      * 
      * @return The call builder
      */
@@ -121,7 +133,10 @@ public class Quote {
      * Create a quote
      * 
      * <p>Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PrintingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -135,7 +150,10 @@ public class Quote {
      * Create a quote
      * 
      * <p>Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PrintingQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -152,7 +170,10 @@ public class Quote {
      * Create a quote
      * 
      * <p>Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyQuote.
      * 
      * @return The call builder
      */
@@ -164,7 +185,10 @@ public class Quote {
      * Create a quote
      * 
      * <p>Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -178,7 +202,10 @@ public class Quote {
      * Create a quote
      * 
      * <p>Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are
-     * mapped to the provider's API. Returns the created PropertyQuote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyQuote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -296,7 +323,8 @@ public class Quote {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -308,7 +336,8 @@ public class Quote {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -322,7 +351,8 @@ public class Quote {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -379,7 +409,8 @@ public class Quote {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -391,7 +422,8 @@ public class Quote {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -405,7 +437,8 @@ public class Quote {
      * Update a quote
      * 
      * <p>Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

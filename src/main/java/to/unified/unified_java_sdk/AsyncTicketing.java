@@ -132,7 +132,10 @@ public class AsyncTicketing {
      * Create a category
      * 
      * <p>Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they
-     * are mapped to the provider's API. Returns the created TicketingCategory.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TicketingCategory.
      * 
      * @return The async call builder
      */
@@ -144,7 +147,10 @@ public class AsyncTicketing {
      * Create a category
      * 
      * <p>Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they
-     * are mapped to the provider's API. Returns the created TicketingCategory.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TicketingCategory.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateTicketingCategoryResponse>} - The async response
@@ -157,7 +163,10 @@ public class AsyncTicketing {
      * Create a category
      * 
      * <p>Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they
-     * are mapped to the provider's API. Returns the created TicketingCategory.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TicketingCategory.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -175,7 +184,10 @@ public class AsyncTicketing {
      * Create a customer
      * 
      * <p>Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they
-     * are mapped to the provider's API. Returns the created TicketingCustomer.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TicketingCustomer.
      * 
      * @return The async call builder
      */
@@ -187,7 +199,10 @@ public class AsyncTicketing {
      * Create a customer
      * 
      * <p>Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they
-     * are mapped to the provider's API. Returns the created TicketingCustomer.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TicketingCustomer.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateTicketingCustomerResponse>} - The async response
@@ -200,7 +215,10 @@ public class AsyncTicketing {
      * Create a customer
      * 
      * <p>Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they
-     * are mapped to the provider's API. Returns the created TicketingCustomer.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TicketingCustomer.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -218,7 +236,10 @@ public class AsyncTicketing {
      * Create a note
      * 
      * <p>Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are
-     * mapped to the provider's API. Returns the created TicketingNote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TicketingNote.
      * 
      * @return The async call builder
      */
@@ -230,7 +251,10 @@ public class AsyncTicketing {
      * Create a note
      * 
      * <p>Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are
-     * mapped to the provider's API. Returns the created TicketingNote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TicketingNote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateTicketingNoteResponse>} - The async response
@@ -243,7 +267,10 @@ public class AsyncTicketing {
      * Create a note
      * 
      * <p>Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are
-     * mapped to the provider's API. Returns the created TicketingNote.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TicketingNote.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -261,7 +288,10 @@ public class AsyncTicketing {
      * Create a ticket
      * 
      * <p>Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are
-     * mapped to the provider's API. Returns the created TicketingTicket.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TicketingTicket.
      * 
      * @return The async call builder
      */
@@ -273,7 +303,10 @@ public class AsyncTicketing {
      * Create a ticket
      * 
      * <p>Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are
-     * mapped to the provider's API. Returns the created TicketingTicket.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TicketingTicket.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateTicketingTicketResponse>} - The async response
@@ -286,7 +319,10 @@ public class AsyncTicketing {
      * Create a ticket
      * 
      * <p>Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are
-     * mapped to the provider's API. Returns the created TicketingTicket.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TicketingTicket.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -708,7 +744,8 @@ public class AsyncTicketing {
      * Update a category
      * 
      * <p>Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -720,7 +757,8 @@ public class AsyncTicketing {
      * Update a category
      * 
      * <p>Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchTicketingCategoryResponse>} - The async response
@@ -733,7 +771,8 @@ public class AsyncTicketing {
      * Update a category
      * 
      * <p>Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -751,7 +790,8 @@ public class AsyncTicketing {
      * Update a customer
      * 
      * <p>Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -763,7 +803,8 @@ public class AsyncTicketing {
      * Update a customer
      * 
      * <p>Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchTicketingCustomerResponse>} - The async response
@@ -776,7 +817,8 @@ public class AsyncTicketing {
      * Update a customer
      * 
      * <p>Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -794,7 +836,8 @@ public class AsyncTicketing {
      * Update a note
      * 
      * <p>Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -806,7 +849,8 @@ public class AsyncTicketing {
      * Update a note
      * 
      * <p>Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchTicketingNoteResponse>} - The async response
@@ -819,7 +863,8 @@ public class AsyncTicketing {
      * Update a note
      * 
      * <p>Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -837,7 +882,8 @@ public class AsyncTicketing {
      * Update a ticket
      * 
      * <p>Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -849,7 +895,8 @@ public class AsyncTicketing {
      * Update a ticket
      * 
      * <p>Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchTicketingTicketResponse>} - The async response
@@ -862,7 +909,8 @@ public class AsyncTicketing {
      * Update a ticket
      * 
      * <p>Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1040,7 +1088,8 @@ public class AsyncTicketing {
      * Update a category
      * 
      * <p>Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1052,7 +1101,8 @@ public class AsyncTicketing {
      * Update a category
      * 
      * <p>Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateTicketingCategoryResponse>} - The async response
@@ -1065,7 +1115,8 @@ public class AsyncTicketing {
      * Update a category
      * 
      * <p>Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1083,7 +1134,8 @@ public class AsyncTicketing {
      * Update a customer
      * 
      * <p>Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1095,7 +1147,8 @@ public class AsyncTicketing {
      * Update a customer
      * 
      * <p>Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateTicketingCustomerResponse>} - The async response
@@ -1108,7 +1161,8 @@ public class AsyncTicketing {
      * Update a customer
      * 
      * <p>Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1126,7 +1180,8 @@ public class AsyncTicketing {
      * Update a note
      * 
      * <p>Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1138,7 +1193,8 @@ public class AsyncTicketing {
      * Update a note
      * 
      * <p>Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateTicketingNoteResponse>} - The async response
@@ -1151,7 +1207,8 @@ public class AsyncTicketing {
      * Update a note
      * 
      * <p>Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1169,7 +1226,8 @@ public class AsyncTicketing {
      * Update a ticket
      * 
      * <p>Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1181,7 +1239,8 @@ public class AsyncTicketing {
      * Update a ticket
      * 
      * <p>Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateTicketingTicketResponse>} - The async response
@@ -1194,7 +1253,8 @@ public class AsyncTicketing {
      * Update a ticket
      * 
      * <p>Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

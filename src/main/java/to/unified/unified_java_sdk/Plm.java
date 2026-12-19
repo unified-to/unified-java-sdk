@@ -130,7 +130,10 @@ public class Plm {
      * Create a bomline
      * 
      * <p>Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to
-     * the provider's API. Returns the created PlmBomline.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmBomline.
      * 
      * @return The call builder
      */
@@ -142,7 +145,10 @@ public class Plm {
      * Create a bomline
      * 
      * <p>Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to
-     * the provider's API. Returns the created PlmBomline.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmBomline.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -156,7 +162,10 @@ public class Plm {
      * Create a bomline
      * 
      * <p>Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to
-     * the provider's API. Returns the created PlmBomline.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmBomline.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -173,7 +182,10 @@ public class Plm {
      * Create a change
      * 
      * <p>Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to
-     * the provider's API. Returns the created PlmChange.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmChange.
      * 
      * @return The call builder
      */
@@ -185,7 +197,10 @@ public class Plm {
      * Create a change
      * 
      * <p>Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to
-     * the provider's API. Returns the created PlmChange.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmChange.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -199,7 +214,10 @@ public class Plm {
      * Create a change
      * 
      * <p>Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to
-     * the provider's API. Returns the created PlmChange.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmChange.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -216,7 +234,10 @@ public class Plm {
      * Create a document
      * 
      * <p>Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created PlmDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmDocument.
      * 
      * @return The call builder
      */
@@ -228,7 +249,10 @@ public class Plm {
      * Create a document
      * 
      * <p>Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created PlmDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -242,7 +266,10 @@ public class Plm {
      * Create a document
      * 
      * <p>Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created PlmDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -259,7 +286,10 @@ public class Plm {
      * Create a part
      * 
      * <p>Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the
-     * provider's API. Returns the created PlmPart.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmPart.
      * 
      * @return The call builder
      */
@@ -271,7 +301,10 @@ public class Plm {
      * Create a part
      * 
      * <p>Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the
-     * provider's API. Returns the created PlmPart.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmPart.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -285,7 +318,10 @@ public class Plm {
      * Create a part
      * 
      * <p>Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the
-     * provider's API. Returns the created PlmPart.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmPart.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -807,7 +843,8 @@ public class Plm {
      * Update a bomline
      * 
      * <p>Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -819,7 +856,8 @@ public class Plm {
      * Update a bomline
      * 
      * <p>Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -833,7 +871,8 @@ public class Plm {
      * Update a bomline
      * 
      * <p>Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -850,7 +889,8 @@ public class Plm {
      * Update a change
      * 
      * <p>Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -862,7 +902,8 @@ public class Plm {
      * Update a change
      * 
      * <p>Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -876,7 +917,8 @@ public class Plm {
      * Update a change
      * 
      * <p>Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -893,7 +935,8 @@ public class Plm {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -905,7 +948,8 @@ public class Plm {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -919,7 +963,8 @@ public class Plm {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -936,7 +981,8 @@ public class Plm {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -948,7 +994,8 @@ public class Plm {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -962,7 +1009,8 @@ public class Plm {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1059,7 +1107,8 @@ public class Plm {
      * Update a bomline
      * 
      * <p>Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1071,7 +1120,8 @@ public class Plm {
      * Update a bomline
      * 
      * <p>Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1085,7 +1135,8 @@ public class Plm {
      * Update a bomline
      * 
      * <p>Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1102,7 +1153,8 @@ public class Plm {
      * Update a change
      * 
      * <p>Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1114,7 +1166,8 @@ public class Plm {
      * Update a change
      * 
      * <p>Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1128,7 +1181,8 @@ public class Plm {
      * Update a change
      * 
      * <p>Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1145,7 +1199,8 @@ public class Plm {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1157,7 +1212,8 @@ public class Plm {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1171,7 +1227,8 @@ public class Plm {
      * Update a document
      * 
      * <p>Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1188,7 +1245,8 @@ public class Plm {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1200,7 +1258,8 @@ public class Plm {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1214,7 +1273,8 @@ public class Plm {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

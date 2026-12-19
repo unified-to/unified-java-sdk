@@ -154,7 +154,10 @@ public class Repo {
      * Create a branch
      * 
      * <p>Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to
-     * the provider's API. Returns the created RepoBranch.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoBranch.
      * 
      * @return The call builder
      */
@@ -166,7 +169,10 @@ public class Repo {
      * Create a branch
      * 
      * <p>Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to
-     * the provider's API. Returns the created RepoBranch.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoBranch.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -180,7 +186,10 @@ public class Repo {
      * Create a branch
      * 
      * <p>Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to
-     * the provider's API. Returns the created RepoBranch.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoBranch.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -197,7 +206,10 @@ public class Repo {
      * Create a commit
      * 
      * <p>Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to
-     * the provider's API. Returns the created RepoCommit.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoCommit.
      * 
      * @return The call builder
      */
@@ -209,7 +221,10 @@ public class Repo {
      * Create a commit
      * 
      * <p>Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to
-     * the provider's API. Returns the created RepoCommit.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoCommit.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -223,7 +238,10 @@ public class Repo {
      * Create a commit
      * 
      * <p>Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to
-     * the provider's API. Returns the created RepoCommit.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoCommit.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -240,7 +258,10 @@ public class Repo {
      * Create an organization
      * 
      * <p>Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they
-     * are mapped to the provider's API. Returns the created RepoOrganization.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoOrganization.
      * 
      * @return The call builder
      */
@@ -252,7 +273,10 @@ public class Repo {
      * Create an organization
      * 
      * <p>Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they
-     * are mapped to the provider's API. Returns the created RepoOrganization.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoOrganization.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -266,7 +290,10 @@ public class Repo {
      * Create an organization
      * 
      * <p>Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they
-     * are mapped to the provider's API. Returns the created RepoOrganization.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoOrganization.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -283,7 +310,10 @@ public class Repo {
      * Create a pullrequest
      * 
      * <p>Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are
-     * mapped to the provider's API. Returns the created RepoPullrequest.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoPullrequest.
      * 
      * @return The call builder
      */
@@ -295,7 +325,10 @@ public class Repo {
      * Create a pullrequest
      * 
      * <p>Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are
-     * mapped to the provider's API. Returns the created RepoPullrequest.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoPullrequest.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -309,7 +342,10 @@ public class Repo {
      * Create a pullrequest
      * 
      * <p>Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are
-     * mapped to the provider's API. Returns the created RepoPullrequest.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoPullrequest.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -326,7 +362,10 @@ public class Repo {
      * Create a repository
      * 
      * <p>Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are
-     * mapped to the provider's API. Returns the created RepoRepository.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoRepository.
      * 
      * @return The call builder
      */
@@ -338,7 +377,10 @@ public class Repo {
      * Create a repository
      * 
      * <p>Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are
-     * mapped to the provider's API. Returns the created RepoRepository.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoRepository.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -352,7 +394,10 @@ public class Repo {
      * Create a repository
      * 
      * <p>Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are
-     * mapped to the provider's API. Returns the created RepoRepository.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoRepository.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -874,7 +919,8 @@ public class Repo {
      * Update a branch
      * 
      * <p>Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -886,7 +932,8 @@ public class Repo {
      * Update a branch
      * 
      * <p>Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -900,7 +947,8 @@ public class Repo {
      * Update a branch
      * 
      * <p>Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -917,7 +965,8 @@ public class Repo {
      * Update a commit
      * 
      * <p>Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -929,7 +978,8 @@ public class Repo {
      * Update a commit
      * 
      * <p>Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -943,7 +993,8 @@ public class Repo {
      * Update a commit
      * 
      * <p>Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -960,7 +1011,8 @@ public class Repo {
      * Update an organization
      * 
      * <p>Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -972,7 +1024,8 @@ public class Repo {
      * Update an organization
      * 
      * <p>Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -986,7 +1039,8 @@ public class Repo {
      * Update an organization
      * 
      * <p>Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1003,7 +1057,8 @@ public class Repo {
      * Update a pullrequest
      * 
      * <p>Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1015,7 +1070,8 @@ public class Repo {
      * Update a pullrequest
      * 
      * <p>Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1029,7 +1085,8 @@ public class Repo {
      * Update a pullrequest
      * 
      * <p>Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1046,7 +1103,8 @@ public class Repo {
      * Update a repository
      * 
      * <p>Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1058,7 +1116,8 @@ public class Repo {
      * Update a repository
      * 
      * <p>Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1072,7 +1131,8 @@ public class Repo {
      * Update a repository
      * 
      * <p>Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1289,7 +1349,8 @@ public class Repo {
      * Update a branch
      * 
      * <p>Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1301,7 +1362,8 @@ public class Repo {
      * Update a branch
      * 
      * <p>Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1315,7 +1377,8 @@ public class Repo {
      * Update a branch
      * 
      * <p>Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1332,7 +1395,8 @@ public class Repo {
      * Update a commit
      * 
      * <p>Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1344,7 +1408,8 @@ public class Repo {
      * Update a commit
      * 
      * <p>Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1358,7 +1423,8 @@ public class Repo {
      * Update a commit
      * 
      * <p>Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1375,7 +1441,8 @@ public class Repo {
      * Update an organization
      * 
      * <p>Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1387,7 +1454,8 @@ public class Repo {
      * Update an organization
      * 
      * <p>Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1401,7 +1469,8 @@ public class Repo {
      * Update an organization
      * 
      * <p>Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1418,7 +1487,8 @@ public class Repo {
      * Update a pullrequest
      * 
      * <p>Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1430,7 +1500,8 @@ public class Repo {
      * Update a pullrequest
      * 
      * <p>Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1444,7 +1515,8 @@ public class Repo {
      * Update a pullrequest
      * 
      * <p>Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1461,7 +1533,8 @@ public class Repo {
      * Update a repository
      * 
      * <p>Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1473,7 +1546,8 @@ public class Repo {
      * Update a repository
      * 
      * <p>Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1487,7 +1561,8 @@ public class Repo {
      * Update a repository
      * 
      * <p>Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

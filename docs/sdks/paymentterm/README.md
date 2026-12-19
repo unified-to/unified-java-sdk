@@ -13,7 +13,7 @@
 
 ## createAccountingPaymentterm
 
-Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Returns the created AccountingPaymentterm.
+Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPaymentterm.
 
 ### Example Usage
 
@@ -50,12 +50,12 @@ public class Application {
                     .discountPercent(5d)
                     .dueDays(57d)
                     .dueNextMonthDays(9d)
-                    .id("7cece15a-d113-48d5-b5ac-291c71c921a5")
+                    .id("302a195b-aafb-4dbf-b4ea-0b9c8d7c32fd")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Net 30")
                     .type(AccountingPaymenttermType.NET15)
-                    .updatedAt(OffsetDateTime.parse("2026-02-26T15:37:21.062Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-02-27T12:12:43.483Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -204,7 +204,7 @@ public class Application {
 
 ## patchAccountingPaymentterm
 
-Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -241,12 +241,12 @@ public class Application {
                     .discountPercent(5d)
                     .dueDays(57d)
                     .dueNextMonthDays(9d)
-                    .id("1c8c01f2-f975-49b1-8922-5857b0c1b229")
+                    .id("aace5e8f-44b6-4a37-8e28-c94363020d72")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Net 30")
                     .type(AccountingPaymenttermType.NET15)
-                    .updatedAt(OffsetDateTime.parse("2026-02-26T15:37:21.068Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-02-27T12:12:43.488Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -337,7 +337,7 @@ public class Application {
 
 ## updateAccountingPaymentterm
 
-Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -374,12 +374,12 @@ public class Application {
                     .discountPercent(5d)
                     .dueDays(57d)
                     .dueNextMonthDays(9d)
-                    .id("1c8c01f2-f975-49b1-8922-5857b0c1b229")
+                    .id("aace5e8f-44b6-4a37-8e28-c94363020d72")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Net 30")
                     .type(AccountingPaymenttermType.NET15)
-                    .updatedAt(OffsetDateTime.parse("2026-02-26T15:37:21.068Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-02-27T12:12:43.488Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

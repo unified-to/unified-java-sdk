@@ -58,7 +58,10 @@ public class Timeshift {
      * Create a timeshift
      * 
      * <p>Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisTimeshift.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTimeshift.
      * 
      * @return The call builder
      */
@@ -70,7 +73,10 @@ public class Timeshift {
      * Create a timeshift
      * 
      * <p>Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisTimeshift.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTimeshift.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -84,7 +90,10 @@ public class Timeshift {
      * Create a timeshift
      * 
      * <p>Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisTimeshift.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTimeshift.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -202,7 +211,8 @@ public class Timeshift {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -214,7 +224,8 @@ public class Timeshift {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -228,7 +239,8 @@ public class Timeshift {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -285,7 +297,8 @@ public class Timeshift {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -297,7 +310,8 @@ public class Timeshift {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -311,7 +325,8 @@ public class Timeshift {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -182,7 +182,10 @@ public class Crm {
      * Create a company
      * 
      * <p>Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmCompany.
      * 
      * @return The call builder
      */
@@ -194,7 +197,10 @@ public class Crm {
      * Create a company
      * 
      * <p>Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -208,7 +214,10 @@ public class Crm {
      * Create a company
      * 
      * <p>Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -225,7 +234,10 @@ public class Crm {
      * Create a contact
      * 
      * <p>Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmContact.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmContact.
      * 
      * @return The call builder
      */
@@ -237,7 +249,10 @@ public class Crm {
      * Create a contact
      * 
      * <p>Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmContact.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmContact.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -251,7 +266,10 @@ public class Crm {
      * Create a contact
      * 
      * <p>Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmContact.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmContact.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -268,7 +286,10 @@ public class Crm {
      * Create a deal
      * 
      * <p>Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmDeal.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmDeal.
      * 
      * @return The call builder
      */
@@ -280,7 +301,10 @@ public class Crm {
      * Create a deal
      * 
      * <p>Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmDeal.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmDeal.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -294,7 +318,10 @@ public class Crm {
      * Create a deal
      * 
      * <p>Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmDeal.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmDeal.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -311,7 +338,10 @@ public class Crm {
      * Create an event
      * 
      * <p>Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmEvent.
      * 
      * @return The call builder
      */
@@ -323,7 +353,10 @@ public class Crm {
      * Create an event
      * 
      * <p>Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -337,7 +370,10 @@ public class Crm {
      * Create an event
      * 
      * <p>Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -354,7 +390,10 @@ public class Crm {
      * Create a lead
      * 
      * <p>Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmLead.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmLead.
      * 
      * @return The call builder
      */
@@ -366,7 +405,10 @@ public class Crm {
      * Create a lead
      * 
      * <p>Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmLead.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmLead.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -380,7 +422,10 @@ public class Crm {
      * Create a lead
      * 
      * <p>Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the
-     * provider's API. Returns the created CrmLead.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmLead.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -397,7 +442,10 @@ public class Crm {
      * Create a pipeline
      * 
      * <p>Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped
-     * to the provider's API. Returns the created CrmPipeline.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmPipeline.
      * 
      * @return The call builder
      */
@@ -409,7 +457,10 @@ public class Crm {
      * Create a pipeline
      * 
      * <p>Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped
-     * to the provider's API. Returns the created CrmPipeline.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmPipeline.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -423,7 +474,10 @@ public class Crm {
      * Create a pipeline
      * 
      * <p>Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped
-     * to the provider's API. Returns the created CrmPipeline.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmPipeline.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1104,7 +1158,8 @@ public class Crm {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1116,7 +1171,8 @@ public class Crm {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1130,7 +1186,8 @@ public class Crm {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1147,7 +1204,8 @@ public class Crm {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1159,7 +1217,8 @@ public class Crm {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1173,7 +1232,8 @@ public class Crm {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1190,7 +1250,8 @@ public class Crm {
      * Update a deal
      * 
      * <p>Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1202,7 +1263,8 @@ public class Crm {
      * Update a deal
      * 
      * <p>Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1216,7 +1278,8 @@ public class Crm {
      * Update a deal
      * 
      * <p>Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1233,7 +1296,8 @@ public class Crm {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1245,7 +1309,8 @@ public class Crm {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1259,7 +1324,8 @@ public class Crm {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1276,7 +1342,8 @@ public class Crm {
      * Update a lead
      * 
      * <p>Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1288,7 +1355,8 @@ public class Crm {
      * Update a lead
      * 
      * <p>Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1302,7 +1370,8 @@ public class Crm {
      * Update a lead
      * 
      * <p>Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1319,7 +1388,8 @@ public class Crm {
      * Update a pipeline
      * 
      * <p>Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1331,7 +1401,8 @@ public class Crm {
      * Update a pipeline
      * 
      * <p>Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1345,7 +1416,8 @@ public class Crm {
      * Update a pipeline
      * 
      * <p>Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1602,7 +1674,8 @@ public class Crm {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1614,7 +1687,8 @@ public class Crm {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1628,7 +1702,8 @@ public class Crm {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1645,7 +1720,8 @@ public class Crm {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1657,7 +1733,8 @@ public class Crm {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1671,7 +1748,8 @@ public class Crm {
      * Update a contact
      * 
      * <p>Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1688,7 +1766,8 @@ public class Crm {
      * Update a deal
      * 
      * <p>Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1700,7 +1779,8 @@ public class Crm {
      * Update a deal
      * 
      * <p>Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1714,7 +1794,8 @@ public class Crm {
      * Update a deal
      * 
      * <p>Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1731,7 +1812,8 @@ public class Crm {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1743,7 +1825,8 @@ public class Crm {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1757,7 +1840,8 @@ public class Crm {
      * Update an event
      * 
      * <p>Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1774,7 +1858,8 @@ public class Crm {
      * Update a lead
      * 
      * <p>Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1786,7 +1871,8 @@ public class Crm {
      * Update a lead
      * 
      * <p>Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1800,7 +1886,8 @@ public class Crm {
      * Update a lead
      * 
      * <p>Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1817,7 +1904,8 @@ public class Crm {
      * Update a pipeline
      * 
      * <p>Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1829,7 +1917,8 @@ public class Crm {
      * Update a pipeline
      * 
      * <p>Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1843,7 +1932,8 @@ public class Crm {
      * Update a pipeline
      * 
      * <p>Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -116,7 +116,10 @@ public class AsyncCompany {
      * Create a company
      * 
      * <p>Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created AtsCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCompany.
      * 
      * @return The async call builder
      */
@@ -128,7 +131,10 @@ public class AsyncCompany {
      * Create a company
      * 
      * <p>Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created AtsCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAtsCompanyResponse>} - The async response
@@ -141,7 +147,10 @@ public class AsyncCompany {
      * Create a company
      * 
      * <p>Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created AtsCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -159,7 +168,10 @@ public class AsyncCompany {
      * Create a company
      * 
      * <p>Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmCompany.
      * 
      * @return The async call builder
      */
@@ -171,7 +183,10 @@ public class AsyncCompany {
      * Create a company
      * 
      * <p>Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateCrmCompanyResponse>} - The async response
@@ -184,7 +199,10 @@ public class AsyncCompany {
      * Create a company
      * 
      * <p>Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created CrmCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CrmCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -202,7 +220,10 @@ public class AsyncCompany {
      * Create a company
      * 
      * <p>Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisCompany.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisCompany.
      * 
      * @return The async call builder
      */
@@ -214,7 +235,10 @@ public class AsyncCompany {
      * Create a company
      * 
      * <p>Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisCompany.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateHrisCompanyResponse>} - The async response
@@ -227,7 +251,10 @@ public class AsyncCompany {
      * Create a company
      * 
      * <p>Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisCompany.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -582,7 +609,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -594,7 +622,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAtsCompanyResponse>} - The async response
@@ -607,7 +636,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -625,7 +655,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -637,7 +668,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchCrmCompanyResponse>} - The async response
@@ -650,7 +682,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -668,7 +701,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -680,7 +714,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchHrisCompanyResponse>} - The async response
@@ -693,7 +728,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -874,7 +910,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -886,7 +923,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAtsCompanyResponse>} - The async response
@@ -899,7 +937,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -917,7 +956,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -929,7 +969,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateCrmCompanyResponse>} - The async response
@@ -942,7 +983,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -960,7 +1002,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -972,7 +1015,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateHrisCompanyResponse>} - The async response
@@ -985,7 +1029,8 @@ public class AsyncCompany {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

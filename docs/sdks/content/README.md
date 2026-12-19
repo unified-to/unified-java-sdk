@@ -13,7 +13,7 @@
 
 ## createLmsContent
 
-Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Returns the created LmsContent.
+Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsContent.
 
 ### Example Usage
 
@@ -47,7 +47,7 @@ public class Application {
                     .description("Adflicto despecto suppellex socius cresco.")
                     .difficulty("Beginner")
                     .durationMinutes(19d)
-                    .id("6eb95b6f-f813-4ca0-9c59-caf2f5f2a539")
+                    .id("b0d141a3-412c-45f9-be1d-746e3e98196c")
                     .instructors(List.of())
                     .isActive(true)
                     .languages(List.of(
@@ -101,7 +101,7 @@ public class Application {
                     .metadata(List.of())
                     .name("laboriosam")
                     .providerName("Mraz - Keeling")
-                    .publishedAt(OffsetDateTime.parse("2022-09-21T06:38:54.636Z"))
+                    .publishedAt(OffsetDateTime.parse("2022-09-21T14:11:22.703Z"))
                     .shortDescription("Videlicet pauci.")
                     .skills(List.of(
                         "soleo"))
@@ -113,7 +113,7 @@ public class Application {
                             .build()))
                     .tags(List.of(
                         "audio"))
-                    .updatedAt(OffsetDateTime.parse("2022-10-23T00:34:29.609Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-10-23T08:27:31.843Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -262,7 +262,7 @@ public class Application {
 
 ## patchLmsContent
 
-Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -296,7 +296,7 @@ public class Application {
                     .description("Adflicto despecto suppellex socius cresco.")
                     .difficulty("Beginner")
                     .durationMinutes(19d)
-                    .id("a5f26883-ccdd-4a8b-b37b-96d3c71dd30b")
+                    .id("1bc2d88f-5b3c-4fb6-91c3-58810b2e8a0a")
                     .instructors(List.of())
                     .isActive(true)
                     .languages(List.of(
@@ -350,7 +350,7 @@ public class Application {
                     .metadata(List.of())
                     .name("laboriosam")
                     .providerName("Mraz - Keeling")
-                    .publishedAt(OffsetDateTime.parse("2022-09-21T06:38:54.641Z"))
+                    .publishedAt(OffsetDateTime.parse("2022-09-21T14:11:22.708Z"))
                     .shortDescription("Videlicet pauci.")
                     .skills(List.of(
                         "soleo"))
@@ -362,7 +362,7 @@ public class Application {
                             .build()))
                     .tags(List.of(
                         "audio"))
-                    .updatedAt(OffsetDateTime.parse("2022-10-23T00:34:29.613Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-10-23T08:27:31.849Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -453,7 +453,7 @@ public class Application {
 
 ## updateLmsContent
 
-Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -487,7 +487,7 @@ public class Application {
                     .description("Adflicto despecto suppellex socius cresco.")
                     .difficulty("Beginner")
                     .durationMinutes(19d)
-                    .id("a5f26883-ccdd-4a8b-b37b-96d3c71dd30b")
+                    .id("1bc2d88f-5b3c-4fb6-91c3-58810b2e8a0a")
                     .instructors(List.of())
                     .isActive(true)
                     .languages(List.of(
@@ -541,7 +541,7 @@ public class Application {
                     .metadata(List.of())
                     .name("laboriosam")
                     .providerName("Mraz - Keeling")
-                    .publishedAt(OffsetDateTime.parse("2022-09-21T06:38:54.641Z"))
+                    .publishedAt(OffsetDateTime.parse("2022-09-21T14:11:22.708Z"))
                     .shortDescription("Videlicet pauci.")
                     .skills(List.of(
                         "soleo"))
@@ -553,7 +553,7 @@ public class Application {
                             .build()))
                     .tags(List.of(
                         "audio"))
-                    .updatedAt(OffsetDateTime.parse("2022-10-23T00:34:29.613Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-10-23T08:27:31.849Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

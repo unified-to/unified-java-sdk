@@ -116,7 +116,10 @@ public class AsyncSocial {
      * Create a comment
      * 
      * <p>Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are
-     * mapped to the provider's API. Returns the created SocialComment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SocialComment.
      * 
      * @return The async call builder
      */
@@ -128,7 +131,10 @@ public class AsyncSocial {
      * Create a comment
      * 
      * <p>Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are
-     * mapped to the provider's API. Returns the created SocialComment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SocialComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateSocialCommentResponse>} - The async response
@@ -141,7 +147,10 @@ public class AsyncSocial {
      * Create a comment
      * 
      * <p>Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are
-     * mapped to the provider's API. Returns the created SocialComment.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SocialComment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -159,7 +168,10 @@ public class AsyncSocial {
      * Create a post
      * 
      * <p>Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to
-     * the provider's API. Returns the created SocialPost.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SocialPost.
      * 
      * @return The async call builder
      */
@@ -171,7 +183,10 @@ public class AsyncSocial {
      * Create a post
      * 
      * <p>Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to
-     * the provider's API. Returns the created SocialPost.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SocialPost.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateSocialPostResponse>} - The async response
@@ -184,7 +199,10 @@ public class AsyncSocial {
      * Create a post
      * 
      * <p>Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to
-     * the provider's API. Returns the created SocialPost.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created SocialPost.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -707,7 +725,8 @@ public class AsyncSocial {
      * Update a comment
      * 
      * <p>Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -719,7 +738,8 @@ public class AsyncSocial {
      * Update a comment
      * 
      * <p>Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchSocialCommentResponse>} - The async response
@@ -732,7 +752,8 @@ public class AsyncSocial {
      * Update a comment
      * 
      * <p>Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -750,7 +771,8 @@ public class AsyncSocial {
      * Update a post
      * 
      * <p>Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -762,7 +784,8 @@ public class AsyncSocial {
      * Update a post
      * 
      * <p>Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchSocialPostResponse>} - The async response
@@ -775,7 +798,8 @@ public class AsyncSocial {
      * Update a post
      * 
      * <p>Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -793,7 +817,8 @@ public class AsyncSocial {
      * Update a review
      * 
      * <p>Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -805,7 +830,8 @@ public class AsyncSocial {
      * Update a review
      * 
      * <p>Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchSocialReviewResponse>} - The async response
@@ -818,7 +844,8 @@ public class AsyncSocial {
      * Update a review
      * 
      * <p>Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -916,7 +943,8 @@ public class AsyncSocial {
      * Update a comment
      * 
      * <p>Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -928,7 +956,8 @@ public class AsyncSocial {
      * Update a comment
      * 
      * <p>Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateSocialCommentResponse>} - The async response
@@ -941,7 +970,8 @@ public class AsyncSocial {
      * Update a comment
      * 
      * <p>Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -959,7 +989,8 @@ public class AsyncSocial {
      * Update a post
      * 
      * <p>Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -971,7 +1002,8 @@ public class AsyncSocial {
      * Update a post
      * 
      * <p>Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateSocialPostResponse>} - The async response
@@ -984,7 +1016,8 @@ public class AsyncSocial {
      * Update a post
      * 
      * <p>Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1002,7 +1035,8 @@ public class AsyncSocial {
      * Update a review
      * 
      * <p>Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1014,7 +1048,8 @@ public class AsyncSocial {
      * Update a review
      * 
      * <p>Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateSocialReviewResponse>} - The async response
@@ -1027,7 +1062,8 @@ public class AsyncSocial {
      * Update a review
      * 
      * <p>Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

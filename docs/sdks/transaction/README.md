@@ -13,7 +13,7 @@
 
 ## createAccountingTransaction
 
-Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingTransaction.
+Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTransaction.
 
 ### Example Usage
 
@@ -42,12 +42,12 @@ public class Application {
         CreateAccountingTransactionRequest req = CreateAccountingTransactionRequest.builder()
                 .accountingTransaction(AccountingTransaction.builder()
                     .createdAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .id("f13c4853-2c7b-4288-9216-03d4eed161ce")
+                    .id("937bce07-a6fb-47ab-8e5f-f4a4600b401b")
                     .lineitems(List.of(
                         AccountingTransactionLineItem.builder()
                             .categoryIds(List.of())
                             .description("The Wilma Car is the latest in a series of beneficial products from Fritsch Group")
-                            .id("effb8ee0-cec8-43a8-b205-8d7116d9e656")
+                            .id("e173091d-2921-485b-aa27-6c5a96467d2e")
                             .name("Table")
                             .totalAmount(10184d)
                             .unitAmount(536d)
@@ -59,7 +59,7 @@ public class Application {
                     .taxAmount(0d)
                     .totalAmount(10184d)
                     .transactionAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .updatedAt(OffsetDateTime.parse("2019-10-14T16:15:07.078Z"))
+                    .updatedAt(OffsetDateTime.parse("2019-10-14T16:25:41.953Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -208,7 +208,7 @@ public class Application {
 
 ## patchAccountingTransaction
 
-Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -237,12 +237,12 @@ public class Application {
         PatchAccountingTransactionRequest req = PatchAccountingTransactionRequest.builder()
                 .accountingTransaction(AccountingTransaction.builder()
                     .createdAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .id("faedcb6b-75b8-4cf4-80f0-b0778abebc8f")
+                    .id("a92046cd-ddd2-4ba0-895f-a354fd643024")
                     .lineitems(List.of(
                         AccountingTransactionLineItem.builder()
                             .categoryIds(List.of())
                             .description("The Wilma Car is the latest in a series of beneficial products from Fritsch Group")
-                            .id("b4b883b1-a1da-4ce8-9e23-f5b18766436f")
+                            .id("212ff512-32e3-4d6d-abf5-512d92459d6b")
                             .name("Table")
                             .totalAmount(10184d)
                             .unitAmount(536d)
@@ -254,7 +254,7 @@ public class Application {
                     .taxAmount(0d)
                     .totalAmount(10184d)
                     .transactionAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .updatedAt(OffsetDateTime.parse("2019-10-14T16:15:07.079Z"))
+                    .updatedAt(OffsetDateTime.parse("2019-10-14T16:25:41.953Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -345,7 +345,7 @@ public class Application {
 
 ## updateAccountingTransaction
 
-Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -374,12 +374,12 @@ public class Application {
         UpdateAccountingTransactionRequest req = UpdateAccountingTransactionRequest.builder()
                 .accountingTransaction(AccountingTransaction.builder()
                     .createdAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .id("faedcb6b-75b8-4cf4-80f0-b0778abebc8f")
+                    .id("a92046cd-ddd2-4ba0-895f-a354fd643024")
                     .lineitems(List.of(
                         AccountingTransactionLineItem.builder()
                             .categoryIds(List.of())
                             .description("The Wilma Car is the latest in a series of beneficial products from Fritsch Group")
-                            .id("b4b883b1-a1da-4ce8-9e23-f5b18766436f")
+                            .id("212ff512-32e3-4d6d-abf5-512d92459d6b")
                             .name("Table")
                             .totalAmount(10184d)
                             .unitAmount(536d)
@@ -391,7 +391,7 @@ public class Application {
                     .taxAmount(0d)
                     .totalAmount(10184d)
                     .transactionAt(OffsetDateTime.parse("2019-09-25T11:40:42.574Z"))
-                    .updatedAt(OffsetDateTime.parse("2019-10-14T16:15:07.079Z"))
+                    .updatedAt(OffsetDateTime.parse("2019-10-14T16:25:41.953Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

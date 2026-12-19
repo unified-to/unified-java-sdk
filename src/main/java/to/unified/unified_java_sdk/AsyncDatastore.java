@@ -112,7 +112,10 @@ public class AsyncDatastore {
      * Create a database
      * 
      * <p>Creates a DatastoreDatabase. Provide the unified DatastoreDatabase fields in the request body; they
-     * are mapped to the provider's API. Returns the created DatastoreDatabase.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DatastoreDatabase.
      * 
      * @return The async call builder
      */
@@ -124,7 +127,10 @@ public class AsyncDatastore {
      * Create a database
      * 
      * <p>Creates a DatastoreDatabase. Provide the unified DatastoreDatabase fields in the request body; they
-     * are mapped to the provider's API. Returns the created DatastoreDatabase.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DatastoreDatabase.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateDatastoreDatabaseResponse>} - The async response
@@ -137,7 +143,10 @@ public class AsyncDatastore {
      * Create a database
      * 
      * <p>Creates a DatastoreDatabase. Provide the unified DatastoreDatabase fields in the request body; they
-     * are mapped to the provider's API. Returns the created DatastoreDatabase.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DatastoreDatabase.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -155,7 +164,10 @@ public class AsyncDatastore {
      * Create a query
      * 
      * <p>Creates a DatastoreQuery. Provide the unified DatastoreQuery fields in the request body; they are
-     * mapped to the provider's API. Returns the created DatastoreQuery.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DatastoreQuery.
      * 
      * @return The async call builder
      */
@@ -167,7 +179,10 @@ public class AsyncDatastore {
      * Create a query
      * 
      * <p>Creates a DatastoreQuery. Provide the unified DatastoreQuery fields in the request body; they are
-     * mapped to the provider's API. Returns the created DatastoreQuery.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DatastoreQuery.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateDatastoreQueryResponse>} - The async response
@@ -180,7 +195,10 @@ public class AsyncDatastore {
      * Create a query
      * 
      * <p>Creates a DatastoreQuery. Provide the unified DatastoreQuery fields in the request body; they are
-     * mapped to the provider's API. Returns the created DatastoreQuery.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DatastoreQuery.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -198,7 +216,10 @@ public class AsyncDatastore {
      * Create a record
      * 
      * <p>Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are
-     * mapped to the provider's API. Returns the created DatastoreRecord.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DatastoreRecord.
      * 
      * @return The async call builder
      */
@@ -210,7 +231,10 @@ public class AsyncDatastore {
      * Create a record
      * 
      * <p>Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are
-     * mapped to the provider's API. Returns the created DatastoreRecord.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DatastoreRecord.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateDatastoreRecordResponse>} - The async response
@@ -223,7 +247,10 @@ public class AsyncDatastore {
      * Create a record
      * 
      * <p>Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are
-     * mapped to the provider's API. Returns the created DatastoreRecord.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DatastoreRecord.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -241,7 +268,10 @@ public class AsyncDatastore {
      * Create a table
      * 
      * <p>Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are
-     * mapped to the provider's API. Returns the created DatastoreTable.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DatastoreTable.
      * 
      * @return The async call builder
      */
@@ -253,7 +283,10 @@ public class AsyncDatastore {
      * Create a table
      * 
      * <p>Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are
-     * mapped to the provider's API. Returns the created DatastoreTable.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DatastoreTable.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateDatastoreTableResponse>} - The async response
@@ -266,7 +299,10 @@ public class AsyncDatastore {
      * Create a table
      * 
      * <p>Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are
-     * mapped to the provider's API. Returns the created DatastoreTable.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DatastoreTable.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -587,7 +623,8 @@ public class AsyncDatastore {
      * Update a database
      * 
      * <p>Updates the DatastoreDatabase identified by `id`. Provide the unified DatastoreDatabase fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -599,7 +636,8 @@ public class AsyncDatastore {
      * Update a database
      * 
      * <p>Updates the DatastoreDatabase identified by `id`. Provide the unified DatastoreDatabase fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchDatastoreDatabaseResponse>} - The async response
@@ -612,7 +650,8 @@ public class AsyncDatastore {
      * Update a database
      * 
      * <p>Updates the DatastoreDatabase identified by `id`. Provide the unified DatastoreDatabase fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -630,7 +669,8 @@ public class AsyncDatastore {
      * Update a record
      * 
      * <p>Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -642,7 +682,8 @@ public class AsyncDatastore {
      * Update a record
      * 
      * <p>Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchDatastoreRecordResponse>} - The async response
@@ -655,7 +696,8 @@ public class AsyncDatastore {
      * Update a record
      * 
      * <p>Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -673,7 +715,8 @@ public class AsyncDatastore {
      * Update a table
      * 
      * <p>Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -685,7 +728,8 @@ public class AsyncDatastore {
      * Update a table
      * 
      * <p>Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchDatastoreTableResponse>} - The async response
@@ -698,7 +742,8 @@ public class AsyncDatastore {
      * Update a table
      * 
      * <p>Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -836,7 +881,8 @@ public class AsyncDatastore {
      * Update a database
      * 
      * <p>Updates the DatastoreDatabase identified by `id`. Provide the unified DatastoreDatabase fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -848,7 +894,8 @@ public class AsyncDatastore {
      * Update a database
      * 
      * <p>Updates the DatastoreDatabase identified by `id`. Provide the unified DatastoreDatabase fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateDatastoreDatabaseResponse>} - The async response
@@ -861,7 +908,8 @@ public class AsyncDatastore {
      * Update a database
      * 
      * <p>Updates the DatastoreDatabase identified by `id`. Provide the unified DatastoreDatabase fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -879,7 +927,8 @@ public class AsyncDatastore {
      * Update a record
      * 
      * <p>Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -891,7 +940,8 @@ public class AsyncDatastore {
      * Update a record
      * 
      * <p>Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateDatastoreRecordResponse>} - The async response
@@ -904,7 +954,8 @@ public class AsyncDatastore {
      * Update a record
      * 
      * <p>Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -922,7 +973,8 @@ public class AsyncDatastore {
      * Update a table
      * 
      * <p>Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -934,7 +986,8 @@ public class AsyncDatastore {
      * Update a table
      * 
      * <p>Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateDatastoreTableResponse>} - The async response
@@ -947,7 +1000,8 @@ public class AsyncDatastore {
      * Update a table
      * 
      * <p>Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

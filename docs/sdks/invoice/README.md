@@ -13,7 +13,7 @@
 
 ## createAccountingInvoice
 
-Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Returns the created AccountingInvoice.
+Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingInvoice.
 
 ### Example Usage
 
@@ -44,13 +44,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://simplistic-translation.com")
-                            .id("307fce90-5a82-48eb-bc06-1e320203cdf7")
+                            .id("75dba407-8ba4-4123-93d3-a27e8f762cb9")
                             .mimeType("application/pdf")
                             .name("INV-77705.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://squiggly-amnesty.name/")
-                            .id("5cab97ff-b10e-4408-900c-0f334fa186d4")
+                            .id("8f550599-077f-42b6-9bd6-9240ea258f2b")
                             .mimeType("application/pdf")
                             .name("INV-77705-1.pdf")
                             .build()))
@@ -61,7 +61,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2022-12-07T14:17:29.587Z"))
                     .extendedNotes(List.of())
-                    .id("816ed587-b73a-4d37-8df8-635302439f2f")
+                    .id("d6e513fb-19b6-4c11-896c-2c1205105679")
                     .invoiceNumber("INV-77705")
                     .isInclusiveOfTax(false)
                     .issuedAt(OffsetDateTime.parse("2022-11-07T14:17:29.587Z"))
@@ -80,7 +80,7 @@ public class Application {
                     .term(AccountingInvoiceTerm.NET25)
                     .totalAmount(0d)
                     .type(AccountingInvoiceType.INVOICE)
-                    .updatedAt(OffsetDateTime.parse("2026-06-13T06:16:16.068Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-14T03:30:09.305Z"))
                     .url("https://helpful-exterior.com/invoices/INV-77705")
                     .build())
                 .connectionId("<id>")
@@ -230,7 +230,7 @@ public class Application {
 
 ## patchAccountingInvoice
 
-Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -261,13 +261,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://simplistic-translation.com")
-                            .id("98b875b0-9b43-49bd-b8e3-c2eabe19b909")
+                            .id("abb9eee3-4d42-4899-9e51-1da47644b080")
                             .mimeType("application/pdf")
                             .name("INV-77705.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://squiggly-amnesty.name/")
-                            .id("5c8c51f7-bfed-440a-92fa-6a501205eed6")
+                            .id("63f4743f-f054-4a88-a340-8cdcdb325e85")
                             .mimeType("application/pdf")
                             .name("INV-77705-1.pdf")
                             .build()))
@@ -278,7 +278,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2022-12-07T14:17:29.587Z"))
                     .extendedNotes(List.of())
-                    .id("acebb426-d904-45e2-9ff8-75097a660a82")
+                    .id("94927a58-cfaa-4288-9c9c-2a3a1caff777")
                     .invoiceNumber("INV-77705")
                     .isInclusiveOfTax(false)
                     .issuedAt(OffsetDateTime.parse("2022-11-07T14:17:29.587Z"))
@@ -297,7 +297,7 @@ public class Application {
                     .term(AccountingInvoiceTerm.NET25)
                     .totalAmount(0d)
                     .type(AccountingInvoiceType.INVOICE)
-                    .updatedAt(OffsetDateTime.parse("2026-06-13T06:16:16.090Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-14T03:30:09.325Z"))
                     .url("https://helpful-exterior.com/invoices/INV-77705")
                     .build())
                 .connectionId("<id>")
@@ -389,7 +389,7 @@ public class Application {
 
 ## updateAccountingInvoice
 
-Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -420,13 +420,13 @@ public class Application {
                     .attachments(List.of(
                         AccountingAttachment.builder()
                             .downloadUrl("https://simplistic-translation.com")
-                            .id("98b875b0-9b43-49bd-b8e3-c2eabe19b909")
+                            .id("abb9eee3-4d42-4899-9e51-1da47644b080")
                             .mimeType("application/pdf")
                             .name("INV-77705.pdf")
                             .build(),
                         AccountingAttachment.builder()
                             .downloadUrl("https://squiggly-amnesty.name/")
-                            .id("5c8c51f7-bfed-440a-92fa-6a501205eed6")
+                            .id("63f4743f-f054-4a88-a340-8cdcdb325e85")
                             .mimeType("application/pdf")
                             .name("INV-77705-1.pdf")
                             .build()))
@@ -437,7 +437,7 @@ public class Application {
                     .discountAmount(0d)
                     .dueAt(OffsetDateTime.parse("2022-12-07T14:17:29.587Z"))
                     .extendedNotes(List.of())
-                    .id("acebb426-d904-45e2-9ff8-75097a660a82")
+                    .id("94927a58-cfaa-4288-9c9c-2a3a1caff777")
                     .invoiceNumber("INV-77705")
                     .isInclusiveOfTax(false)
                     .issuedAt(OffsetDateTime.parse("2022-11-07T14:17:29.587Z"))
@@ -456,7 +456,7 @@ public class Application {
                     .term(AccountingInvoiceTerm.NET25)
                     .totalAmount(0d)
                     .type(AccountingInvoiceType.INVOICE)
-                    .updatedAt(OffsetDateTime.parse("2026-06-13T06:16:16.090Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-14T03:30:09.325Z"))
                     .url("https://helpful-exterior.com/invoices/INV-77705")
                     .build())
                 .connectionId("<id>")

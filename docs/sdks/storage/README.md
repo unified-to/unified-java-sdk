@@ -13,7 +13,7 @@
 
 ## createStorageFile
 
-Creates a StorageFile. Provide the unified StorageFile fields in the request body; they are mapped to the provider's API. Returns the created StorageFile.
+Creates a StorageFile. Provide the unified StorageFile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created StorageFile.
 
 ### Example Usage
 
@@ -45,7 +45,7 @@ public class Application {
                     .description("Debilito cimentarius virgo acidus thymbra.")
                     .downloadUrl("https://messy-clamp.net/")
                     .hash("9d88dda7bc0acaa8472fdef2307f94a1fc355cef")
-                    .id("f9686a52-2c70-4141-8980-8b3d4a1cff7b")
+                    .id("55f3dfbb-95f1-40b5-a198-ebd71d0cab7a")
                     .metadata(List.of())
                     .mimeType("application/pdf")
                     .name("joshingly.pdf")
@@ -53,7 +53,7 @@ public class Application {
                     .tags(List.of(
                         "derelinquo"))
                     .type(StorageFileType.FOLDER)
-                    .updatedAt(OffsetDateTime.parse("2023-02-21T10:11:29.021Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-21T16:50:25.123Z"))
                     .version("1")
                     .webUrl("https://likable-widow.org/")
                     .build())
@@ -204,7 +204,7 @@ public class Application {
 
 ## patchStorageFile
 
-Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body.
+Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -236,7 +236,7 @@ public class Application {
                     .description("Debilito cimentarius virgo acidus thymbra.")
                     .downloadUrl("https://messy-clamp.net/")
                     .hash("9d88dda7bc0acaa8472fdef2307f94a1fc355cef")
-                    .id("affe70fa-db1a-445f-94c7-fba654bb1a4c")
+                    .id("be394cd1-6a03-4589-9791-c889d6ae7617")
                     .metadata(List.of())
                     .mimeType("application/pdf")
                     .name("joshingly.pdf")
@@ -244,7 +244,7 @@ public class Application {
                     .tags(List.of(
                         "derelinquo"))
                     .type(StorageFileType.FOLDER)
-                    .updatedAt(OffsetDateTime.parse("2023-02-21T10:11:29.025Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-21T16:50:25.125Z"))
                     .version("1")
                     .webUrl("https://likable-widow.org/")
                     .build())
@@ -337,7 +337,7 @@ public class Application {
 
 ## updateStorageFile
 
-Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body.
+Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -369,7 +369,7 @@ public class Application {
                     .description("Debilito cimentarius virgo acidus thymbra.")
                     .downloadUrl("https://messy-clamp.net/")
                     .hash("9d88dda7bc0acaa8472fdef2307f94a1fc355cef")
-                    .id("affe70fa-db1a-445f-94c7-fba654bb1a4c")
+                    .id("be394cd1-6a03-4589-9791-c889d6ae7617")
                     .metadata(List.of())
                     .mimeType("application/pdf")
                     .name("joshingly.pdf")
@@ -377,7 +377,7 @@ public class Application {
                     .tags(List.of(
                         "derelinquo"))
                     .type(StorageFileType.FOLDER)
-                    .updatedAt(OffsetDateTime.parse("2023-02-21T10:11:29.025Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-21T16:50:25.125Z"))
                     .version("1")
                     .webUrl("https://likable-widow.org/")
                     .build())

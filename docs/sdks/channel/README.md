@@ -13,7 +13,7 @@
 
 ## createMessagingChannel
 
-Creates a MessagingChannel. Provide the unified MessagingChannel fields in the request body; they are mapped to the provider's API. Returns the created MessagingChannel.
+Creates a MessagingChannel. Provide the unified MessagingChannel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MessagingChannel.
 
 ### Example Usage
 
@@ -45,13 +45,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-10-05T02:09:22.795Z"))
                     .description("Triduana tenuis.")
                     .hasSubchannels(true)
-                    .id("14f7b76d-af17-45e5-91f0-4ec41680cb76")
+                    .id("11d52c5e-ad29-42bb-82c5-3449897bf3f1")
                     .isActive(false)
                     .isPrivate(true)
                     .members(List.of())
                     .metadata(List.of())
                     .name("tutis")
-                    .updatedAt(OffsetDateTime.parse("2026-07-10T14:19:48.701Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-07-11T11:16:08.993Z"))
                     .webUrl("https://blue-intent.biz")
                     .build())
                 .connectionId("<id>")
@@ -201,7 +201,7 @@ public class Application {
 
 ## patchMessagingChannel
 
-Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body.
+Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -233,13 +233,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-10-05T02:09:22.795Z"))
                     .description("Triduana tenuis.")
                     .hasSubchannels(true)
-                    .id("23d159fa-c5f8-4226-8530-b84933a3f3e5")
+                    .id("8c5e05c2-e1ed-45e4-8a40-4e07b8a991c4")
                     .isActive(false)
                     .isPrivate(true)
                     .members(List.of())
                     .metadata(List.of())
                     .name("tutis")
-                    .updatedAt(OffsetDateTime.parse("2026-07-10T14:19:48.710Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-07-11T11:16:08.997Z"))
                     .webUrl("https://blue-intent.biz")
                     .build())
                 .connectionId("<id>")
@@ -331,7 +331,7 @@ public class Application {
 
 ## updateMessagingChannel
 
-Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body.
+Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -363,13 +363,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-10-05T02:09:22.795Z"))
                     .description("Triduana tenuis.")
                     .hasSubchannels(true)
-                    .id("23d159fa-c5f8-4226-8530-b84933a3f3e5")
+                    .id("8c5e05c2-e1ed-45e4-8a40-4e07b8a991c4")
                     .isActive(false)
                     .isPrivate(true)
                     .members(List.of())
                     .metadata(List.of())
                     .name("tutis")
-                    .updatedAt(OffsetDateTime.parse("2026-07-10T14:19:48.710Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-07-11T11:16:08.997Z"))
                     .webUrl("https://blue-intent.biz")
                     .build())
                 .connectionId("<id>")

@@ -13,7 +13,7 @@
 
 ## createHrisTimeoff
 
-Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeoff.
+Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeoff.
 
 ### Example Usage
 
@@ -42,7 +42,7 @@ public class Application {
         CreateHrisTimeoffRequest req = CreateHrisTimeoffRequest.builder()
                 .hrisTimeoff(HrisTimeoff.builder()
                     .userId("<id>")
-                    .approvedAt(OffsetDateTime.parse("2022-02-27T18:41:49.961Z"))
+                    .approvedAt(OffsetDateTime.parse("2022-02-27T20:32:18.053Z"))
                     .attachments(List.of(
                         HrisAttachment.builder()
                             .contentType("application/pdf")
@@ -55,16 +55,16 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-10-06T18:00:20.615Z"))
                     .duration(4d)
                     .durationType(DurationType.DAY)
-                    .endAt(OffsetDateTime.parse("2025-02-03T20:32:29.103Z"))
-                    .id("8b7c315e-db1d-4ef3-933b-f0a83a171662")
+                    .endAt(OffsetDateTime.parse("2025-02-04T12:05:13.323Z"))
+                    .id("00588d04-62fc-49a2-b25f-da7f0d303f2b")
                     .isPaid(true)
                     .metadata(List.of())
                     .originalType("blandior ventus")
                     .reason("tam")
-                    .startAt(OffsetDateTime.parse("2023-09-26T19:05:58.313Z"))
+                    .startAt(OffsetDateTime.parse("2023-09-27T04:18:14.241Z"))
                     .status(HrisTimeoffStatus.DENIED)
                     .type(HrisTimeoffType.IN_LIEU)
-                    .updatedAt(OffsetDateTime.parse("2022-07-21T14:39:43.332Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-07-21T18:20:30.453Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -213,7 +213,7 @@ public class Application {
 
 ## patchHrisTimeoff
 
-Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -242,7 +242,7 @@ public class Application {
         PatchHrisTimeoffRequest req = PatchHrisTimeoffRequest.builder()
                 .hrisTimeoff(HrisTimeoff.builder()
                     .userId("<id>")
-                    .approvedAt(OffsetDateTime.parse("2022-02-27T18:41:49.962Z"))
+                    .approvedAt(OffsetDateTime.parse("2022-02-27T20:32:18.054Z"))
                     .attachments(List.of(
                         HrisAttachment.builder()
                             .contentType("application/pdf")
@@ -255,16 +255,16 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-10-06T18:00:20.615Z"))
                     .duration(4d)
                     .durationType(DurationType.DAY)
-                    .endAt(OffsetDateTime.parse("2025-02-03T20:32:29.108Z"))
-                    .id("b3652438-4bfd-42db-b964-ddedfbfad79e")
+                    .endAt(OffsetDateTime.parse("2025-02-04T12:05:13.327Z"))
+                    .id("f53e6e79-5d61-4e02-b631-aa58f143c43e")
                     .isPaid(true)
                     .metadata(List.of())
                     .originalType("blandior ventus")
                     .reason("tam")
-                    .startAt(OffsetDateTime.parse("2023-09-26T19:05:58.316Z"))
+                    .startAt(OffsetDateTime.parse("2023-09-27T04:18:14.243Z"))
                     .status(HrisTimeoffStatus.DENIED)
                     .type(HrisTimeoffType.IN_LIEU)
-                    .updatedAt(OffsetDateTime.parse("2022-07-21T14:39:43.333Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-07-21T18:20:30.454Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -355,7 +355,7 @@ public class Application {
 
 ## updateHrisTimeoff
 
-Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -384,7 +384,7 @@ public class Application {
         UpdateHrisTimeoffRequest req = UpdateHrisTimeoffRequest.builder()
                 .hrisTimeoff(HrisTimeoff.builder()
                     .userId("<id>")
-                    .approvedAt(OffsetDateTime.parse("2022-02-27T18:41:49.962Z"))
+                    .approvedAt(OffsetDateTime.parse("2022-02-27T20:32:18.054Z"))
                     .attachments(List.of(
                         HrisAttachment.builder()
                             .contentType("application/pdf")
@@ -397,16 +397,16 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2021-10-06T18:00:20.615Z"))
                     .duration(4d)
                     .durationType(DurationType.DAY)
-                    .endAt(OffsetDateTime.parse("2025-02-03T20:32:29.108Z"))
-                    .id("b3652438-4bfd-42db-b964-ddedfbfad79e")
+                    .endAt(OffsetDateTime.parse("2025-02-04T12:05:13.327Z"))
+                    .id("f53e6e79-5d61-4e02-b631-aa58f143c43e")
                     .isPaid(true)
                     .metadata(List.of())
                     .originalType("blandior ventus")
                     .reason("tam")
-                    .startAt(OffsetDateTime.parse("2023-09-26T19:05:58.316Z"))
+                    .startAt(OffsetDateTime.parse("2023-09-27T04:18:14.243Z"))
                     .status(HrisTimeoffStatus.DENIED)
                     .type(HrisTimeoffType.IN_LIEU)
-                    .updatedAt(OffsetDateTime.parse("2022-07-21T14:39:43.333Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-07-21T18:20:30.454Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

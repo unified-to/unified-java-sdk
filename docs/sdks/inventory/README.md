@@ -15,7 +15,7 @@
 
 ## createCommerceInventory
 
-Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Returns the created CommerceInventory.
+Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceInventory.
 
 ### Example Usage
 
@@ -45,9 +45,9 @@ public class Application {
         CreateCommerceInventoryRequest req = CreateCommerceInventoryRequest.builder()
                 .commerceInventory(CommerceInventory.builder()
                     .available(337d)
-                    .id("cd60d93e-d6c8-464d-832e-f99b9114301a")
+                    .id("ec2cfb0c-b8df-40d2-814c-56e172fedfcb")
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2026-01-06T02:41:16.844Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-01-06T22:14:20.866Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -311,7 +311,7 @@ public class Application {
 
 ## patchCommerceInventory
 
-Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -341,9 +341,9 @@ public class Application {
         PatchCommerceInventoryRequest req = PatchCommerceInventoryRequest.builder()
                 .commerceInventory(CommerceInventory.builder()
                     .available(337d)
-                    .id("7434d6d0-81f1-416d-9254-710d9c889087")
+                    .id("5281cd26-46c8-4149-810b-50c4150ba08b")
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2026-01-06T02:41:16.849Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-01-06T22:14:20.870Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -434,7 +434,7 @@ public class Application {
 
 ## updateCommerceInventory
 
-Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -464,9 +464,9 @@ public class Application {
         UpdateCommerceInventoryRequest req = UpdateCommerceInventoryRequest.builder()
                 .commerceInventory(CommerceInventory.builder()
                     .available(337d)
-                    .id("7434d6d0-81f1-416d-9254-710d9c889087")
+                    .id("5281cd26-46c8-4149-810b-50c4150ba08b")
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2026-01-06T02:41:16.849Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-01-06T22:14:20.870Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

@@ -80,7 +80,10 @@ public class AsyncPart {
      * Create a part
      * 
      * <p>Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the
-     * provider's API. Returns the created DmsPart.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsPart.
      * 
      * @return The async call builder
      */
@@ -92,7 +95,10 @@ public class AsyncPart {
      * Create a part
      * 
      * <p>Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the
-     * provider's API. Returns the created DmsPart.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsPart.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateDmsPartResponse>} - The async response
@@ -105,7 +111,10 @@ public class AsyncPart {
      * Create a part
      * 
      * <p>Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the
-     * provider's API. Returns the created DmsPart.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsPart.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -123,7 +132,10 @@ public class AsyncPart {
      * Create a part
      * 
      * <p>Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the
-     * provider's API. Returns the created PlmPart.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmPart.
      * 
      * @return The async call builder
      */
@@ -135,7 +147,10 @@ public class AsyncPart {
      * Create a part
      * 
      * <p>Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the
-     * provider's API. Returns the created PlmPart.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmPart.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreatePlmPartResponse>} - The async response
@@ -148,7 +163,10 @@ public class AsyncPart {
      * Create a part
      * 
      * <p>Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the
-     * provider's API. Returns the created PlmPart.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PlmPart.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -368,7 +386,8 @@ public class AsyncPart {
      * Update a part
      * 
      * <p>Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -380,7 +399,8 @@ public class AsyncPart {
      * Update a part
      * 
      * <p>Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchDmsPartResponse>} - The async response
@@ -393,7 +413,8 @@ public class AsyncPart {
      * Update a part
      * 
      * <p>Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -411,7 +432,8 @@ public class AsyncPart {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -423,7 +445,8 @@ public class AsyncPart {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchPlmPartResponse>} - The async response
@@ -436,7 +459,8 @@ public class AsyncPart {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -494,7 +518,8 @@ public class AsyncPart {
      * Update a part
      * 
      * <p>Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -506,7 +531,8 @@ public class AsyncPart {
      * Update a part
      * 
      * <p>Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateDmsPartResponse>} - The async response
@@ -519,7 +545,8 @@ public class AsyncPart {
      * Update a part
      * 
      * <p>Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -537,7 +564,8 @@ public class AsyncPart {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -549,7 +577,8 @@ public class AsyncPart {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdatePlmPartResponse>} - The async response
@@ -562,7 +591,8 @@ public class AsyncPart {
      * Update a part
      * 
      * <p>Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -25,7 +25,7 @@
 
 ## createAnalyticsEvent
 
-Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsEvent.
+Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsEvent.
 
 ### Example Usage
 
@@ -55,13 +55,13 @@ public class Application {
                 .analyticsEvent(AnalyticsEvent.builder()
                     .createdAt(OffsetDateTime.parse("2023-06-21T03:13:22.954Z"))
                     .eventType(EventType.SCREEN_VIEW)
-                    .id("a470cadb-a284-49c7-82af-140248cf59a9")
+                    .id("705e72a9-01fb-4143-a8ec-1eea886ef849")
                     .metadata(Map.ofEntries(
                         Map.entry("key", PropertyAnalyticsEventMetadata.builder()
                             .build())))
                     .name("page_view")
                     .pageUrl("https://colossal-intellect.info/")
-                    .updatedAt(OffsetDateTime.parse("2023-09-29T05:31:35.161Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-09-29T07:25:48.563Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -95,7 +95,7 @@ public class Application {
 
 ## createAnalyticsProperty
 
-Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsProperty.
+Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsProperty.
 
 ### Example Usage
 
@@ -125,10 +125,10 @@ public class Application {
                 .analyticsProperty(AnalyticsProperty.builder()
                     .createdAt(OffsetDateTime.parse("2021-09-05T19:04:58.430Z"))
                     .currency("USD")
-                    .id("a29e3a93-3b97-45ce-912d-5e9f2e35aab7")
+                    .id("735c2063-c98c-4970-8534-712c1550cbb5")
                     .name("Graham - Glover")
                     .timezone("UTC")
-                    .updatedAt(OffsetDateTime.parse("2021-09-15T03:10:16.880Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-09-15T03:17:19.664Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -162,7 +162,7 @@ public class Application {
 
 ## createAnalyticsVisitor
 
-Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsVisitor.
+Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsVisitor.
 
 ### Example Usage
 
@@ -193,13 +193,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
                     .email("madisen.jenkins@icloud.com")
                     .firstSeenAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
-                    .id("8153fcb0-ca1e-4720-97c9-a4120fd48043")
-                    .lastSeenAt(OffsetDateTime.parse("2025-02-22T11:47:02.406Z"))
+                    .id("a0b14b9d-11e4-4ed4-9773-ea6d15ae3f81")
+                    .lastSeenAt(OffsetDateTime.parse("2025-02-23T05:26:25.182Z"))
                     .metadata(Map.ofEntries(
                         Map.entry("segment", PropertyAnalyticsVisitorMetadata.builder()
                             .build())))
                     .totalEvents(2916d)
-                    .updatedAt(OffsetDateTime.parse("2025-08-15T00:35:43.836Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-15T19:58:49.144Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -750,7 +750,7 @@ public class Application {
 
 ## patchAnalyticsProperty
 
-Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -780,10 +780,10 @@ public class Application {
                 .analyticsProperty(AnalyticsProperty.builder()
                     .createdAt(OffsetDateTime.parse("2021-09-05T19:04:58.430Z"))
                     .currency("USD")
-                    .id("2dfc38c0-da96-44d9-8ac5-ec4d6e963473")
+                    .id("04b8e555-1778-4475-b8bb-66398c3b6b71")
                     .name("Graham - Glover")
                     .timezone("UTC")
-                    .updatedAt(OffsetDateTime.parse("2021-09-15T03:10:16.880Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-09-15T03:17:19.664Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -818,7 +818,7 @@ public class Application {
 
 ## patchAnalyticsVisitor
 
-Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -849,13 +849,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
                     .email("madisen.jenkins@icloud.com")
                     .firstSeenAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
-                    .id("41c13775-e324-4368-90ac-e0d3018483a1")
-                    .lastSeenAt(OffsetDateTime.parse("2025-02-22T11:47:02.413Z"))
+                    .id("e3308552-9b64-4d81-b6b4-43e5da1fe540")
+                    .lastSeenAt(OffsetDateTime.parse("2025-02-23T05:26:25.188Z"))
                     .metadata(Map.ofEntries(
                         Map.entry("segment", PropertyAnalyticsVisitorMetadata.builder()
                             .build())))
                     .totalEvents(2916d)
-                    .updatedAt(OffsetDateTime.parse("2025-08-15T00:35:43.844Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-15T19:58:49.151Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1002,7 +1002,7 @@ public class Application {
 
 ## updateAnalyticsProperty
 
-Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1032,10 +1032,10 @@ public class Application {
                 .analyticsProperty(AnalyticsProperty.builder()
                     .createdAt(OffsetDateTime.parse("2021-09-05T19:04:58.430Z"))
                     .currency("USD")
-                    .id("2dfc38c0-da96-44d9-8ac5-ec4d6e963473")
+                    .id("04b8e555-1778-4475-b8bb-66398c3b6b71")
                     .name("Graham - Glover")
                     .timezone("UTC")
-                    .updatedAt(OffsetDateTime.parse("2021-09-15T03:10:16.880Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-09-15T03:17:19.664Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1070,7 +1070,7 @@ public class Application {
 
 ## updateAnalyticsVisitor
 
-Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1101,13 +1101,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
                     .email("madisen.jenkins@icloud.com")
                     .firstSeenAt(OffsetDateTime.parse("2020-04-16T20:29:48.281Z"))
-                    .id("41c13775-e324-4368-90ac-e0d3018483a1")
-                    .lastSeenAt(OffsetDateTime.parse("2025-02-22T11:47:02.413Z"))
+                    .id("e3308552-9b64-4d81-b6b4-43e5da1fe540")
+                    .lastSeenAt(OffsetDateTime.parse("2025-02-23T05:26:25.188Z"))
                     .metadata(Map.ofEntries(
                         Map.entry("segment", PropertyAnalyticsVisitorMetadata.builder()
                             .build())))
                     .totalEvents(2916d)
-                    .updatedAt(OffsetDateTime.parse("2025-08-15T00:35:43.844Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-08-15T19:58:49.151Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

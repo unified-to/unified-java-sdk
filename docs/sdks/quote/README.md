@@ -15,7 +15,7 @@
 
 ## createAccountingQuote
 
-Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Returns the created AccountingQuote.
+Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingQuote.
 
 ### Example Usage
 
@@ -75,7 +75,7 @@ public class Application {
 
 ## createPrintingQuote
 
-Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Returns the created PrintingQuote.
+Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingQuote.
 
 ### Example Usage
 
@@ -106,7 +106,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2019-01-02T03:42:06.944Z"))
                     .currency("USD")
                     .discountAmount(0d)
-                    .id("43e7b873-1ab0-440f-93e9-01ef4a5e0c3a")
+                    .id("a304ac0b-3775-4c10-9025-0b0693fb324a")
                     .lineitems(List.of(
                         PrintingLineitem.builder()
                             .files(List.of(
@@ -204,7 +204,7 @@ public class Application {
 
 ## createPropertyQuote
 
-Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Returns the created PropertyQuote.
+Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyQuote.
 
 ### Example Usage
 
@@ -237,9 +237,9 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-12-18T19:14:11.415Z"))
                     .currency("USD")
                     .depositAmount(594.54)
-                    .endAt(OffsetDateTime.parse("2027-01-01"))
+                    .endAt(OffsetDateTime.parse("2027-01-02"))
                     .guests(2d)
-                    .id("9bd87c6f-ebca-41fe-83b4-6dac8ae80a5f")
+                    .id("e39358a2-1c0c-4921-bdaf-407401265ac3")
                     .lineItems(List.of(
                         PropertyLineitem.builder()
                             .amount(1665d)
@@ -260,7 +260,7 @@ public class Application {
                             .name("Lodging tax")
                             .type(PropertyLineitemType.TAX)
                             .build()))
-                    .startAt(OffsetDateTime.parse("2026-12-23"))
+                    .startAt(OffsetDateTime.parse("2026-12-24"))
                     .totalAmount(1981.8)
                     .build())
                 .connectionId("<id>")
@@ -410,7 +410,7 @@ public class Application {
 
 ## patchAccountingQuote
 
-Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -527,7 +527,7 @@ public class Application {
 
 ## updateAccountingQuote
 
-Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 

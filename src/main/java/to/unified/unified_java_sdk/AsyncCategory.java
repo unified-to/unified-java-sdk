@@ -92,7 +92,10 @@ public class AsyncCategory {
      * Create a category
      * 
      * <p>Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body;
-     * they are mapped to the provider's API. Returns the created AccountingCategory.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingCategory.
      * 
      * @return The async call builder
      */
@@ -104,7 +107,10 @@ public class AsyncCategory {
      * Create a category
      * 
      * <p>Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body;
-     * they are mapped to the provider's API. Returns the created AccountingCategory.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingCategory.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAccountingCategoryResponse>} - The async response
@@ -117,7 +123,10 @@ public class AsyncCategory {
      * Create a category
      * 
      * <p>Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body;
-     * they are mapped to the provider's API. Returns the created AccountingCategory.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingCategory.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -135,7 +144,10 @@ public class AsyncCategory {
      * Create a category
      * 
      * <p>Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they
-     * are mapped to the provider's API. Returns the created TicketingCategory.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TicketingCategory.
      * 
      * @return The async call builder
      */
@@ -147,7 +159,10 @@ public class AsyncCategory {
      * Create a category
      * 
      * <p>Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they
-     * are mapped to the provider's API. Returns the created TicketingCategory.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TicketingCategory.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateTicketingCategoryResponse>} - The async response
@@ -160,7 +175,10 @@ public class AsyncCategory {
      * Create a category
      * 
      * <p>Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they
-     * are mapped to the provider's API. Returns the created TicketingCategory.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created TicketingCategory.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -481,7 +499,8 @@ public class AsyncCategory {
      * Update a category
      * 
      * <p>Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -493,7 +512,8 @@ public class AsyncCategory {
      * Update a category
      * 
      * <p>Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAccountingCategoryResponse>} - The async response
@@ -506,7 +526,8 @@ public class AsyncCategory {
      * Update a category
      * 
      * <p>Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -524,7 +545,8 @@ public class AsyncCategory {
      * Update a category
      * 
      * <p>Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -536,7 +558,8 @@ public class AsyncCategory {
      * Update a category
      * 
      * <p>Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchTicketingCategoryResponse>} - The async response
@@ -549,7 +572,8 @@ public class AsyncCategory {
      * Update a category
      * 
      * <p>Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -647,7 +671,8 @@ public class AsyncCategory {
      * Update a category
      * 
      * <p>Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -659,7 +684,8 @@ public class AsyncCategory {
      * Update a category
      * 
      * <p>Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAccountingCategoryResponse>} - The async response
@@ -672,7 +698,8 @@ public class AsyncCategory {
      * Update a category
      * 
      * <p>Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -690,7 +717,8 @@ public class AsyncCategory {
      * Update a category
      * 
      * <p>Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -702,7 +730,8 @@ public class AsyncCategory {
      * Update a category
      * 
      * <p>Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateTicketingCategoryResponse>} - The async response
@@ -715,7 +744,8 @@ public class AsyncCategory {
      * Update a category
      * 
      * <p>Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

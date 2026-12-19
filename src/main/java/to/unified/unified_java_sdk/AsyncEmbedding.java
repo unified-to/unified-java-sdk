@@ -40,7 +40,10 @@ public class AsyncEmbedding {
      * Create an embedding
      * 
      * <p>Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are
-     * mapped to the provider's API. Returns the created GenaiEmbedding.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiEmbedding.
      * 
      * @return The async call builder
      */
@@ -52,7 +55,10 @@ public class AsyncEmbedding {
      * Create an embedding
      * 
      * <p>Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are
-     * mapped to the provider's API. Returns the created GenaiEmbedding.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiEmbedding.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateGenaiEmbeddingResponse>} - The async response
@@ -65,7 +71,10 @@ public class AsyncEmbedding {
      * Create an embedding
      * 
      * <p>Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are
-     * mapped to the provider's API. Returns the created GenaiEmbedding.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiEmbedding.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -442,7 +442,10 @@ public class Hris {
      * Create an attendance
      * 
      * <p>Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisAttendance.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisAttendance.
      * 
      * @return The call builder
      */
@@ -454,7 +457,10 @@ public class Hris {
      * Create an attendance
      * 
      * <p>Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisAttendance.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisAttendance.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -468,7 +474,10 @@ public class Hris {
      * Create an attendance
      * 
      * <p>Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisAttendance.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisAttendance.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -485,7 +494,10 @@ public class Hris {
      * Create a bankaccount
      * 
      * <p>Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisBankaccount.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisBankaccount.
      * 
      * @return The call builder
      */
@@ -497,7 +509,10 @@ public class Hris {
      * Create a bankaccount
      * 
      * <p>Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisBankaccount.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisBankaccount.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -511,7 +526,10 @@ public class Hris {
      * Create a bankaccount
      * 
      * <p>Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisBankaccount.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisBankaccount.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -528,7 +546,10 @@ public class Hris {
      * Create a benefit
      * 
      * <p>Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisBenefit.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisBenefit.
      * 
      * @return The call builder
      */
@@ -540,7 +561,10 @@ public class Hris {
      * Create a benefit
      * 
      * <p>Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisBenefit.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisBenefit.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -554,7 +578,10 @@ public class Hris {
      * Create a benefit
      * 
      * <p>Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisBenefit.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisBenefit.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -571,7 +598,10 @@ public class Hris {
      * Create a company
      * 
      * <p>Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisCompany.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisCompany.
      * 
      * @return The call builder
      */
@@ -583,7 +613,10 @@ public class Hris {
      * Create a company
      * 
      * <p>Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisCompany.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -597,7 +630,10 @@ public class Hris {
      * Create a company
      * 
      * <p>Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisCompany.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -614,7 +650,10 @@ public class Hris {
      * Create a deduction
      * 
      * <p>Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisDeduction.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDeduction.
      * 
      * @return The call builder
      */
@@ -626,7 +665,10 @@ public class Hris {
      * Create a deduction
      * 
      * <p>Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisDeduction.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDeduction.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -640,7 +682,10 @@ public class Hris {
      * Create a deduction
      * 
      * <p>Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisDeduction.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDeduction.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -657,7 +702,10 @@ public class Hris {
      * Create a device
      * 
      * <p>Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to
-     * the provider's API. Returns the created HrisDevice.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDevice.
      * 
      * @return The call builder
      */
@@ -669,7 +717,10 @@ public class Hris {
      * Create a device
      * 
      * <p>Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to
-     * the provider's API. Returns the created HrisDevice.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDevice.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -683,7 +734,10 @@ public class Hris {
      * Create a device
      * 
      * <p>Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to
-     * the provider's API. Returns the created HrisDevice.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDevice.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -700,7 +754,10 @@ public class Hris {
      * Create a document
      * 
      * <p>Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDocument.
      * 
      * @return The call builder
      */
@@ -712,7 +769,10 @@ public class Hris {
      * Create a document
      * 
      * <p>Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -726,7 +786,10 @@ public class Hris {
      * Create a document
      * 
      * <p>Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -743,7 +806,10 @@ public class Hris {
      * Create an earning
      * 
      * <p>Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisEarning.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisEarning.
      * 
      * @return The call builder
      */
@@ -755,7 +821,10 @@ public class Hris {
      * Create an earning
      * 
      * <p>Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisEarning.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisEarning.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -769,7 +838,10 @@ public class Hris {
      * Create an earning
      * 
      * <p>Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisEarning.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisEarning.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -786,7 +858,10 @@ public class Hris {
      * Create an employee
      * 
      * <p>Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisEmployee.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisEmployee.
      * 
      * @return The call builder
      */
@@ -798,7 +873,10 @@ public class Hris {
      * Create an employee
      * 
      * <p>Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisEmployee.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisEmployee.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -812,7 +890,10 @@ public class Hris {
      * Create an employee
      * 
      * <p>Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisEmployee.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisEmployee.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -829,7 +910,10 @@ public class Hris {
      * Create a group
      * 
      * <p>Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to
-     * the provider's API. Returns the created HrisGroup.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisGroup.
      * 
      * @return The call builder
      */
@@ -841,7 +925,10 @@ public class Hris {
      * Create a group
      * 
      * <p>Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to
-     * the provider's API. Returns the created HrisGroup.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisGroup.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -855,7 +942,10 @@ public class Hris {
      * Create a group
      * 
      * <p>Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to
-     * the provider's API. Returns the created HrisGroup.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisGroup.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -872,7 +962,10 @@ public class Hris {
      * Create a job
      * 
      * <p>Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created HrisJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisJob.
      * 
      * @return The call builder
      */
@@ -884,7 +977,10 @@ public class Hris {
      * Create a job
      * 
      * <p>Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created HrisJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisJob.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -898,7 +994,10 @@ public class Hris {
      * Create a job
      * 
      * <p>Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created HrisJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisJob.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -915,7 +1014,10 @@ public class Hris {
      * Create a location
      * 
      * <p>Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisLocation.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisLocation.
      * 
      * @return The call builder
      */
@@ -927,7 +1029,10 @@ public class Hris {
      * Create a location
      * 
      * <p>Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisLocation.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisLocation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -941,7 +1046,10 @@ public class Hris {
      * Create a location
      * 
      * <p>Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisLocation.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisLocation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -958,7 +1066,10 @@ public class Hris {
      * Create a taxonomy
      * 
      * <p>Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisTaxonomy.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTaxonomy.
      * 
      * @return The call builder
      */
@@ -970,7 +1081,10 @@ public class Hris {
      * Create a taxonomy
      * 
      * <p>Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisTaxonomy.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTaxonomy.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -984,7 +1098,10 @@ public class Hris {
      * Create a taxonomy
      * 
      * <p>Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisTaxonomy.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTaxonomy.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1001,7 +1118,10 @@ public class Hris {
      * Create a taxwithholding
      * 
      * <p>Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body;
-     * they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTaxwithholding.
      * 
      * @return The call builder
      */
@@ -1013,7 +1133,10 @@ public class Hris {
      * Create a taxwithholding
      * 
      * <p>Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body;
-     * they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTaxwithholding.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1027,7 +1150,10 @@ public class Hris {
      * Create a taxwithholding
      * 
      * <p>Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body;
-     * they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+     * they are mapped to the provider's API. Fields the integration does not support are not sent to it
+     * and are named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTaxwithholding.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1044,7 +1170,10 @@ public class Hris {
      * Create a timeoff
      * 
      * <p>Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisTimeoff.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTimeoff.
      * 
      * @return The call builder
      */
@@ -1056,7 +1185,10 @@ public class Hris {
      * Create a timeoff
      * 
      * <p>Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisTimeoff.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTimeoff.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1070,7 +1202,10 @@ public class Hris {
      * Create a timeoff
      * 
      * <p>Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped
-     * to the provider's API. Returns the created HrisTimeoff.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTimeoff.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1087,7 +1222,10 @@ public class Hris {
      * Create a timeshift
      * 
      * <p>Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisTimeshift.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTimeshift.
      * 
      * @return The call builder
      */
@@ -1099,7 +1237,10 @@ public class Hris {
      * Create a timeshift
      * 
      * <p>Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisTimeshift.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTimeshift.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1113,7 +1254,10 @@ public class Hris {
      * Create a timeshift
      * 
      * <p>Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are
-     * mapped to the provider's API. Returns the created HrisTimeshift.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HrisTimeshift.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3049,7 +3193,8 @@ public class Hris {
      * Update an attendance
      * 
      * <p>Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3061,7 +3206,8 @@ public class Hris {
      * Update an attendance
      * 
      * <p>Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3075,7 +3221,8 @@ public class Hris {
      * Update an attendance
      * 
      * <p>Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3092,7 +3239,8 @@ public class Hris {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3104,7 +3252,8 @@ public class Hris {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3118,7 +3267,8 @@ public class Hris {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3135,7 +3285,8 @@ public class Hris {
      * Update a benefit
      * 
      * <p>Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3147,7 +3298,8 @@ public class Hris {
      * Update a benefit
      * 
      * <p>Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3161,7 +3313,8 @@ public class Hris {
      * Update a benefit
      * 
      * <p>Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3178,7 +3331,8 @@ public class Hris {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3190,7 +3344,8 @@ public class Hris {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3204,7 +3359,8 @@ public class Hris {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3221,7 +3377,8 @@ public class Hris {
      * Update a deduction
      * 
      * <p>Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3233,7 +3390,8 @@ public class Hris {
      * Update a deduction
      * 
      * <p>Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3247,7 +3405,8 @@ public class Hris {
      * Update a deduction
      * 
      * <p>Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3264,7 +3423,8 @@ public class Hris {
      * Update a device
      * 
      * <p>Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3276,7 +3436,8 @@ public class Hris {
      * Update a device
      * 
      * <p>Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3290,7 +3451,8 @@ public class Hris {
      * Update a device
      * 
      * <p>Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3307,7 +3469,8 @@ public class Hris {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3319,7 +3482,8 @@ public class Hris {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3333,7 +3497,8 @@ public class Hris {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3350,7 +3515,8 @@ public class Hris {
      * Update an earning
      * 
      * <p>Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3362,7 +3528,8 @@ public class Hris {
      * Update an earning
      * 
      * <p>Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3376,7 +3543,8 @@ public class Hris {
      * Update an earning
      * 
      * <p>Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3393,7 +3561,8 @@ public class Hris {
      * Update an employee
      * 
      * <p>Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3405,7 +3574,8 @@ public class Hris {
      * Update an employee
      * 
      * <p>Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3419,7 +3589,8 @@ public class Hris {
      * Update an employee
      * 
      * <p>Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3436,7 +3607,8 @@ public class Hris {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3448,7 +3620,8 @@ public class Hris {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3462,7 +3635,8 @@ public class Hris {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3479,7 +3653,8 @@ public class Hris {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3491,7 +3666,8 @@ public class Hris {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3505,7 +3681,8 @@ public class Hris {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3522,7 +3699,8 @@ public class Hris {
      * Update a location
      * 
      * <p>Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3534,7 +3712,8 @@ public class Hris {
      * Update a location
      * 
      * <p>Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3548,7 +3727,8 @@ public class Hris {
      * Update a location
      * 
      * <p>Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3565,7 +3745,8 @@ public class Hris {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3577,7 +3758,8 @@ public class Hris {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3591,7 +3773,8 @@ public class Hris {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3608,7 +3791,8 @@ public class Hris {
      * Update a taxwithholding
      * 
      * <p>Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3620,7 +3804,8 @@ public class Hris {
      * Update a taxwithholding
      * 
      * <p>Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3634,7 +3819,8 @@ public class Hris {
      * Update a taxwithholding
      * 
      * <p>Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3651,7 +3837,8 @@ public class Hris {
      * Update a timeoff
      * 
      * <p>Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3663,7 +3850,8 @@ public class Hris {
      * Update a timeoff
      * 
      * <p>Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3677,7 +3865,8 @@ public class Hris {
      * Update a timeoff
      * 
      * <p>Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -3694,7 +3883,8 @@ public class Hris {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -3706,7 +3896,8 @@ public class Hris {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -3720,7 +3911,8 @@ public class Hris {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4377,7 +4569,8 @@ public class Hris {
      * Update an attendance
      * 
      * <p>Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4389,7 +4582,8 @@ public class Hris {
      * Update an attendance
      * 
      * <p>Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4403,7 +4597,8 @@ public class Hris {
      * Update an attendance
      * 
      * <p>Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4420,7 +4615,8 @@ public class Hris {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4432,7 +4628,8 @@ public class Hris {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4446,7 +4643,8 @@ public class Hris {
      * Update a bankaccount
      * 
      * <p>Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4463,7 +4661,8 @@ public class Hris {
      * Update a benefit
      * 
      * <p>Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4475,7 +4674,8 @@ public class Hris {
      * Update a benefit
      * 
      * <p>Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4489,7 +4689,8 @@ public class Hris {
      * Update a benefit
      * 
      * <p>Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4506,7 +4707,8 @@ public class Hris {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4518,7 +4720,8 @@ public class Hris {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4532,7 +4735,8 @@ public class Hris {
      * Update a company
      * 
      * <p>Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4549,7 +4753,8 @@ public class Hris {
      * Update a deduction
      * 
      * <p>Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4561,7 +4766,8 @@ public class Hris {
      * Update a deduction
      * 
      * <p>Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4575,7 +4781,8 @@ public class Hris {
      * Update a deduction
      * 
      * <p>Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4592,7 +4799,8 @@ public class Hris {
      * Update a device
      * 
      * <p>Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4604,7 +4812,8 @@ public class Hris {
      * Update a device
      * 
      * <p>Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4618,7 +4827,8 @@ public class Hris {
      * Update a device
      * 
      * <p>Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4635,7 +4845,8 @@ public class Hris {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4647,7 +4858,8 @@ public class Hris {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4661,7 +4873,8 @@ public class Hris {
      * Update a document
      * 
      * <p>Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4678,7 +4891,8 @@ public class Hris {
      * Update an earning
      * 
      * <p>Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4690,7 +4904,8 @@ public class Hris {
      * Update an earning
      * 
      * <p>Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4704,7 +4919,8 @@ public class Hris {
      * Update an earning
      * 
      * <p>Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4721,7 +4937,8 @@ public class Hris {
      * Update an employee
      * 
      * <p>Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4733,7 +4950,8 @@ public class Hris {
      * Update an employee
      * 
      * <p>Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4747,7 +4965,8 @@ public class Hris {
      * Update an employee
      * 
      * <p>Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4764,7 +4983,8 @@ public class Hris {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4776,7 +4996,8 @@ public class Hris {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4790,7 +5011,8 @@ public class Hris {
      * Update a group
      * 
      * <p>Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4807,7 +5029,8 @@ public class Hris {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4819,7 +5042,8 @@ public class Hris {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4833,7 +5057,8 @@ public class Hris {
      * Update a job
      * 
      * <p>Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4850,7 +5075,8 @@ public class Hris {
      * Update a location
      * 
      * <p>Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4862,7 +5088,8 @@ public class Hris {
      * Update a location
      * 
      * <p>Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4876,7 +5103,8 @@ public class Hris {
      * Update a location
      * 
      * <p>Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4893,7 +5121,8 @@ public class Hris {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4905,7 +5134,8 @@ public class Hris {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4919,7 +5149,8 @@ public class Hris {
      * Update a taxonomy
      * 
      * <p>Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4936,7 +5167,8 @@ public class Hris {
      * Update a taxwithholding
      * 
      * <p>Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4948,7 +5180,8 @@ public class Hris {
      * Update a taxwithholding
      * 
      * <p>Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -4962,7 +5195,8 @@ public class Hris {
      * Update a taxwithholding
      * 
      * <p>Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -4979,7 +5213,8 @@ public class Hris {
      * Update a timeoff
      * 
      * <p>Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -4991,7 +5226,8 @@ public class Hris {
      * Update a timeoff
      * 
      * <p>Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -5005,7 +5241,8 @@ public class Hris {
      * Update a timeoff
      * 
      * <p>Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -5022,7 +5259,8 @@ public class Hris {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -5034,7 +5272,8 @@ public class Hris {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -5048,7 +5287,8 @@ public class Hris {
      * Update a timeshift
      * 
      * <p>Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

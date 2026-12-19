@@ -13,7 +13,7 @@
 
 ## createLegalMatter
 
-Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Returns the created LegalMatter.
+Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalMatter.
 
 ### Example Usage
 
@@ -48,11 +48,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-05-28T04:10:42.375Z"))
                     .currency("CRC")
                     .description("Arma currus curiositas utilis decor color summa peior occaecati.")
-                    .id("98eb2ed5-8436-4005-b864-67f0008d606e")
+                    .id("12f54cc2-55c1-4fe8-9f47-908da9b98b76")
                     .metadata(List.of())
                     .name("Spinka v. Dickinson Inc")
                     .number("2023-3062")
-                    .openedAt(OffsetDateTime.parse("2023-07-07T00:58:49.664Z"))
+                    .openedAt(OffsetDateTime.parse("2023-07-07T01:43:28.953Z"))
                     .parties(List.of(
                         LegalParty.builder()
                             .description("Tremayne Spinka")
@@ -60,8 +60,8 @@ public class Application {
                             .build()))
                     .stage("recusandae")
                     .status(LegalMatterStatus.OPEN)
-                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-07T06:34:16.740Z"))
-                    .updatedAt(OffsetDateTime.parse("2023-07-19T18:22:39.109Z"))
+                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-08T06:50:09.582Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-07-19T19:21:33.588Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -210,7 +210,7 @@ public class Application {
 
 ## patchLegalMatter
 
-Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -245,11 +245,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-05-28T04:10:42.375Z"))
                     .currency("CRC")
                     .description("Arma currus curiositas utilis decor color summa peior occaecati.")
-                    .id("8cc7243c-6427-4a4b-8338-c6e297f6c856")
+                    .id("fc43c911-bd64-4d4d-bbde-60271ecce28a")
                     .metadata(List.of())
                     .name("Spinka v. Dickinson Inc")
                     .number("2023-3062")
-                    .openedAt(OffsetDateTime.parse("2023-07-07T00:58:49.664Z"))
+                    .openedAt(OffsetDateTime.parse("2023-07-07T01:43:28.953Z"))
                     .parties(List.of(
                         LegalParty.builder()
                             .description("Tremayne Spinka")
@@ -257,8 +257,8 @@ public class Application {
                             .build()))
                     .stage("recusandae")
                     .status(LegalMatterStatus.OPEN)
-                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-07T06:34:16.754Z"))
-                    .updatedAt(OffsetDateTime.parse("2023-07-19T18:22:39.109Z"))
+                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-08T06:50:09.597Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-07-19T19:21:33.588Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -349,7 +349,7 @@ public class Application {
 
 ## updateLegalMatter
 
-Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -384,11 +384,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-05-28T04:10:42.375Z"))
                     .currency("CRC")
                     .description("Arma currus curiositas utilis decor color summa peior occaecati.")
-                    .id("8cc7243c-6427-4a4b-8338-c6e297f6c856")
+                    .id("fc43c911-bd64-4d4d-bbde-60271ecce28a")
                     .metadata(List.of())
                     .name("Spinka v. Dickinson Inc")
                     .number("2023-3062")
-                    .openedAt(OffsetDateTime.parse("2023-07-07T00:58:49.664Z"))
+                    .openedAt(OffsetDateTime.parse("2023-07-07T01:43:28.953Z"))
                     .parties(List.of(
                         LegalParty.builder()
                             .description("Tremayne Spinka")
@@ -396,8 +396,8 @@ public class Application {
                             .build()))
                     .stage("recusandae")
                     .status(LegalMatterStatus.OPEN)
-                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-07T06:34:16.754Z"))
-                    .updatedAt(OffsetDateTime.parse("2023-07-19T18:22:39.109Z"))
+                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-08T06:50:09.597Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-07-19T19:21:33.588Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

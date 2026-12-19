@@ -178,7 +178,10 @@ public class Cdp {
      * Create an activation
      * 
      * <p>Creates a CdpActivation. Provide the unified CdpActivation fields in the request body; they are
-     * mapped to the provider's API. Returns the created CdpActivation.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpActivation.
      * 
      * @return The call builder
      */
@@ -190,7 +193,10 @@ public class Cdp {
      * Create an activation
      * 
      * <p>Creates a CdpActivation. Provide the unified CdpActivation fields in the request body; they are
-     * mapped to the provider's API. Returns the created CdpActivation.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpActivation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -204,7 +210,10 @@ public class Cdp {
      * Create an activation
      * 
      * <p>Creates a CdpActivation. Provide the unified CdpActivation fields in the request body; they are
-     * mapped to the provider's API. Returns the created CdpActivation.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpActivation.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -221,7 +230,10 @@ public class Cdp {
      * Create a destination
      * 
      * <p>Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are
-     * mapped to the provider's API. Returns the created CdpDestination.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpDestination.
      * 
      * @return The call builder
      */
@@ -233,7 +245,10 @@ public class Cdp {
      * Create a destination
      * 
      * <p>Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are
-     * mapped to the provider's API. Returns the created CdpDestination.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpDestination.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -247,7 +262,10 @@ public class Cdp {
      * Create a destination
      * 
      * <p>Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are
-     * mapped to the provider's API. Returns the created CdpDestination.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpDestination.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -264,7 +282,10 @@ public class Cdp {
      * Create an event
      * 
      * <p>Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CdpEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpEvent.
      * 
      * @return The call builder
      */
@@ -276,7 +297,10 @@ public class Cdp {
      * Create an event
      * 
      * <p>Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CdpEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -290,7 +314,10 @@ public class Cdp {
      * Create an event
      * 
      * <p>Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the
-     * provider's API. Returns the created CdpEvent.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpEvent.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -307,7 +334,10 @@ public class Cdp {
      * Create a profile
      * 
      * <p>Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpProfile.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpProfile.
      * 
      * @return The call builder
      */
@@ -319,7 +349,10 @@ public class Cdp {
      * Create a profile
      * 
      * <p>Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpProfile.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpProfile.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -333,7 +366,10 @@ public class Cdp {
      * Create a profile
      * 
      * <p>Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpProfile.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpProfile.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -350,7 +386,10 @@ public class Cdp {
      * Create a segment
      * 
      * <p>Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpSegment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpSegment.
      * 
      * @return The call builder
      */
@@ -362,7 +401,10 @@ public class Cdp {
      * Create a segment
      * 
      * <p>Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpSegment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpSegment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -376,7 +418,10 @@ public class Cdp {
      * Create a segment
      * 
      * <p>Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpSegment.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpSegment.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -393,7 +438,10 @@ public class Cdp {
      * Create a source
      * 
      * <p>Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpSource.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpSource.
      * 
      * @return The call builder
      */
@@ -405,7 +453,10 @@ public class Cdp {
      * Create a source
      * 
      * <p>Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpSource.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpSource.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -419,7 +470,10 @@ public class Cdp {
      * Create a source
      * 
      * <p>Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to
-     * the provider's API. Returns the created CdpSource.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created CdpSource.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1042,7 +1096,8 @@ public class Cdp {
      * Update an activation
      * 
      * <p>Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1054,7 +1109,8 @@ public class Cdp {
      * Update an activation
      * 
      * <p>Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1068,7 +1124,8 @@ public class Cdp {
      * Update an activation
      * 
      * <p>Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1085,7 +1142,8 @@ public class Cdp {
      * Update a destination
      * 
      * <p>Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1097,7 +1155,8 @@ public class Cdp {
      * Update a destination
      * 
      * <p>Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1111,7 +1170,8 @@ public class Cdp {
      * Update a destination
      * 
      * <p>Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1128,7 +1188,8 @@ public class Cdp {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1140,7 +1201,8 @@ public class Cdp {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1154,7 +1216,8 @@ public class Cdp {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1171,7 +1234,8 @@ public class Cdp {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1183,7 +1247,8 @@ public class Cdp {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1197,7 +1262,8 @@ public class Cdp {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1214,7 +1280,8 @@ public class Cdp {
      * Update a segment
      * 
      * <p>Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1226,7 +1293,8 @@ public class Cdp {
      * Update a segment
      * 
      * <p>Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1240,7 +1308,8 @@ public class Cdp {
      * Update a segment
      * 
      * <p>Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1257,7 +1326,8 @@ public class Cdp {
      * Update a source
      * 
      * <p>Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1269,7 +1339,8 @@ public class Cdp {
      * Update a source
      * 
      * <p>Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1283,7 +1354,8 @@ public class Cdp {
      * Update a source
      * 
      * <p>Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1540,7 +1612,8 @@ public class Cdp {
      * Update an activation
      * 
      * <p>Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1552,7 +1625,8 @@ public class Cdp {
      * Update an activation
      * 
      * <p>Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1566,7 +1640,8 @@ public class Cdp {
      * Update an activation
      * 
      * <p>Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1583,7 +1658,8 @@ public class Cdp {
      * Update a destination
      * 
      * <p>Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1595,7 +1671,8 @@ public class Cdp {
      * Update a destination
      * 
      * <p>Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1609,7 +1686,8 @@ public class Cdp {
      * Update a destination
      * 
      * <p>Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1626,7 +1704,8 @@ public class Cdp {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1638,7 +1717,8 @@ public class Cdp {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1652,7 +1732,8 @@ public class Cdp {
      * Update an event
      * 
      * <p>Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1669,7 +1750,8 @@ public class Cdp {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1681,7 +1763,8 @@ public class Cdp {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1695,7 +1778,8 @@ public class Cdp {
      * Update a profile
      * 
      * <p>Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1712,7 +1796,8 @@ public class Cdp {
      * Update a segment
      * 
      * <p>Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1724,7 +1809,8 @@ public class Cdp {
      * Update a segment
      * 
      * <p>Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1738,7 +1824,8 @@ public class Cdp {
      * Update a segment
      * 
      * <p>Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1755,7 +1842,8 @@ public class Cdp {
      * Update a source
      * 
      * <p>Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -1767,7 +1855,8 @@ public class Cdp {
      * Update a source
      * 
      * <p>Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -1781,7 +1870,8 @@ public class Cdp {
      * Update a source
      * 
      * <p>Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

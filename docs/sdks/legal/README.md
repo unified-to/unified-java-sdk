@@ -31,7 +31,7 @@
 
 ## createLegalExpense
 
-Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Returns the created LegalExpense.
+Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalExpense.
 
 ### Example Usage
 
@@ -63,7 +63,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-11-08T00:41:42.356Z"))
                     .currency("GBP")
                     .description("Nihil sono villa voluptate cohibeo quas volo succurro.")
-                    .id("bb9c485f-19ce-42ef-840e-f5006e0720e3")
+                    .id("7450cf24-f3af-4a35-a2fb-fd46fa6100bd")
                     .incurredAt(OffsetDateTime.parse("2020-11-08T00:41:42.356Z"))
                     .isBilled(false)
                     .metadata(List.of())
@@ -71,7 +71,7 @@ public class Application {
                     .quantity(3d)
                     .totalAmount(300d)
                     .type(LegalExpenseType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2024-05-03T00:31:08.510Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-03T14:21:14.037Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -105,7 +105,7 @@ public class Application {
 
 ## createLegalMatter
 
-Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Returns the created LegalMatter.
+Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalMatter.
 
 ### Example Usage
 
@@ -140,11 +140,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-05-28T04:10:42.375Z"))
                     .currency("CRC")
                     .description("Arma currus curiositas utilis decor color summa peior occaecati.")
-                    .id("98eb2ed5-8436-4005-b864-67f0008d606e")
+                    .id("12f54cc2-55c1-4fe8-9f47-908da9b98b76")
                     .metadata(List.of())
                     .name("Spinka v. Dickinson Inc")
                     .number("2023-3062")
-                    .openedAt(OffsetDateTime.parse("2023-07-07T00:58:49.664Z"))
+                    .openedAt(OffsetDateTime.parse("2023-07-07T01:43:28.953Z"))
                     .parties(List.of(
                         LegalParty.builder()
                             .description("Tremayne Spinka")
@@ -152,8 +152,8 @@ public class Application {
                             .build()))
                     .stage("recusandae")
                     .status(LegalMatterStatus.OPEN)
-                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-07T06:34:16.740Z"))
-                    .updatedAt(OffsetDateTime.parse("2023-07-19T18:22:39.109Z"))
+                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-08T06:50:09.582Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-07-19T19:21:33.588Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -187,7 +187,7 @@ public class Application {
 
 ## createLegalPracticearea
 
-Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Returns the created LegalPracticearea.
+Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalPracticearea.
 
 ### Example Usage
 
@@ -217,11 +217,11 @@ public class Application {
                 .legalPracticearea(LegalPracticearea.builder()
                     .code("TLV")
                     .createdAt(OffsetDateTime.parse("2023-01-28T21:00:26.264Z"))
-                    .id("31dddbca-48b3-41d9-8822-012fa0230ca1")
+                    .id("b6902728-cf02-4af1-8e44-24510788751a")
                     .metadata(List.of())
                     .name("advanced Law")
                     .type(LegalPracticeareaType.EDUCATION)
-                    .updatedAt(OffsetDateTime.parse("2025-10-06T19:44:48.134Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-07T12:32:13.113Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -255,7 +255,7 @@ public class Application {
 
 ## createLegalTimeentry
 
-Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Returns the created LegalTimeentry.
+Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalTimeentry.
 
 ### Example Usage
 
@@ -288,13 +288,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .currency("JOD")
                     .description("Torrens volaticus comburo.")
-                    .id("816962bd-4c5a-43ed-86a4-00fb2dab9979")
+                    .id("85010be1-9def-4593-9540-59f2034771cf")
                     .isBillable(true)
                     .metadata(List.of())
                     .minutes(390d)
                     .rateAmount(637d)
                     .totalAmount(4140.5)
-                    .updatedAt(OffsetDateTime.parse("2022-07-02T00:44:22.448Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-07-02T01:33:28.432Z"))
                     .workedAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .build())
                 .connectionId("<id>")
@@ -789,7 +789,7 @@ public class Application {
 
 ## patchLegalExpense
 
-Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -821,7 +821,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-11-08T00:41:42.356Z"))
                     .currency("GBP")
                     .description("Nihil sono villa voluptate cohibeo quas volo succurro.")
-                    .id("27138a46-82de-44f8-ac83-7d50ae4f68f3")
+                    .id("100a75d3-543c-4663-adea-21d25acf40a3")
                     .incurredAt(OffsetDateTime.parse("2020-11-08T00:41:42.356Z"))
                     .isBilled(false)
                     .metadata(List.of())
@@ -829,7 +829,7 @@ public class Application {
                     .quantity(3d)
                     .totalAmount(300d)
                     .type(LegalExpenseType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2024-05-03T00:31:08.513Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-03T14:21:14.040Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -864,7 +864,7 @@ public class Application {
 
 ## patchLegalMatter
 
-Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -899,11 +899,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-05-28T04:10:42.375Z"))
                     .currency("CRC")
                     .description("Arma currus curiositas utilis decor color summa peior occaecati.")
-                    .id("8cc7243c-6427-4a4b-8338-c6e297f6c856")
+                    .id("fc43c911-bd64-4d4d-bbde-60271ecce28a")
                     .metadata(List.of())
                     .name("Spinka v. Dickinson Inc")
                     .number("2023-3062")
-                    .openedAt(OffsetDateTime.parse("2023-07-07T00:58:49.664Z"))
+                    .openedAt(OffsetDateTime.parse("2023-07-07T01:43:28.953Z"))
                     .parties(List.of(
                         LegalParty.builder()
                             .description("Tremayne Spinka")
@@ -911,8 +911,8 @@ public class Application {
                             .build()))
                     .stage("recusandae")
                     .status(LegalMatterStatus.OPEN)
-                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-07T06:34:16.754Z"))
-                    .updatedAt(OffsetDateTime.parse("2023-07-19T18:22:39.109Z"))
+                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-08T06:50:09.597Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-07-19T19:21:33.588Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -947,7 +947,7 @@ public class Application {
 
 ## patchLegalPracticearea
 
-Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -977,11 +977,11 @@ public class Application {
                 .legalPracticearea(LegalPracticearea.builder()
                     .code("TLV")
                     .createdAt(OffsetDateTime.parse("2023-01-28T21:00:26.264Z"))
-                    .id("627d1103-6f93-4aff-a017-d2d98fd78cca")
+                    .id("35044be0-f380-46cc-a545-071299572899")
                     .metadata(List.of())
                     .name("advanced Law")
                     .type(LegalPracticeareaType.EDUCATION)
-                    .updatedAt(OffsetDateTime.parse("2025-10-06T19:44:48.140Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-07T12:32:13.118Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1016,7 +1016,7 @@ public class Application {
 
 ## patchLegalTimeentry
 
-Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1049,13 +1049,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .currency("JOD")
                     .description("Torrens volaticus comburo.")
-                    .id("7b0c9d21-d29b-4e77-af65-535da4301819")
+                    .id("b4643cea-4723-46a3-9eb2-dbc75755b360")
                     .isBillable(true)
                     .metadata(List.of())
                     .minutes(390d)
                     .rateAmount(637d)
                     .totalAmount(4140.5)
-                    .updatedAt(OffsetDateTime.parse("2022-07-02T00:44:22.448Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-07-02T01:33:28.432Z"))
                     .workedAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .build())
                 .connectionId("<id>")
@@ -1315,7 +1315,7 @@ public class Application {
 
 ## updateLegalExpense
 
-Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1347,7 +1347,7 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-11-08T00:41:42.356Z"))
                     .currency("GBP")
                     .description("Nihil sono villa voluptate cohibeo quas volo succurro.")
-                    .id("27138a46-82de-44f8-ac83-7d50ae4f68f3")
+                    .id("100a75d3-543c-4663-adea-21d25acf40a3")
                     .incurredAt(OffsetDateTime.parse("2020-11-08T00:41:42.356Z"))
                     .isBilled(false)
                     .metadata(List.of())
@@ -1355,7 +1355,7 @@ public class Application {
                     .quantity(3d)
                     .totalAmount(300d)
                     .type(LegalExpenseType.OTHER)
-                    .updatedAt(OffsetDateTime.parse("2024-05-03T00:31:08.513Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-03T14:21:14.040Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1390,7 +1390,7 @@ public class Application {
 
 ## updateLegalMatter
 
-Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1425,11 +1425,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2023-05-28T04:10:42.375Z"))
                     .currency("CRC")
                     .description("Arma currus curiositas utilis decor color summa peior occaecati.")
-                    .id("8cc7243c-6427-4a4b-8338-c6e297f6c856")
+                    .id("fc43c911-bd64-4d4d-bbde-60271ecce28a")
                     .metadata(List.of())
                     .name("Spinka v. Dickinson Inc")
                     .number("2023-3062")
-                    .openedAt(OffsetDateTime.parse("2023-07-07T00:58:49.664Z"))
+                    .openedAt(OffsetDateTime.parse("2023-07-07T01:43:28.953Z"))
                     .parties(List.of(
                         LegalParty.builder()
                             .description("Tremayne Spinka")
@@ -1437,8 +1437,8 @@ public class Application {
                             .build()))
                     .stage("recusandae")
                     .status(LegalMatterStatus.OPEN)
-                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-07T06:34:16.754Z"))
-                    .updatedAt(OffsetDateTime.parse("2023-07-19T18:22:39.109Z"))
+                    .statuteOfLimitationsAt(OffsetDateTime.parse("2029-10-08T06:50:09.597Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-07-19T19:21:33.588Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1473,7 +1473,7 @@ public class Application {
 
 ## updateLegalPracticearea
 
-Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1503,11 +1503,11 @@ public class Application {
                 .legalPracticearea(LegalPracticearea.builder()
                     .code("TLV")
                     .createdAt(OffsetDateTime.parse("2023-01-28T21:00:26.264Z"))
-                    .id("627d1103-6f93-4aff-a017-d2d98fd78cca")
+                    .id("35044be0-f380-46cc-a545-071299572899")
                     .metadata(List.of())
                     .name("advanced Law")
                     .type(LegalPracticeareaType.EDUCATION)
-                    .updatedAt(OffsetDateTime.parse("2025-10-06T19:44:48.140Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-10-07T12:32:13.118Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1542,7 +1542,7 @@ public class Application {
 
 ## updateLegalTimeentry
 
-Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1575,13 +1575,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .currency("JOD")
                     .description("Torrens volaticus comburo.")
-                    .id("7b0c9d21-d29b-4e77-af65-535da4301819")
+                    .id("b4643cea-4723-46a3-9eb2-dbc75755b360")
                     .isBillable(true)
                     .metadata(List.of())
                     .minutes(390d)
                     .rateAmount(637d)
                     .totalAmount(4140.5)
-                    .updatedAt(OffsetDateTime.parse("2022-07-02T00:44:22.448Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-07-02T01:33:28.432Z"))
                     .workedAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .build())
                 .connectionId("<id>")

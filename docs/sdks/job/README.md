@@ -19,7 +19,7 @@
 
 ## createAtsJob
 
-Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Returns the created AtsJob.
+Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsJob.
 
 ### Example Usage
 
@@ -82,7 +82,7 @@ public class Application {
                             .type(AtsFeeType.CONTINGENCY)
                             .build()))
                     .hiringManagers(List.of())
-                    .id("37aef6b4-ca26-425f-baba-3df943b95e13")
+                    .id("52a5ed31-b308-4f0c-8d9e-1c8448240ba6")
                     .industry("Refined Ceramic Keyboard")
                     .languageLocale("en")
                     .metadata(List.of(
@@ -90,7 +90,7 @@ public class Application {
                             .extraData(AtsMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(AtsMetadataFormat.TEXT)
-                            .id("8602a864-61c2-49c2-b194-7c17e94e628b")
+                            .id("6e808829-687a-4021-94d3-3c28fcfdfede")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(AtsMetadataValue.of("cursus"))
@@ -102,7 +102,7 @@ public class Application {
                     .openings(List.of(
                         AtsJobOpening.builder()
                             .closeReason("Tolero aequus tamquam inflammatio asporto canis vinitor utrum.")
-                            .openedAt(OffsetDateTime.parse("2026-07-29T10:51:16.476Z"))
+                            .openedAt(OffsetDateTime.parse("2026-07-30T08:26:16.830Z"))
                             .status(AtsJobOpeningStatus.OPEN)
                             .build()))
                     .postings(List.of(
@@ -115,14 +115,14 @@ public class Application {
                                 .region("Utah")
                                 .regionCode("NE")
                                 .build())
-                            .createdAt(OffsetDateTime.parse("2026-09-25T04:36:29.429Z"))
+                            .createdAt(OffsetDateTime.parse("2026-09-26T03:17:08.965Z"))
                             .description("Sublime.")
-                            .id("245f81b4-1909-4421-967a-bc45bd8a1f59")
+                            .id("4f16654c-20fa-40c8-ab6b-731983de6ed3")
                             .isActive(false)
                             .location("5699 Purdy Motorway")
                             .name("Legacy Implementation Orchestrator")
                             .postingUrl("https://elementary-privilege.com/")
-                            .updatedAt(OffsetDateTime.parse("2026-10-22T17:55:43.588Z"))
+                            .updatedAt(OffsetDateTime.parse("2026-10-23T17:07:43.012Z"))
                             .build()))
                     .publicJobUrls(List.of(
                         "https://parched-dash.info",
@@ -132,7 +132,7 @@ public class Application {
                             .question("Deporto tolero.")
                             .type(AtsJobQuestionType.TEXT)
                             .description("Capitulus.")
-                            .id("52c2cb53-ad03-4dd1-935d-61b33e7d836a")
+                            .id("c84bf65f-26fc-4bac-85bf-43b88a2c718b")
                             .maxLength(214d)
                             .minLength(1d)
                             .options(List.of(
@@ -144,7 +144,7 @@ public class Application {
                         AtsJobQuestion.builder()
                             .question("Maxime tres tergiversatio tactus vehemens architecto ab nam defetiscor.")
                             .type(AtsJobQuestionType.TEXT)
-                            .id("c8de2c7c-a04a-4490-b139-796e517c8b1c")
+                            .id("99904416-7fc8-45e9-9081-dbeff756de2a")
                             .maxLength(309d)
                             .minLength(1d)
                             .options(List.of(
@@ -156,7 +156,7 @@ public class Application {
                             .question("Attonbitus reprehenderit voro depono constans vehemens.")
                             .type(AtsJobQuestionType.TEXT)
                             .description("Confero trepide.")
-                            .id("5c2f1fa0-92c1-43d0-8aec-25244941b041")
+                            .id("b5f47e8d-ac02-4220-bba8-c21f2cdcbe0f")
                             .maxLength(428d)
                             .minLength(1d)
                             .options(List.of(
@@ -169,7 +169,7 @@ public class Application {
                         "absque"))
                     .status(AtsJobStatus.ARCHIVED)
                     .summary("Contra damno desolo suadeo utrimque cresco aetas turpis.")
-                    .updatedAt(OffsetDateTime.parse("2026-04-15T04:49:22.291Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-16T00:24:42.078Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -203,7 +203,7 @@ public class Application {
 
 ## createHrisJob
 
-Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Returns the created HrisJob.
+Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisJob.
 
 ### Example Usage
 
@@ -235,11 +235,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-10-28T01:13:19.491Z"))
                     .description("Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.")
                     .employmentType(HrisJobEmploymentType.FREELANCE)
-                    .id("4977de8d-47dd-4f31-b508-0f06c4f1c7e6")
+                    .id("40b0fb32-2cd9-4f96-ad04-8baf6191cbf9")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Customer Security Assistant")
-                    .updatedAt(OffsetDateTime.parse("2023-02-21T02:17:19.785Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-21T11:26:45.182Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -503,7 +503,7 @@ public class Application {
 
 ## patchAtsJob
 
-Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -566,7 +566,7 @@ public class Application {
                             .type(AtsFeeType.CONTINGENCY)
                             .build()))
                     .hiringManagers(List.of())
-                    .id("6a981b9c-2bf4-4d82-980e-233f2689045a")
+                    .id("e1cf31b2-ad34-482d-a3ea-c87c72095c80")
                     .industry("Refined Ceramic Keyboard")
                     .languageLocale("en")
                     .metadata(List.of(
@@ -574,7 +574,7 @@ public class Application {
                             .extraData(AtsMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(AtsMetadataFormat.TEXT)
-                            .id("661750a1-c349-4ba9-9a7c-efa290ea2451")
+                            .id("2e471ab5-0a02-4a6a-9d9a-383bd8ed8b5d")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(AtsMetadataValue.of("cursus"))
@@ -586,7 +586,7 @@ public class Application {
                     .openings(List.of(
                         AtsJobOpening.builder()
                             .closeReason("Tolero aequus tamquam inflammatio asporto canis vinitor utrum.")
-                            .openedAt(OffsetDateTime.parse("2026-07-29T10:51:16.499Z"))
+                            .openedAt(OffsetDateTime.parse("2026-07-30T08:26:16.852Z"))
                             .status(AtsJobOpeningStatus.OPEN)
                             .build()))
                     .postings(List.of(
@@ -599,14 +599,14 @@ public class Application {
                                 .region("Utah")
                                 .regionCode("NE")
                                 .build())
-                            .createdAt(OffsetDateTime.parse("2026-09-25T04:36:29.454Z"))
+                            .createdAt(OffsetDateTime.parse("2026-09-26T03:17:08.987Z"))
                             .description("Sublime.")
-                            .id("3dc43061-e1f6-4a16-9ad4-1b2302075aa8")
+                            .id("3c8c0079-f24b-4301-b188-3f07aa508018")
                             .isActive(false)
                             .location("5699 Purdy Motorway")
                             .name("Legacy Implementation Orchestrator")
                             .postingUrl("https://elementary-privilege.com/")
-                            .updatedAt(OffsetDateTime.parse("2026-10-22T17:55:43.614Z"))
+                            .updatedAt(OffsetDateTime.parse("2026-10-23T17:07:43.035Z"))
                             .build()))
                     .publicJobUrls(List.of(
                         "https://parched-dash.info",
@@ -616,7 +616,7 @@ public class Application {
                             .question("Deporto tolero.")
                             .type(AtsJobQuestionType.TEXT)
                             .description("Capitulus.")
-                            .id("5bc74f1f-c876-4b39-97c6-4cf9a6717c94")
+                            .id("ec8a25ee-9e63-4b28-98ed-6afd66a9441f")
                             .maxLength(214d)
                             .minLength(1d)
                             .options(List.of(
@@ -628,7 +628,7 @@ public class Application {
                         AtsJobQuestion.builder()
                             .question("Maxime tres tergiversatio tactus vehemens architecto ab nam defetiscor.")
                             .type(AtsJobQuestionType.TEXT)
-                            .id("527e965d-5169-4a12-8fb4-7158885619c2")
+                            .id("7e6c9f78-8b6f-4b77-9b19-c200421ee848")
                             .maxLength(309d)
                             .minLength(1d)
                             .options(List.of(
@@ -640,7 +640,7 @@ public class Application {
                             .question("Attonbitus reprehenderit voro depono constans vehemens.")
                             .type(AtsJobQuestionType.TEXT)
                             .description("Confero trepide.")
-                            .id("6aec90e8-4470-4462-8e5b-f2df00ac9d7b")
+                            .id("16547e42-e938-4b75-9ecb-fa34876f197c")
                             .maxLength(428d)
                             .minLength(1d)
                             .options(List.of(
@@ -653,7 +653,7 @@ public class Application {
                         "absque"))
                     .status(AtsJobStatus.ARCHIVED)
                     .summary("Contra damno desolo suadeo utrimque cresco aetas turpis.")
-                    .updatedAt(OffsetDateTime.parse("2026-04-15T04:49:22.311Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-16T00:24:42.097Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -688,7 +688,7 @@ public class Application {
 
 ## patchHrisJob
 
-Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -720,11 +720,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-10-28T01:13:19.491Z"))
                     .description("Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.")
                     .employmentType(HrisJobEmploymentType.FREELANCE)
-                    .id("207e6cdf-832d-497a-8bdb-0ba4d78f72a7")
+                    .id("83c73224-148f-41e9-b20b-86c06db8bc3e")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Customer Security Assistant")
-                    .updatedAt(OffsetDateTime.parse("2023-02-21T02:17:19.813Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-21T11:26:45.205Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -871,7 +871,7 @@ public class Application {
 
 ## updateAtsJob
 
-Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -934,7 +934,7 @@ public class Application {
                             .type(AtsFeeType.CONTINGENCY)
                             .build()))
                     .hiringManagers(List.of())
-                    .id("6a981b9c-2bf4-4d82-980e-233f2689045a")
+                    .id("e1cf31b2-ad34-482d-a3ea-c87c72095c80")
                     .industry("Refined Ceramic Keyboard")
                     .languageLocale("en")
                     .metadata(List.of(
@@ -942,7 +942,7 @@ public class Application {
                             .extraData(AtsMetadataExtraData.of(Map.ofEntries(
                                 Map.entry("display_name", "Custom Property"))))
                             .format(AtsMetadataFormat.TEXT)
-                            .id("661750a1-c349-4ba9-9a7c-efa290ea2451")
+                            .id("2e471ab5-0a02-4a6a-9d9a-383bd8ed8b5d")
                             .namespace("custom")
                             .slug("custom_property")
                             .value(AtsMetadataValue.of("cursus"))
@@ -954,7 +954,7 @@ public class Application {
                     .openings(List.of(
                         AtsJobOpening.builder()
                             .closeReason("Tolero aequus tamquam inflammatio asporto canis vinitor utrum.")
-                            .openedAt(OffsetDateTime.parse("2026-07-29T10:51:16.499Z"))
+                            .openedAt(OffsetDateTime.parse("2026-07-30T08:26:16.852Z"))
                             .status(AtsJobOpeningStatus.OPEN)
                             .build()))
                     .postings(List.of(
@@ -967,14 +967,14 @@ public class Application {
                                 .region("Utah")
                                 .regionCode("NE")
                                 .build())
-                            .createdAt(OffsetDateTime.parse("2026-09-25T04:36:29.454Z"))
+                            .createdAt(OffsetDateTime.parse("2026-09-26T03:17:08.987Z"))
                             .description("Sublime.")
-                            .id("3dc43061-e1f6-4a16-9ad4-1b2302075aa8")
+                            .id("3c8c0079-f24b-4301-b188-3f07aa508018")
                             .isActive(false)
                             .location("5699 Purdy Motorway")
                             .name("Legacy Implementation Orchestrator")
                             .postingUrl("https://elementary-privilege.com/")
-                            .updatedAt(OffsetDateTime.parse("2026-10-22T17:55:43.614Z"))
+                            .updatedAt(OffsetDateTime.parse("2026-10-23T17:07:43.035Z"))
                             .build()))
                     .publicJobUrls(List.of(
                         "https://parched-dash.info",
@@ -984,7 +984,7 @@ public class Application {
                             .question("Deporto tolero.")
                             .type(AtsJobQuestionType.TEXT)
                             .description("Capitulus.")
-                            .id("5bc74f1f-c876-4b39-97c6-4cf9a6717c94")
+                            .id("ec8a25ee-9e63-4b28-98ed-6afd66a9441f")
                             .maxLength(214d)
                             .minLength(1d)
                             .options(List.of(
@@ -996,7 +996,7 @@ public class Application {
                         AtsJobQuestion.builder()
                             .question("Maxime tres tergiversatio tactus vehemens architecto ab nam defetiscor.")
                             .type(AtsJobQuestionType.TEXT)
-                            .id("527e965d-5169-4a12-8fb4-7158885619c2")
+                            .id("7e6c9f78-8b6f-4b77-9b19-c200421ee848")
                             .maxLength(309d)
                             .minLength(1d)
                             .options(List.of(
@@ -1008,7 +1008,7 @@ public class Application {
                             .question("Attonbitus reprehenderit voro depono constans vehemens.")
                             .type(AtsJobQuestionType.TEXT)
                             .description("Confero trepide.")
-                            .id("6aec90e8-4470-4462-8e5b-f2df00ac9d7b")
+                            .id("16547e42-e938-4b75-9ecb-fa34876f197c")
                             .maxLength(428d)
                             .minLength(1d)
                             .options(List.of(
@@ -1021,7 +1021,7 @@ public class Application {
                         "absque"))
                     .status(AtsJobStatus.ARCHIVED)
                     .summary("Contra damno desolo suadeo utrimque cresco aetas turpis.")
-                    .updatedAt(OffsetDateTime.parse("2026-04-15T04:49:22.311Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-04-16T00:24:42.097Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1056,7 +1056,7 @@ public class Application {
 
 ## updateHrisJob
 
-Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1088,11 +1088,11 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2020-10-28T01:13:19.491Z"))
                     .description("Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.")
                     .employmentType(HrisJobEmploymentType.FREELANCE)
-                    .id("207e6cdf-832d-497a-8bdb-0ba4d78f72a7")
+                    .id("83c73224-148f-41e9-b20b-86c06db8bc3e")
                     .isActive(false)
                     .metadata(List.of())
                     .name("Customer Security Assistant")
-                    .updatedAt(OffsetDateTime.parse("2023-02-21T02:17:19.813Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-21T11:26:45.205Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

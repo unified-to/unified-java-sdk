@@ -13,7 +13,7 @@
 
 ## createPropertyWorkorder
 
-Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Returns the created PropertyWorkorder.
+Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyWorkorder.
 
 ### Example Usage
 
@@ -42,20 +42,20 @@ public class Application {
         CreatePropertyWorkorderRequest req = CreatePropertyWorkorderRequest.builder()
                 .propertyWorkorder(PropertyWorkorder.builder()
                     .category("General")
-                    .completedAt(OffsetDateTime.parse("2021-12-14T23:57:12.391Z"))
+                    .completedAt(OffsetDateTime.parse("2021-12-15T06:20:52.557Z"))
                     .costAmount(1363d)
                     .createdAt(OffsetDateTime.parse("2020-02-29T13:01:14.602Z"))
                     .currency("USD")
                     .description("Substantia confido accommodo verumtamen valetudo numquam.")
                     .dueAt(OffsetDateTime.parse("2024-01-05T21:50:39.334Z"))
-                    .id("9698bf8e-834e-4af7-8898-70bbed9f1b6e")
+                    .id("2ebafa37-6e70-42bb-82d7-f6a86512874d")
                     .isEntryPermitted(false)
                     .metadata(List.of())
                     .name("Broken dishwasher")
                     .priority(Priority.HIGH)
                     .scheduledAt(OffsetDateTime.parse("2024-01-02T03:43:37.840Z"))
                     .status(PropertyWorkorderStatus.COMPLETED)
-                    .updatedAt(OffsetDateTime.parse("2020-11-28T18:42:44.877Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-11-28T21:22:55.866Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -204,7 +204,7 @@ public class Application {
 
 ## patchPropertyWorkorder
 
-Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -233,20 +233,20 @@ public class Application {
         PatchPropertyWorkorderRequest req = PatchPropertyWorkorderRequest.builder()
                 .propertyWorkorder(PropertyWorkorder.builder()
                     .category("General")
-                    .completedAt(OffsetDateTime.parse("2021-12-14T23:57:12.393Z"))
+                    .completedAt(OffsetDateTime.parse("2021-12-15T06:20:52.559Z"))
                     .costAmount(1363d)
                     .createdAt(OffsetDateTime.parse("2020-02-29T13:01:14.602Z"))
                     .currency("USD")
                     .description("Substantia confido accommodo verumtamen valetudo numquam.")
                     .dueAt(OffsetDateTime.parse("2024-01-05T21:50:39.334Z"))
-                    .id("c37eb549-e127-4ee3-9d46-1589eb8a878c")
+                    .id("df6a3c5f-fc28-4bb6-ae81-7428fb2fc8de")
                     .isEntryPermitted(false)
                     .metadata(List.of())
                     .name("Broken dishwasher")
                     .priority(Priority.HIGH)
                     .scheduledAt(OffsetDateTime.parse("2024-01-02T03:43:37.840Z"))
                     .status(PropertyWorkorderStatus.COMPLETED)
-                    .updatedAt(OffsetDateTime.parse("2020-11-28T18:42:44.878Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-11-28T21:22:55.866Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -337,7 +337,7 @@ public class Application {
 
 ## updatePropertyWorkorder
 
-Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -366,20 +366,20 @@ public class Application {
         UpdatePropertyWorkorderRequest req = UpdatePropertyWorkorderRequest.builder()
                 .propertyWorkorder(PropertyWorkorder.builder()
                     .category("General")
-                    .completedAt(OffsetDateTime.parse("2021-12-14T23:57:12.393Z"))
+                    .completedAt(OffsetDateTime.parse("2021-12-15T06:20:52.559Z"))
                     .costAmount(1363d)
                     .createdAt(OffsetDateTime.parse("2020-02-29T13:01:14.602Z"))
                     .currency("USD")
                     .description("Substantia confido accommodo verumtamen valetudo numquam.")
                     .dueAt(OffsetDateTime.parse("2024-01-05T21:50:39.334Z"))
-                    .id("c37eb549-e127-4ee3-9d46-1589eb8a878c")
+                    .id("df6a3c5f-fc28-4bb6-ae81-7428fb2fc8de")
                     .isEntryPermitted(false)
                     .metadata(List.of())
                     .name("Broken dishwasher")
                     .priority(Priority.HIGH)
                     .scheduledAt(OffsetDateTime.parse("2024-01-02T03:43:37.840Z"))
                     .status(PropertyWorkorderStatus.COMPLETED)
-                    .updatedAt(OffsetDateTime.parse("2020-11-28T18:42:44.878Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-11-28T21:22:55.866Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

@@ -56,7 +56,10 @@ public class AsyncAudit {
      * Create an audit
      * 
      * <p>Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the
-     * provider's API. Returns the created QmsAudit.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created QmsAudit.
      * 
      * @return The async call builder
      */
@@ -68,7 +71,10 @@ public class AsyncAudit {
      * Create an audit
      * 
      * <p>Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the
-     * provider's API. Returns the created QmsAudit.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created QmsAudit.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateQmsAuditResponse>} - The async response
@@ -81,7 +87,10 @@ public class AsyncAudit {
      * Create an audit
      * 
      * <p>Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the
-     * provider's API. Returns the created QmsAudit.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created QmsAudit.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -200,7 +209,8 @@ public class AsyncAudit {
      * Update an audit
      * 
      * <p>Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -212,7 +222,8 @@ public class AsyncAudit {
      * Update an audit
      * 
      * <p>Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchQmsAuditResponse>} - The async response
@@ -225,7 +236,8 @@ public class AsyncAudit {
      * Update an audit
      * 
      * <p>Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -243,7 +255,8 @@ public class AsyncAudit {
      * Update an audit
      * 
      * <p>Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -255,7 +268,8 @@ public class AsyncAudit {
      * Update an audit
      * 
      * <p>Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateQmsAuditResponse>} - The async response
@@ -268,7 +282,8 @@ public class AsyncAudit {
      * Update an audit
      * 
      * <p>Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

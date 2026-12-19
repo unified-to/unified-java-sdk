@@ -24,7 +24,7 @@
 
 ## createShippingLabel
 
-Creates a ShippingLabel. Provide the unified ShippingLabel fields in the request body; they are mapped to the provider's API. Returns the created ShippingLabel.
+Creates a ShippingLabel. Provide the unified ShippingLabel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingLabel.
 
 ### Example Usage
 
@@ -53,17 +53,17 @@ public class Application {
         CreateShippingLabelRequest req = CreateShippingLabelRequest.builder()
                 .shippingLabel(ShippingLabel.builder()
                     .createdAt(OffsetDateTime.parse("2022-11-18T16:45:38.067Z"))
-                    .id("73a7ba7f-095c-4ff1-b5ff-910086b8589d")
+                    .id("b89312ae-394c-43dc-ac39-e742dab6df7a")
                     .isVoided(false)
                     .labelCost(40.83653403213248)
                     .labelCostCurrency("USD")
                     .labelFormat(LabelFormat.PNG)
-                    .labelUrl("https://labels.example.com/73a7ba7f-095c-4ff1-b5ff-910086b8589d.pdf")
+                    .labelUrl("https://labels.example.com/b89312ae-394c-43dc-ac39-e742dab6df7a.pdf")
                     .metadata(List.of())
                     .serviceCode("GIz")
                     .status(ShippingLabelStatus.EXCEPTION)
                     .trackingNumber("0FOIBUJ6DZYJ")
-                    .updatedAt(OffsetDateTime.parse("2024-05-20T05:57:22.879Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-20T14:53:16.832Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -97,7 +97,7 @@ public class Application {
 
 ## createShippingRate
 
-Creates a ShippingRate. Provide the unified ShippingRate fields in the request body; they are mapped to the provider's API. Returns the created ShippingRate.
+Creates a ShippingRate. Provide the unified ShippingRate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingRate.
 
 ### Example Usage
 
@@ -126,7 +126,7 @@ public class Application {
         CreateShippingRateRequest req = CreateShippingRateRequest.builder()
                 .shippingRate(ShippingRate.builder()
                     .currency("USD")
-                    .id("568bb421-8705-4006-b9cb-4679b720deab")
+                    .id("0661cb10-c625-4a1c-96f9-d2edfdca2c40")
                     .metadata(List.of())
                     .rates(List.of(
                         ShippingRateRate.builder()
@@ -175,7 +175,7 @@ public class Application {
 
 ## createShippingShipment
 
-Creates a ShippingShipment. Provide the unified ShippingShipment fields in the request body; they are mapped to the provider's API. Returns the created ShippingShipment.
+Creates a ShippingShipment. Provide the unified ShippingShipment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingShipment.
 
 ### Example Usage
 
@@ -204,7 +204,7 @@ public class Application {
         CreateShippingShipmentRequest req = CreateShippingShipmentRequest.builder()
                 .shippingShipment(ShippingShipment.builder()
                     .createdAt(OffsetDateTime.parse("2022-09-12T03:11:28.960Z"))
-                    .id("fc38b4ee-a81a-4654-8d9f-5dca20f6a6d6")
+                    .id("7e8ea5c8-0dc2-4d61-8703-bbbb54226751")
                     .isReturn(false)
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -214,7 +214,7 @@ public class Application {
                     .serviceCode("OVERNIGHT")
                     .shippedAt(OffsetDateTime.parse("2022-09-12T07:26:48.479Z"))
                     .status(ShippingShipmentStatus.DELIVERED)
-                    .updatedAt(OffsetDateTime.parse("2022-11-17T18:16:15.390Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-11-17T19:18:31.505Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -708,7 +708,7 @@ public class Application {
 
 ## patchShippingLabel
 
-Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body.
+Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -737,17 +737,17 @@ public class Application {
         PatchShippingLabelRequest req = PatchShippingLabelRequest.builder()
                 .shippingLabel(ShippingLabel.builder()
                     .createdAt(OffsetDateTime.parse("2022-11-18T16:45:38.067Z"))
-                    .id("cbe062ae-c53f-4e65-804c-96df1954bc7a")
+                    .id("efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10")
                     .isVoided(false)
                     .labelCost(40.83653403213248)
                     .labelCostCurrency("USD")
                     .labelFormat(LabelFormat.PNG)
-                    .labelUrl("https://labels.example.com/cbe062ae-c53f-4e65-804c-96df1954bc7a.pdf")
+                    .labelUrl("https://labels.example.com/efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10.pdf")
                     .metadata(List.of())
                     .serviceCode("GIz")
                     .status(ShippingLabelStatus.EXCEPTION)
                     .trackingNumber("0FOIBUJ6DZYJ")
-                    .updatedAt(OffsetDateTime.parse("2024-05-20T05:57:22.882Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-20T14:53:16.834Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -782,7 +782,7 @@ public class Application {
 
 ## patchShippingShipment
 
-Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body.
+Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -811,7 +811,7 @@ public class Application {
         PatchShippingShipmentRequest req = PatchShippingShipmentRequest.builder()
                 .shippingShipment(ShippingShipment.builder()
                     .createdAt(OffsetDateTime.parse("2022-09-12T03:11:28.960Z"))
-                    .id("f763e3b4-b868-4657-b83e-0e5cdfdd5497")
+                    .id("7dfe10ad-2c68-4f85-bf96-6d6236bc8bfc")
                     .isReturn(false)
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -821,7 +821,7 @@ public class Application {
                     .serviceCode("OVERNIGHT")
                     .shippedAt(OffsetDateTime.parse("2022-09-12T07:26:48.479Z"))
                     .status(ShippingShipmentStatus.DELIVERED)
-                    .updatedAt(OffsetDateTime.parse("2022-11-17T18:16:15.391Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-11-17T19:18:31.507Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -968,7 +968,7 @@ public class Application {
 
 ## updateShippingLabel
 
-Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body.
+Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -997,17 +997,17 @@ public class Application {
         UpdateShippingLabelRequest req = UpdateShippingLabelRequest.builder()
                 .shippingLabel(ShippingLabel.builder()
                     .createdAt(OffsetDateTime.parse("2022-11-18T16:45:38.067Z"))
-                    .id("cbe062ae-c53f-4e65-804c-96df1954bc7a")
+                    .id("efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10")
                     .isVoided(false)
                     .labelCost(40.83653403213248)
                     .labelCostCurrency("USD")
                     .labelFormat(LabelFormat.PNG)
-                    .labelUrl("https://labels.example.com/cbe062ae-c53f-4e65-804c-96df1954bc7a.pdf")
+                    .labelUrl("https://labels.example.com/efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10.pdf")
                     .metadata(List.of())
                     .serviceCode("GIz")
                     .status(ShippingLabelStatus.EXCEPTION)
                     .trackingNumber("0FOIBUJ6DZYJ")
-                    .updatedAt(OffsetDateTime.parse("2024-05-20T05:57:22.882Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-05-20T14:53:16.834Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1042,7 +1042,7 @@ public class Application {
 
 ## updateShippingShipment
 
-Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body.
+Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1071,7 +1071,7 @@ public class Application {
         UpdateShippingShipmentRequest req = UpdateShippingShipmentRequest.builder()
                 .shippingShipment(ShippingShipment.builder()
                     .createdAt(OffsetDateTime.parse("2022-09-12T03:11:28.960Z"))
-                    .id("f763e3b4-b868-4657-b83e-0e5cdfdd5497")
+                    .id("7dfe10ad-2c68-4f85-bf96-6d6236bc8bfc")
                     .isReturn(false)
                     .lineitems(List.of())
                     .metadata(List.of())
@@ -1081,7 +1081,7 @@ public class Application {
                     .serviceCode("OVERNIGHT")
                     .shippedAt(OffsetDateTime.parse("2022-09-12T07:26:48.479Z"))
                     .status(ShippingShipmentStatus.DELIVERED)
-                    .updatedAt(OffsetDateTime.parse("2022-11-17T18:16:15.391Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-11-17T19:18:31.507Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

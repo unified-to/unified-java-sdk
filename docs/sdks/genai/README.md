@@ -39,7 +39,7 @@
 
 ## createGenaiAgent
 
-Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Returns the created GenaiAgent.
+Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiAgent.
 
 ### Example Usage
 
@@ -69,11 +69,11 @@ public class Application {
                 .genaiAgent(GenaiAgent.builder()
                     .createdAt(OffsetDateTime.parse("2020-12-18T02:23:33.723Z"))
                     .description("Sperno despecto.")
-                    .id("0adb5e44-fec4-43e8-82a1-8961fa0e72ce")
+                    .id("2d3165d2-9a50-4bba-9afb-79a4e2522d0f")
                     .instructions("Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.")
                     .isActive(false)
                     .name("testimonial suddenly")
-                    .updatedAt(OffsetDateTime.parse("2025-12-02T08:14:27.168Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-03T04:17:24.965Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -107,7 +107,7 @@ public class Application {
 
 ## createGenaiDecision
 
-Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Returns the created GenaiDecision.
+Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiDecision.
 
 ### Example Usage
 
@@ -225,7 +225,7 @@ public class Application {
 
 ## createGenaiEmbedding
 
-Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Returns the created GenaiEmbedding.
+Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiEmbedding.
 
 ### Example Usage
 
@@ -259,7 +259,7 @@ public class Application {
                     .dimension(423d)
                     .embeddings("Venia tutis cernuus viscus officiis utilis porro utique.")
                     .encodingFormat(EncodingFormat.FLOAT)
-                    .id("86cef2b5-2e3a-4378-8ecb-98826f13ae96")
+                    .id("c547d38e-42c9-4f32-a8ef-00ee24d9e9df")
                     .maxTokens(223d)
                     .tokensUsed(836d)
                     .type("classification")
@@ -296,7 +296,7 @@ public class Application {
 
 ## createGenaiMemory
 
-Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Returns the created GenaiMemory.
+Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiMemory.
 
 ### Example Usage
 
@@ -327,7 +327,7 @@ public class Application {
                 .genaiMemory(GenaiMemory.builder()
                     .content("Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.")
                     .createdAt(OffsetDateTime.parse("2021-10-22T04:14:41.668Z"))
-                    .id("6d285740-559c-40e8-a243-4497c88de2c4")
+                    .id("339579bf-ce9e-44b3-b362-ab8bf47aa49e")
                     .metadata(List.of(
                         GenaiMetadata.builder()
                             .extraData(GenaiMetadataExtraData.of(Map.ofEntries(
@@ -340,7 +340,7 @@ public class Application {
                             .build()))
                     .name("tabella.md")
                     .type(GenaiMemoryType.MEMORY)
-                    .updatedAt(OffsetDateTime.parse("2023-05-13T09:18:51.751Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-05-13T16:38:14.525Z"))
                     .userIdentifier("70613433-847d-4db6-a8ea-96a2d7513dad")
                     .build())
                 .connectionId("<id>")
@@ -375,7 +375,7 @@ public class Application {
 
 ## createGenaiOrganization
 
-Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Returns the created GenaiOrganization.
+Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiOrganization.
 
 ### Example Usage
 
@@ -405,10 +405,10 @@ public class Application {
                 .genaiOrganization(GenaiOrganization.builder()
                     .createdAt(OffsetDateTime.parse("2020-10-27T16:03:47.122Z"))
                     .description("Subito teneo arbor.")
-                    .id("3564de78-9262-4832-9f70-7d2799917f0e")
+                    .id("4c11d067-9a79-4baa-9363-8ed5f6c5a323")
                     .isActive(false)
                     .name("yum yuck")
-                    .updatedAt(OffsetDateTime.parse("2023-02-17T05:21:56.621Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-17T14:29:00.295Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -442,7 +442,7 @@ public class Application {
 
 ## createGenaiPrompt
 
-Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Returns the created GenaiPrompt.
+Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiPrompt.
 
 ### Example Usage
 
@@ -523,7 +523,7 @@ public class Application {
 
 ## createGenaiTask
 
-Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Returns the created GenaiTask.
+Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiTask.
 
 ### Example Usage
 
@@ -551,10 +551,10 @@ public class Application {
 
         CreateGenaiTaskRequest req = CreateGenaiTaskRequest.builder()
                 .genaiTask(GenaiTask.builder()
-                    .completedAt(OffsetDateTime.parse("2025-11-18T00:59:07.880Z"))
+                    .completedAt(OffsetDateTime.parse("2025-11-18T20:58:49.067Z"))
                     .createdAt(OffsetDateTime.parse("2020-10-25T20:19:33.247Z"))
                     .filesChanged(19d)
-                    .id("85e63283-899b-44ef-baa5-592bf622f79a")
+                    .id("38efeb32-5869-424c-8b34-e1a083350b90")
                     .instructions("Angustus cubo cupio abundans admoveo sumptus.")
                     .linesAdded(244d)
                     .linesDeleted(118d)
@@ -568,12 +568,12 @@ public class Application {
                     .pullrequestUrl("https://github.com/felicity.rowe61/eek-save/pull/383")
                     .repoUrl("https://github.com/felicity.rowe61/eek-save")
                     .sourceBranchIdentifier("main")
-                    .startedAt(OffsetDateTime.parse("2024-06-25T00:01:06.210Z"))
+                    .startedAt(OffsetDateTime.parse("2024-06-25T14:29:14.792Z"))
                     .status(GenaiTaskStatus.BLOCKED)
                     .summary("Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.")
                     .targetBranchIdentifier("agent/eek-save")
                     .tokensUsed(2165d)
-                    .updatedAt(OffsetDateTime.parse("2023-03-20T22:20:10.768Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-03-21T07:48:32.947Z"))
                     .webUrl("https://monstrous-honesty.net")
                     .build())
                 .connectionId("<id>")
@@ -1298,7 +1298,7 @@ public class Application {
 
 ## patchGenaiAgent
 
-Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1328,11 +1328,11 @@ public class Application {
                 .genaiAgent(GenaiAgent.builder()
                     .createdAt(OffsetDateTime.parse("2020-12-18T02:23:33.723Z"))
                     .description("Sperno despecto.")
-                    .id("566bd4b4-da82-4f99-be89-ed64e4d36e60")
+                    .id("ac9002b7-7100-4e1c-8321-c8e1d45a20f9")
                     .instructions("Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.")
                     .isActive(false)
                     .name("testimonial suddenly")
-                    .updatedAt(OffsetDateTime.parse("2025-12-02T08:14:27.170Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-03T04:17:24.967Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1367,7 +1367,7 @@ public class Application {
 
 ## patchGenaiMemory
 
-Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1398,7 +1398,7 @@ public class Application {
                 .genaiMemory(GenaiMemory.builder()
                     .content("Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.")
                     .createdAt(OffsetDateTime.parse("2021-10-22T04:14:41.668Z"))
-                    .id("a1689c0b-149f-4b07-a44c-e8106d17124a")
+                    .id("b9dc0647-e0da-4c75-80cb-b0c679f384e3")
                     .metadata(List.of(
                         GenaiMetadata.builder()
                             .extraData(GenaiMetadataExtraData.of(Map.ofEntries(
@@ -1411,7 +1411,7 @@ public class Application {
                             .build()))
                     .name("tabella.md")
                     .type(GenaiMemoryType.MEMORY)
-                    .updatedAt(OffsetDateTime.parse("2023-05-13T09:18:51.754Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-05-13T16:38:14.527Z"))
                     .userIdentifier("70613433-847d-4db6-a8ea-96a2d7513dad")
                     .build())
                 .connectionId("<id>")
@@ -1447,7 +1447,7 @@ public class Application {
 
 ## patchGenaiOrganization
 
-Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1477,10 +1477,10 @@ public class Application {
                 .genaiOrganization(GenaiOrganization.builder()
                     .createdAt(OffsetDateTime.parse("2020-10-27T16:03:47.122Z"))
                     .description("Subito teneo arbor.")
-                    .id("0da13eed-d92f-41e5-99ac-cfca644ea201")
+                    .id("d7d708c5-5841-4436-b51a-4fff96fe43ba")
                     .isActive(false)
                     .name("yum yuck")
-                    .updatedAt(OffsetDateTime.parse("2023-02-17T05:21:56.622Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-17T14:29:00.295Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1515,7 +1515,7 @@ public class Application {
 
 ## patchGenaiTask
 
-Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1543,10 +1543,10 @@ public class Application {
 
         PatchGenaiTaskRequest req = PatchGenaiTaskRequest.builder()
                 .genaiTask(GenaiTask.builder()
-                    .completedAt(OffsetDateTime.parse("2025-11-18T00:59:07.887Z"))
+                    .completedAt(OffsetDateTime.parse("2025-11-18T20:58:49.072Z"))
                     .createdAt(OffsetDateTime.parse("2020-10-25T20:19:33.247Z"))
                     .filesChanged(19d)
-                    .id("9f713339-88bf-46a0-b3dc-a1548bbaa72e")
+                    .id("b3123ea0-95cf-423b-953c-89149129124e")
                     .instructions("Angustus cubo cupio abundans admoveo sumptus.")
                     .linesAdded(244d)
                     .linesDeleted(118d)
@@ -1560,12 +1560,12 @@ public class Application {
                     .pullrequestUrl("https://github.com/felicity.rowe61/eek-save/pull/383")
                     .repoUrl("https://github.com/felicity.rowe61/eek-save")
                     .sourceBranchIdentifier("main")
-                    .startedAt(OffsetDateTime.parse("2024-06-25T00:01:06.215Z"))
+                    .startedAt(OffsetDateTime.parse("2024-06-25T14:29:14.796Z"))
                     .status(GenaiTaskStatus.BLOCKED)
                     .summary("Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.")
                     .targetBranchIdentifier("agent/eek-save")
                     .tokensUsed(2165d)
-                    .updatedAt(OffsetDateTime.parse("2023-03-20T22:20:10.771Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-03-21T07:48:32.949Z"))
                     .webUrl("https://monstrous-honesty.net")
                     .build())
                 .connectionId("<id>")
@@ -1881,7 +1881,7 @@ public class Application {
 
 ## updateGenaiAgent
 
-Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1911,11 +1911,11 @@ public class Application {
                 .genaiAgent(GenaiAgent.builder()
                     .createdAt(OffsetDateTime.parse("2020-12-18T02:23:33.723Z"))
                     .description("Sperno despecto.")
-                    .id("566bd4b4-da82-4f99-be89-ed64e4d36e60")
+                    .id("ac9002b7-7100-4e1c-8321-c8e1d45a20f9")
                     .instructions("Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.")
                     .isActive(false)
                     .name("testimonial suddenly")
-                    .updatedAt(OffsetDateTime.parse("2025-12-02T08:14:27.170Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-12-03T04:17:24.967Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1950,7 +1950,7 @@ public class Application {
 
 ## updateGenaiMemory
 
-Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1981,7 +1981,7 @@ public class Application {
                 .genaiMemory(GenaiMemory.builder()
                     .content("Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.")
                     .createdAt(OffsetDateTime.parse("2021-10-22T04:14:41.668Z"))
-                    .id("a1689c0b-149f-4b07-a44c-e8106d17124a")
+                    .id("b9dc0647-e0da-4c75-80cb-b0c679f384e3")
                     .metadata(List.of(
                         GenaiMetadata.builder()
                             .extraData(GenaiMetadataExtraData.of(Map.ofEntries(
@@ -1994,7 +1994,7 @@ public class Application {
                             .build()))
                     .name("tabella.md")
                     .type(GenaiMemoryType.MEMORY)
-                    .updatedAt(OffsetDateTime.parse("2023-05-13T09:18:51.754Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-05-13T16:38:14.527Z"))
                     .userIdentifier("70613433-847d-4db6-a8ea-96a2d7513dad")
                     .build())
                 .connectionId("<id>")
@@ -2030,7 +2030,7 @@ public class Application {
 
 ## updateGenaiOrganization
 
-Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2060,10 +2060,10 @@ public class Application {
                 .genaiOrganization(GenaiOrganization.builder()
                     .createdAt(OffsetDateTime.parse("2020-10-27T16:03:47.122Z"))
                     .description("Subito teneo arbor.")
-                    .id("0da13eed-d92f-41e5-99ac-cfca644ea201")
+                    .id("d7d708c5-5841-4436-b51a-4fff96fe43ba")
                     .isActive(false)
                     .name("yum yuck")
-                    .updatedAt(OffsetDateTime.parse("2023-02-17T05:21:56.622Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-02-17T14:29:00.295Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -2098,7 +2098,7 @@ public class Application {
 
 ## updateGenaiTask
 
-Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2126,10 +2126,10 @@ public class Application {
 
         UpdateGenaiTaskRequest req = UpdateGenaiTaskRequest.builder()
                 .genaiTask(GenaiTask.builder()
-                    .completedAt(OffsetDateTime.parse("2025-11-18T00:59:07.887Z"))
+                    .completedAt(OffsetDateTime.parse("2025-11-18T20:58:49.072Z"))
                     .createdAt(OffsetDateTime.parse("2020-10-25T20:19:33.247Z"))
                     .filesChanged(19d)
-                    .id("9f713339-88bf-46a0-b3dc-a1548bbaa72e")
+                    .id("b3123ea0-95cf-423b-953c-89149129124e")
                     .instructions("Angustus cubo cupio abundans admoveo sumptus.")
                     .linesAdded(244d)
                     .linesDeleted(118d)
@@ -2143,12 +2143,12 @@ public class Application {
                     .pullrequestUrl("https://github.com/felicity.rowe61/eek-save/pull/383")
                     .repoUrl("https://github.com/felicity.rowe61/eek-save")
                     .sourceBranchIdentifier("main")
-                    .startedAt(OffsetDateTime.parse("2024-06-25T00:01:06.215Z"))
+                    .startedAt(OffsetDateTime.parse("2024-06-25T14:29:14.796Z"))
                     .status(GenaiTaskStatus.BLOCKED)
                     .summary("Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.")
                     .targetBranchIdentifier("agent/eek-save")
                     .tokensUsed(2165d)
-                    .updatedAt(OffsetDateTime.parse("2023-03-20T22:20:10.771Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-03-21T07:48:32.949Z"))
                     .webUrl("https://monstrous-honesty.net")
                     .build())
                 .connectionId("<id>")

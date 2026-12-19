@@ -13,7 +13,7 @@
 
 ## createLegalTimeentry
 
-Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Returns the created LegalTimeentry.
+Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalTimeentry.
 
 ### Example Usage
 
@@ -46,13 +46,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .currency("JOD")
                     .description("Torrens volaticus comburo.")
-                    .id("816962bd-4c5a-43ed-86a4-00fb2dab9979")
+                    .id("85010be1-9def-4593-9540-59f2034771cf")
                     .isBillable(true)
                     .metadata(List.of())
                     .minutes(390d)
                     .rateAmount(637d)
                     .totalAmount(4140.5)
-                    .updatedAt(OffsetDateTime.parse("2022-07-02T00:44:22.448Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-07-02T01:33:28.432Z"))
                     .workedAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .build())
                 .connectionId("<id>")
@@ -202,7 +202,7 @@ public class Application {
 
 ## patchLegalTimeentry
 
-Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -235,13 +235,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .currency("JOD")
                     .description("Torrens volaticus comburo.")
-                    .id("7b0c9d21-d29b-4e77-af65-535da4301819")
+                    .id("b4643cea-4723-46a3-9eb2-dbc75755b360")
                     .isBillable(true)
                     .metadata(List.of())
                     .minutes(390d)
                     .rateAmount(637d)
                     .totalAmount(4140.5)
-                    .updatedAt(OffsetDateTime.parse("2022-07-02T00:44:22.448Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-07-02T01:33:28.432Z"))
                     .workedAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .build())
                 .connectionId("<id>")
@@ -333,7 +333,7 @@ public class Application {
 
 ## updateLegalTimeentry
 
-Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -366,13 +366,13 @@ public class Application {
                     .createdAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .currency("JOD")
                     .description("Torrens volaticus comburo.")
-                    .id("7b0c9d21-d29b-4e77-af65-535da4301819")
+                    .id("b4643cea-4723-46a3-9eb2-dbc75755b360")
                     .isBillable(true)
                     .metadata(List.of())
                     .minutes(390d)
                     .rateAmount(637d)
                     .totalAmount(4140.5)
-                    .updatedAt(OffsetDateTime.parse("2022-07-02T00:44:22.448Z"))
+                    .updatedAt(OffsetDateTime.parse("2022-07-02T01:33:28.432Z"))
                     .workedAt(OffsetDateTime.parse("2022-05-06T03:26:03.756Z"))
                     .build())
                 .connectionId("<id>")

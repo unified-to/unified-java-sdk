@@ -68,7 +68,10 @@ public class AsyncRecording {
      * Create a recording
      * 
      * <p>Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped
-     * to the provider's API. Returns the created UcRecording.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcRecording.
      * 
      * @return The async call builder
      */
@@ -80,7 +83,10 @@ public class AsyncRecording {
      * Create a recording
      * 
      * <p>Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped
-     * to the provider's API. Returns the created UcRecording.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcRecording.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateUcRecordingResponse>} - The async response
@@ -93,7 +99,10 @@ public class AsyncRecording {
      * Create a recording
      * 
      * <p>Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped
-     * to the provider's API. Returns the created UcRecording.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created UcRecording.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -313,7 +322,8 @@ public class AsyncRecording {
      * Update a recording
      * 
      * <p>Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -325,7 +335,8 @@ public class AsyncRecording {
      * Update a recording
      * 
      * <p>Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchUcRecordingResponse>} - The async response
@@ -338,7 +349,8 @@ public class AsyncRecording {
      * Update a recording
      * 
      * <p>Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -396,7 +408,8 @@ public class AsyncRecording {
      * Update a recording
      * 
      * <p>Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -408,7 +421,8 @@ public class AsyncRecording {
      * Update a recording
      * 
      * <p>Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateUcRecordingResponse>} - The async response
@@ -421,7 +435,8 @@ public class AsyncRecording {
      * Update a recording
      * 
      * <p>Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

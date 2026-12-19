@@ -60,7 +60,10 @@ public class AsyncResident {
      * Create a resident
      * 
      * <p>Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they
-     * are mapped to the provider's API. Returns the created PropertyResident.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyResident.
      * 
      * @return The async call builder
      */
@@ -72,7 +75,10 @@ public class AsyncResident {
      * Create a resident
      * 
      * <p>Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they
-     * are mapped to the provider's API. Returns the created PropertyResident.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyResident.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreatePropertyResidentResponse>} - The async response
@@ -85,7 +91,10 @@ public class AsyncResident {
      * Create a resident
      * 
      * <p>Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they
-     * are mapped to the provider's API. Returns the created PropertyResident.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PropertyResident.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -204,7 +213,8 @@ public class AsyncResident {
      * Update a resident
      * 
      * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -216,7 +226,8 @@ public class AsyncResident {
      * Update a resident
      * 
      * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchPropertyResidentResponse>} - The async response
@@ -229,7 +240,8 @@ public class AsyncResident {
      * Update a resident
      * 
      * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -287,7 +299,8 @@ public class AsyncResident {
      * Update a resident
      * 
      * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -299,7 +312,8 @@ public class AsyncResident {
      * Update a resident
      * 
      * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdatePropertyResidentResponse>} - The async response
@@ -312,7 +326,8 @@ public class AsyncResident {
      * Update a resident
      * 
      * <p>Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

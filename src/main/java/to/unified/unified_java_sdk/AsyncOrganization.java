@@ -116,7 +116,10 @@ public class AsyncOrganization {
      * Create an organization
      * 
      * <p>Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are
-     * mapped to the provider's API. Returns the created AdsOrganization.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsOrganization.
      * 
      * @return The async call builder
      */
@@ -128,7 +131,10 @@ public class AsyncOrganization {
      * Create an organization
      * 
      * <p>Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are
-     * mapped to the provider's API. Returns the created AdsOrganization.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsOrganization.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAdsOrganizationResponse>} - The async response
@@ -141,7 +147,10 @@ public class AsyncOrganization {
      * Create an organization
      * 
      * <p>Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are
-     * mapped to the provider's API. Returns the created AdsOrganization.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsOrganization.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -159,7 +168,10 @@ public class AsyncOrganization {
      * Create an organization
      * 
      * <p>Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they
-     * are mapped to the provider's API. Returns the created GenaiOrganization.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiOrganization.
      * 
      * @return The async call builder
      */
@@ -171,7 +183,10 @@ public class AsyncOrganization {
      * Create an organization
      * 
      * <p>Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they
-     * are mapped to the provider's API. Returns the created GenaiOrganization.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiOrganization.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateGenaiOrganizationResponse>} - The async response
@@ -184,7 +199,10 @@ public class AsyncOrganization {
      * Create an organization
      * 
      * <p>Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they
-     * are mapped to the provider's API. Returns the created GenaiOrganization.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created GenaiOrganization.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -202,7 +220,10 @@ public class AsyncOrganization {
      * Create an organization
      * 
      * <p>Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they
-     * are mapped to the provider's API. Returns the created RepoOrganization.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoOrganization.
      * 
      * @return The async call builder
      */
@@ -214,7 +235,10 @@ public class AsyncOrganization {
      * Create an organization
      * 
      * <p>Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they
-     * are mapped to the provider's API. Returns the created RepoOrganization.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoOrganization.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateRepoOrganizationResponse>} - The async response
@@ -227,7 +251,10 @@ public class AsyncOrganization {
      * Create an organization
      * 
      * <p>Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they
-     * are mapped to the provider's API. Returns the created RepoOrganization.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created RepoOrganization.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -649,7 +676,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -661,7 +689,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAdsOrganizationResponse>} - The async response
@@ -674,7 +703,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -692,7 +722,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -704,7 +735,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchGenaiOrganizationResponse>} - The async response
@@ -717,7 +749,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -735,7 +768,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -747,7 +781,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchRepoOrganizationResponse>} - The async response
@@ -760,7 +795,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -898,7 +934,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -910,7 +947,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAdsOrganizationResponse>} - The async response
@@ -923,7 +961,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -941,7 +980,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -953,7 +993,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateGenaiOrganizationResponse>} - The async response
@@ -966,7 +1007,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -984,7 +1026,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -996,7 +1039,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateRepoOrganizationResponse>} - The async response
@@ -1009,7 +1053,8 @@ public class AsyncOrganization {
      * Update an organization
      * 
      * <p>Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

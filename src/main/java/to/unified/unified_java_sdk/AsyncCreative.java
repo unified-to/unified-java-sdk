@@ -60,7 +60,10 @@ public class AsyncCreative {
      * Create a creative
      * 
      * <p>Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped
-     * to the provider's API. Returns the created AdsCreative.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsCreative.
      * 
      * @return The async call builder
      */
@@ -72,7 +75,10 @@ public class AsyncCreative {
      * Create a creative
      * 
      * <p>Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped
-     * to the provider's API. Returns the created AdsCreative.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsCreative.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAdsCreativeResponse>} - The async response
@@ -85,7 +91,10 @@ public class AsyncCreative {
      * Create a creative
      * 
      * <p>Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped
-     * to the provider's API. Returns the created AdsCreative.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AdsCreative.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -204,7 +213,8 @@ public class AsyncCreative {
      * Update a creative
      * 
      * <p>Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -216,7 +226,8 @@ public class AsyncCreative {
      * Update a creative
      * 
      * <p>Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAdsCreativeResponse>} - The async response
@@ -229,7 +240,8 @@ public class AsyncCreative {
      * Update a creative
      * 
      * <p>Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -287,7 +299,8 @@ public class AsyncCreative {
      * Update a creative
      * 
      * <p>Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -299,7 +312,8 @@ public class AsyncCreative {
      * Update a creative
      * 
      * <p>Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAdsCreativeResponse>} - The async response
@@ -312,7 +326,8 @@ public class AsyncCreative {
      * Update a creative
      * 
      * <p>Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

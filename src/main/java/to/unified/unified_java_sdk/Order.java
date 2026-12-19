@@ -99,7 +99,10 @@ public class Order {
      * Create an order
      * 
      * <p>Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingOrder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingOrder.
      * 
      * @return The call builder
      * @deprecated method: This will be removed in a future release, please migrate away from it as soon as possible.
@@ -113,7 +116,10 @@ public class Order {
      * Create an order
      * 
      * <p>Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingOrder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingOrder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -129,7 +135,10 @@ public class Order {
      * Create an order
      * 
      * <p>Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are
-     * mapped to the provider's API. Returns the created AccountingOrder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AccountingOrder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -148,7 +157,10 @@ public class Order {
      * Create an order
      * 
      * <p>Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are
-     * mapped to the provider's API. Returns the created AssessmentOrder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AssessmentOrder.
      * 
      * @return The call builder
      */
@@ -160,7 +172,10 @@ public class Order {
      * Create an order
      * 
      * <p>Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are
-     * mapped to the provider's API. Returns the created AssessmentOrder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AssessmentOrder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -174,7 +189,10 @@ public class Order {
      * Create an order
      * 
      * <p>Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are
-     * mapped to the provider's API. Returns the created AssessmentOrder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AssessmentOrder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -191,7 +209,10 @@ public class Order {
      * Create an order
      * 
      * <p>Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are
-     * mapped to the provider's API. Returns the created PrintingOrder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingOrder.
      * 
      * @return The call builder
      */
@@ -203,7 +224,10 @@ public class Order {
      * Create an order
      * 
      * <p>Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are
-     * mapped to the provider's API. Returns the created PrintingOrder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingOrder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -217,7 +241,10 @@ public class Order {
      * Create an order
      * 
      * <p>Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are
-     * mapped to the provider's API. Returns the created PrintingOrder.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created PrintingOrder.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -491,7 +518,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      * @deprecated method: This will be removed in a future release, please migrate away from it as soon as possible.
@@ -505,7 +533,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -521,7 +550,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -540,7 +570,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -552,7 +583,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -566,7 +598,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -583,7 +616,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -595,7 +629,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -609,7 +644,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -712,7 +748,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      * @deprecated method: This will be removed in a future release, please migrate away from it as soon as possible.
@@ -726,7 +763,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -742,7 +780,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -761,7 +800,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -773,7 +813,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -787,7 +828,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -804,7 +846,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -816,7 +859,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -830,7 +874,8 @@ public class Order {
      * Update an order
      * 
      * <p>Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

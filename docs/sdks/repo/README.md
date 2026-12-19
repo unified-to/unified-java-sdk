@@ -37,7 +37,7 @@
 
 ## createRepoBranch
 
-Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Returns the created RepoBranch.
+Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoBranch.
 
 ### Example Usage
 
@@ -69,9 +69,9 @@ public class Application {
                     .name("feed-generate")
                     .repoId("<id>")
                     .createdAt(OffsetDateTime.parse("2019-02-24T09:33:48.540Z"))
-                    .id("a5bc77f9-3452-4a0e-a9e1-3454c155ea29")
+                    .id("90d831c1-471d-4214-9b9a-bb82bead210f")
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2020-01-13T21:45:36.886Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-01-14T00:30:40.133Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -105,7 +105,7 @@ public class Application {
 
 ## createRepoCommit
 
-Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Returns the created RepoCommit.
+Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoCommit.
 
 ### Example Usage
 
@@ -136,13 +136,13 @@ public class Application {
                 .repoCommit(RepoCommit.builder()
                     .repoId("<id>")
                     .createdAt(OffsetDateTime.parse("2020-07-12T16:20:42.520Z"))
-                    .id("135c90f0-7fce-4907-9fde-36f0f1f6bb6c")
+                    .id("305441c4-9273-4bcd-b371-27fb54043e90")
                     .linesAdded(313d)
                     .linesChanged(659d)
                     .linesDeleted(482d)
                     .message("input bluetooth circuit")
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2023-06-26T21:55:25.287Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-06-27T09:04:14.470Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -176,7 +176,7 @@ public class Application {
 
 ## createRepoOrganization
 
-Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Returns the created RepoOrganization.
+Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoOrganization.
 
 ### Example Usage
 
@@ -208,10 +208,10 @@ public class Application {
                     .avatarUrl("https://picsum.photos/seed/lrhLYL/442/3048")
                     .createdAt(OffsetDateTime.parse("2022-07-07T00:18:40.748Z"))
                     .description("Stella coniuratio.")
-                    .id("11e29102-62da-42b4-bffd-bab563f0f544")
+                    .id("e993fd09-7c3f-4a75-a6bb-35e1b614f125")
                     .metadata(List.of())
                     .name("Reilly, Schamberger and Dickens")
-                    .updatedAt(OffsetDateTime.parse("2023-09-05T19:40:25.979Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-09-06T02:01:56.420Z"))
                     .webUrl("https://authorized-convection.name/")
                     .build())
                 .connectionId("<id>")
@@ -246,7 +246,7 @@ public class Application {
 
 ## createRepoPullrequest
 
-Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Returns the created RepoPullrequest.
+Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoPullrequest.
 
 ### Example Usage
 
@@ -274,9 +274,9 @@ public class Application {
 
         CreateRepoPullrequestRequest req = CreateRepoPullrequestRequest.builder()
                 .repoPullrequest(RepoPullrequest.builder()
-                    .closedAt(OffsetDateTime.parse("2025-06-05T03:33:53.509Z"))
+                    .closedAt(OffsetDateTime.parse("2025-06-05T18:02:12.168Z"))
                     .createdAt(OffsetDateTime.parse("2023-02-27T09:37:13.663Z"))
-                    .id("f8e38d85-3c7c-4ec4-b5e4-18bf923806d9")
+                    .id("4965f8a8-cb65-4e25-bdcf-2a4ba945a6ff")
                     .labels(List.of(
                         "crudelis",
                         "uxor"))
@@ -284,7 +284,7 @@ public class Application {
                     .notes("Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.")
                     .status(RepoPullrequestStatus.APPROVED)
                     .title("compress redundant application")
-                    .updatedAt(OffsetDateTime.parse("2026-03-04T05:09:24.813Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-03-05T00:22:46.737Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -318,7 +318,7 @@ public class Application {
 
 ## createRepoRepository
 
-Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Returns the created RepoRepository.
+Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoRepository.
 
 ### Example Usage
 
@@ -350,10 +350,10 @@ public class Application {
                     .name("intently-book")
                     .createdAt(OffsetDateTime.parse("2023-06-12T09:42:00.080Z"))
                     .description("Armarium suus depono apostolus.")
-                    .id("75bf7507-cf34-424b-9240-1bf9cc941d43")
+                    .id("360e674a-9677-4ded-bb8c-bfcbec96996b")
                     .isPrivate(false)
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2024-03-13T12:00:14.226Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-03-13T17:12:01.601Z"))
                     .webUrl("https://evil-pantyhose.name")
                     .build())
                 .connectionId("<id>")
@@ -963,7 +963,7 @@ public class Application {
 
 ## patchRepoBranch
 
-Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -995,9 +995,9 @@ public class Application {
                     .name("feed-generate")
                     .repoId("<id>")
                     .createdAt(OffsetDateTime.parse("2019-02-24T09:33:48.540Z"))
-                    .id("1ce9929c-4456-4aea-926b-4916ec2c0339")
+                    .id("5626a9a0-4056-49a9-9158-77644cba25b8")
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2020-01-13T21:45:36.886Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-01-14T00:30:40.133Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1032,7 +1032,7 @@ public class Application {
 
 ## patchRepoCommit
 
-Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1063,13 +1063,13 @@ public class Application {
                 .repoCommit(RepoCommit.builder()
                     .repoId("<id>")
                     .createdAt(OffsetDateTime.parse("2020-07-12T16:20:42.520Z"))
-                    .id("87d3d20d-7f2b-4085-9bae-1c8d2505ddf3")
+                    .id("af51b83b-0ab8-4320-ac79-5d5129213cb5")
                     .linesAdded(313d)
                     .linesChanged(659d)
                     .linesDeleted(482d)
                     .message("input bluetooth circuit")
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2023-06-26T21:55:25.290Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-06-27T09:04:14.472Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1104,7 +1104,7 @@ public class Application {
 
 ## patchRepoOrganization
 
-Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1136,10 +1136,10 @@ public class Application {
                     .avatarUrl("https://picsum.photos/seed/lrhLYL/442/3048")
                     .createdAt(OffsetDateTime.parse("2022-07-07T00:18:40.748Z"))
                     .description("Stella coniuratio.")
-                    .id("019c4846-51e9-4947-b883-cbd675b60da6")
+                    .id("f2dcfa63-5577-40d9-815d-b52e61f57055")
                     .metadata(List.of())
                     .name("Reilly, Schamberger and Dickens")
-                    .updatedAt(OffsetDateTime.parse("2023-09-05T19:40:25.980Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-09-06T02:01:56.422Z"))
                     .webUrl("https://authorized-convection.name/")
                     .build())
                 .connectionId("<id>")
@@ -1175,7 +1175,7 @@ public class Application {
 
 ## patchRepoPullrequest
 
-Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1203,9 +1203,9 @@ public class Application {
 
         PatchRepoPullrequestRequest req = PatchRepoPullrequestRequest.builder()
                 .repoPullrequest(RepoPullrequest.builder()
-                    .closedAt(OffsetDateTime.parse("2025-06-05T03:33:53.513Z"))
+                    .closedAt(OffsetDateTime.parse("2025-06-05T18:02:12.172Z"))
                     .createdAt(OffsetDateTime.parse("2023-02-27T09:37:13.663Z"))
-                    .id("c547629d-ced5-4d40-a1d7-2be1921fbd61")
+                    .id("1f9c33c5-febc-455e-8d59-34ab4b67f0d3")
                     .labels(List.of(
                         "crudelis",
                         "uxor"))
@@ -1213,7 +1213,7 @@ public class Application {
                     .notes("Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.")
                     .status(RepoPullrequestStatus.APPROVED)
                     .title("compress redundant application")
-                    .updatedAt(OffsetDateTime.parse("2026-03-04T05:09:24.818Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-03-05T00:22:46.742Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1248,7 +1248,7 @@ public class Application {
 
 ## patchRepoRepository
 
-Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1280,10 +1280,10 @@ public class Application {
                     .name("intently-book")
                     .createdAt(OffsetDateTime.parse("2023-06-12T09:42:00.080Z"))
                     .description("Armarium suus depono apostolus.")
-                    .id("eff52e9a-1242-42f0-a2fe-27f44a174a8e")
+                    .id("4e0b7bcb-01d2-4912-8324-17047c57ccca")
                     .isPrivate(false)
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2024-03-13T12:00:14.227Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-03-13T17:12:01.602Z"))
                     .webUrl("https://evil-pantyhose.name")
                     .build())
                 .connectionId("<id>")
@@ -1599,7 +1599,7 @@ public class Application {
 
 ## updateRepoBranch
 
-Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1631,9 +1631,9 @@ public class Application {
                     .name("feed-generate")
                     .repoId("<id>")
                     .createdAt(OffsetDateTime.parse("2019-02-24T09:33:48.540Z"))
-                    .id("1ce9929c-4456-4aea-926b-4916ec2c0339")
+                    .id("5626a9a0-4056-49a9-9158-77644cba25b8")
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2020-01-13T21:45:36.886Z"))
+                    .updatedAt(OffsetDateTime.parse("2020-01-14T00:30:40.133Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1668,7 +1668,7 @@ public class Application {
 
 ## updateRepoCommit
 
-Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1699,13 +1699,13 @@ public class Application {
                 .repoCommit(RepoCommit.builder()
                     .repoId("<id>")
                     .createdAt(OffsetDateTime.parse("2020-07-12T16:20:42.520Z"))
-                    .id("87d3d20d-7f2b-4085-9bae-1c8d2505ddf3")
+                    .id("af51b83b-0ab8-4320-ac79-5d5129213cb5")
                     .linesAdded(313d)
                     .linesChanged(659d)
                     .linesDeleted(482d)
                     .message("input bluetooth circuit")
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2023-06-26T21:55:25.290Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-06-27T09:04:14.472Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1740,7 +1740,7 @@ public class Application {
 
 ## updateRepoOrganization
 
-Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1772,10 +1772,10 @@ public class Application {
                     .avatarUrl("https://picsum.photos/seed/lrhLYL/442/3048")
                     .createdAt(OffsetDateTime.parse("2022-07-07T00:18:40.748Z"))
                     .description("Stella coniuratio.")
-                    .id("019c4846-51e9-4947-b883-cbd675b60da6")
+                    .id("f2dcfa63-5577-40d9-815d-b52e61f57055")
                     .metadata(List.of())
                     .name("Reilly, Schamberger and Dickens")
-                    .updatedAt(OffsetDateTime.parse("2023-09-05T19:40:25.980Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-09-06T02:01:56.422Z"))
                     .webUrl("https://authorized-convection.name/")
                     .build())
                 .connectionId("<id>")
@@ -1811,7 +1811,7 @@ public class Application {
 
 ## updateRepoPullrequest
 
-Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1839,9 +1839,9 @@ public class Application {
 
         UpdateRepoPullrequestRequest req = UpdateRepoPullrequestRequest.builder()
                 .repoPullrequest(RepoPullrequest.builder()
-                    .closedAt(OffsetDateTime.parse("2025-06-05T03:33:53.513Z"))
+                    .closedAt(OffsetDateTime.parse("2025-06-05T18:02:12.172Z"))
                     .createdAt(OffsetDateTime.parse("2023-02-27T09:37:13.663Z"))
-                    .id("c547629d-ced5-4d40-a1d7-2be1921fbd61")
+                    .id("1f9c33c5-febc-455e-8d59-34ab4b67f0d3")
                     .labels(List.of(
                         "crudelis",
                         "uxor"))
@@ -1849,7 +1849,7 @@ public class Application {
                     .notes("Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.")
                     .status(RepoPullrequestStatus.APPROVED)
                     .title("compress redundant application")
-                    .updatedAt(OffsetDateTime.parse("2026-03-04T05:09:24.818Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-03-05T00:22:46.742Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -1884,7 +1884,7 @@ public class Application {
 
 ## updateRepoRepository
 
-Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1916,10 +1916,10 @@ public class Application {
                     .name("intently-book")
                     .createdAt(OffsetDateTime.parse("2023-06-12T09:42:00.080Z"))
                     .description("Armarium suus depono apostolus.")
-                    .id("eff52e9a-1242-42f0-a2fe-27f44a174a8e")
+                    .id("4e0b7bcb-01d2-4912-8324-17047c57ccca")
                     .isPrivate(false)
                     .metadata(List.of())
-                    .updatedAt(OffsetDateTime.parse("2024-03-13T12:00:14.227Z"))
+                    .updatedAt(OffsetDateTime.parse("2024-03-13T17:12:01.602Z"))
                     .webUrl("https://evil-pantyhose.name")
                     .build())
                 .connectionId("<id>")

@@ -56,7 +56,10 @@ public class AsyncVehicle {
      * Create a vehicle
      * 
      * <p>Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to
-     * the provider's API. Returns the created DmsVehicle.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsVehicle.
      * 
      * @return The async call builder
      */
@@ -68,7 +71,10 @@ public class AsyncVehicle {
      * Create a vehicle
      * 
      * <p>Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to
-     * the provider's API. Returns the created DmsVehicle.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsVehicle.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateDmsVehicleResponse>} - The async response
@@ -81,7 +87,10 @@ public class AsyncVehicle {
      * Create a vehicle
      * 
      * <p>Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to
-     * the provider's API. Returns the created DmsVehicle.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created DmsVehicle.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -200,7 +209,8 @@ public class AsyncVehicle {
      * Update a vehicle
      * 
      * <p>Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -212,7 +222,8 @@ public class AsyncVehicle {
      * Update a vehicle
      * 
      * <p>Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchDmsVehicleResponse>} - The async response
@@ -225,7 +236,8 @@ public class AsyncVehicle {
      * Update a vehicle
      * 
      * <p>Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -243,7 +255,8 @@ public class AsyncVehicle {
      * Update a vehicle
      * 
      * <p>Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -255,7 +268,8 @@ public class AsyncVehicle {
      * Update a vehicle
      * 
      * <p>Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateDmsVehicleResponse>} - The async response
@@ -268,7 +282,8 @@ public class AsyncVehicle {
      * Update a vehicle
      * 
      * <p>Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

@@ -236,7 +236,10 @@ public class AsyncAts {
      * Create an activity
      * 
      * <p>Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsActivity.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsActivity.
      * 
      * @return The async call builder
      */
@@ -248,7 +251,10 @@ public class AsyncAts {
      * Create an activity
      * 
      * <p>Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsActivity.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsActivity.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAtsActivityResponse>} - The async response
@@ -261,7 +267,10 @@ public class AsyncAts {
      * Create an activity
      * 
      * <p>Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsActivity.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsActivity.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -279,7 +288,10 @@ public class AsyncAts {
      * Create an application
      * 
      * <p>Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are
-     * mapped to the provider's API. Returns the created AtsApplication.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsApplication.
      * 
      * @return The async call builder
      */
@@ -291,7 +303,10 @@ public class AsyncAts {
      * Create an application
      * 
      * <p>Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are
-     * mapped to the provider's API. Returns the created AtsApplication.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsApplication.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAtsApplicationResponse>} - The async response
@@ -304,7 +319,10 @@ public class AsyncAts {
      * Create an application
      * 
      * <p>Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are
-     * mapped to the provider's API. Returns the created AtsApplication.
+     * mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsApplication.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -322,7 +340,10 @@ public class AsyncAts {
      * Create a candidate
      * 
      * <p>Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsCandidate.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCandidate.
      * 
      * @return The async call builder
      */
@@ -334,7 +355,10 @@ public class AsyncAts {
      * Create a candidate
      * 
      * <p>Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsCandidate.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCandidate.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAtsCandidateResponse>} - The async response
@@ -347,7 +371,10 @@ public class AsyncAts {
      * Create a candidate
      * 
      * <p>Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsCandidate.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCandidate.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -365,7 +392,10 @@ public class AsyncAts {
      * Create a company
      * 
      * <p>Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created AtsCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCompany.
      * 
      * @return The async call builder
      */
@@ -377,7 +407,10 @@ public class AsyncAts {
      * Create a company
      * 
      * <p>Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created AtsCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAtsCompanyResponse>} - The async response
@@ -390,7 +423,10 @@ public class AsyncAts {
      * Create a company
      * 
      * <p>Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to
-     * the provider's API. Returns the created AtsCompany.
+     * the provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsCompany.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -408,7 +444,10 @@ public class AsyncAts {
      * Create a document
      * 
      * <p>Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsDocument.
      * 
      * @return The async call builder
      */
@@ -420,7 +459,10 @@ public class AsyncAts {
      * Create a document
      * 
      * <p>Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAtsDocumentResponse>} - The async response
@@ -433,7 +475,10 @@ public class AsyncAts {
      * Create a document
      * 
      * <p>Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsDocument.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsDocument.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -451,7 +496,10 @@ public class AsyncAts {
      * Create an interview
      * 
      * <p>Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsInterview.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsInterview.
      * 
      * @return The async call builder
      */
@@ -463,7 +511,10 @@ public class AsyncAts {
      * Create an interview
      * 
      * <p>Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsInterview.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsInterview.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAtsInterviewResponse>} - The async response
@@ -476,7 +527,10 @@ public class AsyncAts {
      * Create an interview
      * 
      * <p>Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsInterview.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsInterview.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -494,7 +548,10 @@ public class AsyncAts {
      * Create a job
      * 
      * <p>Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created AtsJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsJob.
      * 
      * @return The async call builder
      */
@@ -506,7 +563,10 @@ public class AsyncAts {
      * Create a job
      * 
      * <p>Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created AtsJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsJob.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAtsJobResponse>} - The async response
@@ -519,7 +579,10 @@ public class AsyncAts {
      * Create a job
      * 
      * <p>Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the
-     * provider's API. Returns the created AtsJob.
+     * provider's API. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsJob.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -537,7 +600,10 @@ public class AsyncAts {
      * Create a scorecard
      * 
      * <p>Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsScorecard.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsScorecard.
      * 
      * @return The async call builder
      */
@@ -549,7 +615,10 @@ public class AsyncAts {
      * Create a scorecard
      * 
      * <p>Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsScorecard.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsScorecard.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<CreateAtsScorecardResponse>} - The async response
@@ -562,7 +631,10 @@ public class AsyncAts {
      * Create a scorecard
      * 
      * <p>Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped
-     * to the provider's API. Returns the created AtsScorecard.
+     * to the provider's API. Fields the integration does not support are not sent to it and are named in
+     * the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created AtsScorecard.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1489,7 +1561,8 @@ public class AsyncAts {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1501,7 +1574,8 @@ public class AsyncAts {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAtsActivityResponse>} - The async response
@@ -1514,7 +1588,8 @@ public class AsyncAts {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1532,7 +1607,8 @@ public class AsyncAts {
      * Update an application
      * 
      * <p>Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1544,7 +1620,8 @@ public class AsyncAts {
      * Update an application
      * 
      * <p>Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAtsApplicationResponse>} - The async response
@@ -1557,7 +1634,8 @@ public class AsyncAts {
      * Update an application
      * 
      * <p>Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1575,7 +1653,8 @@ public class AsyncAts {
      * Update a candidate
      * 
      * <p>Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1587,7 +1666,8 @@ public class AsyncAts {
      * Update a candidate
      * 
      * <p>Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAtsCandidateResponse>} - The async response
@@ -1600,7 +1680,8 @@ public class AsyncAts {
      * Update a candidate
      * 
      * <p>Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1618,7 +1699,8 @@ public class AsyncAts {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1630,7 +1712,8 @@ public class AsyncAts {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAtsCompanyResponse>} - The async response
@@ -1643,7 +1726,8 @@ public class AsyncAts {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1661,7 +1745,8 @@ public class AsyncAts {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1673,7 +1758,8 @@ public class AsyncAts {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAtsDocumentResponse>} - The async response
@@ -1686,7 +1772,8 @@ public class AsyncAts {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1704,7 +1791,8 @@ public class AsyncAts {
      * Update an interview
      * 
      * <p>Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1716,7 +1804,8 @@ public class AsyncAts {
      * Update an interview
      * 
      * <p>Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAtsInterviewResponse>} - The async response
@@ -1729,7 +1818,8 @@ public class AsyncAts {
      * Update an interview
      * 
      * <p>Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1747,7 +1837,8 @@ public class AsyncAts {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1759,7 +1850,8 @@ public class AsyncAts {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAtsJobResponse>} - The async response
@@ -1772,7 +1864,8 @@ public class AsyncAts {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -1790,7 +1883,8 @@ public class AsyncAts {
      * Update a scorecard
      * 
      * <p>Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -1802,7 +1896,8 @@ public class AsyncAts {
      * Update a scorecard
      * 
      * <p>Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<PatchAtsScorecardResponse>} - The async response
@@ -1815,7 +1910,8 @@ public class AsyncAts {
      * Update a scorecard
      * 
      * <p>Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2153,7 +2249,8 @@ public class AsyncAts {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -2165,7 +2262,8 @@ public class AsyncAts {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAtsActivityResponse>} - The async response
@@ -2178,7 +2276,8 @@ public class AsyncAts {
      * Update an activity
      * 
      * <p>Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2196,7 +2295,8 @@ public class AsyncAts {
      * Update an application
      * 
      * <p>Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -2208,7 +2308,8 @@ public class AsyncAts {
      * Update an application
      * 
      * <p>Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAtsApplicationResponse>} - The async response
@@ -2221,7 +2322,8 @@ public class AsyncAts {
      * Update an application
      * 
      * <p>Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change
-     * in the request body.
+     * in the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2239,7 +2341,8 @@ public class AsyncAts {
      * Update a candidate
      * 
      * <p>Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -2251,7 +2354,8 @@ public class AsyncAts {
      * Update a candidate
      * 
      * <p>Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAtsCandidateResponse>} - The async response
@@ -2264,7 +2368,8 @@ public class AsyncAts {
      * Update a candidate
      * 
      * <p>Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2282,7 +2387,8 @@ public class AsyncAts {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -2294,7 +2400,8 @@ public class AsyncAts {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAtsCompanyResponse>} - The async response
@@ -2307,7 +2414,8 @@ public class AsyncAts {
      * Update a company
      * 
      * <p>Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2325,7 +2433,8 @@ public class AsyncAts {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -2337,7 +2446,8 @@ public class AsyncAts {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAtsDocumentResponse>} - The async response
@@ -2350,7 +2460,8 @@ public class AsyncAts {
      * Update a document
      * 
      * <p>Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the
-     * request body.
+     * request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2368,7 +2479,8 @@ public class AsyncAts {
      * Update an interview
      * 
      * <p>Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -2380,7 +2492,8 @@ public class AsyncAts {
      * Update an interview
      * 
      * <p>Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAtsInterviewResponse>} - The async response
@@ -2393,7 +2506,8 @@ public class AsyncAts {
      * Update an interview
      * 
      * <p>Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2411,7 +2525,8 @@ public class AsyncAts {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -2423,7 +2538,8 @@ public class AsyncAts {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAtsJobResponse>} - The async response
@@ -2436,7 +2552,8 @@ public class AsyncAts {
      * Update a job
      * 
      * <p>Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request
-     * body.
+     * body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -2454,7 +2571,8 @@ public class AsyncAts {
      * Update a scorecard
      * 
      * <p>Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @return The async call builder
      */
@@ -2466,7 +2584,8 @@ public class AsyncAts {
      * Update a scorecard
      * 
      * <p>Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return {@code CompletableFuture<UpdateAtsScorecardResponse>} - The async response
@@ -2479,7 +2598,8 @@ public class AsyncAts {
      * Update a scorecard
      * 
      * <p>Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in
-     * the request body.
+     * the request body. Fields the integration does not support are not sent to it and are named in the
+     * `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options

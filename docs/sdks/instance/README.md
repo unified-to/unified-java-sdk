@@ -13,7 +13,7 @@
 
 ## createComputeInstance
 
-Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Returns the created ComputeInstance.
+Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeInstance.
 
 ### Example Usage
 
@@ -57,7 +57,7 @@ public class Application {
                             .build()))
                     .gpuCount(0d)
                     .hasInternetAccess(true)
-                    .id("c1a70ae6-9660-49b3-ac5e-1197368c38f9")
+                    .id("41170d8f-cd94-4800-803d-f8d5f41944b4")
                     .image("ubuntu:24.04")
                     .market(Market.SPOT)
                     .memoryMb(2048d)
@@ -72,11 +72,11 @@ public class Application {
                         .port(22d)
                         .username("root")
                         .build())
-                    .startedAt(OffsetDateTime.parse("2025-04-28T06:56:13.288Z"))
+                    .startedAt(OffsetDateTime.parse("2025-04-28T21:43:19.077Z"))
                     .status(ComputeInstanceStatus.ERROR)
                     .statusReason("Alioqui reiciendis arca.")
                     .type(ComputeInstanceType.BAREMETAL)
-                    .updatedAt(OffsetDateTime.parse("2025-07-24T19:57:11.716Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-07-25T12:07:27.917Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -225,7 +225,7 @@ public class Application {
 
 ## patchComputeInstance
 
-Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -269,7 +269,7 @@ public class Application {
                             .build()))
                     .gpuCount(0d)
                     .hasInternetAccess(true)
-                    .id("36ea7031-bbe1-4dbe-a18e-d99de0f5717e")
+                    .id("ee26acad-e3ec-476a-a040-a2c98ebce25f")
                     .image("ubuntu:24.04")
                     .market(Market.SPOT)
                     .memoryMb(2048d)
@@ -284,11 +284,11 @@ public class Application {
                         .port(22d)
                         .username("root")
                         .build())
-                    .startedAt(OffsetDateTime.parse("2025-04-28T06:56:13.300Z"))
+                    .startedAt(OffsetDateTime.parse("2025-04-28T21:43:19.087Z"))
                     .status(ComputeInstanceStatus.ERROR)
                     .statusReason("Alioqui reiciendis arca.")
                     .type(ComputeInstanceType.BAREMETAL)
-                    .updatedAt(OffsetDateTime.parse("2025-07-24T19:57:11.730Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-07-25T12:07:27.928Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -379,7 +379,7 @@ public class Application {
 
 ## updateComputeInstance
 
-Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -423,7 +423,7 @@ public class Application {
                             .build()))
                     .gpuCount(0d)
                     .hasInternetAccess(true)
-                    .id("36ea7031-bbe1-4dbe-a18e-d99de0f5717e")
+                    .id("ee26acad-e3ec-476a-a040-a2c98ebce25f")
                     .image("ubuntu:24.04")
                     .market(Market.SPOT)
                     .memoryMb(2048d)
@@ -438,11 +438,11 @@ public class Application {
                         .port(22d)
                         .username("root")
                         .build())
-                    .startedAt(OffsetDateTime.parse("2025-04-28T06:56:13.300Z"))
+                    .startedAt(OffsetDateTime.parse("2025-04-28T21:43:19.087Z"))
                     .status(ComputeInstanceStatus.ERROR)
                     .statusReason("Alioqui reiciendis arca.")
                     .type(ComputeInstanceType.BAREMETAL)
-                    .updatedAt(OffsetDateTime.parse("2025-07-24T19:57:11.730Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-07-25T12:07:27.928Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

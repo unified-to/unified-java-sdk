@@ -70,7 +70,10 @@ public class Patient {
      * Create a patient
      * 
      * <p>Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they
-     * are mapped to the provider's API. Returns the created HealthcarePatient.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HealthcarePatient.
      * 
      * @return The call builder
      */
@@ -82,7 +85,10 @@ public class Patient {
      * Create a patient
      * 
      * <p>Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they
-     * are mapped to the provider's API. Returns the created HealthcarePatient.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HealthcarePatient.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -96,7 +102,10 @@ public class Patient {
      * Create a patient
      * 
      * <p>Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they
-     * are mapped to the provider's API. Returns the created HealthcarePatient.
+     * are mapped to the provider's API. Fields the integration does not support are not sent to it and are
+     * named in the `X-Unified-Ignored-Fields` response header.
+     * 
+     * <p>Returns the created HealthcarePatient.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -431,7 +440,8 @@ public class Patient {
      * Update a patient
      * 
      * <p>Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -443,7 +453,8 @@ public class Patient {
      * Update a patient
      * 
      * <p>Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -457,7 +468,8 @@ public class Patient {
      * Update a patient
      * 
      * <p>Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
@@ -474,7 +486,8 @@ public class Patient {
      * Update a patient
      * 
      * <p>Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @return The call builder
      */
@@ -486,7 +499,8 @@ public class Patient {
      * Update a patient
      * 
      * <p>Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @return The response from the API call
@@ -500,7 +514,8 @@ public class Patient {
      * Update a patient
      * 
      * <p>Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to
-     * change in the request body.
+     * change in the request body. Fields the integration does not support are not sent to it and are named
+     * in the `X-Unified-Ignored-Fields` response header.
      * 
      * @param request The request object containing all the parameters for the API call.
      * @param options additional options
