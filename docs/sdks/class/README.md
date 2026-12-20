@@ -43,7 +43,7 @@ public class Application {
                 .lmsClass(LmsClass.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-20T14:48:51.845Z"))
                     .description("Animus callide corpus.")
-                    .id("77f9f84e-e032-459e-be3c-b38cb94bdc31")
+                    .id("96d81ed7-f855-43b0-a683-bea059bc6063")
                     .instructors(List.of())
                     .languages(List.of(
                         "in"))
@@ -62,7 +62,7 @@ public class Application {
                     .metadata(List.of())
                     .name("sperno")
                     .students(List.of())
-                    .updatedAt(OffsetDateTime.parse("2025-09-21T03:16:24.798Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-09-21T23:41:50.837Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -241,7 +241,7 @@ public class Application {
                 .lmsClass(LmsClass.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-20T14:48:51.845Z"))
                     .description("Animus callide corpus.")
-                    .id("72b9c9e8-8dfa-4646-8fd4-ee14b144042f")
+                    .id("ed39630f-634e-46dc-9fd4-27bd9ed0c2b7")
                     .instructors(List.of())
                     .languages(List.of(
                         "in"))
@@ -260,7 +260,7 @@ public class Application {
                     .metadata(List.of())
                     .name("sperno")
                     .students(List.of())
-                    .updatedAt(OffsetDateTime.parse("2025-09-21T03:16:24.804Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-09-21T23:41:50.841Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -381,7 +381,7 @@ public class Application {
                 .lmsClass(LmsClass.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-20T14:48:51.845Z"))
                     .description("Animus callide corpus.")
-                    .id("72b9c9e8-8dfa-4646-8fd4-ee14b144042f")
+                    .id("ed39630f-634e-46dc-9fd4-27bd9ed0c2b7")
                     .instructors(List.of())
                     .languages(List.of(
                         "in"))
@@ -400,7 +400,7 @@ public class Application {
                     .metadata(List.of())
                     .name("sperno")
                     .students(List.of())
-                    .updatedAt(OffsetDateTime.parse("2025-09-21T03:16:24.804Z"))
+                    .updatedAt(OffsetDateTime.parse("2025-09-21T23:41:50.841Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
