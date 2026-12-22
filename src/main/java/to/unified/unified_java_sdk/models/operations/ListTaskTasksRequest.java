@@ -6,6 +6,7 @@ package to.unified.unified_java_sdk.models.operations;
 import com.fasterxml.jackson.annotation.JsonCreator;
 import jakarta.annotation.Nonnull;
 import jakarta.annotation.Nullable;
+import java.lang.Boolean;
 import java.lang.Double;
 import java.lang.Override;
 import java.lang.String;
@@ -33,6 +34,12 @@ public class ListTaskTasksRequest {
      */
     @SpeakeasyMetadata("queryParam:style=form,explode=true,name=end_lt")
     private String endLt;
+
+    /**
+     * Whether to flatten grouped or recurring items into individual entries.
+     */
+    @SpeakeasyMetadata("queryParam:style=form,explode=true,name=expand")
+    private Boolean expand;
 
     /**
      * Fields to return
@@ -112,6 +119,7 @@ public class ListTaskTasksRequest {
             @Nullable String assignedUserId,
             @Nonnull String connectionId,
             @Nullable String endLt,
+            @Nullable Boolean expand,
             @Nullable List<ListTaskTasksQueryParamFields> fields,
             @Nullable Double limit,
             @Nullable Double offset,
@@ -129,6 +137,7 @@ public class ListTaskTasksRequest {
         this.connectionId = Optional.ofNullable(connectionId)
             .orElseThrow(() -> new IllegalArgumentException("connectionId cannot be null"));
         this.endLt = endLt;
+        this.expand = expand;
         this.fields = fields;
         this.limit = limit;
         this.offset = offset;
@@ -151,7 +160,7 @@ public class ListTaskTasksRequest {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -173,6 +182,13 @@ public class ListTaskTasksRequest {
      */
     public Optional<String> endLt() {
         return Optional.ofNullable(this.endLt);
+    }
+
+    /**
+     * Whether to flatten grouped or recurring items into individual entries.
+     */
+    public Optional<Boolean> expand() {
+        return Optional.ofNullable(this.expand);
     }
 
     /**
@@ -285,6 +301,15 @@ public class ListTaskTasksRequest {
      */
     public ListTaskTasksRequest withEndLt(@Nullable String endLt) {
         this.endLt = endLt;
+        return this;
+    }
+
+
+    /**
+     * Whether to flatten grouped or recurring items into individual entries.
+     */
+    public ListTaskTasksRequest withExpand(@Nullable Boolean expand) {
+        this.expand = expand;
         return this;
     }
 
@@ -410,6 +435,7 @@ public class ListTaskTasksRequest {
             Utils.enhancedDeepEquals(this.assignedUserId, other.assignedUserId) &&
             Utils.enhancedDeepEquals(this.connectionId, other.connectionId) &&
             Utils.enhancedDeepEquals(this.endLt, other.endLt) &&
+            Utils.enhancedDeepEquals(this.expand, other.expand) &&
             Utils.enhancedDeepEquals(this.fields, other.fields) &&
             Utils.enhancedDeepEquals(this.limit, other.limit) &&
             Utils.enhancedDeepEquals(this.offset, other.offset) &&
@@ -429,11 +455,11 @@ public class ListTaskTasksRequest {
     public int hashCode() {
         return Utils.enhancedHash(
             assignedUserId, connectionId, endLt,
-            fields, limit, offset,
-            order, parentId, projectId,
-            query, raw, sort,
-            startGte, status, updatedGte,
-            userId);
+            expand, fields, limit,
+            offset, order, parentId,
+            projectId, query, raw,
+            sort, startGte, status,
+            updatedGte, userId);
     }
     
     @Override
@@ -442,6 +468,7 @@ public class ListTaskTasksRequest {
                 "assignedUserId", assignedUserId,
                 "connectionId", connectionId,
                 "endLt", endLt,
+                "expand", expand,
                 "fields", fields,
                 "limit", limit,
                 "offset", offset,
@@ -465,6 +492,8 @@ public class ListTaskTasksRequest {
         private String connectionId;
 
         private String endLt;
+
+        private Boolean expand;
 
         private List<ListTaskTasksQueryParamFields> fields;
 
@@ -517,6 +546,14 @@ public class ListTaskTasksRequest {
          */
         public Builder endLt(@Nullable String endLt) {
             this.endLt = endLt;
+            return this;
+        }
+
+        /**
+         * Whether to flatten grouped or recurring items into individual entries.
+         */
+        public Builder expand(@Nullable Boolean expand) {
+            this.expand = expand;
             return this;
         }
 
@@ -618,11 +655,11 @@ public class ListTaskTasksRequest {
         public ListTaskTasksRequest build() {
             return new ListTaskTasksRequest(
                 assignedUserId, connectionId, endLt,
-                fields, limit, offset,
-                order, parentId, projectId,
-                query, raw, sort,
-                startGte, status, updatedGte,
-                userId);
+                expand, fields, limit,
+                offset, order, parentId,
+                projectId, query, raw,
+                sort, startGte, status,
+                updatedGte, userId);
         }
 
     }

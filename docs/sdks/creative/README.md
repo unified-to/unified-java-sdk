@@ -42,7 +42,7 @@ public class Application {
         CreateAdsCreativeRequest req = CreateAdsCreativeRequest.builder()
                 .adsCreative(AdsCreative.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-17T11:24:51.093Z"))
-                    .id("b0629a0b-e23a-4946-8783-dc3e055966e7")
+                    .id("1577d041-b173-40ce-9f7b-2d2a70d5bdee")
                     .labels(List.of(
                         "ventosus",
                         "in",
@@ -50,7 +50,7 @@ public class Application {
                     .metadata(List.of())
                     .name("Sauer, Stiedemann and Bauch")
                     .status(AdsCreativeStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2021-07-09T23:44:12.567Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-10T08:40:01.471Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -228,7 +228,7 @@ public class Application {
         PatchAdsCreativeRequest req = PatchAdsCreativeRequest.builder()
                 .adsCreative(AdsCreative.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-17T11:24:51.093Z"))
-                    .id("7626021a-a17e-403a-b25a-1496c2bcae9a")
+                    .id("35a94e98-2c8f-4d38-918a-00e065cd88eb")
                     .labels(List.of(
                         "ventosus",
                         "in",
@@ -236,7 +236,7 @@ public class Application {
                     .metadata(List.of())
                     .name("Sauer, Stiedemann and Bauch")
                     .status(AdsCreativeStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2021-07-09T23:44:12.570Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-10T08:40:01.474Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -356,7 +356,7 @@ public class Application {
         UpdateAdsCreativeRequest req = UpdateAdsCreativeRequest.builder()
                 .adsCreative(AdsCreative.builder()
                     .createdAt(OffsetDateTime.parse("2020-02-17T11:24:51.093Z"))
-                    .id("7626021a-a17e-403a-b25a-1496c2bcae9a")
+                    .id("35a94e98-2c8f-4d38-918a-00e065cd88eb")
                     .labels(List.of(
                         "ventosus",
                         "in",
@@ -364,7 +364,7 @@ public class Application {
                     .metadata(List.of())
                     .name("Sauer, Stiedemann and Bauch")
                     .status(AdsCreativeStatus.PAUSED)
-                    .updatedAt(OffsetDateTime.parse("2021-07-09T23:44:12.570Z"))
+                    .updatedAt(OffsetDateTime.parse("2021-07-10T08:40:01.474Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

@@ -25,6 +25,13 @@ public class ListMessagingMessagesRequest {
     private String channelId;
 
     /**
+     * Comma-separated conversation types to filter by: `public`, `private`, `direct` or `group`. Prefix a
+     * type with `!` to exclude it (e.g. `!public`).
+     */
+    @SpeakeasyMetadata("queryParam:style=form,explode=true,name=channel_type")
+    private String channelType;
+
+    /**
      * ID of the connection
      */
     @SpeakeasyMetadata("pathParam:style=simple,explode=false,name=connection_id")
@@ -116,6 +123,7 @@ public class ListMessagingMessagesRequest {
     @JsonCreator
     public ListMessagingMessagesRequest(
             @Nullable String channelId,
+            @Nullable String channelType,
             @Nonnull String connectionId,
             @Nullable String endLt,
             @Nullable Boolean expand,
@@ -133,6 +141,7 @@ public class ListMessagingMessagesRequest {
             @Nullable String userId,
             @Nullable String userMentionedId) {
         this.channelId = channelId;
+        this.channelType = channelType;
         this.connectionId = Optional.ofNullable(connectionId)
             .orElseThrow(() -> new IllegalArgumentException("connectionId cannot be null"));
         this.endLt = endLt;
@@ -154,12 +163,12 @@ public class ListMessagingMessagesRequest {
     
     public ListMessagingMessagesRequest(
             @Nonnull String connectionId) {
-        this(null, connectionId, null,
+        this(null, null, connectionId,
             null, null, null,
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -168,6 +177,14 @@ public class ListMessagingMessagesRequest {
      */
     public Optional<String> channelId() {
         return Optional.ofNullable(this.channelId);
+    }
+
+    /**
+     * Comma-separated conversation types to filter by: `public`, `private`, `direct` or `group`. Prefix a
+     * type with `!` to exclude it (e.g. `!public`).
+     */
+    public Optional<String> channelType() {
+        return Optional.ofNullable(this.channelType);
     }
 
     /**
@@ -281,6 +298,16 @@ public class ListMessagingMessagesRequest {
      */
     public ListMessagingMessagesRequest withChannelId(@Nullable String channelId) {
         this.channelId = channelId;
+        return this;
+    }
+
+
+    /**
+     * Comma-separated conversation types to filter by: `public`, `private`, `direct` or `group`. Prefix a
+     * type with `!` to exclude it (e.g. `!public`).
+     */
+    public ListMessagingMessagesRequest withChannelType(@Nullable String channelType) {
+        this.channelType = channelType;
         return this;
     }
 
@@ -428,6 +455,7 @@ public class ListMessagingMessagesRequest {
         ListMessagingMessagesRequest other = (ListMessagingMessagesRequest) o;
         return 
             Utils.enhancedDeepEquals(this.channelId, other.channelId) &&
+            Utils.enhancedDeepEquals(this.channelType, other.channelType) &&
             Utils.enhancedDeepEquals(this.connectionId, other.connectionId) &&
             Utils.enhancedDeepEquals(this.endLt, other.endLt) &&
             Utils.enhancedDeepEquals(this.expand, other.expand) &&
@@ -449,18 +477,19 @@ public class ListMessagingMessagesRequest {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            channelId, connectionId, endLt,
-            expand, fields, limit,
-            offset, order, parentId,
-            query, raw, sort,
-            startGte, type, updatedGte,
-            userId, userMentionedId);
+            channelId, channelType, connectionId,
+            endLt, expand, fields,
+            limit, offset, order,
+            parentId, query, raw,
+            sort, startGte, type,
+            updatedGte, userId, userMentionedId);
     }
     
     @Override
     public String toString() {
         return Utils.toString(ListMessagingMessagesRequest.class,
                 "channelId", channelId,
+                "channelType", channelType,
                 "connectionId", connectionId,
                 "endLt", endLt,
                 "expand", expand,
@@ -483,6 +512,8 @@ public class ListMessagingMessagesRequest {
     public final static class Builder {
 
         private String channelId;
+
+        private String channelType;
 
         private String connectionId;
 
@@ -526,6 +557,15 @@ public class ListMessagingMessagesRequest {
          */
         public Builder channelId(@Nullable String channelId) {
             this.channelId = channelId;
+            return this;
+        }
+
+        /**
+         * Comma-separated conversation types to filter by: `public`, `private`, `direct` or `group`. Prefix a
+         * type with `!` to exclude it (e.g. `!public`).
+         */
+        public Builder channelType(@Nullable String channelType) {
+            this.channelType = channelType;
             return this;
         }
 
@@ -647,12 +687,12 @@ public class ListMessagingMessagesRequest {
 
         public ListMessagingMessagesRequest build() {
             return new ListMessagingMessagesRequest(
-                channelId, connectionId, endLt,
-                expand, fields, limit,
-                offset, order, parentId,
-                query, raw, sort,
-                startGte, type, updatedGte,
-                userId, userMentionedId);
+                channelId, channelType, connectionId,
+                endLt, expand, fields,
+                limit, offset, order,
+                parentId, query, raw,
+                sort, startGte, type,
+                updatedGte, userId, userMentionedId);
         }
 
     }
