@@ -294,6 +294,14 @@ public class DmsVehicle {
     private String vin;
 
     /**
+     * Specification decoded from the VIN by Unified (US-market vehicles). Only returned when requested in
+     * `fields`, or by default for workspaces with slow fields opt-in
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("vin_decoded")
+    private PropertyDmsVehicleVinDecoded vinDecoded;
+
+    /**
      * Factory warranty expiry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -351,6 +359,7 @@ public class DmsVehicle {
             @JsonProperty("type") @Nullable DmsVehicleType type,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt,
             @JsonProperty("vin") @Nullable String vin,
+            @JsonProperty("vin_decoded") @Nullable PropertyDmsVehicleVinDecoded vinDecoded,
             @JsonProperty("warranty_expires_at") @Nullable OffsetDateTime warrantyExpiresAt,
             @JsonProperty("year") @Nullable Double year) {
         this.bodyStyle = bodyStyle;
@@ -395,6 +404,7 @@ public class DmsVehicle {
         this.type = type;
         this.updatedAt = updatedAt;
         this.vin = vin;
+        this.vinDecoded = vinDecoded;
         this.warrantyExpiresAt = warrantyExpiresAt;
         this.year = year;
     }
@@ -414,7 +424,7 @@ public class DmsVehicle {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<String> bodyStyle() {
@@ -670,6 +680,14 @@ public class DmsVehicle {
      */
     public Optional<String> vin() {
         return Optional.ofNullable(this.vin);
+    }
+
+    /**
+     * Specification decoded from the VIN by Unified (US-market vehicles). Only returned when requested in
+     * `fields`, or by default for workspaces with slow fields opt-in
+     */
+    public Optional<PropertyDmsVehicleVinDecoded> vinDecoded() {
+        return Optional.ofNullable(this.vinDecoded);
     }
 
     /**
@@ -1031,6 +1049,16 @@ public class DmsVehicle {
 
 
     /**
+     * Specification decoded from the VIN by Unified (US-market vehicles). Only returned when requested in
+     * `fields`, or by default for workspaces with slow fields opt-in
+     */
+    public DmsVehicle withVinDecoded(@Nullable PropertyDmsVehicleVinDecoded vinDecoded) {
+        this.vinDecoded = vinDecoded;
+        return this;
+    }
+
+
+    /**
      * Factory warranty expiry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      */
     public DmsVehicle withWarrantyExpiresAt(@Nullable OffsetDateTime warrantyExpiresAt) {
@@ -1100,6 +1128,7 @@ public class DmsVehicle {
             Utils.enhancedDeepEquals(this.type, other.type) &&
             Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt) &&
             Utils.enhancedDeepEquals(this.vin, other.vin) &&
+            Utils.enhancedDeepEquals(this.vinDecoded, other.vinDecoded) &&
             Utils.enhancedDeepEquals(this.warrantyExpiresAt, other.warrantyExpiresAt) &&
             Utils.enhancedDeepEquals(this.year, other.year);
     }
@@ -1121,7 +1150,7 @@ public class DmsVehicle {
             receivedAt, soldAt, status,
             stockNumber, transmission, trim,
             type, updatedAt, vin,
-            warrantyExpiresAt, year);
+            vinDecoded, warrantyExpiresAt, year);
     }
     
     @Override
@@ -1169,6 +1198,7 @@ public class DmsVehicle {
                 "type", type,
                 "updatedAt", updatedAt,
                 "vin", vin,
+                "vinDecoded", vinDecoded,
                 "warrantyExpiresAt", warrantyExpiresAt,
                 "year", year);
     }
@@ -1259,6 +1289,8 @@ public class DmsVehicle {
         private OffsetDateTime updatedAt;
 
         private String vin;
+
+        private PropertyDmsVehicleVinDecoded vinDecoded;
 
         private OffsetDateTime warrantyExpiresAt;
 
@@ -1566,6 +1598,15 @@ public class DmsVehicle {
         }
 
         /**
+         * Specification decoded from the VIN by Unified (US-market vehicles). Only returned when requested in
+         * `fields`, or by default for workspaces with slow fields opt-in
+         */
+        public Builder vinDecoded(@Nullable PropertyDmsVehicleVinDecoded vinDecoded) {
+            this.vinDecoded = vinDecoded;
+            return this;
+        }
+
+        /**
          * Factory warranty expiry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
          */
         public Builder warrantyExpiresAt(@Nullable OffsetDateTime warrantyExpiresAt) {
@@ -1597,7 +1638,7 @@ public class DmsVehicle {
                 receivedAt, soldAt, status,
                 stockNumber, transmission, trim,
                 type, updatedAt, vin,
-                warrantyExpiresAt, year);
+                vinDecoded, warrantyExpiresAt, year);
         }
 
     }

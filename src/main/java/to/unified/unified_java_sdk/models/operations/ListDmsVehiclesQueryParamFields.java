@@ -52,6 +52,7 @@ public enum ListDmsVehiclesQueryParamFields {
     IS_PUBLISHED("is_published"),
     IS_ACTIVE("is_active"),
     METADATA("metadata"),
+    VIN_DECODED("vin_decoded"),
     RAW("raw");
 
     @JsonValue
