@@ -10,14 +10,22 @@ import jakarta.annotation.Nullable;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyConversationRequest;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyConversationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyConversationResponse;
+import to.unified.unified_java_sdk.models.operations.GetGenaiConversationRequest;
+import to.unified.unified_java_sdk.models.operations.GetGenaiConversationRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetGenaiConversationResponse;
 import to.unified.unified_java_sdk.models.operations.GetPropertyConversationRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyConversationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetPropertyConversationResponse;
+import to.unified.unified_java_sdk.models.operations.ListGenaiConversationsRequest;
+import to.unified.unified_java_sdk.models.operations.ListGenaiConversationsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListGenaiConversationsResponse;
 import to.unified.unified_java_sdk.models.operations.ListPropertyConversationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyConversationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListPropertyConversationsResponse;
 import to.unified.unified_java_sdk.operations.CreatePropertyConversation;
+import to.unified.unified_java_sdk.operations.GetGenaiConversation;
 import to.unified.unified_java_sdk.operations.GetPropertyConversation;
+import to.unified.unified_java_sdk.operations.ListGenaiConversations;
 import to.unified.unified_java_sdk.operations.ListPropertyConversations;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
@@ -97,6 +105,49 @@ public class Conversation {
     /**
      * Retrieve a conversation
      * 
+     * <p>Retrieves a single GenaiConversation by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The call builder
+     */
+    public GetGenaiConversationRequestBuilder getGenaiConversation() {
+        return new GetGenaiConversationRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a conversation
+     * 
+     * <p>Retrieves a single GenaiConversation by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetGenaiConversationResponse getGenaiConversation(@Nonnull GetGenaiConversationRequest request) {
+        return getGenaiConversation(request, null);
+    }
+
+    /**
+     * Retrieve a conversation
+     * 
+     * <p>Retrieves a single GenaiConversation by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetGenaiConversationResponse getGenaiConversation(@Nonnull GetGenaiConversationRequest request, @Nullable Options options) {
+        RequestOperation<GetGenaiConversationRequest, GetGenaiConversationResponse> operation
+              = new GetGenaiConversation.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Retrieve a conversation
+     * 
      * <p>Retrieves a single PropertyConversation by its `id`. Obtain `id` values from the corresponding list
      * endpoint. Use `fields` to return only the fields you need.
      * 
@@ -134,6 +185,64 @@ public class Conversation {
     public GetPropertyConversationResponse getPropertyConversation(@Nonnull GetPropertyConversationRequest request, @Nullable Options options) {
         RequestOperation<GetPropertyConversationRequest, GetPropertyConversationResponse> operation
               = new GetPropertyConversation.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * List all conversations
+     * 
+     * <p>Returns a list of GenaiConversations. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The call builder
+     */
+    public ListGenaiConversationsRequestBuilder listGenaiConversations() {
+        return new ListGenaiConversationsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all conversations
+     * 
+     * <p>Returns a list of GenaiConversations. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListGenaiConversationsResponse listGenaiConversations(@Nonnull ListGenaiConversationsRequest request) {
+        return listGenaiConversations(request, null);
+    }
+
+    /**
+     * List all conversations
+     * 
+     * <p>Returns a list of GenaiConversations. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListGenaiConversationsResponse listGenaiConversations(@Nonnull ListGenaiConversationsRequest request, @Nullable Options options) {
+        RequestOperation<ListGenaiConversationsRequest, ListGenaiConversationsResponse> operation
+              = new ListGenaiConversations.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

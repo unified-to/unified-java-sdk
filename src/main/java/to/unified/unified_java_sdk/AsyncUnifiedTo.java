@@ -303,6 +303,8 @@ public class AsyncUnifiedTo {
 
     private final AsyncAgent agent;
 
+    private final AsyncConversation conversation;
+
     private final AsyncDecision decision;
 
     private final AsyncEmbedding embedding;
@@ -422,8 +424,6 @@ public class AsyncUnifiedTo {
     private final AsyncBuilding building;
 
     private final AsyncCharge charge;
-
-    private final AsyncConversation conversation;
 
     private final AsyncGuest guest;
 
@@ -1115,6 +1115,10 @@ public class AsyncUnifiedTo {
         return agent;
     }
 
+    public AsyncConversation conversation() {
+        return conversation;
+    }
+
     public AsyncDecision decision() {
         return decision;
     }
@@ -1353,10 +1357,6 @@ public class AsyncUnifiedTo {
 
     public AsyncCharge charge() {
         return charge;
-    }
-
-    public AsyncConversation conversation() {
-        return conversation;
     }
 
     public AsyncGuest guest() {
@@ -1730,6 +1730,7 @@ public class AsyncUnifiedTo {
         this.submission = new AsyncSubmission(syncSDK.submission(), sdkConfiguration);
         this.genai = new AsyncGenai(syncSDK.genai(), sdkConfiguration);
         this.agent = new AsyncAgent(syncSDK.agent(), sdkConfiguration);
+        this.conversation = new AsyncConversation(syncSDK.conversation(), sdkConfiguration);
         this.decision = new AsyncDecision(syncSDK.decision(), sdkConfiguration);
         this.embedding = new AsyncEmbedding(syncSDK.embedding(), sdkConfiguration);
         this.memory = new AsyncMemory(syncSDK.memory(), sdkConfiguration);
@@ -1790,7 +1791,6 @@ public class AsyncUnifiedTo {
         this.product = new AsyncProduct(syncSDK.product(), sdkConfiguration);
         this.building = new AsyncBuilding(syncSDK.building(), sdkConfiguration);
         this.charge = new AsyncCharge(syncSDK.charge(), sdkConfiguration);
-        this.conversation = new AsyncConversation(syncSDK.conversation(), sdkConfiguration);
         this.guest = new AsyncGuest(syncSDK.guest(), sdkConfiguration);
         this.lease = new AsyncLease(syncSDK.lease(), sdkConfiguration);
         this.listing = new AsyncListing(syncSDK.listing(), sdkConfiguration);

@@ -142,6 +142,7 @@ public class WebhookObjectType {
     public static final WebhookObjectType GENAI_ORGANIZATION = new WebhookObjectType("genai_organization");
     public static final WebhookObjectType GENAI_SKILL = new WebhookObjectType("genai_skill");
     public static final WebhookObjectType GENAI_MEMORY = new WebhookObjectType("genai_memory");
+    public static final WebhookObjectType GENAI_CONVERSATION = new WebhookObjectType("genai_conversation");
     public static final WebhookObjectType MESSAGING_MESSAGE = new WebhookObjectType("messaging_message");
     public static final WebhookObjectType MESSAGING_CHANNEL = new WebhookObjectType("messaging_channel");
     public static final WebhookObjectType MESSAGING_EVENT = new WebhookObjectType("messaging_event");
@@ -493,6 +494,7 @@ public class WebhookObjectType {
         map.put("genai_organization", GENAI_ORGANIZATION);
         map.put("genai_skill", GENAI_SKILL);
         map.put("genai_memory", GENAI_MEMORY);
+        map.put("genai_conversation", GENAI_CONVERSATION);
         map.put("messaging_message", MESSAGING_MESSAGE);
         map.put("messaging_channel", MESSAGING_CHANNEL);
         map.put("messaging_event", MESSAGING_EVENT);
@@ -776,6 +778,7 @@ public class WebhookObjectType {
         map.put("genai_organization", WebhookObjectTypeEnum.GENAI_ORGANIZATION);
         map.put("genai_skill", WebhookObjectTypeEnum.GENAI_SKILL);
         map.put("genai_memory", WebhookObjectTypeEnum.GENAI_MEMORY);
+        map.put("genai_conversation", WebhookObjectTypeEnum.GENAI_CONVERSATION);
         map.put("messaging_message", WebhookObjectTypeEnum.MESSAGING_MESSAGE);
         map.put("messaging_channel", WebhookObjectTypeEnum.MESSAGING_CHANNEL);
         map.put("messaging_event", WebhookObjectTypeEnum.MESSAGING_EVENT);
@@ -1060,6 +1063,7 @@ public class WebhookObjectType {
         GENAI_ORGANIZATION("genai_organization"),
         GENAI_SKILL("genai_skill"),
         GENAI_MEMORY("genai_memory"),
+        GENAI_CONVERSATION("genai_conversation"),
         MESSAGING_MESSAGE("messaging_message"),
         MESSAGING_CHANNEL("messaging_channel"),
         MESSAGING_EVENT("messaging_event"),

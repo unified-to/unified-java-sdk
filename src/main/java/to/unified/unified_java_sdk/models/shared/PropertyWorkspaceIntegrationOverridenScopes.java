@@ -1240,6 +1240,11 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
 
 
     @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("genai_conversation_read")
+    private String genaiConversationRead;
+
+
+    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("genai_decision_read")
     private String genaiDecisionRead;
 
@@ -3589,6 +3594,10 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
 
     public Optional<String> genaiAgentWrite() {
         return Optional.ofNullable(this.genaiAgentWrite);
+    }
+
+    public Optional<String> genaiConversationRead() {
+        return Optional.ofNullable(this.genaiConversationRead);
     }
 
     public Optional<String> genaiDecisionRead() {
@@ -6160,6 +6169,12 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
     }
 
 
+    public PropertyWorkspaceIntegrationOverridenScopes withGenaiConversationRead(@Nullable String genaiConversationRead) {
+        this.genaiConversationRead = genaiConversationRead;
+        return this;
+    }
+
+
     public PropertyWorkspaceIntegrationOverridenScopes withGenaiDecisionRead(@Nullable String genaiDecisionRead) {
         this.genaiDecisionRead = genaiDecisionRead;
         return this;
@@ -8064,6 +8079,7 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
             Utils.enhancedDeepEquals(this.formsSubmissionWrite, other.formsSubmissionWrite) &&
             Utils.enhancedDeepEquals(this.genaiAgentRead, other.genaiAgentRead) &&
             Utils.enhancedDeepEquals(this.genaiAgentWrite, other.genaiAgentWrite) &&
+            Utils.enhancedDeepEquals(this.genaiConversationRead, other.genaiConversationRead) &&
             Utils.enhancedDeepEquals(this.genaiDecisionRead, other.genaiDecisionRead) &&
             Utils.enhancedDeepEquals(this.genaiDecisionWrite, other.genaiDecisionWrite) &&
             Utils.enhancedDeepEquals(this.genaiEmbeddingRead, other.genaiEmbeddingRead) &&
@@ -8425,98 +8441,99 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
             dmsVehiclesaleWrite, enrichCompanyRead, enrichLocationRead,
             enrichPersonRead, formsFormRead, formsFormWrite,
             formsSubmissionRead, formsSubmissionWrite, genaiAgentRead,
-            genaiAgentWrite, genaiDecisionRead, genaiDecisionWrite,
-            genaiEmbeddingRead, genaiEmbeddingWrite, genaiMemoryRead,
-            genaiMemoryWrite, genaiModelRead, genaiOrganizationRead,
-            genaiOrganizationWrite, genaiPromptRead, genaiPromptWrite,
-            genaiSkillRead, genaiSkillWrite, genaiTaskRead,
-            genaiTaskWrite, healthcareAllergyRead, healthcareAllergyWrite,
-            healthcareAppointmentRead, healthcareAppointmentWrite, healthcareCareplanRead,
-            healthcareCareplanWrite, healthcareConditionRead, healthcareConditionWrite,
-            healthcareCoverageRead, healthcareCoverageWrite, healthcareDocumentRead,
-            healthcareDocumentWrite, healthcareEncounterRead, healthcareEncounterWrite,
-            healthcareGoalRead, healthcareGoalWrite, healthcareImmunizationRead,
-            healthcareImmunizationWrite, healthcareLocationRead, healthcareLocationWrite,
-            healthcareMedicationRead, healthcareMedicationWrite, healthcareObservationRead,
-            healthcareObservationWrite, healthcarePatientRead, healthcarePatientWrite,
-            healthcarePractitionerRead, healthcarePractitionerWrite, healthcareProcedureRead,
-            healthcareProcedureWrite, healthcareReportRead, healthcareReportWrite,
-            healthcareSlotRead, healthcareSlotWrite, hrisAttendanceRead,
-            hrisAttendanceWrite, hrisBankaccountRead, hrisBankaccountWrite,
-            hrisBenefitRead, hrisBenefitWrite, hrisCompanyRead,
-            hrisCompanyWrite, hrisDeductionRead, hrisDeductionWrite,
-            hrisDeviceRead, hrisDeviceWrite, hrisDocumentRead,
-            hrisDocumentWrite, hrisEarningRead, hrisEarningWrite,
-            hrisEmployeeRead, hrisEmployeeWrite, hrisGroupRead,
-            hrisGroupWrite, hrisJobRead, hrisJobWrite,
-            hrisLocationRead, hrisLocationWrite, hrisPaycodeRead,
-            hrisPaycodeWrite, hrisPayrollRead, hrisPayrollWrite,
-            hrisPayslipRead, hrisPayslipWrite, hrisTaxonomyRead,
-            hrisTaxonomyWrite, hrisTaxwithholdingRead, hrisTaxwithholdingWrite,
-            hrisTimeoffRead, hrisTimeoffWrite, hrisTimeshiftRead,
-            hrisTimeshiftWrite, kmsCommentRead, kmsCommentWrite,
-            kmsPageRead, kmsPageWrite, kmsSpaceRead,
-            kmsSpaceWrite, legalExpenseRead, legalExpenseWrite,
-            legalMatterRead, legalMatterWrite, legalPracticeareaRead,
-            legalPracticeareaWrite, legalTimeentryRead, legalTimeentryWrite,
-            lmsActivityRead, lmsActivityWrite, lmsClassRead,
-            lmsClassWrite, lmsCollectionRead, lmsCollectionWrite,
-            lmsContentRead, lmsContentWrite, lmsCourseRead,
-            lmsCourseWrite, lmsInstructorRead, lmsInstructorWrite,
-            lmsStudentRead, lmsStudentWrite, martechCampaignRead,
-            martechCampaignWrite, martechListRead, martechListWrite,
-            martechMemberRead, martechMemberWrite, martechReportRead,
-            martechReportWrite, messagingChannelRead, messagingChannelWrite,
-            messagingEventRead, messagingEventWrite, messagingMessageRead,
-            messagingMessageWrite, metadataMetadataRead, metadataMetadataWrite,
-            paymentLinkRead, paymentLinkWrite, paymentPaymentRead,
-            paymentPaymentWrite, paymentPayoutRead, paymentRefundRead,
-            paymentSubscriptionRead, paymentSubscriptionWrite, performanceCycleRead,
-            performanceFeedbackRead, performanceFeedbackWrite, performanceGoalRead,
-            performanceGoalWrite, performanceReviewRead, performanceReviewWrite,
-            plmBomlineRead, plmBomlineWrite, plmCategoryRead,
-            plmCategoryWrite, plmChangeRead, plmChangeWrite,
-            plmDocumentRead, plmDocumentWrite, plmPartRead,
-            plmPartWrite, printingFileRead, printingFileWrite,
-            printingOrderRead, printingOrderWrite, printingProductRead,
-            printingProductWrite, printingQuoteRead, printingQuoteWrite,
-            printingTemplateRead, printingTemplateWrite, propertyAvailabilityRead,
-            propertyBuildingRead, propertyBuildingWrite, propertyChargeRead,
-            propertyChargeWrite, propertyConversationRead, propertyConversationWrite,
-            propertyGuestRead, propertyGuestWrite, propertyLeaseRead,
-            propertyLeaseWrite, propertyListingRead, propertyListingWrite,
-            propertyPaymentRead, propertyPaymentWrite, propertyProspectRead,
-            propertyProspectWrite, propertyQuoteRead, propertyQuoteWrite,
-            propertyRateplanRead, propertyReservationRead, propertyReservationWrite,
-            propertyResidentRead, propertyResidentWrite, propertyReviewRead,
-            propertyReviewWrite, propertyUnitRead, propertyUnitWrite,
-            propertyUnittypeRead, propertyWorkorderRead, propertyWorkorderWrite,
-            qmsActionRead, qmsActionWrite, qmsAuditRead,
-            qmsAuditWrite, qmsInspectionRead, qmsInspectionWrite,
-            qmsIssueRead, qmsIssueWrite, repoBranchRead,
-            repoBranchWrite, repoCommitRead, repoCommitWrite,
-            repoOrganizationRead, repoOrganizationWrite, repoPullrequestRead,
-            repoPullrequestWrite, repoRepositoryRead, repoRepositoryWrite,
-            scimGroupsRead, scimGroupsWrite, scimUsersRead,
-            scimUsersWrite, shippingCarrierRead, shippingLabelRead,
-            shippingLabelWrite, shippingRateRead, shippingRateWrite,
-            shippingShipmentRead, shippingShipmentWrite, shippingTrackingRead,
-            signingDocumentRead, signingDocumentWrite, signingSignatoryRead,
-            signingSignatoryWrite, signingTemplateRead, signingTemplateWrite,
-            socialCommentRead, socialCommentWrite, socialInsightRead,
-            socialInsightWrite, socialPostRead, socialPostWrite,
-            socialProfileRead, socialProfileWrite, socialReviewRead,
-            socialReviewWrite, storageFileRead, storageFileWrite,
-            taskChangeRead, taskCommentRead, taskCommentWrite,
-            taskProjectRead, taskProjectWrite, taskTaskRead,
-            taskTaskWrite, ticketingCategoryRead, ticketingCategoryWrite,
-            ticketingCustomerRead, ticketingCustomerWrite, ticketingNoteRead,
-            ticketingNoteWrite, ticketingTicketRead, ticketingTicketWrite,
-            ucCallRead, ucCallWrite, ucCommentRead,
-            ucCommentWrite, ucContactRead, ucContactWrite,
-            ucFaxRead, ucFaxWrite, ucRecordingRead,
-            ucScorecardRead, ucScorecardtemplateRead, verificationPackageRead,
-            verificationRequestRead, verificationRequestWrite, webhook);
+            genaiAgentWrite, genaiConversationRead, genaiDecisionRead,
+            genaiDecisionWrite, genaiEmbeddingRead, genaiEmbeddingWrite,
+            genaiMemoryRead, genaiMemoryWrite, genaiModelRead,
+            genaiOrganizationRead, genaiOrganizationWrite, genaiPromptRead,
+            genaiPromptWrite, genaiSkillRead, genaiSkillWrite,
+            genaiTaskRead, genaiTaskWrite, healthcareAllergyRead,
+            healthcareAllergyWrite, healthcareAppointmentRead, healthcareAppointmentWrite,
+            healthcareCareplanRead, healthcareCareplanWrite, healthcareConditionRead,
+            healthcareConditionWrite, healthcareCoverageRead, healthcareCoverageWrite,
+            healthcareDocumentRead, healthcareDocumentWrite, healthcareEncounterRead,
+            healthcareEncounterWrite, healthcareGoalRead, healthcareGoalWrite,
+            healthcareImmunizationRead, healthcareImmunizationWrite, healthcareLocationRead,
+            healthcareLocationWrite, healthcareMedicationRead, healthcareMedicationWrite,
+            healthcareObservationRead, healthcareObservationWrite, healthcarePatientRead,
+            healthcarePatientWrite, healthcarePractitionerRead, healthcarePractitionerWrite,
+            healthcareProcedureRead, healthcareProcedureWrite, healthcareReportRead,
+            healthcareReportWrite, healthcareSlotRead, healthcareSlotWrite,
+            hrisAttendanceRead, hrisAttendanceWrite, hrisBankaccountRead,
+            hrisBankaccountWrite, hrisBenefitRead, hrisBenefitWrite,
+            hrisCompanyRead, hrisCompanyWrite, hrisDeductionRead,
+            hrisDeductionWrite, hrisDeviceRead, hrisDeviceWrite,
+            hrisDocumentRead, hrisDocumentWrite, hrisEarningRead,
+            hrisEarningWrite, hrisEmployeeRead, hrisEmployeeWrite,
+            hrisGroupRead, hrisGroupWrite, hrisJobRead,
+            hrisJobWrite, hrisLocationRead, hrisLocationWrite,
+            hrisPaycodeRead, hrisPaycodeWrite, hrisPayrollRead,
+            hrisPayrollWrite, hrisPayslipRead, hrisPayslipWrite,
+            hrisTaxonomyRead, hrisTaxonomyWrite, hrisTaxwithholdingRead,
+            hrisTaxwithholdingWrite, hrisTimeoffRead, hrisTimeoffWrite,
+            hrisTimeshiftRead, hrisTimeshiftWrite, kmsCommentRead,
+            kmsCommentWrite, kmsPageRead, kmsPageWrite,
+            kmsSpaceRead, kmsSpaceWrite, legalExpenseRead,
+            legalExpenseWrite, legalMatterRead, legalMatterWrite,
+            legalPracticeareaRead, legalPracticeareaWrite, legalTimeentryRead,
+            legalTimeentryWrite, lmsActivityRead, lmsActivityWrite,
+            lmsClassRead, lmsClassWrite, lmsCollectionRead,
+            lmsCollectionWrite, lmsContentRead, lmsContentWrite,
+            lmsCourseRead, lmsCourseWrite, lmsInstructorRead,
+            lmsInstructorWrite, lmsStudentRead, lmsStudentWrite,
+            martechCampaignRead, martechCampaignWrite, martechListRead,
+            martechListWrite, martechMemberRead, martechMemberWrite,
+            martechReportRead, martechReportWrite, messagingChannelRead,
+            messagingChannelWrite, messagingEventRead, messagingEventWrite,
+            messagingMessageRead, messagingMessageWrite, metadataMetadataRead,
+            metadataMetadataWrite, paymentLinkRead, paymentLinkWrite,
+            paymentPaymentRead, paymentPaymentWrite, paymentPayoutRead,
+            paymentRefundRead, paymentSubscriptionRead, paymentSubscriptionWrite,
+            performanceCycleRead, performanceFeedbackRead, performanceFeedbackWrite,
+            performanceGoalRead, performanceGoalWrite, performanceReviewRead,
+            performanceReviewWrite, plmBomlineRead, plmBomlineWrite,
+            plmCategoryRead, plmCategoryWrite, plmChangeRead,
+            plmChangeWrite, plmDocumentRead, plmDocumentWrite,
+            plmPartRead, plmPartWrite, printingFileRead,
+            printingFileWrite, printingOrderRead, printingOrderWrite,
+            printingProductRead, printingProductWrite, printingQuoteRead,
+            printingQuoteWrite, printingTemplateRead, printingTemplateWrite,
+            propertyAvailabilityRead, propertyBuildingRead, propertyBuildingWrite,
+            propertyChargeRead, propertyChargeWrite, propertyConversationRead,
+            propertyConversationWrite, propertyGuestRead, propertyGuestWrite,
+            propertyLeaseRead, propertyLeaseWrite, propertyListingRead,
+            propertyListingWrite, propertyPaymentRead, propertyPaymentWrite,
+            propertyProspectRead, propertyProspectWrite, propertyQuoteRead,
+            propertyQuoteWrite, propertyRateplanRead, propertyReservationRead,
+            propertyReservationWrite, propertyResidentRead, propertyResidentWrite,
+            propertyReviewRead, propertyReviewWrite, propertyUnitRead,
+            propertyUnitWrite, propertyUnittypeRead, propertyWorkorderRead,
+            propertyWorkorderWrite, qmsActionRead, qmsActionWrite,
+            qmsAuditRead, qmsAuditWrite, qmsInspectionRead,
+            qmsInspectionWrite, qmsIssueRead, qmsIssueWrite,
+            repoBranchRead, repoBranchWrite, repoCommitRead,
+            repoCommitWrite, repoOrganizationRead, repoOrganizationWrite,
+            repoPullrequestRead, repoPullrequestWrite, repoRepositoryRead,
+            repoRepositoryWrite, scimGroupsRead, scimGroupsWrite,
+            scimUsersRead, scimUsersWrite, shippingCarrierRead,
+            shippingLabelRead, shippingLabelWrite, shippingRateRead,
+            shippingRateWrite, shippingShipmentRead, shippingShipmentWrite,
+            shippingTrackingRead, signingDocumentRead, signingDocumentWrite,
+            signingSignatoryRead, signingSignatoryWrite, signingTemplateRead,
+            signingTemplateWrite, socialCommentRead, socialCommentWrite,
+            socialInsightRead, socialInsightWrite, socialPostRead,
+            socialPostWrite, socialProfileRead, socialProfileWrite,
+            socialReviewRead, socialReviewWrite, storageFileRead,
+            storageFileWrite, taskChangeRead, taskCommentRead,
+            taskCommentWrite, taskProjectRead, taskProjectWrite,
+            taskTaskRead, taskTaskWrite, ticketingCategoryRead,
+            ticketingCategoryWrite, ticketingCustomerRead, ticketingCustomerWrite,
+            ticketingNoteRead, ticketingNoteWrite, ticketingTicketRead,
+            ticketingTicketWrite, ucCallRead, ucCallWrite,
+            ucCommentRead, ucCommentWrite, ucContactRead,
+            ucContactWrite, ucFaxRead, ucFaxWrite,
+            ucRecordingRead, ucScorecardRead, ucScorecardtemplateRead,
+            verificationPackageRead, verificationRequestRead, verificationRequestWrite,
+            webhook);
     }
     
     @Override
@@ -8766,6 +8783,7 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
                 "formsSubmissionWrite", formsSubmissionWrite,
                 "genaiAgentRead", genaiAgentRead,
                 "genaiAgentWrite", genaiAgentWrite,
+                "genaiConversationRead", genaiConversationRead,
                 "genaiDecisionRead", genaiDecisionRead,
                 "genaiDecisionWrite", genaiDecisionWrite,
                 "genaiEmbeddingRead", genaiEmbeddingRead,
@@ -9535,6 +9553,8 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
         private String genaiAgentRead;
 
         private String genaiAgentWrite;
+
+        private String genaiConversationRead;
 
         private String genaiDecisionRead;
 
@@ -11554,6 +11574,12 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
             return this;
         }
 
+        @JsonProperty("genai_conversation_read")
+        public Builder genaiConversationRead(@Nullable String genaiConversationRead) {
+            this.genaiConversationRead = genaiConversationRead;
+            return this;
+        }
+
         @JsonProperty("genai_decision_read")
         public Builder genaiDecisionRead(@Nullable String genaiDecisionRead) {
             this.genaiDecisionRead = genaiDecisionRead;
@@ -13449,6 +13475,7 @@ public class PropertyWorkspaceIntegrationOverridenScopes {
             _instance.formsSubmissionWrite = formsSubmissionWrite;
             _instance.genaiAgentRead = genaiAgentRead;
             _instance.genaiAgentWrite = genaiAgentWrite;
+            _instance.genaiConversationRead = genaiConversationRead;
             _instance.genaiDecisionRead = genaiDecisionRead;
             _instance.genaiDecisionWrite = genaiDecisionWrite;
             _instance.genaiEmbeddingRead = genaiEmbeddingRead;

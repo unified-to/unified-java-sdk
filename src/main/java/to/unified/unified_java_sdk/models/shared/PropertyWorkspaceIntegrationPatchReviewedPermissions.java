@@ -234,6 +234,7 @@ public class PropertyWorkspaceIntegrationPatchReviewedPermissions {
     public static final PropertyWorkspaceIntegrationPatchReviewedPermissions GENAI_SKILL_WRITE = new PropertyWorkspaceIntegrationPatchReviewedPermissions("genai_skill_write");
     public static final PropertyWorkspaceIntegrationPatchReviewedPermissions GENAI_MEMORY_READ = new PropertyWorkspaceIntegrationPatchReviewedPermissions("genai_memory_read");
     public static final PropertyWorkspaceIntegrationPatchReviewedPermissions GENAI_MEMORY_WRITE = new PropertyWorkspaceIntegrationPatchReviewedPermissions("genai_memory_write");
+    public static final PropertyWorkspaceIntegrationPatchReviewedPermissions GENAI_CONVERSATION_READ = new PropertyWorkspaceIntegrationPatchReviewedPermissions("genai_conversation_read");
     public static final PropertyWorkspaceIntegrationPatchReviewedPermissions MESSAGING_MESSAGE_READ = new PropertyWorkspaceIntegrationPatchReviewedPermissions("messaging_message_read");
     public static final PropertyWorkspaceIntegrationPatchReviewedPermissions MESSAGING_MESSAGE_WRITE = new PropertyWorkspaceIntegrationPatchReviewedPermissions("messaging_message_write");
     public static final PropertyWorkspaceIntegrationPatchReviewedPermissions MESSAGING_CHANNEL_READ = new PropertyWorkspaceIntegrationPatchReviewedPermissions("messaging_channel_read");
@@ -826,6 +827,7 @@ public class PropertyWorkspaceIntegrationPatchReviewedPermissions {
         map.put("genai_skill_write", GENAI_SKILL_WRITE);
         map.put("genai_memory_read", GENAI_MEMORY_READ);
         map.put("genai_memory_write", GENAI_MEMORY_WRITE);
+        map.put("genai_conversation_read", GENAI_CONVERSATION_READ);
         map.put("messaging_message_read", MESSAGING_MESSAGE_READ);
         map.put("messaging_message_write", MESSAGING_MESSAGE_WRITE);
         map.put("messaging_channel_read", MESSAGING_CHANNEL_READ);
@@ -1350,6 +1352,7 @@ public class PropertyWorkspaceIntegrationPatchReviewedPermissions {
         map.put("genai_skill_write", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.GENAI_SKILL_WRITE);
         map.put("genai_memory_read", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.GENAI_MEMORY_READ);
         map.put("genai_memory_write", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.GENAI_MEMORY_WRITE);
+        map.put("genai_conversation_read", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.GENAI_CONVERSATION_READ);
         map.put("messaging_message_read", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.MESSAGING_MESSAGE_READ);
         map.put("messaging_message_write", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.MESSAGING_MESSAGE_WRITE);
         map.put("messaging_channel_read", PropertyWorkspaceIntegrationPatchReviewedPermissionsEnum.MESSAGING_CHANNEL_READ);
@@ -1875,6 +1878,7 @@ public class PropertyWorkspaceIntegrationPatchReviewedPermissions {
         GENAI_SKILL_WRITE("genai_skill_write"),
         GENAI_MEMORY_READ("genai_memory_read"),
         GENAI_MEMORY_WRITE("genai_memory_write"),
+        GENAI_CONVERSATION_READ("genai_conversation_read"),
         MESSAGING_MESSAGE_READ("messaging_message_read"),
         MESSAGING_MESSAGE_WRITE("messaging_message_write"),
         MESSAGING_CHANNEL_READ("messaging_channel_read"),

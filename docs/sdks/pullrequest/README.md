@@ -41,9 +41,9 @@ public class Application {
 
         CreateRepoPullrequestRequest req = CreateRepoPullrequestRequest.builder()
                 .repoPullrequest(RepoPullrequest.builder()
-                    .closedAt(OffsetDateTime.parse("2025-06-08T03:27:17.001Z"))
+                    .closedAt(OffsetDateTime.parse("2025-06-08T17:26:33.734Z"))
                     .createdAt(OffsetDateTime.parse("2023-02-27T09:37:13.663Z"))
-                    .id("53038dd8-76c2-488d-a2e7-f6fd4d5bfa71")
+                    .id("fa0e1780-2e7b-4e49-bd0b-4dd10b23d4f7")
                     .labels(List.of(
                         "crudelis",
                         "uxor"))
@@ -51,7 +51,7 @@ public class Application {
                     .notes("Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.")
                     .status(RepoPullrequestStatus.APPROVED)
                     .title("compress redundant application")
-                    .updatedAt(OffsetDateTime.parse("2026-03-08T04:38:49.891Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-03-08T23:13:38.038Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -228,9 +228,9 @@ public class Application {
 
         PatchRepoPullrequestRequest req = PatchRepoPullrequestRequest.builder()
                 .repoPullrequest(RepoPullrequest.builder()
-                    .closedAt(OffsetDateTime.parse("2025-06-08T03:27:17.005Z"))
+                    .closedAt(OffsetDateTime.parse("2025-06-08T17:26:33.736Z"))
                     .createdAt(OffsetDateTime.parse("2023-02-27T09:37:13.663Z"))
-                    .id("07dba793-fd3e-4387-9c7c-d1f97adec02b")
+                    .id("ea741c16-1404-411e-99fd-2a6a40e652bc")
                     .labels(List.of(
                         "crudelis",
                         "uxor"))
@@ -238,7 +238,7 @@ public class Application {
                     .notes("Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.")
                     .status(RepoPullrequestStatus.APPROVED)
                     .title("compress redundant application")
-                    .updatedAt(OffsetDateTime.parse("2026-03-08T04:38:49.896Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-03-08T23:13:38.041Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")
@@ -357,9 +357,9 @@ public class Application {
 
         UpdateRepoPullrequestRequest req = UpdateRepoPullrequestRequest.builder()
                 .repoPullrequest(RepoPullrequest.builder()
-                    .closedAt(OffsetDateTime.parse("2025-06-08T03:27:17.005Z"))
+                    .closedAt(OffsetDateTime.parse("2025-06-08T17:26:33.736Z"))
                     .createdAt(OffsetDateTime.parse("2023-02-27T09:37:13.663Z"))
-                    .id("07dba793-fd3e-4387-9c7c-d1f97adec02b")
+                    .id("ea741c16-1404-411e-99fd-2a6a40e652bc")
                     .labels(List.of(
                         "crudelis",
                         "uxor"))
@@ -367,7 +367,7 @@ public class Application {
                     .notes("Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.")
                     .status(RepoPullrequestStatus.APPROVED)
                     .title("compress redundant application")
-                    .updatedAt(OffsetDateTime.parse("2026-03-08T04:38:49.896Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-03-08T23:13:38.041Z"))
                     .build())
                 .connectionId("<id>")
                 .id("<id>")

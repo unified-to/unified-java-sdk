@@ -9,16 +9,24 @@ import jakarta.annotation.Nonnull;
 import jakarta.annotation.Nullable;
 import java.util.concurrent.CompletableFuture;
 import to.unified.unified_java_sdk.models.operations.CreatePropertyConversationRequest;
+import to.unified.unified_java_sdk.models.operations.GetGenaiConversationRequest;
 import to.unified.unified_java_sdk.models.operations.GetPropertyConversationRequest;
+import to.unified.unified_java_sdk.models.operations.ListGenaiConversationsRequest;
 import to.unified.unified_java_sdk.models.operations.ListPropertyConversationsRequest;
 import to.unified.unified_java_sdk.models.operations.async.CreatePropertyConversationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.CreatePropertyConversationResponse;
+import to.unified.unified_java_sdk.models.operations.async.GetGenaiConversationRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.GetGenaiConversationResponse;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyConversationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.GetPropertyConversationResponse;
+import to.unified.unified_java_sdk.models.operations.async.ListGenaiConversationsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.async.ListGenaiConversationsResponse;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyConversationsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.async.ListPropertyConversationsResponse;
 import to.unified.unified_java_sdk.operations.CreatePropertyConversation;
+import to.unified.unified_java_sdk.operations.GetGenaiConversation;
 import to.unified.unified_java_sdk.operations.GetPropertyConversation;
+import to.unified.unified_java_sdk.operations.ListGenaiConversations;
 import to.unified.unified_java_sdk.operations.ListPropertyConversations;
 import to.unified.unified_java_sdk.utils.Headers;
 import to.unified.unified_java_sdk.utils.Options;
@@ -99,6 +107,49 @@ public class AsyncConversation {
     /**
      * Retrieve a conversation
      * 
+     * <p>Retrieves a single GenaiConversation by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @return The async call builder
+     */
+    public GetGenaiConversationRequestBuilder getGenaiConversation() {
+        return new GetGenaiConversationRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve a conversation
+     * 
+     * <p>Retrieves a single GenaiConversation by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<GetGenaiConversationResponse>} - The async response
+     */
+    public CompletableFuture<GetGenaiConversationResponse> getGenaiConversation(@Nonnull GetGenaiConversationRequest request) {
+        return getGenaiConversation(request, null);
+    }
+
+    /**
+     * Retrieve a conversation
+     * 
+     * <p>Retrieves a single GenaiConversation by its `id`. Obtain `id` values from the corresponding list
+     * endpoint. Use `fields` to return only the fields you need.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<GetGenaiConversationResponse>} - The async response
+     */
+    public CompletableFuture<GetGenaiConversationResponse> getGenaiConversation(@Nonnull GetGenaiConversationRequest request, @Nullable Options options) {
+        AsyncRequestOperation<GetGenaiConversationRequest, GetGenaiConversationResponse> operation
+              = new GetGenaiConversation.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * Retrieve a conversation
+     * 
      * <p>Retrieves a single PropertyConversation by its `id`. Obtain `id` values from the corresponding list
      * endpoint. Use `fields` to return only the fields you need.
      * 
@@ -134,6 +185,64 @@ public class AsyncConversation {
     public CompletableFuture<GetPropertyConversationResponse> getPropertyConversation(@Nonnull GetPropertyConversationRequest request, @Nullable Options options) {
         AsyncRequestOperation<GetPropertyConversationRequest, GetPropertyConversationResponse> operation
               = new GetPropertyConversation.Async(sdkConfiguration, options, _headers);
+        return operation.doRequest(request)
+            .thenCompose(operation::handleResponse);
+    }
+
+
+    /**
+     * List all conversations
+     * 
+     * <p>Returns a list of GenaiConversations. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @return The async call builder
+     */
+    public ListGenaiConversationsRequestBuilder listGenaiConversations() {
+        return new ListGenaiConversationsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List all conversations
+     * 
+     * <p>Returns a list of GenaiConversations. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return {@code CompletableFuture<ListGenaiConversationsResponse>} - The async response
+     */
+    public CompletableFuture<ListGenaiConversationsResponse> listGenaiConversations(@Nonnull ListGenaiConversationsRequest request) {
+        return listGenaiConversations(request, null);
+    }
+
+    /**
+     * List all conversations
+     * 
+     * <p>Returns a list of GenaiConversations. Narrow the results with the query parameters before paging,
+     * then page through them with `limit` and `offset` (the default and maximum page size depend on the
+     * integration). Use `fields` to return only the fields you need and reduce the response size.
+     * 
+     * <p>When the integration supports a total count, it is returned in the `X-Total-Count` response header.
+     * Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response
+     * header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return {@code CompletableFuture<ListGenaiConversationsResponse>} - The async response
+     */
+    public CompletableFuture<ListGenaiConversationsResponse> listGenaiConversations(@Nonnull ListGenaiConversationsRequest request, @Nullable Options options) {
+        AsyncRequestOperation<ListGenaiConversationsRequest, ListGenaiConversationsResponse> operation
+              = new ListGenaiConversations.Async(sdkConfiguration, options, _headers);
         return operation.doRequest(request)
             .thenCompose(operation::handleResponse);
     }

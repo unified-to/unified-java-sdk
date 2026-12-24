@@ -5,7 +5,9 @@
 ### Available Operations
 
 * [createPropertyConversation](#createpropertyconversation) - Create a conversation
+* [getGenaiConversation](#getgenaiconversation) - Retrieve a conversation
 * [getPropertyConversation](#getpropertyconversation) - Retrieve a conversation
+* [listGenaiConversations](#listgenaiconversations) - List all conversations
 * [listPropertyConversations](#listpropertyconversations) - List all conversations
 
 ## createPropertyConversation
@@ -40,13 +42,13 @@ public class Application {
                 .propertyConversation(PropertyConversation.builder()
                     .createdAt(OffsetDateTime.parse("2022-06-20T00:02:46.530Z"))
                     .guestName("Maida Funk")
-                    .id("535ed13a-15eb-480e-af64-fa4410062c01")
+                    .id("a85b9380-bd49-46dc-8168-7087dcf3ed17")
                     .isUnread(false)
                     .messages(List.of(
                         PropertyMessage.builder()
                             .attachments(List.of())
-                            .createdAt(OffsetDateTime.parse("2025-05-27T13:14:01.308Z"))
-                            .id("76ebf1fe-d480-4389-afd6-fd33acb16fec")
+                            .createdAt(OffsetDateTime.parse("2025-05-28T04:30:25.564Z"))
+                            .id("74456005-a508-4ba8-95a1-acc6414ed451")
                             .isAutomatic(false)
                             .message("Sophismata admitto colo.")
                             .senderName("Maida Funk")
@@ -54,15 +56,15 @@ public class Application {
                             .build(),
                         PropertyMessage.builder()
                             .attachments(List.of())
-                            .createdAt(OffsetDateTime.parse("2026-06-22T15:13:30.674Z"))
-                            .id("998a774a-2889-4ec8-b1cb-e40543888e55")
+                            .createdAt(OffsetDateTime.parse("2026-06-23T12:04:03.801Z"))
+                            .id("83ef80b0-0dd1-44db-bfdf-971021076a23")
                             .message("Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.")
                             .senderName("Alysson Sanford")
                             .senderType(SenderType.HOST)
                             .build()))
                     .metadata(List.of())
                     .source("Airbnb")
-                    .updatedAt(OffsetDateTime.parse("2026-06-22T15:13:30.674Z"))
+                    .updatedAt(OffsetDateTime.parse("2026-06-23T12:04:03.801Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -87,6 +89,64 @@ public class Application {
 ### Response
 
 **[CreatePropertyConversationResponse](../../models/operations/CreatePropertyConversationResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## getGenaiConversation
+
+Retrieves a single GenaiConversation by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="getGenaiConversation" method="get" path="/genai/{connection_id}/conversation/{id}" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.GetGenaiConversationRequest;
+import to.unified.unified_java_sdk.models.operations.GetGenaiConversationResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        GetGenaiConversationRequest req = GetGenaiConversationRequest.builder()
+                .connectionId("<id>")
+                .id("<id>")
+                .build();
+
+        GetGenaiConversationResponse res = sdk.conversation().getGenaiConversation()
+                .request(req)
+                .call();
+
+        if (res.genaiConversation().isPresent()) {
+            System.out.println(res.genaiConversation().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                             | Type                                                                                  | Required                                                                              | Description                                                                           |
+| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| `request`                                                                             | [GetGenaiConversationRequest](../../models/operations/GetGenaiConversationRequest.md) | :heavy_check_mark:                                                                    | The request object to use for the request.                                            |
+
+### Response
+
+**[GetGenaiConversationResponse](../../models/operations/GetGenaiConversationResponse.md)**
 
 ### Errors
 
@@ -145,6 +205,63 @@ public class Application {
 ### Response
 
 **[GetPropertyConversationResponse](../../models/operations/GetPropertyConversationResponse.md)**
+
+### Errors
+
+| Error Type             | Status Code            | Content Type           |
+| ---------------------- | ---------------------- | ---------------------- |
+| models/errors/SDKError | 4XX, 5XX               | \*/\*                  |
+
+## listGenaiConversations
+
+Returns a list of GenaiConversations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="java" operationID="listGenaiConversations" method="get" path="/genai/{connection_id}/conversation" -->
+```java
+package hello.world;
+
+import java.lang.Exception;
+import to.unified.unified_java_sdk.UnifiedTo;
+import to.unified.unified_java_sdk.models.operations.ListGenaiConversationsRequest;
+import to.unified.unified_java_sdk.models.operations.ListGenaiConversationsResponse;
+import to.unified.unified_java_sdk.models.shared.Security;
+
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+
+        UnifiedTo sdk = UnifiedTo.builder()
+                .security(Security.builder()
+                    .jwt(System.getenv().getOrDefault("JWT", ""))
+                    .build())
+            .build();
+
+        ListGenaiConversationsRequest req = ListGenaiConversationsRequest.builder()
+                .connectionId("<id>")
+                .build();
+
+        ListGenaiConversationsResponse res = sdk.conversation().listGenaiConversations()
+                .request(req)
+                .call();
+
+        if (res.genaiConversations().isPresent()) {
+            System.out.println(res.genaiConversations().get());
+        }
+    }
+}
+```
+
+### Parameters
+
+| Parameter                                                                                 | Type                                                                                      | Required                                                                                  | Description                                                                               |
+| ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| `request`                                                                                 | [ListGenaiConversationsRequest](../../models/operations/ListGenaiConversationsRequest.md) | :heavy_check_mark:                                                                        | The request object to use for the request.                                                |
+
+### Response
+
+**[ListGenaiConversationsResponse](../../models/operations/ListGenaiConversationsResponse.md)**
 
 ### Errors
 

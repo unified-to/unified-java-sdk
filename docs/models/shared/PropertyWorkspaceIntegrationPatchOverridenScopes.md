@@ -249,6 +249,7 @@
 | `formsSubmissionWrite`               | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `genaiAgentRead`                     | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `genaiAgentWrite`                    | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
+| `genaiConversationRead`              | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `genaiDecisionRead`                  | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `genaiDecisionWrite`                 | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |
 | `genaiEmbeddingRead`                 | *Optional\<String>*                  | :heavy_minus_sign:                   | N/A                                  |

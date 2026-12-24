@@ -478,6 +478,9 @@ public class UnifiedTo {
     private final Agent agent;
 
 
+    private final Conversation conversation;
+
+
     private final Decision decision;
 
 
@@ -656,9 +659,6 @@ public class UnifiedTo {
 
 
     private final Charge charge;
-
-
-    private final Conversation conversation;
 
 
     private final Guest guest;
@@ -1551,6 +1551,11 @@ public class UnifiedTo {
     }
 
 
+    public Conversation conversation() {
+        return conversation;
+    }
+
+
     public Decision decision() {
         return decision;
     }
@@ -1848,11 +1853,6 @@ public class UnifiedTo {
 
     public Charge charge() {
         return charge;
-    }
-
-
-    public Conversation conversation() {
-        return conversation;
     }
 
 
@@ -2429,6 +2429,7 @@ public class UnifiedTo {
         this.submission = new Submission(sdkConfiguration);
         this.genai = new Genai(sdkConfiguration);
         this.agent = new Agent(sdkConfiguration);
+        this.conversation = new Conversation(sdkConfiguration);
         this.decision = new Decision(sdkConfiguration);
         this.embedding = new Embedding(sdkConfiguration);
         this.memory = new Memory(sdkConfiguration);
@@ -2489,7 +2490,6 @@ public class UnifiedTo {
         this.product = new Product(sdkConfiguration);
         this.building = new Building(sdkConfiguration);
         this.charge = new Charge(sdkConfiguration);
-        this.conversation = new Conversation(sdkConfiguration);
         this.guest = new Guest(sdkConfiguration);
         this.lease = new Lease(sdkConfiguration);
         this.listing = new Listing(sdkConfiguration);
