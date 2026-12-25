@@ -29,3 +29,4 @@ UpdateAdsInsertionorderQueryParamFields value = UpdateAdsInsertionorderQueryPara
 | `REFERENCE`       | reference         |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

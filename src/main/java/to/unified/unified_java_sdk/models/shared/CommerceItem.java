@@ -96,6 +96,13 @@ public class CommerceItem {
     @JsonProperty("location_id")
     private String locationId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CommerceItemMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("media")
@@ -204,6 +211,7 @@ public class CommerceItem {
             @JsonProperty("is_taxable") @Nullable Boolean isTaxable,
             @JsonProperty("is_visible") @Nullable Boolean isVisible,
             @JsonProperty("location_id") @Nullable String locationId,
+            @JsonProperty("mapped") @Nullable CommerceItemMapped mapped,
             @JsonProperty("media") @Nullable List<CommerceItemMedia> media,
             @JsonProperty("metadata") @Nullable List<CommerceMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -234,6 +242,7 @@ public class CommerceItem {
         this.isTaxable = isTaxable;
         this.isVisible = isVisible;
         this.locationId = locationId;
+        this.mapped = mapped;
         this.media = media;
         this.metadata = metadata;
         this.name = name;
@@ -263,7 +272,8 @@ public class CommerceItem {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -331,6 +341,13 @@ public class CommerceItem {
      */
     public Optional<String> locationId() {
         return Optional.ofNullable(this.locationId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CommerceItemMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CommerceItemMedia>> media() {
@@ -511,6 +528,15 @@ public class CommerceItem {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CommerceItem withMapped(@Nullable CommerceItemMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CommerceItem withMedia(@Nullable List<CommerceItemMedia> media) {
         this.media = media;
         return this;
@@ -648,6 +674,7 @@ public class CommerceItem {
             Utils.enhancedDeepEquals(this.isTaxable, other.isTaxable) &&
             Utils.enhancedDeepEquals(this.isVisible, other.isVisible) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.media, other.media) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -674,12 +701,13 @@ public class CommerceItem {
             description, duration, globalCode,
             id, inventoryId, isActive,
             isFeatured, isTaxable, isVisible,
-            locationId, media, metadata,
-            name, prices, publicDescription,
-            publicName, raw, requiresShipping,
-            slug, tags, taxrateId,
-            totalStock, type, updatedAt,
-            vendorName, weight, weightUnit);
+            locationId, mapped, media,
+            metadata, name, prices,
+            publicDescription, publicName, raw,
+            requiresShipping, slug, tags,
+            taxrateId, totalStock, type,
+            updatedAt, vendorName, weight,
+            weightUnit);
     }
     
     @Override
@@ -698,6 +726,7 @@ public class CommerceItem {
                 "isTaxable", isTaxable,
                 "isVisible", isVisible,
                 "locationId", locationId,
+                "mapped", mapped,
                 "media", media,
                 "metadata", metadata,
                 "name", name,
@@ -745,6 +774,8 @@ public class CommerceItem {
         private Boolean isVisible;
 
         private String locationId;
+
+        private CommerceItemMapped mapped;
 
         private List<CommerceItemMedia> media;
 
@@ -864,6 +895,14 @@ public class CommerceItem {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CommerceItemMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder media(@Nullable List<CommerceItemMedia> media) {
             this.media = media;
             return this;
@@ -967,12 +1006,13 @@ public class CommerceItem {
                 description, duration, globalCode,
                 id, inventoryId, isActive,
                 isFeatured, isTaxable, isVisible,
-                locationId, media, metadata,
-                name, prices, publicDescription,
-                publicName, raw, requiresShipping,
-                slug, tags, taxrateId,
-                totalStock, type, updatedAt,
-                vendorName, weight, weightUnit);
+                locationId, mapped, media,
+                metadata, name, prices,
+                publicDescription, publicName, raw,
+                requiresShipping, slug, tags,
+                taxrateId, totalStock, type,
+                updatedAt, vendorName, weight,
+                weightUnit);
         }
 
     }

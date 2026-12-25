@@ -26,7 +26,8 @@ public enum UpdateAdsAudienceQueryParamFields {
     SOURCE_AUDIENCE_ID("source_audience_id"),
     TARGETING("targeting"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

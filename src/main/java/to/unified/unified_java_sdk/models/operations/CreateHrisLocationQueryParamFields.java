@@ -25,7 +25,8 @@ public enum CreateHrisLocationQueryParamFields {
     IS_HQ("is_hq"),
     COMPANY_ID("company_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

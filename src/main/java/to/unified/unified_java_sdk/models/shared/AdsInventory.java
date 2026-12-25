@@ -35,6 +35,13 @@ public class AdsInventory {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AdsInventoryMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -81,6 +88,7 @@ public class AdsInventory {
     public AdsInventory(
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable AdsInventoryMapped mapped,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -91,6 +99,7 @@ public class AdsInventory {
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt) {
         this.createdAt = createdAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.parentId = parentId;
@@ -105,7 +114,7 @@ public class AdsInventory {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -117,6 +126,13 @@ public class AdsInventory {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AdsInventoryMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -170,6 +186,15 @@ public class AdsInventory {
 
     public AdsInventory withId(@Nullable String id) {
         this.id = id;
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AdsInventory withMapped(@Nullable AdsInventoryMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -237,6 +262,7 @@ public class AdsInventory {
         return 
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -250,10 +276,10 @@ public class AdsInventory {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            createdAt, id, metadata,
-            name, parentId, raw,
-            sizes, status, type,
-            updatedAt);
+            createdAt, id, mapped,
+            metadata, name, parentId,
+            raw, sizes, status,
+            type, updatedAt);
     }
     
     @Override
@@ -261,6 +287,7 @@ public class AdsInventory {
         return Utils.toString(AdsInventory.class,
                 "createdAt", createdAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "parentId", parentId,
@@ -277,6 +304,8 @@ public class AdsInventory {
         private OffsetDateTime createdAt;
 
         private String id;
+
+        private AdsInventoryMapped mapped;
 
         private List<AdsMetadata> metadata;
 
@@ -308,6 +337,14 @@ public class AdsInventory {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AdsInventoryMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -356,10 +393,10 @@ public class AdsInventory {
 
         public AdsInventory build() {
             return new AdsInventory(
-                createdAt, id, metadata,
-                name, parentId, raw,
-                sizes, status, type,
-                updatedAt);
+                createdAt, id, mapped,
+                metadata, name, parentId,
+                raw, sizes, status,
+                type, updatedAt);
         }
 
     }

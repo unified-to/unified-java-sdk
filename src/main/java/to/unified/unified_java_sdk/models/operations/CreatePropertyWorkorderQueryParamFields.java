@@ -29,7 +29,8 @@ public enum CreatePropertyWorkorderQueryParamFields {
     CURRENCY("currency"),
     COST_AMOUNT("cost_amount"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

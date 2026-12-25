@@ -35,7 +35,8 @@ public enum GetCalendarEventQueryParamFields {
     MATTER_ID("matter_id"),
     METADATA("metadata"),
     ROOMS("rooms"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -83,6 +83,13 @@ public class CommerceLocation {
     @JsonProperty("longitude")
     private Double longitude;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CommerceLocationMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("media")
@@ -154,6 +161,7 @@ public class CommerceLocation {
             @JsonProperty("latitude") @Nullable Double latitude,
             @JsonProperty("location_type") @Nullable LocationType locationType,
             @JsonProperty("longitude") @Nullable Double longitude,
+            @JsonProperty("mapped") @Nullable CommerceLocationMapped mapped,
             @JsonProperty("media") @Nullable List<CommerceItemMedia> media,
             @JsonProperty("metadata") @Nullable List<CommerceMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -177,6 +185,7 @@ public class CommerceLocation {
         this.latitude = latitude;
         this.locationType = locationType;
         this.longitude = longitude;
+        this.mapped = mapped;
         this.media = media;
         this.metadata = metadata;
         this.name = name;
@@ -198,7 +207,7 @@ public class CommerceLocation {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<PropertyCommerceLocationAddress> address() {
@@ -250,6 +259,13 @@ public class CommerceLocation {
 
     public Optional<Double> longitude() {
         return Optional.ofNullable(this.longitude);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CommerceLocationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CommerceItemMedia>> media() {
@@ -379,6 +395,15 @@ public class CommerceLocation {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CommerceLocation withMapped(@Nullable CommerceLocationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CommerceLocation withMedia(@Nullable List<CommerceItemMedia> media) {
         this.media = media;
         return this;
@@ -470,6 +495,7 @@ public class CommerceLocation {
             Utils.enhancedDeepEquals(this.latitude, other.latitude) &&
             Utils.enhancedDeepEquals(this.locationType, other.locationType) &&
             Utils.enhancedDeepEquals(this.longitude, other.longitude) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.media, other.media) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -490,10 +516,10 @@ public class CommerceLocation {
             currency, description, id,
             imageUrl, isActive, languageLocale,
             latitude, locationType, longitude,
-            media, metadata, name,
-            parentId, priceLevel, rating,
-            raw, reviewCount, telephones,
-            updatedAt, webUrl);
+            mapped, media, metadata,
+            name, parentId, priceLevel,
+            rating, raw, reviewCount,
+            telephones, updatedAt, webUrl);
     }
     
     @Override
@@ -511,6 +537,7 @@ public class CommerceLocation {
                 "latitude", latitude,
                 "locationType", locationType,
                 "longitude", longitude,
+                "mapped", mapped,
                 "media", media,
                 "metadata", metadata,
                 "name", name,
@@ -550,6 +577,8 @@ public class CommerceLocation {
         private LocationType locationType;
 
         private Double longitude;
+
+        private CommerceLocationMapped mapped;
 
         private List<CommerceItemMedia> media;
 
@@ -640,6 +669,14 @@ public class CommerceLocation {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CommerceLocationMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder media(@Nullable List<CommerceItemMedia> media) {
             this.media = media;
             return this;
@@ -704,10 +741,10 @@ public class CommerceLocation {
                 currency, description, id,
                 imageUrl, isActive, languageLocale,
                 latitude, locationType, longitude,
-                media, metadata, name,
-                parentId, priceLevel, rating,
-                raw, reviewCount, telephones,
-                updatedAt, webUrl);
+                mapped, media, metadata,
+                name, parentId, priceLevel,
+                rating, raw, reviewCount,
+                telephones, updatedAt, webUrl);
         }
 
     }

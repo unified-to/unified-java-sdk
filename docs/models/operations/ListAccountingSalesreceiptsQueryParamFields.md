@@ -19,6 +19,7 @@ ListAccountingSalesreceiptsQueryParamFields value = ListAccountingSalesreceiptsQ
 | `ORGANIZATION_ID`     | organization_id       |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |
 | `RECEIPT_NUMBER`      | receipt_number        |
 | `REFERENCE`           | reference             |
 | `CONTACT_ID`          | contact_id            |

@@ -83,6 +83,13 @@ public class CrmEvent {
     @JsonProperty("lead_ids")
     private List<String> leadIds;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CrmEventMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("marketing_email")
@@ -158,6 +165,7 @@ public class CrmEvent {
             @JsonProperty("form") @Nullable PropertyCrmEventForm form,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("lead_ids") @Nullable List<String> leadIds,
+            @JsonProperty("mapped") @Nullable CrmEventMapped mapped,
             @JsonProperty("marketing_email") @Nullable PropertyCrmEventMarketingEmail marketingEmail,
             @JsonProperty("meeting") @Nullable PropertyCrmEventMeeting meeting,
             @JsonProperty("metadata") @Nullable List<CrmMetadata> metadata,
@@ -177,6 +185,7 @@ public class CrmEvent {
         this.form = form;
         this.id = id;
         this.leadIds = leadIds;
+        this.mapped = mapped;
         this.marketingEmail = marketingEmail;
         this.meeting = meeting;
         this.metadata = metadata;
@@ -196,7 +205,7 @@ public class CrmEvent {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -254,6 +263,13 @@ public class CrmEvent {
 
     public Optional<List<String>> leadIds() {
         return Optional.ofNullable(this.leadIds);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CrmEventMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<PropertyCrmEventMarketingEmail> marketingEmail() {
@@ -397,6 +413,15 @@ public class CrmEvent {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CrmEvent withMapped(@Nullable CrmEventMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CrmEvent withMarketingEmail(@Nullable PropertyCrmEventMarketingEmail marketingEmail) {
         this.marketingEmail = marketingEmail;
         return this;
@@ -497,6 +522,7 @@ public class CrmEvent {
             Utils.enhancedDeepEquals(this.form, other.form) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.leadIds, other.leadIds) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.marketingEmail, other.marketingEmail) &&
             Utils.enhancedDeepEquals(this.meeting, other.meeting) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
@@ -515,10 +541,10 @@ public class CrmEvent {
             call, companyIds, contactIds,
             createdAt, dealIds, email,
             form, id, leadIds,
-            marketingEmail, meeting, metadata,
-            note, pageView, raw,
-            task, type, updatedAt,
-            userId);
+            mapped, marketingEmail, meeting,
+            metadata, note, pageView,
+            raw, task, type,
+            updatedAt, userId);
     }
     
     @Override
@@ -533,6 +559,7 @@ public class CrmEvent {
                 "form", form,
                 "id", id,
                 "leadIds", leadIds,
+                "mapped", mapped,
                 "marketingEmail", marketingEmail,
                 "meeting", meeting,
                 "metadata", metadata,
@@ -565,6 +592,8 @@ public class CrmEvent {
         private String id;
 
         private List<String> leadIds;
+
+        private CrmEventMapped mapped;
 
         private PropertyCrmEventMarketingEmail marketingEmail;
 
@@ -656,6 +685,14 @@ public class CrmEvent {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CrmEventMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder marketingEmail(@Nullable PropertyCrmEventMarketingEmail marketingEmail) {
             this.marketingEmail = marketingEmail;
             return this;
@@ -732,10 +769,10 @@ public class CrmEvent {
                 call, companyIds, contactIds,
                 createdAt, dealIds, email,
                 form, id, leadIds,
-                marketingEmail, meeting, metadata,
-                note, pageView, raw,
-                task, type, updatedAt,
-                userId);
+                mapped, marketingEmail, meeting,
+                metadata, note, pageView,
+                raw, task, type,
+                updatedAt, userId);
         }
 
     }

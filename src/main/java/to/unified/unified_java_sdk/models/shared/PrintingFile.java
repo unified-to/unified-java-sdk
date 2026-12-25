@@ -50,6 +50,13 @@ public class PrintingFile {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PrintingFileMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -122,6 +129,7 @@ public class PrintingFile {
             @JsonProperty("dpi") @Nullable Double dpi,
             @JsonProperty("height") @Nullable Double height,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable PrintingFileMapped mapped,
             @JsonProperty("metadata") @Nullable List<PrintingMetadata> metadata,
             @JsonProperty("mime_type") @Nullable String mimeType,
             @JsonProperty("name") @Nullable String name,
@@ -136,6 +144,7 @@ public class PrintingFile {
         this.dpi = dpi;
         this.height = height;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.mimeType = mimeType;
         this.name = name;
@@ -153,7 +162,7 @@ public class PrintingFile {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -179,6 +188,13 @@ public class PrintingFile {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PrintingFileMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<PrintingMetadata>> metadata() {
@@ -283,6 +299,15 @@ public class PrintingFile {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PrintingFile withMapped(@Nullable PrintingFileMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PrintingFile withMetadata(@Nullable List<PrintingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -381,6 +406,7 @@ public class PrintingFile {
             Utils.enhancedDeepEquals(this.dpi, other.dpi) &&
             Utils.enhancedDeepEquals(this.height, other.height) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.mimeType, other.mimeType) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -397,10 +423,10 @@ public class PrintingFile {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, dpi, height,
-            id, metadata, mimeType,
-            name, previewUrl, raw,
-            size, status, updatedAt,
-            url, width);
+            id, mapped, metadata,
+            mimeType, name, previewUrl,
+            raw, size, status,
+            updatedAt, url, width);
     }
     
     @Override
@@ -410,6 +436,7 @@ public class PrintingFile {
                 "dpi", dpi,
                 "height", height,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "mimeType", mimeType,
                 "name", name,
@@ -432,6 +459,8 @@ public class PrintingFile {
         private Double height;
 
         private String id;
+
+        private PrintingFileMapped mapped;
 
         private List<PrintingMetadata> metadata;
 
@@ -483,6 +512,14 @@ public class PrintingFile {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PrintingFileMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -563,10 +600,10 @@ public class PrintingFile {
         public PrintingFile build() {
             return new PrintingFile(
                 createdAt, dpi, height,
-                id, metadata, mimeType,
-                name, previewUrl, raw,
-                size, status, updatedAt,
-                url, width);
+                id, mapped, metadata,
+                mimeType, name, previewUrl,
+                raw, size, status,
+                updatedAt, url, width);
         }
 
     }

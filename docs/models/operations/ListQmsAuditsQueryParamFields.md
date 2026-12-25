@@ -36,3 +36,4 @@ ListQmsAuditsQueryParamFields value = ListQmsAuditsQueryParamFields.ID;
 | `URL`             | url               |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

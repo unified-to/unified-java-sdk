@@ -29,3 +29,4 @@ ListHrisTimeshiftsQueryParamFields value = ListHrisTimeshiftsQueryParamFields.ID
 | `IS_APPROVED`      | is_approved        |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

@@ -22,7 +22,8 @@ public enum CreatePropertyConversationQueryParamFields {
     IS_UNREAD("is_unread"),
     MESSAGES("messages"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -85,6 +85,13 @@ public class PropertyBuilding {
     private Double longitude;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyBuildingMapped mapped;
+
+    /**
      * custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -165,6 +172,7 @@ public class PropertyBuilding {
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("latitude") @Nullable Double latitude,
             @JsonProperty("longitude") @Nullable Double longitude,
+            @JsonProperty("mapped") @Nullable PropertyBuildingMapped mapped,
             @JsonProperty("metadata") @Nullable List<PropertyMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -184,6 +192,7 @@ public class PropertyBuilding {
         this.isActive = isActive;
         this.latitude = latitude;
         this.longitude = longitude;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -203,7 +212,7 @@ public class PropertyBuilding {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -267,6 +276,13 @@ public class PropertyBuilding {
      */
     public Optional<Double> longitude() {
         return Optional.ofNullable(this.longitude);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyBuildingMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -426,6 +442,15 @@ public class PropertyBuilding {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyBuilding withMapped(@Nullable PropertyBuildingMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * custom field values
      */
     public PropertyBuilding withMetadata(@Nullable List<PropertyMetadata> metadata) {
@@ -534,6 +559,7 @@ public class PropertyBuilding {
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.latitude, other.latitude) &&
             Utils.enhancedDeepEquals(this.longitude, other.longitude) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -552,10 +578,10 @@ public class PropertyBuilding {
             address, createdAt, description,
             emails, id, imageUrls,
             isActive, latitude, longitude,
-            metadata, name, raw,
-            telephones, timezone, type,
-            unitCount, updatedAt, webUrl,
-            yearBuilt);
+            mapped, metadata, name,
+            raw, telephones, timezone,
+            type, unitCount, updatedAt,
+            webUrl, yearBuilt);
     }
     
     @Override
@@ -570,6 +596,7 @@ public class PropertyBuilding {
                 "isActive", isActive,
                 "latitude", latitude,
                 "longitude", longitude,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -602,6 +629,8 @@ public class PropertyBuilding {
         private Double latitude;
 
         private Double longitude;
+
+        private PropertyBuildingMapped mapped;
 
         private List<PropertyMetadata> metadata;
 
@@ -700,6 +729,14 @@ public class PropertyBuilding {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyBuildingMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * custom field values
          */
         public Builder metadata(@Nullable List<PropertyMetadata> metadata) {
@@ -784,10 +821,10 @@ public class PropertyBuilding {
                 address, createdAt, description,
                 emails, id, imageUrls,
                 isActive, latitude, longitude,
-                metadata, name, raw,
-                telephones, timezone, type,
-                unitCount, updatedAt, webUrl,
-                yearBuilt);
+                mapped, metadata, name,
+                raw, telephones, timezone,
+                type, unitCount, updatedAt,
+                webUrl, yearBuilt);
         }
 
     }

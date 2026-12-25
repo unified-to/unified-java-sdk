@@ -50,7 +50,8 @@ public enum UpdateAssessmentOrderQueryParamFields {
     RESPONSE_SOURCE("response_source"),
     RESPONSE_ATTRIBUTES("response_attributes"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

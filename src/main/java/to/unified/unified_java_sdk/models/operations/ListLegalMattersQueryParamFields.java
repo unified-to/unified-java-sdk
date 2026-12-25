@@ -33,7 +33,8 @@ public enum ListLegalMattersQueryParamFields {
     PENDING_AT("pending_at"),
     STATUTE_OF_LIMITATIONS_AT("statute_of_limitations_at"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -27,3 +27,4 @@ ListCommerceReturnsQueryParamFields value = ListCommerceReturnsQueryParamFields.
 | `LINEITEMS`           | lineitems             |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

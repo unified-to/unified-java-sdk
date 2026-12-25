@@ -35,3 +35,4 @@ ListPaymentSubscriptionsQueryParamFields value = ListPaymentSubscriptionsQueryPa
 | `LINEITEMS`               | lineitems                 |
 | `METADATA`                | metadata                  |
 | `RAW`                     | raw                       |
+| `MAPPED`                  | mapped                    |

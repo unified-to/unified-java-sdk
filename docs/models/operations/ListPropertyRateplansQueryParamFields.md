@@ -31,3 +31,4 @@ ListPropertyRateplansQueryParamFields value = ListPropertyRateplansQueryParamFie
 | `MAX_NIGHTS`          | max_nights            |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

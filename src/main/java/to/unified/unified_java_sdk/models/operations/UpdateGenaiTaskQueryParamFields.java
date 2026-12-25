@@ -33,7 +33,8 @@ public enum UpdateGenaiTaskQueryParamFields {
     COMPLETED_AT("completed_at"),
     AGENT_ID("agent_id"),
     ORGANIZATION_ID("organization_id"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -46,3 +46,4 @@ PatchDmsVehiclesaleQueryParamFields value = PatchDmsVehiclesaleQueryParamFields.
 | `NOTES`                    | notes                      |
 | `METADATA`                 | metadata                   |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

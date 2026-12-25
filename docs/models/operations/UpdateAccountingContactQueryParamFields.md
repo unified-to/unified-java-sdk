@@ -43,4 +43,5 @@ UpdateAccountingContactQueryParamFields value = UpdateAccountingContactQueryPara
 | `METADATA`            | metadata              |
 | `REGISTRATION_NUMBER` | registration_number   |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |
 | `UNIFIED_PERSON_IDS`  | __unified_person_ids  |

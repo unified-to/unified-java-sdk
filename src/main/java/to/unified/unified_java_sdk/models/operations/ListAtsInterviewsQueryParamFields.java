@@ -23,7 +23,8 @@ public enum ListAtsInterviewsQueryParamFields {
     MEETING_URL("meeting_url"),
     EXTERNAL_EVENT_XREF("external_event_xref"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

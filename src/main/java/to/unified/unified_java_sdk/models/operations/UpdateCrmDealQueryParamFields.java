@@ -30,7 +30,8 @@ public enum UpdateCrmDealQueryParamFields {
     DESCRIPTION("description"),
     METADATA("metadata"),
     VEHICLE_IDS("vehicle_ids"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

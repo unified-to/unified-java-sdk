@@ -27,7 +27,8 @@ public enum CreateLegalTimeentryQueryParamFields {
     ACTIVITY_CODE("activity_code"),
     TASK_CODE("task_code"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

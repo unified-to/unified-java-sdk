@@ -28,7 +28,8 @@ public enum UpdateComputeTemplateQueryParamFields {
     IS_PUBLIC("is_public"),
     LAST_USED_AT("last_used_at"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -26,7 +26,8 @@ public enum CreatePrintingOrderQueryParamFields {
     TOTAL_AMOUNT("total_amount"),
     SHIPMENTS("shipments"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

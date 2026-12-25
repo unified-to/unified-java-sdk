@@ -74,6 +74,13 @@ public class AssessmentOrder {
     @JsonProperty("job_id")
     private String jobId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AssessmentOrderMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -291,6 +298,7 @@ public class AssessmentOrder {
             @JsonProperty("employee_id") @Nullable String employeeId,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("job_id") @Nullable String jobId,
+            @JsonProperty("mapped") @Nullable AssessmentOrderMapped mapped,
             @JsonProperty("metadata") @Nullable List<AssessmentMetadata> metadata,
             @JsonProperty("package_id") @Nullable String packageId,
             @JsonProperty("parameters") @Nullable List<AssessmentParameterInput> parameters,
@@ -334,6 +342,7 @@ public class AssessmentOrder {
         this.employeeId = employeeId;
         this.id = id;
         this.jobId = jobId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.packageId = packageId;
         this.parameters = parameters;
@@ -387,7 +396,8 @@ public class AssessmentOrder {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, workspaceId);
+            null, null, null,
+            workspaceId);
     }
 
     /**
@@ -441,6 +451,13 @@ public class AssessmentOrder {
      */
     public Optional<String> jobId() {
         return Optional.ofNullable(this.jobId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AssessmentOrderMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AssessmentMetadata>> metadata() {
@@ -706,6 +723,15 @@ public class AssessmentOrder {
      */
     public AssessmentOrder withJobId(@Nullable String jobId) {
         this.jobId = jobId;
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AssessmentOrder withMapped(@Nullable AssessmentOrderMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -989,6 +1015,7 @@ public class AssessmentOrder {
             Utils.enhancedDeepEquals(this.employeeId, other.employeeId) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.jobId, other.jobId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.packageId, other.packageId) &&
             Utils.enhancedDeepEquals(this.parameters, other.parameters) &&
@@ -1030,18 +1057,19 @@ public class AssessmentOrder {
         return Utils.enhancedHash(
             applicationId, candidateId, companyId,
             connectionId, createdAt, employeeId,
-            id, jobId, metadata,
-            packageId, parameters, profileAddresses,
-            profileDateOfBirth, profileEmails, profileFirstName,
-            profileGender, profileIpAddress, profileLastName,
-            profileName, profileNationalIdentifier, profileResumeUrl,
-            profileSocialMediaUrls, profileTelephones, raw,
-            reference, responseAttributes, responseCompletedAt,
-            responseDetails, responseDownloadUrls, responseExpiresAt,
-            responseIssuedAt, responseMaxScore, responseRedirectUrl,
-            responseScore, responseSource, responseStatus,
-            responseUrl, status, targetUrl,
-            updatedAt, webhookId, workspaceId);
+            id, jobId, mapped,
+            metadata, packageId, parameters,
+            profileAddresses, profileDateOfBirth, profileEmails,
+            profileFirstName, profileGender, profileIpAddress,
+            profileLastName, profileName, profileNationalIdentifier,
+            profileResumeUrl, profileSocialMediaUrls, profileTelephones,
+            raw, reference, responseAttributes,
+            responseCompletedAt, responseDetails, responseDownloadUrls,
+            responseExpiresAt, responseIssuedAt, responseMaxScore,
+            responseRedirectUrl, responseScore, responseSource,
+            responseStatus, responseUrl, status,
+            targetUrl, updatedAt, webhookId,
+            workspaceId);
     }
     
     @Override
@@ -1055,6 +1083,7 @@ public class AssessmentOrder {
                 "employeeId", employeeId,
                 "id", id,
                 "jobId", jobId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "packageId", packageId,
                 "parameters", parameters,
@@ -1109,6 +1138,8 @@ public class AssessmentOrder {
         private String id;
 
         private String jobId;
+
+        private AssessmentOrderMapped mapped;
 
         private List<AssessmentMetadata> metadata;
 
@@ -1240,6 +1271,14 @@ public class AssessmentOrder {
          */
         public Builder jobId(@Nullable String jobId) {
             this.jobId = jobId;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AssessmentOrderMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -1474,18 +1513,19 @@ public class AssessmentOrder {
             return new AssessmentOrder(
                 applicationId, candidateId, companyId,
                 connectionId, createdAt, employeeId,
-                id, jobId, metadata,
-                packageId, parameters, profileAddresses,
-                profileDateOfBirth, profileEmails, profileFirstName,
-                profileGender, profileIpAddress, profileLastName,
-                profileName, profileNationalIdentifier, profileResumeUrl,
-                profileSocialMediaUrls, profileTelephones, raw,
-                reference, responseAttributes, responseCompletedAt,
-                responseDetails, responseDownloadUrls, responseExpiresAt,
-                responseIssuedAt, responseMaxScore, responseRedirectUrl,
-                responseScore, responseSource, responseStatus,
-                responseUrl, status, targetUrl,
-                updatedAt, webhookId, workspaceId);
+                id, jobId, mapped,
+                metadata, packageId, parameters,
+                profileAddresses, profileDateOfBirth, profileEmails,
+                profileFirstName, profileGender, profileIpAddress,
+                profileLastName, profileName, profileNationalIdentifier,
+                profileResumeUrl, profileSocialMediaUrls, profileTelephones,
+                raw, reference, responseAttributes,
+                responseCompletedAt, responseDetails, responseDownloadUrls,
+                responseExpiresAt, responseIssuedAt, responseMaxScore,
+                responseRedirectUrl, responseScore, responseSource,
+                responseStatus, responseUrl, status,
+                targetUrl, updatedAt, webhookId,
+                workspaceId);
         }
 
     }

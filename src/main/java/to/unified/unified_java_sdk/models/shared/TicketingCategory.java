@@ -42,6 +42,13 @@ public class TicketingCategory {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private TicketingCategoryMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -75,6 +82,7 @@ public class TicketingCategory {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable TicketingCategoryMapped mapped,
             @JsonProperty("metadata") @Nullable List<TicketingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -84,6 +92,7 @@ public class TicketingCategory {
         this.description = description;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.parentId = parentId;
@@ -94,7 +103,8 @@ public class TicketingCategory {
     public TicketingCategory() {
         this(null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -114,6 +124,13 @@ public class TicketingCategory {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<TicketingCategoryMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<TicketingMetadata>> metadata() {
@@ -171,6 +188,15 @@ public class TicketingCategory {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public TicketingCategory withMapped(@Nullable TicketingCategoryMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public TicketingCategory withMetadata(@Nullable List<TicketingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -218,6 +244,7 @@ public class TicketingCategory {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -229,8 +256,9 @@ public class TicketingCategory {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, description, id,
-            isActive, metadata, name,
-            parentId, raw, updatedAt);
+            isActive, mapped, metadata,
+            name, parentId, raw,
+            updatedAt);
     }
     
     @Override
@@ -240,6 +268,7 @@ public class TicketingCategory {
                 "description", description,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "parentId", parentId,
@@ -257,6 +286,8 @@ public class TicketingCategory {
         private String id;
 
         private Boolean isActive;
+
+        private TicketingCategoryMapped mapped;
 
         private List<TicketingMetadata> metadata;
 
@@ -295,6 +326,14 @@ public class TicketingCategory {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable TicketingCategoryMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<TicketingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -326,8 +365,9 @@ public class TicketingCategory {
         public TicketingCategory build() {
             return new TicketingCategory(
                 createdAt, description, id,
-                isActive, metadata, name,
-                parentId, raw, updatedAt);
+                isActive, mapped, metadata,
+                name, parentId, raw,
+                updatedAt);
         }
 
     }

@@ -76,6 +76,13 @@ public class HrisLocation {
     @JsonProperty("language_locale")
     private String languageLocale;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisLocationMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -127,6 +134,7 @@ public class HrisLocation {
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("is_hq") @Nullable Boolean isHq,
             @JsonProperty("language_locale") @Nullable String languageLocale,
+            @JsonProperty("mapped") @Nullable HrisLocationMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -144,6 +152,7 @@ public class HrisLocation {
         this.isActive = isActive;
         this.isHq = isHq;
         this.languageLocale = languageLocale;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.parentId = parentId;
@@ -159,7 +168,7 @@ public class HrisLocation {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<PropertyHrisLocationAddress> address() {
@@ -209,6 +218,13 @@ public class HrisLocation {
 
     public Optional<String> languageLocale() {
         return Optional.ofNullable(this.languageLocale);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisLocationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -319,6 +335,15 @@ public class HrisLocation {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisLocation withMapped(@Nullable HrisLocationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisLocation withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -387,6 +412,7 @@ public class HrisLocation {
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.isHq, other.isHq) &&
             Utils.enhancedDeepEquals(this.languageLocale, other.languageLocale) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -402,9 +428,9 @@ public class HrisLocation {
             address, companyId, createdAt,
             currency, description, externalIdentifier,
             id, isActive, isHq,
-            languageLocale, metadata, name,
-            parentId, raw, telephones,
-            timezone, updatedAt);
+            languageLocale, mapped, metadata,
+            name, parentId, raw,
+            telephones, timezone, updatedAt);
     }
     
     @Override
@@ -420,6 +446,7 @@ public class HrisLocation {
                 "isActive", isActive,
                 "isHq", isHq,
                 "languageLocale", languageLocale,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "parentId", parentId,
@@ -451,6 +478,8 @@ public class HrisLocation {
         private Boolean isHq;
 
         private String languageLocale;
+
+        private HrisLocationMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -529,6 +558,14 @@ public class HrisLocation {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisLocationMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<HrisMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -575,9 +612,9 @@ public class HrisLocation {
                 address, companyId, createdAt,
                 currency, description, externalIdentifier,
                 id, isActive, isHq,
-                languageLocale, metadata, name,
-                parentId, raw, telephones,
-                timezone, updatedAt);
+                languageLocale, mapped, metadata,
+                name, parentId, raw,
+                telephones, timezone, updatedAt);
         }
 
     }

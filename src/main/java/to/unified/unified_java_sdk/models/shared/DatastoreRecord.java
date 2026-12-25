@@ -47,6 +47,13 @@ public class DatastoreRecord {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private DatastoreRecordMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -82,6 +89,7 @@ public class DatastoreRecord {
             @JsonProperty("database_id") @Nullable String databaseId,
             @JsonProperty("fields") @Nonnull Map<String, DatastoreFieldValue> fields,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable DatastoreRecordMapped mapped,
             @JsonProperty("metadata") @Nullable List<DatastoreMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("row_number") @Nullable Double rowNumber,
@@ -93,6 +101,7 @@ public class DatastoreRecord {
         this.fields = Optional.ofNullable(fields)
             .orElseThrow(() -> new IllegalArgumentException("fields cannot be null"));
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.rowNumber = rowNumber;
@@ -104,7 +113,8 @@ public class DatastoreRecord {
             @Nonnull Map<String, DatastoreFieldValue> fields) {
         this(null, null, fields,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -131,6 +141,13 @@ public class DatastoreRecord {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<DatastoreRecordMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<DatastoreMetadata>> metadata() {
@@ -198,6 +215,15 @@ public class DatastoreRecord {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public DatastoreRecord withMapped(@Nullable DatastoreRecordMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public DatastoreRecord withMetadata(@Nullable List<DatastoreMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -248,6 +274,7 @@ public class DatastoreRecord {
             Utils.enhancedDeepEquals(this.databaseId, other.databaseId) &&
             Utils.enhancedDeepEquals(this.fields, other.fields) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.rowNumber, other.rowNumber) &&
@@ -259,8 +286,9 @@ public class DatastoreRecord {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, databaseId, fields,
-            id, metadata, raw,
-            rowNumber, tableId, updatedAt);
+            id, mapped, metadata,
+            raw, rowNumber, tableId,
+            updatedAt);
     }
     
     @Override
@@ -270,6 +298,7 @@ public class DatastoreRecord {
                 "databaseId", databaseId,
                 "fields", fields,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "rowNumber", rowNumber,
@@ -287,6 +316,8 @@ public class DatastoreRecord {
         private Map<String, DatastoreFieldValue> fields;
 
         private String id;
+
+        private DatastoreRecordMapped mapped;
 
         private List<DatastoreMetadata> metadata;
 
@@ -332,6 +363,14 @@ public class DatastoreRecord {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable DatastoreRecordMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<DatastoreMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -366,8 +405,9 @@ public class DatastoreRecord {
         public DatastoreRecord build() {
             return new DatastoreRecord(
                 createdAt, databaseId, fields,
-                id, metadata, raw,
-                rowNumber, tableId, updatedAt);
+                id, mapped, metadata,
+                raw, rowNumber, tableId,
+                updatedAt);
         }
 
     }

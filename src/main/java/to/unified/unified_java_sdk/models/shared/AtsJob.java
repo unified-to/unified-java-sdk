@@ -103,6 +103,13 @@ public class AtsJob {
     @JsonProperty("language_locale")
     private String languageLocale;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AtsJobMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -218,6 +225,7 @@ public class AtsJob {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("industry") @Nullable String industry,
             @JsonProperty("language_locale") @Nullable String languageLocale,
+            @JsonProperty("mapped") @Nullable AtsJobMapped mapped,
             @JsonProperty("metadata") @Nullable List<AtsMetadata> metadata,
             @JsonProperty("minimum_degree") @Nullable String minimumDegree,
             @JsonProperty("minimum_experience_years") @Nullable Double minimumExperienceYears,
@@ -249,6 +257,7 @@ public class AtsJob {
         this.id = id;
         this.industry = industry;
         this.languageLocale = languageLocale;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.minimumDegree = minimumDegree;
         this.minimumExperienceYears = minimumExperienceYears;
@@ -279,7 +288,7 @@ public class AtsJob {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<List<AtsAddress>> addresses() {
@@ -354,6 +363,13 @@ public class AtsJob {
      */
     public Optional<String> languageLocale() {
         return Optional.ofNullable(this.languageLocale);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AtsJobMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AtsMetadata>> metadata() {
@@ -552,6 +568,15 @@ public class AtsJob {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AtsJob withMapped(@Nullable AtsJobMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AtsJob withMetadata(@Nullable List<AtsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -699,6 +724,7 @@ public class AtsJob {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.industry, other.industry) &&
             Utils.enhancedDeepEquals(this.languageLocale, other.languageLocale) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.minimumDegree, other.minimumDegree) &&
             Utils.enhancedDeepEquals(this.minimumExperienceYears, other.minimumExperienceYears) &&
@@ -725,13 +751,13 @@ public class AtsJob {
             compensation, createdAt, description,
             employmentType, fees, groups,
             hiringManagerIds, hiringManagers, id,
-            industry, languageLocale, metadata,
-            minimumDegree, minimumExperienceYears, name,
-            numberOfOpenings, openings, postings,
-            publicJobUrls, questions, raw,
-            recruiterIds, remote, skills,
-            status, summary, updatedAt,
-            userId);
+            industry, languageLocale, mapped,
+            metadata, minimumDegree, minimumExperienceYears,
+            name, numberOfOpenings, openings,
+            postings, publicJobUrls, questions,
+            raw, recruiterIds, remote,
+            skills, status, summary,
+            updatedAt, userId);
     }
     
     @Override
@@ -751,6 +777,7 @@ public class AtsJob {
                 "id", id,
                 "industry", industry,
                 "languageLocale", languageLocale,
+                "mapped", mapped,
                 "metadata", metadata,
                 "minimumDegree", minimumDegree,
                 "minimumExperienceYears", minimumExperienceYears,
@@ -800,6 +827,8 @@ public class AtsJob {
         private String industry;
 
         private String languageLocale;
+
+        private AtsJobMapped mapped;
 
         private List<AtsMetadata> metadata;
 
@@ -927,6 +956,14 @@ public class AtsJob {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AtsJobMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AtsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1039,13 +1076,13 @@ public class AtsJob {
                 compensation, createdAt, description,
                 employmentType, fees, groups,
                 hiringManagerIds, hiringManagers, id,
-                industry, languageLocale, metadata,
-                minimumDegree, minimumExperienceYears, name,
-                numberOfOpenings, openings, postings,
-                publicJobUrls, questions, raw,
-                recruiterIds, remote, skills,
-                status, summary, updatedAt,
-                userId);
+                industry, languageLocale, mapped,
+                metadata, minimumDegree, minimumExperienceYears,
+                name, numberOfOpenings, openings,
+                postings, publicJobUrls, questions,
+                raw, recruiterIds, remote,
+                skills, status, summary,
+                updatedAt, userId);
         }
 
     }

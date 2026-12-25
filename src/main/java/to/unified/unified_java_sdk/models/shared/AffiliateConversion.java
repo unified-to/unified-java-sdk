@@ -101,6 +101,13 @@ public class AffiliateConversion {
     @JsonProperty("item_variant_id")
     private String itemVariantId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AffiliateConversionMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -185,6 +192,7 @@ public class AffiliateConversion {
             @JsonProperty("item_id") @Nullable String itemId,
             @JsonProperty("item_name") @Nullable String itemName,
             @JsonProperty("item_variant_id") @Nullable String itemVariantId,
+            @JsonProperty("mapped") @Nullable AffiliateConversionMapped mapped,
             @JsonProperty("metadata") @Nullable List<AffiliateMetadata> metadata,
             @JsonProperty("partner_id") @Nullable String partnerId,
             @JsonProperty("partner_username") @Nullable String partnerUsername,
@@ -209,6 +217,7 @@ public class AffiliateConversion {
         this.itemId = itemId;
         this.itemName = itemName;
         this.itemVariantId = itemVariantId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.partnerId = partnerId;
         this.partnerUsername = partnerUsername;
@@ -231,7 +240,8 @@ public class AffiliateConversion {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<Double> commissionAmount() {
@@ -304,6 +314,13 @@ public class AffiliateConversion {
      */
     public Optional<String> itemVariantId() {
         return Optional.ofNullable(this.itemVariantId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AffiliateConversionMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AffiliateMetadata>> metadata() {
@@ -470,6 +487,15 @@ public class AffiliateConversion {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AffiliateConversion withMapped(@Nullable AffiliateConversionMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AffiliateConversion withMetadata(@Nullable List<AffiliateMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -579,6 +605,7 @@ public class AffiliateConversion {
             Utils.enhancedDeepEquals(this.itemId, other.itemId) &&
             Utils.enhancedDeepEquals(this.itemName, other.itemName) &&
             Utils.enhancedDeepEquals(this.itemVariantId, other.itemVariantId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.partnerId, other.partnerId) &&
             Utils.enhancedDeepEquals(this.partnerUsername, other.partnerUsername) &&
@@ -600,10 +627,11 @@ public class AffiliateConversion {
             contentType, createdAt, currency,
             deliveredAt, id, isCommissionEstimated,
             itemId, itemName, itemVariantId,
-            metadata, partnerId, partnerUsername,
-            priceAmount, programId, quantity,
-            raw, refundedQuantity, salesorderId,
-            sku, status, updatedAt);
+            mapped, metadata, partnerId,
+            partnerUsername, priceAmount, programId,
+            quantity, raw, refundedQuantity,
+            salesorderId, sku, status,
+            updatedAt);
     }
     
     @Override
@@ -621,6 +649,7 @@ public class AffiliateConversion {
                 "itemId", itemId,
                 "itemName", itemName,
                 "itemVariantId", itemVariantId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "partnerId", partnerId,
                 "partnerUsername", partnerUsername,
@@ -661,6 +690,8 @@ public class AffiliateConversion {
         private String itemName;
 
         private String itemVariantId;
+
+        private AffiliateConversionMapped mapped;
 
         private List<AffiliateMetadata> metadata;
 
@@ -774,6 +805,14 @@ public class AffiliateConversion {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AffiliateConversionMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AffiliateMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -855,10 +894,11 @@ public class AffiliateConversion {
                 contentType, createdAt, currency,
                 deliveredAt, id, isCommissionEstimated,
                 itemId, itemName, itemVariantId,
-                metadata, partnerId, partnerUsername,
-                priceAmount, programId, quantity,
-                raw, refundedQuantity, salesorderId,
-                sku, status, updatedAt);
+                mapped, metadata, partnerId,
+                partnerUsername, priceAmount, programId,
+                quantity, raw, refundedQuantity,
+                salesorderId, sku, status,
+                updatedAt);
         }
 
     }

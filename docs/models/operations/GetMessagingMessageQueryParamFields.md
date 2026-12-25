@@ -36,3 +36,4 @@ GetMessagingMessageQueryParamFields value = GetMessagingMessageQueryParamFields.
 | `BUTTONS`                   | buttons                     |
 | `METADATA`                  | metadata                    |
 | `RAW`                       | raw                         |
+| `MAPPED`                    | mapped                      |

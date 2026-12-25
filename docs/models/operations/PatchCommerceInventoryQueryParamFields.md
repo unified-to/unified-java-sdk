@@ -22,3 +22,4 @@ PatchCommerceInventoryQueryParamFields value = PatchCommerceInventoryQueryParamF
 | `AVAILABLE`       | available         |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

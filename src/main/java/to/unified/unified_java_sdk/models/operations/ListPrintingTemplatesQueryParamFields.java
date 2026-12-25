@@ -19,7 +19,8 @@ public enum ListPrintingTemplatesQueryParamFields {
     VARIANT_IDENTIFIERS("variant_identifiers"),
     PLACEMENTS("placements"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

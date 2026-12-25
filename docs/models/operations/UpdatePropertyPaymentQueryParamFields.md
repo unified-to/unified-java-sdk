@@ -30,3 +30,4 @@ UpdatePropertyPaymentQueryParamFields value = UpdatePropertyPaymentQueryParamFie
 | `NOTES`        | notes          |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

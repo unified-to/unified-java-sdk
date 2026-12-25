@@ -17,7 +17,8 @@ public enum ListComputeRegionsQueryParamFields {
     COUNTRY("country"),
     GPU_MODELS("gpu_models"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

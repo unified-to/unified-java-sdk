@@ -22,7 +22,8 @@ public enum ListPaymentPayoutsQueryParamFields {
     ACCOUNT_ID("account_id"),
     LINEITEMS("lineitems"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

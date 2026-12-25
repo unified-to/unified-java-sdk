@@ -42,7 +42,7 @@ public class Application {
                     .dimension(423d)
                     .embeddings("Venia tutis cernuus viscus officiis utilis porro utique.")
                     .encodingFormat(EncodingFormat.FLOAT)
-                    .id("323ec26f-1c2f-40b6-95fe-b514022c3cc4")
+                    .id("a7209be3-d115-41bf-88a4-9a9e05f54794")
                     .maxTokens(223d)
                     .tokensUsed(836d)
                     .type("classification")

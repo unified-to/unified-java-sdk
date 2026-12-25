@@ -75,6 +75,13 @@ public class QmsAudit {
     @JsonProperty("lifecycle_state")
     private String lifecycleState;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private QmsAuditMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -176,6 +183,7 @@ public class QmsAudit {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("issue_ids") @Nullable List<String> issueIds,
             @JsonProperty("lifecycle_state") @Nullable String lifecycleState,
+            @JsonProperty("mapped") @Nullable QmsAuditMapped mapped,
             @JsonProperty("metadata") @Nullable List<QmsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("number") @Nullable String number,
@@ -199,6 +207,7 @@ public class QmsAudit {
         this.id = id;
         this.issueIds = issueIds;
         this.lifecycleState = lifecycleState;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.number = number;
@@ -224,7 +233,7 @@ public class QmsAudit {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -275,6 +284,13 @@ public class QmsAudit {
      */
     public Optional<String> lifecycleState() {
         return Optional.ofNullable(this.lifecycleState);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<QmsAuditMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<QmsMetadata>> metadata() {
@@ -432,6 +448,15 @@ public class QmsAudit {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public QmsAudit withMapped(@Nullable QmsAuditMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public QmsAudit withMetadata(@Nullable List<QmsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -564,6 +589,7 @@ public class QmsAudit {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.issueIds, other.issueIds) &&
             Utils.enhancedDeepEquals(this.lifecycleState, other.lifecycleState) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.number, other.number) &&
@@ -586,12 +612,12 @@ public class QmsAudit {
         return Utils.enhancedHash(
             closedAt, createdAt, description,
             endAt, fileIds, id,
-            issueIds, lifecycleState, metadata,
-            name, number, originalType,
-            raw, scheduledAt, scope,
-            standard, startAt, status,
-            supplierName, type, updatedAt,
-            url, userId);
+            issueIds, lifecycleState, mapped,
+            metadata, name, number,
+            originalType, raw, scheduledAt,
+            scope, standard, startAt,
+            status, supplierName, type,
+            updatedAt, url, userId);
     }
     
     @Override
@@ -605,6 +631,7 @@ public class QmsAudit {
                 "id", id,
                 "issueIds", issueIds,
                 "lifecycleState", lifecycleState,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "number", number,
@@ -640,6 +667,8 @@ public class QmsAudit {
         private List<String> issueIds;
 
         private String lifecycleState;
+
+        private QmsAuditMapped mapped;
 
         private List<QmsMetadata> metadata;
 
@@ -730,6 +759,14 @@ public class QmsAudit {
          */
         public Builder lifecycleState(@Nullable String lifecycleState) {
             this.lifecycleState = lifecycleState;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable QmsAuditMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -836,12 +873,12 @@ public class QmsAudit {
             return new QmsAudit(
                 closedAt, createdAt, description,
                 endAt, fileIds, id,
-                issueIds, lifecycleState, metadata,
-                name, number, originalType,
-                raw, scheduledAt, scope,
-                standard, startAt, status,
-                supplierName, type, updatedAt,
-                url, userId);
+                issueIds, lifecycleState, mapped,
+                metadata, name, number,
+                originalType, raw, scheduledAt,
+                scope, standard, startAt,
+                status, supplierName, type,
+                updatedAt, url, userId);
         }
 
     }

@@ -23,7 +23,8 @@ public enum GetUcFaxQueryParamFields {
     CURRENCY("currency"),
     ERROR_MESSAGE("error_message"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -41,6 +41,13 @@ public class AnalyticsProperty {
     @JsonProperty("industry")
     private String industry;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AnalyticsPropertyMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -81,6 +88,7 @@ public class AnalyticsProperty {
             @JsonProperty("currency") @Nullable String currency,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("industry") @Nullable String industry,
+            @JsonProperty("mapped") @Nullable AnalyticsPropertyMapped mapped,
             @JsonProperty("metadata") @Nullable List<AnalyticsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -91,6 +99,7 @@ public class AnalyticsProperty {
         this.currency = currency;
         this.id = id;
         this.industry = industry;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.parentId = parentId;
@@ -103,7 +112,7 @@ public class AnalyticsProperty {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -123,6 +132,13 @@ public class AnalyticsProperty {
 
     public Optional<String> industry() {
         return Optional.ofNullable(this.industry);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AnalyticsPropertyMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AnalyticsMetadata>> metadata() {
@@ -187,6 +203,15 @@ public class AnalyticsProperty {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AnalyticsProperty withMapped(@Nullable AnalyticsPropertyMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AnalyticsProperty withMetadata(@Nullable List<AnalyticsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -243,6 +268,7 @@ public class AnalyticsProperty {
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.industry, other.industry) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -255,9 +281,9 @@ public class AnalyticsProperty {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, currency, id,
-            industry, metadata, name,
-            parentId, raw, timezone,
-            updatedAt);
+            industry, mapped, metadata,
+            name, parentId, raw,
+            timezone, updatedAt);
     }
     
     @Override
@@ -267,6 +293,7 @@ public class AnalyticsProperty {
                 "currency", currency,
                 "id", id,
                 "industry", industry,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "parentId", parentId,
@@ -285,6 +312,8 @@ public class AnalyticsProperty {
         private String id;
 
         private String industry;
+
+        private AnalyticsPropertyMapped mapped;
 
         private List<AnalyticsMetadata> metadata;
 
@@ -322,6 +351,14 @@ public class AnalyticsProperty {
 
         public Builder industry(@Nullable String industry) {
             this.industry = industry;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AnalyticsPropertyMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -364,9 +401,9 @@ public class AnalyticsProperty {
         public AnalyticsProperty build() {
             return new AnalyticsProperty(
                 createdAt, currency, id,
-                industry, metadata, name,
-                parentId, raw, timezone,
-                updatedAt);
+                industry, mapped, metadata,
+                name, parentId, raw,
+                timezone, updatedAt);
         }
 
     }

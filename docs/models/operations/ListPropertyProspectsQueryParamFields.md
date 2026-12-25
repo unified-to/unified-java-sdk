@@ -34,3 +34,4 @@ ListPropertyProspectsQueryParamFields value = ListPropertyProspectsQueryParamFie
 | `NOTES`              | notes                |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

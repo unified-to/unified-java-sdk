@@ -62,6 +62,13 @@ public class UcRecording {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private UcRecordingMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("media")
@@ -127,6 +134,7 @@ public class UcRecording {
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("expires_at") @Nullable OffsetDateTime expiresAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable UcRecordingMapped mapped,
             @JsonProperty("media") @Nullable List<UcRecordingMedia> media,
             @JsonProperty("metadata") @Nullable List<UcMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -144,6 +152,7 @@ public class UcRecording {
         this.endAt = endAt;
         this.expiresAt = expiresAt;
         this.id = id;
+        this.mapped = mapped;
         this.media = media;
         this.metadata = metadata;
         this.raw = raw;
@@ -162,7 +171,7 @@ public class UcRecording {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<String> callId() {
@@ -203,6 +212,13 @@ public class UcRecording {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<UcRecordingMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<UcRecordingMedia>> media() {
@@ -313,6 +329,15 @@ public class UcRecording {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public UcRecording withMapped(@Nullable UcRecordingMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public UcRecording withMedia(@Nullable List<UcRecordingMedia> media) {
         this.media = media;
         return this;
@@ -399,6 +424,7 @@ public class UcRecording {
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.expiresAt, other.expiresAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.media, other.media) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -416,10 +442,10 @@ public class UcRecording {
         return Utils.enhancedHash(
             callId, contacts, conversationIdentifier,
             createdAt, endAt, expiresAt,
-            id, media, metadata,
-            raw, startAt, type,
-            updatedAt, userId, userName,
-            userPhone, webUrl);
+            id, mapped, media,
+            metadata, raw, startAt,
+            type, updatedAt, userId,
+            userName, userPhone, webUrl);
     }
     
     @Override
@@ -432,6 +458,7 @@ public class UcRecording {
                 "endAt", endAt,
                 "expiresAt", expiresAt,
                 "id", id,
+                "mapped", mapped,
                 "media", media,
                 "metadata", metadata,
                 "raw", raw,
@@ -460,6 +487,8 @@ public class UcRecording {
         private OffsetDateTime expiresAt;
 
         private String id;
+
+        private UcRecordingMapped mapped;
 
         private List<UcRecordingMedia> media;
 
@@ -532,6 +561,14 @@ public class UcRecording {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable UcRecordingMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder media(@Nullable List<UcRecordingMedia> media) {
             this.media = media;
             return this;
@@ -595,10 +632,10 @@ public class UcRecording {
             return new UcRecording(
                 callId, contacts, conversationIdentifier,
                 createdAt, endAt, expiresAt,
-                id, media, metadata,
-                raw, startAt, type,
-                updatedAt, userId, userName,
-                userPhone, webUrl);
+                id, mapped, media,
+                metadata, raw, startAt,
+                type, updatedAt, userId,
+                userName, userPhone, webUrl);
         }
 
     }

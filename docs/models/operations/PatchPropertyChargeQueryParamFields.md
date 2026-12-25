@@ -31,3 +31,4 @@ PatchPropertyChargeQueryParamFields value = PatchPropertyChargeQueryParamFields.
 | `IS_RECURRING`   | is_recurring     |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

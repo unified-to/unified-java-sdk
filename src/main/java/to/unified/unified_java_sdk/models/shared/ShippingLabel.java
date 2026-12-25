@@ -68,6 +68,13 @@ public class ShippingLabel {
     @JsonProperty("label_url")
     private String labelUrl;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ShippingLabelMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -131,6 +138,7 @@ public class ShippingLabel {
             @JsonProperty("label_cost_currency") @Nullable String labelCostCurrency,
             @JsonProperty("label_format") @Nullable LabelFormat labelFormat,
             @JsonProperty("label_url") @Nullable String labelUrl,
+            @JsonProperty("mapped") @Nullable ShippingLabelMapped mapped,
             @JsonProperty("metadata") @Nullable List<ShippingMetadata> metadata,
             @JsonProperty("rate_id") @Nullable String rateId,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -146,6 +154,7 @@ public class ShippingLabel {
         this.labelCostCurrency = labelCostCurrency;
         this.labelFormat = labelFormat;
         this.labelUrl = labelUrl;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.rateId = rateId;
         this.raw = raw;
@@ -161,7 +170,8 @@ public class ShippingLabel {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -208,6 +218,13 @@ public class ShippingLabel {
      */
     public Optional<String> labelUrl() {
         return Optional.ofNullable(this.labelUrl);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ShippingLabelMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<ShippingMetadata>> metadata() {
@@ -328,6 +345,15 @@ public class ShippingLabel {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ShippingLabel withMapped(@Nullable ShippingLabelMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public ShippingLabel withMetadata(@Nullable List<ShippingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -414,6 +440,7 @@ public class ShippingLabel {
             Utils.enhancedDeepEquals(this.labelCostCurrency, other.labelCostCurrency) &&
             Utils.enhancedDeepEquals(this.labelFormat, other.labelFormat) &&
             Utils.enhancedDeepEquals(this.labelUrl, other.labelUrl) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.rateId, other.rateId) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -429,9 +456,10 @@ public class ShippingLabel {
         return Utils.enhancedHash(
             createdAt, id, isVoided,
             labelCost, labelCostCurrency, labelFormat,
-            labelUrl, metadata, rateId,
-            raw, serviceCode, shipmentId,
-            status, trackingNumber, updatedAt);
+            labelUrl, mapped, metadata,
+            rateId, raw, serviceCode,
+            shipmentId, status, trackingNumber,
+            updatedAt);
     }
     
     @Override
@@ -444,6 +472,7 @@ public class ShippingLabel {
                 "labelCostCurrency", labelCostCurrency,
                 "labelFormat", labelFormat,
                 "labelUrl", labelUrl,
+                "mapped", mapped,
                 "metadata", metadata,
                 "rateId", rateId,
                 "raw", raw,
@@ -470,6 +499,8 @@ public class ShippingLabel {
         private LabelFormat labelFormat;
 
         private String labelUrl;
+
+        private ShippingLabelMapped mapped;
 
         private List<ShippingMetadata> metadata;
 
@@ -544,6 +575,14 @@ public class ShippingLabel {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ShippingLabelMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<ShippingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -609,9 +648,10 @@ public class ShippingLabel {
             return new ShippingLabel(
                 createdAt, id, isVoided,
                 labelCost, labelCostCurrency, labelFormat,
-                labelUrl, metadata, rateId,
-                raw, serviceCode, shipmentId,
-                status, trackingNumber, updatedAt);
+                labelUrl, mapped, metadata,
+                rateId, raw, serviceCode,
+                shipmentId, status, trackingNumber,
+                updatedAt);
         }
 
     }

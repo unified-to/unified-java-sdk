@@ -35,3 +35,4 @@ PatchPlmPartQueryParamFields value = PatchPlmPartQueryParamFields.ID;
 | `URL`               | url                 |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

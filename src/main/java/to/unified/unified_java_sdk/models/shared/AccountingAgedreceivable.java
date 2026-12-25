@@ -48,6 +48,13 @@ public class AccountingAgedreceivable {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingAgedreceivableMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -107,6 +114,7 @@ public class AccountingAgedreceivable {
             @JsonProperty("currency") @Nullable String currency,
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable AccountingAgedreceivableMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("organization_id") @Nullable String organizationId,
             @JsonProperty("periods") @Nullable List<AccountingAgedPeriod> periods,
@@ -120,6 +128,7 @@ public class AccountingAgedreceivable {
         this.currency = currency;
         this.endAt = endAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.organizationId = organizationId;
         this.periods = periods;
@@ -136,7 +145,7 @@ public class AccountingAgedreceivable {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -165,6 +174,13 @@ public class AccountingAgedreceivable {
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingAgedreceivableMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -256,6 +272,15 @@ public class AccountingAgedreceivable {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingAgedreceivable withMapped(@Nullable AccountingAgedreceivableMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingAgedreceivable withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -336,6 +361,7 @@ public class AccountingAgedreceivable {
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
             Utils.enhancedDeepEquals(this.periods, other.periods) &&
@@ -351,10 +377,10 @@ public class AccountingAgedreceivable {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, currency, endAt,
-            id, metadata, organizationId,
-            periods, raw, startAt,
-            totalAmount, totalCurrentAmount, totalOverdueAmount,
-            updatedAt);
+            id, mapped, metadata,
+            organizationId, periods, raw,
+            startAt, totalAmount, totalCurrentAmount,
+            totalOverdueAmount, updatedAt);
     }
     
     @Override
@@ -364,6 +390,7 @@ public class AccountingAgedreceivable {
                 "currency", currency,
                 "endAt", endAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "organizationId", organizationId,
                 "periods", periods,
@@ -385,6 +412,8 @@ public class AccountingAgedreceivable {
         private OffsetDateTime endAt;
 
         private String id;
+
+        private AccountingAgedreceivableMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -437,6 +466,14 @@ public class AccountingAgedreceivable {
          */
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingAgedreceivableMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -500,10 +537,10 @@ public class AccountingAgedreceivable {
         public AccountingAgedreceivable build() {
             return new AccountingAgedreceivable(
                 createdAt, currency, endAt,
-                id, metadata, organizationId,
-                periods, raw, startAt,
-                totalAmount, totalCurrentAmount, totalOverdueAmount,
-                updatedAt);
+                id, mapped, metadata,
+                organizationId, periods, raw,
+                startAt, totalAmount, totalCurrentAmount,
+                totalOverdueAmount, updatedAt);
         }
 
     }

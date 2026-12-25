@@ -24,3 +24,4 @@ ListDatastoreDatabasesQueryParamFields value = ListDatastoreDatabasesQueryParamF
 | `REGION`      | region        |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

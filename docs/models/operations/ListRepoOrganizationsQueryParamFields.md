@@ -23,3 +23,4 @@ ListRepoOrganizationsQueryParamFields value = ListRepoOrganizationsQueryParamFie
 | `USER_IDS`    | user_ids      |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

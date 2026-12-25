@@ -36,3 +36,4 @@ PatchMessagingMessageQueryParamFields value = PatchMessagingMessageQueryParamFie
 | `BUTTONS`                   | buttons                     |
 | `METADATA`                  | metadata                    |
 | `RAW`                       | raw                         |
+| `MAPPED`                    | mapped                      |

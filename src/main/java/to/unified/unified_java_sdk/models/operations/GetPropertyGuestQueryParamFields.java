@@ -24,7 +24,8 @@ public enum GetPropertyGuestQueryParamFields {
     IMAGE_URL("image_url"),
     NOTES("notes"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

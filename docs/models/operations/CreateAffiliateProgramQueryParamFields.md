@@ -29,3 +29,4 @@ CreateAffiliateProgramQueryParamFields value = CreateAffiliateProgramQueryParamF
 | `METRICS`         | metrics           |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

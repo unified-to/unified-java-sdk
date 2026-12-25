@@ -22,3 +22,4 @@ ListCalendarCalendarsQueryParamFields value = ListCalendarCalendarsQueryParamFie
 | `IS_PRIMARY`  | is_primary    |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

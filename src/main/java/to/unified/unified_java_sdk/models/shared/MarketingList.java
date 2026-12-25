@@ -65,6 +65,13 @@ public class MarketingList {
     @JsonProperty("language")
     private String language;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private MarketingListMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -139,6 +146,7 @@ public class MarketingList {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("language") @Nullable String language,
+            @JsonProperty("mapped") @Nullable MarketingListMapped mapped,
             @JsonProperty("metadata") @Nullable List<MarketingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -157,6 +165,7 @@ public class MarketingList {
         this.id = id;
         this.isActive = isActive;
         this.language = language;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -176,7 +185,8 @@ public class MarketingList {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<PropertyMarketingListAddress> address() {
@@ -214,6 +224,13 @@ public class MarketingList {
 
     public Optional<String> language() {
         return Optional.ofNullable(this.language);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<MarketingListMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<MarketingMetadata>> metadata() {
@@ -331,6 +348,15 @@ public class MarketingList {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public MarketingList withMapped(@Nullable MarketingListMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public MarketingList withMetadata(@Nullable List<MarketingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -429,6 +455,7 @@ public class MarketingList {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.language, other.language) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -447,10 +474,11 @@ public class MarketingList {
         return Utils.enhancedHash(
             address, createdAt, description,
             endAt, id, isActive,
-            language, metadata, name,
-            raw, senderCompany, senderEmail,
-            senderName, senderPhone, startAt,
-            subject, updatedAt, userId);
+            language, mapped, metadata,
+            name, raw, senderCompany,
+            senderEmail, senderName, senderPhone,
+            startAt, subject, updatedAt,
+            userId);
     }
     
     @Override
@@ -463,6 +491,7 @@ public class MarketingList {
                 "id", id,
                 "isActive", isActive,
                 "language", language,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -492,6 +521,8 @@ public class MarketingList {
         private Boolean isActive;
 
         private String language;
+
+        private MarketingListMapped mapped;
 
         private List<MarketingMetadata> metadata;
 
@@ -560,6 +591,14 @@ public class MarketingList {
 
         public Builder language(@Nullable String language) {
             this.language = language;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable MarketingListMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -637,10 +676,11 @@ public class MarketingList {
             return new MarketingList(
                 address, createdAt, description,
                 endAt, id, isActive,
-                language, metadata, name,
-                raw, senderCompany, senderEmail,
-                senderName, senderPhone, startAt,
-                subject, updatedAt, userId);
+                language, mapped, metadata,
+                name, raw, senderCompany,
+                senderEmail, senderName, senderPhone,
+                startAt, subject, updatedAt,
+                userId);
         }
 
     }

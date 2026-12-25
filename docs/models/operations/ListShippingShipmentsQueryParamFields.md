@@ -54,3 +54,4 @@ ListShippingShipmentsQueryParamFields value = ListShippingShipmentsQueryParamFie
 | `LINEITEMS`                   | lineitems                     |
 | `METADATA`                    | metadata                      |
 | `RAW`                         | raw                           |
+| `MAPPED`                      | mapped                        |

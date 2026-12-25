@@ -19,7 +19,8 @@ public enum GetPerformanceFeedbackQueryParamFields {
     TAGS("tags"),
     IS_VISIBLE("is_visible"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

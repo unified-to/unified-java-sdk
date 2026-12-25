@@ -18,7 +18,8 @@ public enum ListCalendarLocationsQueryParamFields {
     ADDRESS("address"),
     TIMEZONE("timezone"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

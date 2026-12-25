@@ -24,7 +24,8 @@ public enum ListHealthcareImmunizationsQueryParamFields {
     EXPIRES_AT("expires_at"),
     NOTES("notes"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -116,6 +116,13 @@ public class DmsVehiclesale {
     @JsonProperty("lead_id")
     private String leadId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private DmsVehiclesaleMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -255,6 +262,7 @@ public class DmsVehiclesale {
             @JsonProperty("front_gross_amount") @Nullable Double frontGrossAmount,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("lead_id") @Nullable String leadId,
+            @JsonProperty("mapped") @Nullable DmsVehiclesaleMapped mapped,
             @JsonProperty("metadata") @Nullable List<DmsMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("number") @Nullable String number,
@@ -288,6 +296,7 @@ public class DmsVehiclesale {
         this.frontGrossAmount = frontGrossAmount;
         this.id = id;
         this.leadId = leadId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.notes = notes;
         this.number = number;
@@ -320,7 +329,8 @@ public class DmsVehiclesale {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -410,6 +420,13 @@ public class DmsVehiclesale {
      */
     public Optional<String> leadId() {
         return Optional.ofNullable(this.leadId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<DmsVehiclesaleMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<DmsMetadata>> metadata() {
@@ -652,6 +669,15 @@ public class DmsVehiclesale {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public DmsVehiclesale withMapped(@Nullable DmsVehiclesaleMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public DmsVehiclesale withMetadata(@Nullable List<DmsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -832,6 +858,7 @@ public class DmsVehiclesale {
             Utils.enhancedDeepEquals(this.frontGrossAmount, other.frontGrossAmount) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.leadId, other.leadId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.number, other.number) &&
@@ -860,13 +887,14 @@ public class DmsVehiclesale {
             createdAt, currency, deliveredAt,
             downPaymentAmount, fees, finance,
             financeManagerUserIds, financeType, frontGrossAmount,
-            id, leadId, metadata,
-            notes, number, postedAt,
-            products, raw, rebateAmount,
-            salesManagerUserId, salespersonUserIds, soldAt,
-            source, status, taxAmount,
-            taxes, totalAmount, tradeIns,
-            type, updatedAt, vehicles);
+            id, leadId, mapped,
+            metadata, notes, number,
+            postedAt, products, raw,
+            rebateAmount, salesManagerUserId, salespersonUserIds,
+            soldAt, source, status,
+            taxAmount, taxes, totalAmount,
+            tradeIns, type, updatedAt,
+            vehicles);
     }
     
     @Override
@@ -886,6 +914,7 @@ public class DmsVehiclesale {
                 "frontGrossAmount", frontGrossAmount,
                 "id", id,
                 "leadId", leadId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "notes", notes,
                 "number", number,
@@ -937,6 +966,8 @@ public class DmsVehiclesale {
         private String id;
 
         private String leadId;
+
+        private DmsVehiclesaleMapped mapped;
 
         private List<DmsMetadata> metadata;
 
@@ -1083,6 +1114,14 @@ public class DmsVehiclesale {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable DmsVehiclesaleMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<DmsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1226,13 +1265,14 @@ public class DmsVehiclesale {
                 createdAt, currency, deliveredAt,
                 downPaymentAmount, fees, finance,
                 financeManagerUserIds, financeType, frontGrossAmount,
-                id, leadId, metadata,
-                notes, number, postedAt,
-                products, raw, rebateAmount,
-                salesManagerUserId, salespersonUserIds, soldAt,
-                source, status, taxAmount,
-                taxes, totalAmount, tradeIns,
-                type, updatedAt, vehicles);
+                id, leadId, mapped,
+                metadata, notes, number,
+                postedAt, products, raw,
+                rebateAmount, salesManagerUserId, salespersonUserIds,
+                soldAt, source, status,
+                taxAmount, taxes, totalAmount,
+                tradeIns, type, updatedAt,
+                vehicles);
         }
 
     }

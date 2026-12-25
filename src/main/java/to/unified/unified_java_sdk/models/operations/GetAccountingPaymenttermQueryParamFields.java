@@ -25,7 +25,8 @@ public enum GetAccountingPaymenttermQueryParamFields {
     DUE_NEXT_MONTH_DAYS("due_next_month_days"),
     ORGANIZATION_ID("organization_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

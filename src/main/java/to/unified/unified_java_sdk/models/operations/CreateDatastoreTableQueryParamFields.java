@@ -20,7 +20,8 @@ public enum CreateDatastoreTableQueryParamFields {
     WEB_URL("web_url"),
     PARENT_ID("parent_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

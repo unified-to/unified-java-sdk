@@ -42,6 +42,13 @@ public class DatastoreDatabase {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private DatastoreDatabaseMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -87,6 +94,7 @@ public class DatastoreDatabase {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable DatastoreDatabaseMapped mapped,
             @JsonProperty("metadata") @Nullable List<DatastoreMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("password") @Nullable String password,
@@ -98,6 +106,7 @@ public class DatastoreDatabase {
         this.description = description;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.password = password;
@@ -111,7 +120,7 @@ public class DatastoreDatabase {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -131,6 +140,13 @@ public class DatastoreDatabase {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<DatastoreDatabaseMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<DatastoreMetadata>> metadata() {
@@ -199,6 +215,15 @@ public class DatastoreDatabase {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public DatastoreDatabase withMapped(@Nullable DatastoreDatabaseMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public DatastoreDatabase withMetadata(@Nullable List<DatastoreMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -261,6 +286,7 @@ public class DatastoreDatabase {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.password, other.password) &&
@@ -274,9 +300,9 @@ public class DatastoreDatabase {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, description, id,
-            isActive, metadata, name,
-            password, raw, region,
-            updatedAt, webUrl);
+            isActive, mapped, metadata,
+            name, password, raw,
+            region, updatedAt, webUrl);
     }
     
     @Override
@@ -286,6 +312,7 @@ public class DatastoreDatabase {
                 "description", description,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "password", password,
@@ -305,6 +332,8 @@ public class DatastoreDatabase {
         private String id;
 
         private Boolean isActive;
+
+        private DatastoreDatabaseMapped mapped;
 
         private List<DatastoreMetadata> metadata;
 
@@ -344,6 +373,14 @@ public class DatastoreDatabase {
 
         public Builder isActive(@Nullable Boolean isActive) {
             this.isActive = isActive;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable DatastoreDatabaseMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -391,9 +428,9 @@ public class DatastoreDatabase {
         public DatastoreDatabase build() {
             return new DatastoreDatabase(
                 createdAt, description, id,
-                isActive, metadata, name,
-                password, raw, region,
-                updatedAt, webUrl);
+                isActive, mapped, metadata,
+                name, password, raw,
+                region, updatedAt, webUrl);
         }
 
     }

@@ -25,3 +25,4 @@ ListAdsOrganizationsQueryParamFields value = ListAdsOrganizationsQueryParamField
 | `MANAGERS`       | managers         |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

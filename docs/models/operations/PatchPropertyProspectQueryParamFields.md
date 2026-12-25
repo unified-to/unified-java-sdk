@@ -34,3 +34,4 @@ PatchPropertyProspectQueryParamFields value = PatchPropertyProspectQueryParamFie
 | `NOTES`              | notes                |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

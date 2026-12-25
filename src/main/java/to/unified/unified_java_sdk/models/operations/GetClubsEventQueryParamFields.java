@@ -34,7 +34,8 @@ public enum GetClubsEventQueryParamFields {
     IS_HOME("is_home"),
     URL("url"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

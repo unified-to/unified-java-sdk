@@ -20,7 +20,8 @@ public enum ListPerformanceCyclesQueryParamFields {
     END_AT("end_at"),
     DUE_AT("due_at"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

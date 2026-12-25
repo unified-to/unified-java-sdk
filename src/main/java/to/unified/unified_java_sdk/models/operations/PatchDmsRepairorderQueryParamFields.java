@@ -49,7 +49,8 @@ public enum PatchDmsRepairorderQueryParamFields {
     TOTALS("totals"),
     JOBS("jobs"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

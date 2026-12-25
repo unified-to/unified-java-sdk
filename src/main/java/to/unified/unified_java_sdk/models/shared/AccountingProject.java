@@ -143,6 +143,13 @@ public class AccountingProject {
     @JsonProperty("manager_user_id")
     private String managerUserId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingProjectMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -239,6 +246,7 @@ public class AccountingProject {
             @JsonProperty("is_billable") @Nullable Boolean isBillable,
             @JsonProperty("location_id") @Nullable String locationId,
             @JsonProperty("manager_user_id") @Nullable String managerUserId,
+            @JsonProperty("mapped") @Nullable AccountingProjectMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("minutes_logged") @Nullable Double minutesLogged,
             @JsonProperty("minutes_to_be_invoiced") @Nullable Double minutesToBeInvoiced,
@@ -273,6 +281,7 @@ public class AccountingProject {
         this.isBillable = isBillable;
         this.locationId = locationId;
         this.managerUserId = managerUserId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.minutesLogged = minutesLogged;
         this.minutesToBeInvoiced = minutesToBeInvoiced;
@@ -299,7 +308,7 @@ public class AccountingProject {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<Double> actualCostAmount() {
@@ -406,6 +415,13 @@ public class AccountingProject {
      */
     public Optional<String> managerUserId() {
         return Optional.ofNullable(this.managerUserId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingProjectMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -629,6 +645,15 @@ public class AccountingProject {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingProject withMapped(@Nullable AccountingProjectMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingProject withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -751,6 +776,7 @@ public class AccountingProject {
             Utils.enhancedDeepEquals(this.isBillable, other.isBillable) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
             Utils.enhancedDeepEquals(this.managerUserId, other.managerUserId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.minutesLogged, other.minutesLogged) &&
             Utils.enhancedDeepEquals(this.minutesToBeInvoiced, other.minutesToBeInvoiced) &&
@@ -775,11 +801,11 @@ public class AccountingProject {
             endedAt, estimateAmount, estimatedCostAmount,
             expenseAmount, id, invoicedAmount,
             isActive, isBillable, locationId,
-            managerUserId, metadata, minutesLogged,
-            minutesToBeInvoiced, name, organizationId,
-            parentId, percentComplete, raw,
-            startedAt, status, toBeInvoicedAmount,
-            updatedAt);
+            managerUserId, mapped, metadata,
+            minutesLogged, minutesToBeInvoiced, name,
+            organizationId, parentId, percentComplete,
+            raw, startedAt, status,
+            toBeInvoicedAmount, updatedAt);
     }
     
     @Override
@@ -807,6 +833,7 @@ public class AccountingProject {
                 "isBillable", isBillable,
                 "locationId", locationId,
                 "managerUserId", managerUserId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "minutesLogged", minutesLogged,
                 "minutesToBeInvoiced", minutesToBeInvoiced,
@@ -867,6 +894,8 @@ public class AccountingProject {
         private String locationId;
 
         private String managerUserId;
+
+        private AccountingProjectMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -1024,6 +1053,14 @@ public class AccountingProject {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingProjectMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1111,11 +1148,11 @@ public class AccountingProject {
                 endedAt, estimateAmount, estimatedCostAmount,
                 expenseAmount, id, invoicedAmount,
                 isActive, isBillable, locationId,
-                managerUserId, metadata, minutesLogged,
-                minutesToBeInvoiced, name, organizationId,
-                parentId, percentComplete, raw,
-                startedAt, status, toBeInvoicedAmount,
-                updatedAt);
+                managerUserId, mapped, metadata,
+                minutesLogged, minutesToBeInvoiced, name,
+                organizationId, parentId, percentComplete,
+                raw, startedAt, status,
+                toBeInvoicedAmount, updatedAt);
         }
 
     }

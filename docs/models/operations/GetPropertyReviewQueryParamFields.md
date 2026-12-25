@@ -31,3 +31,4 @@ GetPropertyReviewQueryParamFields value = GetPropertyReviewQueryParamFields.ID;
 | `IS_PUBLIC`        | is_public          |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

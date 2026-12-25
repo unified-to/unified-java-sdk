@@ -36,3 +36,4 @@ UpdateMessagingMessageQueryParamFields value = UpdateMessagingMessageQueryParamF
 | `BUTTONS`                   | buttons                     |
 | `METADATA`                  | metadata                    |
 | `RAW`                       | raw                         |
+| `MAPPED`                    | mapped                      |

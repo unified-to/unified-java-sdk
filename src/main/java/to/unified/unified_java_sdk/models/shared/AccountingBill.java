@@ -122,6 +122,13 @@ public class AccountingBill {
     @JsonProperty("lineitems")
     private List<AccountingLineitem> lineitems;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingBillMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -298,6 +305,7 @@ public class AccountingBill {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("issued_at") @Nullable OffsetDateTime issuedAt,
             @JsonProperty("lineitems") @Nullable List<AccountingLineitem> lineitems,
+            @JsonProperty("mapped") @Nullable AccountingBillMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -340,6 +348,7 @@ public class AccountingBill {
         this.id = id;
         this.issuedAt = issuedAt;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.notes = notes;
         this.organizationId = organizationId;
@@ -382,7 +391,8 @@ public class AccountingBill {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<List<AccountingAttachment>> attachments() {
@@ -477,6 +487,13 @@ public class AccountingBill {
      */
     public Optional<List<AccountingLineitem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingBillMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -755,6 +772,15 @@ public class AccountingBill {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingBill withMapped(@Nullable AccountingBillMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingBill withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -978,6 +1004,7 @@ public class AccountingBill {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.issuedAt, other.issuedAt) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -1014,15 +1041,16 @@ public class AccountingBill {
             createdAt, currency, deliveredAt,
             discountAmount, dueAt, exchangeRate,
             extendedNotes, id, issuedAt,
-            lineitems, metadata, notes,
-            organizationId, paidAmount, paidAt,
-            paymentCollectionMethod, paymentTerms, payments,
-            paymenttermId, postedAt, projectId,
-            purchaseorderIds, raw, refundAmount,
-            refundReason, refundedAt, send,
-            serviceEndAt, serviceStartAt, status,
-            subTotalAmount, taxAmount, term,
-            totalAmount, updatedAt, url);
+            lineitems, mapped, metadata,
+            notes, organizationId, paidAmount,
+            paidAt, paymentCollectionMethod, paymentTerms,
+            payments, paymenttermId, postedAt,
+            projectId, purchaseorderIds, raw,
+            refundAmount, refundReason, refundedAt,
+            send, serviceEndAt, serviceStartAt,
+            status, subTotalAmount, taxAmount,
+            term, totalAmount, updatedAt,
+            url);
     }
     
     @Override
@@ -1044,6 +1072,7 @@ public class AccountingBill {
                 "id", id,
                 "issuedAt", issuedAt,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "metadata", metadata,
                 "notes", notes,
                 "organizationId", organizationId,
@@ -1106,6 +1135,8 @@ public class AccountingBill {
         private OffsetDateTime issuedAt;
 
         private List<AccountingLineitem> lineitems;
+
+        private AccountingBillMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -1270,6 +1301,14 @@ public class AccountingBill {
          */
         public Builder lineitems(@Nullable List<AccountingLineitem> lineitems) {
             this.lineitems = lineitems;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingBillMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -1451,15 +1490,16 @@ public class AccountingBill {
                 createdAt, currency, deliveredAt,
                 discountAmount, dueAt, exchangeRate,
                 extendedNotes, id, issuedAt,
-                lineitems, metadata, notes,
-                organizationId, paidAmount, paidAt,
-                paymentCollectionMethod, paymentTerms, payments,
-                paymenttermId, postedAt, projectId,
-                purchaseorderIds, raw, refundAmount,
-                refundReason, refundedAt, send,
-                serviceEndAt, serviceStartAt, status,
-                subTotalAmount, taxAmount, term,
-                totalAmount, updatedAt, url);
+                lineitems, mapped, metadata,
+                notes, organizationId, paidAmount,
+                paidAt, paymentCollectionMethod, paymentTerms,
+                payments, paymenttermId, postedAt,
+                projectId, purchaseorderIds, raw,
+                refundAmount, refundReason, refundedAt,
+                send, serviceEndAt, serviceStartAt,
+                status, subTotalAmount, taxAmount,
+                term, totalAmount, updatedAt,
+                url);
         }
 
     }

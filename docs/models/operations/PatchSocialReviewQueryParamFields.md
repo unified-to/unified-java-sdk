@@ -27,3 +27,4 @@ PatchSocialReviewQueryParamFields value = PatchSocialReviewQueryParamFields.ID;
 | `URL`               | url                 |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

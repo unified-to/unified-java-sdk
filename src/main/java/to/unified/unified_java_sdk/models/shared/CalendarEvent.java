@@ -86,6 +86,13 @@ public class CalendarEvent {
     private String location;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CalendarEventMapped mapped;
+
+    /**
      * pointer to Legal Matter
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -184,6 +191,7 @@ public class CalendarEvent {
             @JsonProperty("is_free") @Nullable Boolean isFree,
             @JsonProperty("is_private") @Nullable Boolean isPrivate,
             @JsonProperty("location") @Nullable String location,
+            @JsonProperty("mapped") @Nullable CalendarEventMapped mapped,
             @JsonProperty("matter_id") @Nullable String matterId,
             @JsonProperty("metadata") @Nullable List<CalendarMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
@@ -211,6 +219,7 @@ public class CalendarEvent {
         this.isFree = isFree;
         this.isPrivate = isPrivate;
         this.location = location;
+        this.mapped = mapped;
         this.matterId = matterId;
         this.metadata = metadata;
         this.notes = notes;
@@ -237,7 +246,8 @@ public class CalendarEvent {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<List<CalendarAttachment>> attachments() {
@@ -295,6 +305,13 @@ public class CalendarEvent {
 
     public Optional<String> location() {
         return Optional.ofNullable(this.location);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CalendarEventMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -459,6 +476,15 @@ public class CalendarEvent {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CalendarEvent withMapped(@Nullable CalendarEventMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * pointer to Legal Matter
      */
     public CalendarEvent withMatterId(@Nullable String matterId) {
@@ -585,6 +611,7 @@ public class CalendarEvent {
             Utils.enhancedDeepEquals(this.isFree, other.isFree) &&
             Utils.enhancedDeepEquals(this.isPrivate, other.isPrivate) &&
             Utils.enhancedDeepEquals(this.location, other.location) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.matterId, other.matterId) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -609,11 +636,12 @@ public class CalendarEvent {
             conference, createdAt, endAt,
             hasConference, id, isAllDay,
             isFree, isPrivate, location,
-            matterId, metadata, notes,
-            organizer, raw, recurrence,
-            recurringEventId, rooms, sendNotifications,
-            startAt, status, subject,
-            timezone, updatedAt, webUrl);
+            mapped, matterId, metadata,
+            notes, organizer, raw,
+            recurrence, recurringEventId, rooms,
+            sendNotifications, startAt, status,
+            subject, timezone, updatedAt,
+            webUrl);
     }
     
     @Override
@@ -631,6 +659,7 @@ public class CalendarEvent {
                 "isFree", isFree,
                 "isPrivate", isPrivate,
                 "location", location,
+                "mapped", mapped,
                 "matterId", matterId,
                 "metadata", metadata,
                 "notes", notes,
@@ -674,6 +703,8 @@ public class CalendarEvent {
         private Boolean isPrivate;
 
         private String location;
+
+        private CalendarEventMapped mapped;
 
         private String matterId;
 
@@ -779,6 +810,14 @@ public class CalendarEvent {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CalendarEventMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * pointer to Legal Matter
          */
         public Builder matterId(@Nullable String matterId) {
@@ -874,11 +913,12 @@ public class CalendarEvent {
                 conference, createdAt, endAt,
                 hasConference, id, isAllDay,
                 isFree, isPrivate, location,
-                matterId, metadata, notes,
-                organizer, raw, recurrence,
-                recurringEventId, rooms, sendNotifications,
-                startAt, status, subject,
-                timezone, updatedAt, webUrl);
+                mapped, matterId, metadata,
+                notes, organizer, raw,
+                recurrence, recurringEventId, rooms,
+                sendNotifications, startAt, status,
+                subject, timezone, updatedAt,
+                webUrl);
         }
 
     }

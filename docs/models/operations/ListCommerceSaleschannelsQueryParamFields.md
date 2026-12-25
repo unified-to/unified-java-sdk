@@ -22,3 +22,4 @@ ListCommerceSaleschannelsQueryParamFields value = ListCommerceSaleschannelsQuery
 | `COLLECTIONS` | collections   |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

@@ -28,7 +28,8 @@ public enum PatchHrisBenefitQueryParamFields {
     RETIREMENT_PLAN_TYPE("retirement_plan_type"),
     EMPLOYER_CONTRIBUTION_CATEGORY("employer_contribution_category"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

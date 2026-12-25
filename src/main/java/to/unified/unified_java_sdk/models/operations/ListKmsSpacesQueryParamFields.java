@@ -19,7 +19,8 @@ public enum ListKmsSpacesQueryParamFields {
     USER_ID("user_id"),
     PARENT_PAGE_ID("parent_page_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

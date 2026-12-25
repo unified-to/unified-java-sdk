@@ -18,7 +18,8 @@ public enum ListComputeEnvvarsQueryParamFields {
     ENVIRONMENTS("environments"),
     IS_SECRET("is_secret"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -42,6 +42,7 @@ public enum GetAdsGroupQueryParamFields {
     CREATIVE_SELECTION("creative_selection"),
     METADATA("metadata"),
     RAW("raw"),
+    MAPPED("mapped"),
     DELIVERY_TYPE("delivery_type"),
     PRIORITY("priority"),
     COST_TYPE("cost_type"),

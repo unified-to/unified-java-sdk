@@ -90,6 +90,13 @@ public class AssessmentPackage {
     private List<String> integrationTypes;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AssessmentPackageMapped mapped;
+
+    /**
      * Maximum possible score if this assessment returns a score
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -168,6 +175,7 @@ public class AssessmentPackage {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("info_url") @Nullable String infoUrl,
             @JsonProperty("integration_types") @Nullable List<String> integrationTypes,
+            @JsonProperty("mapped") @Nullable AssessmentPackageMapped mapped,
             @JsonProperty("max_score") @Nullable Double maxScore,
             @JsonProperty("metadata") @Nullable List<AssessmentMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -188,6 +196,7 @@ public class AssessmentPackage {
         this.id = id;
         this.infoUrl = infoUrl;
         this.integrationTypes = integrationTypes;
+        this.mapped = mapped;
         this.maxScore = maxScore;
         this.metadata = metadata;
         this.name = name;
@@ -209,8 +218,8 @@ public class AssessmentPackage {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, type,
-            null, null);
+            null, null, null,
+            type, null, null);
     }
 
     /**
@@ -274,6 +283,13 @@ public class AssessmentPackage {
      */
     public Optional<List<String>> integrationTypes() {
         return Optional.ofNullable(this.integrationTypes);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AssessmentPackageMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -428,6 +444,15 @@ public class AssessmentPackage {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AssessmentPackage withMapped(@Nullable AssessmentPackageMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Maximum possible score if this assessment returns a score
      */
     public AssessmentPackage withMaxScore(@Nullable Double maxScore) {
@@ -533,6 +558,7 @@ public class AssessmentPackage {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.infoUrl, other.infoUrl) &&
             Utils.enhancedDeepEquals(this.integrationTypes, other.integrationTypes) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maxScore, other.maxScore) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -552,10 +578,10 @@ public class AssessmentPackage {
             aliases, connectionId, createdAt,
             description, hasRedirectUrl, hasTargetUrl,
             id, infoUrl, integrationTypes,
-            maxScore, metadata, name,
-            needsIpAddress, parameters, raw,
-            regions, tags, type,
-            updatedAt, workspaceId);
+            mapped, maxScore, metadata,
+            name, needsIpAddress, parameters,
+            raw, regions, tags,
+            type, updatedAt, workspaceId);
     }
     
     @Override
@@ -570,6 +596,7 @@ public class AssessmentPackage {
                 "id", id,
                 "infoUrl", infoUrl,
                 "integrationTypes", integrationTypes,
+                "mapped", mapped,
                 "maxScore", maxScore,
                 "metadata", metadata,
                 "name", name,
@@ -603,6 +630,8 @@ public class AssessmentPackage {
         private String infoUrl;
 
         private List<String> integrationTypes;
+
+        private AssessmentPackageMapped mapped;
 
         private Double maxScore;
 
@@ -703,6 +732,14 @@ public class AssessmentPackage {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AssessmentPackageMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * Maximum possible score if this assessment returns a score
          */
         public Builder maxScore(@Nullable Double maxScore) {
@@ -783,10 +820,10 @@ public class AssessmentPackage {
                 aliases, connectionId, createdAt,
                 description, hasRedirectUrl, hasTargetUrl,
                 id, infoUrl, integrationTypes,
-                maxScore, metadata, name,
-                needsIpAddress, parameters, raw,
-                regions, tags, type,
-                updatedAt, workspaceId);
+                mapped, maxScore, metadata,
+                name, needsIpAddress, parameters,
+                raw, regions, tags,
+                type, updatedAt, workspaceId);
         }
 
     }

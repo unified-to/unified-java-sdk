@@ -30,7 +30,8 @@ public enum ListHrisDeductionsQueryParamFields {
     GARNISHMENT_TYPE("garnishment_type"),
     LOAN_IDENTIFIER("loan_identifier"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

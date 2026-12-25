@@ -20,7 +20,8 @@ public enum GetCalendarLinkQueryParamFields {
     PRICE_AMOUNT("price_amount"),
     PRICE_CURRENCY("price_currency"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

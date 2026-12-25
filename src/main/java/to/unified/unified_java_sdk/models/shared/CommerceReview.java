@@ -105,6 +105,13 @@ public class CommerceReview {
     private String locationId;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CommerceReviewMapped mapped;
+
+    /**
      * Photosvideos attached to the review
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -179,6 +186,7 @@ public class CommerceReview {
             @JsonProperty("item_id") @Nullable String itemId,
             @JsonProperty("item_variant_id") @Nullable String itemVariantId,
             @JsonProperty("location_id") @Nullable String locationId,
+            @JsonProperty("mapped") @Nullable CommerceReviewMapped mapped,
             @JsonProperty("media") @Nullable List<CommerceItemMedia> media,
             @JsonProperty("metadata") @Nullable List<CommerceMetadata> metadata,
             @JsonProperty("rating") @Nullable Double rating,
@@ -204,6 +212,7 @@ public class CommerceReview {
         this.itemId = itemId;
         this.itemVariantId = itemVariantId;
         this.locationId = locationId;
+        this.mapped = mapped;
         this.media = media;
         this.metadata = metadata;
         this.rating = rating;
@@ -225,7 +234,7 @@ public class CommerceReview {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<String> authorAvatarUrl() {
@@ -298,6 +307,13 @@ public class CommerceReview {
      */
     public Optional<String> locationId() {
         return Optional.ofNullable(this.locationId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CommerceReviewMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -460,6 +476,15 @@ public class CommerceReview {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CommerceReview withMapped(@Nullable CommerceReviewMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Photosvideos attached to the review
      */
     public CommerceReview withMedia(@Nullable List<CommerceItemMedia> media) {
@@ -556,6 +581,7 @@ public class CommerceReview {
             Utils.enhancedDeepEquals(this.itemId, other.itemId) &&
             Utils.enhancedDeepEquals(this.itemVariantId, other.itemVariantId) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.media, other.media) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.rating, other.rating) &&
@@ -576,10 +602,10 @@ public class CommerceReview {
             createdAt, helpfulVotes, id,
             isFeatured, isPublic, isVerified,
             itemId, itemVariantId, locationId,
-            media, metadata, rating,
-            raw, status, title,
-            unhelpfulVotes, updatedAt, url,
-            verifiedPurchase);
+            mapped, media, metadata,
+            rating, raw, status,
+            title, unhelpfulVotes, updatedAt,
+            url, verifiedPurchase);
     }
     
     @Override
@@ -600,6 +626,7 @@ public class CommerceReview {
                 "itemId", itemId,
                 "itemVariantId", itemVariantId,
                 "locationId", locationId,
+                "mapped", mapped,
                 "media", media,
                 "metadata", metadata,
                 "rating", rating,
@@ -644,6 +671,8 @@ public class CommerceReview {
         private String itemVariantId;
 
         private String locationId;
+
+        private CommerceReviewMapped mapped;
 
         private List<CommerceItemMedia> media;
 
@@ -757,6 +786,14 @@ public class CommerceReview {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CommerceReviewMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * Photosvideos attached to the review
          */
         public Builder media(@Nullable List<CommerceItemMedia> media) {
@@ -825,10 +862,10 @@ public class CommerceReview {
                 createdAt, helpfulVotes, id,
                 isFeatured, isPublic, isVerified,
                 itemId, itemVariantId, locationId,
-                media, metadata, rating,
-                raw, status, title,
-                unhelpfulVotes, updatedAt, url,
-                verifiedPurchase);
+                mapped, media, metadata,
+                rating, raw, status,
+                title, unhelpfulVotes, updatedAt,
+                url, verifiedPurchase);
         }
 
     }

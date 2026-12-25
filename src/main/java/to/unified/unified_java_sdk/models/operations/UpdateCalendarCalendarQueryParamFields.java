@@ -17,7 +17,8 @@ public enum UpdateCalendarCalendarQueryParamFields {
     TIMEZONE("timezone"),
     IS_PRIMARY("is_primary"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

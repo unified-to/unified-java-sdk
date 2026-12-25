@@ -41,6 +41,13 @@ public class ComputeDomain {
     @JsonProperty("is_primary")
     private Boolean isPrimary;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ComputeDomainMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -93,6 +100,7 @@ public class ComputeDomain {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_primary") @Nullable Boolean isPrimary,
+            @JsonProperty("mapped") @Nullable ComputeDomainMapped mapped,
             @JsonProperty("metadata") @Nullable List<ComputeMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -103,6 +111,7 @@ public class ComputeDomain {
         this.createdAt = createdAt;
         this.id = id;
         this.isPrimary = isPrimary;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -116,7 +125,7 @@ public class ComputeDomain {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -138,6 +147,13 @@ public class ComputeDomain {
      */
     public Optional<Boolean> isPrimary() {
         return Optional.ofNullable(this.isPrimary);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ComputeDomainMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<ComputeMetadata>> metadata() {
@@ -218,6 +234,15 @@ public class ComputeDomain {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ComputeDomain withMapped(@Nullable ComputeDomainMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public ComputeDomain withMetadata(@Nullable List<ComputeMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -291,6 +316,7 @@ public class ComputeDomain {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isPrimary, other.isPrimary) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -304,9 +330,9 @@ public class ComputeDomain {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, id, isPrimary,
-            metadata, name, raw,
-            redirectUrl, serviceId, status,
-            updatedAt);
+            mapped, metadata, name,
+            raw, redirectUrl, serviceId,
+            status, updatedAt);
     }
     
     @Override
@@ -315,6 +341,7 @@ public class ComputeDomain {
                 "createdAt", createdAt,
                 "id", id,
                 "isPrimary", isPrimary,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -332,6 +359,8 @@ public class ComputeDomain {
         private String id;
 
         private Boolean isPrimary;
+
+        private ComputeDomainMapped mapped;
 
         private List<ComputeMetadata> metadata;
 
@@ -372,6 +401,14 @@ public class ComputeDomain {
          */
         public Builder isPrimary(@Nullable Boolean isPrimary) {
             this.isPrimary = isPrimary;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ComputeDomainMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -431,9 +468,9 @@ public class ComputeDomain {
         public ComputeDomain build() {
             return new ComputeDomain(
                 createdAt, id, isPrimary,
-                metadata, name, raw,
-                redirectUrl, serviceId, status,
-                updatedAt);
+                mapped, metadata, name,
+                raw, redirectUrl, serviceId,
+                status, updatedAt);
         }
 
     }

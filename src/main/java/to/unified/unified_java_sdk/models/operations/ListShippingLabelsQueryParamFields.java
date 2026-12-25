@@ -23,7 +23,8 @@ public enum ListShippingLabelsQueryParamFields {
     RATE_ID("rate_id"),
     SERVICE_CODE("service_code"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

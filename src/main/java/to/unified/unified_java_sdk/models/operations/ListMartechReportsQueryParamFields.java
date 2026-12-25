@@ -37,7 +37,8 @@ public enum ListMartechReportsQueryParamFields {
     HUMAN_UNIQUE_OPENS("human_unique_opens"),
     HUMAN_OPEN_RATE("human_open_rate"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

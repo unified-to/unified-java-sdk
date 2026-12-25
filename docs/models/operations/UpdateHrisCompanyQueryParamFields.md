@@ -21,3 +21,4 @@ UpdateHrisCompanyQueryParamFields value = UpdateHrisCompanyQueryParamFields.ID;
 | `ADDRESS`    | address      |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

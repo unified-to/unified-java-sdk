@@ -76,6 +76,13 @@ public class GenaiTask {
     private Double linesDeleted;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private GenaiTaskMapped mapped;
+
+    /**
      * The conversation between the user and the coding agent.
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -190,6 +197,7 @@ public class GenaiTask {
             @JsonProperty("instructions") @Nullable String instructions,
             @JsonProperty("lines_added") @Nullable Double linesAdded,
             @JsonProperty("lines_deleted") @Nullable Double linesDeleted,
+            @JsonProperty("mapped") @Nullable GenaiTaskMapped mapped,
             @JsonProperty("messages") @Nullable List<GenaiContent> messages,
             @JsonProperty("model_id") @Nullable String modelId,
             @JsonProperty("name") @Nullable String name,
@@ -215,6 +223,7 @@ public class GenaiTask {
         this.instructions = instructions;
         this.linesAdded = linesAdded;
         this.linesDeleted = linesDeleted;
+        this.mapped = mapped;
         this.messages = messages;
         this.modelId = modelId;
         this.name = name;
@@ -242,7 +251,7 @@ public class GenaiTask {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -294,6 +303,13 @@ public class GenaiTask {
 
     public Optional<Double> linesDeleted() {
         return Optional.ofNullable(this.linesDeleted);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<GenaiTaskMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -471,6 +487,15 @@ public class GenaiTask {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public GenaiTask withMapped(@Nullable GenaiTaskMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * The conversation between the user and the coding agent.
      */
     public GenaiTask withMessages(@Nullable List<GenaiContent> messages) {
@@ -621,6 +646,7 @@ public class GenaiTask {
             Utils.enhancedDeepEquals(this.instructions, other.instructions) &&
             Utils.enhancedDeepEquals(this.linesAdded, other.linesAdded) &&
             Utils.enhancedDeepEquals(this.linesDeleted, other.linesDeleted) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.messages, other.messages) &&
             Utils.enhancedDeepEquals(this.modelId, other.modelId) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -645,12 +671,12 @@ public class GenaiTask {
             agentId, completedAt, createdAt,
             error, filesChanged, id,
             instructions, linesAdded, linesDeleted,
-            messages, modelId, name,
-            organizationId, pullrequestUrl, raw,
-            repoUrl, sourceBranchIdentifier, startedAt,
-            status, summary, targetBranchIdentifier,
-            tokensUsed, updatedAt, userId,
-            webUrl);
+            mapped, messages, modelId,
+            name, organizationId, pullrequestUrl,
+            raw, repoUrl, sourceBranchIdentifier,
+            startedAt, status, summary,
+            targetBranchIdentifier, tokensUsed, updatedAt,
+            userId, webUrl);
     }
     
     @Override
@@ -665,6 +691,7 @@ public class GenaiTask {
                 "instructions", instructions,
                 "linesAdded", linesAdded,
                 "linesDeleted", linesDeleted,
+                "mapped", mapped,
                 "messages", messages,
                 "modelId", modelId,
                 "name", name,
@@ -703,6 +730,8 @@ public class GenaiTask {
         private Double linesAdded;
 
         private Double linesDeleted;
+
+        private GenaiTaskMapped mapped;
 
         private List<GenaiContent> messages;
 
@@ -797,6 +826,14 @@ public class GenaiTask {
 
         public Builder linesDeleted(@Nullable Double linesDeleted) {
             this.linesDeleted = linesDeleted;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable GenaiTaskMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -921,12 +958,12 @@ public class GenaiTask {
                 agentId, completedAt, createdAt,
                 error, filesChanged, id,
                 instructions, linesAdded, linesDeleted,
-                messages, modelId, name,
-                organizationId, pullrequestUrl, raw,
-                repoUrl, sourceBranchIdentifier, startedAt,
-                status, summary, targetBranchIdentifier,
-                tokensUsed, updatedAt, userId,
-                webUrl);
+                mapped, messages, modelId,
+                name, organizationId, pullrequestUrl,
+                raw, repoUrl, sourceBranchIdentifier,
+                startedAt, status, summary,
+                targetBranchIdentifier, tokensUsed, updatedAt,
+                userId, webUrl);
         }
 
     }

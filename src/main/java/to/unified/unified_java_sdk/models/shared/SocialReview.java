@@ -62,6 +62,13 @@ public class SocialReview {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private SocialReviewMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -124,6 +131,7 @@ public class SocialReview {
             @JsonProperty("content") @Nullable String content,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable SocialReviewMapped mapped,
             @JsonProperty("metadata") @Nullable List<SocialMetadata> metadata,
             @JsonProperty("profile_id") @Nullable String profileId,
             @JsonProperty("rating") @Nullable Double rating,
@@ -138,6 +146,7 @@ public class SocialReview {
         this.content = content;
         this.createdAt = createdAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.profileId = profileId;
         this.rating = rating;
@@ -153,7 +162,7 @@ public class SocialReview {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -196,6 +205,13 @@ public class SocialReview {
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<SocialReviewMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<SocialMetadata>> metadata() {
@@ -310,6 +326,15 @@ public class SocialReview {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public SocialReview withMapped(@Nullable SocialReviewMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public SocialReview withMetadata(@Nullable List<SocialMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -395,6 +420,7 @@ public class SocialReview {
             Utils.enhancedDeepEquals(this.content, other.content) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.profileId, other.profileId) &&
             Utils.enhancedDeepEquals(this.rating, other.rating) &&
@@ -410,9 +436,9 @@ public class SocialReview {
         return Utils.enhancedHash(
             authorAvatarUrl, authorLocation, authorName,
             content, createdAt, id,
-            metadata, profileId, rating,
-            raw, reply, title,
-            updatedAt, url);
+            mapped, metadata, profileId,
+            rating, raw, reply,
+            title, updatedAt, url);
     }
     
     @Override
@@ -424,6 +450,7 @@ public class SocialReview {
                 "content", content,
                 "createdAt", createdAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "profileId", profileId,
                 "rating", rating,
@@ -448,6 +475,8 @@ public class SocialReview {
         private OffsetDateTime createdAt;
 
         private String id;
+
+        private SocialReviewMapped mapped;
 
         private List<SocialMetadata> metadata;
 
@@ -517,6 +546,14 @@ public class SocialReview {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable SocialReviewMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<SocialMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -582,9 +619,9 @@ public class SocialReview {
             return new SocialReview(
                 authorAvatarUrl, authorLocation, authorName,
                 content, createdAt, id,
-                metadata, profileId, rating,
-                raw, reply, title,
-                updatedAt, url);
+                mapped, metadata, profileId,
+                rating, raw, reply,
+                title, updatedAt, url);
         }
 
     }

@@ -22,4 +22,5 @@ CreateTicketingNoteQueryParamFields value = CreateTicketingNoteQueryParamFields.
 | `USER_ID`     | user_id       |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |
 | `IS_PRIVATE`  | is_private    |

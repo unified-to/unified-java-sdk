@@ -20,7 +20,8 @@ public enum GetAccountingTrialbalanceQueryParamFields {
     TOTAL_CREDIT_AMOUNT("total_credit_amount"),
     SUB_ITEMS("sub_items"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -34,3 +34,4 @@ CreatePropertyProspectQueryParamFields value = CreatePropertyProspectQueryParamF
 | `NOTES`              | notes                |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

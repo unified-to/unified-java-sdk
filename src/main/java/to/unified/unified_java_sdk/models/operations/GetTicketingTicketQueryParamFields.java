@@ -28,7 +28,8 @@ public enum GetTicketingTicketQueryParamFields {
     DUE_AT("due_at"),
     METADATA("metadata"),
     ORIGINAL_STATUS("original_status"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

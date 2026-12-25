@@ -30,3 +30,4 @@ GetHealthcareAllergyQueryParamFields value = GetHealthcareAllergyQueryParamField
 | `NOTES`           | notes             |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

@@ -28,7 +28,8 @@ public enum PatchDmsOpcodeQueryParamFields {
     IS_ACTIVE("is_active"),
     PARTS("parts"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

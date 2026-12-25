@@ -28,7 +28,8 @@ public enum CreateDmsAppointmentQueryParamFields {
     NOTES("notes"),
     SERVICES("services"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

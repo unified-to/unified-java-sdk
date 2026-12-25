@@ -22,4 +22,5 @@ ListTicketingCustomersQueryParamFields value = ListTicketingCustomersQueryParamF
 | `TAGS`               | tags                 |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |
 | `UNIFIED_PERSON_IDS` | __unified_person_ids |

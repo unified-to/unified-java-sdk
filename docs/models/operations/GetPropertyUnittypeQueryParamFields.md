@@ -34,3 +34,4 @@ GetPropertyUnittypeQueryParamFields value = GetPropertyUnittypeQueryParamFields.
 | `AMENITIES`               | amenities                 |
 | `METADATA`                | metadata                  |
 | `RAW`                     | raw                       |
+| `MAPPED`                  | mapped                    |

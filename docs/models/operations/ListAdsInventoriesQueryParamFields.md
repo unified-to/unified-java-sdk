@@ -23,3 +23,4 @@ ListAdsInventoriesQueryParamFields value = ListAdsInventoriesQueryParamFields.ID
 | `SIZES`      | sizes        |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

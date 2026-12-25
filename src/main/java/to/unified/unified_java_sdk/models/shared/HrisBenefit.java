@@ -107,6 +107,13 @@ public class HrisBenefit {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisBenefitMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -165,6 +172,7 @@ public class HrisBenefit {
             @JsonProperty("frequency") @Nullable HrisBenefitFrequency frequency,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable HrisBenefitMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -185,6 +193,7 @@ public class HrisBenefit {
         this.frequency = frequency;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -201,7 +210,7 @@ public class HrisBenefit {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -279,6 +288,13 @@ public class HrisBenefit {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisBenefitMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -429,6 +445,15 @@ public class HrisBenefit {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisBenefit withMapped(@Nullable HrisBenefitMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisBenefit withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -506,6 +531,7 @@ public class HrisBenefit {
             Utils.enhancedDeepEquals(this.frequency, other.frequency) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -522,9 +548,9 @@ public class HrisBenefit {
             createdAt, currency, description,
             employerContributionAmount, employerContributionCategory, employerContributionMaxAmount,
             employerContributionType, frequency, id,
-            isActive, metadata, name,
-            raw, retirementPlanType, tax,
-            type, updatedAt);
+            isActive, mapped, metadata,
+            name, raw, retirementPlanType,
+            tax, type, updatedAt);
     }
     
     @Override
@@ -543,6 +569,7 @@ public class HrisBenefit {
                 "frequency", frequency,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -580,6 +607,8 @@ public class HrisBenefit {
         private String id;
 
         private Boolean isActive;
+
+        private HrisBenefitMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -689,6 +718,14 @@ public class HrisBenefit {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisBenefitMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<HrisMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -742,9 +779,9 @@ public class HrisBenefit {
                 createdAt, currency, description,
                 employerContributionAmount, employerContributionCategory, employerContributionMaxAmount,
                 employerContributionType, frequency, id,
-                isActive, metadata, name,
-                raw, retirementPlanType, tax,
-                type, updatedAt);
+                isActive, mapped, metadata,
+                name, raw, retirementPlanType,
+                tax, type, updatedAt);
         }
 
     }

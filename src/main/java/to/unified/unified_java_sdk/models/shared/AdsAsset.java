@@ -123,6 +123,13 @@ public class AdsAsset {
     @JsonProperty("language")
     private String language;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AdsAssetMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -281,6 +288,7 @@ public class AdsAsset {
             @JsonProperty("is_organization_level") @Nullable Boolean isOrganizationLevel,
             @JsonProperty("is_promotion_up_to") @Nullable Boolean isPromotionUpTo,
             @JsonProperty("language") @Nullable String language,
+            @JsonProperty("mapped") @Nullable AdsAssetMapped mapped,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("mime_type") @Nullable String mimeType,
             @JsonProperty("name") @Nullable String name,
@@ -319,6 +327,7 @@ public class AdsAsset {
         this.isOrganizationLevel = isOrganizationLevel;
         this.isPromotionUpTo = isPromotionUpTo;
         this.language = language;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.mimeType = mimeType;
         this.name = name;
@@ -357,7 +366,7 @@ public class AdsAsset {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -458,6 +467,13 @@ public class AdsAsset {
      */
     public Optional<String> language() {
         return Optional.ofNullable(this.language);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AdsAssetMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -725,6 +741,15 @@ public class AdsAsset {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AdsAsset withMapped(@Nullable AdsAssetMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AdsAsset withMetadata(@Nullable List<AdsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -926,6 +951,7 @@ public class AdsAsset {
             Utils.enhancedDeepEquals(this.isOrganizationLevel, other.isOrganizationLevel) &&
             Utils.enhancedDeepEquals(this.isPromotionUpTo, other.isPromotionUpTo) &&
             Utils.enhancedDeepEquals(this.language, other.language) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.mimeType, other.mimeType) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -959,14 +985,14 @@ public class AdsAsset {
             endAt, fileSize, finalUrl,
             groupIds, height, id,
             isOrganizationLevel, isPromotionUpTo, language,
-            metadata, mimeType, name,
-            organizationId, priceOfferings, priceQualifier,
-            priceType, promotionCode, promotionDiscountAmount,
-            promotionMinOrderAmount, promotionOccasion, promotionPercentOff,
-            promotionTarget, raw, snippetHeader,
-            snippetValues, startAt, telephone,
-            text, type, updatedAt,
-            url, width);
+            mapped, metadata, mimeType,
+            name, organizationId, priceOfferings,
+            priceQualifier, priceType, promotionCode,
+            promotionDiscountAmount, promotionMinOrderAmount, promotionOccasion,
+            promotionPercentOff, promotionTarget, raw,
+            snippetHeader, snippetValues, startAt,
+            telephone, text, type,
+            updatedAt, url, width);
     }
     
     @Override
@@ -987,6 +1013,7 @@ public class AdsAsset {
                 "isOrganizationLevel", isOrganizationLevel,
                 "isPromotionUpTo", isPromotionUpTo,
                 "language", language,
+                "mapped", mapped,
                 "metadata", metadata,
                 "mimeType", mimeType,
                 "name", name,
@@ -1044,6 +1071,8 @@ public class AdsAsset {
         private Boolean isPromotionUpTo;
 
         private String language;
+
+        private AdsAssetMapped mapped;
 
         private List<AdsMetadata> metadata;
 
@@ -1210,6 +1239,14 @@ public class AdsAsset {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AdsAssetMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AdsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1370,14 +1407,14 @@ public class AdsAsset {
                 endAt, fileSize, finalUrl,
                 groupIds, height, id,
                 isOrganizationLevel, isPromotionUpTo, language,
-                metadata, mimeType, name,
-                organizationId, priceOfferings, priceQualifier,
-                priceType, promotionCode, promotionDiscountAmount,
-                promotionMinOrderAmount, promotionOccasion, promotionPercentOff,
-                promotionTarget, raw, snippetHeader,
-                snippetValues, startAt, telephone,
-                text, type, updatedAt,
-                url, width);
+                mapped, metadata, mimeType,
+                name, organizationId, priceOfferings,
+                priceQualifier, priceType, promotionCode,
+                promotionDiscountAmount, promotionMinOrderAmount, promotionOccasion,
+                promotionPercentOff, promotionTarget, raw,
+                snippetHeader, snippetValues, startAt,
+                telephone, text, type,
+                updatedAt, url, width);
         }
 
     }

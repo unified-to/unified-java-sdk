@@ -55,6 +55,13 @@ public class HealthcareAllergy {
     private String id;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HealthcareAllergyMapped mapped;
+
+    /**
      * Custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -145,6 +152,7 @@ public class HealthcareAllergy {
             @JsonProperty("criticality") @Nullable HealthcareAllergyCriticality criticality,
             @JsonProperty("encounter_id") @Nullable String encounterId,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable HealthcareAllergyMapped mapped,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("notes") @Nullable String notes,
@@ -162,6 +170,7 @@ public class HealthcareAllergy {
         this.criticality = criticality;
         this.encounterId = encounterId;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.notes = notes;
@@ -182,7 +191,7 @@ public class HealthcareAllergy {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -218,6 +227,13 @@ public class HealthcareAllergy {
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HealthcareAllergyMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -355,6 +371,15 @@ public class HealthcareAllergy {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HealthcareAllergy withMapped(@Nullable HealthcareAllergyMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Custom field values
      */
     public HealthcareAllergy withMetadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -477,6 +502,7 @@ public class HealthcareAllergy {
             Utils.enhancedDeepEquals(this.criticality, other.criticality) &&
             Utils.enhancedDeepEquals(this.encounterId, other.encounterId) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -495,11 +521,11 @@ public class HealthcareAllergy {
     public int hashCode() {
         return Utils.enhancedHash(
             codes, createdAt, criticality,
-            encounterId, id, metadata,
-            name, notes, onsetAt,
-            patientId, practitionerId, raw,
-            reactions, recordedAt, status,
-            type, updatedAt);
+            encounterId, id, mapped,
+            metadata, name, notes,
+            onsetAt, patientId, practitionerId,
+            raw, reactions, recordedAt,
+            status, type, updatedAt);
     }
     
     @Override
@@ -510,6 +536,7 @@ public class HealthcareAllergy {
                 "criticality", criticality,
                 "encounterId", encounterId,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "notes", notes,
@@ -536,6 +563,8 @@ public class HealthcareAllergy {
         private String encounterId;
 
         private String id;
+
+        private HealthcareAllergyMapped mapped;
 
         private List<HealthcareMetadata> metadata;
 
@@ -602,6 +631,14 @@ public class HealthcareAllergy {
          */
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HealthcareAllergyMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -704,11 +741,11 @@ public class HealthcareAllergy {
         public HealthcareAllergy build() {
             return new HealthcareAllergy(
                 codes, createdAt, criticality,
-                encounterId, id, metadata,
-                name, notes, onsetAt,
-                patientId, practitionerId, raw,
-                reactions, recordedAt, status,
-                type, updatedAt);
+                encounterId, id, mapped,
+                metadata, name, notes,
+                onsetAt, patientId, practitionerId,
+                raw, reactions, recordedAt,
+                status, type, updatedAt);
         }
 
     }

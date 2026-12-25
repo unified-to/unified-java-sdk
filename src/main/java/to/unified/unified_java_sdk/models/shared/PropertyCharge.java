@@ -85,6 +85,13 @@ public class PropertyCharge {
     private String leaseId;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyChargeMapped mapped;
+
+    /**
      * custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -158,6 +165,7 @@ public class PropertyCharge {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_recurring") @Nullable Boolean isRecurring,
             @JsonProperty("lease_id") @Nullable String leaseId,
+            @JsonProperty("mapped") @Nullable PropertyChargeMapped mapped,
             @JsonProperty("metadata") @Nullable List<PropertyMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("posted_at") @Nullable OffsetDateTime postedAt,
@@ -176,6 +184,7 @@ public class PropertyCharge {
         this.id = id;
         this.isRecurring = isRecurring;
         this.leaseId = leaseId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.postedAt = postedAt;
@@ -193,7 +202,8 @@ public class PropertyCharge {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -257,6 +267,13 @@ public class PropertyCharge {
      */
     public Optional<String> leaseId() {
         return Optional.ofNullable(this.leaseId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyChargeMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -409,6 +426,15 @@ public class PropertyCharge {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyCharge withMapped(@Nullable PropertyChargeMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * custom field values
      */
     public PropertyCharge withMetadata(@Nullable List<PropertyMetadata> metadata) {
@@ -508,6 +534,7 @@ public class PropertyCharge {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isRecurring, other.isRecurring) &&
             Utils.enhancedDeepEquals(this.leaseId, other.leaseId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.postedAt, other.postedAt) &&
@@ -525,9 +552,10 @@ public class PropertyCharge {
             balanceAmount, buildingId, createdAt,
             currency, description, dueAt,
             id, isRecurring, leaseId,
-            metadata, name, postedAt,
-            raw, residentId, totalAmount,
-            type, unitId, updatedAt);
+            mapped, metadata, name,
+            postedAt, raw, residentId,
+            totalAmount, type, unitId,
+            updatedAt);
     }
     
     @Override
@@ -542,6 +570,7 @@ public class PropertyCharge {
                 "id", id,
                 "isRecurring", isRecurring,
                 "leaseId", leaseId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "postedAt", postedAt,
@@ -573,6 +602,8 @@ public class PropertyCharge {
         private Boolean isRecurring;
 
         private String leaseId;
+
+        private PropertyChargeMapped mapped;
 
         private List<PropertyMetadata> metadata;
 
@@ -669,6 +700,14 @@ public class PropertyCharge {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyChargeMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * custom field values
          */
         public Builder metadata(@Nullable List<PropertyMetadata> metadata) {
@@ -745,9 +784,10 @@ public class PropertyCharge {
                 balanceAmount, buildingId, createdAt,
                 currency, description, dueAt,
                 id, isRecurring, leaseId,
-                metadata, name, postedAt,
-                raw, residentId, totalAmount,
-                type, unitId, updatedAt);
+                mapped, metadata, name,
+                postedAt, raw, residentId,
+                totalAmount, type, unitId,
+                updatedAt);
         }
 
     }

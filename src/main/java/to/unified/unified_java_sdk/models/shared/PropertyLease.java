@@ -78,6 +78,13 @@ public class PropertyLease {
     private Boolean isMonthToMonth;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyLeaseMapped mapped;
+
+    /**
      * custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -178,6 +185,7 @@ public class PropertyLease {
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_month_to_month") @Nullable Boolean isMonthToMonth,
+            @JsonProperty("mapped") @Nullable PropertyLeaseMapped mapped,
             @JsonProperty("metadata") @Nullable List<PropertyMetadata> metadata,
             @JsonProperty("move_in_at") @Nullable OffsetDateTime moveInAt,
             @JsonProperty("move_out_at") @Nullable OffsetDateTime moveOutAt,
@@ -199,6 +207,7 @@ public class PropertyLease {
         this.endAt = endAt;
         this.id = id;
         this.isMonthToMonth = isMonthToMonth;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.moveInAt = moveInAt;
         this.moveOutAt = moveOutAt;
@@ -221,7 +230,8 @@ public class PropertyLease {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -278,6 +288,13 @@ public class PropertyLease {
      */
     public Optional<Boolean> isMonthToMonth() {
         return Optional.ofNullable(this.isMonthToMonth);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyLeaseMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -449,6 +466,15 @@ public class PropertyLease {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyLease withMapped(@Nullable PropertyLeaseMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * custom field values
      */
     public PropertyLease withMetadata(@Nullable List<PropertyMetadata> metadata) {
@@ -583,6 +609,7 @@ public class PropertyLease {
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isMonthToMonth, other.isMonthToMonth) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.moveInAt, other.moveInAt) &&
             Utils.enhancedDeepEquals(this.moveOutAt, other.moveOutAt) &&
@@ -603,11 +630,12 @@ public class PropertyLease {
         return Utils.enhancedHash(
             balanceAmount, buildingId, createdAt,
             currency, depositAmount, endAt,
-            id, isMonthToMonth, metadata,
-            moveInAt, moveOutAt, notes,
-            noticeAt, raw, rentAmount,
-            residentIds, signedAt, startAt,
-            status, unitId, updatedAt);
+            id, isMonthToMonth, mapped,
+            metadata, moveInAt, moveOutAt,
+            notes, noticeAt, raw,
+            rentAmount, residentIds, signedAt,
+            startAt, status, unitId,
+            updatedAt);
     }
     
     @Override
@@ -621,6 +649,7 @@ public class PropertyLease {
                 "endAt", endAt,
                 "id", id,
                 "isMonthToMonth", isMonthToMonth,
+                "mapped", mapped,
                 "metadata", metadata,
                 "moveInAt", moveInAt,
                 "moveOutAt", moveOutAt,
@@ -654,6 +683,8 @@ public class PropertyLease {
         private String id;
 
         private Boolean isMonthToMonth;
+
+        private PropertyLeaseMapped mapped;
 
         private List<PropertyMetadata> metadata;
 
@@ -746,6 +777,14 @@ public class PropertyLease {
          */
         public Builder isMonthToMonth(@Nullable Boolean isMonthToMonth) {
             this.isMonthToMonth = isMonthToMonth;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyLeaseMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -857,11 +896,12 @@ public class PropertyLease {
             return new PropertyLease(
                 balanceAmount, buildingId, createdAt,
                 currency, depositAmount, endAt,
-                id, isMonthToMonth, metadata,
-                moveInAt, moveOutAt, notes,
-                noticeAt, raw, rentAmount,
-                residentIds, signedAt, startAt,
-                status, unitId, updatedAt);
+                id, isMonthToMonth, mapped,
+                metadata, moveInAt, moveOutAt,
+                notes, noticeAt, raw,
+                rentAmount, residentIds, signedAt,
+                startAt, status, unitId,
+                updatedAt);
         }
 
     }

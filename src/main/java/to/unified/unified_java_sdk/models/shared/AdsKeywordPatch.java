@@ -80,6 +80,13 @@ public class AdsKeywordPatch {
     @JsonProperty("is_negative")
     private Boolean isNegative;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AdsKeywordPatchMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("match_type")
@@ -135,6 +142,7 @@ public class AdsKeywordPatch {
             @JsonProperty("group_id") @Nullable String groupId,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_negative") @Nullable Boolean isNegative,
+            @JsonProperty("mapped") @Nullable AdsKeywordPatchMapped mapped,
             @JsonProperty("match_type") @Nullable AdsKeywordPatchMatchType matchType,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -152,6 +160,7 @@ public class AdsKeywordPatch {
         this.groupId = groupId;
         this.id = id;
         this.isNegative = isNegative;
+        this.mapped = mapped;
         this.matchType = matchType;
         this.metadata = metadata;
         this.organizationId = organizationId;
@@ -168,7 +177,7 @@ public class AdsKeywordPatch {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<AdsKeywordPatchApprovalStatus> approvalStatus() {
@@ -220,6 +229,13 @@ public class AdsKeywordPatch {
 
     public Optional<Boolean> isNegative() {
         return Optional.ofNullable(this.isNegative);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AdsKeywordPatchMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<AdsKeywordPatchMatchType> matchType() {
@@ -334,6 +350,15 @@ public class AdsKeywordPatch {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AdsKeywordPatch withMapped(@Nullable AdsKeywordPatchMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AdsKeywordPatch withMatchType(@Nullable AdsKeywordPatchMatchType matchType) {
         this.matchType = matchType;
         return this;
@@ -407,6 +432,7 @@ public class AdsKeywordPatch {
             Utils.enhancedDeepEquals(this.groupId, other.groupId) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isNegative, other.isNegative) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.matchType, other.matchType) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -423,9 +449,9 @@ public class AdsKeywordPatch {
             approvalStatus, bidAmount, campaignId,
             createdAt, effectiveStatus, finalUrl,
             groupId, id, isNegative,
-            matchType, metadata, organizationId,
-            qualityScore, raw, status,
-            text, updatedAt);
+            mapped, matchType, metadata,
+            organizationId, qualityScore, raw,
+            status, text, updatedAt);
     }
     
     @Override
@@ -440,6 +466,7 @@ public class AdsKeywordPatch {
                 "groupId", groupId,
                 "id", id,
                 "isNegative", isNegative,
+                "mapped", mapped,
                 "matchType", matchType,
                 "metadata", metadata,
                 "organizationId", organizationId,
@@ -470,6 +497,8 @@ public class AdsKeywordPatch {
         private String id;
 
         private Boolean isNegative;
+
+        private AdsKeywordPatchMapped mapped;
 
         private AdsKeywordPatchMatchType matchType;
 
@@ -551,6 +580,14 @@ public class AdsKeywordPatch {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AdsKeywordPatchMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder matchType(@Nullable AdsKeywordPatchMatchType matchType) {
             this.matchType = matchType;
             return this;
@@ -602,9 +639,9 @@ public class AdsKeywordPatch {
                 approvalStatus, bidAmount, campaignId,
                 createdAt, effectiveStatus, finalUrl,
                 groupId, id, isNegative,
-                matchType, metadata, organizationId,
-                qualityScore, raw, status,
-                text, updatedAt);
+                mapped, matchType, metadata,
+                organizationId, qualityScore, raw,
+                status, text, updatedAt);
         }
 
     }

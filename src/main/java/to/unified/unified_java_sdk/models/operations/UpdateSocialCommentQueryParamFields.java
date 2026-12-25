@@ -24,7 +24,8 @@ public enum UpdateSocialCommentQueryParamFields {
     IS_DELETED("is_deleted"),
     IS_FROM_PROFILE("is_from_profile"),
     METRICS("metrics"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

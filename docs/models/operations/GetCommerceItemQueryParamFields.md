@@ -43,3 +43,4 @@ GetCommerceItemQueryParamFields value = GetCommerceItemQueryParamFields.ID;
 | `LOCATION_ID`        | location_id          |
 | `DURATION`           | duration             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

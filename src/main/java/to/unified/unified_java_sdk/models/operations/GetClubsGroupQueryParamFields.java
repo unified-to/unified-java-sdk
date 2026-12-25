@@ -31,7 +31,8 @@ public enum GetClubsGroupQueryParamFields {
     COVER_IMAGE_URL("cover_image_url"),
     ACTIVITY_TYPES("activity_types"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -24,3 +24,4 @@ UpdateKmsSpaceQueryParamFields value = UpdateKmsSpaceQueryParamFields.ID;
 | `PARENT_PAGE_ID` | parent_page_id   |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

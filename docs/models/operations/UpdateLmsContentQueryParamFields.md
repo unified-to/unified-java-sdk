@@ -38,3 +38,4 @@ UpdateLmsContentQueryParamFields value = UpdateLmsContentQueryParamFields.ID;
 | `PUBLISHED_AT`       | published_at         |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

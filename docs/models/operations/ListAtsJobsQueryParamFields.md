@@ -44,3 +44,4 @@ ListAtsJobsQueryParamFields value = ListAtsJobsQueryParamFields.ID;
 | `SUMMARY`                  | summary                    |
 | `FEES`                     | fees                       |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

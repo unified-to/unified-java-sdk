@@ -34,3 +34,4 @@ GetPropertyLeaseQueryParamFields value = GetPropertyLeaseQueryParamFields.ID;
 | `NOTES`             | notes               |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

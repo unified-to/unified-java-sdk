@@ -55,7 +55,7 @@ public class Value {
         return new Value(TypedObject.of(value, JsonShape.DEFAULT, new TypeReference<>(){}));
     }
 
-    public static Value of(List<AccountingMetadata5> value) {
+    public static Value of(List<AccountingMetadataSchemas5> value) {
         Utils.checkNotNull(value, "value");
         return new Value(TypedObject.of(value, JsonShape.DEFAULT, new TypeReference<>(){}));
     }
@@ -67,7 +67,7 @@ public class Value {
      * <li>{@code java.lang.String}</li>
      * <li>{@code double}</li>
      * <li>{@code boolean}</li>
-     * <li>{@code java.util.List<to.unified.unified_java_sdk.models.shared.AccountingMetadata5>}</li>
+     * <li>{@code java.util.List<to.unified.unified_java_sdk.models.shared.AccountingMetadataSchemas5>}</li>
      * </ul>
      * 
      * <p>Use {@code instanceof} to determine what type is returned. For example:
@@ -111,7 +111,7 @@ public class Value {
                   TypeReferenceWithShape.of(new TypeReference<String>() {}, JsonShape.DEFAULT),
                   TypeReferenceWithShape.of(new TypeReference<Double>() {}, JsonShape.DEFAULT),
                   TypeReferenceWithShape.of(new TypeReference<Boolean>() {}, JsonShape.DEFAULT),
-                  TypeReferenceWithShape.of(new TypeReference<List<AccountingMetadata5>>() {}, JsonShape.DEFAULT));
+                  TypeReferenceWithShape.of(new TypeReference<List<AccountingMetadataSchemas5>>() {}, JsonShape.DEFAULT));
         }
     }
     

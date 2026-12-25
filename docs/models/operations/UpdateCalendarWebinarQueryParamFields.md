@@ -48,3 +48,4 @@ UpdateCalendarWebinarQueryParamFields value = UpdateCalendarWebinarQueryParamFie
 | `HAS_RECORDING`       | has_recording         |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

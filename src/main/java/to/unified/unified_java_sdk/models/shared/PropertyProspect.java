@@ -84,6 +84,13 @@ public class PropertyProspect {
     private String lastName;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyProspectMapped mapped;
+
+    /**
      * the maximum monthly rent
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -178,6 +185,7 @@ public class PropertyProspect {
             @JsonProperty("first_name") @Nullable String firstName,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("last_name") @Nullable String lastName,
+            @JsonProperty("mapped") @Nullable PropertyProspectMapped mapped,
             @JsonProperty("max_rent_amount") @Nullable Double maxRentAmount,
             @JsonProperty("metadata") @Nullable List<PropertyMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -199,6 +207,7 @@ public class PropertyProspect {
         this.firstName = firstName;
         this.id = id;
         this.lastName = lastName;
+        this.mapped = mapped;
         this.maxRentAmount = maxRentAmount;
         this.metadata = metadata;
         this.name = name;
@@ -220,7 +229,8 @@ public class PropertyProspect {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -284,6 +294,13 @@ public class PropertyProspect {
      */
     public Optional<String> lastName() {
         return Optional.ofNullable(this.lastName);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyProspectMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -457,6 +474,15 @@ public class PropertyProspect {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyProspect withMapped(@Nullable PropertyProspectMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * the maximum monthly rent
      */
     public PropertyProspect withMaxRentAmount(@Nullable Double maxRentAmount) {
@@ -583,6 +609,7 @@ public class PropertyProspect {
             Utils.enhancedDeepEquals(this.firstName, other.firstName) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maxRentAmount, other.maxRentAmount) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -603,10 +630,11 @@ public class PropertyProspect {
             bedrooms, buildingId, createdAt,
             currency, desiredMoveInAt, emails,
             firstName, id, lastName,
-            maxRentAmount, metadata, name,
-            notes, raw, source,
-            status, telephones, unitIds,
-            unittypeIds, updatedAt, userId);
+            mapped, maxRentAmount, metadata,
+            name, notes, raw,
+            source, status, telephones,
+            unitIds, unittypeIds, updatedAt,
+            userId);
     }
     
     @Override
@@ -621,6 +649,7 @@ public class PropertyProspect {
                 "firstName", firstName,
                 "id", id,
                 "lastName", lastName,
+                "mapped", mapped,
                 "maxRentAmount", maxRentAmount,
                 "metadata", metadata,
                 "name", name,
@@ -655,6 +684,8 @@ public class PropertyProspect {
         private String id;
 
         private String lastName;
+
+        private PropertyProspectMapped mapped;
 
         private Double maxRentAmount;
 
@@ -753,6 +784,14 @@ public class PropertyProspect {
          */
         public Builder lastName(@Nullable String lastName) {
             this.lastName = lastName;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyProspectMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -857,10 +896,11 @@ public class PropertyProspect {
                 bedrooms, buildingId, createdAt,
                 currency, desiredMoveInAt, emails,
                 firstName, id, lastName,
-                maxRentAmount, metadata, name,
-                notes, raw, source,
-                status, telephones, unitIds,
-                unittypeIds, updatedAt, userId);
+                mapped, maxRentAmount, metadata,
+                name, notes, raw,
+                source, status, telephones,
+                unitIds, unittypeIds, updatedAt,
+                userId);
         }
 
     }

@@ -39,7 +39,8 @@ public enum PatchAtsJobQueryParamFields {
     INDUSTRY("industry"),
     SUMMARY("summary"),
     FEES("fees"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

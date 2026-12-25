@@ -29,3 +29,4 @@ ListHealthcareImmunizationsQueryParamFields value = ListHealthcareImmunizationsQ
 | `NOTES`           | notes             |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

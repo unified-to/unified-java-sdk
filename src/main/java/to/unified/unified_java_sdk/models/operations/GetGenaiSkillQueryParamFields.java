@@ -15,7 +15,8 @@ public enum GetGenaiSkillQueryParamFields {
     NAME("name"),
     DESCRIPTION("description"),
     VERSION("version"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

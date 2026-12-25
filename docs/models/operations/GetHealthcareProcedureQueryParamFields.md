@@ -31,3 +31,4 @@ GetHealthcareProcedureQueryParamFields value = GetHealthcareProcedureQueryParamF
 | `NOTES`            | notes              |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

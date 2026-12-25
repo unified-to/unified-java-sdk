@@ -25,7 +25,8 @@ public enum ListHrisJobsQueryParamFields {
     COMPENSATION("compensation"),
     METADATA("metadata"),
     JOB_LEVEL("job_level"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

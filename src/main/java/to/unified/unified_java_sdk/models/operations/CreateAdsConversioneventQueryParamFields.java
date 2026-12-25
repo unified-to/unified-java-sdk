@@ -44,7 +44,8 @@ public enum CreateAdsConversioneventQueryParamFields {
     AD_USER_DATA_CONSENT("ad_user_data_consent"),
     AD_PERSONALIZATION_CONSENT("ad_personalization_consent"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

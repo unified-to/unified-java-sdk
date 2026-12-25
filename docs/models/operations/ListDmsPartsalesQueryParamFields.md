@@ -38,3 +38,4 @@ ListDmsPartsalesQueryParamFields value = ListDmsPartsalesQueryParamFields.ID;
 | `LINES`                 | lines                   |
 | `METADATA`              | metadata                |
 | `RAW`                   | raw                     |
+| `MAPPED`                | mapped                  |

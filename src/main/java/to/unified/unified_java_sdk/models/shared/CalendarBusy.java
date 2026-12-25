@@ -36,6 +36,13 @@ public class CalendarBusy {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CalendarBusyMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -62,6 +69,7 @@ public class CalendarBusy {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("end_at") @Nonnull OffsetDateTime endAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable CalendarBusyMapped mapped,
             @JsonProperty("metadata") @Nullable List<CalendarMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("start_at") @Nonnull OffsetDateTime startAt,
@@ -70,6 +78,7 @@ public class CalendarBusy {
         this.endAt = Optional.ofNullable(endAt)
             .orElseThrow(() -> new IllegalArgumentException("endAt cannot be null"));
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.startAt = Optional.ofNullable(startAt)
@@ -81,8 +90,8 @@ public class CalendarBusy {
             @Nonnull OffsetDateTime endAt,
             @Nonnull OffsetDateTime startAt) {
         this(null, endAt, null,
-            null, null, startAt,
-            null);
+            null, null, null,
+            startAt, null);
     }
 
     public Optional<String> description() {
@@ -98,6 +107,13 @@ public class CalendarBusy {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CalendarBusyMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CalendarMetadata>> metadata() {
@@ -145,6 +161,15 @@ public class CalendarBusy {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CalendarBusy withMapped(@Nullable CalendarBusyMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CalendarBusy withMetadata(@Nullable List<CalendarMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -185,6 +210,7 @@ public class CalendarBusy {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.startAt, other.startAt) &&
@@ -195,8 +221,8 @@ public class CalendarBusy {
     public int hashCode() {
         return Utils.enhancedHash(
             description, endAt, id,
-            metadata, raw, startAt,
-            timezone);
+            mapped, metadata, raw,
+            startAt, timezone);
     }
     
     @Override
@@ -205,6 +231,7 @@ public class CalendarBusy {
                 "description", description,
                 "endAt", endAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "startAt", startAt,
@@ -219,6 +246,8 @@ public class CalendarBusy {
         private OffsetDateTime endAt;
 
         private String id;
+
+        private CalendarBusyMapped mapped;
 
         private List<CalendarMetadata> metadata;
 
@@ -250,6 +279,14 @@ public class CalendarBusy {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CalendarBusyMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<CalendarMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -276,8 +313,8 @@ public class CalendarBusy {
         public CalendarBusy build() {
             return new CalendarBusy(
                 description, endAt, id,
-                metadata, raw, startAt,
-                timezone);
+                mapped, metadata, raw,
+                startAt, timezone);
         }
 
     }

@@ -25,7 +25,8 @@ public enum ListHealthcareAllergiesQueryParamFields {
     RECORDED_AT("recorded_at"),
     NOTES("notes"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -39,6 +39,13 @@ public class VerificationRequest {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private VerificationRequestMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -192,6 +199,7 @@ public class VerificationRequest {
             @JsonProperty("candidate_id") @Nullable String candidateId,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable VerificationRequestMapped mapped,
             @JsonProperty("metadata") @Nullable List<VerificationMetadata> metadata,
             @JsonProperty("package_id") @Nullable String packageId,
             @JsonProperty("parameters") @Nullable List<VerificationParameterInput> parameters,
@@ -218,6 +226,7 @@ public class VerificationRequest {
         this.candidateId = candidateId;
         this.createdAt = createdAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.packageId = packageId;
         this.parameters = parameters;
@@ -252,7 +261,7 @@ public class VerificationRequest {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -271,6 +280,13 @@ public class VerificationRequest {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<VerificationRequestMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<VerificationMetadata>> metadata() {
@@ -436,6 +452,15 @@ public class VerificationRequest {
 
     public VerificationRequest withId(@Nullable String id) {
         this.id = id;
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public VerificationRequest withMapped(@Nullable VerificationRequestMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -637,6 +662,7 @@ public class VerificationRequest {
             Utils.enhancedDeepEquals(this.candidateId, other.candidateId) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.packageId, other.packageId) &&
             Utils.enhancedDeepEquals(this.parameters, other.parameters) &&
@@ -666,14 +692,14 @@ public class VerificationRequest {
     public int hashCode() {
         return Utils.enhancedHash(
             candidateId, createdAt, id,
-            metadata, packageId, parameters,
-            profileAddresses, profileDateOfBirth, profileEmails,
-            profileGender, profileIpAddress, profileName,
-            profileNationalIdentifier, profileTelephones, raw,
-            responseCompletedAt, responseDetails, responseDownloadUrls,
-            responseExpiresAt, responseIssuedAt, responseRedirectUrl,
-            responseScore, responseSource, responseStatus,
-            targetUrl, updatedAt);
+            mapped, metadata, packageId,
+            parameters, profileAddresses, profileDateOfBirth,
+            profileEmails, profileGender, profileIpAddress,
+            profileName, profileNationalIdentifier, profileTelephones,
+            raw, responseCompletedAt, responseDetails,
+            responseDownloadUrls, responseExpiresAt, responseIssuedAt,
+            responseRedirectUrl, responseScore, responseSource,
+            responseStatus, targetUrl, updatedAt);
     }
     
     @Override
@@ -682,6 +708,7 @@ public class VerificationRequest {
                 "candidateId", candidateId,
                 "createdAt", createdAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "packageId", packageId,
                 "parameters", parameters,
@@ -715,6 +742,8 @@ public class VerificationRequest {
         private OffsetDateTime createdAt;
 
         private String id;
+
+        private VerificationRequestMapped mapped;
 
         private List<VerificationMetadata> metadata;
 
@@ -784,6 +813,14 @@ public class VerificationRequest {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable VerificationRequestMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -951,14 +988,14 @@ public class VerificationRequest {
         public VerificationRequest build() {
             return new VerificationRequest(
                 candidateId, createdAt, id,
-                metadata, packageId, parameters,
-                profileAddresses, profileDateOfBirth, profileEmails,
-                profileGender, profileIpAddress, profileName,
-                profileNationalIdentifier, profileTelephones, raw,
-                responseCompletedAt, responseDetails, responseDownloadUrls,
-                responseExpiresAt, responseIssuedAt, responseRedirectUrl,
-                responseScore, responseSource, responseStatus,
-                targetUrl, updatedAt);
+                mapped, metadata, packageId,
+                parameters, profileAddresses, profileDateOfBirth,
+                profileEmails, profileGender, profileIpAddress,
+                profileName, profileNationalIdentifier, profileTelephones,
+                raw, responseCompletedAt, responseDetails,
+                responseDownloadUrls, responseExpiresAt, responseIssuedAt,
+                responseRedirectUrl, responseScore, responseSource,
+                responseStatus, targetUrl, updatedAt);
         }
 
     }

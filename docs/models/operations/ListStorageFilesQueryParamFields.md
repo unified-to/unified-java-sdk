@@ -33,3 +33,4 @@ ListStorageFilesQueryParamFields value = ListStorageFilesQueryParamFields.ID;
 | `TAGS`         | tags           |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

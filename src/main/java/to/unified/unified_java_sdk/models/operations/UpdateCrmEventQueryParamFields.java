@@ -27,7 +27,8 @@ public enum UpdateCrmEventQueryParamFields {
     LEAD_IDS("lead_ids"),
     USER_ID("user_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

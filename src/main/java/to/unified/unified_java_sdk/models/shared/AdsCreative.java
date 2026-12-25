@@ -152,6 +152,13 @@ public class AdsCreative {
     @JsonProperty("link_url")
     private String linkUrl;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AdsCreativeMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -257,6 +264,7 @@ public class AdsCreative {
             @JsonProperty("item_id") @Nullable String itemId,
             @JsonProperty("labels") @Nullable List<String> labels,
             @JsonProperty("link_url") @Nullable String linkUrl,
+            @JsonProperty("mapped") @Nullable AdsCreativeMapped mapped,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -293,6 +301,7 @@ public class AdsCreative {
         this.itemId = itemId;
         this.labels = labels;
         this.linkUrl = linkUrl;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.organizationId = organizationId;
@@ -321,7 +330,8 @@ public class AdsCreative {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -441,6 +451,13 @@ public class AdsCreative {
      */
     public Optional<String> linkUrl() {
         return Optional.ofNullable(this.linkUrl);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AdsCreativeMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -683,6 +700,15 @@ public class AdsCreative {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AdsCreative withMapped(@Nullable AdsCreativeMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AdsCreative withMetadata(@Nullable List<AdsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -815,6 +841,7 @@ public class AdsCreative {
             Utils.enhancedDeepEquals(this.itemId, other.itemId) &&
             Utils.enhancedDeepEquals(this.labels, other.labels) &&
             Utils.enhancedDeepEquals(this.linkUrl, other.linkUrl) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -841,11 +868,12 @@ public class AdsCreative {
             groupId, hasEndCard, headlines,
             height, hostingSource, id,
             isCardOrderOptimized, itemId, labels,
-            linkUrl, metadata, name,
-            organizationId, path1, path2,
-            promoted, raw, status,
-            thirdPartyTag, title, updatedAt,
-            urlTags, vastTagUrl, width);
+            linkUrl, mapped, metadata,
+            name, organizationId, path1,
+            path2, promoted, raw,
+            status, thirdPartyTag, title,
+            updatedAt, urlTags, vastTagUrl,
+            width);
     }
     
     @Override
@@ -873,6 +901,7 @@ public class AdsCreative {
                 "itemId", itemId,
                 "labels", labels,
                 "linkUrl", linkUrl,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "organizationId", organizationId,
@@ -935,6 +964,8 @@ public class AdsCreative {
         private List<String> labels;
 
         private String linkUrl;
+
+        private AdsCreativeMapped mapped;
 
         private List<AdsMetadata> metadata;
 
@@ -1109,6 +1140,14 @@ public class AdsCreative {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AdsCreativeMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AdsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1204,11 +1243,12 @@ public class AdsCreative {
                 groupId, hasEndCard, headlines,
                 height, hostingSource, id,
                 isCardOrderOptimized, itemId, labels,
-                linkUrl, metadata, name,
-                organizationId, path1, path2,
-                promoted, raw, status,
-                thirdPartyTag, title, updatedAt,
-                urlTags, vastTagUrl, width);
+                linkUrl, mapped, metadata,
+                name, organizationId, path1,
+                path2, promoted, raw,
+                status, thirdPartyTag, title,
+                updatedAt, urlTags, vastTagUrl,
+                width);
         }
 
     }

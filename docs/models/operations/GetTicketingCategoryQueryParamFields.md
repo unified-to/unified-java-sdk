@@ -22,3 +22,4 @@ GetTicketingCategoryQueryParamFields value = GetTicketingCategoryQueryParamField
 | `PARENT_ID`   | parent_id     |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

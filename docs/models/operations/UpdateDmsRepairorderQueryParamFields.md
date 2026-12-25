@@ -54,3 +54,4 @@ UpdateDmsRepairorderQueryParamFields value = UpdateDmsRepairorderQueryParamField
 | `JOBS`                  | jobs                    |
 | `METADATA`              | metadata                |
 | `RAW`                   | raw                     |
+| `MAPPED`                | mapped                  |

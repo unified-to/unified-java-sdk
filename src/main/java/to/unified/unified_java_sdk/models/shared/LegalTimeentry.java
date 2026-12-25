@@ -85,6 +85,13 @@ public class LegalTimeentry {
     private Boolean isBilled;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private LegalTimeentryMapped mapped;
+
+    /**
      * pointer to the Legal Matter this time is recorded against
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -165,6 +172,7 @@ public class LegalTimeentry {
             @JsonProperty("invoice_id") @Nullable String invoiceId,
             @JsonProperty("is_billable") @Nullable Boolean isBillable,
             @JsonProperty("is_billed") @Nullable Boolean isBilled,
+            @JsonProperty("mapped") @Nullable LegalTimeentryMapped mapped,
             @JsonProperty("matter_id") @Nullable String matterId,
             @JsonProperty("metadata") @Nullable List<LegalMetadata> metadata,
             @JsonProperty("minutes") @Nullable Double minutes,
@@ -184,6 +192,7 @@ public class LegalTimeentry {
         this.invoiceId = invoiceId;
         this.isBillable = isBillable;
         this.isBilled = isBilled;
+        this.mapped = mapped;
         this.matterId = matterId;
         this.metadata = metadata;
         this.minutes = minutes;
@@ -203,7 +212,7 @@ public class LegalTimeentry {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -267,6 +276,13 @@ public class LegalTimeentry {
      */
     public Optional<Boolean> isBilled() {
         return Optional.ofNullable(this.isBilled);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<LegalTimeentryMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -426,6 +442,15 @@ public class LegalTimeentry {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public LegalTimeentry withMapped(@Nullable LegalTimeentryMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * pointer to the Legal Matter this time is recorded against
      */
     public LegalTimeentry withMatterId(@Nullable String matterId) {
@@ -534,6 +559,7 @@ public class LegalTimeentry {
             Utils.enhancedDeepEquals(this.invoiceId, other.invoiceId) &&
             Utils.enhancedDeepEquals(this.isBillable, other.isBillable) &&
             Utils.enhancedDeepEquals(this.isBilled, other.isBilled) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.matterId, other.matterId) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.minutes, other.minutes) &&
@@ -552,10 +578,10 @@ public class LegalTimeentry {
             activityCode, billableMinutes, createdAt,
             currency, description, id,
             invoiceId, isBillable, isBilled,
-            matterId, metadata, minutes,
-            rateAmount, raw, taskCode,
-            totalAmount, updatedAt, userId,
-            workedAt);
+            mapped, matterId, metadata,
+            minutes, rateAmount, raw,
+            taskCode, totalAmount, updatedAt,
+            userId, workedAt);
     }
     
     @Override
@@ -570,6 +596,7 @@ public class LegalTimeentry {
                 "invoiceId", invoiceId,
                 "isBillable", isBillable,
                 "isBilled", isBilled,
+                "mapped", mapped,
                 "matterId", matterId,
                 "metadata", metadata,
                 "minutes", minutes,
@@ -602,6 +629,8 @@ public class LegalTimeentry {
         private Boolean isBillable;
 
         private Boolean isBilled;
+
+        private LegalTimeentryMapped mapped;
 
         private String matterId;
 
@@ -700,6 +729,14 @@ public class LegalTimeentry {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable LegalTimeentryMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * pointer to the Legal Matter this time is recorded against
          */
         public Builder matterId(@Nullable String matterId) {
@@ -784,10 +821,10 @@ public class LegalTimeentry {
                 activityCode, billableMinutes, createdAt,
                 currency, description, id,
                 invoiceId, isBillable, isBilled,
-                matterId, metadata, minutes,
-                rateAmount, raw, taskCode,
-                totalAmount, updatedAt, userId,
-                workedAt);
+                mapped, matterId, metadata,
+                minutes, rateAmount, raw,
+                taskCode, totalAmount, updatedAt,
+                userId, workedAt);
         }
 
     }

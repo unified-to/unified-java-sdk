@@ -33,3 +33,4 @@ ListAccountingBankfeedtransactionsQueryParamFields value = ListAccountingBankfee
 | `CATEGORY_IDS`       | category_ids         |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

@@ -50,6 +50,13 @@ public class GenaiEmbedding {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private GenaiEmbeddingMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("max_tokens")
@@ -84,6 +91,7 @@ public class GenaiEmbedding {
             @JsonProperty("embeddings") @Nullable String embeddings,
             @JsonProperty("encoding_format") @Nullable EncodingFormat encodingFormat,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable GenaiEmbeddingMapped mapped,
             @JsonProperty("max_tokens") @Nullable Double maxTokens,
             @JsonProperty("model_id") @Nullable String modelId,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -94,6 +102,7 @@ public class GenaiEmbedding {
         this.embeddings = embeddings;
         this.encodingFormat = encodingFormat;
         this.id = id;
+        this.mapped = mapped;
         this.maxTokens = maxTokens;
         this.modelId = modelId;
         this.raw = raw;
@@ -105,7 +114,7 @@ public class GenaiEmbedding {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -135,6 +144,13 @@ public class GenaiEmbedding {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<GenaiEmbeddingMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<Double> maxTokens() {
@@ -204,6 +220,15 @@ public class GenaiEmbedding {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public GenaiEmbedding withMapped(@Nullable GenaiEmbeddingMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public GenaiEmbedding withMaxTokens(@Nullable Double maxTokens) {
         this.maxTokens = maxTokens;
         return this;
@@ -252,6 +277,7 @@ public class GenaiEmbedding {
             Utils.enhancedDeepEquals(this.embeddings, other.embeddings) &&
             Utils.enhancedDeepEquals(this.encodingFormat, other.encodingFormat) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maxTokens, other.maxTokens) &&
             Utils.enhancedDeepEquals(this.modelId, other.modelId) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -263,9 +289,9 @@ public class GenaiEmbedding {
     public int hashCode() {
         return Utils.enhancedHash(
             content, dimension, embeddings,
-            encodingFormat, id, maxTokens,
-            modelId, raw, tokensUsed,
-            type);
+            encodingFormat, id, mapped,
+            maxTokens, modelId, raw,
+            tokensUsed, type);
     }
     
     @Override
@@ -276,6 +302,7 @@ public class GenaiEmbedding {
                 "embeddings", embeddings,
                 "encodingFormat", encodingFormat,
                 "id", id,
+                "mapped", mapped,
                 "maxTokens", maxTokens,
                 "modelId", modelId,
                 "raw", raw,
@@ -295,6 +322,8 @@ public class GenaiEmbedding {
         private EncodingFormat encodingFormat;
 
         private String id;
+
+        private GenaiEmbeddingMapped mapped;
 
         private Double maxTokens;
 
@@ -344,6 +373,14 @@ public class GenaiEmbedding {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable GenaiEmbeddingMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder maxTokens(@Nullable Double maxTokens) {
             this.maxTokens = maxTokens;
             return this;
@@ -375,9 +412,9 @@ public class GenaiEmbedding {
         public GenaiEmbedding build() {
             return new GenaiEmbedding(
                 content, dimension, embeddings,
-                encodingFormat, id, maxTokens,
-                modelId, raw, tokensUsed,
-                type);
+                encodingFormat, id, mapped,
+                maxTokens, modelId, raw,
+                tokensUsed, type);
         }
 
     }

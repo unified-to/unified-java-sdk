@@ -22,3 +22,4 @@ UpdateCommerceSaleschannelQueryParamFields value = UpdateCommerceSaleschannelQue
 | `COLLECTIONS` | collections   |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

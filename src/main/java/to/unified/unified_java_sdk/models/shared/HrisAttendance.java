@@ -125,6 +125,13 @@ public class HrisAttendance {
     @JsonProperty("location_id")
     private String locationId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisAttendanceMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -190,6 +197,7 @@ public class HrisAttendance {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("job_name") @Nullable String jobName,
             @JsonProperty("location_id") @Nullable String locationId,
+            @JsonProperty("mapped") @Nullable HrisAttendanceMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("non_cash_tips_amount") @Nullable Double nonCashTipsAmount,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -216,6 +224,7 @@ public class HrisAttendance {
         this.id = id;
         this.jobName = jobName;
         this.locationId = locationId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.nonCashTipsAmount = nonCashTipsAmount;
         this.raw = raw;
@@ -237,8 +246,9 @@ public class HrisAttendance {
             endAt, null, null,
             null, null, null,
             null, null, null,
-            null, startAt, null,
-            null, null, null);
+            null, null, startAt,
+            null, null, null,
+            null);
     }
 
     public Optional<PropertyHrisAttendanceAddress> address() {
@@ -336,6 +346,13 @@ public class HrisAttendance {
      */
     public Optional<String> locationId() {
         return Optional.ofNullable(this.locationId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisAttendanceMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -516,6 +533,15 @@ public class HrisAttendance {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisAttendance withMapped(@Nullable HrisAttendanceMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisAttendance withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -602,6 +628,7 @@ public class HrisAttendance {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.jobName, other.jobName) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.nonCashTipsAmount, other.nonCashTipsAmount) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -620,9 +647,10 @@ public class HrisAttendance {
             currency, declaredTipsAmount, employeeUserId,
             endAt, groupId, hourlyRate,
             hours, id, jobName,
-            locationId, metadata, nonCashTipsAmount,
-            raw, startAt, status,
-            timeshiftId, timezone, updatedAt);
+            locationId, mapped, metadata,
+            nonCashTipsAmount, raw, startAt,
+            status, timeshiftId, timezone,
+            updatedAt);
     }
     
     @Override
@@ -644,6 +672,7 @@ public class HrisAttendance {
                 "id", id,
                 "jobName", jobName,
                 "locationId", locationId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "nonCashTipsAmount", nonCashTipsAmount,
                 "raw", raw,
@@ -688,6 +717,8 @@ public class HrisAttendance {
         private String jobName;
 
         private String locationId;
+
+        private HrisAttendanceMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -822,6 +853,14 @@ public class HrisAttendance {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisAttendanceMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<HrisMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -881,9 +920,10 @@ public class HrisAttendance {
                 currency, declaredTipsAmount, employeeUserId,
                 endAt, groupId, hourlyRate,
                 hours, id, jobName,
-                locationId, metadata, nonCashTipsAmount,
-                raw, startAt, status,
-                timeshiftId, timezone, updatedAt);
+                locationId, mapped, metadata,
+                nonCashTipsAmount, raw, startAt,
+                status, timeshiftId, timezone,
+                updatedAt);
         }
 
     }

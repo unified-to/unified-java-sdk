@@ -127,6 +127,13 @@ public class AccountingQuote {
     private List<AccountingLineitem> lineitems;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingQuoteMapped mapped;
+
+    /**
      * internal note, not customer-visible
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -258,6 +265,7 @@ public class AccountingQuote {
             @JsonProperty("invoice_id") @Nullable String invoiceId,
             @JsonProperty("issued_at") @Nullable OffsetDateTime issuedAt,
             @JsonProperty("lineitems") @Nullable List<AccountingLineitem> lineitems,
+            @JsonProperty("mapped") @Nullable AccountingQuoteMapped mapped,
             @JsonProperty("memo") @Nullable String memo,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -292,6 +300,7 @@ public class AccountingQuote {
         this.invoiceId = invoiceId;
         this.issuedAt = issuedAt;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.memo = memo;
         this.metadata = metadata;
         this.organizationId = organizationId;
@@ -324,7 +333,7 @@ public class AccountingQuote {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -427,6 +436,13 @@ public class AccountingQuote {
 
     public Optional<List<AccountingLineitem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingQuoteMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -677,6 +693,15 @@ public class AccountingQuote {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingQuote withMapped(@Nullable AccountingQuoteMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * internal note, not customer-visible
      */
     public AccountingQuote withMemo(@Nullable String memo) {
@@ -846,6 +871,7 @@ public class AccountingQuote {
             Utils.enhancedDeepEquals(this.invoiceId, other.invoiceId) &&
             Utils.enhancedDeepEquals(this.issuedAt, other.issuedAt) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.memo, other.memo) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -874,13 +900,13 @@ public class AccountingQuote {
             currencyRate, customerMessage, declinedAt,
             discountAmount, expiresAt, groupId,
             id, invoiceId, issuedAt,
-            lineitems, memo, metadata,
-            organizationId, paymentTerms, projectId,
-            quoteNumber, raw, reference,
-            sentAt, status, subTotalAmount,
-            summary, taxAmount, taxMode,
-            title, totalAmount, updatedAt,
-            url);
+            lineitems, mapped, memo,
+            metadata, organizationId, paymentTerms,
+            projectId, quoteNumber, raw,
+            reference, sentAt, status,
+            subTotalAmount, summary, taxAmount,
+            taxMode, title, totalAmount,
+            updatedAt, url);
     }
     
     @Override
@@ -902,6 +928,7 @@ public class AccountingQuote {
                 "invoiceId", invoiceId,
                 "issuedAt", issuedAt,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "memo", memo,
                 "metadata", metadata,
                 "organizationId", organizationId,
@@ -956,6 +983,8 @@ public class AccountingQuote {
         private OffsetDateTime issuedAt;
 
         private List<AccountingLineitem> lineitems;
+
+        private AccountingQuoteMapped mapped;
 
         private String memo;
 
@@ -1116,6 +1145,14 @@ public class AccountingQuote {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingQuoteMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * internal note, not customer-visible
          */
         public Builder memo(@Nullable String memo) {
@@ -1248,13 +1285,13 @@ public class AccountingQuote {
                 currencyRate, customerMessage, declinedAt,
                 discountAmount, expiresAt, groupId,
                 id, invoiceId, issuedAt,
-                lineitems, memo, metadata,
-                organizationId, paymentTerms, projectId,
-                quoteNumber, raw, reference,
-                sentAt, status, subTotalAmount,
-                summary, taxAmount, taxMode,
-                title, totalAmount, updatedAt,
-                url);
+                lineitems, mapped, memo,
+                metadata, organizationId, paymentTerms,
+                projectId, quoteNumber, raw,
+                reference, sentAt, status,
+                subTotalAmount, summary, taxAmount,
+                taxMode, title, totalAmount,
+                updatedAt, url);
         }
 
     }

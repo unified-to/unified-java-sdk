@@ -52,7 +52,8 @@ public enum GetClubsActivityQueryParamFields {
     SUFFER_SCORE("suffer_score"),
     PR_COUNT("pr_count"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -41,3 +41,4 @@ CreateQmsInspectionQueryParamFields value = CreateQmsInspectionQueryParamFields.
 | `URL`                | url                  |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

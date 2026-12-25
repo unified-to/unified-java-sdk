@@ -21,6 +21,7 @@ public enum CreateLmsInstructorQueryParamFields {
     IMAGE_URL("image_url"),
     METADATA("metadata"),
     RAW("raw"),
+    MAPPED("mapped"),
     UNIFIED_PERSON_IDS("__unified_person_ids");
 
     @JsonValue

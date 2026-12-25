@@ -54,6 +54,13 @@ public class HrisGroup {
     @JsonProperty("manager_ids")
     private List<String> managerIds;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisGroupMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -115,6 +122,7 @@ public class HrisGroup {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("manager_ids") @Nullable List<String> managerIds,
+            @JsonProperty("mapped") @Nullable HrisGroupMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("next_paid_at") @Nullable OffsetDateTime nextPaidAt,
@@ -130,6 +138,7 @@ public class HrisGroup {
         this.id = id;
         this.isActive = isActive;
         this.managerIds = managerIds;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.nextPaidAt = nextPaidAt;
@@ -146,7 +155,8 @@ public class HrisGroup {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -177,6 +187,13 @@ public class HrisGroup {
 
     public Optional<List<String>> managerIds() {
         return Optional.ofNullable(this.managerIds);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisGroupMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -274,6 +291,15 @@ public class HrisGroup {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisGroup withMapped(@Nullable HrisGroupMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisGroup withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -356,6 +382,7 @@ public class HrisGroup {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.managerIds, other.managerIds) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.nextPaidAt, other.nextPaidAt) &&
@@ -372,9 +399,10 @@ public class HrisGroup {
         return Utils.enhancedHash(
             companyId, createdAt, description,
             id, isActive, managerIds,
-            metadata, name, nextPaidAt,
-            parentId, payFrequency, raw,
-            type, updatedAt, userIds);
+            mapped, metadata, name,
+            nextPaidAt, parentId, payFrequency,
+            raw, type, updatedAt,
+            userIds);
     }
     
     @Override
@@ -386,6 +414,7 @@ public class HrisGroup {
                 "id", id,
                 "isActive", isActive,
                 "managerIds", managerIds,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "nextPaidAt", nextPaidAt,
@@ -411,6 +440,8 @@ public class HrisGroup {
         private Boolean isActive;
 
         private List<String> managerIds;
+
+        private HrisGroupMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -467,6 +498,14 @@ public class HrisGroup {
 
         public Builder managerIds(@Nullable List<String> managerIds) {
             this.managerIds = managerIds;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisGroupMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -531,9 +570,10 @@ public class HrisGroup {
             return new HrisGroup(
                 companyId, createdAt, description,
                 id, isActive, managerIds,
-                metadata, name, nextPaidAt,
-                parentId, payFrequency, raw,
-                type, updatedAt, userIds);
+                mapped, metadata, name,
+                nextPaidAt, parentId, payFrequency,
+                raw, type, updatedAt,
+                userIds);
         }
 
     }

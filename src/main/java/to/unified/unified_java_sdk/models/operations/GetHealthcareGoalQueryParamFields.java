@@ -23,7 +23,8 @@ public enum GetHealthcareGoalQueryParamFields {
     DUE_AT("due_at"),
     NOTES("notes"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

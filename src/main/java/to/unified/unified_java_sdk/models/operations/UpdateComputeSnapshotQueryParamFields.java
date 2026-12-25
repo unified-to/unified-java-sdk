@@ -20,7 +20,8 @@ public enum UpdateComputeSnapshotQueryParamFields {
     SIZE_MB("size_mb"),
     EXPIRES_AT("expires_at"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

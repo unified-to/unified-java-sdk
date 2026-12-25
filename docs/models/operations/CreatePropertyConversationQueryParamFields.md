@@ -27,3 +27,4 @@ CreatePropertyConversationQueryParamFields value = CreatePropertyConversationQue
 | `MESSAGES`       | messages         |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

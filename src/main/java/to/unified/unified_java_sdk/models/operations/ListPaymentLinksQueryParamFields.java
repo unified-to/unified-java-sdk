@@ -24,6 +24,7 @@ public enum ListPaymentLinksQueryParamFields {
     SUCCESS_URL("success_url"),
     METADATA("metadata"),
     RAW("raw"),
+    MAPPED("mapped"),
     CONTACT_NAME("contact_name"),
     CONTACT_EMAIL("contact_email"),
     CONTACT_PHONE("contact_phone");

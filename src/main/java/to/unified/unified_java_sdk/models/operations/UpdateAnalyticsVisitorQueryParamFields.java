@@ -30,7 +30,8 @@ public enum UpdateAnalyticsVisitorQueryParamFields {
     TOTAL_PAGE_VIEWS("total_page_views"),
     TOTAL_EVENTS("total_events"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

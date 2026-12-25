@@ -24,3 +24,4 @@ CreateShippingRateQueryParamFields value = CreateShippingRateQueryParamFields.SH
 | `RATES`        | rates          |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

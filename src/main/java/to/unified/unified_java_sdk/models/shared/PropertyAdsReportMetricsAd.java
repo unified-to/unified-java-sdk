@@ -150,6 +150,13 @@ public class PropertyAdsReportMetricsAd {
     @JsonProperty("long_headline")
     private String longHeadline;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyAdsReportMetricsAdMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -231,6 +238,7 @@ public class PropertyAdsReportMetricsAd {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("logo_creative_id") @Nullable String logoCreativeId,
             @JsonProperty("long_headline") @Nullable String longHeadline,
+            @JsonProperty("mapped") @Nullable PropertyAdsReportMetricsAdMapped mapped,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -264,6 +272,7 @@ public class PropertyAdsReportMetricsAd {
         this.id = id;
         this.logoCreativeId = logoCreativeId;
         this.longHeadline = longHeadline;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.organizationId = organizationId;
@@ -287,7 +296,8 @@ public class PropertyAdsReportMetricsAd {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<String> adCopy() {
@@ -404,6 +414,13 @@ public class PropertyAdsReportMetricsAd {
 
     public Optional<String> longHeadline() {
         return Optional.ofNullable(this.longHeadline);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyAdsReportMetricsAdMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -622,6 +639,15 @@ public class PropertyAdsReportMetricsAd {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyAdsReportMetricsAd withMapped(@Nullable PropertyAdsReportMetricsAdMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PropertyAdsReportMetricsAd withMetadata(@Nullable List<AdsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -724,6 +750,7 @@ public class PropertyAdsReportMetricsAd {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.logoCreativeId, other.logoCreativeId) &&
             Utils.enhancedDeepEquals(this.longHeadline, other.longHeadline) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -746,10 +773,11 @@ public class PropertyAdsReportMetricsAd {
             description, descriptions, displayUrl,
             effectiveStatus, finalUrl, groupId,
             headline, headlines, id,
-            logoCreativeId, longHeadline, metadata,
-            name, organizationId, path1,
-            path2, policyIssues, promoted,
-            raw, status, updatedAt);
+            logoCreativeId, longHeadline, mapped,
+            metadata, name, organizationId,
+            path1, path2, policyIssues,
+            promoted, raw, status,
+            updatedAt);
     }
     
     @Override
@@ -778,6 +806,7 @@ public class PropertyAdsReportMetricsAd {
                 "id", id,
                 "logoCreativeId", logoCreativeId,
                 "longHeadline", longHeadline,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "organizationId", organizationId,
@@ -838,6 +867,8 @@ public class PropertyAdsReportMetricsAd {
         private String logoCreativeId;
 
         private String longHeadline;
+
+        private PropertyAdsReportMetricsAdMapped mapped;
 
         private List<AdsMetadata> metadata;
 
@@ -1002,6 +1033,14 @@ public class PropertyAdsReportMetricsAd {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyAdsReportMetricsAdMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AdsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1070,10 +1109,11 @@ public class PropertyAdsReportMetricsAd {
                 description, descriptions, displayUrl,
                 effectiveStatus, finalUrl, groupId,
                 headline, headlines, id,
-                logoCreativeId, longHeadline, metadata,
-                name, organizationId, path1,
-                path2, policyIssues, promoted,
-                raw, status, updatedAt);
+                logoCreativeId, longHeadline, mapped,
+                metadata, name, organizationId,
+                path1, path2, policyIssues,
+                promoted, raw, status,
+                updatedAt);
         }
 
     }

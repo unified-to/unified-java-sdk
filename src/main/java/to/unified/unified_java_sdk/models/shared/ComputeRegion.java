@@ -54,6 +54,13 @@ public class ComputeRegion {
     @JsonProperty("location")
     private String location;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ComputeRegionMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -87,6 +94,7 @@ public class ComputeRegion {
             @JsonProperty("gpu_models") @Nullable List<PropertyComputeRegionGpuModels> gpuModels,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("location") @Nullable String location,
+            @JsonProperty("mapped") @Nullable ComputeRegionMapped mapped,
             @JsonProperty("metadata") @Nullable List<ComputeMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -96,6 +104,7 @@ public class ComputeRegion {
         this.gpuModels = gpuModels;
         this.id = id;
         this.location = location;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -105,7 +114,8 @@ public class ComputeRegion {
     public ComputeRegion() {
         this(null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -141,6 +151,13 @@ public class ComputeRegion {
      */
     public Optional<String> location() {
         return Optional.ofNullable(this.location);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ComputeRegionMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<ComputeMetadata>> metadata() {
@@ -218,6 +235,15 @@ public class ComputeRegion {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ComputeRegion withMapped(@Nullable ComputeRegionMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public ComputeRegion withMetadata(@Nullable List<ComputeMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -266,6 +292,7 @@ public class ComputeRegion {
             Utils.enhancedDeepEquals(this.gpuModels, other.gpuModels) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.location, other.location) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -276,8 +303,9 @@ public class ComputeRegion {
     public int hashCode() {
         return Utils.enhancedHash(
             country, createdAt, gpuModels,
-            id, location, metadata,
-            name, raw, updatedAt);
+            id, location, mapped,
+            metadata, name, raw,
+            updatedAt);
     }
     
     @Override
@@ -288,6 +316,7 @@ public class ComputeRegion {
                 "gpuModels", gpuModels,
                 "id", id,
                 "location", location,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -306,6 +335,8 @@ public class ComputeRegion {
         private String id;
 
         private String location;
+
+        private ComputeRegionMapped mapped;
 
         private List<ComputeMetadata> metadata;
 
@@ -359,6 +390,14 @@ public class ComputeRegion {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ComputeRegionMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<ComputeMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -391,8 +430,9 @@ public class ComputeRegion {
         public ComputeRegion build() {
             return new ComputeRegion(
                 country, createdAt, gpuModels,
-                id, location, metadata,
-                name, raw, updatedAt);
+                id, location, mapped,
+                metadata, name, raw,
+                updatedAt);
         }
 
     }

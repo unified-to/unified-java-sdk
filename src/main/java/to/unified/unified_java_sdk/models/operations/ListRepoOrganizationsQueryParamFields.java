@@ -18,7 +18,8 @@ public enum ListRepoOrganizationsQueryParamFields {
     WEB_URL("web_url"),
     USER_IDS("user_ids"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

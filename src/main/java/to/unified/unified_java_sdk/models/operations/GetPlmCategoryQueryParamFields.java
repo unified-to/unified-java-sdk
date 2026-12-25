@@ -18,7 +18,8 @@ public enum GetPlmCategoryQueryParamFields {
     IS_ACTIVE("is_active"),
     PARENT_ID("parent_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

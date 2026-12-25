@@ -31,7 +31,8 @@ public enum GetHrisPayrollQueryParamFields {
     USER_IDS("user_ids"),
     PAYSLIP_IDS("payslip_ids"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -30,3 +30,4 @@ CreateComputeDeploymentQueryParamFields value = CreateComputeDeploymentQueryPara
 | `ERROR`             | error               |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

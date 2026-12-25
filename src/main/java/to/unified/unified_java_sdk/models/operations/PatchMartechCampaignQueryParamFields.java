@@ -23,7 +23,8 @@ public enum PatchMartechCampaignQueryParamFields {
     REPLY_TO_EMAIL("reply_to_email"),
     SEND_AT("send_at"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

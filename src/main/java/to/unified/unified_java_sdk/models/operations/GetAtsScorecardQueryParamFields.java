@@ -21,7 +21,8 @@ public enum GetAtsScorecardQueryParamFields {
     COMMENT("comment"),
     QUESTIONS("questions"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

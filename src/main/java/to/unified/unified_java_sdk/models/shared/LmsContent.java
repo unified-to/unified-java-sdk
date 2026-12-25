@@ -90,6 +90,13 @@ public class LmsContent {
     @JsonProperty("localizations")
     private List<LmsContentLocalization> localizations;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private LmsContentMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("media")
@@ -171,6 +178,7 @@ public class LmsContent {
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("languages") @Nullable List<String> languages,
             @JsonProperty("localizations") @Nullable List<LmsContentLocalization> localizations,
+            @JsonProperty("mapped") @Nullable LmsContentMapped mapped,
             @JsonProperty("media") @Nullable List<LmsMedia> media,
             @JsonProperty("metadata") @Nullable List<LmsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -196,6 +204,7 @@ public class LmsContent {
         this.isActive = isActive;
         this.languages = languages;
         this.localizations = localizations;
+        this.mapped = mapped;
         this.media = media;
         this.metadata = metadata;
         this.name = name;
@@ -219,7 +228,7 @@ public class LmsContent {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<List<String>> categories() {
@@ -278,6 +287,13 @@ public class LmsContent {
 
     public Optional<List<LmsContentLocalization>> localizations() {
         return Optional.ofNullable(this.localizations);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<LmsContentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<LmsMedia>> media() {
@@ -426,6 +442,15 @@ public class LmsContent {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public LmsContent withMapped(@Nullable LmsContentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public LmsContent withMedia(@Nullable List<LmsMedia> media) {
         this.media = media;
         return this;
@@ -530,6 +555,7 @@ public class LmsContent {
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.languages, other.languages) &&
             Utils.enhancedDeepEquals(this.localizations, other.localizations) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.media, other.media) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -551,11 +577,11 @@ public class LmsContent {
             createdAt, description, difficulty,
             durationMinutes, externalReference, id,
             instructors, isActive, languages,
-            localizations, media, metadata,
-            name, providerName, publishedAt,
-            raw, shortDescription, skills,
-            sortOrder, subjects, tags,
-            updatedAt);
+            localizations, mapped, media,
+            metadata, name, providerName,
+            publishedAt, raw, shortDescription,
+            skills, sortOrder, subjects,
+            tags, updatedAt);
     }
     
     @Override
@@ -574,6 +600,7 @@ public class LmsContent {
                 "isActive", isActive,
                 "languages", languages,
                 "localizations", localizations,
+                "mapped", mapped,
                 "media", media,
                 "metadata", metadata,
                 "name", name,
@@ -616,6 +643,8 @@ public class LmsContent {
         private List<String> languages;
 
         private List<LmsContentLocalization> localizations;
+
+        private LmsContentMapped mapped;
 
         private List<LmsMedia> media;
 
@@ -716,6 +745,14 @@ public class LmsContent {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable LmsContentMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder media(@Nullable List<LmsMedia> media) {
             this.media = media;
             return this;
@@ -791,11 +828,11 @@ public class LmsContent {
                 createdAt, description, difficulty,
                 durationMinutes, externalReference, id,
                 instructors, isActive, languages,
-                localizations, media, metadata,
-                name, providerName, publishedAt,
-                raw, shortDescription, skills,
-                sortOrder, subjects, tags,
-                updatedAt);
+                localizations, mapped, media,
+                metadata, name, providerName,
+                publishedAt, raw, shortDescription,
+                skills, sortOrder, subjects,
+                tags, updatedAt);
         }
 
     }

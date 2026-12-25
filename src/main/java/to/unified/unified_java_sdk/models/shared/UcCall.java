@@ -108,6 +108,13 @@ public class UcCall {
     @JsonProperty("is_private")
     private Boolean isPrivate;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private UcCallMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -213,6 +220,7 @@ public class UcCall {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("instructions") @Nullable List<UcCallInstruction> instructions,
             @JsonProperty("is_private") @Nullable Boolean isPrivate,
+            @JsonProperty("mapped") @Nullable UcCallMapped mapped,
             @JsonProperty("metadata") @Nullable List<UcMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -240,6 +248,7 @@ public class UcCall {
         this.id = id;
         this.instructions = instructions;
         this.isPrivate = isPrivate;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.notes = notes;
         this.parentId = parentId;
@@ -265,7 +274,8 @@ public class UcCall {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -351,6 +361,13 @@ public class UcCall {
 
     public Optional<Boolean> isPrivate() {
         return Optional.ofNullable(this.isPrivate);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<UcCallMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<UcMetadata>> metadata() {
@@ -555,6 +572,15 @@ public class UcCall {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public UcCall withMapped(@Nullable UcCallMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public UcCall withMetadata(@Nullable List<UcMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -692,6 +718,7 @@ public class UcCall {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.instructions, other.instructions) &&
             Utils.enhancedDeepEquals(this.isPrivate, other.isPrivate) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -715,11 +742,12 @@ public class UcCall {
             conversationIdentifier, costAmount, createdAt,
             currency, disposition, durationSeconds,
             endAt, id, instructions,
-            isPrivate, metadata, notes,
-            parentId, queueIdentifier, raw,
-            startAt, status, tags,
-            telephone, type, updatedAt,
-            userId, userName, userPhone);
+            isPrivate, mapped, metadata,
+            notes, parentId, queueIdentifier,
+            raw, startAt, status,
+            tags, telephone, type,
+            updatedAt, userId, userName,
+            userPhone);
     }
     
     @Override
@@ -738,6 +766,7 @@ public class UcCall {
                 "id", id,
                 "instructions", instructions,
                 "isPrivate", isPrivate,
+                "mapped", mapped,
                 "metadata", metadata,
                 "notes", notes,
                 "parentId", parentId,
@@ -782,6 +811,8 @@ public class UcCall {
         private List<UcCallInstruction> instructions;
 
         private Boolean isPrivate;
+
+        private UcCallMapped mapped;
 
         private List<UcMetadata> metadata;
 
@@ -913,6 +944,14 @@ public class UcCall {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable UcCallMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<UcMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1019,11 +1058,12 @@ public class UcCall {
                 conversationIdentifier, costAmount, createdAt,
                 currency, disposition, durationSeconds,
                 endAt, id, instructions,
-                isPrivate, metadata, notes,
-                parentId, queueIdentifier, raw,
-                startAt, status, tags,
-                telephone, type, updatedAt,
-                userId, userName, userPhone);
+                isPrivate, mapped, metadata,
+                notes, parentId, queueIdentifier,
+                raw, startAt, status,
+                tags, telephone, type,
+                updatedAt, userId, userName,
+                userPhone);
         }
 
     }

@@ -144,6 +144,13 @@ public class EnrichCompany {
     private String logoUrl;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private EnrichCompanyMapped mapped;
+
+    /**
      * The NAICS code of the company
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -267,6 +274,7 @@ public class EnrichCompany {
             @JsonProperty("last_funding_type") @Nullable LastFundingType lastFundingType,
             @JsonProperty("linkedin_url") @Nullable String linkedinUrl,
             @JsonProperty("logo_url") @Nullable String logoUrl,
+            @JsonProperty("mapped") @Nullable EnrichCompanyMapped mapped,
             @JsonProperty("naics_code") @Nullable Double naicsCode,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -299,6 +307,7 @@ public class EnrichCompany {
         this.lastFundingType = lastFundingType;
         this.linkedinUrl = linkedinUrl;
         this.logoUrl = logoUrl;
+        this.mapped = mapped;
         this.naicsCode = naicsCode;
         this.name = name;
         this.raw = raw;
@@ -327,7 +336,7 @@ public class EnrichCompany {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -447,6 +456,13 @@ public class EnrichCompany {
      */
     public Optional<String> logoUrl() {
         return Optional.ofNullable(this.logoUrl);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<EnrichCompanyMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -713,6 +729,15 @@ public class EnrichCompany {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public EnrichCompany withMapped(@Nullable EnrichCompanyMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * The NAICS code of the company
      */
     public EnrichCompany withNaicsCode(@Nullable Double naicsCode) {
@@ -874,6 +899,7 @@ public class EnrichCompany {
             Utils.enhancedDeepEquals(this.lastFundingType, other.lastFundingType) &&
             Utils.enhancedDeepEquals(this.linkedinUrl, other.linkedinUrl) &&
             Utils.enhancedDeepEquals(this.logoUrl, other.logoUrl) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.naicsCode, other.naicsCode) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -899,12 +925,12 @@ public class EnrichCompany {
             employees, exchange, facebookUrl,
             id, industry, instagramUrl,
             lastFundingAmount, lastFundingAt, lastFundingType,
-            linkedinUrl, logoUrl, naicsCode,
-            name, raw, revenue,
-            sicCode, stock, tags,
-            telephones, totalFundingAmount, twitterHandle,
-            twitterUrl, updatedAt, yearFounded,
-            yelpUrl, youtubeUrl);
+            linkedinUrl, logoUrl, mapped,
+            naicsCode, name, raw,
+            revenue, sicCode, stock,
+            tags, telephones, totalFundingAmount,
+            twitterHandle, twitterUrl, updatedAt,
+            yearFounded, yelpUrl, youtubeUrl);
     }
     
     @Override
@@ -927,6 +953,7 @@ public class EnrichCompany {
                 "lastFundingType", lastFundingType,
                 "linkedinUrl", linkedinUrl,
                 "logoUrl", logoUrl,
+                "mapped", mapped,
                 "naicsCode", naicsCode,
                 "name", name,
                 "raw", raw,
@@ -980,6 +1007,8 @@ public class EnrichCompany {
         private String linkedinUrl;
 
         private String logoUrl;
+
+        private EnrichCompanyMapped mapped;
 
         private Double naicsCode;
 
@@ -1152,6 +1181,14 @@ public class EnrichCompany {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable EnrichCompanyMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * The NAICS code of the company
          */
         public Builder naicsCode(@Nullable Double naicsCode) {
@@ -1278,12 +1315,12 @@ public class EnrichCompany {
                 employees, exchange, facebookUrl,
                 id, industry, instagramUrl,
                 lastFundingAmount, lastFundingAt, lastFundingType,
-                linkedinUrl, logoUrl, naicsCode,
-                name, raw, revenue,
-                sicCode, stock, tags,
-                telephones, totalFundingAmount, twitterHandle,
-                twitterUrl, updatedAt, yearFounded,
-                yelpUrl, youtubeUrl);
+                linkedinUrl, logoUrl, mapped,
+                naicsCode, name, raw,
+                revenue, sicCode, stock,
+                tags, telephones, totalFundingAmount,
+                twitterHandle, twitterUrl, updatedAt,
+                yearFounded, yelpUrl, youtubeUrl);
         }
 
     }

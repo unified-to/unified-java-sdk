@@ -33,3 +33,4 @@ PatchHrisTimeoffQueryParamFields value = PatchHrisTimeoffQueryParamFields.ID;
 | `ATTACHMENTS`      | attachments        |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

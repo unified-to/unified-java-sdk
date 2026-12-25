@@ -26,3 +26,4 @@ UpdateAtsScorecardQueryParamFields value = UpdateAtsScorecardQueryParamFields.ID
 | `QUESTIONS`      | questions        |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

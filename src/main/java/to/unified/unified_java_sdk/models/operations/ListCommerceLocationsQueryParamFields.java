@@ -31,6 +31,7 @@ public enum ListCommerceLocationsQueryParamFields {
     MEDIA("media"),
     METADATA("metadata"),
     RAW("raw"),
+    MAPPED("mapped"),
     CATEGORIES("categories");
 
     @JsonValue

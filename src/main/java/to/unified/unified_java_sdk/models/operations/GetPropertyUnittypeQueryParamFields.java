@@ -29,7 +29,8 @@ public enum GetPropertyUnittypeQueryParamFields {
     EXTRA_PERSON_FEE_AMOUNT("extra_person_fee_amount"),
     AMENITIES("amenities"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

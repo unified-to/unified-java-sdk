@@ -27,7 +27,8 @@ public enum PatchPlmChangeQueryParamFields {
     IMPLEMENTED_AT("implemented_at"),
     URL("url"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

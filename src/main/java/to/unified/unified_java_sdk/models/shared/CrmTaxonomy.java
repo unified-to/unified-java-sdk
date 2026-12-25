@@ -28,6 +28,13 @@ public class CrmTaxonomy {
     @JsonProperty("label")
     private String label;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CrmTaxonomyMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -52,6 +59,7 @@ public class CrmTaxonomy {
     public CrmTaxonomy(
             @JsonProperty("id") @Nonnull String id,
             @JsonProperty("label") @Nullable String label,
+            @JsonProperty("mapped") @Nullable CrmTaxonomyMapped mapped,
             @JsonProperty("metadata") @Nullable List<CrmMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -59,6 +67,7 @@ public class CrmTaxonomy {
         this.id = Optional.ofNullable(id)
             .orElseThrow(() -> new IllegalArgumentException("id cannot be null"));
         this.label = label;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -68,7 +77,8 @@ public class CrmTaxonomy {
     public CrmTaxonomy(
             @Nonnull String id) {
         this(id, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public String id() {
@@ -77,6 +87,13 @@ public class CrmTaxonomy {
 
     public Optional<String> label() {
         return Optional.ofNullable(this.label);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CrmTaxonomyMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CrmMetadata>> metadata() {
@@ -108,6 +125,15 @@ public class CrmTaxonomy {
 
     public CrmTaxonomy withLabel(@Nullable String label) {
         this.label = label;
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CrmTaxonomy withMapped(@Nullable CrmTaxonomyMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -148,6 +174,7 @@ public class CrmTaxonomy {
         return 
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.label, other.label) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -157,8 +184,9 @@ public class CrmTaxonomy {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            id, label, metadata,
-            name, raw, type);
+            id, label, mapped,
+            metadata, name, raw,
+            type);
     }
     
     @Override
@@ -166,6 +194,7 @@ public class CrmTaxonomy {
         return Utils.toString(CrmTaxonomy.class,
                 "id", id,
                 "label", label,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -178,6 +207,8 @@ public class CrmTaxonomy {
         private String id;
 
         private String label;
+
+        private CrmTaxonomyMapped mapped;
 
         private List<CrmMetadata> metadata;
 
@@ -198,6 +229,14 @@ public class CrmTaxonomy {
 
         public Builder label(@Nullable String label) {
             this.label = label;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CrmTaxonomyMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -223,8 +262,9 @@ public class CrmTaxonomy {
 
         public CrmTaxonomy build() {
             return new CrmTaxonomy(
-                id, label, metadata,
-                name, raw, type);
+                id, label, mapped,
+                metadata, name, raw,
+                type);
         }
 
     }

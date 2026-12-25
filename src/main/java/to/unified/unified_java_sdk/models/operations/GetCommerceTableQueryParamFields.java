@@ -26,7 +26,8 @@ public enum GetCommerceTableQueryParamFields {
     OCCUPIED_AT("occupied_at"),
     SALESORDER_IDS("salesorder_ids"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

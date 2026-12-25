@@ -40,6 +40,13 @@ public class PrintingTemplate {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PrintingTemplateMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -97,6 +104,7 @@ public class PrintingTemplate {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable PrintingTemplateMapped mapped,
             @JsonProperty("metadata") @Nullable List<PrintingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("placements") @Nullable List<PrintingPlacement> placements,
@@ -108,6 +116,7 @@ public class PrintingTemplate {
         this.createdAt = createdAt;
         this.description = description;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.placements = placements;
@@ -122,7 +131,7 @@ public class PrintingTemplate {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -138,6 +147,13 @@ public class PrintingTemplate {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PrintingTemplateMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<PrintingMetadata>> metadata() {
@@ -212,6 +228,15 @@ public class PrintingTemplate {
 
     public PrintingTemplate withId(@Nullable String id) {
         this.id = id;
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PrintingTemplate withMapped(@Nullable PrintingTemplateMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -295,6 +320,7 @@ public class PrintingTemplate {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.placements, other.placements) &&
@@ -309,9 +335,9 @@ public class PrintingTemplate {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, description, id,
-            metadata, name, placements,
-            previewUrl, productId, raw,
-            updatedAt, variantIdentifiers);
+            mapped, metadata, name,
+            placements, previewUrl, productId,
+            raw, updatedAt, variantIdentifiers);
     }
     
     @Override
@@ -320,6 +346,7 @@ public class PrintingTemplate {
                 "createdAt", createdAt,
                 "description", description,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "placements", placements,
@@ -338,6 +365,8 @@ public class PrintingTemplate {
         private String description;
 
         private String id;
+
+        private PrintingTemplateMapped mapped;
 
         private List<PrintingMetadata> metadata;
 
@@ -374,6 +403,14 @@ public class PrintingTemplate {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PrintingTemplateMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -438,9 +475,9 @@ public class PrintingTemplate {
         public PrintingTemplate build() {
             return new PrintingTemplate(
                 createdAt, description, id,
-                metadata, name, placements,
-                previewUrl, productId, raw,
-                updatedAt, variantIdentifiers);
+                mapped, metadata, name,
+                placements, previewUrl, productId,
+                raw, updatedAt, variantIdentifiers);
         }
 
     }

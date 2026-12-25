@@ -56,6 +56,13 @@ public class TaskProject {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private TaskProjectMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -98,6 +105,7 @@ public class TaskProject {
             @JsonProperty("has_children") @Nullable Boolean hasChildren,
             @JsonProperty("has_tasks") @Nullable Boolean hasTasks,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable TaskProjectMapped mapped,
             @JsonProperty("metadata") @Nullable List<TaskMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -110,6 +118,7 @@ public class TaskProject {
         this.hasChildren = hasChildren;
         this.hasTasks = hasTasks;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.parentId = parentId;
@@ -122,7 +131,8 @@ public class TaskProject {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -156,6 +166,13 @@ public class TaskProject {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<TaskProjectMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<TaskMetadata>> metadata() {
@@ -238,6 +255,15 @@ public class TaskProject {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public TaskProject withMapped(@Nullable TaskProjectMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public TaskProject withMetadata(@Nullable List<TaskMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -296,6 +322,7 @@ public class TaskProject {
             Utils.enhancedDeepEquals(this.hasChildren, other.hasChildren) &&
             Utils.enhancedDeepEquals(this.hasTasks, other.hasTasks) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -309,8 +336,9 @@ public class TaskProject {
         return Utils.enhancedHash(
             createdAt, description, groupIds,
             hasChildren, hasTasks, id,
-            metadata, name, parentId,
-            raw, updatedAt, userIds);
+            mapped, metadata, name,
+            parentId, raw, updatedAt,
+            userIds);
     }
     
     @Override
@@ -322,6 +350,7 @@ public class TaskProject {
                 "hasChildren", hasChildren,
                 "hasTasks", hasTasks,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "parentId", parentId,
@@ -344,6 +373,8 @@ public class TaskProject {
         private Boolean hasTasks;
 
         private String id;
+
+        private TaskProjectMapped mapped;
 
         private List<TaskMetadata> metadata;
 
@@ -400,6 +431,14 @@ public class TaskProject {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable TaskProjectMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<TaskMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -440,8 +479,9 @@ public class TaskProject {
             return new TaskProject(
                 createdAt, description, groupIds,
                 hasChildren, hasTasks, id,
-                metadata, name, parentId,
-                raw, updatedAt, userIds);
+                mapped, metadata, name,
+                parentId, raw, updatedAt,
+                userIds);
         }
 
     }

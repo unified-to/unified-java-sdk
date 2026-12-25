@@ -17,7 +17,8 @@ public enum GetAdsTargetQueryParamFields {
     AUDIENCE_COUNT_MIN("audience_count_min"),
     AUDIENCE_COUNT_MAX("audience_count_max"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

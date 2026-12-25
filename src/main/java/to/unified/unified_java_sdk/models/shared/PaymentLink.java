@@ -91,6 +91,13 @@ public class PaymentLink {
     @JsonProperty("lineitems")
     private List<PaymentLineitem> lineitems;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PaymentLinkMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -141,6 +148,7 @@ public class PaymentLink {
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("is_chargeable_now") @Nullable Boolean isChargeableNow,
             @JsonProperty("lineitems") @Nullable List<PaymentLineitem> lineitems,
+            @JsonProperty("mapped") @Nullable PaymentLinkMapped mapped,
             @JsonProperty("metadata") @Nullable List<PaymentMetadata> metadata,
             @JsonProperty("payment_id") @Nullable String paymentId,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -159,6 +167,7 @@ public class PaymentLink {
         this.isActive = isActive;
         this.isChargeableNow = isChargeableNow;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.paymentId = paymentId;
         this.raw = raw;
@@ -173,7 +182,8 @@ public class PaymentLink {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<Double> amount() {
@@ -237,6 +247,13 @@ public class PaymentLink {
 
     public Optional<List<PaymentLineitem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PaymentLinkMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<PaymentMetadata>> metadata() {
@@ -364,6 +381,15 @@ public class PaymentLink {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PaymentLink withMapped(@Nullable PaymentLinkMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PaymentLink withMetadata(@Nullable List<PaymentMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -431,6 +457,7 @@ public class PaymentLink {
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.isChargeableNow, other.isChargeableNow) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.paymentId, other.paymentId) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -446,8 +473,9 @@ public class PaymentLink {
             contactName, contactPhone, createdAt,
             currency, description, id,
             isActive, isChargeableNow, lineitems,
-            metadata, paymentId, raw,
-            successUrl, updatedAt, url);
+            mapped, metadata, paymentId,
+            raw, successUrl, updatedAt,
+            url);
     }
     
     @Override
@@ -465,6 +493,7 @@ public class PaymentLink {
                 "isActive", isActive,
                 "isChargeableNow", isChargeableNow,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "metadata", metadata,
                 "paymentId", paymentId,
                 "raw", raw,
@@ -499,6 +528,8 @@ public class PaymentLink {
         private Boolean isChargeableNow;
 
         private List<PaymentLineitem> lineitems;
+
+        private PaymentLinkMapped mapped;
 
         private List<PaymentMetadata> metadata;
 
@@ -591,6 +622,14 @@ public class PaymentLink {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PaymentLinkMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<PaymentMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -636,8 +675,9 @@ public class PaymentLink {
                 contactName, contactPhone, createdAt,
                 currency, description, id,
                 isActive, isChargeableNow, lineitems,
-                metadata, paymentId, raw,
-                successUrl, updatedAt, url);
+                mapped, metadata, paymentId,
+                raw, successUrl, updatedAt,
+                url);
         }
 
     }

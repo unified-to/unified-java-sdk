@@ -81,6 +81,13 @@ public class DmsPartsale {
     @JsonProperty("lines")
     private List<DmsPartline> lines;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private DmsPartsaleMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -188,6 +195,7 @@ public class DmsPartsale {
             @JsonProperty("freight_amount") @Nullable Double freightAmount,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("lines") @Nullable List<DmsPartline> lines,
+            @JsonProperty("mapped") @Nullable DmsPartsaleMapped mapped,
             @JsonProperty("metadata") @Nullable List<DmsMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("number") @Nullable String number,
@@ -213,6 +221,7 @@ public class DmsPartsale {
         this.freightAmount = freightAmount;
         this.id = id;
         this.lines = lines;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.notes = notes;
         this.number = number;
@@ -240,7 +249,7 @@ public class DmsPartsale {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -295,6 +304,13 @@ public class DmsPartsale {
 
     public Optional<List<DmsPartline>> lines() {
         return Optional.ofNullable(this.lines);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<DmsPartsaleMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<DmsMetadata>> metadata() {
@@ -462,6 +478,15 @@ public class DmsPartsale {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public DmsPartsale withMapped(@Nullable DmsPartsaleMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public DmsPartsale withMetadata(@Nullable List<DmsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -601,6 +626,7 @@ public class DmsPartsale {
             Utils.enhancedDeepEquals(this.freightAmount, other.freightAmount) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lines, other.lines) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.number, other.number) &&
@@ -625,12 +651,12 @@ public class DmsPartsale {
             closedAt, contactId, costAmount,
             createdAt, currency, discountAmount,
             freightAmount, id, lines,
-            metadata, notes, number,
-            payType, purchaseOrderNumber, raw,
-            salespersonUserId, shippedAt, shippingAddress,
-            status, subtotalAmount, taxAmount,
-            totalAmount, type, updatedAt,
-            vehicleId);
+            mapped, metadata, notes,
+            number, payType, purchaseOrderNumber,
+            raw, salespersonUserId, shippedAt,
+            shippingAddress, status, subtotalAmount,
+            taxAmount, totalAmount, type,
+            updatedAt, vehicleId);
     }
     
     @Override
@@ -645,6 +671,7 @@ public class DmsPartsale {
                 "freightAmount", freightAmount,
                 "id", id,
                 "lines", lines,
+                "mapped", mapped,
                 "metadata", metadata,
                 "notes", notes,
                 "number", number,
@@ -683,6 +710,8 @@ public class DmsPartsale {
         private String id;
 
         private List<DmsPartline> lines;
+
+        private DmsPartsaleMapped mapped;
 
         private List<DmsMetadata> metadata;
 
@@ -780,6 +809,14 @@ public class DmsPartsale {
 
         public Builder lines(@Nullable List<DmsPartline> lines) {
             this.lines = lines;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable DmsPartsaleMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -892,12 +929,12 @@ public class DmsPartsale {
                 closedAt, contactId, costAmount,
                 createdAt, currency, discountAmount,
                 freightAmount, id, lines,
-                metadata, notes, number,
-                payType, purchaseOrderNumber, raw,
-                salespersonUserId, shippedAt, shippingAddress,
-                status, subtotalAmount, taxAmount,
-                totalAmount, type, updatedAt,
-                vehicleId);
+                mapped, metadata, notes,
+                number, payType, purchaseOrderNumber,
+                raw, salespersonUserId, shippedAt,
+                shippingAddress, status, subtotalAmount,
+                taxAmount, totalAmount, type,
+                updatedAt, vehicleId);
         }
 
     }

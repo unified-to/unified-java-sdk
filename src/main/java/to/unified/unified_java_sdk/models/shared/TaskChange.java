@@ -36,6 +36,13 @@ public class TaskChange {
     @JsonProperty("items")
     private List<TaskChangeItem> items;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private TaskChangeMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -72,6 +79,7 @@ public class TaskChange {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("items") @Nullable List<TaskChangeItem> items,
+            @JsonProperty("mapped") @Nullable TaskChangeMapped mapped,
             @JsonProperty("metadata") @Nullable List<TaskMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("task_id") @Nullable String taskId,
@@ -80,6 +88,7 @@ public class TaskChange {
         this.createdAt = createdAt;
         this.id = id;
         this.items = items;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.taskId = taskId;
@@ -90,7 +99,7 @@ public class TaskChange {
     public TaskChange() {
         this(null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -106,6 +115,13 @@ public class TaskChange {
 
     public Optional<List<TaskChangeItem>> items() {
         return Optional.ofNullable(this.items);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<TaskChangeMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<TaskMetadata>> metadata() {
@@ -163,6 +179,15 @@ public class TaskChange {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public TaskChange withMapped(@Nullable TaskChangeMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public TaskChange withMetadata(@Nullable List<TaskMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -215,6 +240,7 @@ public class TaskChange {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.items, other.items) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.taskId, other.taskId) &&
@@ -226,8 +252,8 @@ public class TaskChange {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, id, items,
-            metadata, raw, taskId,
-            updatedAt, userId);
+            mapped, metadata, raw,
+            taskId, updatedAt, userId);
     }
     
     @Override
@@ -236,6 +262,7 @@ public class TaskChange {
                 "createdAt", createdAt,
                 "id", id,
                 "items", items,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "taskId", taskId,
@@ -251,6 +278,8 @@ public class TaskChange {
         private String id;
 
         private List<TaskChangeItem> items;
+
+        private TaskChangeMapped mapped;
 
         private List<TaskMetadata> metadata;
 
@@ -281,6 +310,14 @@ public class TaskChange {
 
         public Builder items(@Nullable List<TaskChangeItem> items) {
             this.items = items;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable TaskChangeMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -321,8 +358,8 @@ public class TaskChange {
         public TaskChange build() {
             return new TaskChange(
                 createdAt, id, items,
-                metadata, raw, taskId,
-                updatedAt, userId);
+                mapped, metadata, raw,
+                taskId, updatedAt, userId);
         }
 
     }

@@ -30,7 +30,8 @@ public enum UpdateHrisBankaccountQueryParamFields {
     PRIORITY("priority"),
     HOLDER_NAME("holder_name"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

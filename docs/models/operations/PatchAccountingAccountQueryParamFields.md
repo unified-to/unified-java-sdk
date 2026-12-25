@@ -29,3 +29,4 @@ PatchAccountingAccountQueryParamFields value = PatchAccountingAccountQueryParamF
 | `ORGANIZATION_ID`       | organization_id         |
 | `METADATA`              | metadata                |
 | `RAW`                   | raw                     |
+| `MAPPED`                | mapped                  |

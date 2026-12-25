@@ -57,6 +57,13 @@ public class HrisDocument {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisDocumentMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -96,6 +103,7 @@ public class HrisDocument {
             @JsonProperty("document_url") @Nullable String documentUrl,
             @JsonProperty("filename") @Nullable String filename,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable HrisDocumentMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("type") @Nullable HrisDocumentType type,
@@ -107,6 +115,7 @@ public class HrisDocument {
         this.documentUrl = documentUrl;
         this.filename = filename;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.type = type;
@@ -118,7 +127,7 @@ public class HrisDocument {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -155,6 +164,13 @@ public class HrisDocument {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisDocumentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -239,6 +255,15 @@ public class HrisDocument {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisDocument withMapped(@Nullable HrisDocumentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisDocument withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -294,6 +319,7 @@ public class HrisDocument {
             Utils.enhancedDeepEquals(this.documentUrl, other.documentUrl) &&
             Utils.enhancedDeepEquals(this.filename, other.filename) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.type, other.type) &&
@@ -306,8 +332,8 @@ public class HrisDocument {
         return Utils.enhancedHash(
             companyId, createdAt, documentData,
             documentUrl, filename, id,
-            metadata, raw, type,
-            updatedAt, userId);
+            mapped, metadata, raw,
+            type, updatedAt, userId);
     }
     
     @Override
@@ -319,6 +345,7 @@ public class HrisDocument {
                 "documentUrl", documentUrl,
                 "filename", filename,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "type", type,
@@ -340,6 +367,8 @@ public class HrisDocument {
         private String filename;
 
         private String id;
+
+        private HrisDocumentMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -397,6 +426,14 @@ public class HrisDocument {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisDocumentMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<HrisMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -435,8 +472,8 @@ public class HrisDocument {
             return new HrisDocument(
                 companyId, createdAt, documentData,
                 documentUrl, filename, id,
-                metadata, raw, type,
-                updatedAt, userId);
+                mapped, metadata, raw,
+                type, updatedAt, userId);
         }
 
     }

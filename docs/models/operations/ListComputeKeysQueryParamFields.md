@@ -28,3 +28,4 @@ ListComputeKeysQueryParamFields value = ListComputeKeysQueryParamFields.ID;
 | `EXPIRES_AT`   | expires_at     |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

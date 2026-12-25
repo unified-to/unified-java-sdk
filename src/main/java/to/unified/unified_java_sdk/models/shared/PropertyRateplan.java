@@ -78,6 +78,13 @@ public class PropertyRateplan {
     private String listingId;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyRateplanMapped mapped;
+
+    /**
      * maximum length of stay, in nights
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -157,6 +164,7 @@ public class PropertyRateplan {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("listing_id") @Nullable String listingId,
+            @JsonProperty("mapped") @Nullable PropertyRateplanMapped mapped,
             @JsonProperty("max_nights") @Nullable Double maxNights,
             @JsonProperty("meal_plan") @Nullable MealPlan mealPlan,
             @JsonProperty("metadata") @Nullable List<PropertyMetadata> metadata,
@@ -175,6 +183,7 @@ public class PropertyRateplan {
         this.id = id;
         this.isActive = isActive;
         this.listingId = listingId;
+        this.mapped = mapped;
         this.maxNights = maxNights;
         this.mealPlan = mealPlan;
         this.metadata = metadata;
@@ -193,7 +202,8 @@ public class PropertyRateplan {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -250,6 +260,13 @@ public class PropertyRateplan {
      */
     public Optional<String> listingId() {
         return Optional.ofNullable(this.listingId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyRateplanMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -400,6 +417,15 @@ public class PropertyRateplan {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyRateplan withMapped(@Nullable PropertyRateplanMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * maximum length of stay, in nights
      */
     public PropertyRateplan withMaxNights(@Nullable Double maxNights) {
@@ -507,6 +533,7 @@ public class PropertyRateplan {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.listingId, other.listingId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maxNights, other.maxNights) &&
             Utils.enhancedDeepEquals(this.mealPlan, other.mealPlan) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
@@ -524,10 +551,11 @@ public class PropertyRateplan {
         return Utils.enhancedHash(
             cancellationPolicy, code, createdAt,
             currency, description, id,
-            isActive, listingId, maxNights,
-            mealPlan, metadata, minNights,
-            name, parentId, raw,
-            startPriceAmount, unittypeId, updatedAt);
+            isActive, listingId, mapped,
+            maxNights, mealPlan, metadata,
+            minNights, name, parentId,
+            raw, startPriceAmount, unittypeId,
+            updatedAt);
     }
     
     @Override
@@ -541,6 +569,7 @@ public class PropertyRateplan {
                 "id", id,
                 "isActive", isActive,
                 "listingId", listingId,
+                "mapped", mapped,
                 "maxNights", maxNights,
                 "mealPlan", mealPlan,
                 "metadata", metadata,
@@ -571,6 +600,8 @@ public class PropertyRateplan {
         private Boolean isActive;
 
         private String listingId;
+
+        private PropertyRateplanMapped mapped;
 
         private Double maxNights;
 
@@ -661,6 +692,14 @@ public class PropertyRateplan {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyRateplanMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * maximum length of stay, in nights
          */
         public Builder maxNights(@Nullable Double maxNights) {
@@ -744,10 +783,11 @@ public class PropertyRateplan {
             return new PropertyRateplan(
                 cancellationPolicy, code, createdAt,
                 currency, description, id,
-                isActive, listingId, maxNights,
-                mealPlan, metadata, minNights,
-                name, parentId, raw,
-                startPriceAmount, unittypeId, updatedAt);
+                isActive, listingId, mapped,
+                maxNights, mealPlan, metadata,
+                minNights, name, parentId,
+                raw, startPriceAmount, unittypeId,
+                updatedAt);
         }
 
     }

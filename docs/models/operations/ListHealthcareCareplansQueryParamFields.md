@@ -30,3 +30,4 @@ ListHealthcareCareplansQueryParamFields value = ListHealthcareCareplansQueryPara
 | `NOTES`            | notes              |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

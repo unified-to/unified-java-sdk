@@ -73,6 +73,13 @@ public class EnrichLocation {
     private Double longitude;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private EnrichLocationMapped mapped;
+
+    /**
      * The raw data returned by the integration for this location
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -103,6 +110,7 @@ public class EnrichLocation {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("latitude") @Nullable Double latitude,
             @JsonProperty("longitude") @Nullable Double longitude,
+            @JsonProperty("mapped") @Nullable EnrichLocationMapped mapped,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("type") @Nullable EnrichLocationType type,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt) {
@@ -113,6 +121,7 @@ public class EnrichLocation {
         this.id = id;
         this.latitude = latitude;
         this.longitude = longitude;
+        this.mapped = mapped;
         this.raw = raw;
         this.type = type;
         this.updatedAt = updatedAt;
@@ -122,7 +131,7 @@ public class EnrichLocation {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -172,6 +181,13 @@ public class EnrichLocation {
      */
     public Optional<Double> longitude() {
         return Optional.ofNullable(this.longitude);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<EnrichLocationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -265,6 +281,15 @@ public class EnrichLocation {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public EnrichLocation withMapped(@Nullable EnrichLocationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * The raw data returned by the integration for this location
      */
     public EnrichLocation withRaw(@Nullable Map<String, Object> raw) {
@@ -309,6 +334,7 @@ public class EnrichLocation {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.latitude, other.latitude) &&
             Utils.enhancedDeepEquals(this.longitude, other.longitude) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.type, other.type) &&
             Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt);
@@ -319,8 +345,8 @@ public class EnrichLocation {
         return Utils.enhancedHash(
             address, confidence, createdAt,
             formattedAddress, id, latitude,
-            longitude, raw, type,
-            updatedAt);
+            longitude, mapped, raw,
+            type, updatedAt);
     }
     
     @Override
@@ -333,6 +359,7 @@ public class EnrichLocation {
                 "id", id,
                 "latitude", latitude,
                 "longitude", longitude,
+                "mapped", mapped,
                 "raw", raw,
                 "type", type,
                 "updatedAt", updatedAt);
@@ -354,6 +381,8 @@ public class EnrichLocation {
         private Double latitude;
 
         private Double longitude;
+
+        private EnrichLocationMapped mapped;
 
         private Map<String, Object> raw;
 
@@ -422,6 +451,14 @@ public class EnrichLocation {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable EnrichLocationMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * The raw data returned by the integration for this location
          */
         public Builder raw(@Nullable Map<String, Object> raw) {
@@ -450,8 +487,8 @@ public class EnrichLocation {
             return new EnrichLocation(
                 address, confidence, createdAt,
                 formattedAddress, id, latitude,
-                longitude, raw, type,
-                updatedAt);
+                longitude, mapped, raw,
+                type, updatedAt);
         }
 
     }

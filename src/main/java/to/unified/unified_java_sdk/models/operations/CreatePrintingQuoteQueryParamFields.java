@@ -23,7 +23,8 @@ public enum CreatePrintingQuoteQueryParamFields {
     TOTAL_AMOUNT("total_amount"),
     SHIPPING_OPTIONS("shipping_options"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

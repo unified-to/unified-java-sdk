@@ -26,3 +26,4 @@ ListHealthcareSlotsQueryParamFields value = ListHealthcareSlotsQueryParamFields.
 | `NOTES`           | notes             |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

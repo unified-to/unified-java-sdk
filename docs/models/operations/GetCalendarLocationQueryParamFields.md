@@ -23,3 +23,4 @@ GetCalendarLocationQueryParamFields value = GetCalendarLocationQueryParamFields.
 | `TIMEZONE`   | timezone     |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

@@ -27,3 +27,4 @@ ListPropertyConversationsQueryParamFields value = ListPropertyConversationsQuery
 | `MESSAGES`       | messages         |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

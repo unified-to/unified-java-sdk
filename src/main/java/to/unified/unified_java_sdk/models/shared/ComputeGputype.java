@@ -91,6 +91,13 @@ public class ComputeGputype {
     private String id;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ComputeGputypeMapped mapped;
+
+    /**
      * System memory in MiB
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -149,6 +156,7 @@ public class ComputeGputype {
             @JsonProperty("gpu_memory_mb") @Nullable Double gpuMemoryMb,
             @JsonProperty("gpu_model") @Nullable GpuModel gpuModel,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable ComputeGputypeMapped mapped,
             @JsonProperty("memory_mb") @Nullable Double memoryMb,
             @JsonProperty("metadata") @Nullable List<ComputeMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -166,6 +174,7 @@ public class ComputeGputype {
         this.gpuMemoryMb = gpuMemoryMb;
         this.gpuModel = gpuModel;
         this.id = id;
+        this.mapped = mapped;
         this.memoryMb = memoryMb;
         this.metadata = metadata;
         this.name = name;
@@ -181,7 +190,7 @@ public class ComputeGputype {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -252,6 +261,13 @@ public class ComputeGputype {
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ComputeGputypeMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -396,6 +412,15 @@ public class ComputeGputype {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ComputeGputype withMapped(@Nullable ComputeGputypeMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * System memory in MiB
      */
     public ComputeGputype withMemoryMb(@Nullable Double memoryMb) {
@@ -475,6 +500,7 @@ public class ComputeGputype {
             Utils.enhancedDeepEquals(this.gpuMemoryMb, other.gpuMemoryMb) &&
             Utils.enhancedDeepEquals(this.gpuModel, other.gpuModel) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.memoryMb, other.memoryMb) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -490,9 +516,9 @@ public class ComputeGputype {
             architecture, availability, cpuCount,
             createdAt, diskMb, gpuCount,
             gpuManufacturer, gpuMemoryMb, gpuModel,
-            id, memoryMb, metadata,
-            name, prices, raw,
-            sku, updatedAt);
+            id, mapped, memoryMb,
+            metadata, name, prices,
+            raw, sku, updatedAt);
     }
     
     @Override
@@ -508,6 +534,7 @@ public class ComputeGputype {
                 "gpuMemoryMb", gpuMemoryMb,
                 "gpuModel", gpuModel,
                 "id", id,
+                "mapped", mapped,
                 "memoryMb", memoryMb,
                 "metadata", metadata,
                 "name", name,
@@ -539,6 +566,8 @@ public class ComputeGputype {
         private GpuModel gpuModel;
 
         private String id;
+
+        private ComputeGputypeMapped mapped;
 
         private Double memoryMb;
 
@@ -639,6 +668,14 @@ public class ComputeGputype {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ComputeGputypeMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * System memory in MiB
          */
         public Builder memoryMb(@Nullable Double memoryMb) {
@@ -696,9 +733,9 @@ public class ComputeGputype {
                 architecture, availability, cpuCount,
                 createdAt, diskMb, gpuCount,
                 gpuManufacturer, gpuMemoryMb, gpuModel,
-                id, memoryMb, metadata,
-                name, prices, raw,
-                sku, updatedAt);
+                id, mapped, memoryMb,
+                metadata, name, prices,
+                raw, sku, updatedAt);
         }
 
     }

@@ -27,7 +27,8 @@ public enum PatchHealthcareAppointmentQueryParamFields {
     IS_VIRTUAL("is_virtual"),
     MEETING_URL("meeting_url"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

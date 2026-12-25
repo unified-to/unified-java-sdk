@@ -126,6 +126,13 @@ public class PaymentPayment {
     @JsonProperty("location_id")
     private String locationId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PaymentPaymentMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -233,6 +240,7 @@ public class PaymentPayment {
             @JsonProperty("invoice_id") @Nullable String invoiceId,
             @JsonProperty("link_id") @Nullable String linkId,
             @JsonProperty("location_id") @Nullable String locationId,
+            @JsonProperty("mapped") @Nullable PaymentPaymentMapped mapped,
             @JsonProperty("metadata") @Nullable List<PaymentMetadata> metadata,
             @JsonProperty("net_amount") @Nullable Double netAmount,
             @JsonProperty("notes") @Nullable String notes,
@@ -265,6 +273,7 @@ public class PaymentPayment {
         this.invoiceId = invoiceId;
         this.linkId = linkId;
         this.locationId = locationId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.netAmount = netAmount;
         this.notes = notes;
@@ -293,7 +302,7 @@ public class PaymentPayment {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -393,6 +402,13 @@ public class PaymentPayment {
      */
     public Optional<String> locationId() {
         return Optional.ofNullable(this.locationId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PaymentPaymentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<PaymentMetadata>> metadata() {
@@ -612,6 +628,15 @@ public class PaymentPayment {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PaymentPayment withMapped(@Nullable PaymentPaymentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PaymentPayment withMetadata(@Nullable List<PaymentMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -749,6 +774,7 @@ public class PaymentPayment {
             Utils.enhancedDeepEquals(this.invoiceId, other.invoiceId) &&
             Utils.enhancedDeepEquals(this.linkId, other.linkId) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.netAmount, other.netAmount) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -774,12 +800,12 @@ public class PaymentPayment {
             contactId, createdAt, currency,
             deviceId, exchangeRate, feeAmount,
             id, invoiceId, linkId,
-            locationId, metadata, netAmount,
-            notes, organizationId, paidAt,
-            paymentMethod, raw, reference,
-            salesorderId, status, tenderType,
-            tipAmount, totalAmount, type,
-            updatedAt);
+            locationId, mapped, metadata,
+            netAmount, notes, organizationId,
+            paidAt, paymentMethod, raw,
+            reference, salesorderId, status,
+            tenderType, tipAmount, totalAmount,
+            type, updatedAt);
     }
     
     @Override
@@ -801,6 +827,7 @@ public class PaymentPayment {
                 "invoiceId", invoiceId,
                 "linkId", linkId,
                 "locationId", locationId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "netAmount", netAmount,
                 "notes", notes,
@@ -852,6 +879,8 @@ public class PaymentPayment {
         private String linkId;
 
         private String locationId;
+
+        private PaymentPaymentMapped mapped;
 
         private List<PaymentMetadata> metadata;
 
@@ -1002,6 +1031,14 @@ public class PaymentPayment {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PaymentPaymentMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<PaymentMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1105,12 +1142,12 @@ public class PaymentPayment {
                 contactId, createdAt, currency,
                 deviceId, exchangeRate, feeAmount,
                 id, invoiceId, linkId,
-                locationId, metadata, netAmount,
-                notes, organizationId, paidAt,
-                paymentMethod, raw, reference,
-                salesorderId, status, tenderType,
-                tipAmount, totalAmount, type,
-                updatedAt);
+                locationId, mapped, metadata,
+                netAmount, notes, organizationId,
+                paidAt, paymentMethod, raw,
+                reference, salesorderId, status,
+                tenderType, tipAmount, totalAmount,
+                type, updatedAt);
         }
 
 

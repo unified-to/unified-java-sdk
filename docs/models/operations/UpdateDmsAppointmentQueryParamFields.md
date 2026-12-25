@@ -33,3 +33,4 @@ UpdateDmsAppointmentQueryParamFields value = UpdateDmsAppointmentQueryParamField
 | `SERVICES`          | services            |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

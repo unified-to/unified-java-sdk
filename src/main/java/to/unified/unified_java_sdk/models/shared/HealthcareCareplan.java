@@ -76,6 +76,13 @@ public class HealthcareCareplan {
     private String id;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HealthcareCareplanMapped mapped;
+
+    /**
      * Custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -148,6 +155,7 @@ public class HealthcareCareplan {
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("goal_ids") @Nullable List<String> goalIds,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable HealthcareCareplanMapped mapped,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("notes") @Nullable String notes,
@@ -165,6 +173,7 @@ public class HealthcareCareplan {
         this.endAt = endAt;
         this.goalIds = goalIds;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.notes = notes;
@@ -182,7 +191,7 @@ public class HealthcareCareplan {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -239,6 +248,13 @@ public class HealthcareCareplan {
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HealthcareCareplanMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -382,6 +398,15 @@ public class HealthcareCareplan {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HealthcareCareplan withMapped(@Nullable HealthcareCareplanMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Custom field values
      */
     public HealthcareCareplan withMetadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -480,6 +505,7 @@ public class HealthcareCareplan {
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.goalIds, other.goalIds) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -496,10 +522,10 @@ public class HealthcareCareplan {
         return Utils.enhancedHash(
             codes, conditionIds, createdAt,
             description, encounterId, endAt,
-            goalIds, id, metadata,
-            name, notes, patientId,
-            practitionerIds, raw, startAt,
-            status, updatedAt);
+            goalIds, id, mapped,
+            metadata, name, notes,
+            patientId, practitionerIds, raw,
+            startAt, status, updatedAt);
     }
     
     @Override
@@ -513,6 +539,7 @@ public class HealthcareCareplan {
                 "endAt", endAt,
                 "goalIds", goalIds,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "notes", notes,
@@ -542,6 +569,8 @@ public class HealthcareCareplan {
         private List<String> goalIds;
 
         private String id;
+
+        private HealthcareCareplanMapped mapped;
 
         private List<HealthcareMetadata> metadata;
 
@@ -630,6 +659,14 @@ public class HealthcareCareplan {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HealthcareCareplanMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * Custom field values
          */
         public Builder metadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -705,10 +742,10 @@ public class HealthcareCareplan {
             return new HealthcareCareplan(
                 codes, conditionIds, createdAt,
                 description, encounterId, endAt,
-                goalIds, id, metadata,
-                name, notes, patientId,
-                practitionerIds, raw, startAt,
-                status, updatedAt);
+                goalIds, id, mapped,
+                metadata, name, notes,
+                patientId, practitionerIds, raw,
+                startAt, status, updatedAt);
         }
 
     }

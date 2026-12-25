@@ -28,7 +28,8 @@ public enum GetHealthcareMedicationQueryParamFields {
     DOSE_NUMBER("dose_number"),
     DOSE_UNIT("dose_unit"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

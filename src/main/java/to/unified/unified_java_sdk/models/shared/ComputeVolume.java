@@ -49,6 +49,13 @@ public class ComputeVolume {
     private List<String> instanceIds;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ComputeVolumeMapped mapped;
+
+    /**
      * Vendor labels, tags and metadata
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -117,6 +124,7 @@ public class ComputeVolume {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("instance_ids") @Nullable List<String> instanceIds,
+            @JsonProperty("mapped") @Nullable ComputeVolumeMapped mapped,
             @JsonProperty("metadata") @Nullable List<ComputeMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -130,6 +138,7 @@ public class ComputeVolume {
         this.createdAt = createdAt;
         this.id = id;
         this.instanceIds = instanceIds;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -146,7 +155,7 @@ public class ComputeVolume {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -175,6 +184,13 @@ public class ComputeVolume {
      */
     public Optional<List<String>> instanceIds() {
         return Optional.ofNullable(this.instanceIds);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ComputeVolumeMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -282,6 +298,15 @@ public class ComputeVolume {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ComputeVolume withMapped(@Nullable ComputeVolumeMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Vendor labels, tags and metadata
      */
     public ComputeVolume withMetadata(@Nullable List<ComputeMetadata> metadata) {
@@ -376,6 +401,7 @@ public class ComputeVolume {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.instanceIds, other.instanceIds) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -391,10 +417,10 @@ public class ComputeVolume {
     public int hashCode() {
         return Utils.enhancedHash(
             availabilityZone, createdAt, id,
-            instanceIds, metadata, name,
-            raw, regionId, sizeMb,
-            status, type, updatedAt,
-            usedMb);
+            instanceIds, mapped, metadata,
+            name, raw, regionId,
+            sizeMb, status, type,
+            updatedAt, usedMb);
     }
     
     @Override
@@ -404,6 +430,7 @@ public class ComputeVolume {
                 "createdAt", createdAt,
                 "id", id,
                 "instanceIds", instanceIds,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -425,6 +452,8 @@ public class ComputeVolume {
         private String id;
 
         private List<String> instanceIds;
+
+        private ComputeVolumeMapped mapped;
 
         private List<ComputeMetadata> metadata;
 
@@ -477,6 +506,14 @@ public class ComputeVolume {
          */
         public Builder instanceIds(@Nullable List<String> instanceIds) {
             this.instanceIds = instanceIds;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ComputeVolumeMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -555,10 +592,10 @@ public class ComputeVolume {
         public ComputeVolume build() {
             return new ComputeVolume(
                 availabilityZone, createdAt, id,
-                instanceIds, metadata, name,
-                raw, regionId, sizeMb,
-                status, type, updatedAt,
-                usedMb);
+                instanceIds, mapped, metadata,
+                name, raw, regionId,
+                sizeMb, status, type,
+                updatedAt, usedMb);
         }
 
     }

@@ -97,6 +97,13 @@ public class AccountingBankfeedtransaction {
     private Boolean isPending;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingBankfeedtransactionMapped mapped;
+
+    /**
      * counterparty as reported by the bank
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -170,6 +177,7 @@ public class AccountingBankfeedtransaction {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_pending") @Nullable Boolean isPending,
+            @JsonProperty("mapped") @Nullable AccountingBankfeedtransactionMapped mapped,
             @JsonProperty("merchant_name") @Nullable String merchantName,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -190,6 +198,7 @@ public class AccountingBankfeedtransaction {
         this.description = description;
         this.id = id;
         this.isPending = isPending;
+        this.mapped = mapped;
         this.merchantName = merchantName;
         this.metadata = metadata;
         this.organizationId = organizationId;
@@ -208,7 +217,7 @@ public class AccountingBankfeedtransaction {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -283,6 +292,13 @@ public class AccountingBankfeedtransaction {
      */
     public Optional<Boolean> isPending() {
         return Optional.ofNullable(this.isPending);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingBankfeedtransactionMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -447,6 +463,15 @@ public class AccountingBankfeedtransaction {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingBankfeedtransaction withMapped(@Nullable AccountingBankfeedtransactionMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * counterparty as reported by the bank
      */
     public AccountingBankfeedtransaction withMerchantName(@Nullable String merchantName) {
@@ -545,6 +570,7 @@ public class AccountingBankfeedtransaction {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isPending, other.isPending) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.merchantName, other.merchantName) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -562,10 +588,10 @@ public class AccountingBankfeedtransaction {
             accountId, amount, bankCategory,
             bankfeedaccountId, categoryIds, contactId,
             createdAt, currency, description,
-            id, isPending, merchantName,
-            metadata, organizationId, postedAt,
-            raw, reference, transactionAt,
-            type, updatedAt);
+            id, isPending, mapped,
+            merchantName, metadata, organizationId,
+            postedAt, raw, reference,
+            transactionAt, type, updatedAt);
     }
     
     @Override
@@ -582,6 +608,7 @@ public class AccountingBankfeedtransaction {
                 "description", description,
                 "id", id,
                 "isPending", isPending,
+                "mapped", mapped,
                 "merchantName", merchantName,
                 "metadata", metadata,
                 "organizationId", organizationId,
@@ -617,6 +644,8 @@ public class AccountingBankfeedtransaction {
         private String id;
 
         private Boolean isPending;
+
+        private AccountingBankfeedtransactionMapped mapped;
 
         private String merchantName;
 
@@ -726,6 +755,14 @@ public class AccountingBankfeedtransaction {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingBankfeedtransactionMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * counterparty as reported by the bank
          */
         public Builder merchantName(@Nullable String merchantName) {
@@ -799,10 +836,10 @@ public class AccountingBankfeedtransaction {
                 accountId, amount, bankCategory,
                 bankfeedaccountId, categoryIds, contactId,
                 createdAt, currency, description,
-                id, isPending, merchantName,
-                metadata, organizationId, postedAt,
-                raw, reference, transactionAt,
-                type, updatedAt);
+                id, isPending, mapped,
+                merchantName, metadata, organizationId,
+                postedAt, raw, reference,
+                transactionAt, type, updatedAt);
         }
 
     }

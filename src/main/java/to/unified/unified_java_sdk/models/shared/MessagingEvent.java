@@ -49,6 +49,13 @@ public class MessagingEvent {
     @JsonProperty("is_replacing_original")
     private Boolean isReplacingOriginal;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private MessagingEventMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("message")
@@ -81,6 +88,7 @@ public class MessagingEvent {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_replacing_original") @Nullable Boolean isReplacingOriginal,
+            @JsonProperty("mapped") @Nullable MessagingEventMapped mapped,
             @JsonProperty("message") @Nullable PropertyMessagingEventMessage message,
             @JsonProperty("metadata") @Nullable List<MessagingMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -91,6 +99,7 @@ public class MessagingEvent {
         this.createdAt = createdAt;
         this.id = id;
         this.isReplacingOriginal = isReplacingOriginal;
+        this.mapped = mapped;
         this.message = message;
         this.metadata = metadata;
         this.raw = raw;
@@ -102,7 +111,7 @@ public class MessagingEvent {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<PropertyMessagingEventButton> button() {
@@ -129,6 +138,13 @@ public class MessagingEvent {
 
     public Optional<Boolean> isReplacingOriginal() {
         return Optional.ofNullable(this.isReplacingOriginal);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<MessagingEventMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<PropertyMessagingEventMessage> message() {
@@ -192,6 +208,15 @@ public class MessagingEvent {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public MessagingEvent withMapped(@Nullable MessagingEventMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public MessagingEvent withMessage(@Nullable PropertyMessagingEventMessage message) {
         this.message = message;
         return this;
@@ -237,6 +262,7 @@ public class MessagingEvent {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isReplacingOriginal, other.isReplacingOriginal) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.message, other.message) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -248,9 +274,9 @@ public class MessagingEvent {
     public int hashCode() {
         return Utils.enhancedHash(
             button, channel, createdAt,
-            id, isReplacingOriginal, message,
-            metadata, raw, type,
-            user);
+            id, isReplacingOriginal, mapped,
+            message, metadata, raw,
+            type, user);
     }
     
     @Override
@@ -261,6 +287,7 @@ public class MessagingEvent {
                 "createdAt", createdAt,
                 "id", id,
                 "isReplacingOriginal", isReplacingOriginal,
+                "mapped", mapped,
                 "message", message,
                 "metadata", metadata,
                 "raw", raw,
@@ -280,6 +307,8 @@ public class MessagingEvent {
         private String id;
 
         private Boolean isReplacingOriginal;
+
+        private MessagingEventMapped mapped;
 
         private PropertyMessagingEventMessage message;
 
@@ -326,6 +355,14 @@ public class MessagingEvent {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable MessagingEventMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder message(@Nullable PropertyMessagingEventMessage message) {
             this.message = message;
             return this;
@@ -354,9 +391,9 @@ public class MessagingEvent {
         public MessagingEvent build() {
             return new MessagingEvent(
                 button, channel, createdAt,
-                id, isReplacingOriginal, message,
-                metadata, raw, type,
-                user);
+                id, isReplacingOriginal, mapped,
+                message, metadata, raw,
+                type, user);
         }
 
     }

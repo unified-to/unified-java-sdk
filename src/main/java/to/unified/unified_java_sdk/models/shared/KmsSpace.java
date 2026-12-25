@@ -42,6 +42,13 @@ public class KmsSpace {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private KmsSpaceMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -89,6 +96,7 @@ public class KmsSpace {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable KmsSpaceMapped mapped,
             @JsonProperty("metadata") @Nullable List<KmsPageMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -100,6 +108,7 @@ public class KmsSpace {
         this.description = description;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.parentId = parentId;
@@ -113,7 +122,7 @@ public class KmsSpace {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -133,6 +142,13 @@ public class KmsSpace {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<KmsSpaceMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<KmsPageMetadata>> metadata() {
@@ -204,6 +220,15 @@ public class KmsSpace {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public KmsSpace withMapped(@Nullable KmsSpaceMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public KmsSpace withMetadata(@Nullable List<KmsPageMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -269,6 +294,7 @@ public class KmsSpace {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -282,9 +308,9 @@ public class KmsSpace {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, description, id,
-            isActive, metadata, name,
-            parentId, parentPageId, raw,
-            updatedAt, userId);
+            isActive, mapped, metadata,
+            name, parentId, parentPageId,
+            raw, updatedAt, userId);
     }
     
     @Override
@@ -294,6 +320,7 @@ public class KmsSpace {
                 "description", description,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "parentId", parentId,
@@ -313,6 +340,8 @@ public class KmsSpace {
         private String id;
 
         private Boolean isActive;
+
+        private KmsSpaceMapped mapped;
 
         private List<KmsPageMetadata> metadata;
 
@@ -352,6 +381,14 @@ public class KmsSpace {
 
         public Builder isActive(@Nullable Boolean isActive) {
             this.isActive = isActive;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable KmsSpaceMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -402,9 +439,9 @@ public class KmsSpace {
         public KmsSpace build() {
             return new KmsSpace(
                 createdAt, description, id,
-                isActive, metadata, name,
-                parentId, parentPageId, raw,
-                updatedAt, userId);
+                isActive, mapped, metadata,
+                name, parentId, parentPageId,
+                raw, updatedAt, userId);
         }
 
     }

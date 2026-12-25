@@ -102,6 +102,13 @@ public class HrisBankaccount {
     @JsonProperty("is_primary")
     private Boolean isPrimary;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisBankaccountMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -176,6 +183,7 @@ public class HrisBankaccount {
             @JsonProperty("iban") @Nullable String iban,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_primary") @Nullable Boolean isPrimary,
+            @JsonProperty("mapped") @Nullable HrisBankaccountMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("priority") @Nullable Double priority,
@@ -198,6 +206,7 @@ public class HrisBankaccount {
         this.iban = iban;
         this.id = id;
         this.isPrimary = isPrimary;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.priority = priority;
@@ -217,7 +226,7 @@ public class HrisBankaccount {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<String> accountNumber() {
@@ -294,6 +303,13 @@ public class HrisBankaccount {
      */
     public Optional<Boolean> isPrimary() {
         return Optional.ofNullable(this.isPrimary);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisBankaccountMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -460,6 +476,15 @@ public class HrisBankaccount {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisBankaccount withMapped(@Nullable HrisBankaccountMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisBankaccount withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -558,6 +583,7 @@ public class HrisBankaccount {
             Utils.enhancedDeepEquals(this.iban, other.iban) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isPrimary, other.isPrimary) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.priority, other.priority) &&
@@ -576,10 +602,10 @@ public class HrisBankaccount {
             bankName, bic, companyId,
             countryCode, createdAt, currency,
             holderName, iban, id,
-            isPrimary, metadata, name,
-            priority, raw, routingNumber,
-            splitAmount, splitType, updatedAt,
-            userId);
+            isPrimary, mapped, metadata,
+            name, priority, raw,
+            routingNumber, splitAmount, splitType,
+            updatedAt, userId);
     }
     
     @Override
@@ -598,6 +624,7 @@ public class HrisBankaccount {
                 "iban", iban,
                 "id", id,
                 "isPrimary", isPrimary,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "priority", priority,
@@ -637,6 +664,8 @@ public class HrisBankaccount {
         private String id;
 
         private Boolean isPrimary;
+
+        private HrisBankaccountMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -749,6 +778,14 @@ public class HrisBankaccount {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisBankaccountMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<HrisMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -821,10 +858,10 @@ public class HrisBankaccount {
                 bankName, bic, companyId,
                 countryCode, createdAt, currency,
                 holderName, iban, id,
-                isPrimary, metadata, name,
-                priority, raw, routingNumber,
-                splitAmount, splitType, updatedAt,
-                userId);
+                isPrimary, mapped, metadata,
+                name, priority, raw,
+                routingNumber, splitAmount, splitType,
+                updatedAt, userId);
         }
 
     }

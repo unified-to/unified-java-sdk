@@ -25,3 +25,4 @@ GetLmsClassQueryParamFields value = GetLmsClassQueryParamFields.ID;
 | `STUDENTS`    | students      |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

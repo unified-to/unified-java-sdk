@@ -34,3 +34,4 @@ GetHealthcareObservationQueryParamFields value = GetHealthcareObservationQueryPa
 | `NOTES`           | notes             |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

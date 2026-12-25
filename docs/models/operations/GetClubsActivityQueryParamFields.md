@@ -57,3 +57,4 @@ GetClubsActivityQueryParamFields value = GetClubsActivityQueryParamFields.ID;
 | `PR_COUNT`               | pr_count                 |
 | `METADATA`               | metadata                 |
 | `RAW`                    | raw                      |
+| `MAPPED`                 | mapped                   |

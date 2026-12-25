@@ -15,7 +15,8 @@ public enum ListAtsApplicationstatusesQueryParamFields {
     ORIGINAL_STATUS("original_status"),
     DESCRIPTION("description"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

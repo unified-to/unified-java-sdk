@@ -106,6 +106,13 @@ public class ComputeTemplate {
     private OffsetDateTime lastUsedAt;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ComputeTemplateMapped mapped;
+
+    /**
      * Default memory in MiB
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -175,6 +182,7 @@ public class ComputeTemplate {
             @JsonProperty("image") @Nullable String image,
             @JsonProperty("is_public") @Nullable Boolean isPublic,
             @JsonProperty("last_used_at") @Nullable OffsetDateTime lastUsedAt,
+            @JsonProperty("mapped") @Nullable ComputeTemplateMapped mapped,
             @JsonProperty("memory_mb") @Nullable Double memoryMb,
             @JsonProperty("metadata") @Nullable List<ComputeMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -195,6 +203,7 @@ public class ComputeTemplate {
         this.image = image;
         this.isPublic = isPublic;
         this.lastUsedAt = lastUsedAt;
+        this.mapped = mapped;
         this.memoryMb = memoryMb;
         this.metadata = metadata;
         this.name = name;
@@ -212,7 +221,7 @@ public class ComputeTemplate {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -297,6 +306,13 @@ public class ComputeTemplate {
      */
     public Optional<OffsetDateTime> lastUsedAt() {
         return Optional.ofNullable(this.lastUsedAt);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ComputeTemplateMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -469,6 +485,15 @@ public class ComputeTemplate {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ComputeTemplate withMapped(@Nullable ComputeTemplateMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Default memory in MiB
      */
     public ComputeTemplate withMemoryMb(@Nullable Double memoryMb) {
@@ -562,6 +587,7 @@ public class ComputeTemplate {
             Utils.enhancedDeepEquals(this.image, other.image) &&
             Utils.enhancedDeepEquals(this.isPublic, other.isPublic) &&
             Utils.enhancedDeepEquals(this.lastUsedAt, other.lastUsedAt) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.memoryMb, other.memoryMb) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -579,9 +605,9 @@ public class ComputeTemplate {
             diskMb, dockerfile, env,
             gpuCount, gpuModel, id,
             image, isPublic, lastUsedAt,
-            memoryMb, metadata, name,
-            ports, raw, startCommand,
-            status, updatedAt);
+            mapped, memoryMb, metadata,
+            name, ports, raw,
+            startCommand, status, updatedAt);
     }
     
     @Override
@@ -599,6 +625,7 @@ public class ComputeTemplate {
                 "image", image,
                 "isPublic", isPublic,
                 "lastUsedAt", lastUsedAt,
+                "mapped", mapped,
                 "memoryMb", memoryMb,
                 "metadata", metadata,
                 "name", name,
@@ -635,6 +662,8 @@ public class ComputeTemplate {
         private Boolean isPublic;
 
         private OffsetDateTime lastUsedAt;
+
+        private ComputeTemplateMapped mapped;
 
         private Double memoryMb;
 
@@ -753,6 +782,14 @@ public class ComputeTemplate {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ComputeTemplateMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * Default memory in MiB
          */
         public Builder memoryMb(@Nullable Double memoryMb) {
@@ -822,9 +859,9 @@ public class ComputeTemplate {
                 diskMb, dockerfile, env,
                 gpuCount, gpuModel, id,
                 image, isPublic, lastUsedAt,
-                memoryMb, metadata, name,
-                ports, raw, startCommand,
-                status, updatedAt);
+                mapped, memoryMb, metadata,
+                name, ports, raw,
+                startCommand, status, updatedAt);
         }
 
     }

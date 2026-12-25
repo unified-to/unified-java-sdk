@@ -14,7 +14,8 @@ public enum ListCrmTaxonomiesQueryParamFields {
     LABEL("label"),
     TYPE("type"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

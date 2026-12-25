@@ -32,3 +32,4 @@ ListPlmChangesQueryParamFields value = ListPlmChangesQueryParamFields.ID;
 | `URL`            | url              |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

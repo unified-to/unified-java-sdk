@@ -29,7 +29,8 @@ public enum UpdatePropertyResidentQueryParamFields {
     BALANCE_AMOUNT("balance_amount"),
     NOTES("notes"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

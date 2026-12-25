@@ -30,7 +30,8 @@ public enum CreateLmsCourseQueryParamFields {
     PUBLISHED_AT("published_at"),
     TIME_ESTIMATE_MINUTES("time_estimate_minutes"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -19,7 +19,8 @@ public enum PatchRepoRepositoryQueryParamFields {
     WEB_URL("web_url"),
     ORG_ID("org_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

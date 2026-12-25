@@ -46,3 +46,4 @@ UpdateDmsVehiclesaleQueryParamFields value = UpdateDmsVehiclesaleQueryParamField
 | `NOTES`                    | notes                      |
 | `METADATA`                 | metadata                   |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

@@ -54,6 +54,13 @@ public class MarketingCampaign {
     @JsonProperty("list_ids")
     private List<String> listIds;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private MarketingCampaignMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -129,6 +136,7 @@ public class MarketingCampaign {
             @JsonProperty("from_name") @Nullable String fromName,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("list_ids") @Nullable List<String> listIds,
+            @JsonProperty("mapped") @Nullable MarketingCampaignMapped mapped,
             @JsonProperty("metadata") @Nullable List<MarketingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("preview_text") @Nullable String previewText,
@@ -144,6 +152,7 @@ public class MarketingCampaign {
         this.fromName = fromName;
         this.id = id;
         this.listIds = listIds;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.previewText = previewText;
@@ -161,7 +170,8 @@ public class MarketingCampaign {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -197,6 +207,13 @@ public class MarketingCampaign {
      */
     public Optional<List<String>> listIds() {
         return Optional.ofNullable(this.listIds);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<MarketingCampaignMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<MarketingMetadata>> metadata() {
@@ -316,6 +333,15 @@ public class MarketingCampaign {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public MarketingCampaign withMapped(@Nullable MarketingCampaignMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public MarketingCampaign withMetadata(@Nullable List<MarketingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -418,6 +444,7 @@ public class MarketingCampaign {
             Utils.enhancedDeepEquals(this.fromName, other.fromName) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.listIds, other.listIds) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.previewText, other.previewText) &&
@@ -434,10 +461,11 @@ public class MarketingCampaign {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, fromEmail, fromName,
-            id, listIds, metadata,
-            name, previewText, raw,
-            replyToEmail, sendAt, status,
-            subjectLine, type, updatedAt);
+            id, listIds, mapped,
+            metadata, name, previewText,
+            raw, replyToEmail, sendAt,
+            status, subjectLine, type,
+            updatedAt);
     }
     
     @Override
@@ -448,6 +476,7 @@ public class MarketingCampaign {
                 "fromName", fromName,
                 "id", id,
                 "listIds", listIds,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "previewText", previewText,
@@ -472,6 +501,8 @@ public class MarketingCampaign {
         private String id;
 
         private List<String> listIds;
+
+        private MarketingCampaignMapped mapped;
 
         private List<MarketingMetadata> metadata;
 
@@ -534,6 +565,14 @@ public class MarketingCampaign {
          */
         public Builder listIds(@Nullable List<String> listIds) {
             this.listIds = listIds;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable MarketingCampaignMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -617,10 +656,11 @@ public class MarketingCampaign {
         public MarketingCampaign build() {
             return new MarketingCampaign(
                 createdAt, fromEmail, fromName,
-                id, listIds, metadata,
-                name, previewText, raw,
-                replyToEmail, sendAt, status,
-                subjectLine, type, updatedAt);
+                id, listIds, mapped,
+                metadata, name, previewText,
+                raw, replyToEmail, sendAt,
+                status, subjectLine, type,
+                updatedAt);
         }
 
     }

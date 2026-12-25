@@ -138,6 +138,13 @@ public class PropertyHealthcarePatientRecordPatient {
     private String lastName;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyHealthcarePatientRecordPatientMapped mapped;
+
+    /**
      * Marital status of the patient
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -211,6 +218,7 @@ public class PropertyHealthcarePatientRecordPatient {
             @JsonProperty("is_deceased") @Nullable Boolean isDeceased,
             @JsonProperty("language") @Nullable String language,
             @JsonProperty("last_name") @Nullable String lastName,
+            @JsonProperty("mapped") @Nullable PropertyHealthcarePatientRecordPatientMapped mapped,
             @JsonProperty("marital_status") @Nullable PropertyHealthcarePatientRecordPatientMaritalStatus maritalStatus,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -235,6 +243,7 @@ public class PropertyHealthcarePatientRecordPatient {
         this.isDeceased = isDeceased;
         this.language = language;
         this.lastName = lastName;
+        this.mapped = mapped;
         this.maritalStatus = maritalStatus;
         this.metadata = metadata;
         this.name = name;
@@ -253,7 +262,8 @@ public class PropertyHealthcarePatientRecordPatient {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -367,6 +377,13 @@ public class PropertyHealthcarePatientRecordPatient {
      */
     public Optional<String> lastName() {
         return Optional.ofNullable(this.lastName);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyHealthcarePatientRecordPatientMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -576,6 +593,15 @@ public class PropertyHealthcarePatientRecordPatient {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyHealthcarePatientRecordPatient withMapped(@Nullable PropertyHealthcarePatientRecordPatientMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Marital status of the patient
      */
     public PropertyHealthcarePatientRecordPatient withMaritalStatus(@Nullable PropertyHealthcarePatientRecordPatientMaritalStatus maritalStatus) {
@@ -673,6 +699,7 @@ public class PropertyHealthcarePatientRecordPatient {
             Utils.enhancedDeepEquals(this.isDeceased, other.isDeceased) &&
             Utils.enhancedDeepEquals(this.language, other.language) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maritalStatus, other.maritalStatus) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -691,9 +718,10 @@ public class PropertyHealthcarePatientRecordPatient {
             emails, ethnicities, firstName,
             gender, id, identifiers,
             isActive, isDeceased, language,
-            lastName, maritalStatus, metadata,
-            name, practitionerIds, races,
-            raw, telephones, updatedAt);
+            lastName, mapped, maritalStatus,
+            metadata, name, practitionerIds,
+            races, raw, telephones,
+            updatedAt);
     }
     
     @Override
@@ -715,6 +743,7 @@ public class PropertyHealthcarePatientRecordPatient {
                 "isDeceased", isDeceased,
                 "language", language,
                 "lastName", lastName,
+                "mapped", mapped,
                 "maritalStatus", maritalStatus,
                 "metadata", metadata,
                 "name", name,
@@ -759,6 +788,8 @@ public class PropertyHealthcarePatientRecordPatient {
         private String language;
 
         private String lastName;
+
+        private PropertyHealthcarePatientRecordPatientMapped mapped;
 
         private PropertyHealthcarePatientRecordPatientMaritalStatus maritalStatus;
 
@@ -910,6 +941,14 @@ public class PropertyHealthcarePatientRecordPatient {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyHealthcarePatientRecordPatientMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * Marital status of the patient
          */
         public Builder maritalStatus(@Nullable PropertyHealthcarePatientRecordPatientMaritalStatus maritalStatus) {
@@ -980,9 +1019,10 @@ public class PropertyHealthcarePatientRecordPatient {
                 emails, ethnicities, firstName,
                 gender, id, identifiers,
                 isActive, isDeceased, language,
-                lastName, maritalStatus, metadata,
-                name, practitionerIds, races,
-                raw, telephones, updatedAt);
+                lastName, mapped, maritalStatus,
+                metadata, name, practitionerIds,
+                races, raw, telephones,
+                updatedAt);
         }
 
     }

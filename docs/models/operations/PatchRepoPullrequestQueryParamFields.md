@@ -28,3 +28,4 @@ PatchRepoPullrequestQueryParamFields value = PatchRepoPullrequestQueryParamField
 | `COMMIT_IDS`       | commit_ids         |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

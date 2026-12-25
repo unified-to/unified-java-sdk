@@ -71,6 +71,13 @@ public class PlmBomline {
     @JsonProperty("line_number")
     private String lineNumber;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PlmBomlineMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("notes")
@@ -121,6 +128,7 @@ public class PlmBomline {
             @JsonProperty("expires_at") @Nullable OffsetDateTime expiresAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("line_number") @Nullable String lineNumber,
+            @JsonProperty("mapped") @Nullable PlmBomlineMapped mapped,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("parent_part_id") @Nullable String parentPartId,
             @JsonProperty("quantity") @Nullable Double quantity,
@@ -135,6 +143,7 @@ public class PlmBomline {
         this.expiresAt = expiresAt;
         this.id = id;
         this.lineNumber = lineNumber;
+        this.mapped = mapped;
         this.notes = notes;
         this.parentPartId = parentPartId;
         this.quantity = quantity;
@@ -149,7 +158,7 @@ public class PlmBomline {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -196,6 +205,13 @@ public class PlmBomline {
      */
     public Optional<String> lineNumber() {
         return Optional.ofNullable(this.lineNumber);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PlmBomlineMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<String> notes() {
@@ -300,6 +316,15 @@ public class PlmBomline {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PlmBomline withMapped(@Nullable PlmBomlineMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PlmBomline withNotes(@Nullable String notes) {
         this.notes = notes;
         return this;
@@ -368,6 +393,7 @@ public class PlmBomline {
             Utils.enhancedDeepEquals(this.expiresAt, other.expiresAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lineNumber, other.lineNumber) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.parentPartId, other.parentPartId) &&
             Utils.enhancedDeepEquals(this.quantity, other.quantity) &&
@@ -382,9 +408,9 @@ public class PlmBomline {
         return Utils.enhancedHash(
             childPartId, childRevision, createdAt,
             effectiveAt, expiresAt, id,
-            lineNumber, notes, parentPartId,
-            quantity, raw, referenceDesignators,
-            unitOfMeasure, updatedAt);
+            lineNumber, mapped, notes,
+            parentPartId, quantity, raw,
+            referenceDesignators, unitOfMeasure, updatedAt);
     }
     
     @Override
@@ -397,6 +423,7 @@ public class PlmBomline {
                 "expiresAt", expiresAt,
                 "id", id,
                 "lineNumber", lineNumber,
+                "mapped", mapped,
                 "notes", notes,
                 "parentPartId", parentPartId,
                 "quantity", quantity,
@@ -422,6 +449,8 @@ public class PlmBomline {
         private String id;
 
         private String lineNumber;
+
+        private PlmBomlineMapped mapped;
 
         private String notes;
 
@@ -494,6 +523,14 @@ public class PlmBomline {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PlmBomlineMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder notes(@Nullable String notes) {
             this.notes = notes;
             return this;
@@ -542,9 +579,9 @@ public class PlmBomline {
             return new PlmBomline(
                 childPartId, childRevision, createdAt,
                 effectiveAt, expiresAt, id,
-                lineNumber, notes, parentPartId,
-                quantity, raw, referenceDesignators,
-                unitOfMeasure, updatedAt);
+                lineNumber, mapped, notes,
+                parentPartId, quantity, raw,
+                referenceDesignators, unitOfMeasure, updatedAt);
         }
 
     }

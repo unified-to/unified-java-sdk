@@ -34,3 +34,4 @@ ListPropertyResidentsQueryParamFields value = ListPropertyResidentsQueryParamFie
 | `NOTES`          | notes            |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

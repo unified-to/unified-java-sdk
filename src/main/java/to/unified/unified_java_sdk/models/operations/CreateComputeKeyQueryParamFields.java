@@ -23,7 +23,8 @@ public enum CreateComputeKeyQueryParamFields {
     INSTANCE_ID("instance_id"),
     EXPIRES_AT("expires_at"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

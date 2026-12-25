@@ -30,3 +30,4 @@ UpdateAccountingTaxrateQueryParamFields value = UpdateAccountingTaxrateQueryPara
 | `COUNTRY`         | country           |
 | `REGION`          | region            |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

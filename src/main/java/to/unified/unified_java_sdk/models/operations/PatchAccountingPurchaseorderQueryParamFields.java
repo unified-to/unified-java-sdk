@@ -25,7 +25,8 @@ public enum PatchAccountingPurchaseorderQueryParamFields {
     CATEGORY_IDS("category_ids"),
     METADATA("metadata"),
     ATTACHMENTS("attachments"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

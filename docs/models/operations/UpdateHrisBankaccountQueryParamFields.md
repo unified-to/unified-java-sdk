@@ -35,3 +35,4 @@ UpdateHrisBankaccountQueryParamFields value = UpdateHrisBankaccountQueryParamFie
 | `HOLDER_NAME`          | holder_name            |
 | `METADATA`             | metadata               |
 | `RAW`                  | raw                    |
+| `MAPPED`               | mapped                 |

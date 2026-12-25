@@ -139,6 +139,13 @@ public class MarketingReport {
     @JsonProperty("list_id")
     private String listId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private MarketingReportMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -240,6 +247,7 @@ public class MarketingReport {
             @JsonProperty("last_open_at") @Nullable OffsetDateTime lastOpenAt,
             @JsonProperty("links") @Nullable List<MarketingReportLink> links,
             @JsonProperty("list_id") @Nullable String listId,
+            @JsonProperty("mapped") @Nullable MarketingReportMapped mapped,
             @JsonProperty("metadata") @Nullable List<MarketingMetadata> metadata,
             @JsonProperty("open_rate") @Nullable Double openRate,
             @JsonProperty("opens_total") @Nullable Double opensTotal,
@@ -269,6 +277,7 @@ public class MarketingReport {
         this.lastOpenAt = lastOpenAt;
         this.links = links;
         this.listId = listId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.openRate = openRate;
         this.opensTotal = opensTotal;
@@ -293,7 +302,7 @@ public class MarketingReport {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -413,6 +422,13 @@ public class MarketingReport {
      */
     public Optional<String> listId() {
         return Optional.ofNullable(this.listId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<MarketingReportMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<MarketingMetadata>> metadata() {
@@ -654,6 +670,15 @@ public class MarketingReport {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public MarketingReport withMapped(@Nullable MarketingReportMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public MarketingReport withMetadata(@Nullable List<MarketingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -786,6 +811,7 @@ public class MarketingReport {
             Utils.enhancedDeepEquals(this.lastOpenAt, other.lastOpenAt) &&
             Utils.enhancedDeepEquals(this.links, other.links) &&
             Utils.enhancedDeepEquals(this.listId, other.listId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.openRate, other.openRate) &&
             Utils.enhancedDeepEquals(this.opensTotal, other.opensTotal) &&
@@ -808,11 +834,11 @@ public class MarketingReport {
             forwardsCount, forwardsOpens, hardBounces,
             humanOpenRate, humanOpensTotal, humanUniqueOpens,
             id, lastClickAt, lastOpenAt,
-            links, listId, metadata,
-            openRate, opensTotal, raw,
-            sentAt, softBounces, startAt,
-            syntaxErrors, uniqueClicks, uniqueOpens,
-            uniqueSubscriberClicks, unsubscribed);
+            links, listId, mapped,
+            metadata, openRate, opensTotal,
+            raw, sentAt, softBounces,
+            startAt, syntaxErrors, uniqueClicks,
+            uniqueOpens, uniqueSubscriberClicks, unsubscribed);
     }
     
     @Override
@@ -835,6 +861,7 @@ public class MarketingReport {
                 "lastOpenAt", lastOpenAt,
                 "links", links,
                 "listId", listId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "openRate", openRate,
                 "opensTotal", opensTotal,
@@ -885,6 +912,8 @@ public class MarketingReport {
         private List<MarketingReportLink> links;
 
         private String listId;
+
+        private MarketingReportMapped mapped;
 
         private List<MarketingMetadata> metadata;
 
@@ -1050,6 +1079,14 @@ public class MarketingReport {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable MarketingReportMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<MarketingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1150,11 +1187,11 @@ public class MarketingReport {
                 forwardsCount, forwardsOpens, hardBounces,
                 humanOpenRate, humanOpensTotal, humanUniqueOpens,
                 id, lastClickAt, lastOpenAt,
-                links, listId, metadata,
-                openRate, opensTotal, raw,
-                sentAt, softBounces, startAt,
-                syntaxErrors, uniqueClicks, uniqueOpens,
-                uniqueSubscriberClicks, unsubscribed);
+                links, listId, mapped,
+                metadata, openRate, opensTotal,
+                raw, sentAt, softBounces,
+                startAt, syntaxErrors, uniqueClicks,
+                uniqueOpens, uniqueSubscriberClicks, unsubscribed);
         }
 
     }

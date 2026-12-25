@@ -32,3 +32,4 @@ CreateHealthcareAppointmentQueryParamFields value = CreateHealthcareAppointmentQ
 | `MEETING_URL`         | meeting_url           |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

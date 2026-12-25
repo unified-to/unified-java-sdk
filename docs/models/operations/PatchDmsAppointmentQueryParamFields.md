@@ -33,3 +33,4 @@ PatchDmsAppointmentQueryParamFields value = PatchDmsAppointmentQueryParamFields.
 | `SERVICES`          | services            |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

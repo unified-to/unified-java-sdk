@@ -27,7 +27,8 @@ public enum ListAtsApplicationsQueryParamFields {
     METADATA("metadata"),
     ORIGINAL_SUBSTATUS("original_substatus"),
     SUMMARY("summary"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

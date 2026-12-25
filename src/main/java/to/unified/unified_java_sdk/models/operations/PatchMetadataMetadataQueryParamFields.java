@@ -20,7 +20,8 @@ public enum PatchMetadataMetadataQueryParamFields {
     OBJECT_TYPE("object_type"),
     OBJECTS("objects"),
     IS_REQUIRED("is_required"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

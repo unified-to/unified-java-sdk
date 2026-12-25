@@ -32,3 +32,4 @@ ListLegalTimeentriesQueryParamFields value = ListLegalTimeentriesQueryParamField
 | `TASK_CODE`        | task_code          |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

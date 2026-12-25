@@ -72,6 +72,13 @@ public class AccountingTransaction {
     @JsonProperty("lineitems")
     private List<AccountingTransactionLineItem> lineitems;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingTransactionMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("memo")
@@ -189,6 +196,7 @@ public class AccountingTransaction {
             @JsonProperty("exchange_rate") @Nullable Double exchangeRate,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("lineitems") @Nullable List<AccountingTransactionLineItem> lineitems,
+            @JsonProperty("mapped") @Nullable AccountingTransactionMapped mapped,
             @JsonProperty("memo") @Nullable String memo,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -215,6 +223,7 @@ public class AccountingTransaction {
         this.exchangeRate = exchangeRate;
         this.id = id;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.memo = memo;
         this.metadata = metadata;
         this.organizationId = organizationId;
@@ -243,7 +252,7 @@ public class AccountingTransaction {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -290,6 +299,13 @@ public class AccountingTransaction {
 
     public Optional<List<AccountingTransactionLineItem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingTransactionMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<String> memo() {
@@ -458,6 +474,15 @@ public class AccountingTransaction {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingTransaction withMapped(@Nullable AccountingTransactionMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingTransaction withMemo(@Nullable String memo) {
         this.memo = memo;
         return this;
@@ -608,6 +633,7 @@ public class AccountingTransaction {
             Utils.enhancedDeepEquals(this.exchangeRate, other.exchangeRate) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.memo, other.memo) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -633,12 +659,12 @@ public class AccountingTransaction {
             accountId, categoryIds, contacts,
             createdAt, currency, customerMessage,
             exchangeRate, id, lineitems,
-            memo, metadata, organizationId,
-            paymentMethod, paymentTerms, projectId,
-            raw, reconcileStatus, reference,
-            splitAccountId, status, subTotalAmount,
-            taxAmount, totalAmount, transactionAt,
-            type, updatedAt);
+            mapped, memo, metadata,
+            organizationId, paymentMethod, paymentTerms,
+            projectId, raw, reconcileStatus,
+            reference, splitAccountId, status,
+            subTotalAmount, taxAmount, totalAmount,
+            transactionAt, type, updatedAt);
     }
     
     @Override
@@ -653,6 +679,7 @@ public class AccountingTransaction {
                 "exchangeRate", exchangeRate,
                 "id", id,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "memo", memo,
                 "metadata", metadata,
                 "organizationId", organizationId,
@@ -692,6 +719,8 @@ public class AccountingTransaction {
         private String id;
 
         private List<AccountingTransactionLineItem> lineitems;
+
+        private AccountingTransactionMapped mapped;
 
         private String memo;
 
@@ -783,6 +812,14 @@ public class AccountingTransaction {
 
         public Builder lineitems(@Nullable List<AccountingTransactionLineItem> lineitems) {
             this.lineitems = lineitems;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingTransactionMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -905,12 +942,12 @@ public class AccountingTransaction {
                 accountId, categoryIds, contacts,
                 createdAt, currency, customerMessage,
                 exchangeRate, id, lineitems,
-                memo, metadata, organizationId,
-                paymentMethod, paymentTerms, projectId,
-                raw, reconcileStatus, reference,
-                splitAccountId, status, subTotalAmount,
-                taxAmount, totalAmount, transactionAt,
-                type, updatedAt);
+                mapped, memo, metadata,
+                organizationId, paymentMethod, paymentTerms,
+                projectId, raw, reconcileStatus,
+                reference, splitAccountId, status,
+                subTotalAmount, taxAmount, totalAmount,
+                transactionAt, type, updatedAt);
         }
 
     }

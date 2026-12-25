@@ -44,3 +44,4 @@ UpdateAtsJobQueryParamFields value = UpdateAtsJobQueryParamFields.ID;
 | `SUMMARY`                  | summary                    |
 | `FEES`                     | fees                       |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

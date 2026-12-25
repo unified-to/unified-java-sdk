@@ -30,3 +30,4 @@ CreateUcRecordingQueryParamFields value = CreateUcRecordingQueryParamFields.ID;
 | `CONVERSATION_IDENTIFIER` | conversation_identifier   |
 | `METADATA`                | metadata                  |
 | `RAW`                     | raw                       |
+| `MAPPED`                  | mapped                    |

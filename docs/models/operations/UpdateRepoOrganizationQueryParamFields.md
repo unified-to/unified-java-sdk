@@ -23,3 +23,4 @@ UpdateRepoOrganizationQueryParamFields value = UpdateRepoOrganizationQueryParamF
 | `USER_IDS`    | user_ids      |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

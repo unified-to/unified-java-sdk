@@ -79,6 +79,13 @@ public class PlmPart {
     private String lifecycleState;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PlmPartMapped mapped;
+
+    /**
      * Vendor ID shared by every revision of the same part (Windchill WTPartMaster, Aras config_id); not a
      * unified object
      */
@@ -181,6 +188,7 @@ public class PlmPart {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_assembly") @Nullable Boolean isAssembly,
             @JsonProperty("lifecycle_state") @Nullable String lifecycleState,
+            @JsonProperty("mapped") @Nullable PlmPartMapped mapped,
             @JsonProperty("master_identifier") @Nullable String masterIdentifier,
             @JsonProperty("metadata") @Nullable List<PlmMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -203,6 +211,7 @@ public class PlmPart {
         this.id = id;
         this.isAssembly = isAssembly;
         this.lifecycleState = lifecycleState;
+        this.mapped = mapped;
         this.masterIdentifier = masterIdentifier;
         this.metadata = metadata;
         this.name = name;
@@ -227,7 +236,7 @@ public class PlmPart {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -281,6 +290,13 @@ public class PlmPart {
      */
     public Optional<String> lifecycleState() {
         return Optional.ofNullable(this.lifecycleState);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PlmPartMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -448,6 +464,15 @@ public class PlmPart {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PlmPart withMapped(@Nullable PlmPartMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Vendor ID shared by every revision of the same part (Windchill WTPartMaster, Aras config_id); not a
      * unified object
      */
@@ -583,6 +608,7 @@ public class PlmPart {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isAssembly, other.isAssembly) &&
             Utils.enhancedDeepEquals(this.lifecycleState, other.lifecycleState) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.masterIdentifier, other.masterIdentifier) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -604,12 +630,12 @@ public class PlmPart {
         return Utils.enhancedHash(
             categoryId, createdAt, description,
             documentIds, fileIds, id,
-            isAssembly, lifecycleState, masterIdentifier,
-            metadata, name, number,
-            originalType, raw, revision,
-            source, status, type,
-            unitOfMeasure, updatedAt, url,
-            userId);
+            isAssembly, lifecycleState, mapped,
+            masterIdentifier, metadata, name,
+            number, originalType, raw,
+            revision, source, status,
+            type, unitOfMeasure, updatedAt,
+            url, userId);
     }
     
     @Override
@@ -623,6 +649,7 @@ public class PlmPart {
                 "id", id,
                 "isAssembly", isAssembly,
                 "lifecycleState", lifecycleState,
+                "mapped", mapped,
                 "masterIdentifier", masterIdentifier,
                 "metadata", metadata,
                 "name", name,
@@ -657,6 +684,8 @@ public class PlmPart {
         private Boolean isAssembly;
 
         private String lifecycleState;
+
+        private PlmPartMapped mapped;
 
         private String masterIdentifier;
 
@@ -748,6 +777,14 @@ public class PlmPart {
          */
         public Builder lifecycleState(@Nullable String lifecycleState) {
             this.lifecycleState = lifecycleState;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PlmPartMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -859,12 +896,12 @@ public class PlmPart {
             return new PlmPart(
                 categoryId, createdAt, description,
                 documentIds, fileIds, id,
-                isAssembly, lifecycleState, masterIdentifier,
-                metadata, name, number,
-                originalType, raw, revision,
-                source, status, type,
-                unitOfMeasure, updatedAt, url,
-                userId);
+                isAssembly, lifecycleState, mapped,
+                masterIdentifier, metadata, name,
+                number, originalType, raw,
+                revision, source, status,
+                type, unitOfMeasure, updatedAt,
+                url, userId);
         }
 
     }

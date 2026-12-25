@@ -38,6 +38,13 @@ public class AnalyticsReport {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AnalyticsReportMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -79,6 +86,7 @@ public class AnalyticsReport {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable AnalyticsReportMapped mapped,
             @JsonProperty("metadata") @Nullable List<AnalyticsMetadata> metadata,
             @JsonProperty("metrics") @Nullable List<AnalyticsReportMetrics> metrics,
             @JsonProperty("property_id") @Nullable String propertyId,
@@ -88,6 +96,7 @@ public class AnalyticsReport {
         this.createdAt = createdAt;
         this.endAt = endAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.metrics = metrics;
         this.propertyId = propertyId;
@@ -99,7 +108,8 @@ public class AnalyticsReport {
     public AnalyticsReport() {
         this(null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -118,6 +128,13 @@ public class AnalyticsReport {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AnalyticsReportMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AnalyticsMetadata>> metadata() {
@@ -182,6 +199,15 @@ public class AnalyticsReport {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AnalyticsReport withMapped(@Nullable AnalyticsReportMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AnalyticsReport withMetadata(@Nullable List<AnalyticsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -240,6 +266,7 @@ public class AnalyticsReport {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.metrics, other.metrics) &&
             Utils.enhancedDeepEquals(this.propertyId, other.propertyId) &&
@@ -252,8 +279,9 @@ public class AnalyticsReport {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, endAt, id,
-            metadata, metrics, propertyId,
-            raw, startAt, updatedAt);
+            mapped, metadata, metrics,
+            propertyId, raw, startAt,
+            updatedAt);
     }
     
     @Override
@@ -262,6 +290,7 @@ public class AnalyticsReport {
                 "createdAt", createdAt,
                 "endAt", endAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "metrics", metrics,
                 "propertyId", propertyId,
@@ -278,6 +307,8 @@ public class AnalyticsReport {
         private OffsetDateTime endAt;
 
         private String id;
+
+        private AnalyticsReportMapped mapped;
 
         private List<AnalyticsMetadata> metadata;
 
@@ -313,6 +344,14 @@ public class AnalyticsReport {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AnalyticsReportMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -358,8 +397,9 @@ public class AnalyticsReport {
         public AnalyticsReport build() {
             return new AnalyticsReport(
                 createdAt, endAt, id,
-                metadata, metrics, propertyId,
-                raw, startAt, updatedAt);
+                mapped, metadata, metrics,
+                propertyId, raw, startAt,
+                updatedAt);
         }
 
     }

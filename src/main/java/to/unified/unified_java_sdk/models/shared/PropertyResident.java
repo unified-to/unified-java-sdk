@@ -91,6 +91,13 @@ public class PropertyResident {
     private List<String> leaseIds;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyResidentMapped mapped;
+
+    /**
      * custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -179,6 +186,7 @@ public class PropertyResident {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("last_name") @Nullable String lastName,
             @JsonProperty("lease_ids") @Nullable List<String> leaseIds,
+            @JsonProperty("mapped") @Nullable PropertyResidentMapped mapped,
             @JsonProperty("metadata") @Nullable List<PropertyMetadata> metadata,
             @JsonProperty("move_in_at") @Nullable OffsetDateTime moveInAt,
             @JsonProperty("move_out_at") @Nullable OffsetDateTime moveOutAt,
@@ -200,6 +208,7 @@ public class PropertyResident {
         this.id = id;
         this.lastName = lastName;
         this.leaseIds = leaseIds;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.moveInAt = moveInAt;
         this.moveOutAt = moveOutAt;
@@ -220,7 +229,8 @@ public class PropertyResident {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -291,6 +301,13 @@ public class PropertyResident {
      */
     public Optional<List<String>> leaseIds() {
         return Optional.ofNullable(this.leaseIds);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyResidentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -466,6 +483,15 @@ public class PropertyResident {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyResident withMapped(@Nullable PropertyResidentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * custom field values
      */
     public PropertyResident withMetadata(@Nullable List<PropertyMetadata> metadata) {
@@ -584,6 +610,7 @@ public class PropertyResident {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
             Utils.enhancedDeepEquals(this.leaseIds, other.leaseIds) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.moveInAt, other.moveInAt) &&
             Utils.enhancedDeepEquals(this.moveOutAt, other.moveOutAt) &&
@@ -603,10 +630,11 @@ public class PropertyResident {
             address, balanceAmount, buildingId,
             createdAt, currency, emails,
             firstName, id, lastName,
-            leaseIds, metadata, moveInAt,
-            moveOutAt, name, notes,
-            raw, status, telephones,
-            type, unitId, updatedAt);
+            leaseIds, mapped, metadata,
+            moveInAt, moveOutAt, name,
+            notes, raw, status,
+            telephones, type, unitId,
+            updatedAt);
     }
     
     @Override
@@ -622,6 +650,7 @@ public class PropertyResident {
                 "id", id,
                 "lastName", lastName,
                 "leaseIds", leaseIds,
+                "mapped", mapped,
                 "metadata", metadata,
                 "moveInAt", moveInAt,
                 "moveOutAt", moveOutAt,
@@ -657,6 +686,8 @@ public class PropertyResident {
         private String lastName;
 
         private List<String> leaseIds;
+
+        private PropertyResidentMapped mapped;
 
         private List<PropertyMetadata> metadata;
 
@@ -765,6 +796,14 @@ public class PropertyResident {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyResidentMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * custom field values
          */
         public Builder metadata(@Nullable List<PropertyMetadata> metadata) {
@@ -857,10 +896,11 @@ public class PropertyResident {
                 address, balanceAmount, buildingId,
                 createdAt, currency, emails,
                 firstName, id, lastName,
-                leaseIds, metadata, moveInAt,
-                moveOutAt, name, notes,
-                raw, status, telephones,
-                type, unitId, updatedAt);
+                leaseIds, mapped, metadata,
+                moveInAt, moveOutAt, name,
+                notes, raw, status,
+                telephones, type, unitId,
+                updatedAt);
         }
 
     }

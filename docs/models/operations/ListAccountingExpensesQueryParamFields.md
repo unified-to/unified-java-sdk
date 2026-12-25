@@ -43,3 +43,4 @@ ListAccountingExpensesQueryParamFields value = ListAccountingExpensesQueryParamF
 | `EXCHANGE_RATE`     | exchange_rate       |
 | `TYPE`              | type                |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

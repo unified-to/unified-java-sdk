@@ -154,6 +154,13 @@ public class PropertyReservation {
     private String listingId;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyReservationMapped mapped;
+
+    /**
      * custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -272,6 +279,7 @@ public class PropertyReservation {
             @JsonProperty("infants") @Nullable Double infants,
             @JsonProperty("line_items") @Nullable List<PropertyLineitem> lineItems,
             @JsonProperty("listing_id") @Nullable String listingId,
+            @JsonProperty("mapped") @Nullable PropertyReservationMapped mapped,
             @JsonProperty("metadata") @Nullable List<PropertyMetadata> metadata,
             @JsonProperty("nights") @Nullable Double nights,
             @JsonProperty("notes") @Nullable String notes,
@@ -305,6 +313,7 @@ public class PropertyReservation {
         this.infants = infants;
         this.lineItems = lineItems;
         this.listingId = listingId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.nights = nights;
         this.notes = notes;
@@ -332,7 +341,8 @@ public class PropertyReservation {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -466,6 +476,13 @@ public class PropertyReservation {
      */
     public Optional<String> listingId() {
         return Optional.ofNullable(this.listingId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyReservationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -743,6 +760,15 @@ public class PropertyReservation {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyReservation withMapped(@Nullable PropertyReservationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * custom field values
      */
     public PropertyReservation withMetadata(@Nullable List<PropertyMetadata> metadata) {
@@ -897,6 +923,7 @@ public class PropertyReservation {
             Utils.enhancedDeepEquals(this.infants, other.infants) &&
             Utils.enhancedDeepEquals(this.lineItems, other.lineItems) &&
             Utils.enhancedDeepEquals(this.listingId, other.listingId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.nights, other.nights) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -922,11 +949,12 @@ public class PropertyReservation {
             estimatedDepartureTime, guestEmail, guestId,
             guestName, guestPhone, guests,
             id, infants, lineItems,
-            listingId, metadata, nights,
-            notes, paidAmount, pets,
-            rateplanIds, raw, source,
-            startAt, status, totalAmount,
-            unittypeIds, updatedAt, webUrl);
+            listingId, mapped, metadata,
+            nights, notes, paidAmount,
+            pets, rateplanIds, raw,
+            source, startAt, status,
+            totalAmount, unittypeIds, updatedAt,
+            webUrl);
     }
     
     @Override
@@ -951,6 +979,7 @@ public class PropertyReservation {
                 "infants", infants,
                 "lineItems", lineItems,
                 "listingId", listingId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "nights", nights,
                 "notes", notes,
@@ -1007,6 +1036,8 @@ public class PropertyReservation {
         private List<PropertyLineitem> lineItems;
 
         private String listingId;
+
+        private PropertyReservationMapped mapped;
 
         private List<PropertyMetadata> metadata;
 
@@ -1193,6 +1224,14 @@ public class PropertyReservation {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyReservationMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * custom field values
          */
         public Builder metadata(@Nullable List<PropertyMetadata> metadata) {
@@ -1312,11 +1351,12 @@ public class PropertyReservation {
                 estimatedDepartureTime, guestEmail, guestId,
                 guestName, guestPhone, guests,
                 id, infants, lineItems,
-                listingId, metadata, nights,
-                notes, paidAmount, pets,
-                rateplanIds, raw, source,
-                startAt, status, totalAmount,
-                unittypeIds, updatedAt, webUrl);
+                listingId, mapped, metadata,
+                nights, notes, paidAmount,
+                pets, rateplanIds, raw,
+                source, startAt, status,
+                totalAmount, unittypeIds, updatedAt,
+                webUrl);
         }
 
     }

@@ -21,7 +21,8 @@ public enum ListComputeUsagesQueryParamFields {
     COST_AMOUNT("cost_amount"),
     CURRENCY("currency"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

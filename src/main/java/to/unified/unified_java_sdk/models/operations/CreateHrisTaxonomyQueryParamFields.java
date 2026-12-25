@@ -24,7 +24,8 @@ public enum CreateHrisTaxonomyQueryParamFields {
     ROLE_IDS("role_ids"),
     IS_ACTIVE("is_active"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

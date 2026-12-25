@@ -54,3 +54,4 @@ PatchShippingShipmentQueryParamFields value = PatchShippingShipmentQueryParamFie
 | `LINEITEMS`                   | lineitems                     |
 | `METADATA`                    | metadata                      |
 | `RAW`                         | raw                           |
+| `MAPPED`                      | mapped                        |

@@ -15,7 +15,8 @@ public enum GetGenaiOrganizationQueryParamFields {
     NAME("name"),
     DESCRIPTION("description"),
     IS_ACTIVE("is_active"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

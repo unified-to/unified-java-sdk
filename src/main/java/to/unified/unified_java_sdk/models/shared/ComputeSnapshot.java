@@ -49,6 +49,13 @@ public class ComputeSnapshot {
     private String instanceId;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ComputeSnapshotMapped mapped;
+
+    /**
      * Vendor labels, tags and metadata
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -110,6 +117,7 @@ public class ComputeSnapshot {
             @JsonProperty("expires_at") @Nullable OffsetDateTime expiresAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("instance_id") @Nullable String instanceId,
+            @JsonProperty("mapped") @Nullable ComputeSnapshotMapped mapped,
             @JsonProperty("metadata") @Nullable List<ComputeMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -122,6 +130,7 @@ public class ComputeSnapshot {
         this.expiresAt = expiresAt;
         this.id = id;
         this.instanceId = instanceId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -136,7 +145,8 @@ public class ComputeSnapshot {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -165,6 +175,13 @@ public class ComputeSnapshot {
      */
     public Optional<String> instanceId() {
         return Optional.ofNullable(this.instanceId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ComputeSnapshotMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -265,6 +282,15 @@ public class ComputeSnapshot {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ComputeSnapshot withMapped(@Nullable ComputeSnapshotMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Vendor labels, tags and metadata
      */
     public ComputeSnapshot withMetadata(@Nullable List<ComputeMetadata> metadata) {
@@ -350,6 +376,7 @@ public class ComputeSnapshot {
             Utils.enhancedDeepEquals(this.expiresAt, other.expiresAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.instanceId, other.instanceId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -364,9 +391,10 @@ public class ComputeSnapshot {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, expiresAt, id,
-            instanceId, metadata, name,
-            raw, sizeMb, status,
-            type, updatedAt, volumeId);
+            instanceId, mapped, metadata,
+            name, raw, sizeMb,
+            status, type, updatedAt,
+            volumeId);
     }
     
     @Override
@@ -376,6 +404,7 @@ public class ComputeSnapshot {
                 "expiresAt", expiresAt,
                 "id", id,
                 "instanceId", instanceId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -396,6 +425,8 @@ public class ComputeSnapshot {
         private String id;
 
         private String instanceId;
+
+        private ComputeSnapshotMapped mapped;
 
         private List<ComputeMetadata> metadata;
 
@@ -446,6 +477,14 @@ public class ComputeSnapshot {
          */
         public Builder instanceId(@Nullable String instanceId) {
             this.instanceId = instanceId;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ComputeSnapshotMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -516,9 +555,10 @@ public class ComputeSnapshot {
         public ComputeSnapshot build() {
             return new ComputeSnapshot(
                 createdAt, expiresAt, id,
-                instanceId, metadata, name,
-                raw, sizeMb, status,
-                type, updatedAt, volumeId);
+                instanceId, mapped, metadata,
+                name, raw, sizeMb,
+                status, type, updatedAt,
+                volumeId);
         }
 
     }

@@ -60,6 +60,13 @@ public class PlmDocument {
     private String lifecycleState;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PlmDocumentMapped mapped;
+
+    /**
      * Vendor ID shared by every revision of the same document; not a unified object
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -148,6 +155,7 @@ public class PlmDocument {
             @JsonProperty("file_ids") @Nullable List<String> fileIds,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("lifecycle_state") @Nullable String lifecycleState,
+            @JsonProperty("mapped") @Nullable PlmDocumentMapped mapped,
             @JsonProperty("master_identifier") @Nullable String masterIdentifier,
             @JsonProperty("metadata") @Nullable List<PlmMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -167,6 +175,7 @@ public class PlmDocument {
         this.fileIds = fileIds;
         this.id = id;
         this.lifecycleState = lifecycleState;
+        this.mapped = mapped;
         this.masterIdentifier = masterIdentifier;
         this.metadata = metadata;
         this.name = name;
@@ -189,7 +198,7 @@ public class PlmDocument {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -223,6 +232,13 @@ public class PlmDocument {
 
     public Optional<String> lifecycleState() {
         return Optional.ofNullable(this.lifecycleState);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PlmDocumentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -352,6 +368,15 @@ public class PlmDocument {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PlmDocument withMapped(@Nullable PlmDocumentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Vendor ID shared by every revision of the same document; not a unified object
      */
     public PlmDocument withMasterIdentifier(@Nullable String masterIdentifier) {
@@ -469,6 +494,7 @@ public class PlmDocument {
             Utils.enhancedDeepEquals(this.fileIds, other.fileIds) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lifecycleState, other.lifecycleState) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.masterIdentifier, other.masterIdentifier) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -489,11 +515,11 @@ public class PlmDocument {
         return Utils.enhancedHash(
             categoryId, createdAt, description,
             fileIds, id, lifecycleState,
-            masterIdentifier, metadata, name,
-            number, originalType, partIds,
-            raw, revision, status,
-            type, updatedAt, url,
-            userId);
+            mapped, masterIdentifier, metadata,
+            name, number, originalType,
+            partIds, raw, revision,
+            status, type, updatedAt,
+            url, userId);
     }
     
     @Override
@@ -505,6 +531,7 @@ public class PlmDocument {
                 "fileIds", fileIds,
                 "id", id,
                 "lifecycleState", lifecycleState,
+                "mapped", mapped,
                 "masterIdentifier", masterIdentifier,
                 "metadata", metadata,
                 "name", name,
@@ -534,6 +561,8 @@ public class PlmDocument {
         private String id;
 
         private String lifecycleState;
+
+        private PlmDocumentMapped mapped;
 
         private String masterIdentifier;
 
@@ -601,6 +630,14 @@ public class PlmDocument {
 
         public Builder lifecycleState(@Nullable String lifecycleState) {
             this.lifecycleState = lifecycleState;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PlmDocumentMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -697,11 +734,11 @@ public class PlmDocument {
             return new PlmDocument(
                 categoryId, createdAt, description,
                 fileIds, id, lifecycleState,
-                masterIdentifier, metadata, name,
-                number, originalType, partIds,
-                raw, revision, status,
-                type, updatedAt, url,
-                userId);
+                mapped, masterIdentifier, metadata,
+                name, number, originalType,
+                partIds, raw, revision,
+                status, type, updatedAt,
+                url, userId);
         }
 
     }

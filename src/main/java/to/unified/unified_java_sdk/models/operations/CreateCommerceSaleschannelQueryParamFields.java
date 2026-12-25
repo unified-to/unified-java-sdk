@@ -17,7 +17,8 @@ public enum CreateCommerceSaleschannelQueryParamFields {
     IS_ACTIVE("is_active"),
     COLLECTIONS("collections"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

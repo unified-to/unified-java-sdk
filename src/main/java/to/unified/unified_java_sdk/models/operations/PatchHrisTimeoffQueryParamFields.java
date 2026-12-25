@@ -28,7 +28,8 @@ public enum PatchHrisTimeoffQueryParamFields {
     DURATION_TYPE("duration_type"),
     ATTACHMENTS("attachments"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

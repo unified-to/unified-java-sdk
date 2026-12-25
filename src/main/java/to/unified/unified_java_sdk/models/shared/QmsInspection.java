@@ -74,6 +74,13 @@ public class QmsInspection {
     @JsonProperty("lot_number")
     private String lotNumber;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private QmsInspectionMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -198,6 +205,7 @@ public class QmsInspection {
             @JsonProperty("issue_ids") @Nullable List<String> issueIds,
             @JsonProperty("lifecycle_state") @Nullable String lifecycleState,
             @JsonProperty("lot_number") @Nullable String lotNumber,
+            @JsonProperty("mapped") @Nullable QmsInspectionMapped mapped,
             @JsonProperty("metadata") @Nullable List<QmsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("number") @Nullable String number,
@@ -226,6 +234,7 @@ public class QmsInspection {
         this.issueIds = issueIds;
         this.lifecycleState = lifecycleState;
         this.lotNumber = lotNumber;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.number = number;
@@ -258,7 +267,7 @@ public class QmsInspection {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<List<QmsCharacteristic>> characteristics() {
@@ -306,6 +315,13 @@ public class QmsInspection {
 
     public Optional<String> lotNumber() {
         return Optional.ofNullable(this.lotNumber);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<QmsInspectionMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<QmsMetadata>> metadata() {
@@ -477,6 +493,15 @@ public class QmsInspection {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public QmsInspection withMapped(@Nullable QmsInspectionMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public QmsInspection withMetadata(@Nullable List<QmsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -636,6 +661,7 @@ public class QmsInspection {
             Utils.enhancedDeepEquals(this.issueIds, other.issueIds) &&
             Utils.enhancedDeepEquals(this.lifecycleState, other.lifecycleState) &&
             Utils.enhancedDeepEquals(this.lotNumber, other.lotNumber) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.number, other.number) &&
@@ -663,14 +689,14 @@ public class QmsInspection {
         return Utils.enhancedHash(
             characteristics, createdAt, fileIds,
             id, inspectedAt, issueIds,
-            lifecycleState, lotNumber, metadata,
-            name, number, originalType,
-            partId, partNumber, planName,
-            quantityAccepted, quantityInspected, quantityRejected,
-            raw, result, revision,
-            serialNumber, status, supplierName,
-            type, updatedAt, url,
-            userId);
+            lifecycleState, lotNumber, mapped,
+            metadata, name, number,
+            originalType, partId, partNumber,
+            planName, quantityAccepted, quantityInspected,
+            quantityRejected, raw, result,
+            revision, serialNumber, status,
+            supplierName, type, updatedAt,
+            url, userId);
     }
     
     @Override
@@ -684,6 +710,7 @@ public class QmsInspection {
                 "issueIds", issueIds,
                 "lifecycleState", lifecycleState,
                 "lotNumber", lotNumber,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "number", number,
@@ -724,6 +751,8 @@ public class QmsInspection {
         private String lifecycleState;
 
         private String lotNumber;
+
+        private QmsInspectionMapped mapped;
 
         private List<QmsMetadata> metadata;
 
@@ -821,6 +850,14 @@ public class QmsInspection {
 
         public Builder lotNumber(@Nullable String lotNumber) {
             this.lotNumber = lotNumber;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable QmsInspectionMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -949,14 +986,14 @@ public class QmsInspection {
             return new QmsInspection(
                 characteristics, createdAt, fileIds,
                 id, inspectedAt, issueIds,
-                lifecycleState, lotNumber, metadata,
-                name, number, originalType,
-                partId, partNumber, planName,
-                quantityAccepted, quantityInspected, quantityRejected,
-                raw, result, revision,
-                serialNumber, status, supplierName,
-                type, updatedAt, url,
-                userId);
+                lifecycleState, lotNumber, mapped,
+                metadata, name, number,
+                originalType, partId, partNumber,
+                planName, quantityAccepted, quantityInspected,
+                quantityRejected, raw, result,
+                revision, serialNumber, status,
+                supplierName, type, updatedAt,
+                url, userId);
         }
 
     }

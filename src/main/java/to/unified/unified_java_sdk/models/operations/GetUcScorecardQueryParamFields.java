@@ -21,7 +21,8 @@ public enum GetUcScorecardQueryParamFields {
     SCORE("score"),
     QUESTIONS("questions"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

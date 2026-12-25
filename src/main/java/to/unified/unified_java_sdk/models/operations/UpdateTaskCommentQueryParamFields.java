@@ -19,7 +19,8 @@ public enum UpdateTaskCommentQueryParamFields {
     PARENT_ID("parent_id"),
     HAS_CHILDREN("has_children"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

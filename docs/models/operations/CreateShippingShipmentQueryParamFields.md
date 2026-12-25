@@ -54,3 +54,4 @@ CreateShippingShipmentQueryParamFields value = CreateShippingShipmentQueryParamF
 | `LINEITEMS`                   | lineitems                     |
 | `METADATA`                    | metadata                      |
 | `RAW`                         | raw                           |
+| `MAPPED`                      | mapped                        |

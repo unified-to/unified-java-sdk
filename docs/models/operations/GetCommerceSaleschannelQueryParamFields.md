@@ -22,3 +22,4 @@ GetCommerceSaleschannelQueryParamFields value = GetCommerceSaleschannelQueryPara
 | `COLLECTIONS` | collections   |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

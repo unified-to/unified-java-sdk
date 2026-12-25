@@ -102,6 +102,13 @@ public class CrmCompany {
     @JsonProperty("logo_url")
     private String logoUrl;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CrmCompanyMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -170,6 +177,7 @@ public class CrmCompany {
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("link_urls") @Nullable List<String> linkUrls,
             @JsonProperty("logo_url") @Nullable String logoUrl,
+            @JsonProperty("mapped") @Nullable CrmCompanyMapped mapped,
             @JsonProperty("metadata") @Nullable List<CrmMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -192,6 +200,7 @@ public class CrmCompany {
         this.isActive = isActive;
         this.linkUrls = linkUrls;
         this.logoUrl = logoUrl;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -211,7 +220,7 @@ public class CrmCompany {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<PropertyCrmCompanyAddress> address() {
@@ -282,6 +291,13 @@ public class CrmCompany {
      */
     public Optional<String> logoUrl() {
         return Optional.ofNullable(this.logoUrl);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CrmCompanyMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CrmMetadata>> metadata() {
@@ -433,6 +449,15 @@ public class CrmCompany {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CrmCompany withMapped(@Nullable CrmCompanyMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CrmCompany withMetadata(@Nullable List<CrmMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -522,6 +547,7 @@ public class CrmCompany {
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.linkUrls, other.linkUrls) &&
             Utils.enhancedDeepEquals(this.logoUrl, other.logoUrl) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -540,10 +566,10 @@ public class CrmCompany {
             dealIds, description, domains,
             emails, employees, id,
             industry, isActive, linkUrls,
-            logoUrl, metadata, name,
-            raw, tags, telephones,
-            timezone, updatedAt, userId,
-            websites);
+            logoUrl, mapped, metadata,
+            name, raw, tags,
+            telephones, timezone, updatedAt,
+            userId, websites);
     }
     
     @Override
@@ -562,6 +588,7 @@ public class CrmCompany {
                 "isActive", isActive,
                 "linkUrls", linkUrls,
                 "logoUrl", logoUrl,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -601,6 +628,8 @@ public class CrmCompany {
         private List<String> linkUrls;
 
         private String logoUrl;
+
+        private CrmCompanyMapped mapped;
 
         private List<CrmMetadata> metadata;
 
@@ -707,6 +736,14 @@ public class CrmCompany {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CrmCompanyMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<CrmMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -770,10 +807,10 @@ public class CrmCompany {
                 dealIds, description, domains,
                 emails, employees, id,
                 industry, isActive, linkUrls,
-                logoUrl, metadata, name,
-                raw, tags, telephones,
-                timezone, updatedAt, userId,
-                websites);
+                logoUrl, mapped, metadata,
+                name, raw, tags,
+                telephones, timezone, updatedAt,
+                userId, websites);
         }
 
     }

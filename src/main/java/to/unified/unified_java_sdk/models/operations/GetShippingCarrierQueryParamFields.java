@@ -18,7 +18,8 @@ public enum GetShippingCarrierQueryParamFields {
     LOGO_URL("logo_url"),
     WEBSITE_URL("website_url"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

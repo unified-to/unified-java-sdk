@@ -19,7 +19,8 @@ public enum CreateCdpEventQueryParamFields {
     METADATA("metadata"),
     SOURCE("source"),
     SOURCE_ID("source_id"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

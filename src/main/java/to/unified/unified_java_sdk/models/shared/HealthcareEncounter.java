@@ -62,6 +62,13 @@ public class HealthcareEncounter {
     private String locationId;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HealthcareEncounterMapped mapped;
+
+    /**
      * Custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -132,6 +139,7 @@ public class HealthcareEncounter {
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("location_id") @Nullable String locationId,
+            @JsonProperty("mapped") @Nullable HealthcareEncounterMapped mapped,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("patient_id") @Nullable String patientId,
             @JsonProperty("practitioner_ids") @Nullable List<String> practitionerIds,
@@ -147,6 +155,7 @@ public class HealthcareEncounter {
         this.endAt = endAt;
         this.id = id;
         this.locationId = locationId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.patientId = patientId;
         this.practitionerIds = practitionerIds;
@@ -163,7 +172,8 @@ public class HealthcareEncounter {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -206,6 +216,13 @@ public class HealthcareEncounter {
      */
     public Optional<String> locationId() {
         return Optional.ofNullable(this.locationId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HealthcareEncounterMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -331,6 +348,15 @@ public class HealthcareEncounter {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HealthcareEncounter withMapped(@Nullable HealthcareEncounterMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Custom field values
      */
     public HealthcareEncounter withMetadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -427,6 +453,7 @@ public class HealthcareEncounter {
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.patientId, other.patientId) &&
             Utils.enhancedDeepEquals(this.practitionerIds, other.practitionerIds) &&
@@ -443,9 +470,10 @@ public class HealthcareEncounter {
         return Utils.enhancedHash(
             appointmentId, conditionIds, createdAt,
             endAt, id, locationId,
-            metadata, patientId, practitionerIds,
-            raw, reasons, startAt,
-            status, type, updatedAt);
+            mapped, metadata, patientId,
+            practitionerIds, raw, reasons,
+            startAt, status, type,
+            updatedAt);
     }
     
     @Override
@@ -457,6 +485,7 @@ public class HealthcareEncounter {
                 "endAt", endAt,
                 "id", id,
                 "locationId", locationId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "patientId", patientId,
                 "practitionerIds", practitionerIds,
@@ -482,6 +511,8 @@ public class HealthcareEncounter {
         private String id;
 
         private String locationId;
+
+        private HealthcareEncounterMapped mapped;
 
         private List<HealthcareMetadata> metadata;
 
@@ -550,6 +581,14 @@ public class HealthcareEncounter {
          */
         public Builder locationId(@Nullable String locationId) {
             this.locationId = locationId;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HealthcareEncounterMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -629,9 +668,10 @@ public class HealthcareEncounter {
             return new HealthcareEncounter(
                 appointmentId, conditionIds, createdAt,
                 endAt, id, locationId,
-                metadata, patientId, practitionerIds,
-                raw, reasons, startAt,
-                status, type, updatedAt);
+                mapped, metadata, patientId,
+                practitionerIds, raw, reasons,
+                startAt, status, type,
+                updatedAt);
         }
 
     }

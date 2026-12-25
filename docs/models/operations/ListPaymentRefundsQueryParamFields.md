@@ -27,3 +27,4 @@ ListPaymentRefundsQueryParamFields value = ListPaymentRefundsQueryParamFields.ID
 | `TENDER_TYPE`  | tender_type    |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

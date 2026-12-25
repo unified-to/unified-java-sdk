@@ -44,7 +44,8 @@ public enum ListPropertyListingsQueryParamFields {
     OWNER_USER_IDS("owner_user_ids"),
     WEB_URL("web_url"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

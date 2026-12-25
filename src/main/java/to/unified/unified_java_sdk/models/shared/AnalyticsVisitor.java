@@ -90,6 +90,13 @@ public class AnalyticsVisitor {
     @JsonProperty("last_seen_at")
     private OffsetDateTime lastSeenAt;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AnalyticsVisitorMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -154,6 +161,7 @@ public class AnalyticsVisitor {
             @JsonProperty("language") @Nullable String language,
             @JsonProperty("last_name") @Nullable String lastName,
             @JsonProperty("last_seen_at") @Nullable OffsetDateTime lastSeenAt,
+            @JsonProperty("mapped") @Nullable AnalyticsVisitorMapped mapped,
             @JsonProperty("metadata") @Nullable Map<String, PropertyAnalyticsVisitorMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("property_id") @Nullable String propertyId,
@@ -176,6 +184,7 @@ public class AnalyticsVisitor {
         this.language = language;
         this.lastName = lastName;
         this.lastSeenAt = lastSeenAt;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.propertyId = propertyId;
@@ -195,7 +204,7 @@ public class AnalyticsVisitor {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<Double> age() {
@@ -257,6 +266,13 @@ public class AnalyticsVisitor {
      */
     public Optional<OffsetDateTime> lastSeenAt() {
         return Optional.ofNullable(this.lastSeenAt);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AnalyticsVisitorMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<Map<String, PropertyAnalyticsVisitorMetadata>> metadata() {
@@ -393,6 +409,15 @@ public class AnalyticsVisitor {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AnalyticsVisitor withMapped(@Nullable AnalyticsVisitorMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AnalyticsVisitor withMetadata(@Nullable Map<String, PropertyAnalyticsVisitorMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -476,6 +501,7 @@ public class AnalyticsVisitor {
             Utils.enhancedDeepEquals(this.language, other.language) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
             Utils.enhancedDeepEquals(this.lastSeenAt, other.lastSeenAt) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.propertyId, other.propertyId) &&
@@ -494,10 +520,10 @@ public class AnalyticsVisitor {
             countryCode, createdAt, email,
             firstName, firstSeenAt, gender,
             id, language, lastName,
-            lastSeenAt, metadata, name,
-            propertyId, raw, timezone,
-            totalEvents, totalPageViews, totalSessions,
-            updatedAt);
+            lastSeenAt, mapped, metadata,
+            name, propertyId, raw,
+            timezone, totalEvents, totalPageViews,
+            totalSessions, updatedAt);
     }
     
     @Override
@@ -516,6 +542,7 @@ public class AnalyticsVisitor {
                 "language", language,
                 "lastName", lastName,
                 "lastSeenAt", lastSeenAt,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "propertyId", propertyId,
@@ -555,6 +582,8 @@ public class AnalyticsVisitor {
         private String lastName;
 
         private OffsetDateTime lastSeenAt;
+
+        private AnalyticsVisitorMapped mapped;
 
         private Map<String, PropertyAnalyticsVisitorMetadata> metadata;
 
@@ -652,6 +681,14 @@ public class AnalyticsVisitor {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AnalyticsVisitorMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable Map<String, PropertyAnalyticsVisitorMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -709,10 +746,10 @@ public class AnalyticsVisitor {
                 countryCode, createdAt, email,
                 firstName, firstSeenAt, gender,
                 id, language, lastName,
-                lastSeenAt, metadata, name,
-                propertyId, raw, timezone,
-                totalEvents, totalPageViews, totalSessions,
-                updatedAt);
+                lastSeenAt, mapped, metadata,
+                name, propertyId, raw,
+                timezone, totalEvents, totalPageViews,
+                totalSessions, updatedAt);
         }
 
     }

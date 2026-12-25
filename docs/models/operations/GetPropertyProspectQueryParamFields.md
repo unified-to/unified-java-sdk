@@ -34,3 +34,4 @@ GetPropertyProspectQueryParamFields value = GetPropertyProspectQueryParamFields.
 | `NOTES`              | notes                |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

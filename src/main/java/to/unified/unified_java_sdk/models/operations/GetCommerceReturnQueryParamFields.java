@@ -22,7 +22,8 @@ public enum GetCommerceReturnQueryParamFields {
     RETURN_BY_AT("return_by_at"),
     LINEITEMS("lineitems"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

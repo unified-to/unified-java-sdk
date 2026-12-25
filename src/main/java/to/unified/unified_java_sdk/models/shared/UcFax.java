@@ -67,6 +67,13 @@ public class UcFax {
     private String id;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private UcFaxMapped mapped;
+
+    /**
      * URL of the fax document (PDF); on create, a public URL of the document to send
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -135,6 +142,7 @@ public class UcFax {
             @JsonProperty("error_message") @Nullable String errorMessage,
             @JsonProperty("from_telephone") @Nullable String fromTelephone,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable UcFaxMapped mapped,
             @JsonProperty("media_url") @Nullable String mediaUrl,
             @JsonProperty("metadata") @Nullable List<UcMetadata> metadata,
             @JsonProperty("pages") @Nullable Double pages,
@@ -150,6 +158,7 @@ public class UcFax {
         this.errorMessage = errorMessage;
         this.fromTelephone = fromTelephone;
         this.id = id;
+        this.mapped = mapped;
         this.mediaUrl = mediaUrl;
         this.metadata = metadata;
         this.pages = pages;
@@ -166,7 +175,8 @@ public class UcFax {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -209,6 +219,13 @@ public class UcFax {
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<UcFaxMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -331,6 +348,15 @@ public class UcFax {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public UcFax withMapped(@Nullable UcFaxMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * URL of the fax document (PDF); on create, a public URL of the document to send
      */
     public UcFax withMediaUrl(@Nullable String mediaUrl) {
@@ -424,6 +450,7 @@ public class UcFax {
             Utils.enhancedDeepEquals(this.errorMessage, other.errorMessage) &&
             Utils.enhancedDeepEquals(this.fromTelephone, other.fromTelephone) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.mediaUrl, other.mediaUrl) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.pages, other.pages) &&
@@ -440,9 +467,10 @@ public class UcFax {
         return Utils.enhancedHash(
             costAmount, createdAt, currency,
             errorMessage, fromTelephone, id,
-            mediaUrl, metadata, pages,
-            raw, status, toTelephone,
-            type, updatedAt, userId);
+            mapped, mediaUrl, metadata,
+            pages, raw, status,
+            toTelephone, type, updatedAt,
+            userId);
     }
     
     @Override
@@ -454,6 +482,7 @@ public class UcFax {
                 "errorMessage", errorMessage,
                 "fromTelephone", fromTelephone,
                 "id", id,
+                "mapped", mapped,
                 "mediaUrl", mediaUrl,
                 "metadata", metadata,
                 "pages", pages,
@@ -479,6 +508,8 @@ public class UcFax {
         private String fromTelephone;
 
         private String id;
+
+        private UcFaxMapped mapped;
 
         private String mediaUrl;
 
@@ -547,6 +578,14 @@ public class UcFax {
          */
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable UcFaxMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -623,9 +662,10 @@ public class UcFax {
             return new UcFax(
                 costAmount, createdAt, currency,
                 errorMessage, fromTelephone, id,
-                mediaUrl, metadata, pages,
-                raw, status, toTelephone,
-                type, updatedAt, userId);
+                mapped, mediaUrl, metadata,
+                pages, raw, status,
+                toTelephone, type, updatedAt,
+                userId);
         }
 
     }

@@ -38,3 +38,4 @@ UpdateCommerceReviewQueryParamFields value = UpdateCommerceReviewQueryParamField
 | `METADATA`          | metadata            |
 | `URL`               | url                 |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

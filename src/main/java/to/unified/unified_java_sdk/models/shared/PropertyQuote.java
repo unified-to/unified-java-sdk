@@ -91,6 +91,13 @@ public class PropertyQuote {
     private String listingId;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyQuoteMapped mapped;
+
+    /**
      * promotion or coupon code to apply
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -144,6 +151,7 @@ public class PropertyQuote {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("line_items") @Nullable List<PropertyLineitem> lineItems,
             @JsonProperty("listing_id") @Nullable String listingId,
+            @JsonProperty("mapped") @Nullable PropertyQuoteMapped mapped,
             @JsonProperty("promotion_code") @Nullable String promotionCode,
             @JsonProperty("rateplan_id") @Nullable String rateplanId,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -160,6 +168,7 @@ public class PropertyQuote {
         this.id = id;
         this.lineItems = lineItems;
         this.listingId = listingId;
+        this.mapped = mapped;
         this.promotionCode = promotionCode;
         this.rateplanId = rateplanId;
         this.raw = raw;
@@ -174,7 +183,7 @@ public class PropertyQuote {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -245,6 +254,13 @@ public class PropertyQuote {
      */
     public Optional<String> listingId() {
         return Optional.ofNullable(this.listingId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyQuoteMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -385,6 +401,15 @@ public class PropertyQuote {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyQuote withMapped(@Nullable PropertyQuoteMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * promotion or coupon code to apply
      */
     public PropertyQuote withPromotionCode(@Nullable String promotionCode) {
@@ -458,6 +483,7 @@ public class PropertyQuote {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lineItems, other.lineItems) &&
             Utils.enhancedDeepEquals(this.listingId, other.listingId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.promotionCode, other.promotionCode) &&
             Utils.enhancedDeepEquals(this.rateplanId, other.rateplanId) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -472,9 +498,9 @@ public class PropertyQuote {
             adults, children, createdAt,
             currency, depositAmount, endAt,
             guests, id, lineItems,
-            listingId, promotionCode, rateplanId,
-            raw, startAt, totalAmount,
-            unittypeId);
+            listingId, mapped, promotionCode,
+            rateplanId, raw, startAt,
+            totalAmount, unittypeId);
     }
     
     @Override
@@ -490,6 +516,7 @@ public class PropertyQuote {
                 "id", id,
                 "lineItems", lineItems,
                 "listingId", listingId,
+                "mapped", mapped,
                 "promotionCode", promotionCode,
                 "rateplanId", rateplanId,
                 "raw", raw,
@@ -520,6 +547,8 @@ public class PropertyQuote {
         private List<PropertyLineitem> lineItems;
 
         private String listingId;
+
+        private PropertyQuoteMapped mapped;
 
         private String promotionCode;
 
@@ -618,6 +647,14 @@ public class PropertyQuote {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyQuoteMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * promotion or coupon code to apply
          */
         public Builder promotionCode(@Nullable String promotionCode) {
@@ -670,9 +707,9 @@ public class PropertyQuote {
                 adults, children, createdAt,
                 currency, depositAmount, endAt,
                 guests, id, lineItems,
-                listingId, promotionCode, rateplanId,
-                raw, startAt, totalAmount,
-                unittypeId);
+                listingId, mapped, promotionCode,
+                rateplanId, raw, startAt,
+                totalAmount, unittypeId);
         }
 
     }

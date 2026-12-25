@@ -25,7 +25,8 @@ public enum CreateAdsKeywordQueryParamFields {
     QUALITY_SCORE("quality_score"),
     FINAL_URL("final_url"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

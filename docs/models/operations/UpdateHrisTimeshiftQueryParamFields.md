@@ -29,3 +29,4 @@ UpdateHrisTimeshiftQueryParamFields value = UpdateHrisTimeshiftQueryParamFields.
 | `IS_APPROVED`      | is_approved        |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

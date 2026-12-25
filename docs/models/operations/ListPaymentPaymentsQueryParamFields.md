@@ -44,3 +44,4 @@ ListPaymentPaymentsQueryParamFields value = ListPaymentPaymentsQueryParamFields.
 | `NET_AMOUNT`      | net_amount        |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

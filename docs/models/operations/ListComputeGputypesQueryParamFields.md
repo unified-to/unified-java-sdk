@@ -30,3 +30,4 @@ ListComputeGputypesQueryParamFields value = ListComputeGputypesQueryParamFields.
 | `AVAILABILITY`     | availability       |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

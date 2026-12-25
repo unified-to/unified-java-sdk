@@ -34,3 +34,4 @@ UpdatePropertyResidentQueryParamFields value = UpdatePropertyResidentQueryParamF
 | `NOTES`          | notes            |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

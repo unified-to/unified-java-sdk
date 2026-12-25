@@ -24,3 +24,4 @@ GetCalendarRecordingQueryParamFields value = GetCalendarRecordingQueryParamField
 | `MEDIA`      | media        |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

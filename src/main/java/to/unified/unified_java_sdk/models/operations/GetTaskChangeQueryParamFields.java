@@ -16,7 +16,8 @@ public enum GetTaskChangeQueryParamFields {
     USER_ID("user_id"),
     ITEMS("items"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

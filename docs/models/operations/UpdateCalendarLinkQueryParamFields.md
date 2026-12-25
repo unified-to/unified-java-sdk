@@ -25,3 +25,4 @@ UpdateCalendarLinkQueryParamFields value = UpdateCalendarLinkQueryParamFields.ID
 | `PRICE_CURRENCY` | price_currency   |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

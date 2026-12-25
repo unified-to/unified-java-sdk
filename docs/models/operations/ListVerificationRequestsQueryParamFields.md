@@ -39,3 +39,4 @@ ListVerificationRequestsQueryParamFields value = ListVerificationRequestsQueryPa
 | `RESPONSE_SOURCE`             | response_source               |
 | `METADATA`                    | metadata                      |
 | `RAW`                         | raw                           |
+| `MAPPED`                      | mapped                        |

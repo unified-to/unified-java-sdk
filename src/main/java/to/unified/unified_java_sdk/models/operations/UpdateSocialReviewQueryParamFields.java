@@ -22,7 +22,8 @@ public enum UpdateSocialReviewQueryParamFields {
     REPLY("reply"),
     URL("url"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

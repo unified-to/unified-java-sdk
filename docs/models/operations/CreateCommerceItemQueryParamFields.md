@@ -43,3 +43,4 @@ CreateCommerceItemQueryParamFields value = CreateCommerceItemQueryParamFields.ID
 | `LOCATION_ID`        | location_id          |
 | `DURATION`           | duration             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

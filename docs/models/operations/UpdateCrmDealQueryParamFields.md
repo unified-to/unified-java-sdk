@@ -35,3 +35,4 @@ UpdateCrmDealQueryParamFields value = UpdateCrmDealQueryParamFields.ID;
 | `METADATA`    | metadata      |
 | `VEHICLE_IDS` | vehicle_ids   |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

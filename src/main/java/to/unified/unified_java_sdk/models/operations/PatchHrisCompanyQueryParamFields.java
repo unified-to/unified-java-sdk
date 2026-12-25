@@ -16,7 +16,8 @@ public enum PatchHrisCompanyQueryParamFields {
     LEGAL_NAME("legal_name"),
     ADDRESS("address"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

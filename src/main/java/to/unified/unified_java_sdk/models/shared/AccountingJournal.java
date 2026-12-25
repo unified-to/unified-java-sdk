@@ -75,6 +75,13 @@ public class AccountingJournal {
     @JsonProperty("lineitems")
     private List<AccountingJournalLineitem> lineitems;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingJournalMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -156,6 +163,7 @@ public class AccountingJournal {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_inclusive_of_tax") @Nullable Boolean isInclusiveOfTax,
             @JsonProperty("lineitems") @Nullable List<AccountingJournalLineitem> lineitems,
+            @JsonProperty("mapped") @Nullable AccountingJournalMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("organization_id") @Nullable String organizationId,
             @JsonProperty("posted_at") @Nullable OffsetDateTime postedAt,
@@ -177,6 +185,7 @@ public class AccountingJournal {
         this.id = id;
         this.isInclusiveOfTax = isInclusiveOfTax;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.organizationId = organizationId;
         this.postedAt = postedAt;
@@ -198,7 +207,8 @@ public class AccountingJournal {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<List<AccountingAttachment>> attachments() {
@@ -248,6 +258,13 @@ public class AccountingJournal {
      */
     public Optional<List<AccountingJournalLineitem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingJournalMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -385,6 +402,15 @@ public class AccountingJournal {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingJournal withMapped(@Nullable AccountingJournalMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingJournal withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -491,6 +517,7 @@ public class AccountingJournal {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isInclusiveOfTax, other.isInclusiveOfTax) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
             Utils.enhancedDeepEquals(this.postedAt, other.postedAt) &&
@@ -511,10 +538,11 @@ public class AccountingJournal {
             attachments, categoryIds, createdAt,
             currency, description, exchangeRate,
             id, isInclusiveOfTax, lineitems,
-            metadata, organizationId, postedAt,
-            projectId, raw, reference,
-            source, status, taxAmount,
-            taxrateId, totalAmount, updatedAt);
+            mapped, metadata, organizationId,
+            postedAt, projectId, raw,
+            reference, source, status,
+            taxAmount, taxrateId, totalAmount,
+            updatedAt);
     }
     
     @Override
@@ -529,6 +557,7 @@ public class AccountingJournal {
                 "id", id,
                 "isInclusiveOfTax", isInclusiveOfTax,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "metadata", metadata,
                 "organizationId", organizationId,
                 "postedAt", postedAt,
@@ -563,6 +592,8 @@ public class AccountingJournal {
         private Boolean isInclusiveOfTax;
 
         private List<AccountingJournalLineitem> lineitems;
+
+        private AccountingJournalMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -650,6 +681,14 @@ public class AccountingJournal {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingJournalMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -730,10 +769,11 @@ public class AccountingJournal {
                 attachments, categoryIds, createdAt,
                 currency, description, exchangeRate,
                 id, isInclusiveOfTax, lineitems,
-                metadata, organizationId, postedAt,
-                projectId, raw, reference,
-                source, status, taxAmount,
-                taxrateId, totalAmount, updatedAt);
+                mapped, metadata, organizationId,
+                postedAt, projectId, raw,
+                reference, source, status,
+                taxAmount, taxrateId, totalAmount,
+                updatedAt);
         }
 
     }

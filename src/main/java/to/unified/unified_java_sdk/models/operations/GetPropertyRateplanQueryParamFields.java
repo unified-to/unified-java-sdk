@@ -26,7 +26,8 @@ public enum GetPropertyRateplanQueryParamFields {
     MIN_NIGHTS("min_nights"),
     MAX_NIGHTS("max_nights"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -34,3 +34,4 @@ GetPropertyResidentQueryParamFields value = GetPropertyResidentQueryParamFields.
 | `NOTES`          | notes            |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

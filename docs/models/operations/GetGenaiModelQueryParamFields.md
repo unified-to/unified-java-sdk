@@ -22,3 +22,4 @@ GetGenaiModelQueryParamFields value = GetGenaiModelQueryParamFields.ID;
 | `HAS_QUESTIONS`   | has_questions     |
 | `HAS_VISION`      | has_vision        |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

@@ -31,3 +31,4 @@ ListHealthcareProceduresQueryParamFields value = ListHealthcareProceduresQueryPa
 | `NOTES`            | notes              |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

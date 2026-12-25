@@ -25,7 +25,8 @@ public enum PatchCommerceCollectionQueryParamFields {
     PARENT_ID("parent_id"),
     METADATA("metadata"),
     ITEM_METADATA("item_metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

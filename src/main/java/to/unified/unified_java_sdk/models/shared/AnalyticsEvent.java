@@ -66,6 +66,13 @@ public class AnalyticsEvent {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AnalyticsEventMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -175,6 +182,7 @@ public class AnalyticsEvent {
             @JsonProperty("device") @Nullable String device,
             @JsonProperty("event_type") @Nullable EventType eventType,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable AnalyticsEventMapped mapped,
             @JsonProperty("metadata") @Nullable Map<String, PropertyAnalyticsEventMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("os") @Nullable String os,
@@ -202,6 +210,7 @@ public class AnalyticsEvent {
         this.device = device;
         this.eventType = eventType;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.os = os;
@@ -231,7 +240,8 @@ public class AnalyticsEvent {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<String> browser() {
@@ -271,6 +281,13 @@ public class AnalyticsEvent {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AnalyticsEventMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<Map<String, PropertyAnalyticsEventMetadata>> metadata() {
@@ -419,6 +436,15 @@ public class AnalyticsEvent {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AnalyticsEvent withMapped(@Nullable AnalyticsEventMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AnalyticsEvent withMetadata(@Nullable Map<String, PropertyAnalyticsEventMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -558,6 +584,7 @@ public class AnalyticsEvent {
             Utils.enhancedDeepEquals(this.device, other.device) &&
             Utils.enhancedDeepEquals(this.eventType, other.eventType) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.os, other.os) &&
@@ -584,12 +611,13 @@ public class AnalyticsEvent {
             browser, city, country,
             countryCode, createdAt, currency,
             device, eventType, id,
-            metadata, name, os,
-            pageReferrer, pageTitle, pageUrl,
-            propertyId, raw, region,
-            sessionId, updatedAt, utmCampaign,
-            utmContent, utmMedium, utmSource,
-            utmTerm, value, visitorId);
+            mapped, metadata, name,
+            os, pageReferrer, pageTitle,
+            pageUrl, propertyId, raw,
+            region, sessionId, updatedAt,
+            utmCampaign, utmContent, utmMedium,
+            utmSource, utmTerm, value,
+            visitorId);
     }
     
     @Override
@@ -604,6 +632,7 @@ public class AnalyticsEvent {
                 "device", device,
                 "eventType", eventType,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "os", os,
@@ -644,6 +673,8 @@ public class AnalyticsEvent {
         private EventType eventType;
 
         private String id;
+
+        private AnalyticsEventMapped mapped;
 
         private Map<String, PropertyAnalyticsEventMetadata> metadata;
 
@@ -730,6 +761,14 @@ public class AnalyticsEvent {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AnalyticsEventMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -840,12 +879,13 @@ public class AnalyticsEvent {
                 browser, city, country,
                 countryCode, createdAt, currency,
                 device, eventType, id,
-                metadata, name, os,
-                pageReferrer, pageTitle, pageUrl,
-                propertyId, raw, region,
-                sessionId, updatedAt, utmCampaign,
-                utmContent, utmMedium, utmSource,
-                utmTerm, value, visitorId);
+                mapped, metadata, name,
+                os, pageReferrer, pageTitle,
+                pageUrl, propertyId, raw,
+                region, sessionId, updatedAt,
+                utmCampaign, utmContent, utmMedium,
+                utmSource, utmTerm, value,
+                visitorId);
         }
 
     }

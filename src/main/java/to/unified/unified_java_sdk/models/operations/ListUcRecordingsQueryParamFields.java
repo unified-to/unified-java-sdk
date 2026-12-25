@@ -25,7 +25,8 @@ public enum ListUcRecordingsQueryParamFields {
     TYPE("type"),
     CONVERSATION_IDENTIFIER("conversation_identifier"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

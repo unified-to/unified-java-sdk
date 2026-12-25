@@ -18,7 +18,8 @@ public enum ListAdsReportsQueryParamFields {
     END_AT("end_at"),
     ORGANIZATION_ID("organization_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

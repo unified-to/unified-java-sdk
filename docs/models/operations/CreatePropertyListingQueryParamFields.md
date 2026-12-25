@@ -49,3 +49,4 @@ CreatePropertyListingQueryParamFields value = CreatePropertyListingQueryParamFie
 | `WEB_URL`             | web_url               |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

@@ -97,6 +97,13 @@ public class HrisTimeshift {
     @JsonProperty("location_id")
     private String locationId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisTimeshiftMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -135,6 +142,7 @@ public class HrisTimeshift {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_approved") @Nullable Boolean isApproved,
             @JsonProperty("location_id") @Nullable String locationId,
+            @JsonProperty("mapped") @Nullable HrisTimeshiftMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("start_at") @Nullable OffsetDateTime startAt,
@@ -152,6 +160,7 @@ public class HrisTimeshift {
         this.id = id;
         this.isApproved = isApproved;
         this.locationId = locationId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.startAt = startAt;
@@ -165,7 +174,7 @@ public class HrisTimeshift {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -238,6 +247,13 @@ public class HrisTimeshift {
      */
     public Optional<String> locationId() {
         return Optional.ofNullable(this.locationId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisTimeshiftMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -363,6 +379,15 @@ public class HrisTimeshift {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisTimeshift withMapped(@Nullable HrisTimeshiftMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisTimeshift withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -415,6 +440,7 @@ public class HrisTimeshift {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isApproved, other.isApproved) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.startAt, other.startAt) &&
@@ -428,8 +454,8 @@ public class HrisTimeshift {
             compensation, createdAt, employeeUserId,
             endAt, groupId, hours,
             id, isApproved, locationId,
-            metadata, raw, startAt,
-            updatedAt);
+            mapped, metadata, raw,
+            startAt, updatedAt);
     }
     
     @Override
@@ -447,6 +473,7 @@ public class HrisTimeshift {
                 "id", id,
                 "isApproved", isApproved,
                 "locationId", locationId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "startAt", startAt,
@@ -479,6 +506,8 @@ public class HrisTimeshift {
         private Boolean isApproved;
 
         private String locationId;
+
+        private HrisTimeshiftMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -576,6 +605,14 @@ public class HrisTimeshift {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisTimeshiftMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<HrisMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -608,8 +645,8 @@ public class HrisTimeshift {
                 compensation, createdAt, employeeUserId,
                 endAt, groupId, hours,
                 id, isApproved, locationId,
-                metadata, raw, startAt,
-                updatedAt);
+                mapped, metadata, raw,
+                startAt, updatedAt);
         }
 
     }

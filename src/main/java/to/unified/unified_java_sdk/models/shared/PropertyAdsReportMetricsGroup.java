@@ -193,6 +193,13 @@ public class PropertyAdsReportMetricsGroup {
     @JsonProperty("language_locale")
     private String languageLocale;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyAdsReportMetricsGroupMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -310,6 +317,7 @@ public class PropertyAdsReportMetricsGroup {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("insertionorder_id") @Nullable String insertionorderId,
             @JsonProperty("language_locale") @Nullable String languageLocale,
+            @JsonProperty("mapped") @Nullable PropertyAdsReportMetricsGroupMapped mapped,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("optimization_goal") @Nullable PropertyAdsReportMetricsGroupOptimizationGoal optimizationGoal,
@@ -353,6 +361,7 @@ public class PropertyAdsReportMetricsGroup {
         this.id = id;
         this.insertionorderId = insertionorderId;
         this.languageLocale = languageLocale;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.optimizationGoal = optimizationGoal;
@@ -385,7 +394,7 @@ public class PropertyAdsReportMetricsGroup {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -545,6 +554,13 @@ public class PropertyAdsReportMetricsGroup {
      */
     public Optional<String> languageLocale() {
         return Optional.ofNullable(this.languageLocale);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyAdsReportMetricsGroupMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -845,6 +861,15 @@ public class PropertyAdsReportMetricsGroup {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyAdsReportMetricsGroup withMapped(@Nullable PropertyAdsReportMetricsGroupMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PropertyAdsReportMetricsGroup withMetadata(@Nullable List<AdsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -991,6 +1016,7 @@ public class PropertyAdsReportMetricsGroup {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.insertionorderId, other.insertionorderId) &&
             Utils.enhancedDeepEquals(this.languageLocale, other.languageLocale) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.optimizationGoal, other.optimizationGoal) &&
@@ -1020,12 +1046,12 @@ public class PropertyAdsReportMetricsGroup {
             deliveryType, destinationType, effectiveStatus,
             endAt, finalUrl, frequencyCap,
             hasEuPoliticalAds, id, insertionorderId,
-            languageLocale, metadata, name,
-            optimizationGoal, organizationId, pacing,
-            parentId, payerName, priority,
-            promoted, raw, startAt,
-            status, targeting, type,
-            updatedAt);
+            languageLocale, mapped, metadata,
+            name, optimizationGoal, organizationId,
+            pacing, parentId, payerName,
+            priority, promoted, raw,
+            startAt, status, targeting,
+            type, updatedAt);
     }
     
     @Override
@@ -1059,6 +1085,7 @@ public class PropertyAdsReportMetricsGroup {
                 "id", id,
                 "insertionorderId", insertionorderId,
                 "languageLocale", languageLocale,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "optimizationGoal", optimizationGoal,
@@ -1134,6 +1161,8 @@ public class PropertyAdsReportMetricsGroup {
         private String insertionorderId;
 
         private String languageLocale;
+
+        private PropertyAdsReportMetricsGroupMapped mapped;
 
         private List<AdsMetadata> metadata;
 
@@ -1356,6 +1385,14 @@ public class PropertyAdsReportMetricsGroup {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyAdsReportMetricsGroupMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AdsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1460,12 +1497,12 @@ public class PropertyAdsReportMetricsGroup {
                 deliveryType, destinationType, effectiveStatus,
                 endAt, finalUrl, frequencyCap,
                 hasEuPoliticalAds, id, insertionorderId,
-                languageLocale, metadata, name,
-                optimizationGoal, organizationId, pacing,
-                parentId, payerName, priority,
-                promoted, raw, startAt,
-                status, targeting, type,
-                updatedAt);
+                languageLocale, mapped, metadata,
+                name, optimizationGoal, organizationId,
+                pacing, parentId, payerName,
+                priority, promoted, raw,
+                startAt, status, targeting,
+                type, updatedAt);
         }
 
     }

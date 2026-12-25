@@ -64,6 +64,13 @@ public class ClubsLocation {
     @JsonProperty("longitude")
     private Double longitude;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ClubsLocationMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -112,6 +119,7 @@ public class ClubsLocation {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("latitude") @Nullable Double latitude,
             @JsonProperty("longitude") @Nullable Double longitude,
+            @JsonProperty("mapped") @Nullable ClubsLocationMapped mapped,
             @JsonProperty("metadata") @Nullable List<ClubsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -124,6 +132,7 @@ public class ClubsLocation {
         this.id = id;
         this.latitude = latitude;
         this.longitude = longitude;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -136,7 +145,8 @@ public class ClubsLocation {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<PropertyClubsLocationAddress> address() {
@@ -176,6 +186,13 @@ public class ClubsLocation {
      */
     public Optional<Double> longitude() {
         return Optional.ofNullable(this.longitude);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ClubsLocationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<ClubsMetadata>> metadata() {
@@ -273,6 +290,15 @@ public class ClubsLocation {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ClubsLocation withMapped(@Nullable ClubsLocationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public ClubsLocation withMetadata(@Nullable List<ClubsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -340,6 +366,7 @@ public class ClubsLocation {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.latitude, other.latitude) &&
             Utils.enhancedDeepEquals(this.longitude, other.longitude) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -353,8 +380,9 @@ public class ClubsLocation {
         return Utils.enhancedHash(
             address, createdAt, groupId,
             id, latitude, longitude,
-            metadata, name, raw,
-            telephone, updatedAt, url);
+            mapped, metadata, name,
+            raw, telephone, updatedAt,
+            url);
     }
     
     @Override
@@ -366,6 +394,7 @@ public class ClubsLocation {
                 "id", id,
                 "latitude", latitude,
                 "longitude", longitude,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -388,6 +417,8 @@ public class ClubsLocation {
         private Double latitude;
 
         private Double longitude;
+
+        private ClubsLocationMapped mapped;
 
         private List<ClubsMetadata> metadata;
 
@@ -450,6 +481,14 @@ public class ClubsLocation {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ClubsLocationMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<ClubsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -499,8 +538,9 @@ public class ClubsLocation {
             return new ClubsLocation(
                 address, createdAt, groupId,
                 id, latitude, longitude,
-                metadata, name, raw,
-                telephone, updatedAt, url);
+                mapped, metadata, name,
+                raw, telephone, updatedAt,
+                url);
         }
 
     }

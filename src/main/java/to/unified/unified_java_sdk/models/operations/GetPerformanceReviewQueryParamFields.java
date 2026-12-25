@@ -27,7 +27,8 @@ public enum GetPerformanceReviewQueryParamFields {
     SUBMITTED_AT("submitted_at"),
     COMPLETED_AT("completed_at"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

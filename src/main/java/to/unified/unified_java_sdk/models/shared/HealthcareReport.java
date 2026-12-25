@@ -62,6 +62,13 @@ public class HealthcareReport {
     private OffsetDateTime issuedAt;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HealthcareReportMapped mapped;
+
+    /**
      * Custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -140,6 +147,7 @@ public class HealthcareReport {
             @JsonProperty("encounter_id") @Nullable String encounterId,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("issued_at") @Nullable OffsetDateTime issuedAt,
+            @JsonProperty("mapped") @Nullable HealthcareReportMapped mapped,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("observation_ids") @Nullable List<String> observationIds,
@@ -156,6 +164,7 @@ public class HealthcareReport {
         this.encounterId = encounterId;
         this.id = id;
         this.issuedAt = issuedAt;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.observationIds = observationIds;
@@ -174,7 +183,7 @@ public class HealthcareReport {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -217,6 +226,13 @@ public class HealthcareReport {
      */
     public Optional<OffsetDateTime> issuedAt() {
         return Optional.ofNullable(this.issuedAt);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HealthcareReportMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -350,6 +366,15 @@ public class HealthcareReport {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HealthcareReport withMapped(@Nullable HealthcareReportMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Custom field values
      */
     public HealthcareReport withMetadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -456,6 +481,7 @@ public class HealthcareReport {
             Utils.enhancedDeepEquals(this.encounterId, other.encounterId) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.issuedAt, other.issuedAt) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.observationIds, other.observationIds) &&
@@ -473,10 +499,10 @@ public class HealthcareReport {
         return Utils.enhancedHash(
             codes, conclusion, createdAt,
             encounterId, id, issuedAt,
-            metadata, name, observationIds,
-            observedAt, patientId, practitionerIds,
-            raw, status, type,
-            updatedAt);
+            mapped, metadata, name,
+            observationIds, observedAt, patientId,
+            practitionerIds, raw, status,
+            type, updatedAt);
     }
     
     @Override
@@ -488,6 +514,7 @@ public class HealthcareReport {
                 "encounterId", encounterId,
                 "id", id,
                 "issuedAt", issuedAt,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "observationIds", observationIds,
@@ -514,6 +541,8 @@ public class HealthcareReport {
         private String id;
 
         private OffsetDateTime issuedAt;
+
+        private HealthcareReportMapped mapped;
 
         private List<HealthcareMetadata> metadata;
 
@@ -584,6 +613,14 @@ public class HealthcareReport {
          */
         public Builder issuedAt(@Nullable OffsetDateTime issuedAt) {
             this.issuedAt = issuedAt;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HealthcareReportMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -672,10 +709,10 @@ public class HealthcareReport {
             return new HealthcareReport(
                 codes, conclusion, createdAt,
                 encounterId, id, issuedAt,
-                metadata, name, observationIds,
-                observedAt, patientId, practitionerIds,
-                raw, status, type,
-                updatedAt);
+                mapped, metadata, name,
+                observationIds, observedAt, patientId,
+                practitionerIds, raw, status,
+                type, updatedAt);
         }
 
     }

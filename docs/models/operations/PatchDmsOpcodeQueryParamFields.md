@@ -33,3 +33,4 @@ PatchDmsOpcodeQueryParamFields value = PatchDmsOpcodeQueryParamFields.ID;
 | `PARTS`             | parts               |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

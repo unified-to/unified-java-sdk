@@ -37,6 +37,13 @@ public class TaskComment {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private TaskCommentMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -90,6 +97,7 @@ public class TaskComment {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("has_children") @Nullable Boolean hasChildren,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable TaskCommentMapped mapped,
             @JsonProperty("metadata") @Nullable List<TaskMetadata> metadata,
             @JsonProperty("parent_id") @Nullable String parentId,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -101,6 +109,7 @@ public class TaskComment {
         this.createdAt = createdAt;
         this.hasChildren = hasChildren;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.parentId = parentId;
         this.raw = raw;
@@ -115,7 +124,7 @@ public class TaskComment {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -131,6 +140,13 @@ public class TaskComment {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<TaskCommentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<TaskMetadata>> metadata() {
@@ -199,6 +215,15 @@ public class TaskComment {
 
     public TaskComment withId(@Nullable String id) {
         this.id = id;
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public TaskComment withMapped(@Nullable TaskCommentMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -276,6 +301,7 @@ public class TaskComment {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.hasChildren, other.hasChildren) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -290,9 +316,9 @@ public class TaskComment {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, hasChildren, id,
-            metadata, parentId, raw,
-            taskId, text, updatedAt,
-            userId, userName);
+            mapped, metadata, parentId,
+            raw, taskId, text,
+            updatedAt, userId, userName);
     }
     
     @Override
@@ -301,6 +327,7 @@ public class TaskComment {
                 "createdAt", createdAt,
                 "hasChildren", hasChildren,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "parentId", parentId,
                 "raw", raw,
@@ -319,6 +346,8 @@ public class TaskComment {
         private Boolean hasChildren;
 
         private String id;
+
+        private TaskCommentMapped mapped;
 
         private List<TaskMetadata> metadata;
 
@@ -355,6 +384,14 @@ public class TaskComment {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable TaskCommentMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -413,9 +450,9 @@ public class TaskComment {
         public TaskComment build() {
             return new TaskComment(
                 createdAt, hasChildren, id,
-                metadata, parentId, raw,
-                taskId, text, updatedAt,
-                userId, userName);
+                mapped, metadata, parentId,
+                raw, taskId, text,
+                updatedAt, userId, userName);
         }
 
     }

@@ -30,3 +30,4 @@ ListHealthcareAllergiesQueryParamFields value = ListHealthcareAllergiesQueryPara
 | `NOTES`           | notes             |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

@@ -37,6 +37,13 @@ public class PaymentRefund {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PaymentRefundMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -107,6 +114,7 @@ public class PaymentRefund {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("currency") @Nullable String currency,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable PaymentRefundMapped mapped,
             @JsonProperty("metadata") @Nullable List<PaymentMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("payment_id") @Nullable String paymentId,
@@ -121,6 +129,7 @@ public class PaymentRefund {
         this.createdAt = createdAt;
         this.currency = currency;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.notes = notes;
         this.paymentId = paymentId;
@@ -139,7 +148,7 @@ public class PaymentRefund {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -155,6 +164,13 @@ public class PaymentRefund {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PaymentRefundMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<PaymentMetadata>> metadata() {
@@ -238,6 +254,15 @@ public class PaymentRefund {
 
     public PaymentRefund withId(@Nullable String id) {
         this.id = id;
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PaymentRefund withMapped(@Nullable PaymentRefundMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -336,6 +361,7 @@ public class PaymentRefund {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.paymentId, other.paymentId) &&
@@ -353,10 +379,10 @@ public class PaymentRefund {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, currency, id,
-            metadata, notes, paymentId,
-            raw, reason, reference,
-            refundedAt, status, tenderType,
-            totalAmount, updatedAt);
+            mapped, metadata, notes,
+            paymentId, raw, reason,
+            reference, refundedAt, status,
+            tenderType, totalAmount, updatedAt);
     }
     
     @Override
@@ -365,6 +391,7 @@ public class PaymentRefund {
                 "createdAt", createdAt,
                 "currency", currency,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "notes", notes,
                 "paymentId", paymentId,
@@ -386,6 +413,8 @@ public class PaymentRefund {
         private String currency;
 
         private String id;
+
+        private PaymentRefundMapped mapped;
 
         private List<PaymentMetadata> metadata;
 
@@ -428,6 +457,14 @@ public class PaymentRefund {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PaymentRefundMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -504,10 +541,10 @@ public class PaymentRefund {
         public PaymentRefund build() {
             return new PaymentRefund(
                 createdAt, currency, id,
-                metadata, notes, paymentId,
-                raw, reason, reference,
-                refundedAt, status, tenderType,
-                totalAmount, updatedAt);
+                mapped, metadata, notes,
+                paymentId, raw, reason,
+                reference, refundedAt, status,
+                tenderType, totalAmount, updatedAt);
         }
 
     }

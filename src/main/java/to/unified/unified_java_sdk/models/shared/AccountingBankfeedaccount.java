@@ -89,6 +89,13 @@ public class AccountingBankfeedaccount {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingBankfeedaccountMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -148,6 +155,7 @@ public class AccountingBankfeedaccount {
             @JsonProperty("currency") @Nullable String currency,
             @JsonProperty("feed_start_at") @Nullable OffsetDateTime feedStartAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable AccountingBankfeedaccountMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -165,6 +173,7 @@ public class AccountingBankfeedaccount {
         this.currency = currency;
         this.feedStartAt = feedStartAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.organizationId = organizationId;
@@ -180,7 +189,7 @@ public class AccountingBankfeedaccount {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -249,6 +258,13 @@ public class AccountingBankfeedaccount {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingBankfeedaccountMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -390,6 +406,15 @@ public class AccountingBankfeedaccount {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingBankfeedaccount withMapped(@Nullable AccountingBankfeedaccountMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingBankfeedaccount withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -470,6 +495,7 @@ public class AccountingBankfeedaccount {
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
             Utils.enhancedDeepEquals(this.feedStartAt, other.feedStartAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -485,9 +511,9 @@ public class AccountingBankfeedaccount {
             accountId, accountNumber, accountNumberLast4,
             accountType, balance, bankName,
             createdAt, currency, feedStartAt,
-            id, metadata, name,
-            organizationId, raw, routingNumber,
-            status, updatedAt);
+            id, mapped, metadata,
+            name, organizationId, raw,
+            routingNumber, status, updatedAt);
     }
     
     @Override
@@ -503,6 +529,7 @@ public class AccountingBankfeedaccount {
                 "currency", currency,
                 "feedStartAt", feedStartAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "organizationId", organizationId,
@@ -534,6 +561,8 @@ public class AccountingBankfeedaccount {
         private OffsetDateTime feedStartAt;
 
         private String id;
+
+        private AccountingBankfeedaccountMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -631,6 +660,14 @@ public class AccountingBankfeedaccount {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingBankfeedaccountMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -689,9 +726,9 @@ public class AccountingBankfeedaccount {
                 accountId, accountNumber, accountNumberLast4,
                 accountType, balance, bankName,
                 createdAt, currency, feedStartAt,
-                id, metadata, name,
-                organizationId, raw, routingNumber,
-                status, updatedAt);
+                id, mapped, metadata,
+                name, organizationId, raw,
+                routingNumber, status, updatedAt);
         }
 
     }

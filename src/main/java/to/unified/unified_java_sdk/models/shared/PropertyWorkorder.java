@@ -92,6 +92,13 @@ public class PropertyWorkorder {
     private Boolean isEntryPermitted;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyWorkorderMapped mapped;
+
+    /**
      * custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -180,6 +187,7 @@ public class PropertyWorkorder {
             @JsonProperty("due_at") @Nullable OffsetDateTime dueAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_entry_permitted") @Nullable Boolean isEntryPermitted,
+            @JsonProperty("mapped") @Nullable PropertyWorkorderMapped mapped,
             @JsonProperty("metadata") @Nullable List<PropertyMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("priority") @Nullable Priority priority,
@@ -201,6 +209,7 @@ public class PropertyWorkorder {
         this.dueAt = dueAt;
         this.id = id;
         this.isEntryPermitted = isEntryPermitted;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.priority = priority;
@@ -221,7 +230,8 @@ public class PropertyWorkorder {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -292,6 +302,13 @@ public class PropertyWorkorder {
      */
     public Optional<Boolean> isEntryPermitted() {
         return Optional.ofNullable(this.isEntryPermitted);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyWorkorderMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -467,6 +484,15 @@ public class PropertyWorkorder {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyWorkorder withMapped(@Nullable PropertyWorkorderMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * custom field values
      */
     public PropertyWorkorder withMetadata(@Nullable List<PropertyMetadata> metadata) {
@@ -585,6 +611,7 @@ public class PropertyWorkorder {
             Utils.enhancedDeepEquals(this.dueAt, other.dueAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isEntryPermitted, other.isEntryPermitted) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.priority, other.priority) &&
@@ -604,10 +631,11 @@ public class PropertyWorkorder {
             buildingId, category, completedAt,
             costAmount, createdAt, currency,
             description, dueAt, id,
-            isEntryPermitted, metadata, name,
-            priority, raw, residentId,
-            scheduledAt, status, unitId,
-            updatedAt, userId, vendorName);
+            isEntryPermitted, mapped, metadata,
+            name, priority, raw,
+            residentId, scheduledAt, status,
+            unitId, updatedAt, userId,
+            vendorName);
     }
     
     @Override
@@ -623,6 +651,7 @@ public class PropertyWorkorder {
                 "dueAt", dueAt,
                 "id", id,
                 "isEntryPermitted", isEntryPermitted,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "priority", priority,
@@ -658,6 +687,8 @@ public class PropertyWorkorder {
         private String id;
 
         private Boolean isEntryPermitted;
+
+        private PropertyWorkorderMapped mapped;
 
         private List<PropertyMetadata> metadata;
 
@@ -766,6 +797,14 @@ public class PropertyWorkorder {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyWorkorderMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * custom field values
          */
         public Builder metadata(@Nullable List<PropertyMetadata> metadata) {
@@ -858,10 +897,11 @@ public class PropertyWorkorder {
                 buildingId, category, completedAt,
                 costAmount, createdAt, currency,
                 description, dueAt, id,
-                isEntryPermitted, metadata, name,
-                priority, raw, residentId,
-                scheduledAt, status, unitId,
-                updatedAt, userId, vendorName);
+                isEntryPermitted, mapped, metadata,
+                name, priority, raw,
+                residentId, scheduledAt, status,
+                unitId, updatedAt, userId,
+                vendorName);
         }
 
     }

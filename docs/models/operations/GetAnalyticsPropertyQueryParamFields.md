@@ -23,3 +23,4 @@ GetAnalyticsPropertyQueryParamFields value = GetAnalyticsPropertyQueryParamField
 | `PARENT_ID`  | parent_id    |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

@@ -29,7 +29,8 @@ public enum CreateHealthcareObservationQueryParamFields {
     ISSUED_AT("issued_at"),
     NOTES("notes"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

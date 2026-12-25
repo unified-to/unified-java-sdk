@@ -32,3 +32,4 @@ ListPerformanceGoalsQueryParamFields value = ListPerformanceGoalsQueryParamField
 | `MILESTONES`   | milestones     |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

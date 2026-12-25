@@ -26,7 +26,8 @@ public enum UpdateMartechListQueryParamFields {
     SENDER_COMPANY("sender_company"),
     SENDER_PHONE("sender_phone"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

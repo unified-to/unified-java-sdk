@@ -17,7 +17,8 @@ public enum GetFormsSubmissionQueryParamFields {
     RESPONDENT_NAME("respondent_name"),
     ANSWERS("answers"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

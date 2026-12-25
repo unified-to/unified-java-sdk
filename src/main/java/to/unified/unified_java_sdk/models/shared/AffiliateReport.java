@@ -54,6 +54,13 @@ public class AffiliateReport {
     @JsonProperty("item_id")
     private String itemId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AffiliateReportMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -104,6 +111,7 @@ public class AffiliateReport {
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("item_id") @Nullable String itemId,
+            @JsonProperty("mapped") @Nullable AffiliateReportMapped mapped,
             @JsonProperty("metadata") @Nullable List<AffiliateMetadata> metadata,
             @JsonProperty("metrics") @Nullable List<AffiliateMetric> metrics,
             @JsonProperty("partner_id") @Nullable String partnerId,
@@ -116,6 +124,7 @@ public class AffiliateReport {
         this.endAt = endAt;
         this.id = id;
         this.itemId = itemId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.metrics = metrics;
         this.partnerId = partnerId;
@@ -129,7 +138,8 @@ public class AffiliateReport {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -159,6 +169,13 @@ public class AffiliateReport {
      */
     public Optional<String> itemId() {
         return Optional.ofNullable(this.itemId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AffiliateReportMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AffiliateMetadata>> metadata() {
@@ -245,6 +262,15 @@ public class AffiliateReport {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AffiliateReport withMapped(@Nullable AffiliateReportMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AffiliateReport withMetadata(@Nullable List<AffiliateMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -314,6 +340,7 @@ public class AffiliateReport {
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.itemId, other.itemId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.metrics, other.metrics) &&
             Utils.enhancedDeepEquals(this.partnerId, other.partnerId) &&
@@ -327,9 +354,10 @@ public class AffiliateReport {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, currency, endAt,
-            id, itemId, metadata,
-            metrics, partnerId, programId,
-            raw, startAt, updatedAt);
+            id, itemId, mapped,
+            metadata, metrics, partnerId,
+            programId, raw, startAt,
+            updatedAt);
     }
     
     @Override
@@ -340,6 +368,7 @@ public class AffiliateReport {
                 "endAt", endAt,
                 "id", id,
                 "itemId", itemId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "metrics", metrics,
                 "partnerId", partnerId,
@@ -361,6 +390,8 @@ public class AffiliateReport {
         private String id;
 
         private String itemId;
+
+        private AffiliateReportMapped mapped;
 
         private List<AffiliateMetadata> metadata;
 
@@ -414,6 +445,14 @@ public class AffiliateReport {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AffiliateReportMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AffiliateMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -464,9 +503,10 @@ public class AffiliateReport {
         public AffiliateReport build() {
             return new AffiliateReport(
                 createdAt, currency, endAt,
-                id, itemId, metadata,
-                metrics, partnerId, programId,
-                raw, startAt, updatedAt);
+                id, itemId, mapped,
+                metadata, metrics, partnerId,
+                programId, raw, startAt,
+                updatedAt);
         }
 
     }

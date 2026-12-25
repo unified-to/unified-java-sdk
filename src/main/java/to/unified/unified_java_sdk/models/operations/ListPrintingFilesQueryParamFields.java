@@ -22,7 +22,8 @@ public enum ListPrintingFilesQueryParamFields {
     DPI("dpi"),
     STATUS("status"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

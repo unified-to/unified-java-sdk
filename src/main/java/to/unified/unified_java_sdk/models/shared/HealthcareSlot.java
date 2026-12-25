@@ -56,6 +56,13 @@ public class HealthcareSlot {
     private String locationId;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HealthcareSlotMapped mapped;
+
+    /**
      * Custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -118,6 +125,7 @@ public class HealthcareSlot {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_overbooked") @Nullable Boolean isOverbooked,
             @JsonProperty("location_id") @Nullable String locationId,
+            @JsonProperty("mapped") @Nullable HealthcareSlotMapped mapped,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("practitioner_id") @Nullable String practitionerId,
@@ -131,6 +139,7 @@ public class HealthcareSlot {
         this.id = id;
         this.isOverbooked = isOverbooked;
         this.locationId = locationId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.notes = notes;
         this.practitionerId = practitionerId;
@@ -146,7 +155,7 @@ public class HealthcareSlot {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -182,6 +191,13 @@ public class HealthcareSlot {
      */
     public Optional<String> locationId() {
         return Optional.ofNullable(this.locationId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HealthcareSlotMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -291,6 +307,15 @@ public class HealthcareSlot {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HealthcareSlot withMapped(@Nullable HealthcareSlotMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Custom field values
      */
     public HealthcareSlot withMetadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -377,6 +402,7 @@ public class HealthcareSlot {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isOverbooked, other.isOverbooked) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.practitionerId, other.practitionerId) &&
@@ -391,10 +417,10 @@ public class HealthcareSlot {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, endAt, id,
-            isOverbooked, locationId, metadata,
-            notes, practitionerId, raw,
-            serviceTypes, startAt, status,
-            updatedAt);
+            isOverbooked, locationId, mapped,
+            metadata, notes, practitionerId,
+            raw, serviceTypes, startAt,
+            status, updatedAt);
     }
     
     @Override
@@ -405,6 +431,7 @@ public class HealthcareSlot {
                 "id", id,
                 "isOverbooked", isOverbooked,
                 "locationId", locationId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "notes", notes,
                 "practitionerId", practitionerId,
@@ -427,6 +454,8 @@ public class HealthcareSlot {
         private Boolean isOverbooked;
 
         private String locationId;
+
+        private HealthcareSlotMapped mapped;
 
         private List<HealthcareMetadata> metadata;
 
@@ -485,6 +514,14 @@ public class HealthcareSlot {
          */
         public Builder locationId(@Nullable String locationId) {
             this.locationId = locationId;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HealthcareSlotMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -555,10 +592,10 @@ public class HealthcareSlot {
         public HealthcareSlot build() {
             return new HealthcareSlot(
                 createdAt, endAt, id,
-                isOverbooked, locationId, metadata,
-                notes, practitionerId, raw,
-                serviceTypes, startAt, status,
-                updatedAt);
+                isOverbooked, locationId, mapped,
+                metadata, notes, practitionerId,
+                raw, serviceTypes, startAt,
+                status, updatedAt);
         }
 
     }

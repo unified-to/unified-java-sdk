@@ -34,3 +34,4 @@ PatchAtsActivityQueryParamFields value = PatchAtsActivityQueryParamFields.ID;
 | `COMPANY_ID`     | company_id       |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

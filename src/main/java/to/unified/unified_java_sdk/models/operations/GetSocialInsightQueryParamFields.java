@@ -18,7 +18,8 @@ public enum GetSocialInsightQueryParamFields {
     METRIC("metric"),
     VALUE("value"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

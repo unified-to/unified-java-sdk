@@ -28,7 +28,8 @@ public enum CreateStorageFileQueryParamFields {
     REFERENCES("references"),
     TAGS("tags"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -31,7 +31,8 @@ public enum UpdateSocialPostQueryParamFields {
     VISIBILITY("visibility"),
     IS_AI_GENERATED("is_ai_generated"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -27,7 +27,8 @@ public enum PatchPropertyBuildingQueryParamFields {
     IMAGE_URLS("image_urls"),
     WEB_URL("web_url"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -22,7 +22,8 @@ public enum ListPaymentRefundsQueryParamFields {
     REASON("reason"),
     TENDER_TYPE("tender_type"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

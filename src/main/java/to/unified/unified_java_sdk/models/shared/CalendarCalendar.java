@@ -42,6 +42,13 @@ public class CalendarCalendar {
     @JsonProperty("is_primary")
     private Boolean isPrimary;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CalendarCalendarMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -75,6 +82,7 @@ public class CalendarCalendar {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_primary") @Nullable Boolean isPrimary,
+            @JsonProperty("mapped") @Nullable CalendarCalendarMapped mapped,
             @JsonProperty("metadata") @Nullable List<CalendarMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -84,6 +92,7 @@ public class CalendarCalendar {
         this.description = description;
         this.id = id;
         this.isPrimary = isPrimary;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -94,7 +103,8 @@ public class CalendarCalendar {
     public CalendarCalendar() {
         this(null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -114,6 +124,13 @@ public class CalendarCalendar {
 
     public Optional<Boolean> isPrimary() {
         return Optional.ofNullable(this.isPrimary);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CalendarCalendarMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CalendarMetadata>> metadata() {
@@ -171,6 +188,15 @@ public class CalendarCalendar {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CalendarCalendar withMapped(@Nullable CalendarCalendarMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CalendarCalendar withMetadata(@Nullable List<CalendarMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -218,6 +244,7 @@ public class CalendarCalendar {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isPrimary, other.isPrimary) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -229,8 +256,9 @@ public class CalendarCalendar {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, description, id,
-            isPrimary, metadata, name,
-            raw, timezone, updatedAt);
+            isPrimary, mapped, metadata,
+            name, raw, timezone,
+            updatedAt);
     }
     
     @Override
@@ -240,6 +268,7 @@ public class CalendarCalendar {
                 "description", description,
                 "id", id,
                 "isPrimary", isPrimary,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -257,6 +286,8 @@ public class CalendarCalendar {
         private String id;
 
         private Boolean isPrimary;
+
+        private CalendarCalendarMapped mapped;
 
         private List<CalendarMetadata> metadata;
 
@@ -295,6 +326,14 @@ public class CalendarCalendar {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CalendarCalendarMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<CalendarMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -326,8 +365,9 @@ public class CalendarCalendar {
         public CalendarCalendar build() {
             return new CalendarCalendar(
                 createdAt, description, id,
-                isPrimary, metadata, name,
-                raw, timezone, updatedAt);
+                isPrimary, mapped, metadata,
+                name, raw, timezone,
+                updatedAt);
         }
 
     }

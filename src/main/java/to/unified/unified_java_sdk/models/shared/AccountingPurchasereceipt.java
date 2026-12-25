@@ -54,6 +54,13 @@ public class AccountingPurchasereceipt {
     @JsonProperty("lineitems")
     private List<AccountingPurchasereceiptLineitem> lineitems;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingPurchasereceiptMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -120,6 +127,7 @@ public class AccountingPurchasereceipt {
             @JsonProperty("currency") @Nullable String currency,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("lineitems") @Nullable List<AccountingPurchasereceiptLineitem> lineitems,
+            @JsonProperty("mapped") @Nullable AccountingPurchasereceiptMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -136,6 +144,7 @@ public class AccountingPurchasereceipt {
         this.currency = currency;
         this.id = id;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.notes = notes;
         this.organizationId = organizationId;
@@ -154,7 +163,7 @@ public class AccountingPurchasereceipt {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<List<AccountingAttachment>> attachments() {
@@ -185,6 +194,13 @@ public class AccountingPurchasereceipt {
 
     public Optional<List<AccountingPurchasereceiptLineitem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingPurchasereceiptMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -286,6 +302,15 @@ public class AccountingPurchasereceipt {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingPurchasereceipt withMapped(@Nullable AccountingPurchasereceiptMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingPurchasereceipt withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -374,6 +399,7 @@ public class AccountingPurchasereceipt {
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -391,10 +417,10 @@ public class AccountingPurchasereceipt {
         return Utils.enhancedHash(
             attachments, contactId, createdAt,
             currency, id, lineitems,
-            metadata, notes, organizationId,
-            postedAt, purchaseorderId, raw,
-            receiptNumber, status, totalAmount,
-            updatedAt);
+            mapped, metadata, notes,
+            organizationId, postedAt, purchaseorderId,
+            raw, receiptNumber, status,
+            totalAmount, updatedAt);
     }
     
     @Override
@@ -406,6 +432,7 @@ public class AccountingPurchasereceipt {
                 "currency", currency,
                 "id", id,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "metadata", metadata,
                 "notes", notes,
                 "organizationId", organizationId,
@@ -432,6 +459,8 @@ public class AccountingPurchasereceipt {
         private String id;
 
         private List<AccountingPurchasereceiptLineitem> lineitems;
+
+        private AccountingPurchasereceiptMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -490,6 +519,14 @@ public class AccountingPurchasereceipt {
 
         public Builder lineitems(@Nullable List<AccountingPurchasereceiptLineitem> lineitems) {
             this.lineitems = lineitems;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingPurchasereceiptMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -559,10 +596,10 @@ public class AccountingPurchasereceipt {
             return new AccountingPurchasereceipt(
                 attachments, contactId, createdAt,
                 currency, id, lineitems,
-                metadata, notes, organizationId,
-                postedAt, purchaseorderId, raw,
-                receiptNumber, status, totalAmount,
-                updatedAt);
+                mapped, metadata, notes,
+                organizationId, postedAt, purchaseorderId,
+                raw, receiptNumber, status,
+                totalAmount, updatedAt);
         }
 
     }

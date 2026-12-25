@@ -22,3 +22,4 @@ ListFormsSubmissionsQueryParamFields value = ListFormsSubmissionsQueryParamField
 | `ANSWERS`          | answers            |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

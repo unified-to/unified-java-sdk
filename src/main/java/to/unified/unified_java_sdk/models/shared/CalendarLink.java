@@ -50,6 +50,13 @@ public class CalendarLink {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CalendarLinkMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -93,6 +100,7 @@ public class CalendarLink {
             @JsonProperty("duration") @Nullable Double duration,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable CalendarLinkMapped mapped,
             @JsonProperty("metadata") @Nullable List<CalendarMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("price_amount") @Nullable Double priceAmount,
@@ -105,6 +113,7 @@ public class CalendarLink {
         this.duration = duration;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.priceAmount = priceAmount;
@@ -120,7 +129,8 @@ public class CalendarLink {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null, url);
+            null, null, null,
+            url);
     }
 
     /**
@@ -147,6 +157,13 @@ public class CalendarLink {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CalendarLinkMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CalendarMetadata>> metadata() {
@@ -221,6 +238,15 @@ public class CalendarLink {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CalendarLink withMapped(@Nullable CalendarLinkMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CalendarLink withMetadata(@Nullable List<CalendarMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -281,6 +307,7 @@ public class CalendarLink {
             Utils.enhancedDeepEquals(this.duration, other.duration) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.priceAmount, other.priceAmount) &&
@@ -294,9 +321,10 @@ public class CalendarLink {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, description, duration,
-            id, isActive, metadata,
-            name, priceAmount, priceCurrency,
-            raw, updatedAt, url);
+            id, isActive, mapped,
+            metadata, name, priceAmount,
+            priceCurrency, raw, updatedAt,
+            url);
     }
     
     @Override
@@ -307,6 +335,7 @@ public class CalendarLink {
                 "duration", duration,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "priceAmount", priceAmount,
@@ -328,6 +357,8 @@ public class CalendarLink {
         private String id;
 
         private Boolean isActive;
+
+        private CalendarLinkMapped mapped;
 
         private List<CalendarMetadata> metadata;
 
@@ -378,6 +409,14 @@ public class CalendarLink {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CalendarLinkMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<CalendarMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -419,9 +458,10 @@ public class CalendarLink {
         public CalendarLink build() {
             return new CalendarLink(
                 createdAt, description, duration,
-                id, isActive, metadata,
-                name, priceAmount, priceCurrency,
-                raw, updatedAt, url);
+                id, isActive, mapped,
+                metadata, name, priceAmount,
+                priceCurrency, raw, updatedAt,
+                url);
         }
 
     }

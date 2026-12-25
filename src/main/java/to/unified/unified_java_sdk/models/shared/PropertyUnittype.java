@@ -105,6 +105,13 @@ public class PropertyUnittype {
     private String listingId;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyUnittypeMapped mapped;
+
+    /**
      * maximum length of stay, in nights
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -181,6 +188,7 @@ public class PropertyUnittype {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("image_urls") @Nullable List<String> imageUrls,
             @JsonProperty("listing_id") @Nullable String listingId,
+            @JsonProperty("mapped") @Nullable PropertyUnittypeMapped mapped,
             @JsonProperty("max_nights") @Nullable Double maxNights,
             @JsonProperty("max_occupancy") @Nullable Double maxOccupancy,
             @JsonProperty("metadata") @Nullable List<PropertyMetadata> metadata,
@@ -202,6 +210,7 @@ public class PropertyUnittype {
         this.id = id;
         this.imageUrls = imageUrls;
         this.listingId = listingId;
+        this.mapped = mapped;
         this.maxNights = maxNights;
         this.maxOccupancy = maxOccupancy;
         this.metadata = metadata;
@@ -220,7 +229,8 @@ public class PropertyUnittype {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -305,6 +315,13 @@ public class PropertyUnittype {
      */
     public Optional<String> listingId() {
         return Optional.ofNullable(this.listingId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyUnittypeMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -484,6 +501,15 @@ public class PropertyUnittype {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyUnittype withMapped(@Nullable PropertyUnittypeMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * maximum length of stay, in nights
      */
     public PropertyUnittype withMaxNights(@Nullable Double maxNights) {
@@ -586,6 +612,7 @@ public class PropertyUnittype {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.imageUrls, other.imageUrls) &&
             Utils.enhancedDeepEquals(this.listingId, other.listingId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maxNights, other.maxNights) &&
             Utils.enhancedDeepEquals(this.maxOccupancy, other.maxOccupancy) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
@@ -604,9 +631,10 @@ public class PropertyUnittype {
             beds, cleaningFeeAmount, createdAt,
             currency, description, extraPersonFeeAmount,
             id, imageUrls, listingId,
-            maxNights, maxOccupancy, metadata,
-            minNights, name, raw,
-            startPriceAmount, unitCount, updatedAt);
+            mapped, maxNights, maxOccupancy,
+            metadata, minNights, name,
+            raw, startPriceAmount, unitCount,
+            updatedAt);
     }
     
     @Override
@@ -624,6 +652,7 @@ public class PropertyUnittype {
                 "id", id,
                 "imageUrls", imageUrls,
                 "listingId", listingId,
+                "mapped", mapped,
                 "maxNights", maxNights,
                 "maxOccupancy", maxOccupancy,
                 "metadata", metadata,
@@ -661,6 +690,8 @@ public class PropertyUnittype {
         private List<String> imageUrls;
 
         private String listingId;
+
+        private PropertyUnittypeMapped mapped;
 
         private Double maxNights;
 
@@ -781,6 +812,14 @@ public class PropertyUnittype {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyUnittypeMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * maximum length of stay, in nights
          */
         public Builder maxNights(@Nullable Double maxNights) {
@@ -858,9 +897,10 @@ public class PropertyUnittype {
                 beds, cleaningFeeAmount, createdAt,
                 currency, description, extraPersonFeeAmount,
                 id, imageUrls, listingId,
-                maxNights, maxOccupancy, metadata,
-                minNights, name, raw,
-                startPriceAmount, unitCount, updatedAt);
+                mapped, maxNights, maxOccupancy,
+                metadata, minNights, name,
+                raw, startPriceAmount, unitCount,
+                updatedAt);
         }
 
     }

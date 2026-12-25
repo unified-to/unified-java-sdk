@@ -39,7 +39,8 @@ public enum ListAtsJobsQueryParamFields {
     INDUSTRY("industry"),
     SUMMARY("summary"),
     FEES("fees"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -126,6 +126,13 @@ public class AdsAudiencemember {
     private String lastName;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AdsAudiencememberMapped mapped;
+
+    /**
      * Number of people sent to the platform in this upload
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -197,6 +204,7 @@ public class AdsAudiencemember {
             @JsonProperty("is_hashed") @Nullable Boolean isHashed,
             @JsonProperty("job_title") @Nullable String jobTitle,
             @JsonProperty("last_name") @Nullable String lastName,
+            @JsonProperty("mapped") @Nullable AdsAudiencememberMapped mapped,
             @JsonProperty("member_count") @Nullable Double memberCount,
             @JsonProperty("members") @Nullable List<AdsAudiencememberPerson> members,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
@@ -221,6 +229,7 @@ public class AdsAudiencemember {
         this.isHashed = isHashed;
         this.jobTitle = jobTitle;
         this.lastName = lastName;
+        this.mapped = mapped;
         this.memberCount = memberCount;
         this.members = members;
         this.metadata = metadata;
@@ -240,7 +249,8 @@ public class AdsAudiencemember {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -343,6 +353,13 @@ public class AdsAudiencemember {
 
     public Optional<String> lastName() {
         return Optional.ofNullable(this.lastName);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AdsAudiencememberMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -534,6 +551,15 @@ public class AdsAudiencemember {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AdsAudiencemember withMapped(@Nullable AdsAudiencememberMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Number of people sent to the platform in this upload
      */
     public AdsAudiencemember withMemberCount(@Nullable Double memberCount) {
@@ -627,6 +653,7 @@ public class AdsAudiencemember {
             Utils.enhancedDeepEquals(this.isHashed, other.isHashed) &&
             Utils.enhancedDeepEquals(this.jobTitle, other.jobTitle) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.memberCount, other.memberCount) &&
             Utils.enhancedDeepEquals(this.members, other.members) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
@@ -646,9 +673,10 @@ public class AdsAudiencemember {
             country, createdAt, emails,
             externalIdentifiers, firstName, id,
             isHashed, jobTitle, lastName,
-            memberCount, members, metadata,
-            mobileIdentifiers, organizationId, postalCode,
-            raw, telephones, updatedAt);
+            mapped, memberCount, members,
+            metadata, mobileIdentifiers, organizationId,
+            postalCode, raw, telephones,
+            updatedAt);
     }
     
     @Override
@@ -669,6 +697,7 @@ public class AdsAudiencemember {
                 "isHashed", isHashed,
                 "jobTitle", jobTitle,
                 "lastName", lastName,
+                "mapped", mapped,
                 "memberCount", memberCount,
                 "members", members,
                 "metadata", metadata,
@@ -712,6 +741,8 @@ public class AdsAudiencemember {
         private String jobTitle;
 
         private String lastName;
+
+        private AdsAudiencememberMapped mapped;
 
         private Double memberCount;
 
@@ -853,6 +884,14 @@ public class AdsAudiencemember {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AdsAudiencememberMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * Number of people sent to the platform in this upload
          */
         public Builder memberCount(@Nullable Double memberCount) {
@@ -919,9 +958,10 @@ public class AdsAudiencemember {
                 country, createdAt, emails,
                 externalIdentifiers, firstName, id,
                 isHashed, jobTitle, lastName,
-                memberCount, members, metadata,
-                mobileIdentifiers, organizationId, postalCode,
-                raw, telephones, updatedAt);
+                mapped, memberCount, members,
+                metadata, mobileIdentifiers, organizationId,
+                postalCode, raw, telephones,
+                updatedAt);
         }
 
     }

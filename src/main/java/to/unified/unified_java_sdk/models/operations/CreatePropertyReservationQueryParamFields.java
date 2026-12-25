@@ -41,7 +41,8 @@ public enum CreatePropertyReservationQueryParamFields {
     WEB_URL("web_url"),
     RATEPLAN_IDS("rateplan_ids"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

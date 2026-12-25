@@ -35,7 +35,8 @@ public enum CreateAnalyticsEventQueryParamFields {
     UTM_CAMPAIGN("utm_campaign"),
     UTM_TERM("utm_term"),
     UTM_CONTENT("utm_content"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

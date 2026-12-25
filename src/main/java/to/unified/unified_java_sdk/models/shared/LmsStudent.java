@@ -64,6 +64,13 @@ public class LmsStudent {
     @JsonProperty("last_name")
     private String lastName;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private LmsStudentMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -101,6 +108,7 @@ public class LmsStudent {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("image_url") @Nullable String imageUrl,
             @JsonProperty("last_name") @Nullable String lastName,
+            @JsonProperty("mapped") @Nullable LmsStudentMapped mapped,
             @JsonProperty("metadata") @Nullable List<LmsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -114,6 +122,7 @@ public class LmsStudent {
         this.id = id;
         this.imageUrl = imageUrl;
         this.lastName = lastName;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -126,7 +135,7 @@ public class LmsStudent {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -166,6 +175,13 @@ public class LmsStudent {
 
     public Optional<String> lastName() {
         return Optional.ofNullable(this.lastName);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<LmsStudentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<LmsMetadata>> metadata() {
@@ -251,6 +267,15 @@ public class LmsStudent {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public LmsStudent withMapped(@Nullable LmsStudentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public LmsStudent withMetadata(@Nullable List<LmsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -302,6 +327,7 @@ public class LmsStudent {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.imageUrl, other.imageUrl) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -314,9 +340,9 @@ public class LmsStudent {
         return Utils.enhancedHash(
             unifiedPersonIds, address, createdAt,
             emails, firstName, id,
-            imageUrl, lastName, metadata,
-            name, raw, telephones,
-            updatedAt);
+            imageUrl, lastName, mapped,
+            metadata, name, raw,
+            telephones, updatedAt);
     }
     
     @Override
@@ -330,6 +356,7 @@ public class LmsStudent {
                 "id", id,
                 "imageUrl", imageUrl,
                 "lastName", lastName,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -355,6 +382,8 @@ public class LmsStudent {
         private String imageUrl;
 
         private String lastName;
+
+        private LmsStudentMapped mapped;
 
         private List<LmsMetadata> metadata;
 
@@ -417,6 +446,14 @@ public class LmsStudent {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable LmsStudentMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<LmsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -449,9 +486,9 @@ public class LmsStudent {
             return new LmsStudent(
                 unifiedPersonIds, address, createdAt,
                 emails, firstName, id,
-                imageUrl, lastName, metadata,
-                name, raw, telephones,
-                updatedAt);
+                imageUrl, lastName, mapped,
+                metadata, name, raw,
+                telephones, updatedAt);
         }
 
     }

@@ -239,6 +239,13 @@ public class HrisEmployee {
     @JsonProperty("manager_id")
     private String managerId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisEmployeeMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("marital_status")
@@ -427,6 +434,7 @@ public class HrisEmployee {
             @JsonProperty("leave_start_at") @Nullable OffsetDateTime leaveStartAt,
             @JsonProperty("locations") @Nullable List<HrisLocation> locations,
             @JsonProperty("manager_id") @Nullable String managerId,
+            @JsonProperty("mapped") @Nullable HrisEmployeeMapped mapped,
             @JsonProperty("marital_status") @Nullable HrisEmployeeMaritalStatus maritalStatus,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -486,6 +494,7 @@ public class HrisEmployee {
         this.leaveStartAt = leaveStartAt;
         this.locations = locations;
         this.managerId = managerId;
+        this.mapped = mapped;
         this.maritalStatus = maritalStatus;
         this.metadata = metadata;
         this.name = name;
@@ -533,7 +542,7 @@ public class HrisEmployee {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -740,6 +749,13 @@ public class HrisEmployee {
 
     public Optional<String> managerId() {
         return Optional.ofNullable(this.managerId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisEmployeeMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<HrisEmployeeMaritalStatus> maritalStatus() {
@@ -1161,6 +1177,15 @@ public class HrisEmployee {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisEmployee withMapped(@Nullable HrisEmployeeMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisEmployee withMaritalStatus(@Nullable HrisEmployeeMaritalStatus maritalStatus) {
         this.maritalStatus = maritalStatus;
         return this;
@@ -1395,6 +1420,7 @@ public class HrisEmployee {
             Utils.enhancedDeepEquals(this.leaveStartAt, other.leaveStartAt) &&
             Utils.enhancedDeepEquals(this.locations, other.locations) &&
             Utils.enhancedDeepEquals(this.managerId, other.managerId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maritalStatus, other.maritalStatus) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -1436,15 +1462,15 @@ public class HrisEmployee {
             imageUrl, isI9Verified, jobId,
             jobLevel, languageLocale, lastName,
             leaveEndAt, leaveStartAt, locations,
-            managerId, maritalStatus, metadata,
-            name, payFrequency, pronouns,
-            raw, rehiredAt, relationships,
-            salutation, seniorityStartedAt, serviceStartedAt,
-            skills, ssnSin, storageQuotaAllocated,
-            storageQuotaAvailable, storageQuotaUsed, telephones,
-            terminatedAt, terminationReason, timeoffDaysTotal,
-            timeoffDaysUsed, timezone, title,
-            updatedAt, visas);
+            managerId, mapped, maritalStatus,
+            metadata, name, payFrequency,
+            pronouns, raw, rehiredAt,
+            relationships, salutation, seniorityStartedAt,
+            serviceStartedAt, skills, ssnSin,
+            storageQuotaAllocated, storageQuotaAvailable, storageQuotaUsed,
+            telephones, terminatedAt, terminationReason,
+            timeoffDaysTotal, timeoffDaysUsed, timezone,
+            title, updatedAt, visas);
     }
     
     @Override
@@ -1484,6 +1510,7 @@ public class HrisEmployee {
                 "leaveStartAt", leaveStartAt,
                 "locations", locations,
                 "managerId", managerId,
+                "mapped", mapped,
                 "maritalStatus", maritalStatus,
                 "metadata", metadata,
                 "name", name,
@@ -1581,6 +1608,8 @@ public class HrisEmployee {
         private List<HrisLocation> locations;
 
         private String managerId;
+
+        private HrisEmployeeMapped mapped;
 
         private HrisEmployeeMaritalStatus maritalStatus;
 
@@ -1876,6 +1905,14 @@ public class HrisEmployee {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisEmployeeMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder maritalStatus(@Nullable HrisEmployeeMaritalStatus maritalStatus) {
             this.maritalStatus = maritalStatus;
             return this;
@@ -2054,15 +2091,15 @@ public class HrisEmployee {
                 imageUrl, isI9Verified, jobId,
                 jobLevel, languageLocale, lastName,
                 leaveEndAt, leaveStartAt, locations,
-                managerId, maritalStatus, metadata,
-                name, payFrequency, pronouns,
-                raw, rehiredAt, relationships,
-                salutation, seniorityStartedAt, serviceStartedAt,
-                skills, ssnSin, storageQuotaAllocated,
-                storageQuotaAvailable, storageQuotaUsed, telephones,
-                terminatedAt, terminationReason, timeoffDaysTotal,
-                timeoffDaysUsed, timezone, title,
-                updatedAt, visas);
+                managerId, mapped, maritalStatus,
+                metadata, name, payFrequency,
+                pronouns, raw, rehiredAt,
+                relationships, salutation, seniorityStartedAt,
+                serviceStartedAt, skills, ssnSin,
+                storageQuotaAllocated, storageQuotaAvailable, storageQuotaUsed,
+                telephones, terminatedAt, terminationReason,
+                timeoffDaysTotal, timeoffDaysUsed, timezone,
+                title, updatedAt, visas);
         }
 
     }

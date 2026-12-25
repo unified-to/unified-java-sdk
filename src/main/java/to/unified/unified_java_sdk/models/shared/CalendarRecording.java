@@ -52,6 +52,13 @@ public class CalendarRecording {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CalendarRecordingMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("media")
@@ -93,6 +100,7 @@ public class CalendarRecording {
             @JsonProperty("event_id") @Nullable String eventId,
             @JsonProperty("expires_at") @Nullable OffsetDateTime expiresAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable CalendarRecordingMapped mapped,
             @JsonProperty("media") @Nullable List<CalendarRecordingMedia> media,
             @JsonProperty("metadata") @Nullable List<CalendarMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -104,6 +112,7 @@ public class CalendarRecording {
         this.eventId = eventId;
         this.expiresAt = expiresAt;
         this.id = id;
+        this.mapped = mapped;
         this.media = media;
         this.metadata = metadata;
         this.raw = raw;
@@ -116,7 +125,7 @@ public class CalendarRecording {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -149,6 +158,13 @@ public class CalendarRecording {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CalendarRecordingMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CalendarRecordingMedia>> media() {
@@ -228,6 +244,15 @@ public class CalendarRecording {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CalendarRecording withMapped(@Nullable CalendarRecordingMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CalendarRecording withMedia(@Nullable List<CalendarRecordingMedia> media) {
         this.media = media;
         return this;
@@ -285,6 +310,7 @@ public class CalendarRecording {
             Utils.enhancedDeepEquals(this.eventId, other.eventId) &&
             Utils.enhancedDeepEquals(this.expiresAt, other.expiresAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.media, other.media) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -297,9 +323,9 @@ public class CalendarRecording {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, endAt, eventId,
-            expiresAt, id, media,
-            metadata, raw, startAt,
-            updatedAt, webUrl);
+            expiresAt, id, mapped,
+            media, metadata, raw,
+            startAt, updatedAt, webUrl);
     }
     
     @Override
@@ -310,6 +336,7 @@ public class CalendarRecording {
                 "eventId", eventId,
                 "expiresAt", expiresAt,
                 "id", id,
+                "mapped", mapped,
                 "media", media,
                 "metadata", metadata,
                 "raw", raw,
@@ -330,6 +357,8 @@ public class CalendarRecording {
         private OffsetDateTime expiresAt;
 
         private String id;
+
+        private CalendarRecordingMapped mapped;
 
         private List<CalendarRecordingMedia> media;
 
@@ -384,6 +413,14 @@ public class CalendarRecording {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CalendarRecordingMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder media(@Nullable List<CalendarRecordingMedia> media) {
             this.media = media;
             return this;
@@ -423,9 +460,9 @@ public class CalendarRecording {
         public CalendarRecording build() {
             return new CalendarRecording(
                 createdAt, endAt, eventId,
-                expiresAt, id, media,
-                metadata, raw, startAt,
-                updatedAt, webUrl);
+                expiresAt, id, mapped,
+                media, metadata, raw,
+                startAt, updatedAt, webUrl);
         }
 
     }

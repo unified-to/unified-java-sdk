@@ -70,6 +70,13 @@ public class HealthcareAppointment {
     private String locationId;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HealthcareAppointmentMapped mapped;
+
+    /**
      * Join link for a telehealth/virtual visit
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -162,6 +169,7 @@ public class HealthcareAppointment {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_virtual") @Nullable Boolean isVirtual,
             @JsonProperty("location_id") @Nullable String locationId,
+            @JsonProperty("mapped") @Nullable HealthcareAppointmentMapped mapped,
             @JsonProperty("meeting_url") @Nullable String meetingUrl,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
@@ -181,6 +189,7 @@ public class HealthcareAppointment {
         this.id = id;
         this.isVirtual = isVirtual;
         this.locationId = locationId;
+        this.mapped = mapped;
         this.meetingUrl = meetingUrl;
         this.metadata = metadata;
         this.notes = notes;
@@ -202,7 +211,7 @@ public class HealthcareAppointment {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -252,6 +261,13 @@ public class HealthcareAppointment {
      */
     public Optional<String> locationId() {
         return Optional.ofNullable(this.locationId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HealthcareAppointmentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -407,6 +423,15 @@ public class HealthcareAppointment {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HealthcareAppointment withMapped(@Nullable HealthcareAppointmentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Join link for a telehealth/virtual visit
      */
     public HealthcareAppointment withMeetingUrl(@Nullable String meetingUrl) {
@@ -531,6 +556,7 @@ public class HealthcareAppointment {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isVirtual, other.isVirtual) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.meetingUrl, other.meetingUrl) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -550,11 +576,11 @@ public class HealthcareAppointment {
         return Utils.enhancedHash(
             cancellationReason, createdAt, description,
             endAt, id, isVirtual,
-            locationId, meetingUrl, metadata,
-            notes, patientId, practitionerIds,
-            raw, reasons, serviceTypes,
-            slotIds, startAt, status,
-            updatedAt);
+            locationId, mapped, meetingUrl,
+            metadata, notes, patientId,
+            practitionerIds, raw, reasons,
+            serviceTypes, slotIds, startAt,
+            status, updatedAt);
     }
     
     @Override
@@ -567,6 +593,7 @@ public class HealthcareAppointment {
                 "id", id,
                 "isVirtual", isVirtual,
                 "locationId", locationId,
+                "mapped", mapped,
                 "meetingUrl", meetingUrl,
                 "metadata", metadata,
                 "notes", notes,
@@ -597,6 +624,8 @@ public class HealthcareAppointment {
         private Boolean isVirtual;
 
         private String locationId;
+
+        private HealthcareAppointmentMapped mapped;
 
         private String meetingUrl;
 
@@ -679,6 +708,14 @@ public class HealthcareAppointment {
          */
         public Builder locationId(@Nullable String locationId) {
             this.locationId = locationId;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HealthcareAppointmentMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -782,11 +819,11 @@ public class HealthcareAppointment {
             return new HealthcareAppointment(
                 cancellationReason, createdAt, description,
                 endAt, id, isVirtual,
-                locationId, meetingUrl, metadata,
-                notes, patientId, practitionerIds,
-                raw, reasons, serviceTypes,
-                slotIds, startAt, status,
-                updatedAt);
+                locationId, mapped, meetingUrl,
+                metadata, notes, patientId,
+                practitionerIds, raw, reasons,
+                serviceTypes, slotIds, startAt,
+                status, updatedAt);
         }
 
     }

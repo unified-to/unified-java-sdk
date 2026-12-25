@@ -25,3 +25,4 @@ ListAffiliateReportsQueryParamFields value = ListAffiliateReportsQueryParamField
 | `METRICS`    | metrics      |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

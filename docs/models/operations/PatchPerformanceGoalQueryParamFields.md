@@ -32,3 +32,4 @@ PatchPerformanceGoalQueryParamFields value = PatchPerformanceGoalQueryParamField
 | `MILESTONES`   | milestones     |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

@@ -34,3 +34,4 @@ UpdatePropertyProspectQueryParamFields value = UpdatePropertyProspectQueryParamF
 | `NOTES`              | notes                |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

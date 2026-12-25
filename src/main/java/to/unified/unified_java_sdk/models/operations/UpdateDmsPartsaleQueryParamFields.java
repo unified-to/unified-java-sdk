@@ -33,7 +33,8 @@ public enum UpdateDmsPartsaleQueryParamFields {
     SHIPPING_ADDRESS("shipping_address"),
     LINES("lines"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

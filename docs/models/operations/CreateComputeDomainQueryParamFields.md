@@ -23,3 +23,4 @@ CreateComputeDomainQueryParamFields value = CreateComputeDomainQueryParamFields.
 | `REDIRECT_URL` | redirect_url   |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

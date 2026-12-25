@@ -65,6 +65,13 @@ public class AccountingOrder {
     @JsonProperty("lineitems")
     private List<AccountingLineitem> lineitems;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingOrderMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -123,6 +130,7 @@ public class AccountingOrder {
             @JsonProperty("currency") @Nullable String currency,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("lineitems") @Nullable List<AccountingLineitem> lineitems,
+            @JsonProperty("mapped") @Nullable AccountingOrderMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("organization_id") @Nullable String organizationId,
             @JsonProperty("posted_at") @Nullable OffsetDateTime postedAt,
@@ -139,6 +147,7 @@ public class AccountingOrder {
         this.currency = currency;
         this.id = id;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.organizationId = organizationId;
         this.postedAt = postedAt;
@@ -156,7 +165,7 @@ public class AccountingOrder {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -194,6 +203,13 @@ public class AccountingOrder {
 
     public Optional<List<AccountingLineitem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingOrderMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -294,6 +310,15 @@ public class AccountingOrder {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingOrder withMapped(@Nullable AccountingOrderMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingOrder withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -371,6 +396,7 @@ public class AccountingOrder {
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
             Utils.enhancedDeepEquals(this.postedAt, other.postedAt) &&
@@ -387,10 +413,10 @@ public class AccountingOrder {
         return Utils.enhancedHash(
             accountId, billingAddress, contactId,
             createdAt, currency, id,
-            lineitems, metadata, organizationId,
-            postedAt, raw, shippingAddress,
-            status, totalAmount, type,
-            updatedAt);
+            lineitems, mapped, metadata,
+            organizationId, postedAt, raw,
+            shippingAddress, status, totalAmount,
+            type, updatedAt);
     }
     
     @Override
@@ -403,6 +429,7 @@ public class AccountingOrder {
                 "currency", currency,
                 "id", id,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "metadata", metadata,
                 "organizationId", organizationId,
                 "postedAt", postedAt,
@@ -430,6 +457,8 @@ public class AccountingOrder {
         private String id;
 
         private List<AccountingLineitem> lineitems;
+
+        private AccountingOrderMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -497,6 +526,14 @@ public class AccountingOrder {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingOrderMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -552,10 +589,10 @@ public class AccountingOrder {
             return new AccountingOrder(
                 accountId, billingAddress, contactId,
                 createdAt, currency, id,
-                lineitems, metadata, organizationId,
-                postedAt, raw, shippingAddress,
-                status, totalAmount, type,
-                updatedAt);
+                lineitems, mapped, metadata,
+                organizationId, postedAt, raw,
+                shippingAddress, status, totalAmount,
+                type, updatedAt);
         }
 
     }

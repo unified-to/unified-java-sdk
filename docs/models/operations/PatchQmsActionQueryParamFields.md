@@ -36,3 +36,4 @@ PatchQmsActionQueryParamFields value = PatchQmsActionQueryParamFields.ID;
 | `URL`             | url               |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

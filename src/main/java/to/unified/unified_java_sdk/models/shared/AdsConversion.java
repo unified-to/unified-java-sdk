@@ -62,6 +62,13 @@ public class AdsConversion {
     @JsonProperty("is_primary")
     private Boolean isPrimary;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AdsConversionMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -139,6 +146,7 @@ public class AdsConversion {
             @JsonProperty("default_value_amount") @Nullable Double defaultValueAmount,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_primary") @Nullable Boolean isPrimary,
+            @JsonProperty("mapped") @Nullable AdsConversionMapped mapped,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -157,6 +165,7 @@ public class AdsConversion {
         this.defaultValueAmount = defaultValueAmount;
         this.id = id;
         this.isPrimary = isPrimary;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.organizationId = organizationId;
@@ -176,7 +185,8 @@ public class AdsConversion {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<AdsConversionCategory> category() {
@@ -214,6 +224,13 @@ public class AdsConversion {
      */
     public Optional<Boolean> isPrimary() {
         return Optional.ofNullable(this.isPrimary);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AdsConversionMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -335,6 +352,15 @@ public class AdsConversion {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AdsConversion withMapped(@Nullable AdsConversionMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AdsConversion withMetadata(@Nullable List<AdsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -437,6 +463,7 @@ public class AdsConversion {
             Utils.enhancedDeepEquals(this.defaultValueAmount, other.defaultValueAmount) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isPrimary, other.isPrimary) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -455,10 +482,11 @@ public class AdsConversion {
         return Utils.enhancedHash(
             category, countType, createdAt,
             currency, defaultValueAmount, id,
-            isPrimary, metadata, name,
-            organizationId, postClickWindowDays, postViewWindowDays,
-            promotedId, raw, status,
-            type, updatedAt, urlRules);
+            isPrimary, mapped, metadata,
+            name, organizationId, postClickWindowDays,
+            postViewWindowDays, promotedId, raw,
+            status, type, updatedAt,
+            urlRules);
     }
     
     @Override
@@ -471,6 +499,7 @@ public class AdsConversion {
                 "defaultValueAmount", defaultValueAmount,
                 "id", id,
                 "isPrimary", isPrimary,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "organizationId", organizationId,
@@ -500,6 +529,8 @@ public class AdsConversion {
         private String id;
 
         private Boolean isPrimary;
+
+        private AdsConversionMapped mapped;
 
         private List<AdsMetadata> metadata;
 
@@ -568,6 +599,14 @@ public class AdsConversion {
          */
         public Builder isPrimary(@Nullable Boolean isPrimary) {
             this.isPrimary = isPrimary;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AdsConversionMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -649,10 +688,11 @@ public class AdsConversion {
             return new AdsConversion(
                 category, countType, createdAt,
                 currency, defaultValueAmount, id,
-                isPrimary, metadata, name,
-                organizationId, postClickWindowDays, postViewWindowDays,
-                promotedId, raw, status,
-                type, updatedAt, urlRules);
+                isPrimary, mapped, metadata,
+                name, organizationId, postClickWindowDays,
+                postViewWindowDays, promotedId, raw,
+                status, type, updatedAt,
+                urlRules);
         }
 
     }

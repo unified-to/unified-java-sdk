@@ -38,7 +38,8 @@ public enum CreateCommerceItemQueryParamFields {
     TAXRATE_ID("taxrate_id"),
     LOCATION_ID("location_id"),
     DURATION("duration"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

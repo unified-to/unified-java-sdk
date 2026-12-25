@@ -16,7 +16,8 @@ public enum ListCommerceAvailabilitiesQueryParamFields {
     ITEM_ID("item_id"),
     STAFF_USER_ID("staff_user_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -41,6 +41,13 @@ public class GenaiOrganization {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private GenaiOrganizationMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("name")
@@ -64,6 +71,7 @@ public class GenaiOrganization {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable GenaiOrganizationMapped mapped,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt) {
@@ -71,6 +79,7 @@ public class GenaiOrganization {
         this.description = description;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.name = name;
         this.raw = raw;
         this.updatedAt = updatedAt;
@@ -79,7 +88,7 @@ public class GenaiOrganization {
     public GenaiOrganization() {
         this(null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -99,6 +108,13 @@ public class GenaiOrganization {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<GenaiOrganizationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<String> name() {
@@ -148,6 +164,15 @@ public class GenaiOrganization {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public GenaiOrganization withMapped(@Nullable GenaiOrganizationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public GenaiOrganization withName(@Nullable String name) {
         this.name = name;
         return this;
@@ -183,6 +208,7 @@ public class GenaiOrganization {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt);
@@ -192,8 +218,8 @@ public class GenaiOrganization {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, description, id,
-            isActive, name, raw,
-            updatedAt);
+            isActive, mapped, name,
+            raw, updatedAt);
     }
     
     @Override
@@ -203,6 +229,7 @@ public class GenaiOrganization {
                 "description", description,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "name", name,
                 "raw", raw,
                 "updatedAt", updatedAt);
@@ -218,6 +245,8 @@ public class GenaiOrganization {
         private String id;
 
         private Boolean isActive;
+
+        private GenaiOrganizationMapped mapped;
 
         private String name;
 
@@ -252,6 +281,14 @@ public class GenaiOrganization {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable GenaiOrganizationMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder name(@Nullable String name) {
             this.name = name;
             return this;
@@ -273,8 +310,8 @@ public class GenaiOrganization {
         public GenaiOrganization build() {
             return new GenaiOrganization(
                 createdAt, description, id,
-                isActive, name, raw,
-                updatedAt);
+                isActive, mapped, name,
+                raw, updatedAt);
         }
 
     }

@@ -19,7 +19,8 @@ public enum UpdateGenaiMemoryQueryParamFields {
     CONTENT("content"),
     DESCRIPTION("description"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

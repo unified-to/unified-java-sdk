@@ -23,7 +23,8 @@ public enum PatchRepoPullrequestQueryParamFields {
     CLOSED_AT("closed_at"),
     COMMIT_IDS("commit_ids"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

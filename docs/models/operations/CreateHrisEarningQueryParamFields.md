@@ -32,3 +32,4 @@ CreateHrisEarningQueryParamFields value = CreateHrisEarningQueryParamFields.ID;
 | `NOTES`       | notes         |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

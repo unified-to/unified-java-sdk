@@ -62,6 +62,13 @@ public class CommerceCollection {
     @JsonProperty("item_metadata")
     private List<CommerceMetadata> itemMetadata;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CommerceCollectionMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("media")
@@ -124,6 +131,7 @@ public class CommerceCollection {
             @JsonProperty("is_featured") @Nullable Boolean isFeatured,
             @JsonProperty("is_visible") @Nullable Boolean isVisible,
             @JsonProperty("item_metadata") @Nullable List<CommerceMetadata> itemMetadata,
+            @JsonProperty("mapped") @Nullable CommerceCollectionMapped mapped,
             @JsonProperty("media") @Nullable List<CommerceItemMedia> media,
             @JsonProperty("metadata") @Nullable List<CommerceMetadata> metadata,
             @JsonProperty("name") @Nonnull String name,
@@ -141,6 +149,7 @@ public class CommerceCollection {
         this.isFeatured = isFeatured;
         this.isVisible = isVisible;
         this.itemMetadata = itemMetadata;
+        this.mapped = mapped;
         this.media = media;
         this.metadata = metadata;
         this.name = Optional.ofNullable(name)
@@ -159,9 +168,9 @@ public class CommerceCollection {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            name, null, null,
+            null, name, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -193,6 +202,13 @@ public class CommerceCollection {
 
     public Optional<List<CommerceMetadata>> itemMetadata() {
         return Optional.ofNullable(this.itemMetadata);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CommerceCollectionMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CommerceItemMedia>> media() {
@@ -291,6 +307,15 @@ public class CommerceCollection {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CommerceCollection withMapped(@Nullable CommerceCollectionMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CommerceCollection withMedia(@Nullable List<CommerceItemMedia> media) {
         this.media = media;
         return this;
@@ -374,6 +399,7 @@ public class CommerceCollection {
             Utils.enhancedDeepEquals(this.isFeatured, other.isFeatured) &&
             Utils.enhancedDeepEquals(this.isVisible, other.isVisible) &&
             Utils.enhancedDeepEquals(this.itemMetadata, other.itemMetadata) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.media, other.media) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -391,10 +417,10 @@ public class CommerceCollection {
         return Utils.enhancedHash(
             createdAt, description, id,
             isActive, isFeatured, isVisible,
-            itemMetadata, media, metadata,
-            name, parentId, publicDescription,
-            publicName, raw, tags,
-            type, updatedAt);
+            itemMetadata, mapped, media,
+            metadata, name, parentId,
+            publicDescription, publicName, raw,
+            tags, type, updatedAt);
     }
     
     @Override
@@ -407,6 +433,7 @@ public class CommerceCollection {
                 "isFeatured", isFeatured,
                 "isVisible", isVisible,
                 "itemMetadata", itemMetadata,
+                "mapped", mapped,
                 "media", media,
                 "metadata", metadata,
                 "name", name,
@@ -435,6 +462,8 @@ public class CommerceCollection {
         private Boolean isVisible;
 
         private List<CommerceMetadata> itemMetadata;
+
+        private CommerceCollectionMapped mapped;
 
         private List<CommerceItemMedia> media;
 
@@ -498,6 +527,14 @@ public class CommerceCollection {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CommerceCollectionMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder media(@Nullable List<CommerceItemMedia> media) {
             this.media = media;
             return this;
@@ -558,10 +595,10 @@ public class CommerceCollection {
             return new CommerceCollection(
                 createdAt, description, id,
                 isActive, isFeatured, isVisible,
-                itemMetadata, media, metadata,
-                name, parentId, publicDescription,
-                publicName, raw, tags,
-                type, updatedAt);
+                itemMetadata, mapped, media,
+                metadata, name, parentId,
+                publicDescription, publicName, raw,
+                tags, type, updatedAt);
         }
 
     }

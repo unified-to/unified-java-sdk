@@ -27,7 +27,8 @@ public enum UpdateHrisEarningQueryParamFields {
     PAYSLIP_ID("payslip_id"),
     NOTES("notes"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

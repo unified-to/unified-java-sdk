@@ -49,6 +49,13 @@ public class CommerceSaleschannel {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CommerceSaleschannelMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -80,6 +87,7 @@ public class CommerceSaleschannel {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable CommerceSaleschannelMapped mapped,
             @JsonProperty("metadata") @Nullable List<CommerceMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("slug") @Nullable String slug,
@@ -89,6 +97,7 @@ public class CommerceSaleschannel {
         this.description = description;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.slug = slug;
@@ -98,7 +107,8 @@ public class CommerceSaleschannel {
     public CommerceSaleschannel() {
         this(null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -125,6 +135,13 @@ public class CommerceSaleschannel {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CommerceSaleschannelMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CommerceMetadata>> metadata() {
@@ -190,6 +207,15 @@ public class CommerceSaleschannel {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CommerceSaleschannel withMapped(@Nullable CommerceSaleschannelMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CommerceSaleschannel withMetadata(@Nullable List<CommerceMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -235,6 +261,7 @@ public class CommerceSaleschannel {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.slug, other.slug) &&
@@ -245,8 +272,9 @@ public class CommerceSaleschannel {
     public int hashCode() {
         return Utils.enhancedHash(
             collections, createdAt, description,
-            id, isActive, metadata,
-            raw, slug, updatedAt);
+            id, isActive, mapped,
+            metadata, raw, slug,
+            updatedAt);
     }
     
     @Override
@@ -257,6 +285,7 @@ public class CommerceSaleschannel {
                 "description", description,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "slug", slug,
@@ -275,6 +304,8 @@ public class CommerceSaleschannel {
         private String id;
 
         private Boolean isActive;
+
+        private CommerceSaleschannelMapped mapped;
 
         private List<CommerceMetadata> metadata;
 
@@ -319,6 +350,14 @@ public class CommerceSaleschannel {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CommerceSaleschannelMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<CommerceMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -348,8 +387,9 @@ public class CommerceSaleschannel {
         public CommerceSaleschannel build() {
             return new CommerceSaleschannel(
                 collections, createdAt, description,
-                id, isActive, metadata,
-                raw, slug, updatedAt);
+                id, isActive, mapped,
+                metadata, raw, slug,
+                updatedAt);
         }
 
     }

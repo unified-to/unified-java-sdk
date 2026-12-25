@@ -27,7 +27,8 @@ public enum ListLegalExpensesQueryParamFields {
     INVOICE_ID("invoice_id"),
     EXPENSE_CODE("expense_code"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -26,3 +26,4 @@ GetAccountingBalancesheetQueryParamFields value = GetAccountingBalancesheetQuery
 | `EQUITY`            | equity              |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

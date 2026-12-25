@@ -32,3 +32,4 @@ UpdatePlmChangeQueryParamFields value = UpdatePlmChangeQueryParamFields.ID;
 | `URL`            | url              |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

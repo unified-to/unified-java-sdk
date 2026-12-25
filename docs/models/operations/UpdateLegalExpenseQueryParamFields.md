@@ -32,3 +32,4 @@ UpdateLegalExpenseQueryParamFields value = UpdateLegalExpenseQueryParamFields.ID
 | `EXPENSE_CODE` | expense_code   |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

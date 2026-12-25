@@ -32,3 +32,4 @@ PatchCommerceReservationQueryParamFields value = PatchCommerceReservationQueryPa
 | `URL`           | url             |
 | `METADATA`      | metadata        |
 | `RAW`           | raw             |
+| `MAPPED`        | mapped          |

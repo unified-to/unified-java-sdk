@@ -24,7 +24,8 @@ public enum PatchAdsInsertionorderQueryParamFields {
     BID_STRATEGY("bid_strategy"),
     REFERENCE("reference"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -19,7 +19,8 @@ public enum PatchDatastoreDatabaseQueryParamFields {
     PASSWORD("password"),
     REGION("region"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

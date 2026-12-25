@@ -25,7 +25,8 @@ public enum GetAccountingTaxrateQueryParamFields {
     IS_COMPOUND("is_compound"),
     COUNTRY("country"),
     REGION("region"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

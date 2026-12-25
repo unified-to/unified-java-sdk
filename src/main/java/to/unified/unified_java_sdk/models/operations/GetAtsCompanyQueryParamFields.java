@@ -21,7 +21,8 @@ public enum GetAtsCompanyQueryParamFields {
     METADATA("metadata"),
     FEES("fees"),
     LOGO_URL("logo_url"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

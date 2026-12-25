@@ -30,7 +30,8 @@ public enum ListPaymentSubscriptionsQueryParamFields {
     INTERVAL("interval"),
     LINEITEMS("lineitems"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

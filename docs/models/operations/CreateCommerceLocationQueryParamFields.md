@@ -35,4 +35,5 @@ CreateCommerceLocationQueryParamFields value = CreateCommerceLocationQueryParamF
 | `MEDIA`           | media             |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |
 | `CATEGORIES`      | categories        |

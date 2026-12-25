@@ -24,3 +24,4 @@ CreateGenaiMemoryQueryParamFields value = CreateGenaiMemoryQueryParamFields.ID;
 | `DESCRIPTION`     | description       |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

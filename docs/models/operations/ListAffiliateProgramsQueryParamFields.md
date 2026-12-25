@@ -29,3 +29,4 @@ ListAffiliateProgramsQueryParamFields value = ListAffiliateProgramsQueryParamFie
 | `METRICS`         | metrics           |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

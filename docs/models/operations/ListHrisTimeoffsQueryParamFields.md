@@ -33,3 +33,4 @@ ListHrisTimeoffsQueryParamFields value = ListHrisTimeoffsQueryParamFields.ID;
 | `ATTACHMENTS`      | attachments        |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

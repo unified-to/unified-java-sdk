@@ -32,3 +32,4 @@ PatchHealthcareAppointmentQueryParamFields value = PatchHealthcareAppointmentQue
 | `MEETING_URL`         | meeting_url           |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

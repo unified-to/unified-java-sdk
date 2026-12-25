@@ -48,6 +48,13 @@ public class MetadataMetadata {
     private Boolean isRequired;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private MetadataMetadataMapped mapped;
+
+    /**
      * The display name of the custom field
      */
     @JsonProperty("name")
@@ -98,6 +105,7 @@ public class MetadataMetadata {
             @JsonProperty("format") @Nullable MetadataMetadataFormat format,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_required") @Nullable Boolean isRequired,
+            @JsonProperty("mapped") @Nullable MetadataMetadataMapped mapped,
             @JsonProperty("name") @Nonnull String name,
             @JsonProperty("object_type") @Nonnull String objectType,
             @JsonProperty("objects") @Nullable Map<String, String> objects,
@@ -110,6 +118,7 @@ public class MetadataMetadata {
         this.format = format;
         this.id = id;
         this.isRequired = isRequired;
+        this.mapped = mapped;
         this.name = Optional.ofNullable(name)
             .orElseThrow(() -> new IllegalArgumentException("name cannot be null"));
         this.objectType = Optional.ofNullable(objectType)
@@ -126,9 +135,10 @@ public class MetadataMetadata {
             @Nonnull String name,
             @Nonnull String objectType) {
         this(null, null, null,
-            null, name, objectType,
+            null, null, name,
+            objectType, null, null,
             null, null, null,
-            null, null, null);
+            null);
     }
 
     /**
@@ -154,6 +164,13 @@ public class MetadataMetadata {
      */
     public Optional<Boolean> isRequired() {
         return Optional.ofNullable(this.isRequired);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<MetadataMetadataMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -237,6 +254,15 @@ public class MetadataMetadata {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public MetadataMetadata withMapped(@Nullable MetadataMetadataMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * The display name of the custom field
      */
     public MetadataMetadata withName(@Nonnull String name) {
@@ -308,6 +334,7 @@ public class MetadataMetadata {
             Utils.enhancedDeepEquals(this.format, other.format) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isRequired, other.isRequired) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.objectType, other.objectType) &&
             Utils.enhancedDeepEquals(this.objects, other.objects) &&
@@ -322,9 +349,10 @@ public class MetadataMetadata {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, format, id,
-            isRequired, name, objectType,
-            objects, options, originalFormat,
-            raw, slug, updatedAt);
+            isRequired, mapped, name,
+            objectType, objects, options,
+            originalFormat, raw, slug,
+            updatedAt);
     }
     
     @Override
@@ -334,6 +362,7 @@ public class MetadataMetadata {
                 "format", format,
                 "id", id,
                 "isRequired", isRequired,
+                "mapped", mapped,
                 "name", name,
                 "objectType", objectType,
                 "objects", objects,
@@ -354,6 +383,8 @@ public class MetadataMetadata {
         private String id;
 
         private Boolean isRequired;
+
+        private MetadataMetadataMapped mapped;
 
         private String name;
 
@@ -401,6 +432,14 @@ public class MetadataMetadata {
          */
         public Builder isRequired(@Nullable Boolean isRequired) {
             this.isRequired = isRequired;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable MetadataMetadataMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -457,9 +496,10 @@ public class MetadataMetadata {
         public MetadataMetadata build() {
             return new MetadataMetadata(
                 createdAt, format, id,
-                isRequired, name, objectType,
-                objects, options, originalFormat,
-                raw, slug, updatedAt);
+                isRequired, mapped, name,
+                objectType, objects, options,
+                originalFormat, raw, slug,
+                updatedAt);
         }
 
     }

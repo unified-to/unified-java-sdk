@@ -121,6 +121,13 @@ public class AccountingSalesorder {
     @JsonProperty("location_id")
     private String locationId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingSalesorderMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -251,6 +258,7 @@ public class AccountingSalesorder {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("lineitems") @Nullable List<AccountingLineitem> lineitems,
             @JsonProperty("location_id") @Nullable String locationId,
+            @JsonProperty("mapped") @Nullable AccountingSalesorderMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("order_number") @Nullable String orderNumber,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -287,6 +295,7 @@ public class AccountingSalesorder {
         this.id = id;
         this.lineitems = lineitems;
         this.locationId = locationId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.orderNumber = orderNumber;
         this.organizationId = organizationId;
@@ -320,7 +329,8 @@ public class AccountingSalesorder {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -413,6 +423,13 @@ public class AccountingSalesorder {
      */
     public Optional<String> locationId() {
         return Optional.ofNullable(this.locationId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingSalesorderMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -646,6 +663,15 @@ public class AccountingSalesorder {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingSalesorder withMapped(@Nullable AccountingSalesorderMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingSalesorder withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -811,6 +837,7 @@ public class AccountingSalesorder {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.orderNumber, other.orderNumber) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -840,13 +867,14 @@ public class AccountingSalesorder {
             createdAt, currency, deviceId,
             discountAmount, employeeUserId, fees,
             fulfillmentType, guestCount, id,
-            lineitems, locationId, metadata,
-            orderNumber, organizationId, paidAmount,
-            payments, postedAt, raw,
-            refundedAmount, salesChannel, serviceChargeAmount,
-            shippingAddress, status, subscriptionId,
-            subtotalAmount, tableId, taxAmount,
-            tipAmount, totalAmount, updatedAt);
+            lineitems, locationId, mapped,
+            metadata, orderNumber, organizationId,
+            paidAmount, payments, postedAt,
+            raw, refundedAmount, salesChannel,
+            serviceChargeAmount, shippingAddress, status,
+            subscriptionId, subtotalAmount, tableId,
+            taxAmount, tipAmount, totalAmount,
+            updatedAt);
     }
     
     @Override
@@ -869,6 +897,7 @@ public class AccountingSalesorder {
                 "id", id,
                 "lineitems", lineitems,
                 "locationId", locationId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "orderNumber", orderNumber,
                 "organizationId", organizationId,
@@ -926,6 +955,8 @@ public class AccountingSalesorder {
         private List<AccountingLineitem> lineitems;
 
         private String locationId;
+
+        private AccountingSalesorderMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -1078,6 +1109,14 @@ public class AccountingSalesorder {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingSalesorderMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1204,13 +1243,14 @@ public class AccountingSalesorder {
                 createdAt, currency, deviceId,
                 discountAmount, employeeUserId, fees,
                 fulfillmentType, guestCount, id,
-                lineitems, locationId, metadata,
-                orderNumber, organizationId, paidAmount,
-                payments, postedAt, raw,
-                refundedAmount, salesChannel, serviceChargeAmount,
-                shippingAddress, status, subscriptionId,
-                subtotalAmount, tableId, taxAmount,
-                tipAmount, totalAmount, updatedAt);
+                lineitems, locationId, mapped,
+                metadata, orderNumber, organizationId,
+                paidAmount, payments, postedAt,
+                raw, refundedAmount, salesChannel,
+                serviceChargeAmount, shippingAddress, status,
+                subscriptionId, subtotalAmount, tableId,
+                taxAmount, tipAmount, totalAmount,
+                updatedAt);
         }
 
     }

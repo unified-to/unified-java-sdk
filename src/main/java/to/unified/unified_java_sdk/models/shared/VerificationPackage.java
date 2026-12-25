@@ -87,6 +87,13 @@ public class VerificationPackage {
     private String infoUrl;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private VerificationPackageMapped mapped;
+
+    /**
      * if this verification returns a score, what is the maximum?
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -158,6 +165,7 @@ public class VerificationPackage {
             @JsonProperty("has_target_url") @Nullable Boolean hasTargetUrl,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("info_url") @Nullable String infoUrl,
+            @JsonProperty("mapped") @Nullable VerificationPackageMapped mapped,
             @JsonProperty("max_score") @Nullable Double maxScore,
             @JsonProperty("metadata") @Nullable List<VerificationMetadata> metadata,
             @JsonProperty("name") @Nonnull String name,
@@ -178,6 +186,7 @@ public class VerificationPackage {
         this.hasTargetUrl = hasTargetUrl;
         this.id = id;
         this.infoUrl = infoUrl;
+        this.mapped = mapped;
         this.maxScore = maxScore;
         this.metadata = metadata;
         this.name = Optional.ofNullable(name)
@@ -199,9 +208,9 @@ public class VerificationPackage {
             null, null, null,
             null, null, null,
             null, null, null,
-            name, null, null,
-            null, null, type,
-            null, null);
+            null, name, null,
+            null, null, null,
+            type, null, null);
     }
 
     public Optional<List<String>> aliases() {
@@ -263,6 +272,13 @@ public class VerificationPackage {
      */
     public Optional<String> infoUrl() {
         return Optional.ofNullable(this.infoUrl);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<VerificationPackageMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -410,6 +426,15 @@ public class VerificationPackage {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public VerificationPackage withMapped(@Nullable VerificationPackageMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * if this verification returns a score, what is the maximum?
      */
     public VerificationPackage withMaxScore(@Nullable Double maxScore) {
@@ -507,6 +532,7 @@ public class VerificationPackage {
             Utils.enhancedDeepEquals(this.hasTargetUrl, other.hasTargetUrl) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.infoUrl, other.infoUrl) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maxScore, other.maxScore) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -525,10 +551,10 @@ public class VerificationPackage {
             aliases, averageProcessingTimes, costAmount,
             createdAt, currency, description,
             hasRedirectUrl, hasTargetUrl, id,
-            infoUrl, maxScore, metadata,
-            name, needsIpAddress, parameters,
-            raw, tags, type,
-            updatedAt, validRegions);
+            infoUrl, mapped, maxScore,
+            metadata, name, needsIpAddress,
+            parameters, raw, tags,
+            type, updatedAt, validRegions);
     }
     
     @Override
@@ -544,6 +570,7 @@ public class VerificationPackage {
                 "hasTargetUrl", hasTargetUrl,
                 "id", id,
                 "infoUrl", infoUrl,
+                "mapped", mapped,
                 "maxScore", maxScore,
                 "metadata", metadata,
                 "name", name,
@@ -578,6 +605,8 @@ public class VerificationPackage {
         private String id;
 
         private String infoUrl;
+
+        private VerificationPackageMapped mapped;
 
         private Double maxScore;
 
@@ -675,6 +704,14 @@ public class VerificationPackage {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable VerificationPackageMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * if this verification returns a score, what is the maximum?
          */
         public Builder maxScore(@Nullable Double maxScore) {
@@ -747,10 +784,10 @@ public class VerificationPackage {
                 aliases, averageProcessingTimes, costAmount,
                 createdAt, currency, description,
                 hasRedirectUrl, hasTargetUrl, id,
-                infoUrl, maxScore, metadata,
-                name, needsIpAddress, parameters,
-                raw, tags, type,
-                updatedAt, validRegions);
+                infoUrl, mapped, maxScore,
+                metadata, name, needsIpAddress,
+                parameters, raw, tags,
+                type, updatedAt, validRegions);
         }
 
     }

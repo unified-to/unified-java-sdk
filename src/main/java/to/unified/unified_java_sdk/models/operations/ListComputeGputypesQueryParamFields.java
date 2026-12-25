@@ -25,7 +25,8 @@ public enum ListComputeGputypesQueryParamFields {
     PRICES("prices"),
     AVAILABILITY("availability"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -27,7 +27,8 @@ public enum PatchPerformanceGoalQueryParamFields {
     COMPLETED_AT("completed_at"),
     MILESTONES("milestones"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

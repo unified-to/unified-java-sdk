@@ -30,3 +30,4 @@ CreateAccountingBankfeedaccountQueryParamFields value = CreateAccountingBankfeed
 | `STATUS`               | status                 |
 | `METADATA`             | metadata               |
 | `RAW`                  | raw                    |
+| `MAPPED`               | mapped                 |

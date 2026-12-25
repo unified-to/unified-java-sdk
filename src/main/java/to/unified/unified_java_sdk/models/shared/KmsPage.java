@@ -56,6 +56,13 @@ public class KmsPage {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private KmsPageMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -116,6 +123,7 @@ public class KmsPage {
             @JsonProperty("has_children") @Nullable Boolean hasChildren,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable KmsPageMapped mapped,
             @JsonProperty("metadata") @Nullable List<KmsPageMetadata> metadata,
             @JsonProperty("parent_id") @Nullable String parentId,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -131,6 +139,7 @@ public class KmsPage {
         this.hasChildren = hasChildren;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.parentId = parentId;
         this.raw = raw;
@@ -148,8 +157,9 @@ public class KmsPage {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null, type,
-            null, null, null);
+            null, null, null,
+            type, null, null,
+            null);
     }
 
     /**
@@ -181,6 +191,13 @@ public class KmsPage {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<KmsPageMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<KmsPageMetadata>> metadata() {
@@ -279,6 +296,15 @@ public class KmsPage {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public KmsPage withMapped(@Nullable KmsPageMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public KmsPage withMetadata(@Nullable List<KmsPageMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -361,6 +387,7 @@ public class KmsPage {
             Utils.enhancedDeepEquals(this.hasChildren, other.hasChildren) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -377,9 +404,10 @@ public class KmsPage {
         return Utils.enhancedHash(
             content, createdAt, downloadUrl,
             hasChildren, id, isActive,
-            metadata, parentId, raw,
-            spaceId, title, type,
-            updatedAt, userId, webUrl);
+            mapped, metadata, parentId,
+            raw, spaceId, title,
+            type, updatedAt, userId,
+            webUrl);
     }
     
     @Override
@@ -391,6 +419,7 @@ public class KmsPage {
                 "hasChildren", hasChildren,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "parentId", parentId,
                 "raw", raw,
@@ -416,6 +445,8 @@ public class KmsPage {
         private String id;
 
         private Boolean isActive;
+
+        private KmsPageMapped mapped;
 
         private List<KmsPageMetadata> metadata;
 
@@ -473,6 +504,14 @@ public class KmsPage {
 
         public Builder isActive(@Nullable Boolean isActive) {
             this.isActive = isActive;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable KmsPageMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -537,9 +576,10 @@ public class KmsPage {
             return new KmsPage(
                 content, createdAt, downloadUrl,
                 hasChildren, id, isActive,
-                metadata, parentId, raw,
-                spaceId, title, type,
-                updatedAt, userId, webUrl);
+                mapped, metadata, parentId,
+                raw, spaceId, title,
+                type, updatedAt, userId,
+                webUrl);
         }
 
     }

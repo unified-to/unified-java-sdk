@@ -42,6 +42,13 @@ public class PropertyAvailability {
     private String listingId;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyAvailabilityMapped mapped;
+
+    /**
      * maximum length of stay, in nights, for arrivals in this period
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -116,6 +123,7 @@ public class PropertyAvailability {
             @JsonProperty("currency") @Nullable String currency,
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("listing_id") @Nullable String listingId,
+            @JsonProperty("mapped") @Nullable PropertyAvailabilityMapped mapped,
             @JsonProperty("max_nights") @Nullable Double maxNights,
             @JsonProperty("min_nights") @Nullable Double minNights,
             @JsonProperty("price_amount") @Nullable Double priceAmount,
@@ -129,6 +137,7 @@ public class PropertyAvailability {
         this.currency = currency;
         this.endAt = endAt;
         this.listingId = listingId;
+        this.mapped = mapped;
         this.maxNights = maxNights;
         this.minNights = minNights;
         this.priceAmount = priceAmount;
@@ -146,7 +155,7 @@ public class PropertyAvailability {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -168,6 +177,13 @@ public class PropertyAvailability {
      */
     public Optional<String> listingId() {
         return Optional.ofNullable(this.listingId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyAvailabilityMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -268,6 +284,15 @@ public class PropertyAvailability {
      */
     public PropertyAvailability withListingId(@Nullable String listingId) {
         this.listingId = listingId;
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyAvailability withMapped(@Nullable PropertyAvailabilityMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -375,6 +400,7 @@ public class PropertyAvailability {
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.listingId, other.listingId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maxNights, other.maxNights) &&
             Utils.enhancedDeepEquals(this.minNights, other.minNights) &&
             Utils.enhancedDeepEquals(this.priceAmount, other.priceAmount) &&
@@ -391,10 +417,10 @@ public class PropertyAvailability {
     public int hashCode() {
         return Utils.enhancedHash(
             currency, endAt, listingId,
-            maxNights, minNights, priceAmount,
-            rateplanId, raw, reservationIds,
-            startAt, status, unitsAvailable,
-            unittypeId);
+            mapped, maxNights, minNights,
+            priceAmount, rateplanId, raw,
+            reservationIds, startAt, status,
+            unitsAvailable, unittypeId);
     }
     
     @Override
@@ -403,6 +429,7 @@ public class PropertyAvailability {
                 "currency", currency,
                 "endAt", endAt,
                 "listingId", listingId,
+                "mapped", mapped,
                 "maxNights", maxNights,
                 "minNights", minNights,
                 "priceAmount", priceAmount,
@@ -423,6 +450,8 @@ public class PropertyAvailability {
         private OffsetDateTime endAt;
 
         private String listingId;
+
+        private PropertyAvailabilityMapped mapped;
 
         private Double maxNights;
 
@@ -469,6 +498,14 @@ public class PropertyAvailability {
          */
         public Builder listingId(@Nullable String listingId) {
             this.listingId = listingId;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyAvailabilityMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -555,10 +592,10 @@ public class PropertyAvailability {
         public PropertyAvailability build() {
             return new PropertyAvailability(
                 currency, endAt, listingId,
-                maxNights, minNights, priceAmount,
-                rateplanId, raw, reservationIds,
-                startAt, status, unitsAvailable,
-                unittypeId);
+                mapped, maxNights, minNights,
+                priceAmount, rateplanId, raw,
+                reservationIds, startAt, status,
+                unitsAvailable, unittypeId);
         }
 
     }

@@ -25,7 +25,8 @@ public enum CreateCalendarBotQueryParamFields {
     MEETING_METADATA("meeting_metadata"),
     PARTICIPANTS("participants"),
     RECORDING_ID("recording_id"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -35,4 +35,5 @@ PatchCommerceLocationQueryParamFields value = PatchCommerceLocationQueryParamFie
 | `MEDIA`           | media             |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |
 | `CATEGORIES`      | categories        |

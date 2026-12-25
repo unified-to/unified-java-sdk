@@ -54,6 +54,13 @@ public class ComputeKey {
     @JsonProperty("instance_id")
     private String instanceId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ComputeKeyMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -129,6 +136,7 @@ public class ComputeKey {
             @JsonProperty("fingerprint") @Nullable String fingerprint,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("instance_id") @Nullable String instanceId,
+            @JsonProperty("mapped") @Nullable ComputeKeyMapped mapped,
             @JsonProperty("metadata") @Nullable List<ComputeMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("private_key") @Nullable String privateKey,
@@ -144,6 +152,7 @@ public class ComputeKey {
         this.fingerprint = fingerprint;
         this.id = id;
         this.instanceId = instanceId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.privateKey = privateKey;
@@ -161,7 +170,8 @@ public class ComputeKey {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -197,6 +207,13 @@ public class ComputeKey {
      */
     public Optional<String> instanceId() {
         return Optional.ofNullable(this.instanceId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ComputeKeyMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<ComputeMetadata>> metadata() {
@@ -316,6 +333,15 @@ public class ComputeKey {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ComputeKey withMapped(@Nullable ComputeKeyMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public ComputeKey withMetadata(@Nullable List<ComputeMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -418,6 +444,7 @@ public class ComputeKey {
             Utils.enhancedDeepEquals(this.fingerprint, other.fingerprint) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.instanceId, other.instanceId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.privateKey, other.privateKey) &&
@@ -434,10 +461,11 @@ public class ComputeKey {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, expiresAt, fingerprint,
-            id, instanceId, metadata,
-            name, privateKey, publicKey,
-            raw, registryUrl, secret,
-            type, updatedAt, username);
+            id, instanceId, mapped,
+            metadata, name, privateKey,
+            publicKey, raw, registryUrl,
+            secret, type, updatedAt,
+            username);
     }
     
     @Override
@@ -448,6 +476,7 @@ public class ComputeKey {
                 "fingerprint", fingerprint,
                 "id", id,
                 "instanceId", instanceId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "privateKey", privateKey,
@@ -472,6 +501,8 @@ public class ComputeKey {
         private String id;
 
         private String instanceId;
+
+        private ComputeKeyMapped mapped;
 
         private List<ComputeMetadata> metadata;
 
@@ -534,6 +565,14 @@ public class ComputeKey {
          */
         public Builder instanceId(@Nullable String instanceId) {
             this.instanceId = instanceId;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ComputeKeyMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -617,10 +656,11 @@ public class ComputeKey {
         public ComputeKey build() {
             return new ComputeKey(
                 createdAt, expiresAt, fingerprint,
-                id, instanceId, metadata,
-                name, privateKey, publicKey,
-                raw, registryUrl, secret,
-                type, updatedAt, username);
+                id, instanceId, mapped,
+                metadata, name, privateKey,
+                publicKey, raw, registryUrl,
+                secret, type, updatedAt,
+                username);
         }
 
     }

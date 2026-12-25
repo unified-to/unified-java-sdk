@@ -25,3 +25,4 @@ ListAccountingTrialbalancesQueryParamFields value = ListAccountingTrialbalancesQ
 | `SUB_ITEMS`           | sub_items             |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

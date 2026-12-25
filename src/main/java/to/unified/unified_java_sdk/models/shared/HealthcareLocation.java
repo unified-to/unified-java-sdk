@@ -85,6 +85,13 @@ public class HealthcareLocation {
     private Double longitude;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HealthcareLocationMapped mapped;
+
+    /**
      * Custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -144,6 +151,7 @@ public class HealthcareLocation {
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("latitude") @Nullable Double latitude,
             @JsonProperty("longitude") @Nullable Double longitude,
+            @JsonProperty("mapped") @Nullable HealthcareLocationMapped mapped,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("organization_name") @Nullable String organizationName,
@@ -160,6 +168,7 @@ public class HealthcareLocation {
         this.isActive = isActive;
         this.latitude = latitude;
         this.longitude = longitude;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.organizationName = organizationName;
@@ -175,7 +184,7 @@ public class HealthcareLocation {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -239,6 +248,13 @@ public class HealthcareLocation {
      */
     public Optional<Double> longitude() {
         return Optional.ofNullable(this.longitude);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HealthcareLocationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -377,6 +393,15 @@ public class HealthcareLocation {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HealthcareLocation withMapped(@Nullable HealthcareLocationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Custom field values
      */
     public HealthcareLocation withMetadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -458,6 +483,7 @@ public class HealthcareLocation {
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.latitude, other.latitude) &&
             Utils.enhancedDeepEquals(this.longitude, other.longitude) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.organizationName, other.organizationName) &&
@@ -473,9 +499,9 @@ public class HealthcareLocation {
             address, createdAt, description,
             emails, id, identifiers,
             isActive, latitude, longitude,
-            metadata, name, organizationName,
-            parentId, raw, telephones,
-            updatedAt);
+            mapped, metadata, name,
+            organizationName, parentId, raw,
+            telephones, updatedAt);
     }
     
     @Override
@@ -490,6 +516,7 @@ public class HealthcareLocation {
                 "isActive", isActive,
                 "latitude", latitude,
                 "longitude", longitude,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "organizationName", organizationName,
@@ -519,6 +546,8 @@ public class HealthcareLocation {
         private Double latitude;
 
         private Double longitude;
+
+        private HealthcareLocationMapped mapped;
 
         private List<HealthcareMetadata> metadata;
 
@@ -611,6 +640,14 @@ public class HealthcareLocation {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HealthcareLocationMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * Custom field values
          */
         public Builder metadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -671,9 +708,9 @@ public class HealthcareLocation {
                 address, createdAt, description,
                 emails, id, identifiers,
                 isActive, latitude, longitude,
-                metadata, name, organizationName,
-                parentId, raw, telephones,
-                updatedAt);
+                mapped, metadata, name,
+                organizationName, parentId, raw,
+                telephones, updatedAt);
         }
 
     }

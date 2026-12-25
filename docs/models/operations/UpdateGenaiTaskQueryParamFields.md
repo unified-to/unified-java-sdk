@@ -38,3 +38,4 @@ UpdateGenaiTaskQueryParamFields value = UpdateGenaiTaskQueryParamFields.ID;
 | `AGENT_ID`                 | agent_id                   |
 | `ORGANIZATION_ID`          | organization_id            |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

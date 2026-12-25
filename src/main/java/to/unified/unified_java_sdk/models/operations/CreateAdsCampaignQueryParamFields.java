@@ -40,7 +40,8 @@ public enum CreateAdsCampaignQueryParamFields {
     NETWORKS("networks"),
     OPTIMIZATION_SCORE("optimization_score"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -16,7 +16,8 @@ public enum ListUcCommentsQueryParamFields {
     USER_ID("user_id"),
     CALL_ID("call_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -45,3 +45,4 @@ PatchAdsCampaignQueryParamFields value = PatchAdsCampaignQueryParamFields.ID;
 | `OPTIMIZATION_SCORE`         | optimization_score           |
 | `METADATA`                   | metadata                     |
 | `RAW`                        | raw                          |
+| `MAPPED`                     | mapped                       |

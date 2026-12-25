@@ -35,3 +35,4 @@ PatchPaymentSubscriptionQueryParamFields value = PatchPaymentSubscriptionQueryPa
 | `LINEITEMS`               | lineitems                 |
 | `METADATA`                | metadata                  |
 | `RAW`                     | raw                       |
+| `MAPPED`                  | mapped                    |

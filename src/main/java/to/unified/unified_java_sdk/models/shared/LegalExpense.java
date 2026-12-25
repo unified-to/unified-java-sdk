@@ -92,6 +92,13 @@ public class LegalExpense {
     private Boolean isBilled;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private LegalExpenseMapped mapped;
+
+    /**
      * pointer to the Legal Matter this expense is recorded against
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -166,6 +173,7 @@ public class LegalExpense {
             @JsonProperty("invoice_id") @Nullable String invoiceId,
             @JsonProperty("is_billable") @Nullable Boolean isBillable,
             @JsonProperty("is_billed") @Nullable Boolean isBilled,
+            @JsonProperty("mapped") @Nullable LegalExpenseMapped mapped,
             @JsonProperty("matter_id") @Nullable String matterId,
             @JsonProperty("metadata") @Nullable List<LegalMetadata> metadata,
             @JsonProperty("price_amount") @Nullable Double priceAmount,
@@ -185,6 +193,7 @@ public class LegalExpense {
         this.invoiceId = invoiceId;
         this.isBillable = isBillable;
         this.isBilled = isBilled;
+        this.mapped = mapped;
         this.matterId = matterId;
         this.metadata = metadata;
         this.priceAmount = priceAmount;
@@ -203,7 +212,7 @@ public class LegalExpense {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -274,6 +283,13 @@ public class LegalExpense {
      */
     public Optional<Boolean> isBilled() {
         return Optional.ofNullable(this.isBilled);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<LegalExpenseMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -435,6 +451,15 @@ public class LegalExpense {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public LegalExpense withMapped(@Nullable LegalExpenseMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * pointer to the Legal Matter this expense is recorded against
      */
     public LegalExpense withMatterId(@Nullable String matterId) {
@@ -535,6 +560,7 @@ public class LegalExpense {
             Utils.enhancedDeepEquals(this.invoiceId, other.invoiceId) &&
             Utils.enhancedDeepEquals(this.isBillable, other.isBillable) &&
             Utils.enhancedDeepEquals(this.isBilled, other.isBilled) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.matterId, other.matterId) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.priceAmount, other.priceAmount) &&
@@ -552,10 +578,10 @@ public class LegalExpense {
             category, createdAt, currency,
             description, expenseCode, id,
             incurredAt, invoiceId, isBillable,
-            isBilled, matterId, metadata,
-            priceAmount, quantity, raw,
-            totalAmount, type, updatedAt,
-            userId);
+            isBilled, mapped, matterId,
+            metadata, priceAmount, quantity,
+            raw, totalAmount, type,
+            updatedAt, userId);
     }
     
     @Override
@@ -571,6 +597,7 @@ public class LegalExpense {
                 "invoiceId", invoiceId,
                 "isBillable", isBillable,
                 "isBilled", isBilled,
+                "mapped", mapped,
                 "matterId", matterId,
                 "metadata", metadata,
                 "priceAmount", priceAmount,
@@ -604,6 +631,8 @@ public class LegalExpense {
         private Boolean isBillable;
 
         private Boolean isBilled;
+
+        private LegalExpenseMapped mapped;
 
         private String matterId;
 
@@ -708,6 +737,14 @@ public class LegalExpense {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable LegalExpenseMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * pointer to the Legal Matter this expense is recorded against
          */
         public Builder matterId(@Nullable String matterId) {
@@ -784,10 +821,10 @@ public class LegalExpense {
                 category, createdAt, currency,
                 description, expenseCode, id,
                 incurredAt, invoiceId, isBillable,
-                isBilled, matterId, metadata,
-                priceAmount, quantity, raw,
-                totalAmount, type, updatedAt,
-                userId);
+                isBilled, mapped, matterId,
+                metadata, priceAmount, quantity,
+                raw, totalAmount, type,
+                updatedAt, userId);
         }
 
     }

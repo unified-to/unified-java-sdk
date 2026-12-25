@@ -17,6 +17,7 @@ public enum GetSigningTemplateQueryParamFields {
     IS_ACTIVE("is_active"),
     CREATOR_ID("creator_id"),
     RAW("raw"),
+    MAPPED("mapped"),
     METADATA("metadata");
 
     @JsonValue

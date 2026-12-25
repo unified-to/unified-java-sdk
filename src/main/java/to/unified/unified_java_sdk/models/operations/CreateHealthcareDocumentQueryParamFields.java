@@ -26,6 +26,7 @@ public enum CreateHealthcareDocumentQueryParamFields {
     AUTHORED_AT("authored_at"),
     METADATA("metadata"),
     RAW("raw"),
+    MAPPED("mapped"),
     IS_DRAFT("is_draft"),
     IS_AI_GENERATED("is_ai_generated"),
     TEXT("text");

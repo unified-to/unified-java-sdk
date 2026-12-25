@@ -30,3 +30,4 @@ CreatePropertyPaymentQueryParamFields value = CreatePropertyPaymentQueryParamFie
 | `NOTES`        | notes          |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

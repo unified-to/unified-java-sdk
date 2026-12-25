@@ -23,3 +23,4 @@ PatchAnalyticsPropertyQueryParamFields value = PatchAnalyticsPropertyQueryParamF
 | `PARENT_ID`  | parent_id    |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

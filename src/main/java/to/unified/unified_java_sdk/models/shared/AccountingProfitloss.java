@@ -79,6 +79,13 @@ public class AccountingProfitloss {
     @JsonProperty("income_total_amount")
     private Double incomeTotalAmount;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingProfitlossMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -126,6 +133,7 @@ public class AccountingProfitloss {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("income_sections") @Nullable List<AccountingProfitlossSection> incomeSections,
             @JsonProperty("income_total_amount") @Nullable Double incomeTotalAmount,
+            @JsonProperty("mapped") @Nullable AccountingProfitlossMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("net_income_amount") @Nullable Double netIncomeAmount,
@@ -143,6 +151,7 @@ public class AccountingProfitloss {
         this.id = id;
         this.incomeSections = incomeSections;
         this.incomeTotalAmount = incomeTotalAmount;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.netIncomeAmount = netIncomeAmount;
@@ -157,7 +166,7 @@ public class AccountingProfitloss {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<List<String>> categoryIds() {
@@ -208,6 +217,13 @@ public class AccountingProfitloss {
 
     public Optional<Double> incomeTotalAmount() {
         return Optional.ofNullable(this.incomeTotalAmount);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingProfitlossMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -317,6 +333,15 @@ public class AccountingProfitloss {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingProfitloss withMapped(@Nullable AccountingProfitlossMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingProfitloss withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -380,6 +405,7 @@ public class AccountingProfitloss {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.incomeSections, other.incomeSections) &&
             Utils.enhancedDeepEquals(this.incomeTotalAmount, other.incomeTotalAmount) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.netIncomeAmount, other.netIncomeAmount) &&
@@ -394,9 +420,9 @@ public class AccountingProfitloss {
             categoryIds, costOfGoodsSoldSections, costOfGoodsSoldTotalAmount,
             createdAt, currency, endAt,
             expensesSections, expensesTotalAmount, id,
-            incomeSections, incomeTotalAmount, metadata,
-            name, netIncomeAmount, raw,
-            startAt, updatedAt);
+            incomeSections, incomeTotalAmount, mapped,
+            metadata, name, netIncomeAmount,
+            raw, startAt, updatedAt);
     }
     
     @Override
@@ -413,6 +439,7 @@ public class AccountingProfitloss {
                 "id", id,
                 "incomeSections", incomeSections,
                 "incomeTotalAmount", incomeTotalAmount,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "netIncomeAmount", netIncomeAmount,
@@ -445,6 +472,8 @@ public class AccountingProfitloss {
         private List<AccountingProfitlossSection> incomeSections;
 
         private Double incomeTotalAmount;
+
+        private AccountingProfitlossMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -523,6 +552,14 @@ public class AccountingProfitloss {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingProfitlossMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -564,9 +601,9 @@ public class AccountingProfitloss {
                 categoryIds, costOfGoodsSoldSections, costOfGoodsSoldTotalAmount,
                 createdAt, currency, endAt,
                 expensesSections, expensesTotalAmount, id,
-                incomeSections, incomeTotalAmount, metadata,
-                name, netIncomeAmount, raw,
-                startAt, updatedAt);
+                incomeSections, incomeTotalAmount, mapped,
+                metadata, name, netIncomeAmount,
+                raw, startAt, updatedAt);
         }
 
     }

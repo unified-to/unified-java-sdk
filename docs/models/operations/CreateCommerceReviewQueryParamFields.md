@@ -38,3 +38,4 @@ CreateCommerceReviewQueryParamFields value = CreateCommerceReviewQueryParamField
 | `METADATA`          | metadata            |
 | `URL`               | url                 |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

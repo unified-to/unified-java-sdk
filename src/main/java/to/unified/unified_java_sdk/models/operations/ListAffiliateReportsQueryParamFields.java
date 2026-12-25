@@ -20,7 +20,8 @@ public enum ListAffiliateReportsQueryParamFields {
     CURRENCY("currency"),
     METRICS("metrics"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

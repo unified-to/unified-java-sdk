@@ -83,6 +83,13 @@ public class SocialProfile {
     @JsonProperty("location")
     private String location;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private SocialProfileMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -169,6 +176,7 @@ public class SocialProfile {
             @JsonProperty("is_private") @Nullable Boolean isPrivate,
             @JsonProperty("is_verified") @Nullable Boolean isVerified,
             @JsonProperty("location") @Nullable String location,
+            @JsonProperty("mapped") @Nullable SocialProfileMapped mapped,
             @JsonProperty("metadata") @Nullable List<SocialMetadata> metadata,
             @JsonProperty("metrics") @Nullable PropertySocialProfileMetrics metrics,
             @JsonProperty("name") @Nullable String name,
@@ -189,6 +197,7 @@ public class SocialProfile {
         this.isPrivate = isPrivate;
         this.isVerified = isVerified;
         this.location = location;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.metrics = metrics;
         this.name = name;
@@ -209,7 +218,7 @@ public class SocialProfile {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -273,6 +282,13 @@ public class SocialProfile {
      */
     public Optional<String> location() {
         return Optional.ofNullable(this.location);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<SocialProfileMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<SocialMetadata>> metadata() {
@@ -435,6 +451,15 @@ public class SocialProfile {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public SocialProfile withMapped(@Nullable SocialProfileMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public SocialProfile withMetadata(@Nullable List<SocialMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -550,6 +575,7 @@ public class SocialProfile {
             Utils.enhancedDeepEquals(this.isPrivate, other.isPrivate) &&
             Utils.enhancedDeepEquals(this.isVerified, other.isVerified) &&
             Utils.enhancedDeepEquals(this.location, other.location) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.metrics, other.metrics) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -569,10 +595,10 @@ public class SocialProfile {
             address, avatarUrl, category,
             createdAt, description, id,
             isPrivate, isVerified, location,
-            metadata, metrics, name,
-            parentId, phone, platform,
-            raw, updatedAt, url,
-            username, websiteUrl);
+            mapped, metadata, metrics,
+            name, parentId, phone,
+            platform, raw, updatedAt,
+            url, username, websiteUrl);
     }
     
     @Override
@@ -587,6 +613,7 @@ public class SocialProfile {
                 "isPrivate", isPrivate,
                 "isVerified", isVerified,
                 "location", location,
+                "mapped", mapped,
                 "metadata", metadata,
                 "metrics", metrics,
                 "name", name,
@@ -620,6 +647,8 @@ public class SocialProfile {
         private Boolean isVerified;
 
         private String location;
+
+        private SocialProfileMapped mapped;
 
         private List<SocialMetadata> metadata;
 
@@ -719,6 +748,14 @@ public class SocialProfile {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable SocialProfileMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<SocialMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -809,10 +846,10 @@ public class SocialProfile {
                 address, avatarUrl, category,
                 createdAt, description, id,
                 isPrivate, isVerified, location,
-                metadata, metrics, name,
-                parentId, phone, platform,
-                raw, updatedAt, url,
-                username, websiteUrl);
+                mapped, metadata, metrics,
+                name, parentId, phone,
+                platform, raw, updatedAt,
+                url, username, websiteUrl);
         }
 
     }

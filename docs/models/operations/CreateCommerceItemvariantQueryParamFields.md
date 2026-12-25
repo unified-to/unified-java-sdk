@@ -41,3 +41,4 @@ CreateCommerceItemvariantQueryParamFields value = CreateCommerceItemvariantQuery
 | `METADATA`           | metadata             |
 | `ITEMS`              | items                |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

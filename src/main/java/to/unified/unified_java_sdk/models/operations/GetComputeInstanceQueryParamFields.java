@@ -49,7 +49,8 @@ public enum GetComputeInstanceQueryParamFields {
     STARTED_AT("started_at"),
     TERMINATED_AT("terminated_at"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

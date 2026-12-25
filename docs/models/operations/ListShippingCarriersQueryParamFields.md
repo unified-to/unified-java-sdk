@@ -23,3 +23,4 @@ ListShippingCarriersQueryParamFields value = ListShippingCarriersQueryParamField
 | `WEBSITE_URL` | website_url   |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

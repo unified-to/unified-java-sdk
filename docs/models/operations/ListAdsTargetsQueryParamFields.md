@@ -22,3 +22,4 @@ ListAdsTargetsQueryParamFields value = ListAdsTargetsQueryParamFields.ID;
 | `AUDIENCE_COUNT_MAX` | audience_count_max   |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

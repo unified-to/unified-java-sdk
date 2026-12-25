@@ -44,7 +44,8 @@ public enum PatchAccountingSalesorderQueryParamFields {
     TABLE_ID("table_id"),
     PAID_AMOUNT("paid_amount"),
     BALANCE_AMOUNT("balance_amount"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

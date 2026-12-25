@@ -35,3 +35,4 @@ ListHrisBankaccountsQueryParamFields value = ListHrisBankaccountsQueryParamField
 | `HOLDER_NAME`          | holder_name            |
 | `METADATA`             | metadata               |
 | `RAW`                  | raw                    |
+| `MAPPED`               | mapped                 |

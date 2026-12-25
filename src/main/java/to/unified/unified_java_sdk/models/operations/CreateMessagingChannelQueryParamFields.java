@@ -21,7 +21,8 @@ public enum CreateMessagingChannelQueryParamFields {
     IS_PRIVATE("is_private"),
     WEB_URL("web_url"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -52,6 +52,13 @@ public class CommerceReturn {
     @JsonProperty("lineitems")
     private List<CommerceReturnLineitem> lineitems;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CommerceReturnMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -104,6 +111,7 @@ public class CommerceReturn {
             @JsonProperty("customer_name") @Nullable String customerName,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("lineitems") @Nullable List<CommerceReturnLineitem> lineitems,
+            @JsonProperty("mapped") @Nullable CommerceReturnMapped mapped,
             @JsonProperty("metadata") @Nullable List<CommerceMetadata> metadata,
             @JsonProperty("order_id") @Nullable String orderId,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -118,6 +126,7 @@ public class CommerceReturn {
         this.customerName = customerName;
         this.id = id;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.orderId = orderId;
         this.raw = raw;
@@ -133,7 +142,7 @@ public class CommerceReturn {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -161,6 +170,13 @@ public class CommerceReturn {
 
     public Optional<List<CommerceReturnLineitem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CommerceReturnMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CommerceMetadata>> metadata() {
@@ -245,6 +261,15 @@ public class CommerceReturn {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CommerceReturn withMapped(@Nullable CommerceReturnMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CommerceReturn withMetadata(@Nullable List<CommerceMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -315,6 +340,7 @@ public class CommerceReturn {
             Utils.enhancedDeepEquals(this.customerName, other.customerName) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.orderId, other.orderId) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -330,9 +356,9 @@ public class CommerceReturn {
         return Utils.enhancedHash(
             createdAt, currency, customerEmail,
             customerName, id, lineitems,
-            metadata, orderId, raw,
-            returnByAt, status, totalRefundAmount,
-            type, updatedAt);
+            mapped, metadata, orderId,
+            raw, returnByAt, status,
+            totalRefundAmount, type, updatedAt);
     }
     
     @Override
@@ -344,6 +370,7 @@ public class CommerceReturn {
                 "customerName", customerName,
                 "id", id,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "metadata", metadata,
                 "orderId", orderId,
                 "raw", raw,
@@ -368,6 +395,8 @@ public class CommerceReturn {
         private String id;
 
         private List<CommerceReturnLineitem> lineitems;
+
+        private CommerceReturnMapped mapped;
 
         private List<CommerceMetadata> metadata;
 
@@ -422,6 +451,14 @@ public class CommerceReturn {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CommerceReturnMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<CommerceMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -472,9 +509,9 @@ public class CommerceReturn {
             return new CommerceReturn(
                 createdAt, currency, customerEmail,
                 customerName, id, lineitems,
-                metadata, orderId, raw,
-                returnByAt, status, totalRefundAmount,
-                type, updatedAt);
+                mapped, metadata, orderId,
+                raw, returnByAt, status,
+                totalRefundAmount, type, updatedAt);
         }
 
     }

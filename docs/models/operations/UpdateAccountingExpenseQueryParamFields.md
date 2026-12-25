@@ -43,3 +43,4 @@ UpdateAccountingExpenseQueryParamFields value = UpdateAccountingExpenseQueryPara
 | `EXCHANGE_RATE`     | exchange_rate       |
 | `TYPE`              | type                |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

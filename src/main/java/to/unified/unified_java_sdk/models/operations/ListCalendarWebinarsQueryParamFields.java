@@ -43,7 +43,8 @@ public enum ListCalendarWebinarsQueryParamFields {
     HAS_POLLS("has_polls"),
     HAS_RECORDING("has_recording"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

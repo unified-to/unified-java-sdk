@@ -50,6 +50,13 @@ public class AdsOrganization {
     @JsonProperty("managers")
     private List<AdsManager> managers;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AdsOrganizationMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -94,6 +101,7 @@ public class AdsOrganization {
             @JsonProperty("currency") @Nullable String currency,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("managers") @Nullable List<AdsManager> managers,
+            @JsonProperty("mapped") @Nullable AdsOrganizationMapped mapped,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -106,6 +114,7 @@ public class AdsOrganization {
         this.currency = currency;
         this.id = id;
         this.managers = managers;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.parentId = parentId;
@@ -119,7 +128,8 @@ public class AdsOrganization {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -149,6 +159,13 @@ public class AdsOrganization {
      */
     public Optional<List<AdsManager>> managers() {
         return Optional.ofNullable(this.managers);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AdsOrganizationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -226,6 +243,15 @@ public class AdsOrganization {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AdsOrganization withMapped(@Nullable AdsOrganizationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AdsOrganization withMetadata(@Nullable List<AdsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -286,6 +312,7 @@ public class AdsOrganization {
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.managers, other.managers) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -299,9 +326,10 @@ public class AdsOrganization {
     public int hashCode() {
         return Utils.enhancedHash(
             accountNumber, createdAt, currency,
-            id, managers, metadata,
-            name, parentId, raw,
-            status, timezone, updatedAt);
+            id, managers, mapped,
+            metadata, name, parentId,
+            raw, status, timezone,
+            updatedAt);
     }
     
     @Override
@@ -312,6 +340,7 @@ public class AdsOrganization {
                 "currency", currency,
                 "id", id,
                 "managers", managers,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "parentId", parentId,
@@ -333,6 +362,8 @@ public class AdsOrganization {
         private String id;
 
         private List<AdsManager> managers;
+
+        private AdsOrganizationMapped mapped;
 
         private List<AdsMetadata> metadata;
 
@@ -386,6 +417,14 @@ public class AdsOrganization {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AdsOrganizationMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AdsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -427,9 +466,10 @@ public class AdsOrganization {
         public AdsOrganization build() {
             return new AdsOrganization(
                 accountNumber, createdAt, currency,
-                id, managers, metadata,
-                name, parentId, raw,
-                status, timezone, updatedAt);
+                id, managers, mapped,
+                metadata, name, parentId,
+                raw, status, timezone,
+                updatedAt);
         }
 
     }

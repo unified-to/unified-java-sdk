@@ -76,6 +76,13 @@ public class HealthcareImmunization {
     private String lotNumber;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HealthcareImmunizationMapped mapped;
+
+    /**
      * Custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -141,6 +148,7 @@ public class HealthcareImmunization {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("location_id") @Nullable String locationId,
             @JsonProperty("lot_number") @Nullable String lotNumber,
+            @JsonProperty("mapped") @Nullable HealthcareImmunizationMapped mapped,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("notes") @Nullable String notes,
@@ -157,6 +165,7 @@ public class HealthcareImmunization {
         this.id = id;
         this.locationId = locationId;
         this.lotNumber = lotNumber;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.notes = notes;
@@ -173,7 +182,7 @@ public class HealthcareImmunization {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -230,6 +239,13 @@ public class HealthcareImmunization {
      */
     public Optional<String> lotNumber() {
         return Optional.ofNullable(this.lotNumber);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HealthcareImmunizationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -366,6 +382,15 @@ public class HealthcareImmunization {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HealthcareImmunization withMapped(@Nullable HealthcareImmunizationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Custom field values
      */
     public HealthcareImmunization withMetadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -455,6 +480,7 @@ public class HealthcareImmunization {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
             Utils.enhancedDeepEquals(this.lotNumber, other.lotNumber) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -470,10 +496,10 @@ public class HealthcareImmunization {
         return Utils.enhancedHash(
             administeredAt, codes, createdAt,
             encounterId, expiresAt, id,
-            locationId, lotNumber, metadata,
-            name, notes, patientId,
-            practitionerId, raw, status,
-            updatedAt);
+            locationId, lotNumber, mapped,
+            metadata, name, notes,
+            patientId, practitionerId, raw,
+            status, updatedAt);
     }
     
     @Override
@@ -487,6 +513,7 @@ public class HealthcareImmunization {
                 "id", id,
                 "locationId", locationId,
                 "lotNumber", lotNumber,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "notes", notes,
@@ -515,6 +542,8 @@ public class HealthcareImmunization {
         private String locationId;
 
         private String lotNumber;
+
+        private HealthcareImmunizationMapped mapped;
 
         private List<HealthcareMetadata> metadata;
 
@@ -601,6 +630,14 @@ public class HealthcareImmunization {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HealthcareImmunizationMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * Custom field values
          */
         public Builder metadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -668,10 +705,10 @@ public class HealthcareImmunization {
             return new HealthcareImmunization(
                 administeredAt, codes, createdAt,
                 encounterId, expiresAt, id,
-                locationId, lotNumber, metadata,
-                name, notes, patientId,
-                practitionerId, raw, status,
-                updatedAt);
+                locationId, lotNumber, mapped,
+                metadata, name, notes,
+                patientId, practitionerId, raw,
+                status, updatedAt);
         }
 
     }

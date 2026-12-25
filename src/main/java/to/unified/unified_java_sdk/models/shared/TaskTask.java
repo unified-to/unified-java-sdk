@@ -89,6 +89,13 @@ public class TaskTask {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private TaskTaskMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -207,6 +214,7 @@ public class TaskTask {
             @JsonProperty("group_ids") @Nullable List<String> groupIds,
             @JsonProperty("has_children") @Nullable Boolean hasChildren,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable TaskTaskMapped mapped,
             @JsonProperty("metadata") @Nullable List<TaskMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("notes") @Nullable String notes,
@@ -236,6 +244,7 @@ public class TaskTask {
         this.groupIds = groupIds;
         this.hasChildren = hasChildren;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.notes = notes;
@@ -266,7 +275,7 @@ public class TaskTask {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<List<String>> assignedUserIds() {
@@ -330,6 +339,13 @@ public class TaskTask {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<TaskTaskMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<TaskMetadata>> metadata() {
@@ -516,6 +532,15 @@ public class TaskTask {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public TaskTask withMapped(@Nullable TaskTaskMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public TaskTask withMetadata(@Nullable List<TaskMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -667,6 +692,7 @@ public class TaskTask {
             Utils.enhancedDeepEquals(this.groupIds, other.groupIds) &&
             Utils.enhancedDeepEquals(this.hasChildren, other.hasChildren) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -693,13 +719,13 @@ public class TaskTask {
             assignedUserIds, attachmentIds, completedAt,
             createdAt, creatorUserId, dueAt,
             endAt, followerUserIds, groupIds,
-            hasChildren, id, metadata,
-            name, notes, originalStatus,
-            parentId, priority, progress,
-            projectId, raw, startAt,
-            status, storyPoints, tags,
-            timeSpent, timeSpentUnit, type,
-            updatedAt, url);
+            hasChildren, id, mapped,
+            metadata, name, notes,
+            originalStatus, parentId, priority,
+            progress, projectId, raw,
+            startAt, status, storyPoints,
+            tags, timeSpent, timeSpentUnit,
+            type, updatedAt, url);
     }
     
     @Override
@@ -716,6 +742,7 @@ public class TaskTask {
                 "groupIds", groupIds,
                 "hasChildren", hasChildren,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "notes", notes,
@@ -760,6 +787,8 @@ public class TaskTask {
         private Boolean hasChildren;
 
         private String id;
+
+        private TaskTaskMapped mapped;
 
         private List<TaskMetadata> metadata;
 
@@ -872,6 +901,14 @@ public class TaskTask {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable TaskTaskMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -992,13 +1029,13 @@ public class TaskTask {
                 assignedUserIds, attachmentIds, completedAt,
                 createdAt, creatorUserId, dueAt,
                 endAt, followerUserIds, groupIds,
-                hasChildren, id, metadata,
-                name, notes, originalStatus,
-                parentId, priority, progress,
-                projectId, raw, startAt,
-                status, storyPoints, tags,
-                timeSpent, timeSpentUnit, type,
-                updatedAt, url);
+                hasChildren, id, mapped,
+                metadata, name, notes,
+                originalStatus, parentId, priority,
+                progress, projectId, raw,
+                startAt, status, storyPoints,
+                tags, timeSpent, timeSpentUnit,
+                type, updatedAt, url);
         }
 
     }

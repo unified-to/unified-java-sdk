@@ -37,7 +37,8 @@ public enum UpdateTaskTaskQueryParamFields {
     PROGRESS("progress"),
     STORY_POINTS("story_points"),
     ORIGINAL_STATUS("original_status"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

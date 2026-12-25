@@ -68,6 +68,13 @@ public class SigningDocument {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private SigningDocumentMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -124,6 +131,7 @@ public class SigningDocument {
             @JsonProperty("download_url") @Nullable String downloadUrl,
             @JsonProperty("expires_at") @Nullable OffsetDateTime expiresAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable SigningDocumentMapped mapped,
             @JsonProperty("metadata") @Nullable List<SigningMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -138,6 +146,7 @@ public class SigningDocument {
         this.downloadUrl = downloadUrl;
         this.expiresAt = expiresAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -152,7 +161,7 @@ public class SigningDocument {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -202,6 +211,13 @@ public class SigningDocument {
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<SigningDocumentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<SigningMetadata>> metadata() {
@@ -318,6 +334,15 @@ public class SigningDocument {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public SigningDocument withMapped(@Nullable SigningDocumentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public SigningDocument withMetadata(@Nullable List<SigningMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -395,6 +420,7 @@ public class SigningDocument {
             Utils.enhancedDeepEquals(this.downloadUrl, other.downloadUrl) &&
             Utils.enhancedDeepEquals(this.expiresAt, other.expiresAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -409,9 +435,9 @@ public class SigningDocument {
         return Utils.enhancedHash(
             completedAt, createdAt, creatorId,
             description, downloadUrl, expiresAt,
-            id, metadata, name,
-            raw, sentAt, status,
-            templateId, updatedAt);
+            id, mapped, metadata,
+            name, raw, sentAt,
+            status, templateId, updatedAt);
     }
     
     @Override
@@ -424,6 +450,7 @@ public class SigningDocument {
                 "downloadUrl", downloadUrl,
                 "expiresAt", expiresAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -449,6 +476,8 @@ public class SigningDocument {
         private OffsetDateTime expiresAt;
 
         private String id;
+
+        private SigningDocumentMapped mapped;
 
         private List<SigningMetadata> metadata;
 
@@ -524,6 +553,14 @@ public class SigningDocument {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable SigningDocumentMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<SigningMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -581,9 +618,9 @@ public class SigningDocument {
             return new SigningDocument(
                 completedAt, createdAt, creatorId,
                 description, downloadUrl, expiresAt,
-                id, metadata, name,
-                raw, sentAt, status,
-                templateId, updatedAt);
+                id, mapped, metadata,
+                name, raw, sentAt,
+                status, templateId, updatedAt);
         }
 
     }

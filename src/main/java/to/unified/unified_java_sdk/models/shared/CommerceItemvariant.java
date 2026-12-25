@@ -82,6 +82,13 @@ public class CommerceItemvariant {
     @JsonProperty("length")
     private Double length;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CommerceItemvariantMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("media")
@@ -184,6 +191,7 @@ public class CommerceItemvariant {
             @JsonProperty("is_visible") @Nullable Boolean isVisible,
             @JsonProperty("items") @Nullable List<CommerceReference> items,
             @JsonProperty("length") @Nullable Double length,
+            @JsonProperty("mapped") @Nullable CommerceItemvariantMapped mapped,
             @JsonProperty("media") @Nullable List<CommerceItemMedia> media,
             @JsonProperty("metadata") @Nullable List<CommerceMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -212,6 +220,7 @@ public class CommerceItemvariant {
         this.isVisible = isVisible;
         this.items = items;
         this.length = length;
+        this.mapped = mapped;
         this.media = media;
         this.metadata = metadata;
         this.name = name;
@@ -241,7 +250,7 @@ public class CommerceItemvariant {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -295,6 +304,13 @@ public class CommerceItemvariant {
 
     public Optional<Double> length() {
         return Optional.ofNullable(this.length);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CommerceItemvariantMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CommerceItemMedia>> media() {
@@ -451,6 +467,15 @@ public class CommerceItemvariant {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CommerceItemvariant withMapped(@Nullable CommerceItemvariantMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CommerceItemvariant withMedia(@Nullable List<CommerceItemMedia> media) {
         this.media = media;
         return this;
@@ -580,6 +605,7 @@ public class CommerceItemvariant {
             Utils.enhancedDeepEquals(this.isVisible, other.isVisible) &&
             Utils.enhancedDeepEquals(this.items, other.items) &&
             Utils.enhancedDeepEquals(this.length, other.length) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.media, other.media) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -605,13 +631,13 @@ public class CommerceItemvariant {
             availableAt, createdAt, description,
             height, id, inventoryId,
             isActive, isFeatured, isVisible,
-            items, length, media,
-            metadata, name, options,
-            prices, publicDescription, publicName,
-            raw, requiresShipping, sizeUnit,
-            sku, tags, totalStock,
-            updatedAt, weight, weightUnit,
-            width);
+            items, length, mapped,
+            media, metadata, name,
+            options, prices, publicDescription,
+            publicName, raw, requiresShipping,
+            sizeUnit, sku, tags,
+            totalStock, updatedAt, weight,
+            weightUnit, width);
     }
     
     @Override
@@ -628,6 +654,7 @@ public class CommerceItemvariant {
                 "isVisible", isVisible,
                 "items", items,
                 "length", length,
+                "mapped", mapped,
                 "media", media,
                 "metadata", metadata,
                 "name", name,
@@ -671,6 +698,8 @@ public class CommerceItemvariant {
         private List<CommerceReference> items;
 
         private Double length;
+
+        private CommerceItemvariantMapped mapped;
 
         private List<CommerceItemMedia> media;
 
@@ -774,6 +803,14 @@ public class CommerceItemvariant {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CommerceItemvariantMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder media(@Nullable List<CommerceItemMedia> media) {
             this.media = media;
             return this;
@@ -870,13 +907,13 @@ public class CommerceItemvariant {
                 availableAt, createdAt, description,
                 height, id, inventoryId,
                 isActive, isFeatured, isVisible,
-                items, length, media,
-                metadata, name, options,
-                prices, publicDescription, publicName,
-                raw, requiresShipping, sizeUnit,
-                sku, tags, totalStock,
-                updatedAt, weight, weightUnit,
-                width);
+                items, length, mapped,
+                media, metadata, name,
+                options, prices, publicDescription,
+                publicName, raw, requiresShipping,
+                sizeUnit, sku, tags,
+                totalStock, updatedAt, weight,
+                weightUnit, width);
         }
 
     }

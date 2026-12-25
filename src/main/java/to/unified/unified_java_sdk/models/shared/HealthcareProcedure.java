@@ -76,6 +76,13 @@ public class HealthcareProcedure {
     private String locationId;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HealthcareProcedureMapped mapped;
+
+    /**
      * Custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -155,6 +162,7 @@ public class HealthcareProcedure {
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("location_id") @Nullable String locationId,
+            @JsonProperty("mapped") @Nullable HealthcareProcedureMapped mapped,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("notes") @Nullable String notes,
@@ -173,6 +181,7 @@ public class HealthcareProcedure {
         this.endAt = endAt;
         this.id = id;
         this.locationId = locationId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.notes = notes;
@@ -191,7 +200,8 @@ public class HealthcareProcedure {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -248,6 +258,13 @@ public class HealthcareProcedure {
      */
     public Optional<String> locationId() {
         return Optional.ofNullable(this.locationId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HealthcareProcedureMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -398,6 +415,15 @@ public class HealthcareProcedure {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HealthcareProcedure withMapped(@Nullable HealthcareProcedureMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Custom field values
      */
     public HealthcareProcedure withMetadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -505,6 +531,7 @@ public class HealthcareProcedure {
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -522,10 +549,11 @@ public class HealthcareProcedure {
         return Utils.enhancedHash(
             bodySites, codes, conditionIds,
             createdAt, encounterId, endAt,
-            id, locationId, metadata,
-            name, notes, patientId,
-            practitionerIds, raw, reasons,
-            startAt, status, updatedAt);
+            id, locationId, mapped,
+            metadata, name, notes,
+            patientId, practitionerIds, raw,
+            reasons, startAt, status,
+            updatedAt);
     }
     
     @Override
@@ -539,6 +567,7 @@ public class HealthcareProcedure {
                 "endAt", endAt,
                 "id", id,
                 "locationId", locationId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "notes", notes,
@@ -569,6 +598,8 @@ public class HealthcareProcedure {
         private String id;
 
         private String locationId;
+
+        private HealthcareProcedureMapped mapped;
 
         private List<HealthcareMetadata> metadata;
 
@@ -659,6 +690,14 @@ public class HealthcareProcedure {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HealthcareProcedureMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * Custom field values
          */
         public Builder metadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -742,10 +781,11 @@ public class HealthcareProcedure {
             return new HealthcareProcedure(
                 bodySites, codes, conditionIds,
                 createdAt, encounterId, endAt,
-                id, locationId, metadata,
-                name, notes, patientId,
-                practitionerIds, raw, reasons,
-                startAt, status, updatedAt);
+                id, locationId, mapped,
+                metadata, name, notes,
+                patientId, practitionerIds, raw,
+                reasons, startAt, status,
+                updatedAt);
         }
 
     }

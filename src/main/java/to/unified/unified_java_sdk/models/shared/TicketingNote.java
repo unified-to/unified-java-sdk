@@ -52,6 +52,13 @@ public class TicketingNote {
     @JsonProperty("is_private")
     private Boolean isPrivate;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private TicketingNoteMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -90,6 +97,7 @@ public class TicketingNote {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_private") @Nullable Boolean isPrivate,
+            @JsonProperty("mapped") @Nullable TicketingNoteMapped mapped,
             @JsonProperty("metadata") @Nullable List<TicketingMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("ticket_id") @Nullable String ticketId,
@@ -100,6 +108,7 @@ public class TicketingNote {
         this.description = description;
         this.id = id;
         this.isPrivate = isPrivate;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.ticketId = ticketId;
@@ -111,7 +120,7 @@ public class TicketingNote {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -142,6 +151,13 @@ public class TicketingNote {
      */
     public Optional<Boolean> isPrivate() {
         return Optional.ofNullable(this.isPrivate);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<TicketingNoteMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<TicketingMetadata>> metadata() {
@@ -218,6 +234,15 @@ public class TicketingNote {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public TicketingNote withMapped(@Nullable TicketingNoteMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public TicketingNote withMetadata(@Nullable List<TicketingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -272,6 +297,7 @@ public class TicketingNote {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isPrivate, other.isPrivate) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.ticketId, other.ticketId) &&
@@ -283,9 +309,9 @@ public class TicketingNote {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, customerId, description,
-            id, isPrivate, metadata,
-            raw, ticketId, updatedAt,
-            userId);
+            id, isPrivate, mapped,
+            metadata, raw, ticketId,
+            updatedAt, userId);
     }
     
     @Override
@@ -296,6 +322,7 @@ public class TicketingNote {
                 "description", description,
                 "id", id,
                 "isPrivate", isPrivate,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "ticketId", ticketId,
@@ -315,6 +342,8 @@ public class TicketingNote {
         private String id;
 
         private Boolean isPrivate;
+
+        private TicketingNoteMapped mapped;
 
         private List<TicketingMetadata> metadata;
 
@@ -365,6 +394,14 @@ public class TicketingNote {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable TicketingNoteMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<TicketingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -402,9 +439,9 @@ public class TicketingNote {
         public TicketingNote build() {
             return new TicketingNote(
                 createdAt, customerId, description,
-                id, isPrivate, metadata,
-                raw, ticketId, updatedAt,
-                userId);
+                id, isPrivate, mapped,
+                metadata, raw, ticketId,
+                updatedAt, userId);
         }
 
     }

@@ -89,6 +89,13 @@ public class SocialComment {
     @JsonProperty("is_hidden")
     private Boolean isHidden;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private SocialCommentMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metrics")
@@ -142,6 +149,7 @@ public class SocialComment {
             @JsonProperty("is_deleted") @Nullable Boolean isDeleted,
             @JsonProperty("is_from_profile") @Nullable Boolean isFromProfile,
             @JsonProperty("is_hidden") @Nullable Boolean isHidden,
+            @JsonProperty("mapped") @Nullable SocialCommentMapped mapped,
             @JsonProperty("metrics") @Nullable PropertySocialCommentMetrics metrics,
             @JsonProperty("parent_id") @Nullable String parentId,
             @JsonProperty("post_id") @Nullable String postId,
@@ -158,6 +166,7 @@ public class SocialComment {
         this.isDeleted = isDeleted;
         this.isFromProfile = isFromProfile;
         this.isHidden = isHidden;
+        this.mapped = mapped;
         this.metrics = metrics;
         this.parentId = parentId;
         this.postId = postId;
@@ -172,7 +181,7 @@ public class SocialComment {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -243,6 +252,13 @@ public class SocialComment {
      */
     public Optional<Boolean> isHidden() {
         return Optional.ofNullable(this.isHidden);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<SocialCommentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<PropertySocialCommentMetrics> metrics() {
@@ -380,6 +396,15 @@ public class SocialComment {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public SocialComment withMapped(@Nullable SocialCommentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public SocialComment withMetrics(@Nullable PropertySocialCommentMetrics metrics) {
         this.metrics = metrics;
         return this;
@@ -452,6 +477,7 @@ public class SocialComment {
             Utils.enhancedDeepEquals(this.isDeleted, other.isDeleted) &&
             Utils.enhancedDeepEquals(this.isFromProfile, other.isFromProfile) &&
             Utils.enhancedDeepEquals(this.isHidden, other.isHidden) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metrics, other.metrics) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
             Utils.enhancedDeepEquals(this.postId, other.postId) &&
@@ -466,9 +492,9 @@ public class SocialComment {
             authorAvatarUrl, authorIdentifier, authorName,
             authorUsername, content, createdAt,
             id, isDeleted, isFromProfile,
-            isHidden, metrics, parentId,
-            postId, raw, updatedAt,
-            url);
+            isHidden, mapped, metrics,
+            parentId, postId, raw,
+            updatedAt, url);
     }
     
     @Override
@@ -484,6 +510,7 @@ public class SocialComment {
                 "isDeleted", isDeleted,
                 "isFromProfile", isFromProfile,
                 "isHidden", isHidden,
+                "mapped", mapped,
                 "metrics", metrics,
                 "parentId", parentId,
                 "postId", postId,
@@ -514,6 +541,8 @@ public class SocialComment {
         private Boolean isFromProfile;
 
         private Boolean isHidden;
+
+        private SocialCommentMapped mapped;
 
         private PropertySocialCommentMetrics metrics;
 
@@ -611,6 +640,14 @@ public class SocialComment {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable SocialCommentMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metrics(@Nullable PropertySocialCommentMetrics metrics) {
             this.metrics = metrics;
             return this;
@@ -662,9 +699,9 @@ public class SocialComment {
                 authorAvatarUrl, authorIdentifier, authorName,
                 authorUsername, content, createdAt,
                 id, isDeleted, isFromProfile,
-                isHidden, metrics, parentId,
-                postId, raw, updatedAt,
-                url);
+                isHidden, mapped, metrics,
+                parentId, postId, raw,
+                updatedAt, url);
         }
 
     }

@@ -25,3 +25,4 @@ ListAffiliatePartnersQueryParamFields value = ListAffiliatePartnersQueryParamFie
 | `METRICS`          | metrics            |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

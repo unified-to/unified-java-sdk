@@ -72,6 +72,13 @@ public class AccountingOrganization {
     @JsonProperty("legal_name")
     private String legalName;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingOrganizationMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -150,6 +157,7 @@ public class AccountingOrganization {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_elimination") @Nullable Boolean isElimination,
             @JsonProperty("legal_name") @Nullable String legalName,
+            @JsonProperty("mapped") @Nullable AccountingOrganizationMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("organization_code") @Nullable String organizationCode,
@@ -169,6 +177,7 @@ public class AccountingOrganization {
         this.id = id;
         this.isElimination = isElimination;
         this.legalName = legalName;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.organizationCode = organizationCode;
@@ -189,7 +198,7 @@ public class AccountingOrganization {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<PropertyAccountingOrganizationAddress> address() {
@@ -238,6 +247,13 @@ public class AccountingOrganization {
 
     public Optional<String> legalName() {
         return Optional.ofNullable(this.legalName);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingOrganizationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -371,6 +387,15 @@ public class AccountingOrganization {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingOrganization withMapped(@Nullable AccountingOrganizationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingOrganization withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -473,6 +498,7 @@ public class AccountingOrganization {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isElimination, other.isElimination) &&
             Utils.enhancedDeepEquals(this.legalName, other.legalName) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.organizationCode, other.organizationCode) &&
@@ -491,11 +517,11 @@ public class AccountingOrganization {
         return Utils.enhancedHash(
             address, booksCloseAt, createdAt,
             currency, fiscalYearEndMonth, id,
-            isElimination, legalName, metadata,
-            name, organizationCode, parentId,
-            raw, registrationNumber, taxNumber,
-            timezone, type, updatedAt,
-            website);
+            isElimination, legalName, mapped,
+            metadata, name, organizationCode,
+            parentId, raw, registrationNumber,
+            taxNumber, timezone, type,
+            updatedAt, website);
     }
     
     @Override
@@ -509,6 +535,7 @@ public class AccountingOrganization {
                 "id", id,
                 "isElimination", isElimination,
                 "legalName", legalName,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "organizationCode", organizationCode,
@@ -540,6 +567,8 @@ public class AccountingOrganization {
         private Boolean isElimination;
 
         private String legalName;
+
+        private AccountingOrganizationMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -623,6 +652,14 @@ public class AccountingOrganization {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingOrganizationMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -700,11 +737,11 @@ public class AccountingOrganization {
             return new AccountingOrganization(
                 address, booksCloseAt, createdAt,
                 currency, fiscalYearEndMonth, id,
-                isElimination, legalName, metadata,
-                name, organizationCode, parentId,
-                raw, registrationNumber, taxNumber,
-                timezone, type, updatedAt,
-                website);
+                isElimination, legalName, mapped,
+                metadata, name, organizationCode,
+                parentId, raw, registrationNumber,
+                taxNumber, timezone, type,
+                updatedAt, website);
         }
 
     }

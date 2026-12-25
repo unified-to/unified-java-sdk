@@ -28,3 +28,4 @@ GetMartechCampaignQueryParamFields value = GetMartechCampaignQueryParamFields.ID
 | `SEND_AT`        | send_at          |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

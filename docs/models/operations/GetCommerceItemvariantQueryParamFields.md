@@ -41,3 +41,4 @@ GetCommerceItemvariantQueryParamFields value = GetCommerceItemvariantQueryParamF
 | `METADATA`           | metadata             |
 | `ITEMS`              | items                |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

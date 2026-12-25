@@ -22,3 +22,4 @@ ListUcScorecardtemplatesQueryParamFields value = ListUcScorecardtemplatesQueryPa
 | `QUESTIONS`   | questions     |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

@@ -31,3 +31,4 @@ UpdatePrintingOrderQueryParamFields value = UpdatePrintingOrderQueryParamFields.
 | `SHIPMENTS`           | shipments             |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

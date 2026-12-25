@@ -29,3 +29,4 @@ UpdatePropertyGuestQueryParamFields value = UpdatePropertyGuestQueryParamFields.
 | `NOTES`        | notes          |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

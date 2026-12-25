@@ -69,6 +69,13 @@ public class ComputeUsage {
     @JsonProperty("instance_id")
     private String instanceId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ComputeUsageMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -118,6 +125,7 @@ public class ComputeUsage {
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("instance_id") @Nullable String instanceId,
+            @JsonProperty("mapped") @Nullable ComputeUsageMapped mapped,
             @JsonProperty("metadata") @Nullable List<ComputeMetadata> metadata,
             @JsonProperty("quantity") @Nullable Double quantity,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -131,6 +139,7 @@ public class ComputeUsage {
         this.endAt = endAt;
         this.id = id;
         this.instanceId = instanceId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.quantity = quantity;
         this.raw = raw;
@@ -144,7 +153,7 @@ public class ComputeUsage {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -194,6 +203,13 @@ public class ComputeUsage {
      */
     public Optional<String> instanceId() {
         return Optional.ofNullable(this.instanceId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ComputeUsageMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<ComputeMetadata>> metadata() {
@@ -303,6 +319,15 @@ public class ComputeUsage {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ComputeUsage withMapped(@Nullable ComputeUsageMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public ComputeUsage withMetadata(@Nullable List<ComputeMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -371,6 +396,7 @@ public class ComputeUsage {
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.instanceId, other.instanceId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.quantity, other.quantity) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -384,9 +410,9 @@ public class ComputeUsage {
         return Utils.enhancedHash(
             category, costAmount, createdAt,
             currency, endAt, id,
-            instanceId, metadata, quantity,
-            raw, startAt, unit,
-            updatedAt);
+            instanceId, mapped, metadata,
+            quantity, raw, startAt,
+            unit, updatedAt);
     }
     
     @Override
@@ -399,6 +425,7 @@ public class ComputeUsage {
                 "endAt", endAt,
                 "id", id,
                 "instanceId", instanceId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "quantity", quantity,
                 "raw", raw,
@@ -423,6 +450,8 @@ public class ComputeUsage {
         private String id;
 
         private String instanceId;
+
+        private ComputeUsageMapped mapped;
 
         private List<ComputeMetadata> metadata;
 
@@ -496,6 +525,14 @@ public class ComputeUsage {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ComputeUsageMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<ComputeMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -545,9 +582,9 @@ public class ComputeUsage {
             return new ComputeUsage(
                 category, costAmount, createdAt,
                 currency, endAt, id,
-                instanceId, metadata, quantity,
-                raw, startAt, unit,
-                updatedAt);
+                instanceId, mapped, metadata,
+                quantity, raw, startAt,
+                unit, updatedAt);
         }
 
     }

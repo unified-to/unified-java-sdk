@@ -34,7 +34,8 @@ public enum PatchDmsPartQueryParamFields {
     LAST_RECEIVED_AT("last_received_at"),
     IS_ACTIVE("is_active"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

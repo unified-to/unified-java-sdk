@@ -37,6 +37,13 @@ public class UcScorecard {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private UcScorecardMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -104,6 +111,7 @@ public class UcScorecard {
             @JsonProperty("call_id") @Nullable String callId,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable UcScorecardMapped mapped,
             @JsonProperty("metadata") @Nullable List<UcMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("questions") @Nullable List<UcScorecardQuestion> questions,
@@ -117,6 +125,7 @@ public class UcScorecard {
         this.callId = callId;
         this.createdAt = createdAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.questions = questions;
@@ -134,7 +143,7 @@ public class UcScorecard {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<String> callId() {
@@ -150,6 +159,13 @@ public class UcScorecard {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<UcScorecardMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<UcMetadata>> metadata() {
@@ -232,6 +248,15 @@ public class UcScorecard {
 
     public UcScorecard withId(@Nullable String id) {
         this.id = id;
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public UcScorecard withMapped(@Nullable UcScorecardMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -327,6 +352,7 @@ public class UcScorecard {
             Utils.enhancedDeepEquals(this.callId, other.callId) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.questions, other.questions) &&
@@ -343,10 +369,10 @@ public class UcScorecard {
     public int hashCode() {
         return Utils.enhancedHash(
             callId, createdAt, id,
-            metadata, name, questions,
-            raw, reviewedAt, reviewerUserId,
-            score, scorecardtemplateId, updatedAt,
-            userId);
+            mapped, metadata, name,
+            questions, raw, reviewedAt,
+            reviewerUserId, score, scorecardtemplateId,
+            updatedAt, userId);
     }
     
     @Override
@@ -355,6 +381,7 @@ public class UcScorecard {
                 "callId", callId,
                 "createdAt", createdAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "questions", questions,
@@ -375,6 +402,8 @@ public class UcScorecard {
         private OffsetDateTime createdAt;
 
         private String id;
+
+        private UcScorecardMapped mapped;
 
         private List<UcMetadata> metadata;
 
@@ -415,6 +444,14 @@ public class UcScorecard {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable UcScorecardMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -489,10 +526,10 @@ public class UcScorecard {
         public UcScorecard build() {
             return new UcScorecard(
                 callId, createdAt, id,
-                metadata, name, questions,
-                raw, reviewedAt, reviewerUserId,
-                score, scorecardtemplateId, updatedAt,
-                userId);
+                mapped, metadata, name,
+                questions, raw, reviewedAt,
+                reviewerUserId, score, scorecardtemplateId,
+                updatedAt, userId);
         }
 
     }

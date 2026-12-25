@@ -41,3 +41,4 @@ ListCommerceItemvariantsQueryParamFields value = ListCommerceItemvariantsQueryPa
 | `METADATA`           | metadata             |
 | `ITEMS`              | items                |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

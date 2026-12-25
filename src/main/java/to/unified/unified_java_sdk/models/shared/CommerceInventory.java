@@ -56,6 +56,13 @@ public class CommerceInventory {
     @JsonProperty("location_id")
     private String locationId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CommerceInventoryMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -81,6 +88,7 @@ public class CommerceInventory {
             @JsonProperty("item_option_id") @Nullable String itemOptionId,
             @JsonProperty("item_variant_id") @Nullable String itemVariantId,
             @JsonProperty("location_id") @Nullable String locationId,
+            @JsonProperty("mapped") @Nullable CommerceInventoryMapped mapped,
             @JsonProperty("metadata") @Nullable List<CommerceMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt) {
@@ -90,6 +98,7 @@ public class CommerceInventory {
         this.itemOptionId = itemOptionId;
         this.itemVariantId = itemVariantId;
         this.locationId = locationId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.updatedAt = updatedAt;
@@ -98,7 +107,8 @@ public class CommerceInventory {
     public CommerceInventory() {
         this(null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<Double> available() {
@@ -132,6 +142,13 @@ public class CommerceInventory {
      */
     public Optional<String> locationId() {
         return Optional.ofNullable(this.locationId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CommerceInventoryMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CommerceMetadata>> metadata() {
@@ -199,6 +216,15 @@ public class CommerceInventory {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CommerceInventory withMapped(@Nullable CommerceInventoryMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CommerceInventory withMetadata(@Nullable List<CommerceMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -236,6 +262,7 @@ public class CommerceInventory {
             Utils.enhancedDeepEquals(this.itemOptionId, other.itemOptionId) &&
             Utils.enhancedDeepEquals(this.itemVariantId, other.itemVariantId) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt);
@@ -246,7 +273,8 @@ public class CommerceInventory {
         return Utils.enhancedHash(
             available, id, itemId,
             itemOptionId, itemVariantId, locationId,
-            metadata, raw, updatedAt);
+            mapped, metadata, raw,
+            updatedAt);
     }
     
     @Override
@@ -258,6 +286,7 @@ public class CommerceInventory {
                 "itemOptionId", itemOptionId,
                 "itemVariantId", itemVariantId,
                 "locationId", locationId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "updatedAt", updatedAt);
@@ -277,6 +306,8 @@ public class CommerceInventory {
         private String itemVariantId;
 
         private String locationId;
+
+        private CommerceInventoryMapped mapped;
 
         private List<CommerceMetadata> metadata;
 
@@ -327,6 +358,14 @@ public class CommerceInventory {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CommerceInventoryMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<CommerceMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -349,7 +388,8 @@ public class CommerceInventory {
             return new CommerceInventory(
                 available, id, itemId,
                 itemOptionId, itemVariantId, locationId,
-                metadata, raw, updatedAt);
+                mapped, metadata, raw,
+                updatedAt);
         }
 
     }

@@ -20,7 +20,8 @@ public enum ListAdsOrganizationsQueryParamFields {
     ACCOUNT_NUMBER("account_number"),
     MANAGERS("managers"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

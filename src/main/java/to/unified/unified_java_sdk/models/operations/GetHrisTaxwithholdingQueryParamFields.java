@@ -34,7 +34,8 @@ public enum GetHrisTaxwithholdingQueryParamFields {
     IS_EXEMPT("is_exempt"),
     EFFECTIVE_AT("effective_at"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -30,7 +30,8 @@ public enum GetPropertyUnitQueryParamFields {
     AMENITIES("amenities"),
     IMAGE_URLS("image_urls"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

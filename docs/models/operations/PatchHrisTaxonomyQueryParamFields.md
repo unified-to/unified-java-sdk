@@ -29,3 +29,4 @@ PatchHrisTaxonomyQueryParamFields value = PatchHrisTaxonomyQueryParamFields.ID;
 | `IS_ACTIVE`         | is_active           |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

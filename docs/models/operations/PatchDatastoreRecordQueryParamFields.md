@@ -22,3 +22,4 @@ PatchDatastoreRecordQueryParamFields value = PatchDatastoreRecordQueryParamField
 | `ROW_NUMBER`  | row_number    |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

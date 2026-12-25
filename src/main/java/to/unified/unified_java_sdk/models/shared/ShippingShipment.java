@@ -120,6 +120,13 @@ public class ShippingShipment {
     @JsonProperty("lineitems")
     private List<ShippingShipmentLineitem> lineitems;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ShippingShipmentMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -323,6 +330,7 @@ public class ShippingShipment {
             @JsonProperty("is_signature_required") @Nullable Boolean isSignatureRequired,
             @JsonProperty("label_id") @Nullable String labelId,
             @JsonProperty("lineitems") @Nullable List<ShippingShipmentLineitem> lineitems,
+            @JsonProperty("mapped") @Nullable ShippingShipmentMapped mapped,
             @JsonProperty("metadata") @Nullable List<ShippingMetadata> metadata,
             @JsonProperty("order_id") @Nullable String orderId,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -364,6 +372,7 @@ public class ShippingShipment {
         this.isSignatureRequired = isSignatureRequired;
         this.labelId = labelId;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.orderId = orderId;
         this.organizationId = organizationId;
@@ -407,7 +416,7 @@ public class ShippingShipment {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -507,6 +516,13 @@ public class ShippingShipment {
      */
     public Optional<List<ShippingShipmentLineitem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ShippingShipmentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<ShippingMetadata>> metadata() {
@@ -827,6 +843,15 @@ public class ShippingShipment {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ShippingShipment withMapped(@Nullable ShippingShipmentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public ShippingShipment withMetadata(@Nullable List<ShippingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -1091,6 +1116,7 @@ public class ShippingShipment {
             Utils.enhancedDeepEquals(this.isSignatureRequired, other.isSignatureRequired) &&
             Utils.enhancedDeepEquals(this.labelId, other.labelId) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.orderId, other.orderId) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -1127,16 +1153,16 @@ public class ShippingShipment {
             customs, fromAddress, id,
             insurance, isAdultSignatureRequired, isInternational,
             isRateGuaranteed, isReturn, isSignatureRequired,
-            labelId, lineitems, metadata,
-            orderId, organizationId, originalShipmentId,
-            packages, rateAmount, rateCurrency,
-            rateEstimatedDays, rateEstimatedDeliveryAt, rateId,
-            rateServiceName, raw, referenceNumber,
-            returnAddress, returnAuthorizationNumber, returnReason,
-            returnType, serviceCode, shippedAt,
-            specialInstructions, status, toAddress,
-            trackingId, trackingUrl, updatedAt,
-            warehouseLocationId, warehouseLocationName);
+            labelId, lineitems, mapped,
+            metadata, orderId, organizationId,
+            originalShipmentId, packages, rateAmount,
+            rateCurrency, rateEstimatedDays, rateEstimatedDeliveryAt,
+            rateId, rateServiceName, raw,
+            referenceNumber, returnAddress, returnAuthorizationNumber,
+            returnReason, returnType, serviceCode,
+            shippedAt, specialInstructions, status,
+            toAddress, trackingId, trackingUrl,
+            updatedAt, warehouseLocationId, warehouseLocationName);
     }
     
     @Override
@@ -1156,6 +1182,7 @@ public class ShippingShipment {
                 "isSignatureRequired", isSignatureRequired,
                 "labelId", labelId,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "metadata", metadata,
                 "orderId", orderId,
                 "organizationId", organizationId,
@@ -1215,6 +1242,8 @@ public class ShippingShipment {
         private String labelId;
 
         private List<ShippingShipmentLineitem> lineitems;
+
+        private ShippingShipmentMapped mapped;
 
         private List<ShippingMetadata> metadata;
 
@@ -1384,6 +1413,14 @@ public class ShippingShipment {
          */
         public Builder lineitems(@Nullable List<ShippingShipmentLineitem> lineitems) {
             this.lineitems = lineitems;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ShippingShipmentMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -1606,16 +1643,16 @@ public class ShippingShipment {
                 customs, fromAddress, id,
                 insurance, isAdultSignatureRequired, isInternational,
                 isRateGuaranteed, isReturn, isSignatureRequired,
-                labelId, lineitems, metadata,
-                orderId, organizationId, originalShipmentId,
-                packages, rateAmount, rateCurrency,
-                rateEstimatedDays, rateEstimatedDeliveryAt, rateId,
-                rateServiceName, raw, referenceNumber,
-                returnAddress, returnAuthorizationNumber, returnReason,
-                returnType, serviceCode, shippedAt,
-                specialInstructions, status, toAddress,
-                trackingId, trackingUrl, updatedAt,
-                warehouseLocationId, warehouseLocationName);
+                labelId, lineitems, mapped,
+                metadata, orderId, organizationId,
+                originalShipmentId, packages, rateAmount,
+                rateCurrency, rateEstimatedDays, rateEstimatedDeliveryAt,
+                rateId, rateServiceName, raw,
+                referenceNumber, returnAddress, returnAuthorizationNumber,
+                returnReason, returnType, serviceCode,
+                shippedAt, specialInstructions, status,
+                toAddress, trackingId, trackingUrl,
+                updatedAt, warehouseLocationId, warehouseLocationName);
         }
 
     }

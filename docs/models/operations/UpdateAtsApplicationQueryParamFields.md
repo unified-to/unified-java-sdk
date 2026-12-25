@@ -32,3 +32,4 @@ UpdateAtsApplicationQueryParamFields value = UpdateAtsApplicationQueryParamField
 | `ORIGINAL_SUBSTATUS` | original_substatus   |
 | `SUMMARY`            | summary              |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

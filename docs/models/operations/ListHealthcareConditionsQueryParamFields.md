@@ -29,3 +29,4 @@ ListHealthcareConditionsQueryParamFields value = ListHealthcareConditionsQueryPa
 | `NOTES`           | notes             |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

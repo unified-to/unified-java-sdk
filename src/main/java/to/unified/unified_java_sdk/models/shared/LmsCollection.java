@@ -42,6 +42,13 @@ public class LmsCollection {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private LmsCollectionMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("media")
@@ -80,6 +87,7 @@ public class LmsCollection {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable LmsCollectionMapped mapped,
             @JsonProperty("media") @Nullable List<LmsMedia> media,
             @JsonProperty("metadata") @Nullable List<LmsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -90,6 +98,7 @@ public class LmsCollection {
         this.description = description;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.media = media;
         this.metadata = metadata;
         this.name = name;
@@ -102,7 +111,7 @@ public class LmsCollection {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -122,6 +131,13 @@ public class LmsCollection {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<LmsCollectionMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<LmsMedia>> media() {
@@ -183,6 +199,15 @@ public class LmsCollection {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public LmsCollection withMapped(@Nullable LmsCollectionMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public LmsCollection withMedia(@Nullable List<LmsMedia> media) {
         this.media = media;
         return this;
@@ -236,6 +261,7 @@ public class LmsCollection {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.media, other.media) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -248,9 +274,9 @@ public class LmsCollection {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, description, id,
-            isActive, media, metadata,
-            name, parentId, raw,
-            updatedAt);
+            isActive, mapped, media,
+            metadata, name, parentId,
+            raw, updatedAt);
     }
     
     @Override
@@ -260,6 +286,7 @@ public class LmsCollection {
                 "description", description,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "media", media,
                 "metadata", metadata,
                 "name", name,
@@ -278,6 +305,8 @@ public class LmsCollection {
         private String id;
 
         private Boolean isActive;
+
+        private LmsCollectionMapped mapped;
 
         private List<LmsMedia> media;
 
@@ -318,6 +347,14 @@ public class LmsCollection {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable LmsCollectionMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder media(@Nullable List<LmsMedia> media) {
             this.media = media;
             return this;
@@ -354,9 +391,9 @@ public class LmsCollection {
         public LmsCollection build() {
             return new LmsCollection(
                 createdAt, description, id,
-                isActive, media, metadata,
-                name, parentId, raw,
-                updatedAt);
+                isActive, mapped, media,
+                metadata, name, parentId,
+                raw, updatedAt);
         }
 
     }

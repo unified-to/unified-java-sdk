@@ -84,6 +84,13 @@ public class CalendarRoom {
     @JsonProperty("location_id")
     private String locationId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CalendarRoomMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -134,6 +141,7 @@ public class CalendarRoom {
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("is_bookable") @Nullable Boolean isBookable,
             @JsonProperty("location_id") @Nullable String locationId,
+            @JsonProperty("mapped") @Nullable CalendarRoomMapped mapped,
             @JsonProperty("metadata") @Nullable List<CalendarMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -152,6 +160,7 @@ public class CalendarRoom {
         this.isActive = isActive;
         this.isBookable = isBookable;
         this.locationId = locationId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -167,7 +176,8 @@ public class CalendarRoom {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -224,6 +234,13 @@ public class CalendarRoom {
 
     public Optional<String> locationId() {
         return Optional.ofNullable(this.locationId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CalendarRoomMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CalendarMetadata>> metadata() {
@@ -340,6 +357,15 @@ public class CalendarRoom {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CalendarRoom withMapped(@Nullable CalendarRoomMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CalendarRoom withMetadata(@Nullable List<CalendarMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -406,6 +432,7 @@ public class CalendarRoom {
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.isBookable, other.isBookable) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -421,9 +448,10 @@ public class CalendarRoom {
             calendarId, capacity, createdAt,
             description, email, features,
             floor, id, isActive,
-            isBookable, locationId, metadata,
-            name, raw, timezone,
-            type, updatedAt, webUrl);
+            isBookable, locationId, mapped,
+            metadata, name, raw,
+            timezone, type, updatedAt,
+            webUrl);
     }
     
     @Override
@@ -440,6 +468,7 @@ public class CalendarRoom {
                 "isActive", isActive,
                 "isBookable", isBookable,
                 "locationId", locationId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -473,6 +502,8 @@ public class CalendarRoom {
         private Boolean isBookable;
 
         private String locationId;
+
+        private CalendarRoomMapped mapped;
 
         private List<CalendarMetadata> metadata;
 
@@ -559,6 +590,14 @@ public class CalendarRoom {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CalendarRoomMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<CalendarMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -602,9 +641,10 @@ public class CalendarRoom {
                 calendarId, capacity, createdAt,
                 description, email, features,
                 floor, id, isActive,
-                isBookable, locationId, metadata,
-                name, raw, timezone,
-                type, updatedAt, webUrl);
+                isBookable, locationId, mapped,
+                metadata, name, raw,
+                timezone, type, updatedAt,
+                webUrl);
         }
 
     }

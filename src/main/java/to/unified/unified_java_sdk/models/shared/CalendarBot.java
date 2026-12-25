@@ -57,6 +57,13 @@ public class CalendarBot {
     @JsonProperty("join_at")
     private OffsetDateTime joinAt;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CalendarBotMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("meeting_metadata")
@@ -132,6 +139,7 @@ public class CalendarBot {
             @JsonProperty("event_id") @Nullable String eventId,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("join_at") @Nullable OffsetDateTime joinAt,
+            @JsonProperty("mapped") @Nullable CalendarBotMapped mapped,
             @JsonProperty("meeting_metadata") @Nullable PropertyCalendarBotMeetingMetadata meetingMetadata,
             @JsonProperty("meeting_url") @Nullable String meetingUrl,
             @JsonProperty("name") @Nullable String name,
@@ -149,6 +157,7 @@ public class CalendarBot {
         this.eventId = eventId;
         this.id = id;
         this.joinAt = joinAt;
+        this.mapped = mapped;
         this.meetingMetadata = meetingMetadata;
         this.meetingUrl = meetingUrl;
         this.name = name;
@@ -168,7 +177,7 @@ public class CalendarBot {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<PropertyCalendarBotAutomaticLeave> automaticLeave() {
@@ -205,6 +214,13 @@ public class CalendarBot {
      */
     public Optional<OffsetDateTime> joinAt() {
         return Optional.ofNullable(this.joinAt);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CalendarBotMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<PropertyCalendarBotMeetingMetadata> meetingMetadata() {
@@ -322,6 +338,15 @@ public class CalendarBot {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CalendarBot withMapped(@Nullable CalendarBotMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CalendarBot withMeetingMetadata(@Nullable PropertyCalendarBotMeetingMetadata meetingMetadata) {
         this.meetingMetadata = meetingMetadata;
         return this;
@@ -422,6 +447,7 @@ public class CalendarBot {
             Utils.enhancedDeepEquals(this.eventId, other.eventId) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.joinAt, other.joinAt) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.meetingMetadata, other.meetingMetadata) &&
             Utils.enhancedDeepEquals(this.meetingUrl, other.meetingUrl) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -440,10 +466,10 @@ public class CalendarBot {
         return Utils.enhancedHash(
             automaticLeave, createdAt, endedAt,
             eventId, id, joinAt,
-            meetingMetadata, meetingUrl, name,
-            participants, raw, recordingConfig,
-            recordingId, startedAt, status,
-            statusChanges, updatedAt);
+            mapped, meetingMetadata, meetingUrl,
+            name, participants, raw,
+            recordingConfig, recordingId, startedAt,
+            status, statusChanges, updatedAt);
     }
     
     @Override
@@ -455,6 +481,7 @@ public class CalendarBot {
                 "eventId", eventId,
                 "id", id,
                 "joinAt", joinAt,
+                "mapped", mapped,
                 "meetingMetadata", meetingMetadata,
                 "meetingUrl", meetingUrl,
                 "name", name,
@@ -482,6 +509,8 @@ public class CalendarBot {
         private String id;
 
         private OffsetDateTime joinAt;
+
+        private CalendarBotMapped mapped;
 
         private PropertyCalendarBotMeetingMetadata meetingMetadata;
 
@@ -548,6 +577,14 @@ public class CalendarBot {
          */
         public Builder joinAt(@Nullable OffsetDateTime joinAt) {
             this.joinAt = joinAt;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CalendarBotMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -628,10 +665,10 @@ public class CalendarBot {
             return new CalendarBot(
                 automaticLeave, createdAt, endedAt,
                 eventId, id, joinAt,
-                meetingMetadata, meetingUrl, name,
-                participants, raw, recordingConfig,
-                recordingId, startedAt, status,
-                statusChanges, updatedAt);
+                mapped, meetingMetadata, meetingUrl,
+                name, participants, raw,
+                recordingConfig, recordingId, startedAt,
+                status, statusChanges, updatedAt);
         }
 
     }

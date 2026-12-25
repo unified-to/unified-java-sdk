@@ -22,3 +22,4 @@ CreateLegalPracticeareaQueryParamFields value = CreateLegalPracticeareaQueryPara
 | `IS_ACTIVE`  | is_active    |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

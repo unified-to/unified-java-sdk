@@ -19,3 +19,4 @@ CreateDatastoreQueryQueryParamFields value = CreateDatastoreQueryQueryParamField
 | `RESPONSE`    | response      |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

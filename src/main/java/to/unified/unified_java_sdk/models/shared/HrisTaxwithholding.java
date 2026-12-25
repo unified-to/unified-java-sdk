@@ -138,6 +138,13 @@ public class HrisTaxwithholding {
     @JsonProperty("jurisdiction_type")
     private JurisdictionType jurisdictionType;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisTaxwithholdingMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -216,6 +223,7 @@ public class HrisTaxwithholding {
             @JsonProperty("is_resident") @Nullable Boolean isResident,
             @JsonProperty("jurisdiction") @Nullable String jurisdiction,
             @JsonProperty("jurisdiction_type") @Nullable JurisdictionType jurisdictionType,
+            @JsonProperty("mapped") @Nullable HrisTaxwithholdingMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("other_deductions_amount") @Nullable Double otherDeductionsAmount,
             @JsonProperty("other_income_amount") @Nullable Double otherIncomeAmount,
@@ -242,6 +250,7 @@ public class HrisTaxwithholding {
         this.isResident = isResident;
         this.jurisdiction = jurisdiction;
         this.jurisdictionType = jurisdictionType;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.otherDeductionsAmount = otherDeductionsAmount;
         this.otherIncomeAmount = otherIncomeAmount;
@@ -262,7 +271,7 @@ public class HrisTaxwithholding {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -373,6 +382,13 @@ public class HrisTaxwithholding {
 
     public Optional<JurisdictionType> jurisdictionType() {
         return Optional.ofNullable(this.jurisdictionType);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisTaxwithholdingMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -581,6 +597,15 @@ public class HrisTaxwithholding {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisTaxwithholding withMapped(@Nullable HrisTaxwithholdingMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisTaxwithholding withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -683,6 +708,7 @@ public class HrisTaxwithholding {
             Utils.enhancedDeepEquals(this.isResident, other.isResident) &&
             Utils.enhancedDeepEquals(this.jurisdiction, other.jurisdiction) &&
             Utils.enhancedDeepEquals(this.jurisdictionType, other.jurisdictionType) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.otherDeductionsAmount, other.otherDeductionsAmount) &&
             Utils.enhancedDeepEquals(this.otherIncomeAmount, other.otherIncomeAmount) &&
@@ -702,10 +728,10 @@ public class HrisTaxwithholding {
             effectiveAt, extraWithholdingAmount, extraWithholdingPercent,
             filingStatus, form, hasMultipleJobs,
             id, isExempt, isResident,
-            jurisdiction, jurisdictionType, metadata,
-            otherDeductionsAmount, otherIncomeAmount, overrideAmount,
-            overrideType, raw, taxCode,
-            updatedAt, userId);
+            jurisdiction, jurisdictionType, mapped,
+            metadata, otherDeductionsAmount, otherIncomeAmount,
+            overrideAmount, overrideType, raw,
+            taxCode, updatedAt, userId);
     }
     
     @Override
@@ -728,6 +754,7 @@ public class HrisTaxwithholding {
                 "isResident", isResident,
                 "jurisdiction", jurisdiction,
                 "jurisdictionType", jurisdictionType,
+                "mapped", mapped,
                 "metadata", metadata,
                 "otherDeductionsAmount", otherDeductionsAmount,
                 "otherIncomeAmount", otherIncomeAmount,
@@ -775,6 +802,8 @@ public class HrisTaxwithholding {
         private String jurisdiction;
 
         private JurisdictionType jurisdictionType;
+
+        private HrisTaxwithholdingMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -925,6 +954,14 @@ public class HrisTaxwithholding {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisTaxwithholdingMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<HrisMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -998,10 +1035,10 @@ public class HrisTaxwithholding {
                 effectiveAt, extraWithholdingAmount, extraWithholdingPercent,
                 filingStatus, form, hasMultipleJobs,
                 id, isExempt, isResident,
-                jurisdiction, jurisdictionType, metadata,
-                otherDeductionsAmount, otherIncomeAmount, overrideAmount,
-                overrideType, raw, taxCode,
-                updatedAt, userId);
+                jurisdiction, jurisdictionType, mapped,
+                metadata, otherDeductionsAmount, otherIncomeAmount,
+                overrideAmount, overrideType, raw,
+                taxCode, updatedAt, userId);
         }
 
     }

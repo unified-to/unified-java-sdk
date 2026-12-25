@@ -49,6 +49,13 @@ public class LegalPracticearea {
     private Boolean isActive;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private LegalPracticeareaMapped mapped;
+
+    /**
      * custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -89,6 +96,7 @@ public class LegalPracticearea {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable LegalPracticeareaMapped mapped,
             @JsonProperty("metadata") @Nullable List<LegalMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -98,6 +106,7 @@ public class LegalPracticearea {
         this.createdAt = createdAt;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -108,7 +117,8 @@ public class LegalPracticearea {
     public LegalPracticearea() {
         this(null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -137,6 +147,13 @@ public class LegalPracticearea {
      */
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<LegalPracticeareaMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -216,6 +233,15 @@ public class LegalPracticearea {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public LegalPracticearea withMapped(@Nullable LegalPracticeareaMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * custom field values
      */
     public LegalPracticearea withMetadata(@Nullable List<LegalMetadata> metadata) {
@@ -274,6 +300,7 @@ public class LegalPracticearea {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -285,8 +312,9 @@ public class LegalPracticearea {
     public int hashCode() {
         return Utils.enhancedHash(
             code, createdAt, id,
-            isActive, metadata, name,
-            raw, type, updatedAt);
+            isActive, mapped, metadata,
+            name, raw, type,
+            updatedAt);
     }
     
     @Override
@@ -296,6 +324,7 @@ public class LegalPracticearea {
                 "createdAt", createdAt,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -313,6 +342,8 @@ public class LegalPracticearea {
         private String id;
 
         private Boolean isActive;
+
+        private LegalPracticeareaMapped mapped;
 
         private List<LegalMetadata> metadata;
 
@@ -361,6 +392,14 @@ public class LegalPracticearea {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable LegalPracticeareaMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * custom field values
          */
         public Builder metadata(@Nullable List<LegalMetadata> metadata) {
@@ -403,8 +442,9 @@ public class LegalPracticearea {
         public LegalPracticearea build() {
             return new LegalPracticearea(
                 code, createdAt, id,
-                isActive, metadata, name,
-                raw, type, updatedAt);
+                isActive, mapped, metadata,
+                name, raw, type,
+                updatedAt);
         }
 
     }

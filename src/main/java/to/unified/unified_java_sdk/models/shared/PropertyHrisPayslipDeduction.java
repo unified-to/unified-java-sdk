@@ -109,6 +109,13 @@ public class PropertyHrisPayslipDeduction {
     private String loanIdentifier;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyHrisPayslipDeductionMapped mapped;
+
+    /**
      * annual maximum employee amount (always money)
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -178,6 +185,7 @@ public class PropertyHrisPayslipDeduction {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("loan_identifier") @Nullable String loanIdentifier,
+            @JsonProperty("mapped") @Nullable PropertyHrisPayslipDeductionMapped mapped,
             @JsonProperty("max_amount") @Nullable Double maxAmount,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
@@ -200,6 +208,7 @@ public class PropertyHrisPayslipDeduction {
         this.id = id;
         this.isActive = isActive;
         this.loanIdentifier = loanIdentifier;
+        this.mapped = mapped;
         this.maxAmount = maxAmount;
         this.metadata = metadata;
         this.notes = notes;
@@ -219,7 +228,7 @@ public class PropertyHrisPayslipDeduction {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -299,6 +308,13 @@ public class PropertyHrisPayslipDeduction {
      */
     public Optional<String> loanIdentifier() {
         return Optional.ofNullable(this.loanIdentifier);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyHrisPayslipDeductionMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -463,6 +479,15 @@ public class PropertyHrisPayslipDeduction {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyHrisPayslipDeduction withMapped(@Nullable PropertyHrisPayslipDeductionMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * annual maximum employee amount (always money)
      */
     public PropertyHrisPayslipDeduction withMaxAmount(@Nullable Double maxAmount) {
@@ -554,6 +579,7 @@ public class PropertyHrisPayslipDeduction {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.loanIdentifier, other.loanIdentifier) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maxAmount, other.maxAmount) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -572,10 +598,10 @@ public class PropertyHrisPayslipDeduction {
             coverageLevel, createdAt, employerAmount,
             employerType, endAt, frequency,
             garnishmentType, id, isActive,
-            loanIdentifier, maxAmount, metadata,
-            notes, paycodeId, raw,
-            startAt, type, updatedAt,
-            userId);
+            loanIdentifier, mapped, maxAmount,
+            metadata, notes, paycodeId,
+            raw, startAt, type,
+            updatedAt, userId);
     }
     
     @Override
@@ -594,6 +620,7 @@ public class PropertyHrisPayslipDeduction {
                 "id", id,
                 "isActive", isActive,
                 "loanIdentifier", loanIdentifier,
+                "mapped", mapped,
                 "maxAmount", maxAmount,
                 "metadata", metadata,
                 "notes", notes,
@@ -633,6 +660,8 @@ public class PropertyHrisPayslipDeduction {
         private Boolean isActive;
 
         private String loanIdentifier;
+
+        private PropertyHrisPayslipDeductionMapped mapped;
 
         private Double maxAmount;
 
@@ -749,6 +778,14 @@ public class PropertyHrisPayslipDeduction {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyHrisPayslipDeductionMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * annual maximum employee amount (always money)
          */
         public Builder maxAmount(@Nullable Double maxAmount) {
@@ -814,10 +851,10 @@ public class PropertyHrisPayslipDeduction {
                 coverageLevel, createdAt, employerAmount,
                 employerType, endAt, frequency,
                 garnishmentType, id, isActive,
-                loanIdentifier, maxAmount, metadata,
-                notes, paycodeId, raw,
-                startAt, type, updatedAt,
-                userId);
+                loanIdentifier, mapped, maxAmount,
+                metadata, notes, paycodeId,
+                raw, startAt, type,
+                updatedAt, userId);
         }
 
     }

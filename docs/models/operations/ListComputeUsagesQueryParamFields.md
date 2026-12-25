@@ -26,3 +26,4 @@ ListComputeUsagesQueryParamFields value = ListComputeUsagesQueryParamFields.ID;
 | `CURRENCY`    | currency      |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

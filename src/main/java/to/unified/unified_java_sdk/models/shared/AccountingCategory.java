@@ -49,6 +49,13 @@ public class AccountingCategory {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingCategoryMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -95,6 +102,7 @@ public class AccountingCategory {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable AccountingCategoryMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -107,6 +115,7 @@ public class AccountingCategory {
         this.description = description;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.organizationId = organizationId;
@@ -120,7 +129,8 @@ public class AccountingCategory {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -147,6 +157,13 @@ public class AccountingCategory {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingCategoryMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -224,6 +241,15 @@ public class AccountingCategory {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingCategory withMapped(@Nullable AccountingCategoryMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingCategory withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -287,6 +313,7 @@ public class AccountingCategory {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -300,9 +327,10 @@ public class AccountingCategory {
     public int hashCode() {
         return Utils.enhancedHash(
             code, createdAt, description,
-            id, isActive, metadata,
-            name, organizationId, parentId,
-            raw, type, updatedAt);
+            id, isActive, mapped,
+            metadata, name, organizationId,
+            parentId, raw, type,
+            updatedAt);
     }
     
     @Override
@@ -313,6 +341,7 @@ public class AccountingCategory {
                 "description", description,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "organizationId", organizationId,
@@ -334,6 +363,8 @@ public class AccountingCategory {
         private String id;
 
         private Boolean isActive;
+
+        private AccountingCategoryMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -384,6 +415,14 @@ public class AccountingCategory {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingCategoryMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -428,9 +467,10 @@ public class AccountingCategory {
         public AccountingCategory build() {
             return new AccountingCategory(
                 code, createdAt, description,
-                id, isActive, metadata,
-                name, organizationId, parentId,
-                raw, type, updatedAt);
+                id, isActive, mapped,
+                metadata, name, organizationId,
+                parentId, raw, type,
+                updatedAt);
         }
 
     }

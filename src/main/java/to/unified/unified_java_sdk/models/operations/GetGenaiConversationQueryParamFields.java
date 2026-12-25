@@ -18,7 +18,8 @@ public enum GetGenaiConversationQueryParamFields {
     AGENT_ID("agent_id"),
     TOKENS_USED("tokens_used"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

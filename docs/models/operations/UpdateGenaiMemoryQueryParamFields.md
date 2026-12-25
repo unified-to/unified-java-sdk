@@ -24,3 +24,4 @@ UpdateGenaiMemoryQueryParamFields value = UpdateGenaiMemoryQueryParamFields.ID;
 | `DESCRIPTION`     | description       |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

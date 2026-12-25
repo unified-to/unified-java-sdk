@@ -27,7 +27,8 @@ public enum ListHealthcareCoveragesQueryParamFields {
     END_AT("end_at"),
     IDENTIFIERS("identifiers"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

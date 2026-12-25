@@ -20,3 +20,4 @@ ListGenaiSkillsQueryParamFields value = ListGenaiSkillsQueryParamFields.ID;
 | `DESCRIPTION` | description   |
 | `VERSION`     | version       |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

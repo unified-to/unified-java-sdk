@@ -19,7 +19,8 @@ public enum GetKmsCommentQueryParamFields {
     PAGE_ID("page_id"),
     PARENT_ID("parent_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

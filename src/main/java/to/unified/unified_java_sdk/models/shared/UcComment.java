@@ -40,6 +40,13 @@ public class UcComment {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private UcCommentMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -70,6 +77,7 @@ public class UcComment {
             @JsonProperty("content") @Nullable String content,
             @JsonProperty("created_at") @Nullable String createdAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable UcCommentMapped mapped,
             @JsonProperty("metadata") @Nullable List<UcMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("updated_at") @Nullable String updatedAt,
@@ -78,6 +86,7 @@ public class UcComment {
         this.content = content;
         this.createdAt = createdAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.updatedAt = updatedAt;
@@ -87,7 +96,7 @@ public class UcComment {
     public UcComment() {
         this(null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<String> callId() {
@@ -107,6 +116,13 @@ public class UcComment {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<UcCommentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<UcMetadata>> metadata() {
@@ -163,6 +179,15 @@ public class UcComment {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public UcComment withMapped(@Nullable UcCommentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public UcComment withMetadata(@Nullable List<UcMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -207,6 +232,7 @@ public class UcComment {
             Utils.enhancedDeepEquals(this.content, other.content) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt) &&
@@ -217,8 +243,8 @@ public class UcComment {
     public int hashCode() {
         return Utils.enhancedHash(
             callId, content, createdAt,
-            id, metadata, raw,
-            updatedAt, userId);
+            id, mapped, metadata,
+            raw, updatedAt, userId);
     }
     
     @Override
@@ -228,6 +254,7 @@ public class UcComment {
                 "content", content,
                 "createdAt", createdAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "updatedAt", updatedAt,
@@ -244,6 +271,8 @@ public class UcComment {
         private String createdAt;
 
         private String id;
+
+        private UcCommentMapped mapped;
 
         private List<UcMetadata> metadata;
 
@@ -280,6 +309,14 @@ public class UcComment {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable UcCommentMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<UcMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -309,8 +346,8 @@ public class UcComment {
         public UcComment build() {
             return new UcComment(
                 callId, content, createdAt,
-                id, metadata, raw,
-                updatedAt, userId);
+                id, mapped, metadata,
+                raw, updatedAt, userId);
         }
 
     }

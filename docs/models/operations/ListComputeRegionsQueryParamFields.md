@@ -22,3 +22,4 @@ ListComputeRegionsQueryParamFields value = ListComputeRegionsQueryParamFields.ID
 | `GPU_MODELS` | gpu_models   |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

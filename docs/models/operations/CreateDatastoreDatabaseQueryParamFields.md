@@ -24,3 +24,4 @@ CreateDatastoreDatabaseQueryParamFields value = CreateDatastoreDatabaseQueryPara
 | `REGION`      | region        |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

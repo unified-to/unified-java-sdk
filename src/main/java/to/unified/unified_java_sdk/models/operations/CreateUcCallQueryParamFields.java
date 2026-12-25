@@ -24,6 +24,7 @@ public enum CreateUcCallQueryParamFields {
     TYPE("type"),
     METADATA("metadata"),
     RAW("raw"),
+    MAPPED("mapped"),
     CONVERSATION_IDENTIFIER("conversation_identifier"),
     STATUS("status"),
     ANSWER_AT("answer_at"),

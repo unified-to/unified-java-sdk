@@ -96,6 +96,13 @@ public class DmsOpcode {
     @JsonProperty("make")
     private String make;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private DmsOpcodeMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -168,6 +175,7 @@ public class DmsOpcode {
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("labor_rate_amount") @Nullable Double laborRateAmount,
             @JsonProperty("make") @Nullable String make,
+            @JsonProperty("mapped") @Nullable DmsOpcodeMapped mapped,
             @JsonProperty("metadata") @Nullable List<DmsMetadata> metadata,
             @JsonProperty("oem_code") @Nullable String oemCode,
             @JsonProperty("parts") @Nullable List<DmsPartline> parts,
@@ -188,6 +196,7 @@ public class DmsOpcode {
         this.isActive = isActive;
         this.laborRateAmount = laborRateAmount;
         this.make = make;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.oemCode = oemCode;
         this.parts = parts;
@@ -206,7 +215,7 @@ public class DmsOpcode {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -275,6 +284,13 @@ public class DmsOpcode {
      */
     public Optional<String> make() {
         return Optional.ofNullable(this.make);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<DmsOpcodeMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<DmsMetadata>> metadata() {
@@ -429,6 +445,15 @@ public class DmsOpcode {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public DmsOpcode withMapped(@Nullable DmsOpcodeMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public DmsOpcode withMetadata(@Nullable List<DmsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -525,6 +550,7 @@ public class DmsOpcode {
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.laborRateAmount, other.laborRateAmount) &&
             Utils.enhancedDeepEquals(this.make, other.make) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.oemCode, other.oemCode) &&
             Utils.enhancedDeepEquals(this.parts, other.parts) &&
@@ -542,10 +568,10 @@ public class DmsOpcode {
             category, code, createdAt,
             currency, description, estimatedHours,
             flatRateHours, id, isActive,
-            laborRateAmount, make, metadata,
-            oemCode, parts, payType,
-            priceAmount, raw, skillCode,
-            type, updatedAt);
+            laborRateAmount, make, mapped,
+            metadata, oemCode, parts,
+            payType, priceAmount, raw,
+            skillCode, type, updatedAt);
     }
     
     @Override
@@ -562,6 +588,7 @@ public class DmsOpcode {
                 "isActive", isActive,
                 "laborRateAmount", laborRateAmount,
                 "make", make,
+                "mapped", mapped,
                 "metadata", metadata,
                 "oemCode", oemCode,
                 "parts", parts,
@@ -597,6 +624,8 @@ public class DmsOpcode {
         private Double laborRateAmount;
 
         private String make;
+
+        private DmsOpcodeMapped mapped;
 
         private List<DmsMetadata> metadata;
 
@@ -699,6 +728,14 @@ public class DmsOpcode {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable DmsOpcodeMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<DmsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -770,10 +807,10 @@ public class DmsOpcode {
                 category, code, createdAt,
                 currency, description, estimatedHours,
                 flatRateHours, id, isActive,
-                laborRateAmount, make, metadata,
-                oemCode, parts, payType,
-                priceAmount, raw, skillCode,
-                type, updatedAt);
+                laborRateAmount, make, mapped,
+                metadata, oemCode, parts,
+                payType, priceAmount, raw,
+                skillCode, type, updatedAt);
         }
 
     }

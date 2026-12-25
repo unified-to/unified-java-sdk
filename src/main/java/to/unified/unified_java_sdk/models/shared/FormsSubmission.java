@@ -40,6 +40,13 @@ public class FormsSubmission {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private FormsSubmissionMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -73,6 +80,7 @@ public class FormsSubmission {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("form_id") @Nonnull String formId,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable FormsSubmissionMapped mapped,
             @JsonProperty("metadata") @Nullable List<FormsMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("respondent_email") @Nullable String respondentEmail,
@@ -84,6 +92,7 @@ public class FormsSubmission {
         this.formId = Optional.ofNullable(formId)
             .orElseThrow(() -> new IllegalArgumentException("formId cannot be null"));
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.respondentEmail = respondentEmail;
@@ -96,7 +105,8 @@ public class FormsSubmission {
             @Nonnull String formId) {
         this(answers, null, formId,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public List<FormAnswer> answers() {
@@ -116,6 +126,13 @@ public class FormsSubmission {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<FormsSubmissionMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<FormsMetadata>> metadata() {
@@ -173,6 +190,15 @@ public class FormsSubmission {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public FormsSubmission withMapped(@Nullable FormsSubmissionMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public FormsSubmission withMetadata(@Nullable List<FormsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -220,6 +246,7 @@ public class FormsSubmission {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.formId, other.formId) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.respondentEmail, other.respondentEmail) &&
@@ -231,8 +258,9 @@ public class FormsSubmission {
     public int hashCode() {
         return Utils.enhancedHash(
             answers, createdAt, formId,
-            id, metadata, raw,
-            respondentEmail, respondentName, updatedAt);
+            id, mapped, metadata,
+            raw, respondentEmail, respondentName,
+            updatedAt);
     }
     
     @Override
@@ -242,6 +270,7 @@ public class FormsSubmission {
                 "createdAt", createdAt,
                 "formId", formId,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "respondentEmail", respondentEmail,
@@ -259,6 +288,8 @@ public class FormsSubmission {
         private String formId;
 
         private String id;
+
+        private FormsSubmissionMapped mapped;
 
         private List<FormsMetadata> metadata;
 
@@ -297,6 +328,14 @@ public class FormsSubmission {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable FormsSubmissionMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<FormsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -328,8 +367,9 @@ public class FormsSubmission {
         public FormsSubmission build() {
             return new FormsSubmission(
                 answers, createdAt, formId,
-                id, metadata, raw,
-                respondentEmail, respondentName, updatedAt);
+                id, mapped, metadata,
+                raw, respondentEmail, respondentName,
+                updatedAt);
         }
 
     }

@@ -41,3 +41,4 @@ PatchQmsInspectionQueryParamFields value = PatchQmsInspectionQueryParamFields.ID
 | `URL`                | url                  |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

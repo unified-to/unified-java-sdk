@@ -24,3 +24,4 @@ ListPrintingTemplatesQueryParamFields value = ListPrintingTemplatesQueryParamFie
 | `PLACEMENTS`          | placements            |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

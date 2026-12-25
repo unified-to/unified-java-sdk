@@ -34,3 +34,4 @@ ListHealthcareObservationsQueryParamFields value = ListHealthcareObservationsQue
 | `NOTES`           | notes             |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

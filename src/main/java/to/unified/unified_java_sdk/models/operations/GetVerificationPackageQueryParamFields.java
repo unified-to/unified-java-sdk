@@ -28,7 +28,8 @@ public enum GetVerificationPackageQueryParamFields {
     INFO_URL("info_url"),
     VALID_REGIONS("valid_regions"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

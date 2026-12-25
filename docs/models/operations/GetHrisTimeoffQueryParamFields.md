@@ -33,3 +33,4 @@ GetHrisTimeoffQueryParamFields value = GetHrisTimeoffQueryParamFields.ID;
 | `ATTACHMENTS`      | attachments        |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

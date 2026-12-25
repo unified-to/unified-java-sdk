@@ -27,3 +27,4 @@ GetPaymentRefundQueryParamFields value = GetPaymentRefundQueryParamFields.ID;
 | `TENDER_TYPE`  | tender_type    |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

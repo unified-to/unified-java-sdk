@@ -28,7 +28,8 @@ public enum GetSocialProfileQueryParamFields {
     METRICS("metrics"),
     PLATFORM("platform"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

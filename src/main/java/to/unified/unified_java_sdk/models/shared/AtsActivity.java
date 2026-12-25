@@ -95,6 +95,13 @@ public class AtsActivity {
     @JsonProperty("job_id")
     private String jobId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AtsActivityMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -154,6 +161,7 @@ public class AtsActivity {
             @JsonProperty("interview_id") @Nullable String interviewId,
             @JsonProperty("is_private") @Nullable Boolean isPrivate,
             @JsonProperty("job_id") @Nullable String jobId,
+            @JsonProperty("mapped") @Nullable AtsActivityMapped mapped,
             @JsonProperty("metadata") @Nullable List<AtsMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("sub_type") @Nullable String subType,
@@ -175,6 +183,7 @@ public class AtsActivity {
         this.interviewId = interviewId;
         this.isPrivate = isPrivate;
         this.jobId = jobId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.subType = subType;
@@ -192,7 +201,8 @@ public class AtsActivity {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<String> applicationId() {
@@ -260,6 +270,13 @@ public class AtsActivity {
 
     public Optional<String> jobId() {
         return Optional.ofNullable(this.jobId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AtsActivityMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AtsMetadata>> metadata() {
@@ -398,6 +415,15 @@ public class AtsActivity {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AtsActivity withMapped(@Nullable AtsActivityMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AtsActivity withMetadata(@Nullable List<AtsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -475,6 +501,7 @@ public class AtsActivity {
             Utils.enhancedDeepEquals(this.interviewId, other.interviewId) &&
             Utils.enhancedDeepEquals(this.isPrivate, other.isPrivate) &&
             Utils.enhancedDeepEquals(this.jobId, other.jobId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.subType, other.subType) &&
@@ -492,9 +519,10 @@ public class AtsActivity {
             cc, companyId, createdAt,
             description, documentIds, from,
             id, interviewId, isPrivate,
-            jobId, metadata, raw,
-            subType, title, to,
-            type, updatedAt, userIds);
+            jobId, mapped, metadata,
+            raw, subType, title,
+            to, type, updatedAt,
+            userIds);
     }
     
     @Override
@@ -513,6 +541,7 @@ public class AtsActivity {
                 "interviewId", interviewId,
                 "isPrivate", isPrivate,
                 "jobId", jobId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "subType", subType,
@@ -551,6 +580,8 @@ public class AtsActivity {
         private Boolean isPrivate;
 
         private String jobId;
+
+        private AtsActivityMapped mapped;
 
         private List<AtsMetadata> metadata;
 
@@ -652,6 +683,14 @@ public class AtsActivity {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AtsActivityMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AtsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -704,9 +743,10 @@ public class AtsActivity {
                 cc, companyId, createdAt,
                 description, documentIds, from,
                 id, interviewId, isPrivate,
-                jobId, metadata, raw,
-                subType, title, to,
-                type, updatedAt, userIds);
+                jobId, mapped, metadata,
+                raw, subType, title,
+                to, type, updatedAt,
+                userIds);
         }
 
     }

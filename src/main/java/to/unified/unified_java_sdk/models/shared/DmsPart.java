@@ -104,6 +104,13 @@ public class DmsPart {
     private String manufacturerCode;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private DmsPartMapped mapped;
+
+    /**
      * Maximum stocking level
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -209,6 +216,7 @@ public class DmsPart {
             @JsonProperty("last_sold_at") @Nullable OffsetDateTime lastSoldAt,
             @JsonProperty("list_price_amount") @Nullable Double listPriceAmount,
             @JsonProperty("manufacturer_code") @Nullable String manufacturerCode,
+            @JsonProperty("mapped") @Nullable DmsPartMapped mapped,
             @JsonProperty("max_stock_quantity") @Nullable Double maxStockQuantity,
             @JsonProperty("metadata") @Nullable List<DmsMetadata> metadata,
             @JsonProperty("min_stock_quantity") @Nullable Double minStockQuantity,
@@ -235,6 +243,7 @@ public class DmsPart {
         this.lastSoldAt = lastSoldAt;
         this.listPriceAmount = listPriceAmount;
         this.manufacturerCode = manufacturerCode;
+        this.mapped = mapped;
         this.maxStockQuantity = maxStockQuantity;
         this.metadata = metadata;
         this.minStockQuantity = minStockQuantity;
@@ -260,7 +269,7 @@ public class DmsPart {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -336,6 +345,13 @@ public class DmsPart {
      */
     public Optional<String> manufacturerCode() {
         return Optional.ofNullable(this.manufacturerCode);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<DmsPartMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -532,6 +548,15 @@ public class DmsPart {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public DmsPart withMapped(@Nullable DmsPartMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Maximum stocking level
      */
     public DmsPart withMaxStockQuantity(@Nullable Double maxStockQuantity) {
@@ -670,6 +695,7 @@ public class DmsPart {
             Utils.enhancedDeepEquals(this.lastSoldAt, other.lastSoldAt) &&
             Utils.enhancedDeepEquals(this.listPriceAmount, other.listPriceAmount) &&
             Utils.enhancedDeepEquals(this.manufacturerCode, other.manufacturerCode) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maxStockQuantity, other.maxStockQuantity) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.minStockQuantity, other.minStockQuantity) &&
@@ -693,11 +719,11 @@ public class DmsPart {
             createdAt, currency, description,
             id, isActive, lastReceivedAt,
             lastSoldAt, listPriceAmount, manufacturerCode,
-            maxStockQuantity, metadata, minStockQuantity,
-            packQuantity, partNumber, quantityAvailable,
-            quantityOnHand, quantityOnOrder, raw,
-            sourceCode, supersededByPartNumber, supplierCode,
-            tradePriceAmount, updatedAt);
+            mapped, maxStockQuantity, metadata,
+            minStockQuantity, packQuantity, partNumber,
+            quantityAvailable, quantityOnHand, quantityOnOrder,
+            raw, sourceCode, supersededByPartNumber,
+            supplierCode, tradePriceAmount, updatedAt);
     }
     
     @Override
@@ -715,6 +741,7 @@ public class DmsPart {
                 "lastSoldAt", lastSoldAt,
                 "listPriceAmount", listPriceAmount,
                 "manufacturerCode", manufacturerCode,
+                "mapped", mapped,
                 "maxStockQuantity", maxStockQuantity,
                 "metadata", metadata,
                 "minStockQuantity", minStockQuantity,
@@ -757,6 +784,8 @@ public class DmsPart {
         private Double listPriceAmount;
 
         private String manufacturerCode;
+
+        private DmsPartMapped mapped;
 
         private Double maxStockQuantity;
 
@@ -878,6 +907,14 @@ public class DmsPart {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable DmsPartMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * Maximum stocking level
          */
         public Builder maxStockQuantity(@Nullable Double maxStockQuantity) {
@@ -986,11 +1023,11 @@ public class DmsPart {
                 createdAt, currency, description,
                 id, isActive, lastReceivedAt,
                 lastSoldAt, listPriceAmount, manufacturerCode,
-                maxStockQuantity, metadata, minStockQuantity,
-                packQuantity, partNumber, quantityAvailable,
-                quantityOnHand, quantityOnOrder, raw,
-                sourceCode, supersededByPartNumber, supplierCode,
-                tradePriceAmount, updatedAt);
+                mapped, maxStockQuantity, metadata,
+                minStockQuantity, packQuantity, partNumber,
+                quantityAvailable, quantityOnHand, quantityOnOrder,
+                raw, sourceCode, supersededByPartNumber,
+                supplierCode, tradePriceAmount, updatedAt);
         }
 
     }

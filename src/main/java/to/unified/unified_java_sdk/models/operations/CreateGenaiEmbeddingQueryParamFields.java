@@ -18,6 +18,7 @@ public enum CreateGenaiEmbeddingQueryParamFields {
     EMBEDDINGS("embeddings"),
     TOKENS_USED("tokens_used"),
     RAW("raw"),
+    MAPPED("mapped"),
     ID("id");
 
     @JsonValue

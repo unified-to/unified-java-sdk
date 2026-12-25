@@ -110,6 +110,13 @@ public class AccountingContact {
     @JsonProperty("last_name")
     private String lastName;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingContactMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -219,6 +226,7 @@ public class AccountingContact {
             @JsonProperty("is_customer") @Nullable Boolean isCustomer,
             @JsonProperty("is_supplier") @Nullable Boolean isSupplier,
             @JsonProperty("last_name") @Nullable String lastName,
+            @JsonProperty("mapped") @Nullable AccountingContactMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("notes") @Nullable String notes,
@@ -251,6 +259,7 @@ public class AccountingContact {
         this.isCustomer = isCustomer;
         this.isSupplier = isSupplier;
         this.lastName = lastName;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.notes = notes;
@@ -280,7 +289,7 @@ public class AccountingContact {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -358,6 +367,13 @@ public class AccountingContact {
 
     public Optional<String> lastName() {
         return Optional.ofNullable(this.lastName);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingContactMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -553,6 +569,15 @@ public class AccountingContact {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingContact withMapped(@Nullable AccountingContactMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingContact withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -691,6 +716,7 @@ public class AccountingContact {
             Utils.enhancedDeepEquals(this.isCustomer, other.isCustomer) &&
             Utils.enhancedDeepEquals(this.isSupplier, other.isSupplier) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -717,12 +743,12 @@ public class AccountingContact {
             currency, emails, firstName,
             id, identification, isActive,
             isCustomer, isSupplier, lastName,
-            metadata, name, notes,
-            organizationId, paymentMethods, paymentTerms,
-            paymenttermId, portalUrl, raw,
-            registrationNumber, shippingAddress, taxExemption,
-            taxNumber, telephones, updatedAt,
-            website);
+            mapped, metadata, name,
+            notes, organizationId, paymentMethods,
+            paymentTerms, paymenttermId, portalUrl,
+            raw, registrationNumber, shippingAddress,
+            taxExemption, taxNumber, telephones,
+            updatedAt, website);
     }
     
     @Override
@@ -743,6 +769,7 @@ public class AccountingContact {
                 "isCustomer", isCustomer,
                 "isSupplier", isSupplier,
                 "lastName", lastName,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "notes", notes,
@@ -793,6 +820,8 @@ public class AccountingContact {
         private Boolean isSupplier;
 
         private String lastName;
+
+        private AccountingContactMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -922,6 +951,14 @@ public class AccountingContact {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingContactMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1026,12 +1063,12 @@ public class AccountingContact {
                 currency, emails, firstName,
                 id, identification, isActive,
                 isCustomer, isSupplier, lastName,
-                metadata, name, notes,
-                organizationId, paymentMethods, paymentTerms,
-                paymenttermId, portalUrl, raw,
-                registrationNumber, shippingAddress, taxExemption,
-                taxNumber, telephones, updatedAt,
-                website);
+                mapped, metadata, name,
+                notes, organizationId, paymentMethods,
+                paymentTerms, paymenttermId, portalUrl,
+                raw, registrationNumber, shippingAddress,
+                taxExemption, taxNumber, telephones,
+                updatedAt, website);
         }
 
 

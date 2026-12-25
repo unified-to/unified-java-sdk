@@ -44,6 +44,13 @@ public class AdsTarget {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AdsTargetMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -78,6 +85,7 @@ public class AdsTarget {
             @JsonProperty("audience_count_min") @Nullable Double audienceCountMin,
             @JsonProperty("id") @Nonnull String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable AdsTargetMapped mapped,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -88,6 +96,7 @@ public class AdsTarget {
         this.id = Optional.ofNullable(id)
             .orElseThrow(() -> new IllegalArgumentException("id cannot be null"));
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.parentId = parentId;
@@ -99,7 +108,8 @@ public class AdsTarget {
             @Nonnull String id) {
         this(null, null, id,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<Double> audienceCountMax() {
@@ -116,6 +126,13 @@ public class AdsTarget {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AdsTargetMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -171,6 +188,15 @@ public class AdsTarget {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AdsTarget withMapped(@Nullable AdsTargetMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AdsTarget withMetadata(@Nullable List<AdsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -219,6 +245,7 @@ public class AdsTarget {
             Utils.enhancedDeepEquals(this.audienceCountMin, other.audienceCountMin) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -230,8 +257,9 @@ public class AdsTarget {
     public int hashCode() {
         return Utils.enhancedHash(
             audienceCountMax, audienceCountMin, id,
-            isActive, metadata, name,
-            parentId, raw, type);
+            isActive, mapped, metadata,
+            name, parentId, raw,
+            type);
     }
     
     @Override
@@ -241,6 +269,7 @@ public class AdsTarget {
                 "audienceCountMin", audienceCountMin,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "parentId", parentId,
@@ -258,6 +287,8 @@ public class AdsTarget {
         private String id;
 
         private Boolean isActive;
+
+        private AdsTargetMapped mapped;
 
         private List<AdsMetadata> metadata;
 
@@ -293,6 +324,14 @@ public class AdsTarget {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AdsTargetMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AdsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -325,8 +364,9 @@ public class AdsTarget {
         public AdsTarget build() {
             return new AdsTarget(
                 audienceCountMax, audienceCountMin, id,
-                isActive, metadata, name,
-                parentId, raw, type);
+                isActive, mapped, metadata,
+                name, parentId, raw,
+                type);
         }
 
     }

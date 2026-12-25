@@ -20,7 +20,8 @@ public enum ListAffiliatePartnersQueryParamFields {
     HAS_COLLABORATED("has_collaborated"),
     METRICS("metrics"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

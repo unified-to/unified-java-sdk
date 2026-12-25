@@ -18,7 +18,8 @@ public enum PatchCrmPipelineQueryParamFields {
     DISPLAY_ORDER("display_order"),
     STAGES("stages"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

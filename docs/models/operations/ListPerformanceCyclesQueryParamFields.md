@@ -25,3 +25,4 @@ ListPerformanceCyclesQueryParamFields value = ListPerformanceCyclesQueryParamFie
 | `DUE_AT`      | due_at        |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

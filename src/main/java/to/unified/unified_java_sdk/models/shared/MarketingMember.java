@@ -76,6 +76,13 @@ public class MarketingMember {
     @JsonProperty("list_ids")
     private List<String> listIds;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private MarketingMemberMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -124,6 +131,7 @@ public class MarketingMember {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("last_name") @Nullable String lastName,
             @JsonProperty("list_ids") @Nullable List<String> listIds,
+            @JsonProperty("mapped") @Nullable MarketingMemberMapped mapped,
             @JsonProperty("metadata") @Nullable List<MarketingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -138,6 +146,7 @@ public class MarketingMember {
         this.id = id;
         this.lastName = lastName;
         this.listIds = listIds;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -151,7 +160,7 @@ public class MarketingMember {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -203,6 +212,13 @@ public class MarketingMember {
      */
     public Optional<List<String>> listIds() {
         return Optional.ofNullable(this.listIds);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<MarketingMemberMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<MarketingMetadata>> metadata() {
@@ -313,6 +329,15 @@ public class MarketingMember {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public MarketingMember withMapped(@Nullable MarketingMemberMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public MarketingMember withMetadata(@Nullable List<MarketingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -379,6 +404,7 @@ public class MarketingMember {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
             Utils.enhancedDeepEquals(this.listIds, other.listIds) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -392,9 +418,9 @@ public class MarketingMember {
         return Utils.enhancedHash(
             unifiedPersonIds, company, createdAt,
             emails, firstName, id,
-            lastName, listIds, metadata,
-            name, raw, status,
-            tags, updatedAt);
+            lastName, listIds, mapped,
+            metadata, name, raw,
+            status, tags, updatedAt);
     }
     
     @Override
@@ -408,6 +434,7 @@ public class MarketingMember {
                 "id", id,
                 "lastName", lastName,
                 "listIds", listIds,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -434,6 +461,8 @@ public class MarketingMember {
         private String lastName;
 
         private List<String> listIds;
+
+        private MarketingMemberMapped mapped;
 
         private List<MarketingMetadata> metadata;
 
@@ -510,6 +539,14 @@ public class MarketingMember {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable MarketingMemberMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<MarketingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -556,9 +593,9 @@ public class MarketingMember {
             return new MarketingMember(
                 unifiedPersonIds, company, createdAt,
                 emails, firstName, id,
-                lastName, listIds, metadata,
-                name, raw, status,
-                tags, updatedAt);
+                lastName, listIds, mapped,
+                metadata, name, raw,
+                status, tags, updatedAt);
         }
 
     }

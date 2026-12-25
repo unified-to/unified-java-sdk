@@ -46,3 +46,4 @@ CreateDmsVehiclesaleQueryParamFields value = CreateDmsVehiclesaleQueryParamField
 | `NOTES`                    | notes                      |
 | `METADATA`                 | metadata                   |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

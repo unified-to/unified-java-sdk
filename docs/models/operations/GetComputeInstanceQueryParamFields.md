@@ -54,3 +54,4 @@ GetComputeInstanceQueryParamFields value = GetComputeInstanceQueryParamFields.ID
 | `TERMINATED_AT`        | terminated_at          |
 | `METADATA`             | metadata               |
 | `RAW`                  | raw                    |
+| `MAPPED`               | mapped                 |

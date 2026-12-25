@@ -28,3 +28,4 @@ CreatePrintingQuoteQueryParamFields value = CreatePrintingQuoteQueryParamFields.
 | `SHIPPING_OPTIONS` | shipping_options   |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

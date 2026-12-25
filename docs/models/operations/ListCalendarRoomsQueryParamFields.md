@@ -23,6 +23,7 @@ ListCalendarRoomsQueryParamFields value = ListCalendarRoomsQueryParamFields.ID;
 | `DESCRIPTION` | description   |
 | `EMAIL`       | email         |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |
 | `CALENDAR_ID` | calendar_id   |
 | `FLOOR`       | floor         |
 | `TIMEZONE`    | timezone      |

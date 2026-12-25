@@ -30,3 +30,4 @@ PatchPropertyPaymentQueryParamFields value = PatchPropertyPaymentQueryParamField
 | `NOTES`        | notes          |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

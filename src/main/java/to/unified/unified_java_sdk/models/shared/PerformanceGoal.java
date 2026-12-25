@@ -63,6 +63,13 @@ public class PerformanceGoal {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PerformanceGoalMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -146,6 +153,7 @@ public class PerformanceGoal {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("due_at") @Nullable OffsetDateTime dueAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable PerformanceGoalMapped mapped,
             @JsonProperty("metadata") @Nullable List<PerformanceMetadata> metadata,
             @JsonProperty("milestones") @Nullable List<PerformanceGoalMilestone> milestones,
             @JsonProperty("name") @Nullable String name,
@@ -165,6 +173,7 @@ public class PerformanceGoal {
         this.description = description;
         this.dueAt = dueAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.milestones = milestones;
         this.name = name;
@@ -186,7 +195,7 @@ public class PerformanceGoal {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<String> companyId() {
@@ -227,6 +236,13 @@ public class PerformanceGoal {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PerformanceGoalMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<PerformanceMetadata>> metadata() {
@@ -357,6 +373,15 @@ public class PerformanceGoal {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PerformanceGoal withMapped(@Nullable PerformanceGoalMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PerformanceGoal withMetadata(@Nullable List<PerformanceMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -467,6 +492,7 @@ public class PerformanceGoal {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.dueAt, other.dueAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.milestones, other.milestones) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -486,11 +512,11 @@ public class PerformanceGoal {
         return Utils.enhancedHash(
             companyId, completedAt, createdAt,
             cycleId, description, dueAt,
-            id, metadata, milestones,
-            name, parentId, progress,
-            raw, startAt, status,
-            type, updatedAt, userIds,
-            weight);
+            id, mapped, metadata,
+            milestones, name, parentId,
+            progress, raw, startAt,
+            status, type, updatedAt,
+            userIds, weight);
     }
     
     @Override
@@ -503,6 +529,7 @@ public class PerformanceGoal {
                 "description", description,
                 "dueAt", dueAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "milestones", milestones,
                 "name", name,
@@ -533,6 +560,8 @@ public class PerformanceGoal {
         private OffsetDateTime dueAt;
 
         private String id;
+
+        private PerformanceGoalMapped mapped;
 
         private List<PerformanceMetadata> metadata;
 
@@ -606,6 +635,14 @@ public class PerformanceGoal {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PerformanceGoalMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -694,11 +731,11 @@ public class PerformanceGoal {
             return new PerformanceGoal(
                 companyId, completedAt, createdAt,
                 cycleId, description, dueAt,
-                id, metadata, milestones,
-                name, parentId, progress,
-                raw, startAt, status,
-                type, updatedAt, userIds,
-                weight);
+                id, mapped, metadata,
+                milestones, name, parentId,
+                progress, raw, startAt,
+                status, type, updatedAt,
+                userIds, weight);
         }
 
     }

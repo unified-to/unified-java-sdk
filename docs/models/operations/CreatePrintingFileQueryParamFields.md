@@ -27,3 +27,4 @@ CreatePrintingFileQueryParamFields value = CreatePrintingFileQueryParamFields.ID
 | `STATUS`      | status        |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

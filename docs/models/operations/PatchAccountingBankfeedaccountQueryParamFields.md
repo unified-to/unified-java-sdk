@@ -30,3 +30,4 @@ PatchAccountingBankfeedaccountQueryParamFields value = PatchAccountingBankfeedac
 | `STATUS`               | status                 |
 | `METADATA`             | metadata               |
 | `RAW`                  | raw                    |
+| `MAPPED`               | mapped                 |

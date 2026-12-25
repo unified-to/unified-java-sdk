@@ -34,3 +34,4 @@ UpdatePropertyLeaseQueryParamFields value = UpdatePropertyLeaseQueryParamFields.
 | `NOTES`             | notes               |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

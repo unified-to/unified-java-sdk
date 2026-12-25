@@ -20,7 +20,8 @@ public enum UpdateTaskProjectQueryParamFields {
     HAS_TASKS("has_tasks"),
     HAS_CHILDREN("has_children"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

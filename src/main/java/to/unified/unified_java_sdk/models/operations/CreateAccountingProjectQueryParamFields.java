@@ -42,7 +42,8 @@ public enum CreateAccountingProjectQueryParamFields {
     LOCATION_ID("location_id"),
     ORGANIZATION_ID("organization_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

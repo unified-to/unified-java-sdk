@@ -26,7 +26,8 @@ public enum PatchPropertyReviewQueryParamFields {
     RESPONDED_AT("responded_at"),
     IS_PUBLIC("is_public"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

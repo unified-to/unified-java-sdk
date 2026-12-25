@@ -54,3 +54,4 @@ PatchDmsRepairorderQueryParamFields value = PatchDmsRepairorderQueryParamFields.
 | `JOBS`                  | jobs                    |
 | `METADATA`              | metadata                |
 | `RAW`                   | raw                     |
+| `MAPPED`                | mapped                  |

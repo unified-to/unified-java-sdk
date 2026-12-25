@@ -17,7 +17,8 @@ public enum PatchDatastoreRecordQueryParamFields {
     FIELDS("fields"),
     ROW_NUMBER("row_number"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

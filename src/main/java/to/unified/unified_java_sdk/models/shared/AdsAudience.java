@@ -46,6 +46,13 @@ public class AdsAudience {
     private Boolean isReadOnly;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AdsAudienceMapped mapped;
+
+    /**
      * Customer lists: share of uploaded people the platform matched (0-100)
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -137,6 +144,7 @@ public class AdsAudience {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_read_only") @Nullable Boolean isReadOnly,
+            @JsonProperty("mapped") @Nullable AdsAudienceMapped mapped,
             @JsonProperty("match_rate_percent") @Nullable Double matchRatePercent,
             @JsonProperty("membership_duration_days") @Nullable Double membershipDurationDays,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
@@ -155,6 +163,7 @@ public class AdsAudience {
         this.description = description;
         this.id = id;
         this.isReadOnly = isReadOnly;
+        this.mapped = mapped;
         this.matchRatePercent = matchRatePercent;
         this.membershipDurationDays = membershipDurationDays;
         this.metadata = metadata;
@@ -177,7 +186,8 @@ public class AdsAudience {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -200,6 +210,13 @@ public class AdsAudience {
      */
     public Optional<Boolean> isReadOnly() {
         return Optional.ofNullable(this.isReadOnly);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AdsAudienceMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -313,6 +330,15 @@ public class AdsAudience {
      */
     public AdsAudience withIsReadOnly(@Nullable Boolean isReadOnly) {
         this.isReadOnly = isReadOnly;
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AdsAudience withMapped(@Nullable AdsAudienceMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -439,6 +465,7 @@ public class AdsAudience {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isReadOnly, other.isReadOnly) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.matchRatePercent, other.matchRatePercent) &&
             Utils.enhancedDeepEquals(this.membershipDurationDays, other.membershipDurationDays) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
@@ -459,11 +486,12 @@ public class AdsAudience {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, description, id,
-            isReadOnly, matchRatePercent, membershipDurationDays,
-            metadata, name, organizationId,
-            raw, size, sizeMax,
-            sizeMin, sourceAudienceId, status,
-            targeting, type, updatedAt);
+            isReadOnly, mapped, matchRatePercent,
+            membershipDurationDays, metadata, name,
+            organizationId, raw, size,
+            sizeMax, sizeMin, sourceAudienceId,
+            status, targeting, type,
+            updatedAt);
     }
     
     @Override
@@ -473,6 +501,7 @@ public class AdsAudience {
                 "description", description,
                 "id", id,
                 "isReadOnly", isReadOnly,
+                "mapped", mapped,
                 "matchRatePercent", matchRatePercent,
                 "membershipDurationDays", membershipDurationDays,
                 "metadata", metadata,
@@ -499,6 +528,8 @@ public class AdsAudience {
         private String id;
 
         private Boolean isReadOnly;
+
+        private AdsAudienceMapped mapped;
 
         private Double matchRatePercent;
 
@@ -555,6 +586,14 @@ public class AdsAudience {
          */
         public Builder isReadOnly(@Nullable Boolean isReadOnly) {
             this.isReadOnly = isReadOnly;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AdsAudienceMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -655,11 +694,12 @@ public class AdsAudience {
         public AdsAudience build() {
             return new AdsAudience(
                 createdAt, description, id,
-                isReadOnly, matchRatePercent, membershipDurationDays,
-                metadata, name, organizationId,
-                raw, size, sizeMax,
-                sizeMin, sourceAudienceId, status,
-                targeting, type, updatedAt);
+                isReadOnly, mapped, matchRatePercent,
+                membershipDurationDays, metadata, name,
+                organizationId, raw, size,
+                sizeMax, sizeMin, sourceAudienceId,
+                status, targeting, type,
+                updatedAt);
         }
 
     }

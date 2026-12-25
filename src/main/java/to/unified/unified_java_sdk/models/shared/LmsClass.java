@@ -53,6 +53,13 @@ public class LmsClass {
     @JsonProperty("languages")
     private List<String> languages;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private LmsClassMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("media")
@@ -93,6 +100,7 @@ public class LmsClass {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("instructors") @Nullable List<LmsReference> instructors,
             @JsonProperty("languages") @Nullable List<String> languages,
+            @JsonProperty("mapped") @Nullable LmsClassMapped mapped,
             @JsonProperty("media") @Nullable List<LmsMedia> media,
             @JsonProperty("metadata") @Nullable List<LmsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -105,6 +113,7 @@ public class LmsClass {
         this.id = id;
         this.instructors = instructors;
         this.languages = languages;
+        this.mapped = mapped;
         this.media = media;
         this.metadata = metadata;
         this.name = name;
@@ -117,7 +126,8 @@ public class LmsClass {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -148,6 +158,13 @@ public class LmsClass {
 
     public Optional<List<String>> languages() {
         return Optional.ofNullable(this.languages);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<LmsClassMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<LmsMedia>> media() {
@@ -224,6 +241,15 @@ public class LmsClass {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public LmsClass withMapped(@Nullable LmsClassMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public LmsClass withMedia(@Nullable List<LmsMedia> media) {
         this.media = media;
         return this;
@@ -279,6 +305,7 @@ public class LmsClass {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.instructors, other.instructors) &&
             Utils.enhancedDeepEquals(this.languages, other.languages) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.media, other.media) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -292,8 +319,9 @@ public class LmsClass {
         return Utils.enhancedHash(
             courseId, createdAt, description,
             id, instructors, languages,
-            media, metadata, name,
-            raw, students, updatedAt);
+            mapped, media, metadata,
+            name, raw, students,
+            updatedAt);
     }
     
     @Override
@@ -305,6 +333,7 @@ public class LmsClass {
                 "id", id,
                 "instructors", instructors,
                 "languages", languages,
+                "mapped", mapped,
                 "media", media,
                 "metadata", metadata,
                 "name", name,
@@ -327,6 +356,8 @@ public class LmsClass {
         private List<LmsReference> instructors;
 
         private List<String> languages;
+
+        private LmsClassMapped mapped;
 
         private List<LmsMedia> media;
 
@@ -380,6 +411,14 @@ public class LmsClass {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable LmsClassMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder media(@Nullable List<LmsMedia> media) {
             this.media = media;
             return this;
@@ -417,8 +456,9 @@ public class LmsClass {
             return new LmsClass(
                 courseId, createdAt, description,
                 id, instructors, languages,
-                media, metadata, name,
-                raw, students, updatedAt);
+                mapped, media, metadata,
+                name, raw, students,
+                updatedAt);
         }
 
     }

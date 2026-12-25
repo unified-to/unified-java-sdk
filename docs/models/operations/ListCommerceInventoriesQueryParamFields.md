@@ -22,3 +22,4 @@ ListCommerceInventoriesQueryParamFields value = ListCommerceInventoriesQueryPara
 | `AVAILABLE`       | available         |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

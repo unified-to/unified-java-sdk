@@ -92,6 +92,13 @@ public class CalendarWebinar {
     @JsonProperty("join_url")
     private String joinUrl;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CalendarWebinarMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -223,6 +230,7 @@ public class CalendarWebinar {
             @JsonProperty("is_enabled") @Nullable Boolean isEnabled,
             @JsonProperty("is_webcast") @Nullable Boolean isWebcast,
             @JsonProperty("join_url") @Nullable String joinUrl,
+            @JsonProperty("mapped") @Nullable CalendarWebinarMapped mapped,
             @JsonProperty("metadata") @Nullable List<CalendarMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("organizer") @Nullable PropertyCalendarWebinarOrganizer organizer,
@@ -258,6 +266,7 @@ public class CalendarWebinar {
         this.isEnabled = isEnabled;
         this.isWebcast = isWebcast;
         this.joinUrl = joinUrl;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.notes = notes;
         this.organizer = organizer;
@@ -294,7 +303,7 @@ public class CalendarWebinar {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -356,6 +365,13 @@ public class CalendarWebinar {
 
     public Optional<String> joinUrl() {
         return Optional.ofNullable(this.joinUrl);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CalendarWebinarMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CalendarMetadata>> metadata() {
@@ -547,6 +563,15 @@ public class CalendarWebinar {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CalendarWebinar withMapped(@Nullable CalendarWebinarMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CalendarWebinar withMetadata(@Nullable List<CalendarMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -711,6 +736,7 @@ public class CalendarWebinar {
             Utils.enhancedDeepEquals(this.isEnabled, other.isEnabled) &&
             Utils.enhancedDeepEquals(this.isWebcast, other.isWebcast) &&
             Utils.enhancedDeepEquals(this.joinUrl, other.joinUrl) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.organizer, other.organizer) &&
@@ -742,14 +768,14 @@ public class CalendarWebinar {
             createdAt, endAt, hasPolls,
             hasQa, hasRecording, id,
             isAutoApprove, isEnabled, isWebcast,
-            joinUrl, metadata, notes,
-            organizer, panelistPassword, panelists,
-            raw, recurrence, registrantPassword,
-            registrants, requireAddress, requireCompany,
-            requireEmail, requireFirstName, requireJobTitle,
-            requireLastName, requirePhone, startAt,
-            status, subject, timezone,
-            updatedAt, webUrl);
+            joinUrl, mapped, metadata,
+            notes, organizer, panelistPassword,
+            panelists, raw, recurrence,
+            registrantPassword, registrants, requireAddress,
+            requireCompany, requireEmail, requireFirstName,
+            requireJobTitle, requireLastName, requirePhone,
+            startAt, status, subject,
+            timezone, updatedAt, webUrl);
     }
     
     @Override
@@ -768,6 +794,7 @@ public class CalendarWebinar {
                 "isEnabled", isEnabled,
                 "isWebcast", isWebcast,
                 "joinUrl", joinUrl,
+                "mapped", mapped,
                 "metadata", metadata,
                 "notes", notes,
                 "organizer", organizer,
@@ -820,6 +847,8 @@ public class CalendarWebinar {
         private Boolean isWebcast;
 
         private String joinUrl;
+
+        private CalendarWebinarMapped mapped;
 
         private List<CalendarMetadata> metadata;
 
@@ -940,6 +969,14 @@ public class CalendarWebinar {
 
         public Builder joinUrl(@Nullable String joinUrl) {
             this.joinUrl = joinUrl;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CalendarWebinarMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -1068,14 +1105,14 @@ public class CalendarWebinar {
                 createdAt, endAt, hasPolls,
                 hasQa, hasRecording, id,
                 isAutoApprove, isEnabled, isWebcast,
-                joinUrl, metadata, notes,
-                organizer, panelistPassword, panelists,
-                raw, recurrence, registrantPassword,
-                registrants, requireAddress, requireCompany,
-                requireEmail, requireFirstName, requireJobTitle,
-                requireLastName, requirePhone, startAt,
-                status, subject, timezone,
-                updatedAt, webUrl);
+                joinUrl, mapped, metadata,
+                notes, organizer, panelistPassword,
+                panelists, raw, recurrence,
+                registrantPassword, registrants, requireAddress,
+                requireCompany, requireEmail, requireFirstName,
+                requireJobTitle, requireLastName, requirePhone,
+                startAt, status, subject,
+                timezone, updatedAt, webUrl);
         }
 
     }

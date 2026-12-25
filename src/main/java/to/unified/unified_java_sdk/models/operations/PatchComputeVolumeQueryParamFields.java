@@ -21,7 +21,8 @@ public enum PatchComputeVolumeQueryParamFields {
     AVAILABILITY_ZONE("availability_zone"),
     INSTANCE_IDS("instance_ids"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

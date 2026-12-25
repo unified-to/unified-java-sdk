@@ -175,6 +175,13 @@ public class DmsVehicle {
     @JsonProperty("make")
     private String make;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private DmsVehicleMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -341,6 +348,7 @@ public class DmsVehicle {
             @JsonProperty("last_service_at") @Nullable OffsetDateTime lastServiceAt,
             @JsonProperty("license_plate") @Nullable String licensePlate,
             @JsonProperty("make") @Nullable String make,
+            @JsonProperty("mapped") @Nullable DmsVehicleMapped mapped,
             @JsonProperty("metadata") @Nullable List<DmsMetadata> metadata,
             @JsonProperty("model") @Nullable String model,
             @JsonProperty("model_code") @Nullable String modelCode,
@@ -386,6 +394,7 @@ public class DmsVehicle {
         this.lastServiceAt = lastServiceAt;
         this.licensePlate = licensePlate;
         this.make = make;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.model = model;
         this.modelCode = modelCode;
@@ -424,7 +433,8 @@ public class DmsVehicle {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<String> bodyStyle() {
@@ -566,6 +576,13 @@ public class DmsVehicle {
 
     public Optional<String> make() {
         return Optional.ofNullable(this.make);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<DmsVehicleMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<DmsMetadata>> metadata() {
@@ -898,6 +915,15 @@ public class DmsVehicle {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public DmsVehicle withMapped(@Nullable DmsVehicleMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public DmsVehicle withMetadata(@Nullable List<DmsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -1110,6 +1136,7 @@ public class DmsVehicle {
             Utils.enhancedDeepEquals(this.lastServiceAt, other.lastServiceAt) &&
             Utils.enhancedDeepEquals(this.licensePlate, other.licensePlate) &&
             Utils.enhancedDeepEquals(this.make, other.make) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.model, other.model) &&
             Utils.enhancedDeepEquals(this.modelCode, other.modelCode) &&
@@ -1144,13 +1171,14 @@ public class DmsVehicle {
             interiorColor, internetPriceAmount, isActive,
             isCertified, isInventory, isPublished,
             lastServiceAt, licensePlate, make,
-            metadata, model, modelCode,
-            msrpAmount, odometer, odometerUnit,
-            options, priceAmount, raw,
-            receivedAt, soldAt, status,
-            stockNumber, transmission, trim,
-            type, updatedAt, vin,
-            vinDecoded, warrantyExpiresAt, year);
+            mapped, metadata, model,
+            modelCode, msrpAmount, odometer,
+            odometerUnit, options, priceAmount,
+            raw, receivedAt, soldAt,
+            status, stockNumber, transmission,
+            trim, type, updatedAt,
+            vin, vinDecoded, warrantyExpiresAt,
+            year);
     }
     
     @Override
@@ -1180,6 +1208,7 @@ public class DmsVehicle {
                 "lastServiceAt", lastServiceAt,
                 "licensePlate", licensePlate,
                 "make", make,
+                "mapped", mapped,
                 "metadata", metadata,
                 "model", model,
                 "modelCode", modelCode,
@@ -1253,6 +1282,8 @@ public class DmsVehicle {
         private String licensePlate;
 
         private String make;
+
+        private DmsVehicleMapped mapped;
 
         private List<DmsMetadata> metadata;
 
@@ -1465,6 +1496,14 @@ public class DmsVehicle {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable DmsVehicleMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<DmsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1632,13 +1671,14 @@ public class DmsVehicle {
                 interiorColor, internetPriceAmount, isActive,
                 isCertified, isInventory, isPublished,
                 lastServiceAt, licensePlate, make,
-                metadata, model, modelCode,
-                msrpAmount, odometer, odometerUnit,
-                options, priceAmount, raw,
-                receivedAt, soldAt, status,
-                stockNumber, transmission, trim,
-                type, updatedAt, vin,
-                vinDecoded, warrantyExpiresAt, year);
+                mapped, metadata, model,
+                modelCode, msrpAmount, odometer,
+                odometerUnit, options, priceAmount,
+                raw, receivedAt, soldAt,
+                status, stockNumber, transmission,
+                trim, type, updatedAt,
+                vin, vinDecoded, warrantyExpiresAt,
+                year);
         }
 
     }

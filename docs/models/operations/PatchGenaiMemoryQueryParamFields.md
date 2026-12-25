@@ -24,3 +24,4 @@ PatchGenaiMemoryQueryParamFields value = PatchGenaiMemoryQueryParamFields.ID;
 | `DESCRIPTION`     | description       |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

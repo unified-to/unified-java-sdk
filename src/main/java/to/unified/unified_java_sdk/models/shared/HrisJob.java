@@ -91,6 +91,13 @@ public class HrisJob {
     @JsonProperty("locations")
     private List<HrisLocation> locations;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisJobMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -143,6 +150,7 @@ public class HrisJob {
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("job_level") @Nullable String jobLevel,
             @JsonProperty("locations") @Nullable List<HrisLocation> locations,
+            @JsonProperty("mapped") @Nullable HrisJobMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -160,6 +168,7 @@ public class HrisJob {
         this.isActive = isActive;
         this.jobLevel = jobLevel;
         this.locations = locations;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.parentId = parentId;
@@ -174,7 +183,7 @@ public class HrisJob {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -242,6 +251,13 @@ public class HrisJob {
      */
     public Optional<List<HrisLocation>> locations() {
         return Optional.ofNullable(this.locations);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisJobMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -375,6 +391,15 @@ public class HrisJob {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisJob withMapped(@Nullable HrisJobMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisJob withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -445,6 +470,7 @@ public class HrisJob {
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.jobLevel, other.jobLevel) &&
             Utils.enhancedDeepEquals(this.locations, other.locations) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -459,9 +485,9 @@ public class HrisJob {
             code, companyId, compensation,
             createdAt, description, employmentType,
             groups, id, isActive,
-            jobLevel, locations, metadata,
-            name, parentId, raw,
-            updatedAt, users);
+            jobLevel, locations, mapped,
+            metadata, name, parentId,
+            raw, updatedAt, users);
     }
     
     @Override
@@ -478,6 +504,7 @@ public class HrisJob {
                 "isActive", isActive,
                 "jobLevel", jobLevel,
                 "locations", locations,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "parentId", parentId,
@@ -510,6 +537,8 @@ public class HrisJob {
         private String jobLevel;
 
         private List<HrisLocation> locations;
+
+        private HrisJobMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -605,6 +634,14 @@ public class HrisJob {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisJobMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<HrisMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -653,9 +690,9 @@ public class HrisJob {
                 code, companyId, compensation,
                 createdAt, description, employmentType,
                 groups, id, isActive,
-                jobLevel, locations, metadata,
-                name, parentId, raw,
-                updatedAt, users);
+                jobLevel, locations, mapped,
+                metadata, name, parentId,
+                raw, updatedAt, users);
         }
 
     }

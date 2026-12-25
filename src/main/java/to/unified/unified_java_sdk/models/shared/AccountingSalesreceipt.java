@@ -90,6 +90,13 @@ public class AccountingSalesreceipt {
     @JsonProperty("lineitems")
     private List<AccountingLineitem> lineitems;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingSalesreceiptMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -185,6 +192,7 @@ public class AccountingSalesreceipt {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_inclusive_of_tax") @Nullable Boolean isInclusiveOfTax,
             @JsonProperty("lineitems") @Nullable List<AccountingLineitem> lineitems,
+            @JsonProperty("mapped") @Nullable AccountingSalesreceiptMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -212,6 +220,7 @@ public class AccountingSalesreceipt {
         this.id = id;
         this.isInclusiveOfTax = isInclusiveOfTax;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.notes = notes;
         this.organizationId = organizationId;
@@ -238,7 +247,8 @@ public class AccountingSalesreceipt {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -300,6 +310,13 @@ public class AccountingSalesreceipt {
 
     public Optional<List<AccountingLineitem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingSalesreceiptMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -461,6 +478,15 @@ public class AccountingSalesreceipt {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingSalesreceipt withMapped(@Nullable AccountingSalesreceiptMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingSalesreceipt withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -582,6 +608,7 @@ public class AccountingSalesreceipt {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isInclusiveOfTax, other.isInclusiveOfTax) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -606,11 +633,12 @@ public class AccountingSalesreceipt {
             categoryIds, contactId, createdAt,
             currency, discountAmount, exchangeRate,
             id, isInclusiveOfTax, lineitems,
-            metadata, notes, organizationId,
-            paymentMethod, postedAt, projectId,
-            raw, receiptNumber, reference,
-            shippingAddress, status, subTotalAmount,
-            taxAmount, totalAmount, updatedAt);
+            mapped, metadata, notes,
+            organizationId, paymentMethod, postedAt,
+            projectId, raw, receiptNumber,
+            reference, shippingAddress, status,
+            subTotalAmount, taxAmount, totalAmount,
+            updatedAt);
     }
     
     @Override
@@ -628,6 +656,7 @@ public class AccountingSalesreceipt {
                 "id", id,
                 "isInclusiveOfTax", isInclusiveOfTax,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "metadata", metadata,
                 "notes", notes,
                 "organizationId", organizationId,
@@ -671,6 +700,8 @@ public class AccountingSalesreceipt {
         private Boolean isInclusiveOfTax;
 
         private List<AccountingLineitem> lineitems;
+
+        private AccountingSalesreceiptMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -779,6 +810,14 @@ public class AccountingSalesreceipt {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingSalesreceiptMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -869,11 +908,12 @@ public class AccountingSalesreceipt {
                 categoryIds, contactId, createdAt,
                 currency, discountAmount, exchangeRate,
                 id, isInclusiveOfTax, lineitems,
-                metadata, notes, organizationId,
-                paymentMethod, postedAt, projectId,
-                raw, receiptNumber, reference,
-                shippingAddress, status, subTotalAmount,
-                taxAmount, totalAmount, updatedAt);
+                mapped, metadata, notes,
+                organizationId, paymentMethod, postedAt,
+                projectId, raw, receiptNumber,
+                reference, shippingAddress, status,
+                subTotalAmount, taxAmount, totalAmount,
+                updatedAt);
         }
 
     }

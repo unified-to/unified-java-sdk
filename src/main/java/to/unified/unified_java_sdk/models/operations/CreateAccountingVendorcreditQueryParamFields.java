@@ -31,7 +31,8 @@ public enum CreateAccountingVendorcreditQueryParamFields {
     DELIVERED_AT("delivered_at"),
     SERVICE_START_AT("service_start_at"),
     SERVICE_END_AT("service_end_at"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

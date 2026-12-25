@@ -92,6 +92,13 @@ public class HealthcareDocument {
     private Boolean isDraft;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HealthcareDocumentMapped mapped;
+
+    /**
      * Custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -174,6 +181,7 @@ public class HealthcareDocument {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_ai_generated") @Nullable Boolean isAiGenerated,
             @JsonProperty("is_draft") @Nullable Boolean isDraft,
+            @JsonProperty("mapped") @Nullable HealthcareDocumentMapped mapped,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("mime_type") @Nullable String mimeType,
             @JsonProperty("name") @Nullable String name,
@@ -194,6 +202,7 @@ public class HealthcareDocument {
         this.id = id;
         this.isAiGenerated = isAiGenerated;
         this.isDraft = isDraft;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.mimeType = mimeType;
         this.name = name;
@@ -213,7 +222,7 @@ public class HealthcareDocument {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -285,6 +294,13 @@ public class HealthcareDocument {
      */
     public Optional<Boolean> isDraft() {
         return Optional.ofNullable(this.isDraft);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HealthcareDocumentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -455,6 +471,15 @@ public class HealthcareDocument {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HealthcareDocument withMapped(@Nullable HealthcareDocumentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Custom field values
      */
     public HealthcareDocument withMetadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -565,6 +590,7 @@ public class HealthcareDocument {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isAiGenerated, other.isAiGenerated) &&
             Utils.enhancedDeepEquals(this.isDraft, other.isDraft) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.mimeType, other.mimeType) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -583,10 +609,10 @@ public class HealthcareDocument {
             authoredAt, codes, createdAt,
             documentData, documentUrl, encounterId,
             filename, id, isAiGenerated,
-            isDraft, metadata, mimeType,
-            name, patientId, practitionerId,
-            raw, status, text,
-            type, updatedAt);
+            isDraft, mapped, metadata,
+            mimeType, name, patientId,
+            practitionerId, raw, status,
+            text, type, updatedAt);
     }
     
     @Override
@@ -602,6 +628,7 @@ public class HealthcareDocument {
                 "id", id,
                 "isAiGenerated", isAiGenerated,
                 "isDraft", isDraft,
+                "mapped", mapped,
                 "metadata", metadata,
                 "mimeType", mimeType,
                 "name", name,
@@ -636,6 +663,8 @@ public class HealthcareDocument {
         private Boolean isAiGenerated;
 
         private Boolean isDraft;
+
+        private HealthcareDocumentMapped mapped;
 
         private List<HealthcareMetadata> metadata;
 
@@ -743,6 +772,14 @@ public class HealthcareDocument {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HealthcareDocumentMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * Custom field values
          */
         public Builder metadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -828,10 +865,10 @@ public class HealthcareDocument {
                 authoredAt, codes, createdAt,
                 documentData, documentUrl, encounterId,
                 filename, id, isAiGenerated,
-                isDraft, metadata, mimeType,
-                name, patientId, practitionerId,
-                raw, status, text,
-                type, updatedAt);
+                isDraft, mapped, metadata,
+                mimeType, name, patientId,
+                practitionerId, raw, status,
+                text, type, updatedAt);
         }
 
     }

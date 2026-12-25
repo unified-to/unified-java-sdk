@@ -30,7 +30,8 @@ public enum GetCrmCompanyQueryParamFields {
     METADATA("metadata"),
     DOMAINS("domains"),
     LOGO_URL("logo_url"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

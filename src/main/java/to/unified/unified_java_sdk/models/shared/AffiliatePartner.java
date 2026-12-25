@@ -55,6 +55,13 @@ public class AffiliatePartner {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AffiliatePartnerMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -109,6 +116,7 @@ public class AffiliatePartner {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("has_collaborated") @Nullable Boolean hasCollaborated,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable AffiliatePartnerMapped mapped,
             @JsonProperty("metadata") @Nullable List<AffiliateMetadata> metadata,
             @JsonProperty("metrics") @Nullable List<AffiliateMetric> metrics,
             @JsonProperty("name") @Nullable String name,
@@ -121,6 +129,7 @@ public class AffiliatePartner {
         this.description = description;
         this.hasCollaborated = hasCollaborated;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.metrics = metrics;
         this.name = name;
@@ -134,7 +143,8 @@ public class AffiliatePartner {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<String> avatarUrl() {
@@ -164,6 +174,13 @@ public class AffiliatePartner {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AffiliatePartnerMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AffiliateMetadata>> metadata() {
@@ -256,6 +273,15 @@ public class AffiliatePartner {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AffiliatePartner withMapped(@Nullable AffiliatePartnerMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AffiliatePartner withMetadata(@Nullable List<AffiliateMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -331,6 +357,7 @@ public class AffiliatePartner {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.hasCollaborated, other.hasCollaborated) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.metrics, other.metrics) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -344,9 +371,10 @@ public class AffiliatePartner {
     public int hashCode() {
         return Utils.enhancedHash(
             avatarUrl, createdAt, description,
-            hasCollaborated, id, metadata,
-            metrics, name, raw,
-            region, updatedAt, username);
+            hasCollaborated, id, mapped,
+            metadata, metrics, name,
+            raw, region, updatedAt,
+            username);
     }
     
     @Override
@@ -357,6 +385,7 @@ public class AffiliatePartner {
                 "description", description,
                 "hasCollaborated", hasCollaborated,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "metrics", metrics,
                 "name", name,
@@ -378,6 +407,8 @@ public class AffiliatePartner {
         private Boolean hasCollaborated;
 
         private String id;
+
+        private AffiliatePartnerMapped mapped;
 
         private List<AffiliateMetadata> metadata;
 
@@ -428,6 +459,14 @@ public class AffiliatePartner {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AffiliatePartnerMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -487,9 +526,10 @@ public class AffiliatePartner {
         public AffiliatePartner build() {
             return new AffiliatePartner(
                 avatarUrl, createdAt, description,
-                hasCollaborated, id, metadata,
-                metrics, name, raw,
-                region, updatedAt, username);
+                hasCollaborated, id, mapped,
+                metadata, metrics, name,
+                raw, region, updatedAt,
+                username);
         }
 
     }

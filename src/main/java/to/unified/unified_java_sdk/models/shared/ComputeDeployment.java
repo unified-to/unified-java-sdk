@@ -83,6 +83,13 @@ public class ComputeDeployment {
     private String image;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ComputeDeploymentMapped mapped;
+
+    /**
      * Vendor labels, tags and metadata
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -149,6 +156,7 @@ public class ComputeDeployment {
             @JsonProperty("finished_at") @Nullable OffsetDateTime finishedAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("image") @Nullable String image,
+            @JsonProperty("mapped") @Nullable ComputeDeploymentMapped mapped,
             @JsonProperty("metadata") @Nullable List<ComputeMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("service_id") @Nullable String serviceId,
@@ -166,6 +174,7 @@ public class ComputeDeployment {
         this.finishedAt = finishedAt;
         this.id = id;
         this.image = image;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.serviceId = serviceId;
@@ -182,7 +191,7 @@ public class ComputeDeployment {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -246,6 +255,13 @@ public class ComputeDeployment {
      */
     public Optional<String> image() {
         return Optional.ofNullable(this.image);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ComputeDeploymentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -391,6 +407,15 @@ public class ComputeDeployment {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ComputeDeployment withMapped(@Nullable ComputeDeploymentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Vendor labels, tags and metadata
      */
     public ComputeDeployment withMetadata(@Nullable List<ComputeMetadata> metadata) {
@@ -481,6 +506,7 @@ public class ComputeDeployment {
             Utils.enhancedDeepEquals(this.finishedAt, other.finishedAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.image, other.image) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.serviceId, other.serviceId) &&
@@ -497,9 +523,9 @@ public class ComputeDeployment {
             branch, commitIdentifier, commitMessage,
             createdAt, environment, error,
             finishedAt, id, image,
-            metadata, raw, serviceId,
-            startedAt, status, trigger,
-            updatedAt, url);
+            mapped, metadata, raw,
+            serviceId, startedAt, status,
+            trigger, updatedAt, url);
     }
     
     @Override
@@ -514,6 +540,7 @@ public class ComputeDeployment {
                 "finishedAt", finishedAt,
                 "id", id,
                 "image", image,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "serviceId", serviceId,
@@ -544,6 +571,8 @@ public class ComputeDeployment {
         private String id;
 
         private String image;
+
+        private ComputeDeploymentMapped mapped;
 
         private List<ComputeMetadata> metadata;
 
@@ -638,6 +667,14 @@ public class ComputeDeployment {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ComputeDeploymentMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * Vendor labels, tags and metadata
          */
         public Builder metadata(@Nullable List<ComputeMetadata> metadata) {
@@ -706,9 +743,9 @@ public class ComputeDeployment {
                 branch, commitIdentifier, commitMessage,
                 createdAt, environment, error,
                 finishedAt, id, image,
-                metadata, raw, serviceId,
-                startedAt, status, trigger,
-                updatedAt, url);
+                mapped, metadata, raw,
+                serviceId, startedAt, status,
+                trigger, updatedAt, url);
         }
 
     }

@@ -136,6 +136,13 @@ public class DmsRepairorder {
     @JsonProperty("labor_amount")
     private Double laborAmount;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private DmsRepairorderMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -305,6 +312,7 @@ public class DmsRepairorder {
             @JsonProperty("is_comeback") @Nullable Boolean isComeback,
             @JsonProperty("jobs") @Nullable List<DmsRepairorderJob> jobs,
             @JsonProperty("labor_amount") @Nullable Double laborAmount,
+            @JsonProperty("mapped") @Nullable DmsRepairorderMapped mapped,
             @JsonProperty("metadata") @Nullable List<DmsMetadata> metadata,
             @JsonProperty("misc_amount") @Nullable Double miscAmount,
             @JsonProperty("notes") @Nullable String notes,
@@ -346,6 +354,7 @@ public class DmsRepairorder {
         this.isComeback = isComeback;
         this.jobs = jobs;
         this.laborAmount = laborAmount;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.miscAmount = miscAmount;
         this.notes = notes;
@@ -386,7 +395,7 @@ public class DmsRepairorder {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -494,6 +503,13 @@ public class DmsRepairorder {
 
     public Optional<Double> laborAmount() {
         return Optional.ofNullable(this.laborAmount);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<DmsRepairorderMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<DmsMetadata>> metadata() {
@@ -783,6 +799,15 @@ public class DmsRepairorder {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public DmsRepairorder withMapped(@Nullable DmsRepairorderMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public DmsRepairorder withMetadata(@Nullable List<DmsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -999,6 +1024,7 @@ public class DmsRepairorder {
             Utils.enhancedDeepEquals(this.isComeback, other.isComeback) &&
             Utils.enhancedDeepEquals(this.jobs, other.jobs) &&
             Utils.enhancedDeepEquals(this.laborAmount, other.laborAmount) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.miscAmount, other.miscAmount) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -1033,15 +1059,15 @@ public class DmsRepairorder {
             completedAt, contactId, createdAt,
             currency, deliveredAt, discountAmount,
             estimateAmount, id, isComeback,
-            jobs, laborAmount, metadata,
-            miscAmount, notes, number,
-            odometerIn, odometerOut, odometerUnit,
-            openedAt, partsAmount, payType,
-            promisedAt, purchaseOrderNumber, raw,
-            status, subletAmount, tagNumber,
-            taxAmount, technicianUserIds, totalAmount,
-            totals, transportType, updatedAt,
-            vehicleId, vin);
+            jobs, laborAmount, mapped,
+            metadata, miscAmount, notes,
+            number, odometerIn, odometerOut,
+            odometerUnit, openedAt, partsAmount,
+            payType, promisedAt, purchaseOrderNumber,
+            raw, status, subletAmount,
+            tagNumber, taxAmount, technicianUserIds,
+            totalAmount, totals, transportType,
+            updatedAt, vehicleId, vin);
     }
     
     @Override
@@ -1064,6 +1090,7 @@ public class DmsRepairorder {
                 "isComeback", isComeback,
                 "jobs", jobs,
                 "laborAmount", laborAmount,
+                "mapped", mapped,
                 "metadata", metadata,
                 "miscAmount", miscAmount,
                 "notes", notes,
@@ -1126,6 +1153,8 @@ public class DmsRepairorder {
         private List<DmsRepairorderJob> jobs;
 
         private Double laborAmount;
+
+        private DmsRepairorderMapped mapped;
 
         private List<DmsMetadata> metadata;
 
@@ -1303,6 +1332,14 @@ public class DmsRepairorder {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable DmsRepairorderMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<DmsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1475,15 +1512,15 @@ public class DmsRepairorder {
                 completedAt, contactId, createdAt,
                 currency, deliveredAt, discountAmount,
                 estimateAmount, id, isComeback,
-                jobs, laborAmount, metadata,
-                miscAmount, notes, number,
-                odometerIn, odometerOut, odometerUnit,
-                openedAt, partsAmount, payType,
-                promisedAt, purchaseOrderNumber, raw,
-                status, subletAmount, tagNumber,
-                taxAmount, technicianUserIds, totalAmount,
-                totals, transportType, updatedAt,
-                vehicleId, vin);
+                jobs, laborAmount, mapped,
+                metadata, miscAmount, notes,
+                number, odometerIn, odometerOut,
+                odometerUnit, openedAt, partsAmount,
+                payType, promisedAt, purchaseOrderNumber,
+                raw, status, subletAmount,
+                tagNumber, taxAmount, technicianUserIds,
+                totalAmount, totals, transportType,
+                updatedAt, vehicleId, vin);
         }
 
     }

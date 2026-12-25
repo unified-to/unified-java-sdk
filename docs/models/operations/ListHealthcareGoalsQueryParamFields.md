@@ -28,3 +28,4 @@ ListHealthcareGoalsQueryParamFields value = ListHealthcareGoalsQueryParamFields.
 | `NOTES`              | notes                |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

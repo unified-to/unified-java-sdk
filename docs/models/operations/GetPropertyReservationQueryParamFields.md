@@ -46,3 +46,4 @@ GetPropertyReservationQueryParamFields value = GetPropertyReservationQueryParamF
 | `RATEPLAN_IDS`             | rateplan_ids               |
 | `METADATA`                 | metadata                   |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

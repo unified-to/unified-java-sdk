@@ -44,6 +44,13 @@ public class TicketingCustomer {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private TicketingCustomerMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -82,6 +89,7 @@ public class TicketingCustomer {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("emails") @Nullable List<TicketingEmail> emails,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable TicketingCustomerMapped mapped,
             @JsonProperty("metadata") @Nullable List<TicketingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -92,6 +100,7 @@ public class TicketingCustomer {
         this.createdAt = createdAt;
         this.emails = emails;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -104,7 +113,7 @@ public class TicketingCustomer {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -128,6 +137,13 @@ public class TicketingCustomer {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<TicketingCustomerMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<TicketingMetadata>> metadata() {
@@ -193,6 +209,15 @@ public class TicketingCustomer {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public TicketingCustomer withMapped(@Nullable TicketingCustomerMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public TicketingCustomer withMetadata(@Nullable List<TicketingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -246,6 +271,7 @@ public class TicketingCustomer {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.emails, other.emails) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -258,9 +284,9 @@ public class TicketingCustomer {
     public int hashCode() {
         return Utils.enhancedHash(
             unifiedPersonIds, createdAt, emails,
-            id, metadata, name,
-            raw, tags, telephones,
-            updatedAt);
+            id, mapped, metadata,
+            name, raw, tags,
+            telephones, updatedAt);
     }
     
     @Override
@@ -270,6 +296,7 @@ public class TicketingCustomer {
                 "createdAt", createdAt,
                 "emails", emails,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -288,6 +315,8 @@ public class TicketingCustomer {
         private List<TicketingEmail> emails;
 
         private String id;
+
+        private TicketingCustomerMapped mapped;
 
         private List<TicketingMetadata> metadata;
 
@@ -332,6 +361,14 @@ public class TicketingCustomer {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable TicketingCustomerMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<TicketingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -368,9 +405,9 @@ public class TicketingCustomer {
         public TicketingCustomer build() {
             return new TicketingCustomer(
                 unifiedPersonIds, createdAt, emails,
-                id, metadata, name,
-                raw, tags, telephones,
-                updatedAt);
+                id, mapped, metadata,
+                name, raw, tags,
+                telephones, updatedAt);
         }
 
     }

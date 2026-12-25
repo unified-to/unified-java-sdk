@@ -54,6 +54,13 @@ public class GenaiModel {
     private String id;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private GenaiModelMapped mapped;
+
+    /**
      * The maximum number of tokens that the model can process in a single response. This limits ensures
      * computational efficiency and resource management.
      */
@@ -83,6 +90,7 @@ public class GenaiModel {
             @JsonProperty("has_temperature") @Nullable Boolean hasTemperature,
             @JsonProperty("has_vision") @Nullable Boolean hasVision,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable GenaiModelMapped mapped,
             @JsonProperty("max_tokens") @Nullable Double maxTokens,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -92,6 +100,7 @@ public class GenaiModel {
         this.hasTemperature = hasTemperature;
         this.hasVision = hasVision;
         this.id = id;
+        this.mapped = mapped;
         this.maxTokens = maxTokens;
         this.name = name;
         this.raw = raw;
@@ -101,7 +110,8 @@ public class GenaiModel {
     public GenaiModel() {
         this(null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<String> description() {
@@ -134,6 +144,13 @@ public class GenaiModel {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<GenaiModelMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -204,6 +221,15 @@ public class GenaiModel {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public GenaiModel withMapped(@Nullable GenaiModelMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * The maximum number of tokens that the model can process in a single response. This limits ensures
      * computational efficiency and resource management.
      */
@@ -246,6 +272,7 @@ public class GenaiModel {
             Utils.enhancedDeepEquals(this.hasTemperature, other.hasTemperature) &&
             Utils.enhancedDeepEquals(this.hasVision, other.hasVision) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maxTokens, other.maxTokens) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -256,8 +283,9 @@ public class GenaiModel {
     public int hashCode() {
         return Utils.enhancedHash(
             description, hasQuestions, hasTemperature,
-            hasVision, id, maxTokens,
-            name, raw, webUrl);
+            hasVision, id, mapped,
+            maxTokens, name, raw,
+            webUrl);
     }
     
     @Override
@@ -268,6 +296,7 @@ public class GenaiModel {
                 "hasTemperature", hasTemperature,
                 "hasVision", hasVision,
                 "id", id,
+                "mapped", mapped,
                 "maxTokens", maxTokens,
                 "name", name,
                 "raw", raw,
@@ -286,6 +315,8 @@ public class GenaiModel {
         private Boolean hasVision;
 
         private String id;
+
+        private GenaiModelMapped mapped;
 
         private Double maxTokens;
 
@@ -337,6 +368,14 @@ public class GenaiModel {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable GenaiModelMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * The maximum number of tokens that the model can process in a single response. This limits ensures
          * computational efficiency and resource management.
          */
@@ -363,8 +402,9 @@ public class GenaiModel {
         public GenaiModel build() {
             return new GenaiModel(
                 description, hasQuestions, hasTemperature,
-                hasVision, id, maxTokens,
-                name, raw, webUrl);
+                hasVision, id, mapped,
+                maxTokens, name, raw,
+                webUrl);
         }
 
     }

@@ -23,6 +23,13 @@ public class DatastoreQuery {
     @JsonProperty("database_id")
     private String databaseId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private DatastoreQueryMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -54,12 +61,14 @@ public class DatastoreQuery {
     @JsonCreator
     public DatastoreQuery(
             @JsonProperty("database_id") @Nullable String databaseId,
+            @JsonProperty("mapped") @Nullable DatastoreQueryMapped mapped,
             @JsonProperty("metadata") @Nullable List<DatastoreMetadata> metadata,
             @JsonProperty("query") @Nullable PropertyDatastoreQueryQuery query,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("response") @Nullable PropertyDatastoreQueryResponse response,
             @JsonProperty("table_id") @Nullable String tableId) {
         this.databaseId = databaseId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.query = query;
         this.raw = raw;
@@ -69,11 +78,19 @@ public class DatastoreQuery {
     
     public DatastoreQuery() {
         this(null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<String> databaseId() {
         return Optional.ofNullable(this.databaseId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<DatastoreQueryMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<DatastoreMetadata>> metadata() {
@@ -107,6 +124,15 @@ public class DatastoreQuery {
 
     public DatastoreQuery withDatabaseId(@Nullable String databaseId) {
         this.databaseId = databaseId;
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public DatastoreQuery withMapped(@Nullable DatastoreQueryMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -156,6 +182,7 @@ public class DatastoreQuery {
         DatastoreQuery other = (DatastoreQuery) o;
         return 
             Utils.enhancedDeepEquals(this.databaseId, other.databaseId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.query, other.query) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -166,14 +193,16 @@ public class DatastoreQuery {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            databaseId, metadata, query,
-            raw, response, tableId);
+            databaseId, mapped, metadata,
+            query, raw, response,
+            tableId);
     }
     
     @Override
     public String toString() {
         return Utils.toString(DatastoreQuery.class,
                 "databaseId", databaseId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "query", query,
                 "raw", raw,
@@ -185,6 +214,8 @@ public class DatastoreQuery {
     public final static class Builder {
 
         private String databaseId;
+
+        private DatastoreQueryMapped mapped;
 
         private List<DatastoreMetadata> metadata;
 
@@ -202,6 +233,14 @@ public class DatastoreQuery {
 
         public Builder databaseId(@Nullable String databaseId) {
             this.databaseId = databaseId;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable DatastoreQueryMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -236,8 +275,9 @@ public class DatastoreQuery {
 
         public DatastoreQuery build() {
             return new DatastoreQuery(
-                databaseId, metadata, query,
-                raw, response, tableId);
+                databaseId, mapped, metadata,
+                query, raw, response,
+                tableId);
         }
 
     }

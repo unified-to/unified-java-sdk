@@ -105,6 +105,13 @@ public class CdpProfile {
     private String lastName;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CdpProfileMapped mapped;
+
+    /**
      * The traits/attributes of the profile
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -174,6 +181,7 @@ public class CdpProfile {
             @JsonProperty("identifiers") @Nullable List<CdpIdentifier> identifiers,
             @JsonProperty("is_anonymous") @Nullable Boolean isAnonymous,
             @JsonProperty("last_name") @Nullable String lastName,
+            @JsonProperty("mapped") @Nullable CdpProfileMapped mapped,
             @JsonProperty("metadata") @Nullable List<CdpMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -194,6 +202,7 @@ public class CdpProfile {
         this.identifiers = identifiers;
         this.isAnonymous = isAnonymous;
         this.lastName = lastName;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -211,7 +220,7 @@ public class CdpProfile {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -296,6 +305,13 @@ public class CdpProfile {
      */
     public Optional<String> lastName() {
         return Optional.ofNullable(this.lastName);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CdpProfileMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -468,6 +484,15 @@ public class CdpProfile {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CdpProfile withMapped(@Nullable CdpProfileMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * The traits/attributes of the profile
      */
     public CdpProfile withMetadata(@Nullable List<CdpMetadata> metadata) {
@@ -561,6 +586,7 @@ public class CdpProfile {
             Utils.enhancedDeepEquals(this.identifiers, other.identifiers) &&
             Utils.enhancedDeepEquals(this.isAnonymous, other.isAnonymous) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -578,9 +604,9 @@ public class CdpProfile {
             consent, createdAt, email,
             firstName, gender, id,
             identifiers, isAnonymous, lastName,
-            metadata, name, raw,
-            segments, sourceId, telephone,
-            title, updatedAt);
+            mapped, metadata, name,
+            raw, segments, sourceId,
+            telephone, title, updatedAt);
     }
     
     @Override
@@ -598,6 +624,7 @@ public class CdpProfile {
                 "identifiers", identifiers,
                 "isAnonymous", isAnonymous,
                 "lastName", lastName,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -634,6 +661,8 @@ public class CdpProfile {
         private Boolean isAnonymous;
 
         private String lastName;
+
+        private CdpProfileMapped mapped;
 
         private List<CdpMetadata> metadata;
 
@@ -752,6 +781,14 @@ public class CdpProfile {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CdpProfileMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * The traits/attributes of the profile
          */
         public Builder metadata(@Nullable List<CdpMetadata> metadata) {
@@ -821,9 +858,9 @@ public class CdpProfile {
                 consent, createdAt, email,
                 firstName, gender, id,
                 identifiers, isAnonymous, lastName,
-                metadata, name, raw,
-                segments, sourceId, telephone,
-                title, updatedAt);
+                mapped, metadata, name,
+                raw, segments, sourceId,
+                telephone, title, updatedAt);
         }
 
     }

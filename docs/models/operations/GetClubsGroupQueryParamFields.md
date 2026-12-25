@@ -36,3 +36,4 @@ GetClubsGroupQueryParamFields value = GetClubsGroupQueryParamFields.ID;
 | `ACTIVITY_TYPES`    | activity_types      |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

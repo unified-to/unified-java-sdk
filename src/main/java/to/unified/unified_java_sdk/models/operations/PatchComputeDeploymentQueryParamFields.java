@@ -25,7 +25,8 @@ public enum PatchComputeDeploymentQueryParamFields {
     FINISHED_AT("finished_at"),
     ERROR("error"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

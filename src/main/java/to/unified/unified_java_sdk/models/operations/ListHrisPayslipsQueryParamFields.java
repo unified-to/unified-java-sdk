@@ -36,7 +36,8 @@ public enum ListHrisPayslipsQueryParamFields {
     NET_YTD_AMOUNT("net_ytd_amount"),
     YTD_HOURS("ytd_hours"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

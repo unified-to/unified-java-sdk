@@ -120,6 +120,13 @@ public class PropertyUnit {
     private Boolean isAvailable;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyUnitMapped mapped;
+
+    /**
      * the market rent per month
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -191,6 +198,7 @@ public class PropertyUnit {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("image_urls") @Nullable List<String> imageUrls,
             @JsonProperty("is_available") @Nullable Boolean isAvailable,
+            @JsonProperty("mapped") @Nullable PropertyUnitMapped mapped,
             @JsonProperty("market_rent_amount") @Nullable Double marketRentAmount,
             @JsonProperty("metadata") @Nullable List<PropertyMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -213,6 +221,7 @@ public class PropertyUnit {
         this.id = id;
         this.imageUrls = imageUrls;
         this.isAvailable = isAvailable;
+        this.mapped = mapped;
         this.marketRentAmount = marketRentAmount;
         this.metadata = metadata;
         this.name = name;
@@ -231,7 +240,7 @@ public class PropertyUnit {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -330,6 +339,13 @@ public class PropertyUnit {
      */
     public Optional<Boolean> isAvailable() {
         return Optional.ofNullable(this.isAvailable);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyUnitMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -520,6 +536,15 @@ public class PropertyUnit {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyUnit withMapped(@Nullable PropertyUnitMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * the market rent per month
      */
     public PropertyUnit withMarketRentAmount(@Nullable Double marketRentAmount) {
@@ -615,6 +640,7 @@ public class PropertyUnit {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.imageUrls, other.imageUrls) &&
             Utils.enhancedDeepEquals(this.isAvailable, other.isAvailable) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.marketRentAmount, other.marketRentAmount) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -632,10 +658,10 @@ public class PropertyUnit {
             bathrooms, bedrooms, buildingId,
             createdAt, currency, depositAmount,
             description, floor, id,
-            imageUrls, isAvailable, marketRentAmount,
-            metadata, name, raw,
-            squareFeet, status, unittypeId,
-            updatedAt);
+            imageUrls, isAvailable, mapped,
+            marketRentAmount, metadata, name,
+            raw, squareFeet, status,
+            unittypeId, updatedAt);
     }
     
     @Override
@@ -655,6 +681,7 @@ public class PropertyUnit {
                 "id", id,
                 "imageUrls", imageUrls,
                 "isAvailable", isAvailable,
+                "mapped", mapped,
                 "marketRentAmount", marketRentAmount,
                 "metadata", metadata,
                 "name", name,
@@ -695,6 +722,8 @@ public class PropertyUnit {
         private List<String> imageUrls;
 
         private Boolean isAvailable;
+
+        private PropertyUnitMapped mapped;
 
         private Double marketRentAmount;
 
@@ -829,6 +858,14 @@ public class PropertyUnit {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyUnitMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * the market rent per month
          */
         public Builder marketRentAmount(@Nullable Double marketRentAmount) {
@@ -898,10 +935,10 @@ public class PropertyUnit {
                 bathrooms, bedrooms, buildingId,
                 createdAt, currency, depositAmount,
                 description, floor, id,
-                imageUrls, isAvailable, marketRentAmount,
-                metadata, name, raw,
-                squareFeet, status, unittypeId,
-                updatedAt);
+                imageUrls, isAvailable, mapped,
+                marketRentAmount, metadata, name,
+                raw, squareFeet, status,
+                unittypeId, updatedAt);
         }
 
     }

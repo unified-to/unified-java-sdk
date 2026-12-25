@@ -117,6 +117,13 @@ public class PaymentSubscription {
     @JsonProperty("lineitems")
     private List<PaymentLineitem> lineitems;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PaymentSubscriptionMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -175,6 +182,7 @@ public class PaymentSubscription {
             @JsonProperty("interval_unit") @Nullable IntervalUnit intervalUnit,
             @JsonProperty("invoice_id") @Nullable String invoiceId,
             @JsonProperty("lineitems") @Nullable List<PaymentLineitem> lineitems,
+            @JsonProperty("mapped") @Nullable PaymentSubscriptionMapped mapped,
             @JsonProperty("metadata") @Nullable List<PaymentMetadata> metadata,
             @JsonProperty("month") @Nullable Double month,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -197,6 +205,7 @@ public class PaymentSubscription {
         this.intervalUnit = intervalUnit;
         this.invoiceId = invoiceId;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.month = month;
         this.raw = raw;
@@ -214,7 +223,7 @@ public class PaymentSubscription {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -307,6 +316,13 @@ public class PaymentSubscription {
 
     public Optional<List<PaymentLineitem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PaymentSubscriptionMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<PaymentMetadata>> metadata() {
@@ -473,6 +489,15 @@ public class PaymentSubscription {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PaymentSubscription withMapped(@Nullable PaymentSubscriptionMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PaymentSubscription withMetadata(@Nullable List<PaymentMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -549,6 +574,7 @@ public class PaymentSubscription {
             Utils.enhancedDeepEquals(this.intervalUnit, other.intervalUnit) &&
             Utils.enhancedDeepEquals(this.invoiceId, other.invoiceId) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.month, other.month) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -566,9 +592,9 @@ public class PaymentSubscription {
             dayOfMonth, dayOfWeek, description,
             endAt, id, interval,
             intervalUnit, invoiceId, lineitems,
-            metadata, month, raw,
-            startAt, status, totalAmount,
-            updatedAt);
+            mapped, metadata, month,
+            raw, startAt, status,
+            totalAmount, updatedAt);
     }
     
     @Override
@@ -589,6 +615,7 @@ public class PaymentSubscription {
                 "intervalUnit", intervalUnit,
                 "invoiceId", invoiceId,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "metadata", metadata,
                 "month", month,
                 "raw", raw,
@@ -630,6 +657,8 @@ public class PaymentSubscription {
         private String invoiceId;
 
         private List<PaymentLineitem> lineitems;
+
+        private PaymentSubscriptionMapped mapped;
 
         private List<PaymentMetadata> metadata;
 
@@ -756,6 +785,14 @@ public class PaymentSubscription {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PaymentSubscriptionMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<PaymentMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -807,9 +844,9 @@ public class PaymentSubscription {
                 dayOfMonth, dayOfWeek, description,
                 endAt, id, interval,
                 intervalUnit, invoiceId, lineitems,
-                metadata, month, raw,
-                startAt, status, totalAmount,
-                updatedAt);
+                mapped, metadata, month,
+                raw, startAt, status,
+                totalAmount, updatedAt);
         }
 
     }

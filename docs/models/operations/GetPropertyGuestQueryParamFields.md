@@ -29,3 +29,4 @@ GetPropertyGuestQueryParamFields value = GetPropertyGuestQueryParamFields.ID;
 | `NOTES`        | notes          |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

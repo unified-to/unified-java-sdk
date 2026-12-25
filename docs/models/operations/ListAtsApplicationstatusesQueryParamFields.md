@@ -20,3 +20,4 @@ ListAtsApplicationstatusesQueryParamFields value = ListAtsApplicationstatusesQue
 | `DESCRIPTION`     | description       |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

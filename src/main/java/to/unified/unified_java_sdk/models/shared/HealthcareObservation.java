@@ -70,6 +70,13 @@ public class HealthcareObservation {
     private OffsetDateTime issuedAt;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HealthcareObservationMapped mapped;
+
+    /**
      * Custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -176,6 +183,7 @@ public class HealthcareObservation {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("interpretation") @Nullable Interpretation interpretation,
             @JsonProperty("issued_at") @Nullable OffsetDateTime issuedAt,
+            @JsonProperty("mapped") @Nullable HealthcareObservationMapped mapped,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("notes") @Nullable String notes,
@@ -197,6 +205,7 @@ public class HealthcareObservation {
         this.id = id;
         this.interpretation = interpretation;
         this.issuedAt = issuedAt;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.notes = notes;
@@ -220,7 +229,8 @@ public class HealthcareObservation {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -270,6 +280,13 @@ public class HealthcareObservation {
      */
     public Optional<OffsetDateTime> issuedAt() {
         return Optional.ofNullable(this.issuedAt);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HealthcareObservationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -439,6 +456,15 @@ public class HealthcareObservation {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HealthcareObservation withMapped(@Nullable HealthcareObservationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Custom field values
      */
     public HealthcareObservation withMetadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -581,6 +607,7 @@ public class HealthcareObservation {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.interpretation, other.interpretation) &&
             Utils.enhancedDeepEquals(this.issuedAt, other.issuedAt) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -602,11 +629,12 @@ public class HealthcareObservation {
         return Utils.enhancedHash(
             codes, components, createdAt,
             encounterId, id, interpretation,
-            issuedAt, metadata, name,
-            notes, observedAt, patientId,
-            practitionerId, raw, referenceRange,
-            status, type, updatedAt,
-            valueNumber, valueText, valueUnit);
+            issuedAt, mapped, metadata,
+            name, notes, observedAt,
+            patientId, practitionerId, raw,
+            referenceRange, status, type,
+            updatedAt, valueNumber, valueText,
+            valueUnit);
     }
     
     @Override
@@ -619,6 +647,7 @@ public class HealthcareObservation {
                 "id", id,
                 "interpretation", interpretation,
                 "issuedAt", issuedAt,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "notes", notes,
@@ -651,6 +680,8 @@ public class HealthcareObservation {
         private Interpretation interpretation;
 
         private OffsetDateTime issuedAt;
+
+        private HealthcareObservationMapped mapped;
 
         private List<HealthcareMetadata> metadata;
 
@@ -737,6 +768,14 @@ public class HealthcareObservation {
          */
         public Builder issuedAt(@Nullable OffsetDateTime issuedAt) {
             this.issuedAt = issuedAt;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HealthcareObservationMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -856,11 +895,12 @@ public class HealthcareObservation {
             return new HealthcareObservation(
                 codes, components, createdAt,
                 encounterId, id, interpretation,
-                issuedAt, metadata, name,
-                notes, observedAt, patientId,
-                practitionerId, raw, referenceRange,
-                status, type, updatedAt,
-                valueNumber, valueText, valueUnit);
+                issuedAt, mapped, metadata,
+                name, notes, observedAt,
+                patientId, practitionerId, raw,
+                referenceRange, status, type,
+                updatedAt, valueNumber, valueText,
+                valueUnit);
         }
 
     }

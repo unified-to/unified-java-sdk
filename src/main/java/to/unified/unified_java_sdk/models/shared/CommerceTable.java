@@ -85,6 +85,13 @@ public class CommerceTable {
     @JsonProperty("location_id")
     private String locationId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CommerceTableMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -149,6 +156,7 @@ public class CommerceTable {
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("layout") @Nullable PropertyCommerceTableLayout layout,
             @JsonProperty("location_id") @Nullable String locationId,
+            @JsonProperty("mapped") @Nullable CommerceTableMapped mapped,
             @JsonProperty("metadata") @Nullable List<CommerceMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("number") @Nullable String number,
@@ -167,6 +175,7 @@ public class CommerceTable {
         this.isActive = isActive;
         this.layout = layout;
         this.locationId = locationId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.number = number;
@@ -183,7 +192,8 @@ public class CommerceTable {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -245,6 +255,13 @@ public class CommerceTable {
      */
     public Optional<String> locationId() {
         return Optional.ofNullable(this.locationId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CommerceTableMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CommerceMetadata>> metadata() {
@@ -383,6 +400,15 @@ public class CommerceTable {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CommerceTable withMapped(@Nullable CommerceTableMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CommerceTable withMetadata(@Nullable List<CommerceMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -469,6 +495,7 @@ public class CommerceTable {
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.layout, other.layout) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.number, other.number) &&
@@ -485,9 +512,10 @@ public class CommerceTable {
             capacity, createdAt, description,
             floorplanIdentifier, floorplanName, guestCount,
             id, isActive, layout,
-            locationId, metadata, name,
-            number, occupiedAt, raw,
-            salesorderIds, status, updatedAt);
+            locationId, mapped, metadata,
+            name, number, occupiedAt,
+            raw, salesorderIds, status,
+            updatedAt);
     }
     
     @Override
@@ -503,6 +531,7 @@ public class CommerceTable {
                 "isActive", isActive,
                 "layout", layout,
                 "locationId", locationId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "number", number,
@@ -535,6 +564,8 @@ public class CommerceTable {
         private PropertyCommerceTableLayout layout;
 
         private String locationId;
+
+        private CommerceTableMapped mapped;
 
         private List<CommerceMetadata> metadata;
 
@@ -627,6 +658,14 @@ public class CommerceTable {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CommerceTableMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<CommerceMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -690,9 +729,10 @@ public class CommerceTable {
                 capacity, createdAt, description,
                 floorplanIdentifier, floorplanName, guestCount,
                 id, isActive, layout,
-                locationId, metadata, name,
-                number, occupiedAt, raw,
-                salesorderIds, status, updatedAt);
+                locationId, mapped, metadata,
+                name, number, occupiedAt,
+                raw, salesorderIds, status,
+                updatedAt);
         }
 
     }

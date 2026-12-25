@@ -25,7 +25,8 @@ public enum GetAccountingCashflowQueryParamFields {
     INVESTING_SECTIONS("investing_sections"),
     FINANCING_SECTIONS("financing_sections"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

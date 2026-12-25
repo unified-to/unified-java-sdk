@@ -55,6 +55,13 @@ public class RepoCommit {
     @JsonProperty("lines_deleted")
     private Double linesDeleted;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private RepoCommitMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("message")
@@ -103,6 +110,7 @@ public class RepoCommit {
             @JsonProperty("lines_added") @Nullable Double linesAdded,
             @JsonProperty("lines_changed") @Nullable Double linesChanged,
             @JsonProperty("lines_deleted") @Nullable Double linesDeleted,
+            @JsonProperty("mapped") @Nullable RepoCommitMapped mapped,
             @JsonProperty("message") @Nullable String message,
             @JsonProperty("metadata") @Nullable List<RepoMetadata> metadata,
             @JsonProperty("pullrequest_ids") @Nullable List<String> pullrequestIds,
@@ -116,6 +124,7 @@ public class RepoCommit {
         this.linesAdded = linesAdded;
         this.linesChanged = linesChanged;
         this.linesDeleted = linesDeleted;
+        this.mapped = mapped;
         this.message = message;
         this.metadata = metadata;
         this.pullrequestIds = pullrequestIds;
@@ -131,8 +140,8 @@ public class RepoCommit {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, repoId, null,
-            null);
+            null, null, repoId,
+            null, null);
     }
 
     /**
@@ -163,6 +172,13 @@ public class RepoCommit {
 
     public Optional<Double> linesDeleted() {
         return Optional.ofNullable(this.linesDeleted);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<RepoCommitMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<String> message() {
@@ -249,6 +265,15 @@ public class RepoCommit {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public RepoCommit withMapped(@Nullable RepoCommitMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public RepoCommit withMessage(@Nullable String message) {
         this.message = message;
         return this;
@@ -316,6 +341,7 @@ public class RepoCommit {
             Utils.enhancedDeepEquals(this.linesAdded, other.linesAdded) &&
             Utils.enhancedDeepEquals(this.linesChanged, other.linesChanged) &&
             Utils.enhancedDeepEquals(this.linesDeleted, other.linesDeleted) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.message, other.message) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.pullrequestIds, other.pullrequestIds) &&
@@ -330,9 +356,9 @@ public class RepoCommit {
         return Utils.enhancedHash(
             branchId, createdAt, id,
             linesAdded, linesChanged, linesDeleted,
-            message, metadata, pullrequestIds,
-            raw, repoId, updatedAt,
-            userId);
+            mapped, message, metadata,
+            pullrequestIds, raw, repoId,
+            updatedAt, userId);
     }
     
     @Override
@@ -344,6 +370,7 @@ public class RepoCommit {
                 "linesAdded", linesAdded,
                 "linesChanged", linesChanged,
                 "linesDeleted", linesDeleted,
+                "mapped", mapped,
                 "message", message,
                 "metadata", metadata,
                 "pullrequestIds", pullrequestIds,
@@ -367,6 +394,8 @@ public class RepoCommit {
         private Double linesChanged;
 
         private Double linesDeleted;
+
+        private RepoCommitMapped mapped;
 
         private String message;
 
@@ -422,6 +451,14 @@ public class RepoCommit {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable RepoCommitMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder message(@Nullable String message) {
             this.message = message;
             return this;
@@ -470,9 +507,9 @@ public class RepoCommit {
             return new RepoCommit(
                 branchId, createdAt, id,
                 linesAdded, linesChanged, linesDeleted,
-                message, metadata, pullrequestIds,
-                raw, repoId, updatedAt,
-                userId);
+                mapped, message, metadata,
+                pullrequestIds, raw, repoId,
+                updatedAt, userId);
         }
 
     }

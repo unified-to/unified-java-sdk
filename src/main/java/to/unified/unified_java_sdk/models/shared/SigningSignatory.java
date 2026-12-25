@@ -55,6 +55,13 @@ public class SigningSignatory {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private SigningSignatoryMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -116,6 +123,7 @@ public class SigningSignatory {
             @JsonProperty("document_id") @Nullable String documentId,
             @JsonProperty("email") @Nullable String email,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable SigningSignatoryMapped mapped,
             @JsonProperty("metadata") @Nullable List<SigningMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("order") @Nullable Double order,
@@ -129,6 +137,7 @@ public class SigningSignatory {
         this.documentId = documentId;
         this.email = email;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.order = order;
@@ -144,7 +153,7 @@ public class SigningSignatory {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -180,6 +189,13 @@ public class SigningSignatory {
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<SigningSignatoryMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<SigningMetadata>> metadata() {
@@ -285,6 +301,15 @@ public class SigningSignatory {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public SigningSignatory withMapped(@Nullable SigningSignatoryMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public SigningSignatory withMetadata(@Nullable List<SigningMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -369,6 +394,7 @@ public class SigningSignatory {
             Utils.enhancedDeepEquals(this.documentId, other.documentId) &&
             Utils.enhancedDeepEquals(this.email, other.email) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.order, other.order) &&
@@ -383,10 +409,10 @@ public class SigningSignatory {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, declineReason, documentId,
-            email, id, metadata,
-            name, order, raw,
-            role, signedAt, status,
-            updatedAt);
+            email, id, mapped,
+            metadata, name, order,
+            raw, role, signedAt,
+            status, updatedAt);
     }
     
     @Override
@@ -397,6 +423,7 @@ public class SigningSignatory {
                 "documentId", documentId,
                 "email", email,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "order", order,
@@ -419,6 +446,8 @@ public class SigningSignatory {
         private String email;
 
         private String id;
+
+        private SigningSignatoryMapped mapped;
 
         private List<SigningMetadata> metadata;
 
@@ -477,6 +506,14 @@ public class SigningSignatory {
          */
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable SigningSignatoryMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -544,10 +581,10 @@ public class SigningSignatory {
         public SigningSignatory build() {
             return new SigningSignatory(
                 createdAt, declineReason, documentId,
-                email, id, metadata,
-                name, order, raw,
-                role, signedAt, status,
-                updatedAt);
+                email, id, mapped,
+                metadata, name, order,
+                raw, role, signedAt,
+                status, updatedAt);
         }
 
     }

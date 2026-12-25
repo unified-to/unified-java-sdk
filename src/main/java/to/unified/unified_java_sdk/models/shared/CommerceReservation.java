@@ -73,6 +73,13 @@ public class CommerceReservation {
     @JsonProperty("location_id")
     private String locationId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CommerceReservationMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -140,6 +147,7 @@ public class CommerceReservation {
             @JsonProperty("item_id") @Nullable String itemId,
             @JsonProperty("item_name") @Nullable String itemName,
             @JsonProperty("location_id") @Nullable String locationId,
+            @JsonProperty("mapped") @Nullable CommerceReservationMapped mapped,
             @JsonProperty("metadata") @Nullable List<CommerceMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -159,6 +167,7 @@ public class CommerceReservation {
         this.itemId = itemId;
         this.itemName = itemName;
         this.locationId = locationId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.notes = notes;
         this.raw = raw;
@@ -178,7 +187,7 @@ public class CommerceReservation {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -227,6 +236,13 @@ public class CommerceReservation {
      */
     public Optional<String> locationId() {
         return Optional.ofNullable(this.locationId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CommerceReservationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CommerceMetadata>> metadata() {
@@ -349,6 +365,15 @@ public class CommerceReservation {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CommerceReservation withMapped(@Nullable CommerceReservationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CommerceReservation withMetadata(@Nullable List<CommerceMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -437,6 +462,7 @@ public class CommerceReservation {
             Utils.enhancedDeepEquals(this.itemId, other.itemId) &&
             Utils.enhancedDeepEquals(this.itemName, other.itemName) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -455,10 +481,10 @@ public class CommerceReservation {
             createdAt, endAt, guestEmail,
             guestName, guestPhone, id,
             itemId, itemName, locationId,
-            metadata, notes, raw,
-            size, staffName, staffUserId,
-            startAt, status, updatedAt,
-            url);
+            mapped, metadata, notes,
+            raw, size, staffName,
+            staffUserId, startAt, status,
+            updatedAt, url);
     }
     
     @Override
@@ -473,6 +499,7 @@ public class CommerceReservation {
                 "itemId", itemId,
                 "itemName", itemName,
                 "locationId", locationId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "notes", notes,
                 "raw", raw,
@@ -505,6 +532,8 @@ public class CommerceReservation {
         private String itemName;
 
         private String locationId;
+
+        private CommerceReservationMapped mapped;
 
         private List<CommerceMetadata> metadata;
 
@@ -587,6 +616,14 @@ public class CommerceReservation {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CommerceReservationMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<CommerceMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -651,10 +688,10 @@ public class CommerceReservation {
                 createdAt, endAt, guestEmail,
                 guestName, guestPhone, id,
                 itemId, itemName, locationId,
-                metadata, notes, raw,
-                size, staffName, staffUserId,
-                startAt, status, updatedAt,
-                url);
+                mapped, metadata, notes,
+                raw, size, staffName,
+                staffUserId, startAt, status,
+                updatedAt, url);
         }
 
     }

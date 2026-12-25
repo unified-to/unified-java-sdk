@@ -35,4 +35,5 @@ UpdateCommerceLocationQueryParamFields value = UpdateCommerceLocationQueryParamF
 | `MEDIA`           | media             |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |
 | `CATEGORIES`      | categories        |

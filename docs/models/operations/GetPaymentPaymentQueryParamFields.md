@@ -44,3 +44,4 @@ GetPaymentPaymentQueryParamFields value = GetPaymentPaymentQueryParamFields.ID;
 | `NET_AMOUNT`      | net_amount        |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

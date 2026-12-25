@@ -67,6 +67,13 @@ public class PrintingOrder {
     @JsonProperty("lineitems")
     private List<PrintingLineitem> lineitems;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PrintingOrderMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -147,6 +154,7 @@ public class PrintingOrder {
             @JsonProperty("external_identifier") @Nullable String externalIdentifier,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("lineitems") @Nullable List<PrintingLineitem> lineitems,
+            @JsonProperty("mapped") @Nullable PrintingOrderMapped mapped,
             @JsonProperty("metadata") @Nullable List<PrintingMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("shipments") @Nullable List<PrintingShipment> shipments,
@@ -165,6 +173,7 @@ public class PrintingOrder {
         this.externalIdentifier = externalIdentifier;
         this.id = id;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.shipments = shipments;
@@ -184,7 +193,8 @@ public class PrintingOrder {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -225,6 +235,13 @@ public class PrintingOrder {
 
     public Optional<List<PrintingLineitem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PrintingOrderMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<PrintingMetadata>> metadata() {
@@ -354,6 +371,15 @@ public class PrintingOrder {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PrintingOrder withMapped(@Nullable PrintingOrderMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PrintingOrder withMetadata(@Nullable List<PrintingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -461,6 +487,7 @@ public class PrintingOrder {
             Utils.enhancedDeepEquals(this.externalIdentifier, other.externalIdentifier) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.shipments, other.shipments) &&
@@ -479,10 +506,11 @@ public class PrintingOrder {
         return Utils.enhancedHash(
             createdAt, currency, customerIdentifier,
             discountAmount, externalIdentifier, id,
-            lineitems, metadata, raw,
-            shipments, shippingAddress, shippingAmount,
-            shippingMethod, status, subtotalAmount,
-            taxAmount, totalAmount, updatedAt);
+            lineitems, mapped, metadata,
+            raw, shipments, shippingAddress,
+            shippingAmount, shippingMethod, status,
+            subtotalAmount, taxAmount, totalAmount,
+            updatedAt);
     }
     
     @Override
@@ -495,6 +523,7 @@ public class PrintingOrder {
                 "externalIdentifier", externalIdentifier,
                 "id", id,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "shipments", shipments,
@@ -524,6 +553,8 @@ public class PrintingOrder {
         private String id;
 
         private List<PrintingLineitem> lineitems;
+
+        private PrintingOrderMapped mapped;
 
         private List<PrintingMetadata> metadata;
 
@@ -595,6 +626,14 @@ public class PrintingOrder {
 
         public Builder lineitems(@Nullable List<PrintingLineitem> lineitems) {
             this.lineitems = lineitems;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PrintingOrderMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -681,10 +720,11 @@ public class PrintingOrder {
             return new PrintingOrder(
                 createdAt, currency, customerIdentifier,
                 discountAmount, externalIdentifier, id,
-                lineitems, metadata, raw,
-                shipments, shippingAddress, shippingAmount,
-                shippingMethod, status, subtotalAmount,
-                taxAmount, totalAmount, updatedAt);
+                lineitems, mapped, metadata,
+                raw, shipments, shippingAddress,
+                shippingAmount, shippingMethod, status,
+                subtotalAmount, taxAmount, totalAmount,
+                updatedAt);
         }
 
     }

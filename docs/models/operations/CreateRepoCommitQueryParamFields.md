@@ -26,3 +26,4 @@ CreateRepoCommitQueryParamFields value = CreateRepoCommitQueryParamFields.ID;
 | `LINES_CHANGED`   | lines_changed     |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

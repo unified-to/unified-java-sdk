@@ -42,6 +42,13 @@ public class UcScorecardtemplate {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private UcScorecardtemplateMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -75,6 +82,7 @@ public class UcScorecardtemplate {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable UcScorecardtemplateMapped mapped,
             @JsonProperty("metadata") @Nullable List<UcMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("questions") @Nullable List<UcScorecardtemplateQuestion> questions,
@@ -84,6 +92,7 @@ public class UcScorecardtemplate {
         this.description = description;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.questions = questions;
@@ -94,7 +103,8 @@ public class UcScorecardtemplate {
     public UcScorecardtemplate() {
         this(null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -114,6 +124,13 @@ public class UcScorecardtemplate {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<UcScorecardtemplateMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<UcMetadata>> metadata() {
@@ -171,6 +188,15 @@ public class UcScorecardtemplate {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public UcScorecardtemplate withMapped(@Nullable UcScorecardtemplateMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public UcScorecardtemplate withMetadata(@Nullable List<UcMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -218,6 +244,7 @@ public class UcScorecardtemplate {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.questions, other.questions) &&
@@ -229,8 +256,9 @@ public class UcScorecardtemplate {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, description, id,
-            isActive, metadata, name,
-            questions, raw, updatedAt);
+            isActive, mapped, metadata,
+            name, questions, raw,
+            updatedAt);
     }
     
     @Override
@@ -240,6 +268,7 @@ public class UcScorecardtemplate {
                 "description", description,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "questions", questions,
@@ -257,6 +286,8 @@ public class UcScorecardtemplate {
         private String id;
 
         private Boolean isActive;
+
+        private UcScorecardtemplateMapped mapped;
 
         private List<UcMetadata> metadata;
 
@@ -295,6 +326,14 @@ public class UcScorecardtemplate {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable UcScorecardtemplateMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<UcMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -326,8 +365,9 @@ public class UcScorecardtemplate {
         public UcScorecardtemplate build() {
             return new UcScorecardtemplate(
                 createdAt, description, id,
-                isActive, metadata, name,
-                questions, raw, updatedAt);
+                isActive, mapped, metadata,
+                name, questions, raw,
+                updatedAt);
         }
 
     }

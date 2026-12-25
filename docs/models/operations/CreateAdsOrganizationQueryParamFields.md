@@ -25,3 +25,4 @@ CreateAdsOrganizationQueryParamFields value = CreateAdsOrganizationQueryParamFie
 | `MANAGERS`       | managers         |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

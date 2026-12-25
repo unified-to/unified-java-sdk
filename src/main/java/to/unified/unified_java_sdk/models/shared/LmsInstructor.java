@@ -59,6 +59,13 @@ public class LmsInstructor {
     @JsonProperty("last_name")
     private String lastName;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private LmsInstructorMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -100,6 +107,7 @@ public class LmsInstructor {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("image_url") @Nullable String imageUrl,
             @JsonProperty("last_name") @Nullable String lastName,
+            @JsonProperty("mapped") @Nullable LmsInstructorMapped mapped,
             @JsonProperty("metadata") @Nullable List<LmsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -113,6 +121,7 @@ public class LmsInstructor {
         this.id = id;
         this.imageUrl = imageUrl;
         this.lastName = lastName;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -126,7 +135,7 @@ public class LmsInstructor {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -162,6 +171,13 @@ public class LmsInstructor {
 
     public Optional<String> lastName() {
         return Optional.ofNullable(this.lastName);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<LmsInstructorMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<LmsMetadata>> metadata() {
@@ -245,6 +261,15 @@ public class LmsInstructor {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public LmsInstructor withMapped(@Nullable LmsInstructorMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public LmsInstructor withMetadata(@Nullable List<LmsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -301,6 +326,7 @@ public class LmsInstructor {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.imageUrl, other.imageUrl) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -314,9 +340,9 @@ public class LmsInstructor {
         return Utils.enhancedHash(
             unifiedPersonIds, createdAt, emails,
             firstName, id, imageUrl,
-            lastName, metadata, name,
-            raw, telephones, title,
-            updatedAt);
+            lastName, mapped, metadata,
+            name, raw, telephones,
+            title, updatedAt);
     }
     
     @Override
@@ -329,6 +355,7 @@ public class LmsInstructor {
                 "id", id,
                 "imageUrl", imageUrl,
                 "lastName", lastName,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -353,6 +380,8 @@ public class LmsInstructor {
         private String imageUrl;
 
         private String lastName;
+
+        private LmsInstructorMapped mapped;
 
         private List<LmsMetadata> metadata;
 
@@ -412,6 +441,14 @@ public class LmsInstructor {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable LmsInstructorMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<LmsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -449,9 +486,9 @@ public class LmsInstructor {
             return new LmsInstructor(
                 unifiedPersonIds, createdAt, emails,
                 firstName, id, imageUrl,
-                lastName, metadata, name,
-                raw, telephones, title,
-                updatedAt);
+                lastName, mapped, metadata,
+                name, raw, telephones,
+                title, updatedAt);
         }
 
     }

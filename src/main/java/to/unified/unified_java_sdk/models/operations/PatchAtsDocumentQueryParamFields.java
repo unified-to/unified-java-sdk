@@ -21,7 +21,8 @@ public enum PatchAtsDocumentQueryParamFields {
     JOB_ID("job_id"),
     USER_ID("user_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

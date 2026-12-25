@@ -35,3 +35,4 @@ UpdatePlmPartQueryParamFields value = UpdatePlmPartQueryParamFields.ID;
 | `URL`               | url                 |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

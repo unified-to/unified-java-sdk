@@ -31,3 +31,4 @@ CreatePrintingOrderQueryParamFields value = CreatePrintingOrderQueryParamFields.
 | `SHIPMENTS`           | shipments             |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

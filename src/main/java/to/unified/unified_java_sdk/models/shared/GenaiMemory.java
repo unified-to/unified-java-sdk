@@ -45,6 +45,13 @@ public class GenaiMemory {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private GenaiMemoryMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -96,6 +103,7 @@ public class GenaiMemory {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable GenaiMemoryMapped mapped,
             @JsonProperty("metadata") @Nullable List<GenaiMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -107,6 +115,7 @@ public class GenaiMemory {
         this.createdAt = createdAt;
         this.description = description;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.parentId = parentId;
@@ -120,7 +129,7 @@ public class GenaiMemory {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -146,6 +155,13 @@ public class GenaiMemory {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<GenaiMemoryMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<GenaiMetadata>> metadata() {
@@ -229,6 +245,15 @@ public class GenaiMemory {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public GenaiMemory withMapped(@Nullable GenaiMemoryMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public GenaiMemory withMetadata(@Nullable List<GenaiMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -300,6 +325,7 @@ public class GenaiMemory {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -313,9 +339,9 @@ public class GenaiMemory {
     public int hashCode() {
         return Utils.enhancedHash(
             content, createdAt, description,
-            id, metadata, name,
-            parentId, raw, type,
-            updatedAt, userIdentifier);
+            id, mapped, metadata,
+            name, parentId, raw,
+            type, updatedAt, userIdentifier);
     }
     
     @Override
@@ -325,6 +351,7 @@ public class GenaiMemory {
                 "createdAt", createdAt,
                 "description", description,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "parentId", parentId,
@@ -344,6 +371,8 @@ public class GenaiMemory {
         private String description;
 
         private String id;
+
+        private GenaiMemoryMapped mapped;
 
         private List<GenaiMetadata> metadata;
 
@@ -389,6 +418,14 @@ public class GenaiMemory {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable GenaiMemoryMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -445,9 +482,9 @@ public class GenaiMemory {
         public GenaiMemory build() {
             return new GenaiMemory(
                 content, createdAt, description,
-                id, metadata, name,
-                parentId, raw, type,
-                updatedAt, userIdentifier);
+                id, mapped, metadata,
+                name, parentId, raw,
+                type, updatedAt, userIdentifier);
         }
 
     }

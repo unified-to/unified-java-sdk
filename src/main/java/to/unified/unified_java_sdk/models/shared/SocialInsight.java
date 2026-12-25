@@ -41,6 +41,13 @@ public class SocialInsight {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private SocialInsightMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -93,6 +100,7 @@ public class SocialInsight {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("date") @Nullable OffsetDateTime date,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable SocialInsightMapped mapped,
             @JsonProperty("metadata") @Nullable List<SocialMetadata> metadata,
             @JsonProperty("metric") @Nullable Metric metric,
             @JsonProperty("period") @Nullable Period period,
@@ -103,6 +111,7 @@ public class SocialInsight {
         this.createdAt = createdAt;
         this.date = date;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.metric = metric;
         this.period = period;
@@ -116,7 +125,7 @@ public class SocialInsight {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -138,6 +147,13 @@ public class SocialInsight {
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<SocialInsightMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<SocialMetadata>> metadata() {
@@ -218,6 +234,15 @@ public class SocialInsight {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public SocialInsight withMapped(@Nullable SocialInsightMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public SocialInsight withMetadata(@Nullable List<SocialMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -291,6 +316,7 @@ public class SocialInsight {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.date, other.date) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.metric, other.metric) &&
             Utils.enhancedDeepEquals(this.period, other.period) &&
@@ -304,9 +330,9 @@ public class SocialInsight {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, date, id,
-            metadata, metric, period,
-            postId, profileId, raw,
-            value);
+            mapped, metadata, metric,
+            period, postId, profileId,
+            raw, value);
     }
     
     @Override
@@ -315,6 +341,7 @@ public class SocialInsight {
                 "createdAt", createdAt,
                 "date", date,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "metric", metric,
                 "period", period,
@@ -332,6 +359,8 @@ public class SocialInsight {
         private OffsetDateTime date;
 
         private String id;
+
+        private SocialInsightMapped mapped;
 
         private List<SocialMetadata> metadata;
 
@@ -372,6 +401,14 @@ public class SocialInsight {
          */
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable SocialInsightMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -431,9 +468,9 @@ public class SocialInsight {
         public SocialInsight build() {
             return new SocialInsight(
                 createdAt, date, id,
-                metadata, metric, period,
-                postId, profileId, raw,
-                value);
+                mapped, metadata, metric,
+                period, postId, profileId,
+                raw, value);
         }
 
     }

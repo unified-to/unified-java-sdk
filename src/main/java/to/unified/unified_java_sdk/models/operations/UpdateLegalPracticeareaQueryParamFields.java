@@ -17,7 +17,8 @@ public enum UpdateLegalPracticeareaQueryParamFields {
     CODE("code"),
     IS_ACTIVE("is_active"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

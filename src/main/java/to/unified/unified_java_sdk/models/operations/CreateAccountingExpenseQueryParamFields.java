@@ -38,7 +38,8 @@ public enum CreateAccountingExpenseQueryParamFields {
     TAXRATE_ID("taxrate_id"),
     EXCHANGE_RATE("exchange_rate"),
     TYPE("type"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

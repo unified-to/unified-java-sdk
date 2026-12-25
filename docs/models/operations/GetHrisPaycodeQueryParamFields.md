@@ -28,3 +28,4 @@ GetHrisPaycodeQueryParamFields value = GetHrisPaycodeQueryParamFields.ID;
 | `IS_RETIREMENT_ELIGIBLE` | is_retirement_eligible   |
 | `METADATA`               | metadata                 |
 | `RAW`                    | raw                      |
+| `MAPPED`                 | mapped                   |

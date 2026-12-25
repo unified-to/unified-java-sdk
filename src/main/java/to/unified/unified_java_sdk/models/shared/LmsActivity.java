@@ -67,6 +67,13 @@ public class LmsActivity {
     @JsonProperty("is_completed")
     private Boolean isCompleted;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private LmsActivityMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -113,6 +120,7 @@ public class LmsActivity {
             @JsonProperty("duration_minutes") @Nullable Double durationMinutes,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_completed") @Nullable Boolean isCompleted,
+            @JsonProperty("mapped") @Nullable LmsActivityMapped mapped,
             @JsonProperty("metadata") @Nullable List<LmsMetadata> metadata,
             @JsonProperty("progress_percentage") @Nullable Double progressPercentage,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -127,6 +135,7 @@ public class LmsActivity {
         this.durationMinutes = durationMinutes;
         this.id = id;
         this.isCompleted = isCompleted;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.progressPercentage = progressPercentage;
         this.raw = raw;
@@ -140,7 +149,7 @@ public class LmsActivity {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<String> assignedGrade() {
@@ -182,6 +191,13 @@ public class LmsActivity {
 
     public Optional<Boolean> isCompleted() {
         return Optional.ofNullable(this.isCompleted);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<LmsActivityMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<LmsMetadata>> metadata() {
@@ -279,6 +295,15 @@ public class LmsActivity {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public LmsActivity withMapped(@Nullable LmsActivityMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public LmsActivity withMetadata(@Nullable List<LmsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -342,6 +367,7 @@ public class LmsActivity {
             Utils.enhancedDeepEquals(this.durationMinutes, other.durationMinutes) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isCompleted, other.isCompleted) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.progressPercentage, other.progressPercentage) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -355,9 +381,9 @@ public class LmsActivity {
         return Utils.enhancedHash(
             assignedGrade, completedAt, contentId,
             courseId, createdAt, durationMinutes,
-            id, isCompleted, metadata,
-            progressPercentage, raw, startedAt,
-            studentId, updatedAt);
+            id, isCompleted, mapped,
+            metadata, progressPercentage, raw,
+            startedAt, studentId, updatedAt);
     }
     
     @Override
@@ -371,6 +397,7 @@ public class LmsActivity {
                 "durationMinutes", durationMinutes,
                 "id", id,
                 "isCompleted", isCompleted,
+                "mapped", mapped,
                 "metadata", metadata,
                 "progressPercentage", progressPercentage,
                 "raw", raw,
@@ -397,6 +424,8 @@ public class LmsActivity {
         private String id;
 
         private Boolean isCompleted;
+
+        private LmsActivityMapped mapped;
 
         private List<LmsMetadata> metadata;
 
@@ -463,6 +492,14 @@ public class LmsActivity {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable LmsActivityMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<LmsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -506,9 +543,9 @@ public class LmsActivity {
             return new LmsActivity(
                 assignedGrade, completedAt, contentId,
                 courseId, createdAt, durationMinutes,
-                id, isCompleted, metadata,
-                progressPercentage, raw, startedAt,
-                studentId, updatedAt);
+                id, isCompleted, mapped,
+                metadata, progressPercentage, raw,
+                startedAt, studentId, updatedAt);
         }
 
     }

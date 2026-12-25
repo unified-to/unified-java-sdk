@@ -48,6 +48,13 @@ public class RepoPullrequest {
     @JsonProperty("labels")
     private List<String> labels;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private RepoPullrequestMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -109,6 +116,7 @@ public class RepoPullrequest {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("labels") @Nullable List<String> labels,
+            @JsonProperty("mapped") @Nullable RepoPullrequestMapped mapped,
             @JsonProperty("metadata") @Nullable List<RepoMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -124,6 +132,7 @@ public class RepoPullrequest {
         this.createdAt = createdAt;
         this.id = id;
         this.labels = labels;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.notes = notes;
         this.raw = raw;
@@ -141,7 +150,8 @@ public class RepoPullrequest {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -168,6 +178,13 @@ public class RepoPullrequest {
 
     public Optional<List<String>> labels() {
         return Optional.ofNullable(this.labels);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<RepoPullrequestMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<RepoMetadata>> metadata() {
@@ -257,6 +274,15 @@ public class RepoPullrequest {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public RepoPullrequest withMapped(@Nullable RepoPullrequestMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public RepoPullrequest withMetadata(@Nullable List<RepoMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -338,6 +364,7 @@ public class RepoPullrequest {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.labels, other.labels) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -354,10 +381,11 @@ public class RepoPullrequest {
     public int hashCode() {
         return Utils.enhancedHash(
             closedAt, commitIds, createdAt,
-            id, labels, metadata,
-            notes, raw, repoId,
-            sourceBranchId, status, targetBranchId,
-            title, updatedAt, userIds);
+            id, labels, mapped,
+            metadata, notes, raw,
+            repoId, sourceBranchId, status,
+            targetBranchId, title, updatedAt,
+            userIds);
     }
     
     @Override
@@ -368,6 +396,7 @@ public class RepoPullrequest {
                 "createdAt", createdAt,
                 "id", id,
                 "labels", labels,
+                "mapped", mapped,
                 "metadata", metadata,
                 "notes", notes,
                 "raw", raw,
@@ -392,6 +421,8 @@ public class RepoPullrequest {
         private String id;
 
         private List<String> labels;
+
+        private RepoPullrequestMapped mapped;
 
         private List<RepoMetadata> metadata;
 
@@ -445,6 +476,14 @@ public class RepoPullrequest {
 
         public Builder labels(@Nullable List<String> labels) {
             this.labels = labels;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable RepoPullrequestMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -507,10 +546,11 @@ public class RepoPullrequest {
         public RepoPullrequest build() {
             return new RepoPullrequest(
                 closedAt, commitIds, createdAt,
-                id, labels, metadata,
-                notes, raw, repoId,
-                sourceBranchId, status, targetBranchId,
-                title, updatedAt, userIds);
+                id, labels, mapped,
+                metadata, notes, raw,
+                repoId, sourceBranchId, status,
+                targetBranchId, title, updatedAt,
+                userIds);
         }
 
     }

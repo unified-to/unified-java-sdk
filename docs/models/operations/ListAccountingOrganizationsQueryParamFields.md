@@ -32,3 +32,4 @@ ListAccountingOrganizationsQueryParamFields value = ListAccountingOrganizationsQ
 | `METADATA`              | metadata                |
 | `REGISTRATION_NUMBER`   | registration_number     |
 | `RAW`                   | raw                     |
+| `MAPPED`                | mapped                  |

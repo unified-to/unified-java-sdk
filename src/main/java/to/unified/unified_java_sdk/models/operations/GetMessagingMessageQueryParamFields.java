@@ -31,7 +31,8 @@ public enum GetMessagingMessageQueryParamFields {
     IS_UNREAD("is_unread"),
     BUTTONS("buttons"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -169,6 +169,13 @@ public class PropertyListing {
     private Double longitude;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyListingMapped mapped;
+
+    /**
      * maximum length of stay, in nights
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -296,6 +303,7 @@ public class PropertyListing {
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("latitude") @Nullable Double latitude,
             @JsonProperty("longitude") @Nullable Double longitude,
+            @JsonProperty("mapped") @Nullable PropertyListingMapped mapped,
             @JsonProperty("max_nights") @Nullable Double maxNights,
             @JsonProperty("max_occupancy") @Nullable Double maxOccupancy,
             @JsonProperty("metadata") @Nullable List<PropertyMetadata> metadata,
@@ -332,6 +340,7 @@ public class PropertyListing {
         this.isActive = isActive;
         this.latitude = latitude;
         this.longitude = longitude;
+        this.mapped = mapped;
         this.maxNights = maxNights;
         this.maxOccupancy = maxOccupancy;
         this.metadata = metadata;
@@ -361,7 +370,8 @@ public class PropertyListing {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -509,6 +519,13 @@ public class PropertyListing {
      */
     public Optional<Double> longitude() {
         return Optional.ofNullable(this.longitude);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyListingMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -811,6 +828,15 @@ public class PropertyListing {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyListing withMapped(@Nullable PropertyListingMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * maximum length of stay, in nights
      */
     public PropertyListing withMaxNights(@Nullable Double maxNights) {
@@ -976,6 +1002,7 @@ public class PropertyListing {
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.latitude, other.latitude) &&
             Utils.enhancedDeepEquals(this.longitude, other.longitude) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maxNights, other.maxNights) &&
             Utils.enhancedDeepEquals(this.maxOccupancy, other.maxOccupancy) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
@@ -1003,11 +1030,12 @@ public class PropertyListing {
             currency, description, houseRules,
             id, imageUrls, internalName,
             isActive, latitude, longitude,
-            maxNights, maxOccupancy, metadata,
-            minNights, name, ownerUserIds,
-            rating, raw, reviewCount,
-            startPriceAmount, timezone, type,
-            unittypeIds, updatedAt, webUrl);
+            mapped, maxNights, maxOccupancy,
+            metadata, minNights, name,
+            ownerUserIds, rating, raw,
+            reviewCount, startPriceAmount, timezone,
+            type, unittypeIds, updatedAt,
+            webUrl);
     }
     
     @Override
@@ -1034,6 +1062,7 @@ public class PropertyListing {
                 "isActive", isActive,
                 "latitude", latitude,
                 "longitude", longitude,
+                "mapped", mapped,
                 "maxNights", maxNights,
                 "maxOccupancy", maxOccupancy,
                 "metadata", metadata,
@@ -1095,6 +1124,8 @@ public class PropertyListing {
         private Double latitude;
 
         private Double longitude;
+
+        private PropertyListingMapped mapped;
 
         private Double maxNights;
 
@@ -1299,6 +1330,14 @@ public class PropertyListing {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyListingMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * maximum length of stay, in nights
          */
         public Builder maxNights(@Nullable Double maxNights) {
@@ -1427,11 +1466,12 @@ public class PropertyListing {
                 currency, description, houseRules,
                 id, imageUrls, internalName,
                 isActive, latitude, longitude,
-                maxNights, maxOccupancy, metadata,
-                minNights, name, ownerUserIds,
-                rating, raw, reviewCount,
-                startPriceAmount, timezone, type,
-                unittypeIds, updatedAt, webUrl);
+                mapped, maxNights, maxOccupancy,
+                metadata, minNights, name,
+                ownerUserIds, rating, raw,
+                reviewCount, startPriceAmount, timezone,
+                type, unittypeIds, updatedAt,
+                webUrl);
         }
 
     }

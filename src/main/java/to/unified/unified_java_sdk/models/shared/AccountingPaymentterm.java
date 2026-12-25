@@ -92,6 +92,13 @@ public class AccountingPaymentterm {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingPaymenttermMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -139,6 +146,7 @@ public class AccountingPaymentterm {
             @JsonProperty("due_next_month_days") @Nullable Double dueNextMonthDays,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable AccountingPaymenttermMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -156,6 +164,7 @@ public class AccountingPaymentterm {
         this.dueNextMonthDays = dueNextMonthDays;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.organizationId = organizationId;
@@ -170,7 +179,7 @@ public class AccountingPaymentterm {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -239,6 +248,13 @@ public class AccountingPaymentterm {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingPaymenttermMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -366,6 +382,15 @@ public class AccountingPaymentterm {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingPaymentterm withMapped(@Nullable AccountingPaymenttermMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingPaymentterm withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -429,6 +454,7 @@ public class AccountingPaymentterm {
             Utils.enhancedDeepEquals(this.dueNextMonthDays, other.dueNextMonthDays) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -443,9 +469,9 @@ public class AccountingPaymentterm {
             category, createdAt, dayOfMonthDue,
             description, discountDayOfMonth, discountDays,
             discountPercent, dueDays, dueNextMonthDays,
-            id, isActive, metadata,
-            name, organizationId, raw,
-            type, updatedAt);
+            id, isActive, mapped,
+            metadata, name, organizationId,
+            raw, type, updatedAt);
     }
     
     @Override
@@ -462,6 +488,7 @@ public class AccountingPaymentterm {
                 "dueNextMonthDays", dueNextMonthDays,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "organizationId", organizationId,
@@ -494,6 +521,8 @@ public class AccountingPaymentterm {
         private String id;
 
         private Boolean isActive;
+
+        private AccountingPaymenttermMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -590,6 +619,14 @@ public class AccountingPaymentterm {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingPaymenttermMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -631,9 +668,9 @@ public class AccountingPaymentterm {
                 category, createdAt, dayOfMonthDue,
                 description, discountDayOfMonth, discountDays,
                 discountPercent, dueDays, dueNextMonthDays,
-                id, isActive, metadata,
-                name, organizationId, raw,
-                type, updatedAt);
+                id, isActive, mapped,
+                metadata, name, organizationId,
+                raw, type, updatedAt);
         }
 
     }

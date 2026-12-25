@@ -14,7 +14,8 @@ public enum CreateDatastoreQueryQueryParamFields {
     QUERY("query"),
     RESPONSE("response"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

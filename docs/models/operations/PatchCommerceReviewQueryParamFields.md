@@ -38,3 +38,4 @@ PatchCommerceReviewQueryParamFields value = PatchCommerceReviewQueryParamFields.
 | `METADATA`          | metadata            |
 | `URL`               | url                 |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

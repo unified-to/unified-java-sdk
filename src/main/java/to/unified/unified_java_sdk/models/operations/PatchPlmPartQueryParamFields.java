@@ -30,7 +30,8 @@ public enum PatchPlmPartQueryParamFields {
     FILE_IDS("file_ids"),
     URL("url"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

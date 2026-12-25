@@ -22,3 +22,4 @@ GetComputeRegionQueryParamFields value = GetComputeRegionQueryParamFields.ID;
 | `GPU_MODELS` | gpu_models   |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

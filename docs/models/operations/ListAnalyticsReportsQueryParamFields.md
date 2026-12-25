@@ -22,3 +22,4 @@ ListAnalyticsReportsQueryParamFields value = ListAnalyticsReportsQueryParamField
 | `METRICS`     | metrics       |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

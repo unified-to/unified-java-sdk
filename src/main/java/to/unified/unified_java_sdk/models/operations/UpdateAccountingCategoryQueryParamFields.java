@@ -20,7 +20,8 @@ public enum UpdateAccountingCategoryQueryParamFields {
     CODE("code"),
     ORGANIZATION_ID("organization_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

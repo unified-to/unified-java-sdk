@@ -64,6 +64,13 @@ public class AtsApplication {
     @JsonProperty("job_id")
     private String jobId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AtsApplicationMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -147,6 +154,7 @@ public class AtsApplication {
             @JsonProperty("hired_at") @Nullable OffsetDateTime hiredAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("job_id") @Nullable String jobId,
+            @JsonProperty("mapped") @Nullable AtsApplicationMapped mapped,
             @JsonProperty("metadata") @Nullable List<AtsMetadata> metadata,
             @JsonProperty("offers") @Nullable List<AtsOffer> offers,
             @JsonProperty("original_status") @Nullable String originalStatus,
@@ -166,6 +174,7 @@ public class AtsApplication {
         this.hiredAt = hiredAt;
         this.id = id;
         this.jobId = jobId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.offers = offers;
         this.originalStatus = originalStatus;
@@ -187,7 +196,7 @@ public class AtsApplication {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<List<AtsApplicationAnswer>> answers() {
@@ -231,6 +240,13 @@ public class AtsApplication {
      */
     public Optional<String> jobId() {
         return Optional.ofNullable(this.jobId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AtsApplicationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AtsMetadata>> metadata() {
@@ -363,6 +379,15 @@ public class AtsApplication {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AtsApplication withMapped(@Nullable AtsApplicationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AtsApplication withMetadata(@Nullable List<AtsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -472,6 +497,7 @@ public class AtsApplication {
             Utils.enhancedDeepEquals(this.hiredAt, other.hiredAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.jobId, other.jobId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.offers, other.offers) &&
             Utils.enhancedDeepEquals(this.originalStatus, other.originalStatus) &&
@@ -491,11 +517,11 @@ public class AtsApplication {
         return Utils.enhancedHash(
             answers, appliedAt, candidateId,
             createdAt, hiredAt, id,
-            jobId, metadata, offers,
-            originalStatus, originalSubstatus, raw,
-            rejectedAt, rejectedReason, source,
-            status, summary, updatedAt,
-            userId);
+            jobId, mapped, metadata,
+            offers, originalStatus, originalSubstatus,
+            raw, rejectedAt, rejectedReason,
+            source, status, summary,
+            updatedAt, userId);
     }
     
     @Override
@@ -508,6 +534,7 @@ public class AtsApplication {
                 "hiredAt", hiredAt,
                 "id", id,
                 "jobId", jobId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "offers", offers,
                 "originalStatus", originalStatus,
@@ -538,6 +565,8 @@ public class AtsApplication {
         private String id;
 
         private String jobId;
+
+        private AtsApplicationMapped mapped;
 
         private List<AtsMetadata> metadata;
 
@@ -614,6 +643,14 @@ public class AtsApplication {
          */
         public Builder jobId(@Nullable String jobId) {
             this.jobId = jobId;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AtsApplicationMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -701,11 +738,11 @@ public class AtsApplication {
             return new AtsApplication(
                 answers, appliedAt, candidateId,
                 createdAt, hiredAt, id,
-                jobId, metadata, offers,
-                originalStatus, originalSubstatus, raw,
-                rejectedAt, rejectedReason, source,
-                status, summary, updatedAt,
-                userId);
+                jobId, mapped, metadata,
+                offers, originalStatus, originalSubstatus,
+                raw, rejectedAt, rejectedReason,
+                source, status, summary,
+                updatedAt, userId);
         }
 
     }

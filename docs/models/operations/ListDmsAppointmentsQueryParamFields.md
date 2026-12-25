@@ -33,3 +33,4 @@ ListDmsAppointmentsQueryParamFields value = ListDmsAppointmentsQueryParamFields.
 | `SERVICES`          | services            |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

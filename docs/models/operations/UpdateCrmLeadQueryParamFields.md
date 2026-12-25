@@ -35,4 +35,5 @@ UpdateCrmLeadQueryParamFields value = UpdateCrmLeadQueryParamFields.ID;
 | `METADATA`           | metadata             |
 | `VEHICLE_IDS`        | vehicle_ids          |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |
 | `UNIFIED_PERSON_IDS` | __unified_person_ids |

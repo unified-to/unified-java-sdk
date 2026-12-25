@@ -39,7 +39,8 @@ public enum GetPaymentPaymentQueryParamFields {
     CATEGORY_IDS("category_ids"),
     NET_AMOUNT("net_amount"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

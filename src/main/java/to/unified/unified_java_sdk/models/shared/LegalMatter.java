@@ -91,6 +91,13 @@ public class LegalMatter {
     private Boolean isBillable;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private LegalMatterMapped mapped;
+
+    /**
      * custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -207,6 +214,7 @@ public class LegalMatter {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_billable") @Nullable Boolean isBillable,
+            @JsonProperty("mapped") @Nullable LegalMatterMapped mapped,
             @JsonProperty("metadata") @Nullable List<LegalMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("number") @Nullable String number,
@@ -232,6 +240,7 @@ public class LegalMatter {
         this.description = description;
         this.id = id;
         this.isBillable = isBillable;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.number = number;
@@ -258,7 +267,7 @@ public class LegalMatter {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -329,6 +338,13 @@ public class LegalMatter {
      */
     public Optional<Boolean> isBillable() {
         return Optional.ofNullable(this.isBillable);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<LegalMatterMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -532,6 +548,15 @@ public class LegalMatter {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public LegalMatter withMapped(@Nullable LegalMatterMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * custom field values
      */
     public LegalMatter withMetadata(@Nullable List<LegalMetadata> metadata) {
@@ -686,6 +711,7 @@ public class LegalMatter {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isBillable, other.isBillable) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.number, other.number) &&
@@ -709,12 +735,12 @@ public class LegalMatter {
             billingMethod, clientReference, closedAt,
             companyIds, contactIds, createdAt,
             currency, description, id,
-            isBillable, metadata, name,
-            number, openedAt, originatingUserId,
-            parties, pendingAt, practiceareaId,
-            raw, stage, status,
-            statuteOfLimitationsAt, updatedAt, userId,
-            userIds);
+            isBillable, mapped, metadata,
+            name, number, openedAt,
+            originatingUserId, parties, pendingAt,
+            practiceareaId, raw, stage,
+            status, statuteOfLimitationsAt, updatedAt,
+            userId, userIds);
     }
     
     @Override
@@ -730,6 +756,7 @@ public class LegalMatter {
                 "description", description,
                 "id", id,
                 "isBillable", isBillable,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "number", number,
@@ -769,6 +796,8 @@ public class LegalMatter {
         private String id;
 
         private Boolean isBillable;
+
+        private LegalMatterMapped mapped;
 
         private List<LegalMetadata> metadata;
 
@@ -881,6 +910,14 @@ public class LegalMatter {
          */
         public Builder isBillable(@Nullable Boolean isBillable) {
             this.isBillable = isBillable;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable LegalMatterMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -1009,12 +1046,12 @@ public class LegalMatter {
                 billingMethod, clientReference, closedAt,
                 companyIds, contactIds, createdAt,
                 currency, description, id,
-                isBillable, metadata, name,
-                number, openedAt, originatingUserId,
-                parties, pendingAt, practiceareaId,
-                raw, stage, status,
-                statuteOfLimitationsAt, updatedAt, userId,
-                userIds);
+                isBillable, mapped, metadata,
+                name, number, openedAt,
+                originatingUserId, parties, pendingAt,
+                practiceareaId, raw, stage,
+                status, statuteOfLimitationsAt, updatedAt,
+                userId, userIds);
         }
 
     }

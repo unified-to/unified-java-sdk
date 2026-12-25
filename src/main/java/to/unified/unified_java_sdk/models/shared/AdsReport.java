@@ -43,6 +43,13 @@ public class AdsReport {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AdsReportMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -83,6 +90,7 @@ public class AdsReport {
             @JsonProperty("currency") @Nullable String currency,
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable AdsReportMapped mapped,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("metrics") @Nullable List<AdsReportMetrics> metrics,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -93,6 +101,7 @@ public class AdsReport {
         this.currency = currency;
         this.endAt = endAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.metrics = metrics;
         this.organizationId = organizationId;
@@ -105,7 +114,7 @@ public class AdsReport {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -128,6 +137,13 @@ public class AdsReport {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AdsReportMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -195,6 +211,15 @@ public class AdsReport {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AdsReport withMapped(@Nullable AdsReportMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AdsReport withMetadata(@Nullable List<AdsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -251,6 +276,7 @@ public class AdsReport {
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.metrics, other.metrics) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -263,9 +289,9 @@ public class AdsReport {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, currency, endAt,
-            id, metadata, metrics,
-            organizationId, raw, startAt,
-            updatedAt);
+            id, mapped, metadata,
+            metrics, organizationId, raw,
+            startAt, updatedAt);
     }
     
     @Override
@@ -275,6 +301,7 @@ public class AdsReport {
                 "currency", currency,
                 "endAt", endAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "metrics", metrics,
                 "organizationId", organizationId,
@@ -293,6 +320,8 @@ public class AdsReport {
         private OffsetDateTime endAt;
 
         private String id;
+
+        private AdsReportMapped mapped;
 
         private List<AdsMetadata> metadata;
 
@@ -336,6 +365,14 @@ public class AdsReport {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AdsReportMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AdsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -375,9 +412,9 @@ public class AdsReport {
         public AdsReport build() {
             return new AdsReport(
                 createdAt, currency, endAt,
-                id, metadata, metrics,
-                organizationId, raw, startAt,
-                updatedAt);
+                id, mapped, metadata,
+                metrics, organizationId, raw,
+                startAt, updatedAt);
         }
 
     }

@@ -81,6 +81,13 @@ public class AdsKeyword {
     @JsonProperty("is_negative")
     private Boolean isNegative;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AdsKeywordMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("match_type")
@@ -135,6 +142,7 @@ public class AdsKeyword {
             @JsonProperty("group_id") @Nullable String groupId,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_negative") @Nullable Boolean isNegative,
+            @JsonProperty("mapped") @Nullable AdsKeywordMapped mapped,
             @JsonProperty("match_type") @Nullable AdsKeywordMatchType matchType,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -152,6 +160,7 @@ public class AdsKeyword {
         this.groupId = groupId;
         this.id = id;
         this.isNegative = isNegative;
+        this.mapped = mapped;
         this.matchType = matchType;
         this.metadata = metadata;
         this.organizationId = organizationId;
@@ -170,7 +179,7 @@ public class AdsKeyword {
             null, null, null,
             null, null, null,
             null, null, null,
-            text, null);
+            null, text, null);
     }
 
     public Optional<AdsKeywordApprovalStatus> approvalStatus() {
@@ -222,6 +231,13 @@ public class AdsKeyword {
 
     public Optional<Boolean> isNegative() {
         return Optional.ofNullable(this.isNegative);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AdsKeywordMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<AdsKeywordMatchType> matchType() {
@@ -336,6 +352,15 @@ public class AdsKeyword {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AdsKeyword withMapped(@Nullable AdsKeywordMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AdsKeyword withMatchType(@Nullable AdsKeywordMatchType matchType) {
         this.matchType = matchType;
         return this;
@@ -409,6 +434,7 @@ public class AdsKeyword {
             Utils.enhancedDeepEquals(this.groupId, other.groupId) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isNegative, other.isNegative) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.matchType, other.matchType) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -425,9 +451,9 @@ public class AdsKeyword {
             approvalStatus, bidAmount, campaignId,
             createdAt, effectiveStatus, finalUrl,
             groupId, id, isNegative,
-            matchType, metadata, organizationId,
-            qualityScore, raw, status,
-            text, updatedAt);
+            mapped, matchType, metadata,
+            organizationId, qualityScore, raw,
+            status, text, updatedAt);
     }
     
     @Override
@@ -442,6 +468,7 @@ public class AdsKeyword {
                 "groupId", groupId,
                 "id", id,
                 "isNegative", isNegative,
+                "mapped", mapped,
                 "matchType", matchType,
                 "metadata", metadata,
                 "organizationId", organizationId,
@@ -472,6 +499,8 @@ public class AdsKeyword {
         private String id;
 
         private Boolean isNegative;
+
+        private AdsKeywordMapped mapped;
 
         private AdsKeywordMatchType matchType;
 
@@ -553,6 +582,14 @@ public class AdsKeyword {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AdsKeywordMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder matchType(@Nullable AdsKeywordMatchType matchType) {
             this.matchType = matchType;
             return this;
@@ -604,9 +641,9 @@ public class AdsKeyword {
                 approvalStatus, bidAmount, campaignId,
                 createdAt, effectiveStatus, finalUrl,
                 groupId, id, isNegative,
-                matchType, metadata, organizationId,
-                qualityScore, raw, status,
-                text, updatedAt);
+                mapped, matchType, metadata,
+                organizationId, qualityScore, raw,
+                status, text, updatedAt);
         }
 
     }

@@ -62,6 +62,13 @@ public class PerformanceReview {
     @JsonProperty("is_acknowledged")
     private Boolean isAcknowledged;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PerformanceReviewMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -150,6 +157,7 @@ public class PerformanceReview {
             @JsonProperty("cycle_id") @Nullable String cycleId,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_acknowledged") @Nullable Boolean isAcknowledged,
+            @JsonProperty("mapped") @Nullable PerformanceReviewMapped mapped,
             @JsonProperty("metadata") @Nullable List<PerformanceMetadata> metadata,
             @JsonProperty("questions") @Nullable List<PerformanceReviewQuestion> questions,
             @JsonProperty("rating") @Nullable Double rating,
@@ -169,6 +177,7 @@ public class PerformanceReview {
         this.cycleId = cycleId;
         this.id = id;
         this.isAcknowledged = isAcknowledged;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.questions = questions;
         this.rating = rating;
@@ -193,7 +202,7 @@ public class PerformanceReview {
             null, null, null,
             null, null, null,
             null, null, null,
-            userId);
+            null, userId);
     }
 
     /**
@@ -233,6 +242,13 @@ public class PerformanceReview {
      */
     public Optional<Boolean> isAcknowledged() {
         return Optional.ofNullable(this.isAcknowledged);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PerformanceReviewMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<PerformanceMetadata>> metadata() {
@@ -367,6 +383,15 @@ public class PerformanceReview {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PerformanceReview withMapped(@Nullable PerformanceReviewMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PerformanceReview withMetadata(@Nullable List<PerformanceMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -485,6 +510,7 @@ public class PerformanceReview {
             Utils.enhancedDeepEquals(this.cycleId, other.cycleId) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isAcknowledged, other.isAcknowledged) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.questions, other.questions) &&
             Utils.enhancedDeepEquals(this.rating, other.rating) &&
@@ -505,11 +531,11 @@ public class PerformanceReview {
         return Utils.enhancedHash(
             comment, completedAt, createdAt,
             cycleId, id, isAcknowledged,
-            metadata, questions, rating,
-            ratingDescription, ratingMaximum, raw,
-            reviewerUserId, status, submittedAt,
-            templateIdentifier, type, updatedAt,
-            userId);
+            mapped, metadata, questions,
+            rating, ratingDescription, ratingMaximum,
+            raw, reviewerUserId, status,
+            submittedAt, templateIdentifier, type,
+            updatedAt, userId);
     }
     
     @Override
@@ -521,6 +547,7 @@ public class PerformanceReview {
                 "cycleId", cycleId,
                 "id", id,
                 "isAcknowledged", isAcknowledged,
+                "mapped", mapped,
                 "metadata", metadata,
                 "questions", questions,
                 "rating", rating,
@@ -550,6 +577,8 @@ public class PerformanceReview {
         private String id;
 
         private Boolean isAcknowledged;
+
+        private PerformanceReviewMapped mapped;
 
         private List<PerformanceMetadata> metadata;
 
@@ -623,6 +652,14 @@ public class PerformanceReview {
          */
         public Builder isAcknowledged(@Nullable Boolean isAcknowledged) {
             this.isAcknowledged = isAcknowledged;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PerformanceReviewMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -719,11 +756,11 @@ public class PerformanceReview {
             return new PerformanceReview(
                 comment, completedAt, createdAt,
                 cycleId, id, isAcknowledged,
-                metadata, questions, rating,
-                ratingDescription, ratingMaximum, raw,
-                reviewerUserId, status, submittedAt,
-                templateIdentifier, type, updatedAt,
-                userId);
+                mapped, metadata, questions,
+                rating, ratingDescription, ratingMaximum,
+                raw, reviewerUserId, status,
+                submittedAt, templateIdentifier, type,
+                updatedAt, userId);
         }
 
     }

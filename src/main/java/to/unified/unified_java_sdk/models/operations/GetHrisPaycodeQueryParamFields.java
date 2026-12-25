@@ -23,7 +23,8 @@ public enum GetHrisPaycodeQueryParamFields {
     IS_ACTIVE("is_active"),
     IS_RETIREMENT_ELIGIBLE("is_retirement_eligible"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

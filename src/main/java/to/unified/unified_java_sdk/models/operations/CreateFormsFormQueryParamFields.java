@@ -24,7 +24,8 @@ public enum CreateFormsFormQueryParamFields {
     CONFIRMATION_MESSAGE("confirmation_message"),
     CONFIRMATION_REDIRECT_URL("confirmation_redirect_url"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

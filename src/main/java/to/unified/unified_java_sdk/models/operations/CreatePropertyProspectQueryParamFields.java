@@ -29,7 +29,8 @@ public enum CreatePropertyProspectQueryParamFields {
     MAX_RENT_AMOUNT("max_rent_amount"),
     NOTES("notes"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

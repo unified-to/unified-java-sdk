@@ -17,7 +17,8 @@ public enum ListAnalyticsReportsQueryParamFields {
     END_AT("end_at"),
     METRICS("metrics"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

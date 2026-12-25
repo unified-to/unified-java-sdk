@@ -34,3 +34,4 @@ CreatePropertyResidentQueryParamFields value = CreatePropertyResidentQueryParamF
 | `NOTES`          | notes            |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

@@ -37,3 +37,4 @@ GetHrisAttendanceQueryParamFields value = GetHrisAttendanceQueryParamFields.ID;
 | `APPROVED_AT`          | approved_at            |
 | `METADATA`             | metadata               |
 | `RAW`                  | raw                    |
+| `MAPPED`               | mapped                 |

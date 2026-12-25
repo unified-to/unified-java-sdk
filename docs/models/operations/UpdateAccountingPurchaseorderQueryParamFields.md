@@ -30,3 +30,4 @@ UpdateAccountingPurchaseorderQueryParamFields value = UpdateAccountingPurchaseor
 | `METADATA`         | metadata           |
 | `ATTACHMENTS`      | attachments        |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

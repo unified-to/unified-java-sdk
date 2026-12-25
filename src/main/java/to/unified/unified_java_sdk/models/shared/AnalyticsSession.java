@@ -105,6 +105,13 @@ public class AnalyticsSession {
     @JsonProperty("landing_page")
     private String landingPage;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AnalyticsSessionMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("medium")
@@ -181,6 +188,7 @@ public class AnalyticsSession {
             @JsonProperty("is_bounce") @Nullable Boolean isBounce,
             @JsonProperty("is_conversion") @Nullable Boolean isConversion,
             @JsonProperty("landing_page") @Nullable String landingPage,
+            @JsonProperty("mapped") @Nullable AnalyticsSessionMapped mapped,
             @JsonProperty("medium") @Nullable String medium,
             @JsonProperty("metadata") @Nullable List<AnalyticsMetadata> metadata,
             @JsonProperty("os") @Nullable String os,
@@ -205,6 +213,7 @@ public class AnalyticsSession {
         this.isBounce = isBounce;
         this.isConversion = isConversion;
         this.landingPage = landingPage;
+        this.mapped = mapped;
         this.medium = medium;
         this.metadata = metadata;
         this.os = os;
@@ -225,7 +234,8 @@ public class AnalyticsSession {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<String> browser() {
@@ -303,6 +313,13 @@ public class AnalyticsSession {
      */
     public Optional<String> landingPage() {
         return Optional.ofNullable(this.landingPage);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AnalyticsSessionMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<String> medium() {
@@ -470,6 +487,15 @@ public class AnalyticsSession {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AnalyticsSession withMapped(@Nullable AnalyticsSessionMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AnalyticsSession withMedium(@Nullable String medium) {
         this.medium = medium;
         return this;
@@ -569,6 +595,7 @@ public class AnalyticsSession {
             Utils.enhancedDeepEquals(this.isBounce, other.isBounce) &&
             Utils.enhancedDeepEquals(this.isConversion, other.isConversion) &&
             Utils.enhancedDeepEquals(this.landingPage, other.landingPage) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.medium, other.medium) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.os, other.os) &&
@@ -588,10 +615,11 @@ public class AnalyticsSession {
             country, createdAt, device,
             durationSeconds, endAt, eventsCount,
             exitPage, id, isBounce,
-            isConversion, landingPage, medium,
-            metadata, os, pageViews,
-            propertyId, raw, source,
-            startAt, updatedAt, visitorId);
+            isConversion, landingPage, mapped,
+            medium, metadata, os,
+            pageViews, propertyId, raw,
+            source, startAt, updatedAt,
+            visitorId);
     }
     
     @Override
@@ -611,6 +639,7 @@ public class AnalyticsSession {
                 "isBounce", isBounce,
                 "isConversion", isConversion,
                 "landingPage", landingPage,
+                "mapped", mapped,
                 "medium", medium,
                 "metadata", metadata,
                 "os", os,
@@ -653,6 +682,8 @@ public class AnalyticsSession {
         private Boolean isConversion;
 
         private String landingPage;
+
+        private AnalyticsSessionMapped mapped;
 
         private String medium;
 
@@ -769,6 +800,14 @@ public class AnalyticsSession {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AnalyticsSessionMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder medium(@Nullable String medium) {
             this.medium = medium;
             return this;
@@ -840,10 +879,11 @@ public class AnalyticsSession {
                 country, createdAt, device,
                 durationSeconds, endAt, eventsCount,
                 exitPage, id, isBounce,
-                isConversion, landingPage, medium,
-                metadata, os, pageViews,
-                propertyId, raw, source,
-                startAt, updatedAt, visitorId);
+                isConversion, landingPage, mapped,
+                medium, metadata, os,
+                pageViews, propertyId, raw,
+                source, startAt, updatedAt,
+                visitorId);
         }
 
     }

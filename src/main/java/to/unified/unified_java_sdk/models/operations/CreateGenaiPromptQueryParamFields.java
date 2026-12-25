@@ -22,7 +22,8 @@ public enum CreateGenaiPromptQueryParamFields {
     ID("id"),
     PARENT_ID("parent_id"),
     HAS_THREAD("has_thread"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

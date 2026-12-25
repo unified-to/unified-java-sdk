@@ -41,3 +41,4 @@ GetHrisPayslipQueryParamFields value = GetHrisPayslipQueryParamFields.ID;
 | `YTD_HOURS`                    | ytd_hours                      |
 | `METADATA`                     | metadata                       |
 | `RAW`                          | raw                            |
+| `MAPPED`                       | mapped                         |

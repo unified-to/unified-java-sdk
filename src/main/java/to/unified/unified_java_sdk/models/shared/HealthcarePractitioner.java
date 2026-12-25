@@ -113,6 +113,13 @@ public class HealthcarePractitioner {
     private List<String> locationIds;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HealthcarePractitionerMapped mapped;
+
+    /**
      * Custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -183,6 +190,7 @@ public class HealthcarePractitioner {
             @JsonProperty("languages") @Nullable List<String> languages,
             @JsonProperty("last_name") @Nullable String lastName,
             @JsonProperty("location_ids") @Nullable List<String> locationIds,
+            @JsonProperty("mapped") @Nullable HealthcarePractitionerMapped mapped,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("qualifications") @Nullable List<HealthcareCode> qualifications,
@@ -204,6 +212,7 @@ public class HealthcarePractitioner {
         this.languages = languages;
         this.lastName = lastName;
         this.locationIds = locationIds;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.qualifications = qualifications;
@@ -221,7 +230,8 @@ public class HealthcarePractitioner {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -314,6 +324,13 @@ public class HealthcarePractitioner {
      */
     public Optional<List<String>> locationIds() {
         return Optional.ofNullable(this.locationIds);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HealthcarePractitionerMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -496,6 +513,15 @@ public class HealthcarePractitioner {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HealthcarePractitioner withMapped(@Nullable HealthcarePractitionerMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Custom field values
      */
     public HealthcarePractitioner withMetadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -590,6 +616,7 @@ public class HealthcarePractitioner {
             Utils.enhancedDeepEquals(this.languages, other.languages) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
             Utils.enhancedDeepEquals(this.locationIds, other.locationIds) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.qualifications, other.qualifications) &&
@@ -607,9 +634,10 @@ public class HealthcarePractitioner {
             emails, firstName, gender,
             id, identifiers, imageUrl,
             isActive, languages, lastName,
-            locationIds, metadata, name,
-            qualifications, raw, specialties,
-            telephones, title, updatedAt);
+            locationIds, mapped, metadata,
+            name, qualifications, raw,
+            specialties, telephones, title,
+            updatedAt);
     }
     
     @Override
@@ -628,6 +656,7 @@ public class HealthcarePractitioner {
                 "languages", languages,
                 "lastName", lastName,
                 "locationIds", locationIds,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "qualifications", qualifications,
@@ -666,6 +695,8 @@ public class HealthcarePractitioner {
         private String lastName;
 
         private List<String> locationIds;
+
+        private HealthcarePractitionerMapped mapped;
 
         private List<HealthcareMetadata> metadata;
 
@@ -793,6 +824,14 @@ public class HealthcarePractitioner {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HealthcarePractitionerMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * Custom field values
          */
         public Builder metadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -862,9 +901,10 @@ public class HealthcarePractitioner {
                 emails, firstName, gender,
                 id, identifiers, imageUrl,
                 isActive, languages, lastName,
-                locationIds, metadata, name,
-                qualifications, raw, specialties,
-                telephones, title, updatedAt);
+                locationIds, mapped, metadata,
+                name, qualifications, raw,
+                specialties, telephones, title,
+                updatedAt);
         }
 
     }

@@ -35,4 +35,5 @@ GetCommerceLocationQueryParamFields value = GetCommerceLocationQueryParamFields.
 | `MEDIA`           | media             |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |
 | `CATEGORIES`      | categories        |

@@ -27,6 +27,13 @@ public class GenaiDecision {
     private List<GenaiAnswer> answers;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private GenaiDecisionMapped mapped;
+
+    /**
      * The state to evaluate the questions against, in order; each message has a role and its content
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -60,12 +67,14 @@ public class GenaiDecision {
     @JsonCreator
     public GenaiDecision(
             @JsonProperty("answers") @Nullable List<GenaiAnswer> answers,
+            @JsonProperty("mapped") @Nullable GenaiDecisionMapped mapped,
             @JsonProperty("messages") @Nullable List<GenaiContent> messages,
             @JsonProperty("model_id") @Nullable String modelId,
             @JsonProperty("questions") @Nullable List<GenaiQuestion> questions,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("tokens_used") @Nullable Double tokensUsed) {
         this.answers = answers;
+        this.mapped = mapped;
         this.messages = messages;
         this.modelId = modelId;
         this.questions = questions;
@@ -75,7 +84,8 @@ public class GenaiDecision {
     
     public GenaiDecision() {
         this(null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -83,6 +93,13 @@ public class GenaiDecision {
      */
     public Optional<List<GenaiAnswer>> answers() {
         return Optional.ofNullable(this.answers);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<GenaiDecisionMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -124,6 +141,15 @@ public class GenaiDecision {
      */
     public GenaiDecision withAnswers(@Nullable List<GenaiAnswer> answers) {
         this.answers = answers;
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public GenaiDecision withMapped(@Nullable GenaiDecisionMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -178,6 +204,7 @@ public class GenaiDecision {
         GenaiDecision other = (GenaiDecision) o;
         return 
             Utils.enhancedDeepEquals(this.answers, other.answers) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.messages, other.messages) &&
             Utils.enhancedDeepEquals(this.modelId, other.modelId) &&
             Utils.enhancedDeepEquals(this.questions, other.questions) &&
@@ -188,14 +215,16 @@ public class GenaiDecision {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            answers, messages, modelId,
-            questions, raw, tokensUsed);
+            answers, mapped, messages,
+            modelId, questions, raw,
+            tokensUsed);
     }
     
     @Override
     public String toString() {
         return Utils.toString(GenaiDecision.class,
                 "answers", answers,
+                "mapped", mapped,
                 "messages", messages,
                 "modelId", modelId,
                 "questions", questions,
@@ -207,6 +236,8 @@ public class GenaiDecision {
     public final static class Builder {
 
         private List<GenaiAnswer> answers;
+
+        private GenaiDecisionMapped mapped;
 
         private List<GenaiContent> messages;
 
@@ -227,6 +258,14 @@ public class GenaiDecision {
          */
         public Builder answers(@Nullable List<GenaiAnswer> answers) {
             this.answers = answers;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable GenaiDecisionMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -266,8 +305,9 @@ public class GenaiDecision {
 
         public GenaiDecision build() {
             return new GenaiDecision(
-                answers, messages, modelId,
-                questions, raw, tokensUsed);
+                answers, mapped, messages,
+                modelId, questions, raw,
+                tokensUsed);
         }
 
     }

@@ -38,3 +38,4 @@ ListCommerceReviewsQueryParamFields value = ListCommerceReviewsQueryParamFields.
 | `METADATA`          | metadata            |
 | `URL`               | url                 |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

@@ -54,3 +54,4 @@ ListDmsRepairordersQueryParamFields value = ListDmsRepairordersQueryParamFields.
 | `JOBS`                  | jobs                    |
 | `METADATA`              | metadata                |
 | `RAW`                   | raw                     |
+| `MAPPED`                | mapped                  |

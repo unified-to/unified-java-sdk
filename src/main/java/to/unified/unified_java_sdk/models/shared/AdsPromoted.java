@@ -27,6 +27,13 @@ public class AdsPromoted {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AdsPromotedMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -51,12 +58,14 @@ public class AdsPromoted {
     @JsonCreator
     public AdsPromoted(
             @JsonProperty("id") @Nonnull String id,
+            @JsonProperty("mapped") @Nullable AdsPromotedMapped mapped,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("type") @Nonnull AdsPromotedType type) {
         this.id = Optional.ofNullable(id)
             .orElseThrow(() -> new IllegalArgumentException("id cannot be null"));
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -68,11 +77,18 @@ public class AdsPromoted {
             @Nonnull String id,
             @Nonnull AdsPromotedType type) {
         this(id, null, null,
-            null, type);
+            null, null, type);
     }
 
     public String id() {
         return this.id;
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AdsPromotedMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -101,6 +117,15 @@ public class AdsPromoted {
 
     public AdsPromoted withId(@Nonnull String id) {
         this.id = Utils.checkNotNull(id, "id");
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AdsPromoted withMapped(@Nullable AdsPromotedMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -143,6 +168,7 @@ public class AdsPromoted {
         AdsPromoted other = (AdsPromoted) o;
         return 
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -152,14 +178,15 @@ public class AdsPromoted {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            id, metadata, name,
-            raw, type);
+            id, mapped, metadata,
+            name, raw, type);
     }
     
     @Override
     public String toString() {
         return Utils.toString(AdsPromoted.class,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -170,6 +197,8 @@ public class AdsPromoted {
     public final static class Builder {
 
         private String id;
+
+        private AdsPromotedMapped mapped;
 
         private List<AdsMetadata> metadata;
 
@@ -185,6 +214,14 @@ public class AdsPromoted {
 
         public Builder id(@Nonnull String id) {
             this.id = Utils.checkNotNull(id, "id");
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AdsPromotedMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -213,8 +250,8 @@ public class AdsPromoted {
 
         public AdsPromoted build() {
             return new AdsPromoted(
-                id, metadata, name,
-                raw, type);
+                id, mapped, metadata,
+                name, raw, type);
         }
 
     }

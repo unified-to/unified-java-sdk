@@ -27,7 +27,8 @@ public enum GetPlmDocumentQueryParamFields {
     USER_ID("user_id"),
     URL("url"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

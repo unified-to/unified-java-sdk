@@ -17,7 +17,8 @@ public enum CreateGenaiAgentQueryParamFields {
     INSTRUCTIONS("instructions"),
     MODEL_ID("model_id"),
     IS_ACTIVE("is_active"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

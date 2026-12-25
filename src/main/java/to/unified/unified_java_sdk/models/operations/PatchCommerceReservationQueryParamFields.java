@@ -27,7 +27,8 @@ public enum PatchCommerceReservationQueryParamFields {
     UPDATED_AT("updated_at"),
     URL("url"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

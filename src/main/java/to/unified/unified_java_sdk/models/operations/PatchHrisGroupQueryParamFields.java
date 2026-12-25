@@ -23,7 +23,8 @@ public enum PatchHrisGroupQueryParamFields {
     PAY_FREQUENCY("pay_frequency"),
     NEXT_PAID_AT("next_paid_at"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

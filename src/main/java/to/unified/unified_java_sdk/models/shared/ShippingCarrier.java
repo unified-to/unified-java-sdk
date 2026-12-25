@@ -55,6 +55,13 @@ public class ShippingCarrier {
     @JsonProperty("logo_url")
     private String logoUrl;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ShippingCarrierMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -95,6 +102,7 @@ public class ShippingCarrier {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("logo_url") @Nullable String logoUrl,
+            @JsonProperty("mapped") @Nullable ShippingCarrierMapped mapped,
             @JsonProperty("metadata") @Nullable List<ShippingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -105,6 +113,7 @@ public class ShippingCarrier {
         this.id = id;
         this.isActive = isActive;
         this.logoUrl = logoUrl;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -116,7 +125,7 @@ public class ShippingCarrier {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -152,6 +161,13 @@ public class ShippingCarrier {
      */
     public Optional<String> logoUrl() {
         return Optional.ofNullable(this.logoUrl);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ShippingCarrierMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<ShippingMetadata>> metadata() {
@@ -236,6 +252,15 @@ public class ShippingCarrier {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ShippingCarrier withMapped(@Nullable ShippingCarrierMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public ShippingCarrier withMetadata(@Nullable List<ShippingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -293,6 +318,7 @@ public class ShippingCarrier {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.logoUrl, other.logoUrl) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -304,9 +330,9 @@ public class ShippingCarrier {
     public int hashCode() {
         return Utils.enhancedHash(
             code, createdAt, id,
-            isActive, logoUrl, metadata,
-            name, raw, updatedAt,
-            websiteUrl);
+            isActive, logoUrl, mapped,
+            metadata, name, raw,
+            updatedAt, websiteUrl);
     }
     
     @Override
@@ -317,6 +343,7 @@ public class ShippingCarrier {
                 "id", id,
                 "isActive", isActive,
                 "logoUrl", logoUrl,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -336,6 +363,8 @@ public class ShippingCarrier {
         private Boolean isActive;
 
         private String logoUrl;
+
+        private ShippingCarrierMapped mapped;
 
         private List<ShippingMetadata> metadata;
 
@@ -391,6 +420,14 @@ public class ShippingCarrier {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ShippingCarrierMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<ShippingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -431,9 +468,9 @@ public class ShippingCarrier {
         public ShippingCarrier build() {
             return new ShippingCarrier(
                 code, createdAt, id,
-                isActive, logoUrl, metadata,
-                name, raw, updatedAt,
-                websiteUrl);
+                isActive, logoUrl, mapped,
+                metadata, name, raw,
+                updatedAt, websiteUrl);
         }
 
     }

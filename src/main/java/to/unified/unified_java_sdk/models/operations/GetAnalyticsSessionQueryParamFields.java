@@ -32,7 +32,8 @@ public enum GetAnalyticsSessionQueryParamFields {
     IS_BOUNCE("is_bounce"),
     IS_CONVERSION("is_conversion"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

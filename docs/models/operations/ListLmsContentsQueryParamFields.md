@@ -38,3 +38,4 @@ ListLmsContentsQueryParamFields value = ListLmsContentsQueryParamFields.ID;
 | `PUBLISHED_AT`       | published_at         |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

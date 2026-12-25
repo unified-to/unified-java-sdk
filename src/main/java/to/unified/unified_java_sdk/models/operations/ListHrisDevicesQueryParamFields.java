@@ -29,7 +29,8 @@ public enum ListHrisDevicesQueryParamFields {
     HAS_SCREENLOCK("has_screenlock"),
     IS_MISSING("is_missing"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

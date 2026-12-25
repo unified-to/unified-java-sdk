@@ -34,3 +34,4 @@ PatchPropertyResidentQueryParamFields value = PatchPropertyResidentQueryParamFie
 | `NOTES`          | notes            |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

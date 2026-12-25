@@ -39,3 +39,4 @@ GetHrisTaxwithholdingQueryParamFields value = GetHrisTaxwithholdingQueryParamFie
 | `EFFECTIVE_AT`              | effective_at                |
 | `METADATA`                  | metadata                    |
 | `RAW`                       | raw                         |
+| `MAPPED`                    | mapped                      |

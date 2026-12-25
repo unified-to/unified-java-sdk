@@ -35,6 +35,13 @@ public class AtsStatus {
     @JsonProperty("job_id")
     private String jobId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AtsStatusMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -60,6 +67,7 @@ public class AtsStatus {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("job_id") @Nullable String jobId,
+            @JsonProperty("mapped") @Nullable AtsStatusMapped mapped,
             @JsonProperty("metadata") @Nullable List<AtsMetadata> metadata,
             @JsonProperty("original_status") @Nullable String originalStatus,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -67,6 +75,7 @@ public class AtsStatus {
         this.description = description;
         this.id = id;
         this.jobId = jobId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.originalStatus = originalStatus;
         this.raw = raw;
@@ -76,7 +85,7 @@ public class AtsStatus {
     public AtsStatus() {
         this(null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<String> description() {
@@ -92,6 +101,13 @@ public class AtsStatus {
      */
     public Optional<String> jobId() {
         return Optional.ofNullable(this.jobId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AtsStatusMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AtsMetadata>> metadata() {
@@ -136,6 +152,15 @@ public class AtsStatus {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AtsStatus withMapped(@Nullable AtsStatusMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AtsStatus withMetadata(@Nullable List<AtsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -173,6 +198,7 @@ public class AtsStatus {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.jobId, other.jobId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.originalStatus, other.originalStatus) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -183,8 +209,8 @@ public class AtsStatus {
     public int hashCode() {
         return Utils.enhancedHash(
             description, id, jobId,
-            metadata, originalStatus, raw,
-            status);
+            mapped, metadata, originalStatus,
+            raw, status);
     }
     
     @Override
@@ -193,6 +219,7 @@ public class AtsStatus {
                 "description", description,
                 "id", id,
                 "jobId", jobId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "originalStatus", originalStatus,
                 "raw", raw,
@@ -207,6 +234,8 @@ public class AtsStatus {
         private String id;
 
         private String jobId;
+
+        private AtsStatusMapped mapped;
 
         private List<AtsMetadata> metadata;
 
@@ -238,6 +267,14 @@ public class AtsStatus {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AtsStatusMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AtsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -261,8 +298,8 @@ public class AtsStatus {
         public AtsStatus build() {
             return new AtsStatus(
                 description, id, jobId,
-                metadata, originalStatus, raw,
-                status);
+                mapped, metadata, originalStatus,
+                raw, status);
         }
 
     }

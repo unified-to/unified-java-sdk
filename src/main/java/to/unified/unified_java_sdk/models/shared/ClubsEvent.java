@@ -116,6 +116,13 @@ public class ClubsEvent {
     @JsonProperty("location_name")
     private String locationName;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ClubsEventMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -220,6 +227,7 @@ public class ClubsEvent {
             @JsonProperty("is_home") @Nullable Boolean isHome,
             @JsonProperty("location_id") @Nullable String locationId,
             @JsonProperty("location_name") @Nullable String locationName,
+            @JsonProperty("mapped") @Nullable ClubsEventMapped mapped,
             @JsonProperty("metadata") @Nullable List<ClubsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("opponent_id") @Nullable String opponentId,
@@ -246,6 +254,7 @@ public class ClubsEvent {
         this.isHome = isHome;
         this.locationId = locationId;
         this.locationName = locationName;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.opponentId = opponentId;
@@ -270,7 +279,7 @@ public class ClubsEvent {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -362,6 +371,13 @@ public class ClubsEvent {
      */
     public Optional<String> locationName() {
         return Optional.ofNullable(this.locationName);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ClubsEventMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<ClubsMetadata>> metadata() {
@@ -574,6 +590,15 @@ public class ClubsEvent {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ClubsEvent withMapped(@Nullable ClubsEventMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public ClubsEvent withMetadata(@Nullable List<ClubsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -711,6 +736,7 @@ public class ClubsEvent {
             Utils.enhancedDeepEquals(this.isHome, other.isHome) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
             Utils.enhancedDeepEquals(this.locationName, other.locationName) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.opponentId, other.opponentId) &&
@@ -733,11 +759,11 @@ public class ClubsEvent {
             description, durationMinutes, endAt,
             groupId, homeScore, homeTeamName,
             id, isHome, locationId,
-            locationName, metadata, name,
-            opponentId, opponentName, raw,
-            scoreAgainst, scoreFor, startAt,
-            status, timezone, type,
-            updatedAt, url);
+            locationName, mapped, metadata,
+            name, opponentId, opponentName,
+            raw, scoreAgainst, scoreFor,
+            startAt, status, timezone,
+            type, updatedAt, url);
     }
     
     @Override
@@ -756,6 +782,7 @@ public class ClubsEvent {
                 "isHome", isHome,
                 "locationId", locationId,
                 "locationName", locationName,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "opponentId", opponentId,
@@ -799,6 +826,8 @@ public class ClubsEvent {
         private String locationId;
 
         private String locationName;
+
+        private ClubsEventMapped mapped;
 
         private List<ClubsMetadata> metadata;
 
@@ -934,6 +963,14 @@ public class ClubsEvent {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ClubsEventMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<ClubsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1041,11 +1078,11 @@ public class ClubsEvent {
                 description, durationMinutes, endAt,
                 groupId, homeScore, homeTeamName,
                 id, isHome, locationId,
-                locationName, metadata, name,
-                opponentId, opponentName, raw,
-                scoreAgainst, scoreFor, startAt,
-                status, timezone, type,
-                updatedAt, url);
+                locationName, mapped, metadata,
+                name, opponentId, opponentName,
+                raw, scoreAgainst, scoreFor,
+                startAt, status, timezone,
+                type, updatedAt, url);
         }
 
     }

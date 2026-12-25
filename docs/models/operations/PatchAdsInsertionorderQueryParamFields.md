@@ -29,3 +29,4 @@ PatchAdsInsertionorderQueryParamFields value = PatchAdsInsertionorderQueryParamF
 | `REFERENCE`       | reference         |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

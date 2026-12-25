@@ -78,6 +78,13 @@ public class PropertyReview {
     private String listingId;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyReviewMapped mapped;
+
+    /**
      * custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -157,6 +164,7 @@ public class PropertyReview {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_public") @Nullable Boolean isPublic,
             @JsonProperty("listing_id") @Nullable String listingId,
+            @JsonProperty("mapped") @Nullable PropertyReviewMapped mapped,
             @JsonProperty("metadata") @Nullable List<PropertyMetadata> metadata,
             @JsonProperty("private_feedback") @Nullable String privateFeedback,
             @JsonProperty("rating") @Nullable Double rating,
@@ -175,6 +183,7 @@ public class PropertyReview {
         this.id = id;
         this.isPublic = isPublic;
         this.listingId = listingId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.privateFeedback = privateFeedback;
         this.rating = rating;
@@ -193,7 +202,8 @@ public class PropertyReview {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -250,6 +260,13 @@ public class PropertyReview {
      */
     public Optional<String> listingId() {
         return Optional.ofNullable(this.listingId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyReviewMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -400,6 +417,15 @@ public class PropertyReview {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyReview withMapped(@Nullable PropertyReviewMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * custom field values
      */
     public PropertyReview withMetadata(@Nullable List<PropertyMetadata> metadata) {
@@ -507,6 +533,7 @@ public class PropertyReview {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isPublic, other.isPublic) &&
             Utils.enhancedDeepEquals(this.listingId, other.listingId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.privateFeedback, other.privateFeedback) &&
             Utils.enhancedDeepEquals(this.rating, other.rating) &&
@@ -524,10 +551,11 @@ public class PropertyReview {
         return Utils.enhancedHash(
             authorName, categoryRatings, content,
             createdAt, guestId, id,
-            isPublic, listingId, metadata,
-            privateFeedback, rating, raw,
-            reservationId, respondedAt, response,
-            source, title, updatedAt);
+            isPublic, listingId, mapped,
+            metadata, privateFeedback, rating,
+            raw, reservationId, respondedAt,
+            response, source, title,
+            updatedAt);
     }
     
     @Override
@@ -541,6 +569,7 @@ public class PropertyReview {
                 "id", id,
                 "isPublic", isPublic,
                 "listingId", listingId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "privateFeedback", privateFeedback,
                 "rating", rating,
@@ -571,6 +600,8 @@ public class PropertyReview {
         private Boolean isPublic;
 
         private String listingId;
+
+        private PropertyReviewMapped mapped;
 
         private List<PropertyMetadata> metadata;
 
@@ -661,6 +692,14 @@ public class PropertyReview {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyReviewMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * custom field values
          */
         public Builder metadata(@Nullable List<PropertyMetadata> metadata) {
@@ -744,10 +783,11 @@ public class PropertyReview {
             return new PropertyReview(
                 authorName, categoryRatings, content,
                 createdAt, guestId, id,
-                isPublic, listingId, metadata,
-                privateFeedback, rating, raw,
-                reservationId, respondedAt, response,
-                source, title, updatedAt);
+                isPublic, listingId, mapped,
+                metadata, privateFeedback, rating,
+                raw, reservationId, respondedAt,
+                response, source, title,
+                updatedAt);
         }
 
     }

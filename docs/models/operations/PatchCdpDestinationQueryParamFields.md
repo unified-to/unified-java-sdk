@@ -23,3 +23,4 @@ PatchCdpDestinationQueryParamFields value = PatchCdpDestinationQueryParamFields.
 | `IS_ENABLED` | is_enabled   |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

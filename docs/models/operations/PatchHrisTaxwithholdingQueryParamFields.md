@@ -39,3 +39,4 @@ PatchHrisTaxwithholdingQueryParamFields value = PatchHrisTaxwithholdingQueryPara
 | `EFFECTIVE_AT`              | effective_at                |
 | `METADATA`                  | metadata                    |
 | `RAW`                       | raw                         |
+| `MAPPED`                    | mapped                      |

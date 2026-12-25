@@ -89,6 +89,13 @@ public class HrisTimeoff {
     @JsonProperty("is_paid")
     private Boolean isPaid;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisTimeoffMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -154,6 +161,7 @@ public class HrisTimeoff {
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_paid") @Nullable Boolean isPaid,
+            @JsonProperty("mapped") @Nullable HrisTimeoffMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("original_type") @Nullable String originalType,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -174,6 +182,7 @@ public class HrisTimeoff {
         this.endAt = endAt;
         this.id = id;
         this.isPaid = isPaid;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.originalType = originalType;
         this.raw = raw;
@@ -194,7 +203,7 @@ public class HrisTimeoff {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, userId);
+            null, null, userId);
     }
 
     /**
@@ -257,6 +266,13 @@ public class HrisTimeoff {
 
     public Optional<Boolean> isPaid() {
         return Optional.ofNullable(this.isPaid);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisTimeoffMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -396,6 +412,15 @@ public class HrisTimeoff {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisTimeoff withMapped(@Nullable HrisTimeoffMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisTimeoff withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -483,6 +508,7 @@ public class HrisTimeoff {
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isPaid, other.isPaid) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.originalType, other.originalType) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -500,10 +526,10 @@ public class HrisTimeoff {
             approvedAt, approverUserId, attachments,
             comments, companyId, createdAt,
             duration, durationType, endAt,
-            id, isPaid, metadata,
-            originalType, raw, reason,
-            startAt, status, type,
-            updatedAt, userId);
+            id, isPaid, mapped,
+            metadata, originalType, raw,
+            reason, startAt, status,
+            type, updatedAt, userId);
     }
     
     @Override
@@ -520,6 +546,7 @@ public class HrisTimeoff {
                 "endAt", endAt,
                 "id", id,
                 "isPaid", isPaid,
+                "mapped", mapped,
                 "metadata", metadata,
                 "originalType", originalType,
                 "raw", raw,
@@ -555,6 +582,8 @@ public class HrisTimeoff {
         private String id;
 
         private Boolean isPaid;
+
+        private HrisTimeoffMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -651,6 +680,14 @@ public class HrisTimeoff {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisTimeoffMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<HrisMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -713,10 +750,10 @@ public class HrisTimeoff {
                 approvedAt, approverUserId, attachments,
                 comments, companyId, createdAt,
                 duration, durationType, endAt,
-                id, isPaid, metadata,
-                originalType, raw, reason,
-                startAt, status, type,
-                updatedAt, userId);
+                id, isPaid, mapped,
+                metadata, originalType, raw,
+                reason, startAt, status,
+                type, updatedAt, userId);
         }
 
     }

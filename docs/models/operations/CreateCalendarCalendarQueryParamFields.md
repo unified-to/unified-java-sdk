@@ -22,3 +22,4 @@ CreateCalendarCalendarQueryParamFields value = CreateCalendarCalendarQueryParamF
 | `IS_PRIMARY`  | is_primary    |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

@@ -24,7 +24,8 @@ public enum CreatePropertyQuoteQueryParamFields {
     DEPOSIT_AMOUNT("deposit_amount"),
     LINE_ITEMS("line_items"),
     RATEPLAN_ID("rateplan_id"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

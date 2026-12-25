@@ -29,3 +29,4 @@ ListHealthcareReportsQueryParamFields value = ListHealthcareReportsQueryParamFie
 | `ISSUED_AT`        | issued_at          |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

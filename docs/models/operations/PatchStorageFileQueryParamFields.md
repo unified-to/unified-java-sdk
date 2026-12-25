@@ -33,3 +33,4 @@ PatchStorageFileQueryParamFields value = PatchStorageFileQueryParamFields.ID;
 | `TAGS`         | tags           |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

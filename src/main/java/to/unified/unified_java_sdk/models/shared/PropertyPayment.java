@@ -63,6 +63,13 @@ public class PropertyPayment {
     private String leaseId;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyPaymentMapped mapped;
+
+    /**
      * custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -147,6 +154,7 @@ public class PropertyPayment {
             @JsonProperty("currency") @Nullable String currency,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("lease_id") @Nullable String leaseId,
+            @JsonProperty("mapped") @Nullable PropertyPaymentMapped mapped,
             @JsonProperty("metadata") @Nullable List<PropertyMetadata> metadata,
             @JsonProperty("method") @Nullable Method method,
             @JsonProperty("notes") @Nullable String notes,
@@ -164,6 +172,7 @@ public class PropertyPayment {
         this.currency = currency;
         this.id = id;
         this.leaseId = leaseId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.method = method;
         this.notes = notes;
@@ -183,7 +192,7 @@ public class PropertyPayment {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -226,6 +235,13 @@ public class PropertyPayment {
      */
     public Optional<String> leaseId() {
         return Optional.ofNullable(this.leaseId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyPaymentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -365,6 +381,15 @@ public class PropertyPayment {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyPayment withMapped(@Nullable PropertyPaymentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * custom field values
      */
     public PropertyPayment withMetadata(@Nullable List<PropertyMetadata> metadata) {
@@ -479,6 +504,7 @@ public class PropertyPayment {
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.leaseId, other.leaseId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.method, other.method) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -497,10 +523,10 @@ public class PropertyPayment {
         return Utils.enhancedHash(
             buildingId, chargeIds, createdAt,
             currency, id, leaseId,
-            metadata, method, notes,
-            paidAt, raw, reference,
-            residentId, status, totalAmount,
-            unitId, updatedAt);
+            mapped, metadata, method,
+            notes, paidAt, raw,
+            reference, residentId, status,
+            totalAmount, unitId, updatedAt);
     }
     
     @Override
@@ -512,6 +538,7 @@ public class PropertyPayment {
                 "currency", currency,
                 "id", id,
                 "leaseId", leaseId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "method", method,
                 "notes", notes,
@@ -539,6 +566,8 @@ public class PropertyPayment {
         private String id;
 
         private String leaseId;
+
+        private PropertyPaymentMapped mapped;
 
         private List<PropertyMetadata> metadata;
 
@@ -611,6 +640,14 @@ public class PropertyPayment {
          */
         public Builder leaseId(@Nullable String leaseId) {
             this.leaseId = leaseId;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyPaymentMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -706,10 +743,10 @@ public class PropertyPayment {
             return new PropertyPayment(
                 buildingId, chargeIds, createdAt,
                 currency, id, leaseId,
-                metadata, method, notes,
-                paidAt, raw, reference,
-                residentId, status, totalAmount,
-                unitId, updatedAt);
+                mapped, metadata, method,
+                notes, paidAt, raw,
+                reference, residentId, status,
+                totalAmount, unitId, updatedAt);
         }
 
     }

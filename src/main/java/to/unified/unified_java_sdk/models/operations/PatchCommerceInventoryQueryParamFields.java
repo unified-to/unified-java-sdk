@@ -17,7 +17,8 @@ public enum PatchCommerceInventoryQueryParamFields {
     LOCATION_ID("location_id"),
     AVAILABLE("available"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

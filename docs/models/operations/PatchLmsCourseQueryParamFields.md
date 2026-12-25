@@ -35,3 +35,4 @@ PatchLmsCourseQueryParamFields value = PatchLmsCourseQueryParamFields.ID;
 | `TIME_ESTIMATE_MINUTES` | time_estimate_minutes   |
 | `METADATA`              | metadata                |
 | `RAW`                   | raw                     |
+| `MAPPED`                | mapped                  |

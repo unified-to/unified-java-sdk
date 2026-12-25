@@ -68,6 +68,13 @@ public class AffiliateProgram {
     @JsonProperty("item_ids")
     private List<String> itemIds;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AffiliateProgramMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -130,6 +137,7 @@ public class AffiliateProgram {
             @JsonProperty("has_free_sample") @Nullable Boolean hasFreeSample,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("item_ids") @Nullable List<String> itemIds,
+            @JsonProperty("mapped") @Nullable AffiliateProgramMapped mapped,
             @JsonProperty("metadata") @Nullable List<AffiliateMetadata> metadata,
             @JsonProperty("metrics") @Nullable List<AffiliateMetric> metrics,
             @JsonProperty("name") @Nullable String name,
@@ -146,6 +154,7 @@ public class AffiliateProgram {
         this.hasFreeSample = hasFreeSample;
         this.id = id;
         this.itemIds = itemIds;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.metrics = metrics;
         this.name = name;
@@ -163,7 +172,7 @@ public class AffiliateProgram {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -204,6 +213,13 @@ public class AffiliateProgram {
 
     public Optional<List<String>> itemIds() {
         return Optional.ofNullable(this.itemIds);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AffiliateProgramMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AffiliateMetadata>> metadata() {
@@ -313,6 +329,15 @@ public class AffiliateProgram {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AffiliateProgram withMapped(@Nullable AffiliateProgramMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AffiliateProgram withMetadata(@Nullable List<AffiliateMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -396,6 +421,7 @@ public class AffiliateProgram {
             Utils.enhancedDeepEquals(this.hasFreeSample, other.hasFreeSample) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.itemIds, other.itemIds) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.metrics, other.metrics) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -412,10 +438,10 @@ public class AffiliateProgram {
         return Utils.enhancedHash(
             commissionRate, createdAt, description,
             endAt, hasFreeSample, id,
-            itemIds, metadata, metrics,
-            name, partnerIds, raw,
-            startAt, status, type,
-            updatedAt);
+            itemIds, mapped, metadata,
+            metrics, name, partnerIds,
+            raw, startAt, status,
+            type, updatedAt);
     }
     
     @Override
@@ -428,6 +454,7 @@ public class AffiliateProgram {
                 "hasFreeSample", hasFreeSample,
                 "id", id,
                 "itemIds", itemIds,
+                "mapped", mapped,
                 "metadata", metadata,
                 "metrics", metrics,
                 "name", name,
@@ -455,6 +482,8 @@ public class AffiliateProgram {
         private String id;
 
         private List<String> itemIds;
+
+        private AffiliateProgramMapped mapped;
 
         private List<AffiliateMetadata> metadata;
 
@@ -525,6 +554,14 @@ public class AffiliateProgram {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AffiliateProgramMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AffiliateMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -586,10 +623,10 @@ public class AffiliateProgram {
             return new AffiliateProgram(
                 commissionRate, createdAt, description,
                 endAt, hasFreeSample, id,
-                itemIds, metadata, metrics,
-                name, partnerIds, raw,
-                startAt, status, type,
-                updatedAt);
+                itemIds, mapped, metadata,
+                metrics, name, partnerIds,
+                raw, startAt, status,
+                type, updatedAt);
         }
 
     }

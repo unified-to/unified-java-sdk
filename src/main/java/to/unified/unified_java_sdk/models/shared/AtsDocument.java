@@ -70,6 +70,13 @@ public class AtsDocument {
     @JsonProperty("job_id")
     private String jobId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AtsDocumentMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -111,6 +118,7 @@ public class AtsDocument {
             @JsonProperty("filename") @Nullable String filename,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("job_id") @Nullable String jobId,
+            @JsonProperty("mapped") @Nullable AtsDocumentMapped mapped,
             @JsonProperty("metadata") @Nullable List<AtsMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("type") @Nullable AtsDocumentType type,
@@ -124,6 +132,7 @@ public class AtsDocument {
         this.filename = filename;
         this.id = id;
         this.jobId = jobId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.type = type;
@@ -136,7 +145,7 @@ public class AtsDocument {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<String> applicationId() {
@@ -185,6 +194,13 @@ public class AtsDocument {
 
     public Optional<String> jobId() {
         return Optional.ofNullable(this.jobId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AtsDocumentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AtsMetadata>> metadata() {
@@ -285,6 +301,15 @@ public class AtsDocument {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AtsDocument withMapped(@Nullable AtsDocumentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AtsDocument withMetadata(@Nullable List<AtsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -342,6 +367,7 @@ public class AtsDocument {
             Utils.enhancedDeepEquals(this.filename, other.filename) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.jobId, other.jobId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.type, other.type) &&
@@ -354,9 +380,9 @@ public class AtsDocument {
         return Utils.enhancedHash(
             applicationId, candidateId, createdAt,
             documentData, documentUrl, filename,
-            id, jobId, metadata,
-            raw, type, updatedAt,
-            userId);
+            id, jobId, mapped,
+            metadata, raw, type,
+            updatedAt, userId);
     }
     
     @Override
@@ -370,6 +396,7 @@ public class AtsDocument {
                 "filename", filename,
                 "id", id,
                 "jobId", jobId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "type", type,
@@ -395,6 +422,8 @@ public class AtsDocument {
         private String id;
 
         private String jobId;
+
+        private AtsDocumentMapped mapped;
 
         private List<AtsMetadata> metadata;
 
@@ -466,6 +495,14 @@ public class AtsDocument {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AtsDocumentMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AtsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -504,9 +541,9 @@ public class AtsDocument {
             return new AtsDocument(
                 applicationId, candidateId, createdAt,
                 documentData, documentUrl, filename,
-                id, jobId, metadata,
-                raw, type, updatedAt,
-                userId);
+                id, jobId, mapped,
+                metadata, raw, type,
+                updatedAt, userId);
         }
 
     }

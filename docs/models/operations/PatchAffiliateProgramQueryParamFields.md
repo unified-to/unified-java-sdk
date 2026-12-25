@@ -29,3 +29,4 @@ PatchAffiliateProgramQueryParamFields value = PatchAffiliateProgramQueryParamFie
 | `METRICS`         | metrics           |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

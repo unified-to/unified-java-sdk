@@ -36,3 +36,4 @@ CreateMessagingMessageQueryParamFields value = CreateMessagingMessageQueryParamF
 | `BUTTONS`                   | buttons                     |
 | `METADATA`                  | metadata                    |
 | `RAW`                       | raw                         |
+| `MAPPED`                    | mapped                      |

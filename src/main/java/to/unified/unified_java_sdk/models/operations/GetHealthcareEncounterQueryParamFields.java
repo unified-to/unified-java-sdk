@@ -23,7 +23,8 @@ public enum GetHealthcareEncounterQueryParamFields {
     START_AT("start_at"),
     END_AT("end_at"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

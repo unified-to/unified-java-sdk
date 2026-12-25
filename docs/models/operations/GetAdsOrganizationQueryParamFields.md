@@ -25,3 +25,4 @@ GetAdsOrganizationQueryParamFields value = GetAdsOrganizationQueryParamFields.ID
 | `MANAGERS`       | managers         |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

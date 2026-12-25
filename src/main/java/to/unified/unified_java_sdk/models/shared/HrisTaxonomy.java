@@ -63,6 +63,13 @@ public class HrisTaxonomy {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisTaxonomyMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -131,6 +138,7 @@ public class HrisTaxonomy {
             @JsonProperty("domain") @Nullable String domain,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable HrisTaxonomyMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -147,6 +155,7 @@ public class HrisTaxonomy {
         this.domain = domain;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.parentId = parentId;
@@ -164,7 +173,7 @@ public class HrisTaxonomy {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -205,6 +214,13 @@ public class HrisTaxonomy {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisTaxonomyMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -323,6 +339,15 @@ public class HrisTaxonomy {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisTaxonomy withMapped(@Nullable HrisTaxonomyMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisTaxonomy withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -415,6 +440,7 @@ public class HrisTaxonomy {
             Utils.enhancedDeepEquals(this.domain, other.domain) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -431,10 +457,10 @@ public class HrisTaxonomy {
         return Utils.enhancedHash(
             alternativeNames, category, createdAt,
             description, domain, id,
-            isActive, metadata, name,
-            parentId, raw, roleIds,
-            subcategory, type, updatedAt,
-            url);
+            isActive, mapped, metadata,
+            name, parentId, raw,
+            roleIds, subcategory, type,
+            updatedAt, url);
     }
     
     @Override
@@ -447,6 +473,7 @@ public class HrisTaxonomy {
                 "domain", domain,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "parentId", parentId,
@@ -474,6 +501,8 @@ public class HrisTaxonomy {
         private String id;
 
         private Boolean isActive;
+
+        private HrisTaxonomyMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -541,6 +570,14 @@ public class HrisTaxonomy {
 
         public Builder isActive(@Nullable Boolean isActive) {
             this.isActive = isActive;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisTaxonomyMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -614,10 +651,10 @@ public class HrisTaxonomy {
             return new HrisTaxonomy(
                 alternativeNames, category, createdAt,
                 description, domain, id,
-                isActive, metadata, name,
-                parentId, raw, roleIds,
-                subcategory, type, updatedAt,
-                url);
+                isActive, mapped, metadata,
+                name, parentId, raw,
+                roleIds, subcategory, type,
+                updatedAt, url);
         }
 
     }

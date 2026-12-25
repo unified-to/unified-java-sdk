@@ -83,6 +83,13 @@ public class PropertyGuest {
     private String lastName;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyGuestMapped mapped;
+
+    /**
      * custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -142,6 +149,7 @@ public class PropertyGuest {
             @JsonProperty("image_url") @Nullable String imageUrl,
             @JsonProperty("language") @Nullable String language,
             @JsonProperty("last_name") @Nullable String lastName,
+            @JsonProperty("mapped") @Nullable PropertyGuestMapped mapped,
             @JsonProperty("metadata") @Nullable List<PropertyMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("nationality") @Nullable String nationality,
@@ -158,6 +166,7 @@ public class PropertyGuest {
         this.imageUrl = imageUrl;
         this.language = language;
         this.lastName = lastName;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.nationality = nationality;
@@ -173,7 +182,7 @@ public class PropertyGuest {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -237,6 +246,13 @@ public class PropertyGuest {
      */
     public Optional<String> lastName() {
         return Optional.ofNullable(this.lastName);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyGuestMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -375,6 +391,15 @@ public class PropertyGuest {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyGuest withMapped(@Nullable PropertyGuestMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * custom field values
      */
     public PropertyGuest withMetadata(@Nullable List<PropertyMetadata> metadata) {
@@ -456,6 +481,7 @@ public class PropertyGuest {
             Utils.enhancedDeepEquals(this.imageUrl, other.imageUrl) &&
             Utils.enhancedDeepEquals(this.language, other.language) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.nationality, other.nationality) &&
@@ -471,9 +497,9 @@ public class PropertyGuest {
             address, companyName, createdAt,
             emails, firstName, id,
             imageUrl, language, lastName,
-            metadata, name, nationality,
-            notes, raw, telephones,
-            updatedAt);
+            mapped, metadata, name,
+            nationality, notes, raw,
+            telephones, updatedAt);
     }
     
     @Override
@@ -488,6 +514,7 @@ public class PropertyGuest {
                 "imageUrl", imageUrl,
                 "language", language,
                 "lastName", lastName,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "nationality", nationality,
@@ -517,6 +544,8 @@ public class PropertyGuest {
         private String language;
 
         private String lastName;
+
+        private PropertyGuestMapped mapped;
 
         private List<PropertyMetadata> metadata;
 
@@ -609,6 +638,14 @@ public class PropertyGuest {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyGuestMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * custom field values
          */
         public Builder metadata(@Nullable List<PropertyMetadata> metadata) {
@@ -669,9 +706,9 @@ public class PropertyGuest {
                 address, companyName, createdAt,
                 emails, firstName, id,
                 imageUrl, language, lastName,
-                metadata, name, nationality,
-                notes, raw, telephones,
-                updatedAt);
+                mapped, metadata, name,
+                nationality, notes, raw,
+                telephones, updatedAt);
         }
 
     }

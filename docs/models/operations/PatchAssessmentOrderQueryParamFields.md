@@ -55,3 +55,4 @@ PatchAssessmentOrderQueryParamFields value = PatchAssessmentOrderQueryParamField
 | `RESPONSE_ATTRIBUTES`         | response_attributes           |
 | `METADATA`                    | metadata                      |
 | `RAW`                         | raw                           |
+| `MAPPED`                      | mapped                        |

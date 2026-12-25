@@ -77,6 +77,13 @@ public class ComputeService {
     private Double instanceCount;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ComputeServiceMapped mapped;
+
+    /**
      * Autoscaling maximum
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -191,6 +198,7 @@ public class ComputeService {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("image") @Nullable String image,
             @JsonProperty("instance_count") @Nullable Double instanceCount,
+            @JsonProperty("mapped") @Nullable ComputeServiceMapped mapped,
             @JsonProperty("max_instance_count") @Nullable Double maxInstanceCount,
             @JsonProperty("metadata") @Nullable List<ComputeMetadata> metadata,
             @JsonProperty("min_instance_count") @Nullable Double minInstanceCount,
@@ -214,6 +222,7 @@ public class ComputeService {
         this.id = id;
         this.image = image;
         this.instanceCount = instanceCount;
+        this.mapped = mapped;
         this.maxInstanceCount = maxInstanceCount;
         this.metadata = metadata;
         this.minInstanceCount = minInstanceCount;
@@ -239,7 +248,7 @@ public class ComputeService {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -296,6 +305,13 @@ public class ComputeService {
      */
     public Optional<Double> instanceCount() {
         return Optional.ofNullable(this.instanceCount);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ComputeServiceMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -481,6 +497,15 @@ public class ComputeService {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ComputeService withMapped(@Nullable ComputeServiceMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Autoscaling maximum
      */
     public ComputeService withMaxInstanceCount(@Nullable Double maxInstanceCount) {
@@ -633,6 +658,7 @@ public class ComputeService {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.image, other.image) &&
             Utils.enhancedDeepEquals(this.instanceCount, other.instanceCount) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maxInstanceCount, other.maxInstanceCount) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.minInstanceCount, other.minInstanceCount) &&
@@ -655,12 +681,12 @@ public class ComputeService {
         return Utils.enhancedHash(
             branch, buildCommand, createdAt,
             env, gputypeId, id,
-            image, instanceCount, maxInstanceCount,
-            metadata, minInstanceCount, name,
-            projectIdentifier, raw, regionId,
-            repoUrl, runtime, sku,
-            startCommand, status, type,
-            updatedAt, url);
+            image, instanceCount, mapped,
+            maxInstanceCount, metadata, minInstanceCount,
+            name, projectIdentifier, raw,
+            regionId, repoUrl, runtime,
+            sku, startCommand, status,
+            type, updatedAt, url);
     }
     
     @Override
@@ -674,6 +700,7 @@ public class ComputeService {
                 "id", id,
                 "image", image,
                 "instanceCount", instanceCount,
+                "mapped", mapped,
                 "maxInstanceCount", maxInstanceCount,
                 "metadata", metadata,
                 "minInstanceCount", minInstanceCount,
@@ -709,6 +736,8 @@ public class ComputeService {
         private String image;
 
         private Double instanceCount;
+
+        private ComputeServiceMapped mapped;
 
         private Double maxInstanceCount;
 
@@ -805,6 +834,14 @@ public class ComputeService {
          */
         public Builder instanceCount(@Nullable Double instanceCount) {
             this.instanceCount = instanceCount;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ComputeServiceMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -932,12 +969,12 @@ public class ComputeService {
             return new ComputeService(
                 branch, buildCommand, createdAt,
                 env, gputypeId, id,
-                image, instanceCount, maxInstanceCount,
-                metadata, minInstanceCount, name,
-                projectIdentifier, raw, regionId,
-                repoUrl, runtime, sku,
-                startCommand, status, type,
-                updatedAt, url);
+                image, instanceCount, mapped,
+                maxInstanceCount, metadata, minInstanceCount,
+                name, projectIdentifier, raw,
+                regionId, repoUrl, runtime,
+                sku, startCommand, status,
+                type, updatedAt, url);
         }
 
     }

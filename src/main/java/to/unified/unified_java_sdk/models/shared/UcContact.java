@@ -69,6 +69,13 @@ public class UcContact {
     @JsonProperty("last_name")
     private String lastName;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private UcContactMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -118,6 +125,7 @@ public class UcContact {
             @JsonProperty("first_name") @Nullable String firstName,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("last_name") @Nullable String lastName,
+            @JsonProperty("mapped") @Nullable UcContactMapped mapped,
             @JsonProperty("metadata") @Nullable List<UcMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -131,6 +139,7 @@ public class UcContact {
         this.firstName = firstName;
         this.id = id;
         this.lastName = lastName;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -144,7 +153,7 @@ public class UcContact {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -189,6 +198,13 @@ public class UcContact {
 
     public Optional<String> lastName() {
         return Optional.ofNullable(this.lastName);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<UcContactMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<UcMetadata>> metadata() {
@@ -293,6 +309,15 @@ public class UcContact {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public UcContact withMapped(@Nullable UcContactMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public UcContact withMetadata(@Nullable List<UcMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -361,6 +386,7 @@ public class UcContact {
             Utils.enhancedDeepEquals(this.firstName, other.firstName) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -374,9 +400,9 @@ public class UcContact {
         return Utils.enhancedHash(
             unifiedPersonIds, company, createdAt,
             emails, firstName, id,
-            lastName, metadata, name,
-            raw, telephones, title,
-            updatedAt);
+            lastName, mapped, metadata,
+            name, raw, telephones,
+            title, updatedAt);
     }
     
     @Override
@@ -389,6 +415,7 @@ public class UcContact {
                 "firstName", firstName,
                 "id", id,
                 "lastName", lastName,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -413,6 +440,8 @@ public class UcContact {
         private String id;
 
         private String lastName;
+
+        private UcContactMapped mapped;
 
         private List<UcMetadata> metadata;
 
@@ -481,6 +510,14 @@ public class UcContact {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable UcContactMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<UcMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -530,9 +567,9 @@ public class UcContact {
             return new UcContact(
                 unifiedPersonIds, company, createdAt,
                 emails, firstName, id,
-                lastName, metadata, name,
-                raw, telephones, title,
-                updatedAt);
+                lastName, mapped, metadata,
+                name, raw, telephones,
+                title, updatedAt);
         }
 
     }

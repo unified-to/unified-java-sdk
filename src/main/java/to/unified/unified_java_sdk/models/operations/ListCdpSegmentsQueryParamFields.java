@@ -22,7 +22,8 @@ public enum ListCdpSegmentsQueryParamFields {
     IS_ACTIVE("is_active"),
     SOURCE_ID("source_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

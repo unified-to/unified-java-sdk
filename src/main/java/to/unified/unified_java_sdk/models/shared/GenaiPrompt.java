@@ -37,6 +37,13 @@ public class GenaiPrompt {
     private String id;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private GenaiPromptMapped mapped;
+
+    /**
      * a float between 0-1
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -121,6 +128,7 @@ public class GenaiPrompt {
     public GenaiPrompt(
             @JsonProperty("has_thread") @Nullable Boolean hasThread,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable GenaiPromptMapped mapped,
             @JsonProperty("max_tokens") @Nullable Double maxTokens,
             @JsonProperty("mcp_authorization_token") @Nullable String mcpAuthorizationToken,
             @JsonProperty("mcp_deferred_tools") @Nullable List<String> mcpDeferredTools,
@@ -135,6 +143,7 @@ public class GenaiPrompt {
             @JsonProperty("tokens_used") @Nullable Double tokensUsed) {
         this.hasThread = hasThread;
         this.id = id;
+        this.mapped = mapped;
         this.maxTokens = maxTokens;
         this.mcpAuthorizationToken = mcpAuthorizationToken;
         this.mcpDeferredTools = mcpDeferredTools;
@@ -154,7 +163,7 @@ public class GenaiPrompt {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -171,6 +180,13 @@ public class GenaiPrompt {
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<GenaiPromptMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -271,6 +287,15 @@ public class GenaiPrompt {
      */
     public GenaiPrompt withId(@Nullable String id) {
         this.id = id;
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public GenaiPrompt withMapped(@Nullable GenaiPromptMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -388,6 +413,7 @@ public class GenaiPrompt {
         return 
             Utils.enhancedDeepEquals(this.hasThread, other.hasThread) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maxTokens, other.maxTokens) &&
             Utils.enhancedDeepEquals(this.mcpAuthorizationToken, other.mcpAuthorizationToken) &&
             Utils.enhancedDeepEquals(this.mcpDeferredTools, other.mcpDeferredTools) &&
@@ -405,11 +431,11 @@ public class GenaiPrompt {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            hasThread, id, maxTokens,
-            mcpAuthorizationToken, mcpDeferredTools, mcpUrl,
-            messages, modelId, parentId,
-            raw, responses, skillIds,
-            temperature, tokensUsed);
+            hasThread, id, mapped,
+            maxTokens, mcpAuthorizationToken, mcpDeferredTools,
+            mcpUrl, messages, modelId,
+            parentId, raw, responses,
+            skillIds, temperature, tokensUsed);
     }
     
     @Override
@@ -417,6 +443,7 @@ public class GenaiPrompt {
         return Utils.toString(GenaiPrompt.class,
                 "hasThread", hasThread,
                 "id", id,
+                "mapped", mapped,
                 "maxTokens", maxTokens,
                 "mcpAuthorizationToken", mcpAuthorizationToken,
                 "mcpDeferredTools", mcpDeferredTools,
@@ -437,6 +464,8 @@ public class GenaiPrompt {
         private Boolean hasThread;
 
         private String id;
+
+        private GenaiPromptMapped mapped;
 
         private Double maxTokens;
 
@@ -481,6 +510,14 @@ public class GenaiPrompt {
          */
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable GenaiPromptMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -575,11 +612,11 @@ public class GenaiPrompt {
 
         public GenaiPrompt build() {
             return new GenaiPrompt(
-                hasThread, id, maxTokens,
-                mcpAuthorizationToken, mcpDeferredTools, mcpUrl,
-                messages, modelId, parentId,
-                raw, responses, skillIds,
-                temperature, tokensUsed);
+                hasThread, id, mapped,
+                maxTokens, mcpAuthorizationToken, mcpDeferredTools,
+                mcpUrl, messages, modelId,
+                parentId, raw, responses,
+                skillIds, temperature, tokensUsed);
         }
 
     }

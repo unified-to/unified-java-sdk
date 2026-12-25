@@ -71,6 +71,13 @@ public class AccountingTaxrate {
     @JsonProperty("is_compound")
     private Boolean isCompound;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingTaxrateMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -136,6 +143,7 @@ public class AccountingTaxrate {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("is_compound") @Nullable Boolean isCompound,
+            @JsonProperty("mapped") @Nullable AccountingTaxrateMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -153,6 +161,7 @@ public class AccountingTaxrate {
         this.id = id;
         this.isActive = isActive;
         this.isCompound = isCompound;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.organizationId = organizationId;
@@ -170,7 +179,7 @@ public class AccountingTaxrate {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -218,6 +227,13 @@ public class AccountingTaxrate {
      */
     public Optional<Boolean> isCompound() {
         return Optional.ofNullable(this.isCompound);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingTaxrateMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -339,6 +355,15 @@ public class AccountingTaxrate {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingTaxrate withMapped(@Nullable AccountingTaxrateMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingTaxrate withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -426,6 +451,7 @@ public class AccountingTaxrate {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.isCompound, other.isCompound) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -442,10 +468,10 @@ public class AccountingTaxrate {
         return Utils.enhancedHash(
             components, country, createdAt,
             description, effectiveRate, id,
-            isActive, isCompound, metadata,
-            name, organizationId, rate,
-            raw, region, totalRate,
-            type, updatedAt);
+            isActive, isCompound, mapped,
+            metadata, name, organizationId,
+            rate, raw, region,
+            totalRate, type, updatedAt);
     }
     
     @Override
@@ -459,6 +485,7 @@ public class AccountingTaxrate {
                 "id", id,
                 "isActive", isActive,
                 "isCompound", isCompound,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "organizationId", organizationId,
@@ -488,6 +515,8 @@ public class AccountingTaxrate {
         private Boolean isActive;
 
         private Boolean isCompound;
+
+        private AccountingTaxrateMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -566,6 +595,14 @@ public class AccountingTaxrate {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingTaxrateMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -630,10 +667,10 @@ public class AccountingTaxrate {
             return new AccountingTaxrate(
                 components, country, createdAt,
                 description, effectiveRate, id,
-                isActive, isCompound, metadata,
-                name, organizationId, rate,
-                raw, region, totalRate,
-                type, updatedAt);
+                isActive, isCompound, mapped,
+                metadata, name, organizationId,
+                rate, raw, region,
+                totalRate, type, updatedAt);
         }
 
     }

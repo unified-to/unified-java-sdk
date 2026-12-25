@@ -23,7 +23,8 @@ public enum GetShippingTrackingQueryParamFields {
     CARRIER_STATUS_CODE("carrier_status_code"),
     CARRIER_STATUS_DESCRIPTION("carrier_status_description"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

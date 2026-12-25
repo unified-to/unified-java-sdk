@@ -172,6 +172,13 @@ public class AdsConversionevent {
     @JsonProperty("lead_identifier")
     private String leadIdentifier;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AdsConversioneventMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -285,6 +292,7 @@ public class AdsConversionevent {
             @JsonProperty("job_title") @Nullable String jobTitle,
             @JsonProperty("last_name") @Nullable String lastName,
             @JsonProperty("lead_identifier") @Nullable String leadIdentifier,
+            @JsonProperty("mapped") @Nullable AdsConversioneventMapped mapped,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("occurred_at") @Nullable OffsetDateTime occurredAt,
@@ -321,6 +329,7 @@ public class AdsConversionevent {
         this.jobTitle = jobTitle;
         this.lastName = lastName;
         this.leadIdentifier = leadIdentifier;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.occurredAt = occurredAt;
@@ -349,7 +358,8 @@ public class AdsConversionevent {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -498,6 +508,13 @@ public class AdsConversionevent {
      */
     public Optional<String> leadIdentifier() {
         return Optional.ofNullable(this.leadIdentifier);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AdsConversioneventMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -781,6 +798,15 @@ public class AdsConversionevent {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AdsConversionevent withMapped(@Nullable AdsConversioneventMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AdsConversionevent withMetadata(@Nullable List<AdsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -925,6 +951,7 @@ public class AdsConversionevent {
             Utils.enhancedDeepEquals(this.jobTitle, other.jobTitle) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
             Utils.enhancedDeepEquals(this.leadIdentifier, other.leadIdentifier) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.occurredAt, other.occurredAt) &&
@@ -951,11 +978,12 @@ public class AdsConversionevent {
             emails, eventIdentifier, externalIdentifiers,
             firstName, id, ipAddress,
             items, jobTitle, lastName,
-            leadIdentifier, metadata, name,
-            occurredAt, orderIdentifier, organizationId,
-            postalCode, raw, source,
-            sourceUrl, telephones, type,
-            updatedAt, userAgent, valueAmount);
+            leadIdentifier, mapped, metadata,
+            name, occurredAt, orderIdentifier,
+            organizationId, postalCode, raw,
+            source, sourceUrl, telephones,
+            type, updatedAt, userAgent,
+            valueAmount);
     }
     
     @Override
@@ -983,6 +1011,7 @@ public class AdsConversionevent {
                 "jobTitle", jobTitle,
                 "lastName", lastName,
                 "leadIdentifier", leadIdentifier,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "occurredAt", occurredAt,
@@ -1045,6 +1074,8 @@ public class AdsConversionevent {
         private String lastName;
 
         private String leadIdentifier;
+
+        private AdsConversioneventMapped mapped;
 
         private List<AdsMetadata> metadata;
 
@@ -1248,6 +1279,14 @@ public class AdsConversionevent {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AdsConversioneventMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AdsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1355,11 +1394,12 @@ public class AdsConversionevent {
                 emails, eventIdentifier, externalIdentifiers,
                 firstName, id, ipAddress,
                 items, jobTitle, lastName,
-                leadIdentifier, metadata, name,
-                occurredAt, orderIdentifier, organizationId,
-                postalCode, raw, source,
-                sourceUrl, telephones, type,
-                updatedAt, userAgent, valueAmount);
+                leadIdentifier, mapped, metadata,
+                name, occurredAt, orderIdentifier,
+                organizationId, postalCode, raw,
+                source, sourceUrl, telephones,
+                type, updatedAt, userAgent,
+                valueAmount);
         }
 
     }

@@ -41,6 +41,13 @@ public class KmsComment {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private KmsCommentMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -88,6 +95,7 @@ public class KmsComment {
             @JsonProperty("content_type") @Nullable KmsCommentContentType contentType,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable KmsCommentMapped mapped,
             @JsonProperty("metadata") @Nullable List<KmsPageMetadata> metadata,
             @JsonProperty("page_id") @Nullable String pageId,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -99,6 +107,7 @@ public class KmsComment {
         this.contentType = contentType;
         this.createdAt = createdAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.pageId = pageId;
         this.parentId = parentId;
@@ -112,7 +121,7 @@ public class KmsComment {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<String> content() {
@@ -132,6 +141,13 @@ public class KmsComment {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<KmsCommentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<KmsPageMetadata>> metadata() {
@@ -203,6 +219,15 @@ public class KmsComment {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public KmsComment withMapped(@Nullable KmsCommentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public KmsComment withMetadata(@Nullable List<KmsPageMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -268,6 +293,7 @@ public class KmsComment {
             Utils.enhancedDeepEquals(this.contentType, other.contentType) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.pageId, other.pageId) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -281,9 +307,9 @@ public class KmsComment {
     public int hashCode() {
         return Utils.enhancedHash(
             content, contentType, createdAt,
-            id, metadata, pageId,
-            parentId, raw, type,
-            updatedAt, userId);
+            id, mapped, metadata,
+            pageId, parentId, raw,
+            type, updatedAt, userId);
     }
     
     @Override
@@ -293,6 +319,7 @@ public class KmsComment {
                 "contentType", contentType,
                 "createdAt", createdAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "pageId", pageId,
                 "parentId", parentId,
@@ -312,6 +339,8 @@ public class KmsComment {
         private OffsetDateTime createdAt;
 
         private String id;
+
+        private KmsCommentMapped mapped;
 
         private List<KmsPageMetadata> metadata;
 
@@ -351,6 +380,14 @@ public class KmsComment {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable KmsCommentMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -401,9 +438,9 @@ public class KmsComment {
         public KmsComment build() {
             return new KmsComment(
                 content, contentType, createdAt,
-                id, metadata, pageId,
-                parentId, raw, type,
-                updatedAt, userId);
+                id, mapped, metadata,
+                pageId, parentId, raw,
+                type, updatedAt, userId);
         }
 
     }

@@ -27,3 +27,4 @@ GetPaymentPayoutQueryParamFields value = GetPaymentPayoutQueryParamFields.ID;
 | `LINEITEMS`    | lineitems      |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

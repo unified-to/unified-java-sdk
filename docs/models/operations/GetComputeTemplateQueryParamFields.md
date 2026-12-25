@@ -33,3 +33,4 @@ GetComputeTemplateQueryParamFields value = GetComputeTemplateQueryParamFields.ID
 | `LAST_USED_AT`  | last_used_at    |
 | `METADATA`      | metadata        |
 | `RAW`           | raw             |
+| `MAPPED`        | mapped          |

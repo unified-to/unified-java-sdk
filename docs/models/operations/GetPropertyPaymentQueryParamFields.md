@@ -30,3 +30,4 @@ GetPropertyPaymentQueryParamFields value = GetPropertyPaymentQueryParamFields.ID
 | `NOTES`        | notes          |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

@@ -22,3 +22,4 @@ UpdateCommerceInventoryQueryParamFields value = UpdateCommerceInventoryQueryPara
 | `AVAILABLE`       | available         |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

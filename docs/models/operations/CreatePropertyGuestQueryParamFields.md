@@ -29,3 +29,4 @@ CreatePropertyGuestQueryParamFields value = CreatePropertyGuestQueryParamFields.
 | `NOTES`        | notes          |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

@@ -66,6 +66,13 @@ public class AtsInterview {
     private String location;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AtsInterviewMapped mapped;
+
+    /**
      * the URL of the virtual/video meeting (eg. Zoom, Google Meet, Microsoft Teams)
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -116,6 +123,7 @@ public class AtsInterview {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("job_id") @Nullable String jobId,
             @JsonProperty("location") @Nullable String location,
+            @JsonProperty("mapped") @Nullable AtsInterviewMapped mapped,
             @JsonProperty("meeting_url") @Nullable String meetingUrl,
             @JsonProperty("metadata") @Nullable List<AtsMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -131,6 +139,7 @@ public class AtsInterview {
         this.id = id;
         this.jobId = jobId;
         this.location = location;
+        this.mapped = mapped;
         this.meetingUrl = meetingUrl;
         this.metadata = metadata;
         this.raw = raw;
@@ -145,7 +154,8 @@ public class AtsInterview {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<String> applicationId() {
@@ -187,6 +197,13 @@ public class AtsInterview {
 
     public Optional<String> location() {
         return Optional.ofNullable(this.location);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AtsInterviewMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -289,6 +306,15 @@ public class AtsInterview {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AtsInterview withMapped(@Nullable AtsInterviewMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * the URL of the virtual/video meeting (eg. Zoom, Google Meet, Microsoft Teams)
      */
     public AtsInterview withMeetingUrl(@Nullable String meetingUrl) {
@@ -357,6 +383,7 @@ public class AtsInterview {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.jobId, other.jobId) &&
             Utils.enhancedDeepEquals(this.location, other.location) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.meetingUrl, other.meetingUrl) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -371,9 +398,10 @@ public class AtsInterview {
         return Utils.enhancedHash(
             applicationId, candidateId, createdAt,
             endAt, externalEventXref, id,
-            jobId, location, meetingUrl,
-            metadata, raw, startAt,
-            status, updatedAt, userIds);
+            jobId, location, mapped,
+            meetingUrl, metadata, raw,
+            startAt, status, updatedAt,
+            userIds);
     }
     
     @Override
@@ -387,6 +415,7 @@ public class AtsInterview {
                 "id", id,
                 "jobId", jobId,
                 "location", location,
+                "mapped", mapped,
                 "meetingUrl", meetingUrl,
                 "metadata", metadata,
                 "raw", raw,
@@ -414,6 +443,8 @@ public class AtsInterview {
         private String jobId;
 
         private String location;
+
+        private AtsInterviewMapped mapped;
 
         private String meetingUrl;
 
@@ -483,6 +514,14 @@ public class AtsInterview {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AtsInterviewMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * the URL of the virtual/video meeting (eg. Zoom, Google Meet, Microsoft Teams)
          */
         public Builder meetingUrl(@Nullable String meetingUrl) {
@@ -530,9 +569,10 @@ public class AtsInterview {
             return new AtsInterview(
                 applicationId, candidateId, createdAt,
                 endAt, externalEventXref, id,
-                jobId, location, meetingUrl,
-                metadata, raw, startAt,
-                status, updatedAt, userIds);
+                jobId, location, mapped,
+                meetingUrl, metadata, raw,
+                startAt, status, updatedAt,
+                userIds);
         }
 
     }

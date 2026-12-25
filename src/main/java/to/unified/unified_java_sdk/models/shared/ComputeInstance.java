@@ -134,6 +134,13 @@ public class ComputeInstance {
     private String image;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ComputeInstanceMapped mapped;
+
+    /**
      * Pricing market the instance runs in
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -326,6 +333,7 @@ public class ComputeInstance {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("idle_timeout_seconds") @Nullable Double idleTimeoutSeconds,
             @JsonProperty("image") @Nullable String image,
+            @JsonProperty("mapped") @Nullable ComputeInstanceMapped mapped,
             @JsonProperty("market") @Nullable Market market,
             @JsonProperty("memory_mb") @Nullable Double memoryMb,
             @JsonProperty("metadata") @Nullable List<ComputeMetadata> metadata,
@@ -367,6 +375,7 @@ public class ComputeInstance {
         this.id = id;
         this.idleTimeoutSeconds = idleTimeoutSeconds;
         this.image = image;
+        this.mapped = mapped;
         this.market = market;
         this.memoryMb = memoryMb;
         this.metadata = metadata;
@@ -408,7 +417,7 @@ public class ComputeInstance {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -521,6 +530,13 @@ public class ComputeInstance {
      */
     public Optional<String> image() {
         return Optional.ofNullable(this.image);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ComputeInstanceMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -848,6 +864,15 @@ public class ComputeInstance {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ComputeInstance withMapped(@Nullable ComputeInstanceMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Pricing market the instance runs in
      */
     public ComputeInstance withMarket(@Nullable Market market) {
@@ -1098,6 +1123,7 @@ public class ComputeInstance {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.idleTimeoutSeconds, other.idleTimeoutSeconds) &&
             Utils.enhancedDeepEquals(this.image, other.image) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.market, other.market) &&
             Utils.enhancedDeepEquals(this.memoryMb, other.memoryMb) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
@@ -1133,15 +1159,15 @@ public class ComputeInstance {
             endpoints, env, expiresAt,
             gpuCount, gpuModel, gputypeId,
             hasInternetAccess, id, idleTimeoutSeconds,
-            image, market, memoryMb,
-            metadata, name, onExpire,
-            onIdle, parentInstanceId, priceAmount,
-            priceUnit, projectIdentifier, raw,
-            regionId, serviceId, sku,
-            sourceSnapshotId, ssh, startedAt,
-            status, statusReason, templateId,
-            terminatedAt, timeoutSeconds, type,
-            updatedAt, volumeIds);
+            image, mapped, market,
+            memoryMb, metadata, name,
+            onExpire, onIdle, parentInstanceId,
+            priceAmount, priceUnit, projectIdentifier,
+            raw, regionId, serviceId,
+            sku, sourceSnapshotId, ssh,
+            startedAt, status, statusReason,
+            templateId, terminatedAt, timeoutSeconds,
+            type, updatedAt, volumeIds);
     }
     
     @Override
@@ -1163,6 +1189,7 @@ public class ComputeInstance {
                 "id", id,
                 "idleTimeoutSeconds", idleTimeoutSeconds,
                 "image", image,
+                "mapped", mapped,
                 "market", market,
                 "memoryMb", memoryMb,
                 "metadata", metadata,
@@ -1224,6 +1251,8 @@ public class ComputeInstance {
         private Double idleTimeoutSeconds;
 
         private String image;
+
+        private ComputeInstanceMapped mapped;
 
         private Market market;
 
@@ -1404,6 +1433,14 @@ public class ComputeInstance {
          */
         public Builder image(@Nullable String image) {
             this.image = image;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ComputeInstanceMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -1614,15 +1651,15 @@ public class ComputeInstance {
                 endpoints, env, expiresAt,
                 gpuCount, gpuModel, gputypeId,
                 hasInternetAccess, id, idleTimeoutSeconds,
-                image, market, memoryMb,
-                metadata, name, onExpire,
-                onIdle, parentInstanceId, priceAmount,
-                priceUnit, projectIdentifier, raw,
-                regionId, serviceId, sku,
-                sourceSnapshotId, ssh, startedAt,
-                status, statusReason, templateId,
-                terminatedAt, timeoutSeconds, type,
-                updatedAt, volumeIds);
+                image, mapped, market,
+                memoryMb, metadata, name,
+                onExpire, onIdle, parentInstanceId,
+                priceAmount, priceUnit, projectIdentifier,
+                raw, regionId, serviceId,
+                sku, sourceSnapshotId, ssh,
+                startedAt, status, statusReason,
+                templateId, terminatedAt, timeoutSeconds,
+                type, updatedAt, volumeIds);
         }
 
     }

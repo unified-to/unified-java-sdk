@@ -117,6 +117,13 @@ public class ClubsGroup {
     private Boolean isVerified;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ClubsGroupMapped mapped;
+
+    /**
      * The number of members in the group
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -199,6 +206,7 @@ public class ClubsGroup {
             @JsonProperty("is_owner") @Nullable Boolean isOwner,
             @JsonProperty("is_private") @Nullable Boolean isPrivate,
             @JsonProperty("is_verified") @Nullable Boolean isVerified,
+            @JsonProperty("mapped") @Nullable ClubsGroupMapped mapped,
             @JsonProperty("member_count") @Nullable Double memberCount,
             @JsonProperty("membership_status") @Nullable MembershipStatus membershipStatus,
             @JsonProperty("metadata") @Nullable List<ClubsMetadata> metadata,
@@ -222,6 +230,7 @@ public class ClubsGroup {
         this.isOwner = isOwner;
         this.isPrivate = isPrivate;
         this.isVerified = isVerified;
+        this.mapped = mapped;
         this.memberCount = memberCount;
         this.membershipStatus = membershipStatus;
         this.metadata = metadata;
@@ -242,7 +251,7 @@ public class ClubsGroup {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -334,6 +343,13 @@ public class ClubsGroup {
      */
     public Optional<Boolean> isVerified() {
         return Optional.ofNullable(this.isVerified);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ClubsGroupMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -526,6 +542,15 @@ public class ClubsGroup {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ClubsGroup withMapped(@Nullable ClubsGroupMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * The number of members in the group
      */
     public ClubsGroup withMemberCount(@Nullable Double memberCount) {
@@ -635,6 +660,7 @@ public class ClubsGroup {
             Utils.enhancedDeepEquals(this.isOwner, other.isOwner) &&
             Utils.enhancedDeepEquals(this.isPrivate, other.isPrivate) &&
             Utils.enhancedDeepEquals(this.isVerified, other.isVerified) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.memberCount, other.memberCount) &&
             Utils.enhancedDeepEquals(this.membershipStatus, other.membershipStatus) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
@@ -654,10 +680,10 @@ public class ClubsGroup {
             createdAt, description, followingCount,
             groupType, id, isAdmin,
             isFeatured, isOwner, isPrivate,
-            isVerified, memberCount, membershipStatus,
-            metadata, name, postCount,
-            profileImageUrl, raw, sportType,
-            updatedAt, url);
+            isVerified, mapped, memberCount,
+            membershipStatus, metadata, name,
+            postCount, profileImageUrl, raw,
+            sportType, updatedAt, url);
     }
     
     @Override
@@ -676,6 +702,7 @@ public class ClubsGroup {
                 "isOwner", isOwner,
                 "isPrivate", isPrivate,
                 "isVerified", isVerified,
+                "mapped", mapped,
                 "memberCount", memberCount,
                 "membershipStatus", membershipStatus,
                 "metadata", metadata,
@@ -716,6 +743,8 @@ public class ClubsGroup {
         private Boolean isPrivate;
 
         private Boolean isVerified;
+
+        private ClubsGroupMapped mapped;
 
         private Double memberCount;
 
@@ -846,6 +875,14 @@ public class ClubsGroup {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ClubsGroupMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * The number of members in the group
          */
         public Builder memberCount(@Nullable Double memberCount) {
@@ -928,10 +965,10 @@ public class ClubsGroup {
                 createdAt, description, followingCount,
                 groupType, id, isAdmin,
                 isFeatured, isOwner, isPrivate,
-                isVerified, memberCount, membershipStatus,
-                metadata, name, postCount,
-                profileImageUrl, raw, sportType,
-                updatedAt, url);
+                isVerified, mapped, memberCount,
+                membershipStatus, metadata, name,
+                postCount, profileImageUrl, raw,
+                sportType, updatedAt, url);
         }
 
     }

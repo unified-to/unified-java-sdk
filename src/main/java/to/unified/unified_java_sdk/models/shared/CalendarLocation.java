@@ -36,6 +36,13 @@ public class CalendarLocation {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CalendarLocationMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -78,6 +85,7 @@ public class CalendarLocation {
             @JsonProperty("address") @Nullable PropertyCalendarLocationAddress address,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable CalendarLocationMapped mapped,
             @JsonProperty("metadata") @Nullable List<CalendarMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -88,6 +96,7 @@ public class CalendarLocation {
         this.address = address;
         this.createdAt = createdAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.parentId = parentId;
@@ -101,7 +110,7 @@ public class CalendarLocation {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<PropertyCalendarLocationAddress> address() {
@@ -117,6 +126,13 @@ public class CalendarLocation {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CalendarLocationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CalendarMetadata>> metadata() {
@@ -172,6 +188,15 @@ public class CalendarLocation {
 
     public CalendarLocation withId(@Nullable String id) {
         this.id = id;
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CalendarLocation withMapped(@Nullable CalendarLocationMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -234,6 +259,7 @@ public class CalendarLocation {
             Utils.enhancedDeepEquals(this.address, other.address) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -247,9 +273,9 @@ public class CalendarLocation {
     public int hashCode() {
         return Utils.enhancedHash(
             address, createdAt, id,
-            metadata, name, parentId,
-            raw, timezone, type,
-            updatedAt);
+            mapped, metadata, name,
+            parentId, raw, timezone,
+            type, updatedAt);
     }
     
     @Override
@@ -258,6 +284,7 @@ public class CalendarLocation {
                 "address", address,
                 "createdAt", createdAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "parentId", parentId,
@@ -275,6 +302,8 @@ public class CalendarLocation {
         private OffsetDateTime createdAt;
 
         private String id;
+
+        private CalendarLocationMapped mapped;
 
         private List<CalendarMetadata> metadata;
 
@@ -309,6 +338,14 @@ public class CalendarLocation {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CalendarLocationMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -353,9 +390,9 @@ public class CalendarLocation {
         public CalendarLocation build() {
             return new CalendarLocation(
                 address, createdAt, id,
-                metadata, name, parentId,
-                raw, timezone, type,
-                updatedAt);
+                mapped, metadata, name,
+                parentId, raw, timezone,
+                type, updatedAt);
         }
 
     }

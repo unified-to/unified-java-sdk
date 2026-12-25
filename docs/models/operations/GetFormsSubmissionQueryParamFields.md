@@ -22,3 +22,4 @@ GetFormsSubmissionQueryParamFields value = GetFormsSubmissionQueryParamFields.ID
 | `ANSWERS`          | answers            |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

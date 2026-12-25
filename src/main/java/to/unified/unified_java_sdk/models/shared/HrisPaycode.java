@@ -80,6 +80,13 @@ public class HrisPaycode {
     @JsonProperty("is_retirement_eligible")
     private Boolean isRetirementEligible;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisPaycodeMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -119,6 +126,7 @@ public class HrisPaycode {
             @JsonProperty("is_employer") @Nullable Boolean isEmployer,
             @JsonProperty("is_pre_tax") @Nullable Boolean isPreTax,
             @JsonProperty("is_retirement_eligible") @Nullable Boolean isRetirementEligible,
+            @JsonProperty("mapped") @Nullable HrisPaycodeMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -134,6 +142,7 @@ public class HrisPaycode {
         this.isEmployer = isEmployer;
         this.isPreTax = isPreTax;
         this.isRetirementEligible = isRetirementEligible;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -146,7 +155,8 @@ public class HrisPaycode {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -202,6 +212,13 @@ public class HrisPaycode {
      */
     public Optional<Boolean> isRetirementEligible() {
         return Optional.ofNullable(this.isRetirementEligible);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisPaycodeMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -307,6 +324,15 @@ public class HrisPaycode {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisPaycode withMapped(@Nullable HrisPaycodeMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisPaycode withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -360,6 +386,7 @@ public class HrisPaycode {
             Utils.enhancedDeepEquals(this.isEmployer, other.isEmployer) &&
             Utils.enhancedDeepEquals(this.isPreTax, other.isPreTax) &&
             Utils.enhancedDeepEquals(this.isRetirementEligible, other.isRetirementEligible) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -373,8 +400,9 @@ public class HrisPaycode {
             code, companyId, createdAt,
             description, detailType, id,
             isActive, isEmployer, isPreTax,
-            isRetirementEligible, metadata, name,
-            raw, type, updatedAt);
+            isRetirementEligible, mapped, metadata,
+            name, raw, type,
+            updatedAt);
     }
     
     @Override
@@ -390,6 +418,7 @@ public class HrisPaycode {
                 "isEmployer", isEmployer,
                 "isPreTax", isPreTax,
                 "isRetirementEligible", isRetirementEligible,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -419,6 +448,8 @@ public class HrisPaycode {
         private Boolean isPreTax;
 
         private Boolean isRetirementEligible;
+
+        private HrisPaycodeMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -499,6 +530,14 @@ public class HrisPaycode {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisPaycodeMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<HrisMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -532,8 +571,9 @@ public class HrisPaycode {
                 code, companyId, createdAt,
                 description, detailType, id,
                 isActive, isEmployer, isPreTax,
-                isRetirementEligible, metadata, name,
-                raw, type, updatedAt);
+                isRetirementEligible, mapped, metadata,
+                name, raw, type,
+                updatedAt);
         }
 
     }

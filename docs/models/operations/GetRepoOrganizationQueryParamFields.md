@@ -23,3 +23,4 @@ GetRepoOrganizationQueryParamFields value = GetRepoOrganizationQueryParamFields.
 | `USER_IDS`    | user_ids      |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

@@ -24,7 +24,8 @@ public enum UpdateAccountingOrderQueryParamFields {
     LINEITEMS("lineitems"),
     ORGANIZATION_ID("organization_id"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

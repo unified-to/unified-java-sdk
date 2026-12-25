@@ -27,4 +27,5 @@ ListKmsPagesQueryParamFields value = ListKmsPagesQueryParamFields.ID;
 | `HAS_CHILDREN` | has_children   |
 | `WEB_URL`      | web_url        |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |
 | `CONTENT`      | content        |

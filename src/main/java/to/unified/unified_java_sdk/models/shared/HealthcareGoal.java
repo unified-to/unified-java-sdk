@@ -62,6 +62,13 @@ public class HealthcareGoal {
     private String id;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HealthcareGoalMapped mapped;
+
+    /**
      * Custom field values
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -132,6 +139,7 @@ public class HealthcareGoal {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("due_at") @Nullable OffsetDateTime dueAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable HealthcareGoalMapped mapped,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("notes") @Nullable String notes,
@@ -147,6 +155,7 @@ public class HealthcareGoal {
         this.createdAt = createdAt;
         this.dueAt = dueAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.notes = notes;
@@ -163,7 +172,8 @@ public class HealthcareGoal {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -206,6 +216,13 @@ public class HealthcareGoal {
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HealthcareGoalMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -331,6 +348,15 @@ public class HealthcareGoal {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HealthcareGoal withMapped(@Nullable HealthcareGoalMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Custom field values
      */
     public HealthcareGoal withMetadata(@Nullable List<HealthcareMetadata> metadata) {
@@ -427,6 +453,7 @@ public class HealthcareGoal {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.dueAt, other.dueAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -443,9 +470,10 @@ public class HealthcareGoal {
         return Utils.enhancedHash(
             achievementStatus, codes, conditionIds,
             createdAt, dueAt, id,
-            metadata, name, notes,
-            patientId, practitionerId, raw,
-            startAt, status, updatedAt);
+            mapped, metadata, name,
+            notes, patientId, practitionerId,
+            raw, startAt, status,
+            updatedAt);
     }
     
     @Override
@@ -457,6 +485,7 @@ public class HealthcareGoal {
                 "createdAt", createdAt,
                 "dueAt", dueAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "notes", notes,
@@ -482,6 +511,8 @@ public class HealthcareGoal {
         private OffsetDateTime dueAt;
 
         private String id;
+
+        private HealthcareGoalMapped mapped;
 
         private List<HealthcareMetadata> metadata;
 
@@ -550,6 +581,14 @@ public class HealthcareGoal {
          */
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HealthcareGoalMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -629,9 +668,10 @@ public class HealthcareGoal {
             return new HealthcareGoal(
                 achievementStatus, codes, conditionIds,
                 createdAt, dueAt, id,
-                metadata, name, notes,
-                patientId, practitionerId, raw,
-                startAt, status, updatedAt);
+                mapped, metadata, name,
+                notes, patientId, practitionerId,
+                raw, startAt, status,
+                updatedAt);
         }
 
     }

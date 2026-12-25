@@ -26,3 +26,4 @@ GetAtsDocumentQueryParamFields value = GetAtsDocumentQueryParamFields.ID;
 | `USER_ID`        | user_id          |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

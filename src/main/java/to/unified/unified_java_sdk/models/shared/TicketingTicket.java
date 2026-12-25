@@ -71,6 +71,13 @@ public class TicketingTicket {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private TicketingTicketMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -153,6 +160,7 @@ public class TicketingTicket {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("due_at") @Nullable OffsetDateTime dueAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable TicketingTicketMapped mapped,
             @JsonProperty("metadata") @Nullable List<TicketingMetadata> metadata,
             @JsonProperty("original_status") @Nullable String originalStatus,
             @JsonProperty("priority") @Nullable String priority,
@@ -173,6 +181,7 @@ public class TicketingTicket {
         this.description = description;
         this.dueAt = dueAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.originalStatus = originalStatus;
         this.priority = priority;
@@ -194,7 +203,7 @@ public class TicketingTicket {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -245,6 +254,13 @@ public class TicketingTicket {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<TicketingTicketMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<TicketingMetadata>> metadata() {
@@ -384,6 +400,15 @@ public class TicketingTicket {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public TicketingTicket withMapped(@Nullable TicketingTicketMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public TicketingTicket withMetadata(@Nullable List<TicketingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -492,6 +517,7 @@ public class TicketingTicket {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.dueAt, other.dueAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.originalStatus, other.originalStatus) &&
             Utils.enhancedDeepEquals(this.priority, other.priority) &&
@@ -511,11 +537,11 @@ public class TicketingTicket {
         return Utils.enhancedHash(
             attachmentIds, categoryId, closedAt,
             createdAt, customerId, description,
-            dueAt, id, metadata,
-            originalStatus, priority, raw,
-            source, sourceRef, status,
-            subject, tags, updatedAt,
-            url, userId);
+            dueAt, id, mapped,
+            metadata, originalStatus, priority,
+            raw, source, sourceRef,
+            status, subject, tags,
+            updatedAt, url, userId);
     }
     
     @Override
@@ -529,6 +555,7 @@ public class TicketingTicket {
                 "description", description,
                 "dueAt", dueAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "originalStatus", originalStatus,
                 "priority", priority,
@@ -561,6 +588,8 @@ public class TicketingTicket {
         private OffsetDateTime dueAt;
 
         private String id;
+
+        private TicketingTicketMapped mapped;
 
         private List<TicketingMetadata> metadata;
 
@@ -648,6 +677,14 @@ public class TicketingTicket {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable TicketingTicketMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<TicketingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -730,11 +767,11 @@ public class TicketingTicket {
             return new TicketingTicket(
                 attachmentIds, categoryId, closedAt,
                 createdAt, customerId, description,
-                dueAt, id, metadata,
-                originalStatus, priority, raw,
-                source, sourceRef, status,
-                subject, tags, updatedAt,
-                url, userId);
+                dueAt, id, mapped,
+                metadata, originalStatus, priority,
+                raw, source, sourceRef,
+                status, subject, tags,
+                updatedAt, url, userId);
         }
 
     }

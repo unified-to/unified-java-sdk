@@ -25,6 +25,7 @@ public enum UpdateAdsConversionQueryParamFields {
     IS_PRIMARY("is_primary"),
     METADATA("metadata"),
     RAW("raw"),
+    MAPPED("mapped"),
     PROMOTED_ID("promoted_id"),
     URL_RULES("url_rules");
 

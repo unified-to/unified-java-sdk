@@ -39,3 +39,4 @@ GetClubsEventQueryParamFields value = GetClubsEventQueryParamFields.ID;
 | `URL`              | url                |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

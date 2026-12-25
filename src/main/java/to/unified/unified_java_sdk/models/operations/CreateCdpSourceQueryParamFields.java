@@ -18,7 +18,8 @@ public enum CreateCdpSourceQueryParamFields {
     DIRECTION("direction"),
     IS_ENABLED("is_enabled"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

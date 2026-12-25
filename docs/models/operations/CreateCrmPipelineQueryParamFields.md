@@ -23,3 +23,4 @@ CreateCrmPipelineQueryParamFields value = CreateCrmPipelineQueryParamFields.ID;
 | `STAGES`           | stages             |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

@@ -32,7 +32,8 @@ public enum GetAffiliateConversionQueryParamFields {
     CONTENT_IDENTIFIER("content_identifier"),
     DELIVERED_AT("delivered_at"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

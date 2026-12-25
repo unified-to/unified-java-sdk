@@ -43,6 +43,13 @@ public class RepoRepository {
     @JsonProperty("is_private")
     private Boolean isPrivate;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private RepoRepositoryMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -87,6 +94,7 @@ public class RepoRepository {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_private") @Nullable Boolean isPrivate,
+            @JsonProperty("mapped") @Nullable RepoRepositoryMapped mapped,
             @JsonProperty("metadata") @Nullable List<RepoMetadata> metadata,
             @JsonProperty("name") @Nonnull String name,
             @JsonProperty("org_id") @Nullable String orgId,
@@ -98,6 +106,7 @@ public class RepoRepository {
         this.description = description;
         this.id = id;
         this.isPrivate = isPrivate;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = Optional.ofNullable(name)
             .orElseThrow(() -> new IllegalArgumentException("name cannot be null"));
@@ -111,9 +120,9 @@ public class RepoRepository {
     public RepoRepository(
             @Nonnull String name) {
         this(null, null, null,
-            null, null, name,
             null, null, null,
-            null, null);
+            name, null, null,
+            null, null, null);
     }
 
     /**
@@ -133,6 +142,13 @@ public class RepoRepository {
 
     public Optional<Boolean> isPrivate() {
         return Optional.ofNullable(this.isPrivate);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<RepoRepositoryMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<RepoMetadata>> metadata() {
@@ -201,6 +217,15 @@ public class RepoRepository {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public RepoRepository withMapped(@Nullable RepoRepositoryMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public RepoRepository withMetadata(@Nullable List<RepoMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -263,6 +288,7 @@ public class RepoRepository {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isPrivate, other.isPrivate) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.orgId, other.orgId) &&
@@ -276,9 +302,9 @@ public class RepoRepository {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, description, id,
-            isPrivate, metadata, name,
-            orgId, owner, raw,
-            updatedAt, webUrl);
+            isPrivate, mapped, metadata,
+            name, orgId, owner,
+            raw, updatedAt, webUrl);
     }
     
     @Override
@@ -288,6 +314,7 @@ public class RepoRepository {
                 "description", description,
                 "id", id,
                 "isPrivate", isPrivate,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "orgId", orgId,
@@ -307,6 +334,8 @@ public class RepoRepository {
         private String id;
 
         private Boolean isPrivate;
+
+        private RepoRepositoryMapped mapped;
 
         private List<RepoMetadata> metadata;
 
@@ -346,6 +375,14 @@ public class RepoRepository {
 
         public Builder isPrivate(@Nullable Boolean isPrivate) {
             this.isPrivate = isPrivate;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable RepoRepositoryMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -393,9 +430,9 @@ public class RepoRepository {
         public RepoRepository build() {
             return new RepoRepository(
                 createdAt, description, id,
-                isPrivate, metadata, name,
-                orgId, owner, raw,
-                updatedAt, webUrl);
+                isPrivate, mapped, metadata,
+                name, orgId, owner,
+                raw, updatedAt, webUrl);
         }
 
     }

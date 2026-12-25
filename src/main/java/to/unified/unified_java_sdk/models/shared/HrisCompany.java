@@ -41,6 +41,13 @@ public class HrisCompany {
     @JsonProperty("legal_name")
     private String legalName;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisCompanyMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -69,6 +76,7 @@ public class HrisCompany {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("legal_name") @Nullable String legalName,
+            @JsonProperty("mapped") @Nullable HrisCompanyMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -77,6 +85,7 @@ public class HrisCompany {
         this.createdAt = createdAt;
         this.id = id;
         this.legalName = legalName;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -86,7 +95,7 @@ public class HrisCompany {
     public HrisCompany() {
         this(null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<PropertyHrisCompanyAddress> address() {
@@ -106,6 +115,13 @@ public class HrisCompany {
 
     public Optional<String> legalName() {
         return Optional.ofNullable(this.legalName);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisCompanyMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -159,6 +175,15 @@ public class HrisCompany {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisCompany withMapped(@Nullable HrisCompanyMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisCompany withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -200,6 +225,7 @@ public class HrisCompany {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.legalName, other.legalName) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -210,8 +236,8 @@ public class HrisCompany {
     public int hashCode() {
         return Utils.enhancedHash(
             address, createdAt, id,
-            legalName, metadata, name,
-            raw, updatedAt);
+            legalName, mapped, metadata,
+            name, raw, updatedAt);
     }
     
     @Override
@@ -221,6 +247,7 @@ public class HrisCompany {
                 "createdAt", createdAt,
                 "id", id,
                 "legalName", legalName,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -237,6 +264,8 @@ public class HrisCompany {
         private String id;
 
         private String legalName;
+
+        private HrisCompanyMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -273,6 +302,14 @@ public class HrisCompany {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisCompanyMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<HrisMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -299,8 +336,8 @@ public class HrisCompany {
         public HrisCompany build() {
             return new HrisCompany(
                 address, createdAt, id,
-                legalName, metadata, name,
-                raw, updatedAt);
+                legalName, mapped, metadata,
+                name, raw, updatedAt);
         }
 
     }

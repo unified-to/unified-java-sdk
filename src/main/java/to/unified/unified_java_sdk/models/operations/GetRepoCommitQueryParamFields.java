@@ -21,7 +21,8 @@ public enum GetRepoCommitQueryParamFields {
     LINES_DELETED("lines_deleted"),
     LINES_CHANGED("lines_changed"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

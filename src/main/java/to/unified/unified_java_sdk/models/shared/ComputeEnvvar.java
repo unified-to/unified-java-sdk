@@ -48,6 +48,13 @@ public class ComputeEnvvar {
     @JsonProperty("is_secret")
     private Boolean isSecret;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ComputeEnvvarMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -94,6 +101,7 @@ public class ComputeEnvvar {
             @JsonProperty("environments") @Nullable List<PropertyComputeEnvvarEnvironments> environments,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_secret") @Nullable Boolean isSecret,
+            @JsonProperty("mapped") @Nullable ComputeEnvvarMapped mapped,
             @JsonProperty("metadata") @Nullable List<ComputeMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -104,6 +112,7 @@ public class ComputeEnvvar {
         this.environments = environments;
         this.id = id;
         this.isSecret = isSecret;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -116,7 +125,7 @@ public class ComputeEnvvar {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -145,6 +154,13 @@ public class ComputeEnvvar {
      */
     public Optional<Boolean> isSecret() {
         return Optional.ofNullable(this.isSecret);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ComputeEnvvarMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<ComputeMetadata>> metadata() {
@@ -227,6 +243,15 @@ public class ComputeEnvvar {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ComputeEnvvar withMapped(@Nullable ComputeEnvvarMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public ComputeEnvvar withMetadata(@Nullable List<ComputeMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -292,6 +317,7 @@ public class ComputeEnvvar {
             Utils.enhancedDeepEquals(this.environments, other.environments) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isSecret, other.isSecret) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -304,9 +330,9 @@ public class ComputeEnvvar {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, environments, id,
-            isSecret, metadata, name,
-            raw, serviceId, updatedAt,
-            value);
+            isSecret, mapped, metadata,
+            name, raw, serviceId,
+            updatedAt, value);
     }
     
     @Override
@@ -316,6 +342,7 @@ public class ComputeEnvvar {
                 "environments", environments,
                 "id", id,
                 "isSecret", isSecret,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -334,6 +361,8 @@ public class ComputeEnvvar {
         private String id;
 
         private Boolean isSecret;
+
+        private ComputeEnvvarMapped mapped;
 
         private List<ComputeMetadata> metadata;
 
@@ -380,6 +409,14 @@ public class ComputeEnvvar {
          */
         public Builder isSecret(@Nullable Boolean isSecret) {
             this.isSecret = isSecret;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ComputeEnvvarMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -431,9 +468,9 @@ public class ComputeEnvvar {
         public ComputeEnvvar build() {
             return new ComputeEnvvar(
                 createdAt, environments, id,
-                isSecret, metadata, name,
-                raw, serviceId, updatedAt,
-                value);
+                isSecret, mapped, metadata,
+                name, raw, serviceId,
+                updatedAt, value);
         }
 
     }

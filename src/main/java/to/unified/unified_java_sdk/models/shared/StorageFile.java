@@ -57,6 +57,13 @@ public class StorageFile {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private StorageFileMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -147,6 +154,7 @@ public class StorageFile {
             @JsonProperty("download_url") @Nullable String downloadUrl,
             @JsonProperty("hash") @Nullable String hash,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable StorageFileMapped mapped,
             @JsonProperty("metadata") @Nullable List<StorageMetadata> metadata,
             @JsonProperty("mime_type") @Nullable String mimeType,
             @JsonProperty("name") @Nullable String name,
@@ -167,6 +175,7 @@ public class StorageFile {
         this.downloadUrl = downloadUrl;
         this.hash = hash;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.mimeType = mimeType;
         this.name = name;
@@ -190,7 +199,7 @@ public class StorageFile {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -225,6 +234,13 @@ public class StorageFile {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<StorageFileMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<StorageMetadata>> metadata() {
@@ -352,6 +368,15 @@ public class StorageFile {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public StorageFile withMapped(@Nullable StorageFileMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public StorageFile withMetadata(@Nullable List<StorageMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -470,6 +495,7 @@ public class StorageFile {
             Utils.enhancedDeepEquals(this.downloadUrl, other.downloadUrl) &&
             Utils.enhancedDeepEquals(this.hash, other.hash) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.mimeType, other.mimeType) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -491,11 +517,11 @@ public class StorageFile {
         return Utils.enhancedHash(
             createdAt, data, description,
             downloadUrl, hash, id,
-            metadata, mimeType, name,
-            parentId, permissions, raw,
-            references, size, tags,
-            type, updatedAt, userId,
-            version, webUrl);
+            mapped, metadata, mimeType,
+            name, parentId, permissions,
+            raw, references, size,
+            tags, type, updatedAt,
+            userId, version, webUrl);
     }
     
     @Override
@@ -507,6 +533,7 @@ public class StorageFile {
                 "downloadUrl", downloadUrl,
                 "hash", hash,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "mimeType", mimeType,
                 "name", name,
@@ -537,6 +564,8 @@ public class StorageFile {
         private String hash;
 
         private String id;
+
+        private StorageFileMapped mapped;
 
         private List<StorageMetadata> metadata;
 
@@ -607,6 +636,14 @@ public class StorageFile {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable StorageFileMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -702,11 +739,11 @@ public class StorageFile {
             return new StorageFile(
                 createdAt, data, description,
                 downloadUrl, hash, id,
-                metadata, mimeType, name,
-                parentId, permissions, raw,
-                references, size, tags,
-                type, updatedAt, userId,
-                version, webUrl);
+                mapped, metadata, mimeType,
+                name, parentId, permissions,
+                raw, references, size,
+                tags, type, updatedAt,
+                userId, version, webUrl);
         }
 
     }

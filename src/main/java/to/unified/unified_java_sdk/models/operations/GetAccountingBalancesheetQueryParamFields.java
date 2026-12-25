@@ -21,7 +21,8 @@ public enum GetAccountingBalancesheetQueryParamFields {
     LIABILITIES("liabilities"),
     EQUITY("equity"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

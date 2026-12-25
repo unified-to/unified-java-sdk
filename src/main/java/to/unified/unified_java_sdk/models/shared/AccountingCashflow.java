@@ -86,6 +86,13 @@ public class AccountingCashflow {
     @JsonProperty("investing_sections")
     private List<AccountingCashflowSection> investingSections;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingCashflowMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -143,6 +150,7 @@ public class AccountingCashflow {
             @JsonProperty("financing_sections") @Nullable List<AccountingCashflowSection> financingSections,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("investing_sections") @Nullable List<AccountingCashflowSection> investingSections,
+            @JsonProperty("mapped") @Nullable AccountingCashflowMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("net_change_in_cash_amount") @Nullable Double netChangeInCashAmount,
@@ -160,6 +168,7 @@ public class AccountingCashflow {
         this.financingSections = financingSections;
         this.id = id;
         this.investingSections = investingSections;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.netChangeInCashAmount = netChangeInCashAmount;
@@ -175,7 +184,7 @@ public class AccountingCashflow {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -234,6 +243,13 @@ public class AccountingCashflow {
 
     public Optional<List<AccountingCashflowSection>> investingSections() {
         return Optional.ofNullable(this.investingSections);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingCashflowMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -362,6 +378,15 @@ public class AccountingCashflow {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingCashflow withMapped(@Nullable AccountingCashflowMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingCashflow withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -439,6 +464,7 @@ public class AccountingCashflow {
             Utils.enhancedDeepEquals(this.financingSections, other.financingSections) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.investingSections, other.investingSections) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.netChangeInCashAmount, other.netChangeInCashAmount) &&
@@ -454,9 +480,9 @@ public class AccountingCashflow {
             cashBeginningAmount, cashEndingAmount, categoryIds,
             contactId, createdAt, currency,
             endAt, financingSections, id,
-            investingSections, metadata, name,
-            netChangeInCashAmount, operatingSections, raw,
-            startAt, updatedAt);
+            investingSections, mapped, metadata,
+            name, netChangeInCashAmount, operatingSections,
+            raw, startAt, updatedAt);
     }
     
     @Override
@@ -472,6 +498,7 @@ public class AccountingCashflow {
                 "financingSections", financingSections,
                 "id", id,
                 "investingSections", investingSections,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "netChangeInCashAmount", netChangeInCashAmount,
@@ -503,6 +530,8 @@ public class AccountingCashflow {
         private String id;
 
         private List<AccountingCashflowSection> investingSections;
+
+        private AccountingCashflowMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -590,6 +619,14 @@ public class AccountingCashflow {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingCashflowMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -645,9 +682,9 @@ public class AccountingCashflow {
                 cashBeginningAmount, cashEndingAmount, categoryIds,
                 contactId, createdAt, currency,
                 endAt, financingSections, id,
-                investingSections, metadata, name,
-                netChangeInCashAmount, operatingSections, raw,
-                startAt, updatedAt);
+                investingSections, mapped, metadata,
+                name, netChangeInCashAmount, operatingSections,
+                raw, startAt, updatedAt);
         }
 
     }

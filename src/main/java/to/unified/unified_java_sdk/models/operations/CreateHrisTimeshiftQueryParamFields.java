@@ -24,7 +24,8 @@ public enum CreateHrisTimeshiftQueryParamFields {
     HOURS("hours"),
     IS_APPROVED("is_approved"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

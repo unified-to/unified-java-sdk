@@ -22,7 +22,8 @@ public enum ListPlmBomlinesQueryParamFields {
     EFFECTIVE_AT("effective_at"),
     EXPIRES_AT("expires_at"),
     NOTES("notes"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

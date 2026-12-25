@@ -20,3 +20,4 @@ ListCalendarBusiesQueryParamFields value = ListCalendarBusiesQueryParamFields.ID
 | `DESCRIPTION` | description   |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

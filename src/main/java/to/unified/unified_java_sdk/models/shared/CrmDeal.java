@@ -94,6 +94,13 @@ public class CrmDeal {
     @JsonProperty("lost_reason")
     private String lostReason;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CrmDealMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -192,6 +199,7 @@ public class CrmDeal {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("lost_reason") @Nullable String lostReason,
+            @JsonProperty("mapped") @Nullable CrmDealMapped mapped,
             @JsonProperty("metadata") @Nullable List<CrmMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("pipelines") @Nullable List<CrmReference> pipelines,
@@ -214,6 +222,7 @@ public class CrmDeal {
         this.description = description;
         this.id = id;
         this.lostReason = lostReason;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.pipelines = pipelines;
@@ -236,7 +245,7 @@ public class CrmDeal {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -307,6 +316,13 @@ public class CrmDeal {
      */
     public Optional<String> lostReason() {
         return Optional.ofNullable(this.lostReason);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CrmDealMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CrmMetadata>> metadata() {
@@ -489,6 +505,15 @@ public class CrmDeal {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CrmDeal withMapped(@Nullable CrmDealMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CrmDeal withMetadata(@Nullable List<CrmMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -618,6 +643,7 @@ public class CrmDeal {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lostReason, other.lostReason) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.pipelines, other.pipelines) &&
@@ -638,11 +664,11 @@ public class CrmDeal {
             amount, closedAt, closingAt,
             companyIds, contactIds, createdAt,
             currency, description, id,
-            lostReason, metadata, name,
-            pipelines, probability, raw,
-            source, stages, tags,
-            updatedAt, userId, vehicleIds,
-            wonReason);
+            lostReason, mapped, metadata,
+            name, pipelines, probability,
+            raw, source, stages,
+            tags, updatedAt, userId,
+            vehicleIds, wonReason);
     }
     
     @Override
@@ -658,6 +684,7 @@ public class CrmDeal {
                 "description", description,
                 "id", id,
                 "lostReason", lostReason,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "pipelines", pipelines,
@@ -694,6 +721,8 @@ public class CrmDeal {
         private String id;
 
         private String lostReason;
+
+        private CrmDealMapped mapped;
 
         private List<CrmMetadata> metadata;
 
@@ -803,6 +832,14 @@ public class CrmDeal {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CrmDealMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<CrmMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -905,11 +942,11 @@ public class CrmDeal {
                 amount, closedAt, closingAt,
                 companyIds, contactIds, createdAt,
                 currency, description, id,
-                lostReason, metadata, name,
-                pipelines, probability, raw,
-                source, stages, tags,
-                updatedAt, userId, vehicleIds,
-                wonReason);
+                lostReason, mapped, metadata,
+                name, pipelines, probability,
+                raw, source, stages,
+                tags, updatedAt, userId,
+                vehicleIds, wonReason);
         }
 
     }

@@ -18,6 +18,7 @@ public enum UpdateMessagingEventQueryParamFields {
     USER("user"),
     METADATA("metadata"),
     RAW("raw"),
+    MAPPED("mapped"),
     IS_REPLACING_ORIGINAL("is_replacing_original");
 
     @JsonValue

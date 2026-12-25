@@ -53,6 +53,13 @@ public class PrintingQuote {
     @JsonProperty("lineitems")
     private List<PrintingLineitem> lineitems;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PrintingQuoteMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -128,6 +135,7 @@ public class PrintingQuote {
             @JsonProperty("discount_amount") @Nullable Double discountAmount,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("lineitems") @Nullable List<PrintingLineitem> lineitems,
+            @JsonProperty("mapped") @Nullable PrintingQuoteMapped mapped,
             @JsonProperty("metadata") @Nullable List<PrintingMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("shipping_address") @Nullable PropertyPrintingQuoteShippingAddress shippingAddress,
@@ -143,6 +151,7 @@ public class PrintingQuote {
         this.discountAmount = discountAmount;
         this.id = id;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.shippingAddress = shippingAddress;
@@ -160,7 +169,8 @@ public class PrintingQuote {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -187,6 +197,13 @@ public class PrintingQuote {
 
     public Optional<List<PrintingLineitem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PrintingQuoteMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<PrintingMetadata>> metadata() {
@@ -297,6 +314,15 @@ public class PrintingQuote {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PrintingQuote withMapped(@Nullable PrintingQuoteMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PrintingQuote withMetadata(@Nullable List<PrintingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -399,6 +425,7 @@ public class PrintingQuote {
             Utils.enhancedDeepEquals(this.discountAmount, other.discountAmount) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.shippingAddress, other.shippingAddress) &&
@@ -415,10 +442,11 @@ public class PrintingQuote {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, currency, discountAmount,
-            id, lineitems, metadata,
-            raw, shippingAddress, shippingAmount,
-            shippingMethod, shippingOptions, subtotalAmount,
-            taxAmount, totalAmount, updatedAt);
+            id, lineitems, mapped,
+            metadata, raw, shippingAddress,
+            shippingAmount, shippingMethod, shippingOptions,
+            subtotalAmount, taxAmount, totalAmount,
+            updatedAt);
     }
     
     @Override
@@ -429,6 +457,7 @@ public class PrintingQuote {
                 "discountAmount", discountAmount,
                 "id", id,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "shippingAddress", shippingAddress,
@@ -453,6 +482,8 @@ public class PrintingQuote {
         private String id;
 
         private List<PrintingLineitem> lineitems;
+
+        private PrintingQuoteMapped mapped;
 
         private List<PrintingMetadata> metadata;
 
@@ -506,6 +537,14 @@ public class PrintingQuote {
 
         public Builder lineitems(@Nullable List<PrintingLineitem> lineitems) {
             this.lineitems = lineitems;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PrintingQuoteMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -589,10 +628,11 @@ public class PrintingQuote {
         public PrintingQuote build() {
             return new PrintingQuote(
                 createdAt, currency, discountAmount,
-                id, lineitems, metadata,
-                raw, shippingAddress, shippingAmount,
-                shippingMethod, shippingOptions, subtotalAmount,
-                taxAmount, totalAmount, updatedAt);
+                id, lineitems, mapped,
+                metadata, raw, shippingAddress,
+                shippingAmount, shippingMethod, shippingOptions,
+                subtotalAmount, taxAmount, totalAmount,
+                updatedAt);
         }
 
     }

@@ -40,3 +40,4 @@ ListAnalyticsEventsQueryParamFields value = ListAnalyticsEventsQueryParamFields.
 | `UTM_TERM`      | utm_term        |
 | `UTM_CONTENT`   | utm_content     |
 | `RAW`           | raw             |
+| `MAPPED`        | mapped          |

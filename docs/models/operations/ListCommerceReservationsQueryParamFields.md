@@ -32,3 +32,4 @@ ListCommerceReservationsQueryParamFields value = ListCommerceReservationsQueryPa
 | `URL`           | url             |
 | `METADATA`      | metadata        |
 | `RAW`           | raw             |
+| `MAPPED`        | mapped          |

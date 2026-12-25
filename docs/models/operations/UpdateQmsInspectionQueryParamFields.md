@@ -41,3 +41,4 @@ UpdateQmsInspectionQueryParamFields value = UpdateQmsInspectionQueryParamFields.
 | `URL`                | url                  |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

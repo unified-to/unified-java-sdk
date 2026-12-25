@@ -30,3 +30,4 @@ CreateHrisJobQueryParamFields value = CreateHrisJobQueryParamFields.ID;
 | `METADATA`        | metadata          |
 | `JOB_LEVEL`       | job_level         |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

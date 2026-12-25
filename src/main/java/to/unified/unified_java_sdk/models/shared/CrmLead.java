@@ -99,6 +99,13 @@ public class CrmLead {
     private List<String> linkUrls;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CrmLeadMapped mapped;
+
+    /**
      * Custom field values. Include only existing custom fields and only the ones being set; omit to leave
      * them unchanged.
      */
@@ -176,6 +183,7 @@ public class CrmLead {
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("last_name") @Nullable String lastName,
             @JsonProperty("link_urls") @Nullable List<String> linkUrls,
+            @JsonProperty("mapped") @Nullable CrmLeadMapped mapped,
             @JsonProperty("metadata") @Nullable List<CrmMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -199,6 +207,7 @@ public class CrmLead {
         this.isActive = isActive;
         this.lastName = lastName;
         this.linkUrls = linkUrls;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -219,7 +228,7 @@ public class CrmLead {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -291,6 +300,13 @@ public class CrmLead {
 
     public Optional<List<String>> linkUrls() {
         return Optional.ofNullable(this.linkUrls);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CrmLeadMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -455,6 +471,15 @@ public class CrmLead {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CrmLead withMapped(@Nullable CrmLeadMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Custom field values. Include only existing custom fields and only the ones being set; omit to leave
      * them unchanged.
      */
@@ -556,6 +581,7 @@ public class CrmLead {
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
             Utils.enhancedDeepEquals(this.linkUrls, other.linkUrls) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -575,10 +601,10 @@ public class CrmLead {
             companyName, contactId, createdAt,
             creatorUserId, emails, firstName,
             id, isActive, lastName,
-            linkUrls, metadata, name,
-            raw, source, status,
-            telephones, title, updatedAt,
-            userId, vehicleIds);
+            linkUrls, mapped, metadata,
+            name, raw, source,
+            status, telephones, title,
+            updatedAt, userId, vehicleIds);
     }
     
     @Override
@@ -597,6 +623,7 @@ public class CrmLead {
                 "isActive", isActive,
                 "lastName", lastName,
                 "linkUrls", linkUrls,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -637,6 +664,8 @@ public class CrmLead {
         private String lastName;
 
         private List<String> linkUrls;
+
+        private CrmLeadMapped mapped;
 
         private List<CrmMetadata> metadata;
 
@@ -747,6 +776,14 @@ public class CrmLead {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CrmLeadMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * Custom field values. Include only existing custom fields and only the ones being set; omit to leave
          * them unchanged.
          */
@@ -821,10 +858,10 @@ public class CrmLead {
                 companyName, contactId, createdAt,
                 creatorUserId, emails, firstName,
                 id, isActive, lastName,
-                linkUrls, metadata, name,
-                raw, source, status,
-                telephones, title, updatedAt,
-                userId, vehicleIds);
+                linkUrls, mapped, metadata,
+                name, raw, source,
+                status, telephones, title,
+                updatedAt, userId, vehicleIds);
         }
 
     }

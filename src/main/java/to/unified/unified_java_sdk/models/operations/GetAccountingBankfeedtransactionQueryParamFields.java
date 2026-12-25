@@ -28,7 +28,8 @@ public enum GetAccountingBankfeedtransactionQueryParamFields {
     ACCOUNT_ID("account_id"),
     CATEGORY_IDS("category_ids"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

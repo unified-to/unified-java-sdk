@@ -34,3 +34,4 @@ CreateHealthcareObservationQueryParamFields value = CreateHealthcareObservationQ
 | `NOTES`           | notes             |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

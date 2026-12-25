@@ -124,6 +124,13 @@ public class AdsCampaign {
     @JsonProperty("labels")
     private List<String> labels;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AdsCampaignMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -224,6 +231,7 @@ public class AdsCampaign {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("kpi") @Nullable PropertyAdsCampaignKpi kpi,
             @JsonProperty("labels") @Nullable List<String> labels,
+            @JsonProperty("mapped") @Nullable AdsCampaignMapped mapped,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("networks") @Nullable List<PropertyAdsCampaignNetworks> networks,
@@ -256,6 +264,7 @@ public class AdsCampaign {
         this.id = id;
         this.kpi = kpi;
         this.labels = labels;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.networks = networks;
@@ -283,7 +292,7 @@ public class AdsCampaign {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<AdvertisingChannelType> advertisingChannelType() {
@@ -375,6 +384,13 @@ public class AdsCampaign {
 
     public Optional<List<String>> labels() {
         return Optional.ofNullable(this.labels);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AdsCampaignMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -580,6 +596,15 @@ public class AdsCampaign {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AdsCampaign withMapped(@Nullable AdsCampaignMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AdsCampaign withMetadata(@Nullable List<AdsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -707,6 +732,7 @@ public class AdsCampaign {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.kpi, other.kpi) &&
             Utils.enhancedDeepEquals(this.labels, other.labels) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.networks, other.networks) &&
@@ -732,11 +758,11 @@ public class AdsCampaign {
             effectiveStatus, endAt, finalUrlSuffix,
             frequencyCap, goal, hasEuPoliticalAds,
             id, kpi, labels,
-            metadata, name, networks,
-            optimizationScore, organizationId, plannedSpendAmount,
-            raw, startAt, status,
-            targeting, totalSpendAmount, trackingUrlTemplate,
-            updatedAt, urlCustomParameters);
+            mapped, metadata, name,
+            networks, optimizationScore, organizationId,
+            plannedSpendAmount, raw, startAt,
+            status, targeting, totalSpendAmount,
+            trackingUrlTemplate, updatedAt, urlCustomParameters);
     }
     
     @Override
@@ -760,6 +786,7 @@ public class AdsCampaign {
                 "id", id,
                 "kpi", kpi,
                 "labels", labels,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "networks", networks,
@@ -814,6 +841,8 @@ public class AdsCampaign {
         private PropertyAdsCampaignKpi kpi;
 
         private List<String> labels;
+
+        private AdsCampaignMapped mapped;
 
         private List<AdsMetadata> metadata;
 
@@ -956,6 +985,14 @@ public class AdsCampaign {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AdsCampaignMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AdsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1049,11 +1086,11 @@ public class AdsCampaign {
                 effectiveStatus, endAt, finalUrlSuffix,
                 frequencyCap, goal, hasEuPoliticalAds,
                 id, kpi, labels,
-                metadata, name, networks,
-                optimizationScore, organizationId, plannedSpendAmount,
-                raw, startAt, status,
-                targeting, totalSpendAmount, trackingUrlTemplate,
-                updatedAt, urlCustomParameters);
+                mapped, metadata, name,
+                networks, optimizationScore, organizationId,
+                plannedSpendAmount, raw, startAt,
+                status, targeting, totalSpendAmount,
+                trackingUrlTemplate, updatedAt, urlCustomParameters);
         }
 
     }

@@ -46,6 +46,13 @@ public class PlmCategory {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PlmCategoryMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -90,6 +97,7 @@ public class PlmCategory {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable PlmCategoryMapped mapped,
             @JsonProperty("metadata") @Nullable List<PlmMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -100,6 +108,7 @@ public class PlmCategory {
         this.description = description;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.parentId = parentId;
@@ -112,7 +121,7 @@ public class PlmCategory {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -132,6 +141,13 @@ public class PlmCategory {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PlmCategoryMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<PlmMetadata>> metadata() {
@@ -202,6 +218,15 @@ public class PlmCategory {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PlmCategory withMapped(@Nullable PlmCategoryMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PlmCategory withMetadata(@Nullable List<PlmMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -264,6 +289,7 @@ public class PlmCategory {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -276,9 +302,9 @@ public class PlmCategory {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, description, id,
-            isActive, metadata, name,
-            parentId, raw, type,
-            updatedAt);
+            isActive, mapped, metadata,
+            name, parentId, raw,
+            type, updatedAt);
     }
     
     @Override
@@ -288,6 +314,7 @@ public class PlmCategory {
                 "description", description,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "parentId", parentId,
@@ -306,6 +333,8 @@ public class PlmCategory {
         private String id;
 
         private Boolean isActive;
+
+        private PlmCategoryMapped mapped;
 
         private List<PlmMetadata> metadata;
 
@@ -343,6 +372,14 @@ public class PlmCategory {
 
         public Builder isActive(@Nullable Boolean isActive) {
             this.isActive = isActive;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PlmCategoryMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -391,9 +428,9 @@ public class PlmCategory {
         public PlmCategory build() {
             return new PlmCategory(
                 createdAt, description, id,
-                isActive, metadata, name,
-                parentId, raw, type,
-                updatedAt);
+                isActive, mapped, metadata,
+                name, parentId, raw,
+                type, updatedAt);
         }
 
     }

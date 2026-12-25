@@ -25,3 +25,4 @@ GetAffiliatePartnerQueryParamFields value = GetAffiliatePartnerQueryParamFields.
 | `METRICS`          | metrics            |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

@@ -23,3 +23,4 @@ ListCalendarLocationsQueryParamFields value = ListCalendarLocationsQueryParamFie
 | `TIMEZONE`   | timezone     |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

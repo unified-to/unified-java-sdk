@@ -48,6 +48,13 @@ public class CdpSource {
     @JsonProperty("is_enabled")
     private Boolean isEnabled;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CdpSourceMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -94,6 +101,7 @@ public class CdpSource {
             @JsonProperty("direction") @Nullable CdpSourceDirection direction,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_enabled") @Nullable Boolean isEnabled,
+            @JsonProperty("mapped") @Nullable CdpSourceMapped mapped,
             @JsonProperty("metadata") @Nullable List<CdpMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -104,6 +112,7 @@ public class CdpSource {
         this.direction = direction;
         this.id = id;
         this.isEnabled = isEnabled;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -116,7 +125,7 @@ public class CdpSource {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -145,6 +154,13 @@ public class CdpSource {
      */
     public Optional<Boolean> isEnabled() {
         return Optional.ofNullable(this.isEnabled);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CdpSourceMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CdpMetadata>> metadata() {
@@ -227,6 +243,15 @@ public class CdpSource {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CdpSource withMapped(@Nullable CdpSourceMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CdpSource withMetadata(@Nullable List<CdpMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -292,6 +317,7 @@ public class CdpSource {
             Utils.enhancedDeepEquals(this.direction, other.direction) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isEnabled, other.isEnabled) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -304,9 +330,9 @@ public class CdpSource {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, direction, id,
-            isEnabled, metadata, name,
-            raw, slug, type,
-            updatedAt);
+            isEnabled, mapped, metadata,
+            name, raw, slug,
+            type, updatedAt);
     }
     
     @Override
@@ -316,6 +342,7 @@ public class CdpSource {
                 "direction", direction,
                 "id", id,
                 "isEnabled", isEnabled,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -334,6 +361,8 @@ public class CdpSource {
         private String id;
 
         private Boolean isEnabled;
+
+        private CdpSourceMapped mapped;
 
         private List<CdpMetadata> metadata;
 
@@ -380,6 +409,14 @@ public class CdpSource {
          */
         public Builder isEnabled(@Nullable Boolean isEnabled) {
             this.isEnabled = isEnabled;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CdpSourceMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -431,9 +468,9 @@ public class CdpSource {
         public CdpSource build() {
             return new CdpSource(
                 createdAt, direction, id,
-                isEnabled, metadata, name,
-                raw, slug, type,
-                updatedAt);
+                isEnabled, mapped, metadata,
+                name, raw, slug,
+                type, updatedAt);
         }
 
     }

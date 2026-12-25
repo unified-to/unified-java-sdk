@@ -23,3 +23,4 @@ UpdateCrmPipelineQueryParamFields value = UpdateCrmPipelineQueryParamFields.ID;
 | `STAGES`           | stages             |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

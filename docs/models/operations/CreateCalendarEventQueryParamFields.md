@@ -40,3 +40,4 @@ CreateCalendarEventQueryParamFields value = CreateCalendarEventQueryParamFields.
 | `METADATA`           | metadata             |
 | `ROOMS`              | rooms                |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

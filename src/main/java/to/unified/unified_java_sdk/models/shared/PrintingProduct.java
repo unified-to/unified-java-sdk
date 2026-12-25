@@ -75,6 +75,13 @@ public class PrintingProduct {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PrintingProductMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -142,6 +149,7 @@ public class PrintingProduct {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("image_urls") @Nullable List<String> imageUrls,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable PrintingProductMapped mapped,
             @JsonProperty("metadata") @Nullable List<PrintingMetadata> metadata,
             @JsonProperty("model") @Nullable String model,
             @JsonProperty("name") @Nullable String name,
@@ -159,6 +167,7 @@ public class PrintingProduct {
         this.id = id;
         this.imageUrls = imageUrls;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.model = model;
         this.name = name;
@@ -176,7 +185,7 @@ public class PrintingProduct {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<String> brand() {
@@ -224,6 +233,13 @@ public class PrintingProduct {
      */
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PrintingProductMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<PrintingMetadata>> metadata() {
@@ -348,6 +364,15 @@ public class PrintingProduct {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PrintingProduct withMapped(@Nullable PrintingProductMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PrintingProduct withMetadata(@Nullable List<PrintingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -438,6 +463,7 @@ public class PrintingProduct {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.imageUrls, other.imageUrls) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.model, other.model) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -454,10 +480,10 @@ public class PrintingProduct {
         return Utils.enhancedHash(
             brand, category, createdAt,
             currency, description, id,
-            imageUrls, isActive, metadata,
-            model, name, placements,
-            productionDays, raw, techniques,
-            updatedAt, variants);
+            imageUrls, isActive, mapped,
+            metadata, model, name,
+            placements, productionDays, raw,
+            techniques, updatedAt, variants);
     }
     
     @Override
@@ -471,6 +497,7 @@ public class PrintingProduct {
                 "id", id,
                 "imageUrls", imageUrls,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "model", model,
                 "name", name,
@@ -500,6 +527,8 @@ public class PrintingProduct {
         private List<String> imageUrls;
 
         private Boolean isActive;
+
+        private PrintingProductMapped mapped;
 
         private List<PrintingMetadata> metadata;
 
@@ -578,6 +607,14 @@ public class PrintingProduct {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PrintingProductMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<PrintingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -645,10 +682,10 @@ public class PrintingProduct {
             return new PrintingProduct(
                 brand, category, createdAt,
                 currency, description, id,
-                imageUrls, isActive, metadata,
-                model, name, placements,
-                productionDays, raw, techniques,
-                updatedAt, variants);
+                imageUrls, isActive, mapped,
+                metadata, model, name,
+                placements, productionDays, raw,
+                techniques, updatedAt, variants);
         }
 
     }

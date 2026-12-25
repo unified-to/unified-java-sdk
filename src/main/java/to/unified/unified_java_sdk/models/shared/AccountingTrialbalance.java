@@ -44,6 +44,13 @@ public class AccountingTrialbalance {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingTrialbalanceMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -94,6 +101,7 @@ public class AccountingTrialbalance {
             @JsonProperty("currency") @Nullable String currency,
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable AccountingTrialbalanceMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -106,6 +114,7 @@ public class AccountingTrialbalance {
         this.currency = currency;
         this.endAt = endAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -120,7 +129,8 @@ public class AccountingTrialbalance {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -143,6 +153,13 @@ public class AccountingTrialbalance {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingTrialbalanceMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -218,6 +235,15 @@ public class AccountingTrialbalance {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingTrialbalance withMapped(@Nullable AccountingTrialbalanceMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingTrialbalance withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -286,6 +312,7 @@ public class AccountingTrialbalance {
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -300,9 +327,10 @@ public class AccountingTrialbalance {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, currency, endAt,
-            id, metadata, name,
-            raw, startAt, subItems,
-            totalCreditAmount, totalDebitAmount, updatedAt);
+            id, mapped, metadata,
+            name, raw, startAt,
+            subItems, totalCreditAmount, totalDebitAmount,
+            updatedAt);
     }
     
     @Override
@@ -312,6 +340,7 @@ public class AccountingTrialbalance {
                 "currency", currency,
                 "endAt", endAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -332,6 +361,8 @@ public class AccountingTrialbalance {
         private OffsetDateTime endAt;
 
         private String id;
+
+        private AccountingTrialbalanceMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -376,6 +407,14 @@ public class AccountingTrialbalance {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingTrialbalanceMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -428,9 +467,10 @@ public class AccountingTrialbalance {
         public AccountingTrialbalance build() {
             return new AccountingTrialbalance(
                 createdAt, currency, endAt,
-                id, metadata, name,
-                raw, startAt, subItems,
-                totalCreditAmount, totalDebitAmount, updatedAt);
+                id, mapped, metadata,
+                name, raw, startAt,
+                subItems, totalCreditAmount, totalDebitAmount,
+                updatedAt);
         }
 
     }

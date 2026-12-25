@@ -33,3 +33,4 @@ ListSocialProfilesQueryParamFields value = ListSocialProfilesQueryParamFields.ID
 | `PLATFORM`    | platform      |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

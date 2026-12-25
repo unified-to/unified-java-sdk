@@ -33,3 +33,4 @@ GetVerificationPackageQueryParamFields value = GetVerificationPackageQueryParamF
 | `VALID_REGIONS`            | valid_regions              |
 | `METADATA`                 | metadata                   |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

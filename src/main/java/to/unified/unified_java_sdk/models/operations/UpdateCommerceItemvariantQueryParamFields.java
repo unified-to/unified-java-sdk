@@ -36,7 +36,8 @@ public enum UpdateCommerceItemvariantQueryParamFields {
     REQUIRES_SHIPPING("requires_shipping"),
     METADATA("metadata"),
     ITEMS("items"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

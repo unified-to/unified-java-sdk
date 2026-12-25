@@ -29,3 +29,4 @@ GetHealthcareConditionQueryParamFields value = GetHealthcareConditionQueryParamF
 | `NOTES`           | notes             |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

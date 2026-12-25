@@ -73,6 +73,13 @@ public class FormsForm {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private FormsFormMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -117,6 +124,7 @@ public class FormsForm {
             @JsonProperty("has_shuffle_questions") @Nullable Boolean hasShuffleQuestions,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable FormsFormMapped mapped,
             @JsonProperty("metadata") @Nullable List<FormsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("published_url") @Nullable String publishedUrl,
@@ -133,6 +141,7 @@ public class FormsForm {
         this.hasShuffleQuestions = hasShuffleQuestions;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.publishedUrl = publishedUrl;
@@ -147,7 +156,7 @@ public class FormsForm {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<String> confirmationMessage() {
@@ -191,6 +200,13 @@ public class FormsForm {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<FormsFormMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<FormsMetadata>> metadata() {
@@ -288,6 +304,15 @@ public class FormsForm {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public FormsForm withMapped(@Nullable FormsFormMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public FormsForm withMetadata(@Nullable List<FormsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -347,6 +372,7 @@ public class FormsForm {
             Utils.enhancedDeepEquals(this.hasShuffleQuestions, other.hasShuffleQuestions) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.publishedUrl, other.publishedUrl) &&
@@ -361,9 +387,9 @@ public class FormsForm {
             confirmationMessage, confirmationRedirectUrl, createdAt,
             description, fields, hasMultipleSubmissions,
             hasProgressBar, hasShuffleQuestions, id,
-            isActive, metadata, name,
-            publishedUrl, raw, responseCount,
-            updatedAt);
+            isActive, mapped, metadata,
+            name, publishedUrl, raw,
+            responseCount, updatedAt);
     }
     
     @Override
@@ -379,6 +405,7 @@ public class FormsForm {
                 "hasShuffleQuestions", hasShuffleQuestions,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "publishedUrl", publishedUrl,
@@ -409,6 +436,8 @@ public class FormsForm {
         private String id;
 
         private Boolean isActive;
+
+        private FormsFormMapped mapped;
 
         private List<FormsMetadata> metadata;
 
@@ -479,6 +508,14 @@ public class FormsForm {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable FormsFormMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<FormsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -517,9 +554,9 @@ public class FormsForm {
                 confirmationMessage, confirmationRedirectUrl, createdAt,
                 description, fields, hasMultipleSubmissions,
                 hasProgressBar, hasShuffleQuestions, id,
-                isActive, metadata, name,
-                publishedUrl, raw, responseCount,
-                updatedAt);
+                isActive, mapped, metadata,
+                name, publishedUrl, raw,
+                responseCount, updatedAt);
         }
 
     }

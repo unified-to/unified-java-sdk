@@ -63,6 +63,13 @@ public class AdsInsertionorder {
     @JsonProperty("kpi")
     private PropertyAdsInsertionorderKpi kpi;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AdsInsertionorderMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -117,6 +124,7 @@ public class AdsInsertionorder {
             @JsonProperty("frequency_cap") @Nullable PropertyAdsInsertionorderFrequencyCap frequencyCap,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("kpi") @Nullable PropertyAdsInsertionorderKpi kpi,
+            @JsonProperty("mapped") @Nullable AdsInsertionorderMapped mapped,
             @JsonProperty("metadata") @Nullable List<AdsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -133,6 +141,7 @@ public class AdsInsertionorder {
         this.frequencyCap = frequencyCap;
         this.id = id;
         this.kpi = kpi;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.organizationId = organizationId;
@@ -149,7 +158,7 @@ public class AdsInsertionorder {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -188,6 +197,13 @@ public class AdsInsertionorder {
 
     public Optional<PropertyAdsInsertionorderKpi> kpi() {
         return Optional.ofNullable(this.kpi);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AdsInsertionorderMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AdsMetadata>> metadata() {
@@ -287,6 +303,15 @@ public class AdsInsertionorder {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AdsInsertionorder withMapped(@Nullable AdsInsertionorderMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AdsInsertionorder withMetadata(@Nullable List<AdsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -359,6 +384,7 @@ public class AdsInsertionorder {
             Utils.enhancedDeepEquals(this.frequencyCap, other.frequencyCap) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.kpi, other.kpi) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -374,10 +400,10 @@ public class AdsInsertionorder {
         return Utils.enhancedHash(
             bidStrategy, budgetSegments, budgetUnit,
             campaignId, createdAt, frequencyCap,
-            id, kpi, metadata,
-            name, organizationId, pacing,
-            raw, reference, status,
-            updatedAt);
+            id, kpi, mapped,
+            metadata, name, organizationId,
+            pacing, raw, reference,
+            status, updatedAt);
     }
     
     @Override
@@ -391,6 +417,7 @@ public class AdsInsertionorder {
                 "frequencyCap", frequencyCap,
                 "id", id,
                 "kpi", kpi,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "organizationId", organizationId,
@@ -419,6 +446,8 @@ public class AdsInsertionorder {
         private String id;
 
         private PropertyAdsInsertionorderKpi kpi;
+
+        private AdsInsertionorderMapped mapped;
 
         private List<AdsMetadata> metadata;
 
@@ -486,6 +515,14 @@ public class AdsInsertionorder {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AdsInsertionorderMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AdsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -536,10 +573,10 @@ public class AdsInsertionorder {
             return new AdsInsertionorder(
                 bidStrategy, budgetSegments, budgetUnit,
                 campaignId, createdAt, frequencyCap,
-                id, kpi, metadata,
-                name, organizationId, pacing,
-                raw, reference, status,
-                updatedAt);
+                id, kpi, mapped,
+                metadata, name, organizationId,
+                pacing, raw, reference,
+                status, updatedAt);
         }
 
     }

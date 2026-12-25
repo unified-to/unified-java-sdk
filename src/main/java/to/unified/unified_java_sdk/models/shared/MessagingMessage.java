@@ -82,6 +82,13 @@ public class MessagingMessage {
     private Boolean isUnread;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private MessagingMessageMapped mapped;
+
+    /**
      * for email systems, this field represents the CC value
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -171,6 +178,7 @@ public class MessagingMessage {
             @JsonProperty("hidden_members") @Nullable List<MessagingMember> hiddenMembers,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_unread") @Nullable Boolean isUnread,
+            @JsonProperty("mapped") @Nullable MessagingMessageMapped mapped,
             @JsonProperty("mentioned_members") @Nullable List<MessagingMember> mentionedMembers,
             @JsonProperty("message") @Nullable String message,
             @JsonProperty("message_html") @Nullable String messageHtml,
@@ -194,6 +202,7 @@ public class MessagingMessage {
         this.hiddenMembers = hiddenMembers;
         this.id = id;
         this.isUnread = isUnread;
+        this.mapped = mapped;
         this.mentionedMembers = mentionedMembers;
         this.message = message;
         this.messageHtml = messageHtml;
@@ -217,7 +226,7 @@ public class MessagingMessage {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<List<MessagingAttachment>> attachments() {
@@ -274,6 +283,13 @@ public class MessagingMessage {
 
     public Optional<Boolean> isUnread() {
         return Optional.ofNullable(this.isUnread);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<MessagingMessageMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -429,6 +445,15 @@ public class MessagingMessage {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public MessagingMessage withMapped(@Nullable MessagingMessageMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * for email systems, this field represents the CC value
      */
     public MessagingMessage withMentionedMembers(@Nullable List<MessagingMember> mentionedMembers) {
@@ -545,6 +570,7 @@ public class MessagingMessage {
             Utils.enhancedDeepEquals(this.hiddenMembers, other.hiddenMembers) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isUnread, other.isUnread) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.mentionedMembers, other.mentionedMembers) &&
             Utils.enhancedDeepEquals(this.message, other.message) &&
             Utils.enhancedDeepEquals(this.messageHtml, other.messageHtml) &&
@@ -566,11 +592,11 @@ public class MessagingMessage {
             attachments, authorMember, buttons,
             channels, createdAt, destinationMembers,
             hasChildren, hiddenMembers, id,
-            isUnread, mentionedMembers, message,
-            messageHtml, messageMarkdown, messageThreadIdentifier,
-            metadata, parentId, raw,
-            reactions, reference, subject,
-            updatedAt, webUrl);
+            isUnread, mapped, mentionedMembers,
+            message, messageHtml, messageMarkdown,
+            messageThreadIdentifier, metadata, parentId,
+            raw, reactions, reference,
+            subject, updatedAt, webUrl);
     }
     
     @Override
@@ -586,6 +612,7 @@ public class MessagingMessage {
                 "hiddenMembers", hiddenMembers,
                 "id", id,
                 "isUnread", isUnread,
+                "mapped", mapped,
                 "mentionedMembers", mentionedMembers,
                 "message", message,
                 "messageHtml", messageHtml,
@@ -623,6 +650,8 @@ public class MessagingMessage {
         private String id;
 
         private Boolean isUnread;
+
+        private MessagingMessageMapped mapped;
 
         private List<MessagingMember> mentionedMembers;
 
@@ -721,6 +750,14 @@ public class MessagingMessage {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable MessagingMessageMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * for email systems, this field represents the CC value
          */
         public Builder mentionedMembers(@Nullable List<MessagingMember> mentionedMembers) {
@@ -809,11 +846,11 @@ public class MessagingMessage {
                 attachments, authorMember, buttons,
                 channels, createdAt, destinationMembers,
                 hasChildren, hiddenMembers, id,
-                isUnread, mentionedMembers, message,
-                messageHtml, messageMarkdown, messageThreadIdentifier,
-                metadata, parentId, raw,
-                reactions, reference, subject,
-                updatedAt, webUrl);
+                isUnread, mapped, mentionedMembers,
+                message, messageHtml, messageMarkdown,
+                messageThreadIdentifier, metadata, parentId,
+                raw, reactions, reference,
+                subject, updatedAt, webUrl);
         }
 
     }

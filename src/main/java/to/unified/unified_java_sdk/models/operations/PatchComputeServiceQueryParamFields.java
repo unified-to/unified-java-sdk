@@ -31,7 +31,8 @@ public enum PatchComputeServiceQueryParamFields {
     PROJECT_IDENTIFIER("project_identifier"),
     ENV("env"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

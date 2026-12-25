@@ -26,3 +26,4 @@ GetHealthcareSlotQueryParamFields value = GetHealthcareSlotQueryParamFields.ID;
 | `NOTES`           | notes             |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

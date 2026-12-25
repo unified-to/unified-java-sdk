@@ -41,6 +41,13 @@ public class CdpEvent {
     private List<CdpIdentifier> identifiers;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CdpEventMapped mapped;
+
+    /**
      * The event payload/properties
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -101,6 +108,7 @@ public class CdpEvent {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("identifiers") @Nullable List<CdpIdentifier> identifiers,
+            @JsonProperty("mapped") @Nullable CdpEventMapped mapped,
             @JsonProperty("metadata") @Nullable List<CdpMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("occurred_at") @Nullable OffsetDateTime occurredAt,
@@ -112,6 +120,7 @@ public class CdpEvent {
         this.createdAt = createdAt;
         this.id = id;
         this.identifiers = identifiers;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.occurredAt = occurredAt;
@@ -126,7 +135,7 @@ public class CdpEvent {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -148,6 +157,13 @@ public class CdpEvent {
      */
     public Optional<List<CdpIdentifier>> identifiers() {
         return Optional.ofNullable(this.identifiers);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CdpEventMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -239,6 +255,15 @@ public class CdpEvent {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CdpEvent withMapped(@Nullable CdpEventMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * The event payload/properties
      */
     public CdpEvent withMetadata(@Nullable List<CdpMetadata> metadata) {
@@ -323,6 +348,7 @@ public class CdpEvent {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.identifiers, other.identifiers) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.occurredAt, other.occurredAt) &&
@@ -337,9 +363,9 @@ public class CdpEvent {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, id, identifiers,
-            metadata, name, occurredAt,
-            profileId, raw, source,
-            sourceId, type);
+            mapped, metadata, name,
+            occurredAt, profileId, raw,
+            source, sourceId, type);
     }
     
     @Override
@@ -348,6 +374,7 @@ public class CdpEvent {
                 "createdAt", createdAt,
                 "id", id,
                 "identifiers", identifiers,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "occurredAt", occurredAt,
@@ -366,6 +393,8 @@ public class CdpEvent {
         private String id;
 
         private List<CdpIdentifier> identifiers;
+
+        private CdpEventMapped mapped;
 
         private List<CdpMetadata> metadata;
 
@@ -408,6 +437,14 @@ public class CdpEvent {
          */
         public Builder identifiers(@Nullable List<CdpIdentifier> identifiers) {
             this.identifiers = identifiers;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CdpEventMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -478,9 +515,9 @@ public class CdpEvent {
         public CdpEvent build() {
             return new CdpEvent(
                 createdAt, id, identifiers,
-                metadata, name, occurredAt,
-                profileId, raw, source,
-                sourceId, type);
+                mapped, metadata, name,
+                occurredAt, profileId, raw,
+                source, sourceId, type);
         }
 
     }

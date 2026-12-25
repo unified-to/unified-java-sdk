@@ -77,6 +77,13 @@ public class PropertyConversation {
     private String listingId;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PropertyConversationMapped mapped;
+
+    /**
      * the messages in this conversation, oldest first
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -128,6 +135,7 @@ public class PropertyConversation {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_unread") @Nullable Boolean isUnread,
             @JsonProperty("listing_id") @Nullable String listingId,
+            @JsonProperty("mapped") @Nullable PropertyConversationMapped mapped,
             @JsonProperty("messages") @Nullable List<PropertyMessage> messages,
             @JsonProperty("metadata") @Nullable List<PropertyMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -142,6 +150,7 @@ public class PropertyConversation {
         this.id = id;
         this.isUnread = isUnread;
         this.listingId = listingId;
+        this.mapped = mapped;
         this.messages = messages;
         this.metadata = metadata;
         this.raw = raw;
@@ -155,7 +164,7 @@ public class PropertyConversation {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -212,6 +221,13 @@ public class PropertyConversation {
      */
     public Optional<String> listingId() {
         return Optional.ofNullable(this.listingId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PropertyConversationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -334,6 +350,15 @@ public class PropertyConversation {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PropertyConversation withMapped(@Nullable PropertyConversationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * the messages in this conversation, oldest first
      */
     public PropertyConversation withMessages(@Nullable List<PropertyMessage> messages) {
@@ -405,6 +430,7 @@ public class PropertyConversation {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isUnread, other.isUnread) &&
             Utils.enhancedDeepEquals(this.listingId, other.listingId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.messages, other.messages) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -418,9 +444,9 @@ public class PropertyConversation {
         return Utils.enhancedHash(
             createdAt, guestEmail, guestId,
             guestName, guestPhone, id,
-            isUnread, listingId, messages,
-            metadata, raw, reservationId,
-            source, updatedAt);
+            isUnread, listingId, mapped,
+            messages, metadata, raw,
+            reservationId, source, updatedAt);
     }
     
     @Override
@@ -434,6 +460,7 @@ public class PropertyConversation {
                 "id", id,
                 "isUnread", isUnread,
                 "listingId", listingId,
+                "mapped", mapped,
                 "messages", messages,
                 "metadata", metadata,
                 "raw", raw,
@@ -460,6 +487,8 @@ public class PropertyConversation {
         private Boolean isUnread;
 
         private String listingId;
+
+        private PropertyConversationMapped mapped;
 
         private List<PropertyMessage> messages;
 
@@ -542,6 +571,14 @@ public class PropertyConversation {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PropertyConversationMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * the messages in this conversation, oldest first
          */
         public Builder messages(@Nullable List<PropertyMessage> messages) {
@@ -593,9 +630,9 @@ public class PropertyConversation {
             return new PropertyConversation(
                 createdAt, guestEmail, guestId,
                 guestName, guestPhone, id,
-                isUnread, listingId, messages,
-                metadata, raw, reservationId,
-                source, updatedAt);
+                isUnread, listingId, mapped,
+                messages, metadata, raw,
+                reservationId, source, updatedAt);
         }
 
     }

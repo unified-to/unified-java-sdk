@@ -86,6 +86,13 @@ public class HrisDevice {
     @JsonProperty("manufacturer")
     private String manufacturer;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisDeviceMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -155,6 +162,7 @@ public class HrisDevice {
             @JsonProperty("is_missing") @Nullable Boolean isMissing,
             @JsonProperty("location_id") @Nullable String locationId,
             @JsonProperty("manufacturer") @Nullable String manufacturer,
+            @JsonProperty("mapped") @Nullable HrisDeviceMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("model") @Nullable String model,
             @JsonProperty("name") @Nullable String name,
@@ -176,6 +184,7 @@ public class HrisDevice {
         this.isMissing = isMissing;
         this.locationId = locationId;
         this.manufacturer = manufacturer;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.model = model;
         this.name = name;
@@ -194,7 +203,8 @@ public class HrisDevice {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     public Optional<List<String>> adminUserIds() {
@@ -252,6 +262,13 @@ public class HrisDevice {
      */
     public Optional<String> manufacturer() {
         return Optional.ofNullable(this.manufacturer);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisDeviceMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -391,6 +408,15 @@ public class HrisDevice {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisDevice withMapped(@Nullable HrisDeviceMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisDevice withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -482,6 +508,7 @@ public class HrisDevice {
             Utils.enhancedDeepEquals(this.isMissing, other.isMissing) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
             Utils.enhancedDeepEquals(this.manufacturer, other.manufacturer) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.model, other.model) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -500,9 +527,10 @@ public class HrisDevice {
             hasAntivirus, hasFirewall, hasHdEncrypted,
             hasPasswordManager, hasScreenlock, id,
             isMissing, locationId, manufacturer,
-            metadata, model, name,
-            os, osVersion, raw,
-            updatedAt, userIds, version);
+            mapped, metadata, model,
+            name, os, osVersion,
+            raw, updatedAt, userIds,
+            version);
     }
     
     @Override
@@ -520,6 +548,7 @@ public class HrisDevice {
                 "isMissing", isMissing,
                 "locationId", locationId,
                 "manufacturer", manufacturer,
+                "mapped", mapped,
                 "metadata", metadata,
                 "model", model,
                 "name", name,
@@ -557,6 +586,8 @@ public class HrisDevice {
         private String locationId;
 
         private String manufacturer;
+
+        private HrisDeviceMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -649,6 +680,14 @@ public class HrisDevice {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisDeviceMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<HrisMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -715,9 +754,10 @@ public class HrisDevice {
                 hasAntivirus, hasFirewall, hasHdEncrypted,
                 hasPasswordManager, hasScreenlock, id,
                 isMissing, locationId, manufacturer,
-                metadata, model, name,
-                os, osVersion, raw,
-                updatedAt, userIds, version);
+                mapped, metadata, model,
+                name, os, osVersion,
+                raw, updatedAt, userIds,
+                version);
         }
 
     }

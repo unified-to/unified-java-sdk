@@ -32,3 +32,4 @@ GetHealthcareCoverageQueryParamFields value = GetHealthcareCoverageQueryParamFie
 | `IDENTIFIERS`       | identifiers         |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

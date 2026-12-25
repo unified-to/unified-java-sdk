@@ -64,6 +64,13 @@ public class DmsAppointment {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private DmsAppointmentMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -158,6 +165,7 @@ public class DmsAppointment {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable DmsAppointmentMapped mapped,
             @JsonProperty("metadata") @Nullable List<DmsMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("number") @Nullable String number,
@@ -178,6 +186,7 @@ public class DmsAppointment {
         this.createdAt = createdAt;
         this.endAt = endAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.notes = notes;
         this.number = number;
@@ -201,7 +210,7 @@ public class DmsAppointment {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -241,6 +250,13 @@ public class DmsAppointment {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<DmsAppointmentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<DmsMetadata>> metadata() {
@@ -379,6 +395,15 @@ public class DmsAppointment {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public DmsAppointment withMapped(@Nullable DmsAppointmentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public DmsAppointment withMetadata(@Nullable List<DmsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -503,6 +528,7 @@ public class DmsAppointment {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.number, other.number) &&
@@ -524,11 +550,11 @@ public class DmsAppointment {
         return Utils.enhancedHash(
             advisorUserId, bookedByUserId, contactId,
             createdAt, endAt, id,
-            metadata, notes, number,
-            odometer, odometerUnit, raw,
-            repairorderId, services, startAt,
-            status, transportType, updatedAt,
-            vehicleId, vin);
+            mapped, metadata, notes,
+            number, odometer, odometerUnit,
+            raw, repairorderId, services,
+            startAt, status, transportType,
+            updatedAt, vehicleId, vin);
     }
     
     @Override
@@ -540,6 +566,7 @@ public class DmsAppointment {
                 "createdAt", createdAt,
                 "endAt", endAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "notes", notes,
                 "number", number,
@@ -570,6 +597,8 @@ public class DmsAppointment {
         private OffsetDateTime endAt;
 
         private String id;
+
+        private DmsAppointmentMapped mapped;
 
         private List<DmsMetadata> metadata;
 
@@ -645,6 +674,14 @@ public class DmsAppointment {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable DmsAppointmentMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -746,11 +783,11 @@ public class DmsAppointment {
             return new DmsAppointment(
                 advisorUserId, bookedByUserId, contactId,
                 createdAt, endAt, id,
-                metadata, notes, number,
-                odometer, odometerUnit, raw,
-                repairorderId, services, startAt,
-                status, transportType, updatedAt,
-                vehicleId, vin);
+                mapped, metadata, notes,
+                number, odometer, odometerUnit,
+                raw, repairorderId, services,
+                startAt, status, transportType,
+                updatedAt, vehicleId, vin);
         }
 
     }

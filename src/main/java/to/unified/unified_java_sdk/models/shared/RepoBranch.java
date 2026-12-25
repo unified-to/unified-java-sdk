@@ -32,6 +32,13 @@ public class RepoBranch {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private RepoBranchMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -63,6 +70,7 @@ public class RepoBranch {
     public RepoBranch(
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable RepoBranchMapped mapped,
             @JsonProperty("metadata") @Nullable List<RepoMetadata> metadata,
             @JsonProperty("name") @Nonnull String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -70,6 +78,7 @@ public class RepoBranch {
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt) {
         this.createdAt = createdAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = Optional.ofNullable(name)
             .orElseThrow(() -> new IllegalArgumentException("name cannot be null"));
@@ -83,8 +92,8 @@ public class RepoBranch {
             @Nonnull String name,
             @Nonnull String repoId) {
         this(null, null, null,
-            name, null, repoId,
-            null);
+            null, name, null,
+            repoId, null);
     }
 
     /**
@@ -96,6 +105,13 @@ public class RepoBranch {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<RepoBranchMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<RepoMetadata>> metadata() {
@@ -140,6 +156,15 @@ public class RepoBranch {
 
     public RepoBranch withId(@Nullable String id) {
         this.id = id;
+        return this;
+    }
+
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public RepoBranch withMapped(@Nullable RepoBranchMapped mapped) {
+        this.mapped = mapped;
         return this;
     }
 
@@ -192,6 +217,7 @@ public class RepoBranch {
         return 
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -202,9 +228,9 @@ public class RepoBranch {
     @Override
     public int hashCode() {
         return Utils.enhancedHash(
-            createdAt, id, metadata,
-            name, raw, repoId,
-            updatedAt);
+            createdAt, id, mapped,
+            metadata, name, raw,
+            repoId, updatedAt);
     }
     
     @Override
@@ -212,6 +238,7 @@ public class RepoBranch {
         return Utils.toString(RepoBranch.class,
                 "createdAt", createdAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -225,6 +252,8 @@ public class RepoBranch {
         private OffsetDateTime createdAt;
 
         private String id;
+
+        private RepoBranchMapped mapped;
 
         private List<RepoMetadata> metadata;
 
@@ -250,6 +279,14 @@ public class RepoBranch {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable RepoBranchMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -286,9 +323,9 @@ public class RepoBranch {
 
         public RepoBranch build() {
             return new RepoBranch(
-                createdAt, id, metadata,
-                name, raw, repoId,
-                updatedAt);
+                createdAt, id, mapped,
+                metadata, name, raw,
+                repoId, updatedAt);
         }
 
     }

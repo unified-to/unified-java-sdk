@@ -26,3 +26,4 @@ UpdateComputeVolumeQueryParamFields value = UpdateComputeVolumeQueryParamFields.
 | `INSTANCE_IDS`      | instance_ids        |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

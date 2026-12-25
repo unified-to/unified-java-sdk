@@ -94,6 +94,13 @@ public class HrisPayroll {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisPayrollMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -173,6 +180,7 @@ public class HrisPayroll {
             @JsonProperty("gross_amount") @Nullable Double grossAmount,
             @JsonProperty("group_id") @Nullable String groupId,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable HrisPayrollMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("net_amount") @Nullable Double netAmount,
             @JsonProperty("paid_at") @Nullable OffsetDateTime paidAt,
@@ -196,6 +204,7 @@ public class HrisPayroll {
         this.grossAmount = grossAmount;
         this.groupId = groupId;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.netAmount = netAmount;
         this.paidAt = paidAt;
@@ -217,7 +226,7 @@ public class HrisPayroll {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -287,6 +296,13 @@ public class HrisPayroll {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisPayrollMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -446,6 +462,15 @@ public class HrisPayroll {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisPayroll withMapped(@Nullable HrisPayrollMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisPayroll withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -549,6 +574,7 @@ public class HrisPayroll {
             Utils.enhancedDeepEquals(this.grossAmount, other.grossAmount) &&
             Utils.enhancedDeepEquals(this.groupId, other.groupId) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.netAmount, other.netAmount) &&
             Utils.enhancedDeepEquals(this.paidAt, other.paidAt) &&
@@ -569,10 +595,10 @@ public class HrisPayroll {
             currency, deductionAmount, employeeTaxAmount,
             employerContributionAmount, employerTaxAmount, endAt,
             grossAmount, groupId, id,
-            metadata, netAmount, paidAt,
-            payslipIds, raw, startAt,
-            status, totalCostAmount, type,
-            updatedAt, userIds);
+            mapped, metadata, netAmount,
+            paidAt, payslipIds, raw,
+            startAt, status, totalCostAmount,
+            type, updatedAt, userIds);
     }
     
     @Override
@@ -590,6 +616,7 @@ public class HrisPayroll {
                 "grossAmount", grossAmount,
                 "groupId", groupId,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "netAmount", netAmount,
                 "paidAt", paidAt,
@@ -629,6 +656,8 @@ public class HrisPayroll {
         private String groupId;
 
         private String id;
+
+        private HrisPayrollMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -737,6 +766,14 @@ public class HrisPayroll {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisPayrollMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<HrisMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -813,10 +850,10 @@ public class HrisPayroll {
                 currency, deductionAmount, employeeTaxAmount,
                 employerContributionAmount, employerTaxAmount, endAt,
                 grossAmount, groupId, id,
-                metadata, netAmount, paidAt,
-                payslipIds, raw, startAt,
-                status, totalCostAmount, type,
-                updatedAt, userIds);
+                mapped, metadata, netAmount,
+                paidAt, payslipIds, raw,
+                startAt, status, totalCostAmount,
+                type, updatedAt, userIds);
         }
 
     }

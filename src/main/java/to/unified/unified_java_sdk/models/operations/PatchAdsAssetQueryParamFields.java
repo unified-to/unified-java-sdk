@@ -46,7 +46,8 @@ public enum PatchAdsAssetQueryParamFields {
     GROUP_IDS("group_ids"),
     IS_ORGANIZATION_LEVEL("is_organization_level"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

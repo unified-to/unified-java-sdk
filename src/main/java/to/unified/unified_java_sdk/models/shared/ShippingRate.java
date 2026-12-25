@@ -45,6 +45,13 @@ public class ShippingRate {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ShippingRateMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -94,6 +101,7 @@ public class ShippingRate {
             @JsonProperty("currency") @Nullable String currency,
             @JsonProperty("from_address") @Nullable PropertyShippingRateFromAddress fromAddress,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable ShippingRateMapped mapped,
             @JsonProperty("metadata") @Nullable List<ShippingMetadata> metadata,
             @JsonProperty("packages") @Nullable List<ShippingPackage> packages,
             @JsonProperty("rates") @Nullable List<ShippingRateRate> rates,
@@ -105,6 +113,7 @@ public class ShippingRate {
         this.currency = currency;
         this.fromAddress = fromAddress;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.packages = packages;
         this.rates = rates;
@@ -118,7 +127,7 @@ public class ShippingRate {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -144,6 +153,13 @@ public class ShippingRate {
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ShippingRateMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<ShippingMetadata>> metadata() {
@@ -224,6 +240,15 @@ public class ShippingRate {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ShippingRate withMapped(@Nullable ShippingRateMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public ShippingRate withMetadata(@Nullable List<ShippingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -292,6 +317,7 @@ public class ShippingRate {
             Utils.enhancedDeepEquals(this.currency, other.currency) &&
             Utils.enhancedDeepEquals(this.fromAddress, other.fromAddress) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.packages, other.packages) &&
             Utils.enhancedDeepEquals(this.rates, other.rates) &&
@@ -305,9 +331,9 @@ public class ShippingRate {
     public int hashCode() {
         return Utils.enhancedHash(
             carrierId, currency, fromAddress,
-            id, metadata, packages,
-            rates, raw, shipByAt,
-            shipmentId, toAddress);
+            id, mapped, metadata,
+            packages, rates, raw,
+            shipByAt, shipmentId, toAddress);
     }
     
     @Override
@@ -317,6 +343,7 @@ public class ShippingRate {
                 "currency", currency,
                 "fromAddress", fromAddress,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "packages", packages,
                 "rates", rates,
@@ -336,6 +363,8 @@ public class ShippingRate {
         private PropertyShippingRateFromAddress fromAddress;
 
         private String id;
+
+        private ShippingRateMapped mapped;
 
         private List<ShippingMetadata> metadata;
 
@@ -381,6 +410,14 @@ public class ShippingRate {
          */
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ShippingRateMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -434,9 +471,9 @@ public class ShippingRate {
         public ShippingRate build() {
             return new ShippingRate(
                 carrierId, currency, fromAddress,
-                id, metadata, packages,
-                rates, raw, shipByAt,
-                shipmentId, toAddress);
+                id, mapped, metadata,
+                packages, rates, raw,
+                shipByAt, shipmentId, toAddress);
         }
 
     }

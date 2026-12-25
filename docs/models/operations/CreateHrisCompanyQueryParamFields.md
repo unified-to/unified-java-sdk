@@ -21,3 +21,4 @@ CreateHrisCompanyQueryParamFields value = CreateHrisCompanyQueryParamFields.ID;
 | `ADDRESS`    | address      |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

@@ -50,6 +50,13 @@ public class AtsCompany {
     @JsonProperty("logo_url")
     private String logoUrl;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AtsCompanyMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -101,6 +108,7 @@ public class AtsCompany {
             @JsonProperty("fees") @Nullable List<AtsFee> fees,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("logo_url") @Nullable String logoUrl,
+            @JsonProperty("mapped") @Nullable AtsCompanyMapped mapped,
             @JsonProperty("metadata") @Nullable List<AtsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("parent_id") @Nullable String parentId,
@@ -114,6 +122,7 @@ public class AtsCompany {
         this.fees = fees;
         this.id = id;
         this.logoUrl = logoUrl;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.parentId = parentId;
@@ -129,7 +138,7 @@ public class AtsCompany {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<PropertyAtsCompanyAddress> address() {
@@ -159,6 +168,13 @@ public class AtsCompany {
      */
     public Optional<String> logoUrl() {
         return Optional.ofNullable(this.logoUrl);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AtsCompanyMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AtsMetadata>> metadata() {
@@ -243,6 +259,15 @@ public class AtsCompany {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AtsCompany withMapped(@Nullable AtsCompanyMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AtsCompany withMetadata(@Nullable List<AtsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -312,6 +337,7 @@ public class AtsCompany {
             Utils.enhancedDeepEquals(this.fees, other.fees) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.logoUrl, other.logoUrl) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.parentId, other.parentId) &&
@@ -326,10 +352,10 @@ public class AtsCompany {
     public int hashCode() {
         return Utils.enhancedHash(
             address, createdAt, fees,
-            id, logoUrl, metadata,
-            name, parentId, phone,
-            raw, recruiterIds, updatedAt,
-            websiteUrl);
+            id, logoUrl, mapped,
+            metadata, name, parentId,
+            phone, raw, recruiterIds,
+            updatedAt, websiteUrl);
     }
     
     @Override
@@ -340,6 +366,7 @@ public class AtsCompany {
                 "fees", fees,
                 "id", id,
                 "logoUrl", logoUrl,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "parentId", parentId,
@@ -362,6 +389,8 @@ public class AtsCompany {
         private String id;
 
         private String logoUrl;
+
+        private AtsCompanyMapped mapped;
 
         private List<AtsMetadata> metadata;
 
@@ -417,6 +446,14 @@ public class AtsCompany {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AtsCompanyMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AtsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -466,10 +503,10 @@ public class AtsCompany {
         public AtsCompany build() {
             return new AtsCompany(
                 address, createdAt, fees,
-                id, logoUrl, metadata,
-                name, parentId, phone,
-                raw, recruiterIds, updatedAt,
-                websiteUrl);
+                id, logoUrl, mapped,
+                metadata, name, parentId,
+                phone, raw, recruiterIds,
+                updatedAt, websiteUrl);
         }
 
     }

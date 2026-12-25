@@ -59,6 +59,13 @@ public class AccountingBalancesheet {
     @JsonProperty("liabilities")
     private List<AccountingBalancesheetItem> liabilities;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingBalancesheetMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -102,6 +109,7 @@ public class AccountingBalancesheet {
             @JsonProperty("equity") @Nullable List<AccountingBalancesheetItem> equity,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("liabilities") @Nullable List<AccountingBalancesheetItem> liabilities,
+            @JsonProperty("mapped") @Nullable AccountingBalancesheetMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("net_assets_amount") @Nullable Double netAssetsAmount,
@@ -115,6 +123,7 @@ public class AccountingBalancesheet {
         this.equity = equity;
         this.id = id;
         this.liabilities = liabilities;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.netAssetsAmount = netAssetsAmount;
@@ -128,7 +137,7 @@ public class AccountingBalancesheet {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<List<AccountingBalancesheetItem>> assets() {
@@ -163,6 +172,13 @@ public class AccountingBalancesheet {
 
     public Optional<List<AccountingBalancesheetItem>> liabilities() {
         return Optional.ofNullable(this.liabilities);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingBalancesheetMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -248,6 +264,15 @@ public class AccountingBalancesheet {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingBalancesheet withMapped(@Nullable AccountingBalancesheetMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingBalancesheet withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -307,6 +332,7 @@ public class AccountingBalancesheet {
             Utils.enhancedDeepEquals(this.equity, other.equity) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.liabilities, other.liabilities) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.netAssetsAmount, other.netAssetsAmount) &&
@@ -320,9 +346,9 @@ public class AccountingBalancesheet {
         return Utils.enhancedHash(
             assets, createdAt, currency,
             endAt, equity, id,
-            liabilities, metadata, name,
-            netAssetsAmount, raw, startAt,
-            updatedAt);
+            liabilities, mapped, metadata,
+            name, netAssetsAmount, raw,
+            startAt, updatedAt);
     }
     
     @Override
@@ -335,6 +361,7 @@ public class AccountingBalancesheet {
                 "equity", equity,
                 "id", id,
                 "liabilities", liabilities,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "netAssetsAmount", netAssetsAmount,
@@ -359,6 +386,8 @@ public class AccountingBalancesheet {
         private String id;
 
         private List<AccountingBalancesheetItem> liabilities;
+
+        private AccountingBalancesheetMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -417,6 +446,14 @@ public class AccountingBalancesheet {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingBalancesheetMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -457,9 +494,9 @@ public class AccountingBalancesheet {
             return new AccountingBalancesheet(
                 assets, createdAt, currency,
                 endAt, equity, id,
-                liabilities, metadata, name,
-                netAssetsAmount, raw, startAt,
-                updatedAt);
+                liabilities, mapped, metadata,
+                name, netAssetsAmount, raw,
+                startAt, updatedAt);
         }
 
     }

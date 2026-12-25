@@ -27,3 +27,4 @@ GetLmsActivityQueryParamFields value = GetLmsActivityQueryParamFields.ID;
 | `COMPLETED_AT`        | completed_at          |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

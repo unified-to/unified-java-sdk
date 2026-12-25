@@ -70,6 +70,13 @@ public class HrisEarning {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HrisEarningMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -150,6 +157,7 @@ public class HrisEarning {
             @JsonProperty("frequency") @Nullable HrisEarningFrequency frequency,
             @JsonProperty("hours") @Nullable Double hours,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable HrisEarningMapped mapped,
             @JsonProperty("metadata") @Nullable List<HrisMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("paycode_id") @Nullable String paycodeId,
@@ -169,6 +177,7 @@ public class HrisEarning {
         this.frequency = frequency;
         this.hours = hours;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.notes = notes;
         this.paycodeId = paycodeId;
@@ -189,7 +198,7 @@ public class HrisEarning {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -237,6 +246,13 @@ public class HrisEarning {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HrisEarningMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<HrisMetadata>> metadata() {
@@ -373,6 +389,15 @@ public class HrisEarning {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HrisEarning withMapped(@Nullable HrisEarningMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public HrisEarning withMetadata(@Nullable List<HrisMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -479,6 +504,7 @@ public class HrisEarning {
             Utils.enhancedDeepEquals(this.frequency, other.frequency) &&
             Utils.enhancedDeepEquals(this.hours, other.hours) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.paycodeId, other.paycodeId) &&
@@ -497,11 +523,11 @@ public class HrisEarning {
         return Utils.enhancedHash(
             amount, companyId, createdAt,
             currency, endAt, frequency,
-            hours, id, metadata,
-            notes, paycodeId, payrollId,
-            payslipId, rateAmount, raw,
-            startAt, status, updatedAt,
-            userId);
+            hours, id, mapped,
+            metadata, notes, paycodeId,
+            payrollId, payslipId, rateAmount,
+            raw, startAt, status,
+            updatedAt, userId);
     }
     
     @Override
@@ -515,6 +541,7 @@ public class HrisEarning {
                 "frequency", frequency,
                 "hours", hours,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "notes", notes,
                 "paycodeId", paycodeId,
@@ -546,6 +573,8 @@ public class HrisEarning {
         private Double hours;
 
         private String id;
+
+        private HrisEarningMapped mapped;
 
         private List<HrisMetadata> metadata;
 
@@ -625,6 +654,14 @@ public class HrisEarning {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HrisEarningMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -709,11 +746,11 @@ public class HrisEarning {
             return new HrisEarning(
                 amount, companyId, createdAt,
                 currency, endAt, frequency,
-                hours, id, metadata,
-                notes, paycodeId, payrollId,
-                payslipId, rateAmount, raw,
-                startAt, status, updatedAt,
-                userId);
+                hours, id, mapped,
+                metadata, notes, paycodeId,
+                payrollId, payslipId, rateAmount,
+                raw, startAt, status,
+                updatedAt, userId);
         }
 
     }

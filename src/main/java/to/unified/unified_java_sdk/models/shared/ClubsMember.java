@@ -102,6 +102,13 @@ public class ClubsMember {
     private String lastName;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ClubsMemberMapped mapped;
+
+    /**
      * The member's membership status
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -154,6 +161,7 @@ public class ClubsMember {
             @JsonProperty("is_admin") @Nullable Boolean isAdmin,
             @JsonProperty("is_owner") @Nullable Boolean isOwner,
             @JsonProperty("last_name") @Nullable String lastName,
+            @JsonProperty("mapped") @Nullable ClubsMemberMapped mapped,
             @JsonProperty("membership_status") @Nullable ClubsMemberMembershipStatus membershipStatus,
             @JsonProperty("metadata") @Nullable List<ClubsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -171,6 +179,7 @@ public class ClubsMember {
         this.isAdmin = isAdmin;
         this.isOwner = isOwner;
         this.lastName = lastName;
+        this.mapped = mapped;
         this.membershipStatus = membershipStatus;
         this.metadata = metadata;
         this.name = name;
@@ -185,7 +194,7 @@ public class ClubsMember {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -263,6 +272,13 @@ public class ClubsMember {
      */
     public Optional<String> lastName() {
         return Optional.ofNullable(this.lastName);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ClubsMemberMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -409,6 +425,15 @@ public class ClubsMember {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ClubsMember withMapped(@Nullable ClubsMemberMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * The member's membership status
      */
     public ClubsMember withMembershipStatus(@Nullable ClubsMemberMembershipStatus membershipStatus) {
@@ -480,6 +505,7 @@ public class ClubsMember {
             Utils.enhancedDeepEquals(this.isAdmin, other.isAdmin) &&
             Utils.enhancedDeepEquals(this.isOwner, other.isOwner) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.membershipStatus, other.membershipStatus) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -494,9 +520,9 @@ public class ClubsMember {
             address, createdAt, dateOfBirth,
             emails, firstName, gender,
             groupId, id, isAdmin,
-            isOwner, lastName, membershipStatus,
-            metadata, name, raw,
-            telephones, updatedAt);
+            isOwner, lastName, mapped,
+            membershipStatus, metadata, name,
+            raw, telephones, updatedAt);
     }
     
     @Override
@@ -513,6 +539,7 @@ public class ClubsMember {
                 "isAdmin", isAdmin,
                 "isOwner", isOwner,
                 "lastName", lastName,
+                "mapped", mapped,
                 "membershipStatus", membershipStatus,
                 "metadata", metadata,
                 "name", name,
@@ -545,6 +572,8 @@ public class ClubsMember {
         private Boolean isOwner;
 
         private String lastName;
+
+        private ClubsMemberMapped mapped;
 
         private ClubsMemberMembershipStatus membershipStatus;
 
@@ -651,6 +680,14 @@ public class ClubsMember {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ClubsMemberMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * The member's membership status
          */
         public Builder membershipStatus(@Nullable ClubsMemberMembershipStatus membershipStatus) {
@@ -700,9 +737,9 @@ public class ClubsMember {
                 address, createdAt, dateOfBirth,
                 emails, firstName, gender,
                 groupId, id, isAdmin,
-                isOwner, lastName, membershipStatus,
-                metadata, name, raw,
-                telephones, updatedAt);
+                isOwner, lastName, mapped,
+                membershipStatus, metadata, name,
+                raw, telephones, updatedAt);
         }
 
     }

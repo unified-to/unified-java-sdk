@@ -100,6 +100,13 @@ public class AccountingExpense {
     @JsonProperty("lineitems")
     private List<AccountingLineitem> lineitems;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingExpenseMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -214,6 +221,7 @@ public class AccountingExpense {
             @JsonProperty("external_number") @Nullable String externalNumber,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("lineitems") @Nullable List<AccountingLineitem> lineitems,
+            @JsonProperty("mapped") @Nullable AccountingExpenseMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -244,6 +252,7 @@ public class AccountingExpense {
         this.externalNumber = externalNumber;
         this.id = id;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.organizationId = organizationId;
@@ -273,7 +282,8 @@ public class AccountingExpense {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -348,6 +358,13 @@ public class AccountingExpense {
 
     public Optional<List<AccountingLineitem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingExpenseMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -544,6 +561,15 @@ public class AccountingExpense {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingExpense withMapped(@Nullable AccountingExpenseMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingExpense withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -690,6 +716,7 @@ public class AccountingExpense {
             Utils.enhancedDeepEquals(this.externalNumber, other.externalNumber) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -716,12 +743,13 @@ public class AccountingExpense {
             approverUsers, attachments, categoryIds,
             contactId, createdAt, currency,
             exchangeRate, externalNumber, id,
-            lineitems, metadata, name,
-            organizationId, paymentMethod, postedAt,
-            projectId, raw, reimbursedAmount,
-            reimbursedAt, status, taxAmount,
-            taxrateId, totalAmount, type,
-            updatedAt, userId, users);
+            lineitems, mapped, metadata,
+            name, organizationId, paymentMethod,
+            postedAt, projectId, raw,
+            reimbursedAmount, reimbursedAt, status,
+            taxAmount, taxrateId, totalAmount,
+            type, updatedAt, userId,
+            users);
     }
     
     @Override
@@ -740,6 +768,7 @@ public class AccountingExpense {
                 "externalNumber", externalNumber,
                 "id", id,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "organizationId", organizationId,
@@ -787,6 +816,8 @@ public class AccountingExpense {
         private String id;
 
         private List<AccountingLineitem> lineitems;
+
+        private AccountingExpenseMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -913,6 +944,14 @@ public class AccountingExpense {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingExpenseMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1025,12 +1064,13 @@ public class AccountingExpense {
                 approverUsers, attachments, categoryIds,
                 contactId, createdAt, currency,
                 exchangeRate, externalNumber, id,
-                lineitems, metadata, name,
-                organizationId, paymentMethod, postedAt,
-                projectId, raw, reimbursedAmount,
-                reimbursedAt, status, taxAmount,
-                taxrateId, totalAmount, type,
-                updatedAt, userId, users);
+                lineitems, mapped, metadata,
+                name, organizationId, paymentMethod,
+                postedAt, projectId, raw,
+                reimbursedAmount, reimbursedAt, status,
+                taxAmount, taxrateId, totalAmount,
+                type, updatedAt, userId,
+                users);
         }
 
     }

@@ -215,6 +215,13 @@ public class ClubsActivity {
     private String mapSummaryPolyline;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ClubsActivityMapped mapped;
+
+    /**
      * The activity's max heart rate, in beats per minute
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -360,6 +367,7 @@ public class ClubsActivity {
             @JsonProperty("kudos_count") @Nullable Double kudosCount,
             @JsonProperty("map_polyline") @Nullable String mapPolyline,
             @JsonProperty("map_summary_polyline") @Nullable String mapSummaryPolyline,
+            @JsonProperty("mapped") @Nullable ClubsActivityMapped mapped,
             @JsonProperty("max_heartrate") @Nullable Double maxHeartrate,
             @JsonProperty("max_speed") @Nullable Double maxSpeed,
             @JsonProperty("max_watts") @Nullable Double maxWatts,
@@ -404,6 +412,7 @@ public class ClubsActivity {
         this.kudosCount = kudosCount;
         this.mapPolyline = mapPolyline;
         this.mapSummaryPolyline = mapSummaryPolyline;
+        this.mapped = mapped;
         this.maxHeartrate = maxHeartrate;
         this.maxSpeed = maxSpeed;
         this.maxWatts = maxWatts;
@@ -438,7 +447,7 @@ public class ClubsActivity {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -628,6 +637,13 @@ public class ClubsActivity {
      */
     public Optional<String> mapSummaryPolyline() {
         return Optional.ofNullable(this.mapSummaryPolyline);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ClubsActivityMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -995,6 +1011,15 @@ public class ClubsActivity {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ClubsActivity withMapped(@Nullable ClubsActivityMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * The activity's max heart rate, in beats per minute
      */
     public ClubsActivity withMaxHeartrate(@Nullable Double maxHeartrate) {
@@ -1181,6 +1206,7 @@ public class ClubsActivity {
             Utils.enhancedDeepEquals(this.kudosCount, other.kudosCount) &&
             Utils.enhancedDeepEquals(this.mapPolyline, other.mapPolyline) &&
             Utils.enhancedDeepEquals(this.mapSummaryPolyline, other.mapSummaryPolyline) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.maxHeartrate, other.maxHeartrate) &&
             Utils.enhancedDeepEquals(this.maxSpeed, other.maxSpeed) &&
             Utils.enhancedDeepEquals(this.maxWatts, other.maxWatts) &&
@@ -1212,12 +1238,12 @@ public class ClubsActivity {
             id, isCommute, isManual,
             isPrivate, isTrainer, kilojoules,
             kudosCount, mapPolyline, mapSummaryPolyline,
-            maxHeartrate, maxSpeed, maxWatts,
-            metadata, movingTime, name,
-            photoCount, prCount, raw,
-            startAt, sufferScore, timezone,
-            totalElevationGain, type, updatedAt,
-            weightedAverageWatts, workoutType);
+            mapped, maxHeartrate, maxSpeed,
+            maxWatts, metadata, movingTime,
+            name, photoCount, prCount,
+            raw, startAt, sufferScore,
+            timezone, totalElevationGain, type,
+            updatedAt, weightedAverageWatts, workoutType);
     }
     
     @Override
@@ -1250,6 +1276,7 @@ public class ClubsActivity {
                 "kudosCount", kudosCount,
                 "mapPolyline", mapPolyline,
                 "mapSummaryPolyline", mapSummaryPolyline,
+                "mapped", mapped,
                 "maxHeartrate", maxHeartrate,
                 "maxSpeed", maxSpeed,
                 "maxWatts", maxWatts,
@@ -1325,6 +1352,8 @@ public class ClubsActivity {
         private String mapPolyline;
 
         private String mapSummaryPolyline;
+
+        private ClubsActivityMapped mapped;
 
         private Double maxHeartrate;
 
@@ -1581,6 +1610,14 @@ public class ClubsActivity {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ClubsActivityMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * The activity's max heart rate, in beats per minute
          */
         public Builder maxHeartrate(@Nullable Double maxHeartrate) {
@@ -1724,12 +1761,12 @@ public class ClubsActivity {
                 id, isCommute, isManual,
                 isPrivate, isTrainer, kilojoules,
                 kudosCount, mapPolyline, mapSummaryPolyline,
-                maxHeartrate, maxSpeed, maxWatts,
-                metadata, movingTime, name,
-                photoCount, prCount, raw,
-                startAt, sufferScore, timezone,
-                totalElevationGain, type, updatedAt,
-                weightedAverageWatts, workoutType);
+                mapped, maxHeartrate, maxSpeed,
+                maxWatts, metadata, movingTime,
+                name, photoCount, prCount,
+                raw, startAt, sufferScore,
+                timezone, totalElevationGain, type,
+                updatedAt, weightedAverageWatts, workoutType);
         }
 
     }

@@ -80,6 +80,13 @@ public class PlmChange {
     @JsonProperty("implemented_at")
     private OffsetDateTime implementedAt;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PlmChangeMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -151,6 +158,7 @@ public class PlmChange {
             @JsonProperty("expires_at") @Nullable OffsetDateTime expiresAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("implemented_at") @Nullable OffsetDateTime implementedAt,
+            @JsonProperty("mapped") @Nullable PlmChangeMapped mapped,
             @JsonProperty("metadata") @Nullable List<PlmMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("number") @Nullable String number,
@@ -170,6 +178,7 @@ public class PlmChange {
         this.expiresAt = expiresAt;
         this.id = id;
         this.implementedAt = implementedAt;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.number = number;
@@ -189,7 +198,7 @@ public class PlmChange {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<List<PlmAffectedItem>> affectedItems() {
@@ -244,6 +253,13 @@ public class PlmChange {
      */
     public Optional<OffsetDateTime> implementedAt() {
         return Optional.ofNullable(this.implementedAt);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PlmChangeMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<PlmMetadata>> metadata() {
@@ -378,6 +394,15 @@ public class PlmChange {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PlmChange withMapped(@Nullable PlmChangeMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PlmChange withMetadata(@Nullable List<PlmMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -472,6 +497,7 @@ public class PlmChange {
             Utils.enhancedDeepEquals(this.expiresAt, other.expiresAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.implementedAt, other.implementedAt) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.number, other.number) &&
@@ -490,10 +516,10 @@ public class PlmChange {
             affectedItems, approvedAt, categoryId,
             createdAt, description, effectiveAt,
             expiresAt, id, implementedAt,
-            metadata, name, number,
-            priority, raw, status,
-            type, updatedAt, url,
-            userId);
+            mapped, metadata, name,
+            number, priority, raw,
+            status, type, updatedAt,
+            url, userId);
     }
     
     @Override
@@ -508,6 +534,7 @@ public class PlmChange {
                 "expiresAt", expiresAt,
                 "id", id,
                 "implementedAt", implementedAt,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "number", number,
@@ -540,6 +567,8 @@ public class PlmChange {
         private String id;
 
         private OffsetDateTime implementedAt;
+
+        private PlmChangeMapped mapped;
 
         private List<PlmMetadata> metadata;
 
@@ -628,6 +657,14 @@ public class PlmChange {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PlmChangeMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<PlmMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -698,10 +735,10 @@ public class PlmChange {
                 affectedItems, approvedAt, categoryId,
                 createdAt, description, effectiveAt,
                 expiresAt, id, implementedAt,
-                metadata, name, number,
-                priority, raw, status,
-                type, updatedAt, url,
-                userId);
+                mapped, metadata, name,
+                number, priority, raw,
+                status, type, updatedAt,
+                url, userId);
         }
 
     }

@@ -37,6 +37,13 @@ public class GenaiSkill {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private GenaiSkillMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("name")
@@ -66,6 +73,7 @@ public class GenaiSkill {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable GenaiSkillMapped mapped,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("updated_at") @Nullable OffsetDateTime updatedAt,
@@ -73,6 +81,7 @@ public class GenaiSkill {
         this.createdAt = createdAt;
         this.description = description;
         this.id = id;
+        this.mapped = mapped;
         this.name = name;
         this.raw = raw;
         this.updatedAt = updatedAt;
@@ -82,7 +91,7 @@ public class GenaiSkill {
     public GenaiSkill() {
         this(null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -101,6 +110,13 @@ public class GenaiSkill {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<GenaiSkillMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<String> name() {
@@ -154,6 +170,15 @@ public class GenaiSkill {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public GenaiSkill withMapped(@Nullable GenaiSkillMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public GenaiSkill withName(@Nullable String name) {
         this.name = name;
         return this;
@@ -197,6 +222,7 @@ public class GenaiSkill {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.updatedAt, other.updatedAt) &&
@@ -207,8 +233,8 @@ public class GenaiSkill {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, description, id,
-            name, raw, updatedAt,
-            version);
+            mapped, name, raw,
+            updatedAt, version);
     }
     
     @Override
@@ -217,6 +243,7 @@ public class GenaiSkill {
                 "createdAt", createdAt,
                 "description", description,
                 "id", id,
+                "mapped", mapped,
                 "name", name,
                 "raw", raw,
                 "updatedAt", updatedAt,
@@ -231,6 +258,8 @@ public class GenaiSkill {
         private String description;
 
         private String id;
+
+        private GenaiSkillMapped mapped;
 
         private String name;
 
@@ -265,6 +294,14 @@ public class GenaiSkill {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable GenaiSkillMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder name(@Nullable String name) {
             this.name = name;
             return this;
@@ -294,8 +331,8 @@ public class GenaiSkill {
         public GenaiSkill build() {
             return new GenaiSkill(
                 createdAt, description, id,
-                name, raw, updatedAt,
-                version);
+                mapped, name, raw,
+                updatedAt, version);
         }
 
     }

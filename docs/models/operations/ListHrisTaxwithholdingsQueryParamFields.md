@@ -39,3 +39,4 @@ ListHrisTaxwithholdingsQueryParamFields value = ListHrisTaxwithholdingsQueryPara
 | `EFFECTIVE_AT`              | effective_at                |
 | `METADATA`                  | metadata                    |
 | `RAW`                       | raw                         |
+| `MAPPED`                    | mapped                      |

@@ -26,7 +26,8 @@ public enum UpdatePropertyChargeQueryParamFields {
     POSTED_AT("posted_at"),
     IS_RECURRING("is_recurring"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

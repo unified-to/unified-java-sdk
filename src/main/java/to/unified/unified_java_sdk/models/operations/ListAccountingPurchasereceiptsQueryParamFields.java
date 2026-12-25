@@ -15,6 +15,7 @@ public enum ListAccountingPurchasereceiptsQueryParamFields {
     ORGANIZATION_ID("organization_id"),
     METADATA("metadata"),
     RAW("raw"),
+    MAPPED("mapped"),
     RECEIPT_NUMBER("receipt_number"),
     CONTACT_ID("contact_id"),
     PURCHASEORDER_ID("purchaseorder_id"),

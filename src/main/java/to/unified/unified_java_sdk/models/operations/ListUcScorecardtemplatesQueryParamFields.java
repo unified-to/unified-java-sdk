@@ -17,7 +17,8 @@ public enum ListUcScorecardtemplatesQueryParamFields {
     IS_ACTIVE("is_active"),
     QUESTIONS("questions"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

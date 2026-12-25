@@ -37,3 +37,4 @@ CreateHrisAttendanceQueryParamFields value = CreateHrisAttendanceQueryParamField
 | `APPROVED_AT`          | approved_at            |
 | `METADATA`             | metadata               |
 | `RAW`                  | raw                    |
+| `MAPPED`               | mapped                 |

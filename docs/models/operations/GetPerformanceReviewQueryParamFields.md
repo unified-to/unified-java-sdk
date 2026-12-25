@@ -32,3 +32,4 @@ GetPerformanceReviewQueryParamFields value = GetPerformanceReviewQueryParamField
 | `COMPLETED_AT`        | completed_at          |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

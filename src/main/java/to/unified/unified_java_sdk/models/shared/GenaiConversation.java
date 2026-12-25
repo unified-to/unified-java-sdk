@@ -40,6 +40,13 @@ public class GenaiConversation {
     private String id;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private GenaiConversationMapped mapped;
+
+    /**
      * The prompts and responses, oldest first. Tool calls and their results are left out.
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -89,6 +96,7 @@ public class GenaiConversation {
             @JsonProperty("agent_id") @Nullable String agentId,
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable GenaiConversationMapped mapped,
             @JsonProperty("messages") @Nullable List<GenaiContent> messages,
             @JsonProperty("metadata") @Nullable List<GenaiMetadata> metadata,
             @JsonProperty("model_id") @Nullable String modelId,
@@ -99,6 +107,7 @@ public class GenaiConversation {
         this.agentId = agentId;
         this.createdAt = createdAt;
         this.id = id;
+        this.mapped = mapped;
         this.messages = messages;
         this.metadata = metadata;
         this.modelId = modelId;
@@ -112,7 +121,7 @@ public class GenaiConversation {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -131,6 +140,13 @@ public class GenaiConversation {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<GenaiConversationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -206,6 +222,15 @@ public class GenaiConversation {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public GenaiConversation withMapped(@Nullable GenaiConversationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * The prompts and responses, oldest first. Tool calls and their results are left out.
      */
     public GenaiConversation withMessages(@Nullable List<GenaiContent> messages) {
@@ -275,6 +300,7 @@ public class GenaiConversation {
             Utils.enhancedDeepEquals(this.agentId, other.agentId) &&
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.messages, other.messages) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.modelId, other.modelId) &&
@@ -288,9 +314,9 @@ public class GenaiConversation {
     public int hashCode() {
         return Utils.enhancedHash(
             agentId, createdAt, id,
-            messages, metadata, modelId,
-            name, raw, tokensUsed,
-            updatedAt);
+            mapped, messages, metadata,
+            modelId, name, raw,
+            tokensUsed, updatedAt);
     }
     
     @Override
@@ -299,6 +325,7 @@ public class GenaiConversation {
                 "agentId", agentId,
                 "createdAt", createdAt,
                 "id", id,
+                "mapped", mapped,
                 "messages", messages,
                 "metadata", metadata,
                 "modelId", modelId,
@@ -316,6 +343,8 @@ public class GenaiConversation {
         private OffsetDateTime createdAt;
 
         private String id;
+
+        private GenaiConversationMapped mapped;
 
         private List<GenaiContent> messages;
 
@@ -353,6 +382,14 @@ public class GenaiConversation {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable GenaiConversationMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -409,9 +446,9 @@ public class GenaiConversation {
         public GenaiConversation build() {
             return new GenaiConversation(
                 agentId, createdAt, id,
-                messages, metadata, modelId,
-                name, raw, tokensUsed,
-                updatedAt);
+                mapped, messages, metadata,
+                modelId, name, raw,
+                tokensUsed, updatedAt);
         }
 
     }

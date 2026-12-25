@@ -28,3 +28,4 @@ ListRepoPullrequestsQueryParamFields value = ListRepoPullrequestsQueryParamField
 | `COMMIT_IDS`       | commit_ids         |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

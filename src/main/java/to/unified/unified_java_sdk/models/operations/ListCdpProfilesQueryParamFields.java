@@ -28,7 +28,8 @@ public enum ListCdpProfilesQueryParamFields {
     IS_ANONYMOUS("is_anonymous"),
     CONSENT("consent"),
     SOURCE_ID("source_id"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

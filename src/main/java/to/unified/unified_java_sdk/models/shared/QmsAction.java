@@ -80,6 +80,13 @@ public class QmsAction {
     @JsonProperty("lifecycle_state")
     private String lifecycleState;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private QmsActionMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -177,6 +184,7 @@ public class QmsAction {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("issue_ids") @Nullable List<String> issueIds,
             @JsonProperty("lifecycle_state") @Nullable String lifecycleState,
+            @JsonProperty("mapped") @Nullable QmsActionMapped mapped,
             @JsonProperty("metadata") @Nullable List<QmsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("number") @Nullable String number,
@@ -200,6 +208,7 @@ public class QmsAction {
         this.id = id;
         this.issueIds = issueIds;
         this.lifecycleState = lifecycleState;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.number = number;
@@ -224,7 +233,7 @@ public class QmsAction {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     public Optional<List<QmsAffectedItem>> affectedItems() {
@@ -279,6 +288,13 @@ public class QmsAction {
      */
     public Optional<String> lifecycleState() {
         return Optional.ofNullable(this.lifecycleState);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<QmsActionMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<QmsMetadata>> metadata() {
@@ -438,6 +454,15 @@ public class QmsAction {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public QmsAction withMapped(@Nullable QmsActionMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public QmsAction withMetadata(@Nullable List<QmsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -565,6 +590,7 @@ public class QmsAction {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.issueIds, other.issueIds) &&
             Utils.enhancedDeepEquals(this.lifecycleState, other.lifecycleState) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.number, other.number) &&
@@ -587,11 +613,11 @@ public class QmsAction {
             affectedItems, closedAt, createdAt,
             description, dueAt, fileIds,
             id, issueIds, lifecycleState,
-            metadata, name, number,
-            originalType, priority, raw,
-            rootCause, status, supplierName,
-            type, updatedAt, url,
-            userId, verifiedAt);
+            mapped, metadata, name,
+            number, originalType, priority,
+            raw, rootCause, status,
+            supplierName, type, updatedAt,
+            url, userId, verifiedAt);
     }
     
     @Override
@@ -606,6 +632,7 @@ public class QmsAction {
                 "id", id,
                 "issueIds", issueIds,
                 "lifecycleState", lifecycleState,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "number", number,
@@ -642,6 +669,8 @@ public class QmsAction {
         private List<String> issueIds;
 
         private String lifecycleState;
+
+        private QmsActionMapped mapped;
 
         private List<QmsMetadata> metadata;
 
@@ -735,6 +764,14 @@ public class QmsAction {
          */
         public Builder lifecycleState(@Nullable String lifecycleState) {
             this.lifecycleState = lifecycleState;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable QmsActionMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -837,11 +874,11 @@ public class QmsAction {
                 affectedItems, closedAt, createdAt,
                 description, dueAt, fileIds,
                 id, issueIds, lifecycleState,
-                metadata, name, number,
-                originalType, priority, raw,
-                rootCause, status, supplierName,
-                type, updatedAt, url,
-                userId, verifiedAt);
+                mapped, metadata, name,
+                number, originalType, priority,
+                raw, rootCause, status,
+                supplierName, type, updatedAt,
+                url, userId, verifiedAt);
         }
 
     }

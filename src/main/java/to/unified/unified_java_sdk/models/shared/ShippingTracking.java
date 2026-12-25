@@ -75,6 +75,13 @@ public class ShippingTracking {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private ShippingTrackingMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -132,6 +139,7 @@ public class ShippingTracking {
             @JsonProperty("estimated_delivery") @Nullable OffsetDateTime estimatedDelivery,
             @JsonProperty("events") @Nullable List<ShippingTrackingEvent> events,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable ShippingTrackingMapped mapped,
             @JsonProperty("metadata") @Nullable List<ShippingMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("shipment_id") @Nullable String shipmentId,
@@ -147,6 +155,7 @@ public class ShippingTracking {
         this.estimatedDelivery = estimatedDelivery;
         this.events = events;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.shipmentId = shipmentId;
@@ -161,7 +170,8 @@ public class ShippingTracking {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -218,6 +228,13 @@ public class ShippingTracking {
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<ShippingTrackingMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<ShippingMetadata>> metadata() {
@@ -343,6 +360,15 @@ public class ShippingTracking {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public ShippingTracking withMapped(@Nullable ShippingTrackingMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public ShippingTracking withMetadata(@Nullable List<ShippingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -421,6 +447,7 @@ public class ShippingTracking {
             Utils.enhancedDeepEquals(this.estimatedDelivery, other.estimatedDelivery) &&
             Utils.enhancedDeepEquals(this.events, other.events) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.shipmentId, other.shipmentId) &&
@@ -435,9 +462,10 @@ public class ShippingTracking {
         return Utils.enhancedHash(
             actualDeliveryAt, carrierId, carrierStatusCode,
             carrierStatusDescription, createdAt, estimatedDelivery,
-            events, id, metadata,
-            raw, shipmentId, status,
-            statusDescription, trackingNumber, updatedAt);
+            events, id, mapped,
+            metadata, raw, shipmentId,
+            status, statusDescription, trackingNumber,
+            updatedAt);
     }
     
     @Override
@@ -451,6 +479,7 @@ public class ShippingTracking {
                 "estimatedDelivery", estimatedDelivery,
                 "events", events,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "shipmentId", shipmentId,
@@ -478,6 +507,8 @@ public class ShippingTracking {
         private List<ShippingTrackingEvent> events;
 
         private String id;
+
+        private ShippingTrackingMapped mapped;
 
         private List<ShippingMetadata> metadata;
 
@@ -561,6 +592,14 @@ public class ShippingTracking {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable ShippingTrackingMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<ShippingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -618,9 +657,10 @@ public class ShippingTracking {
             return new ShippingTracking(
                 actualDeliveryAt, carrierId, carrierStatusCode,
                 carrierStatusDescription, createdAt, estimatedDelivery,
-                events, id, metadata,
-                raw, shipmentId, status,
-                statusDescription, trackingNumber, updatedAt);
+                events, id, mapped,
+                metadata, raw, shipmentId,
+                status, statusDescription, trackingNumber,
+                updatedAt);
         }
 
     }

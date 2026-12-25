@@ -28,3 +28,4 @@ ListUcFaxesQueryParamFields value = ListUcFaxesQueryParamFields.ID;
 | `ERROR_MESSAGE`  | error_message    |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

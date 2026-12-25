@@ -33,7 +33,8 @@ public enum GetCommerceReviewQueryParamFields {
     COMMENTS("comments"),
     METADATA("metadata"),
     URL("url"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -76,6 +76,13 @@ public class AccountingAccount {
     @JsonProperty("is_payable")
     private Boolean isPayable;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private Mapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -143,6 +150,7 @@ public class AccountingAccount {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_payable") @Nullable Boolean isPayable,
+            @JsonProperty("mapped") @Nullable Mapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -159,6 +167,7 @@ public class AccountingAccount {
         this.description = description;
         this.id = id;
         this.isPayable = isPayable;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.organizationId = organizationId;
@@ -176,7 +185,7 @@ public class AccountingAccount {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -228,6 +237,13 @@ public class AccountingAccount {
      */
     public Optional<Boolean> isPayable() {
         return Optional.ofNullable(this.isPayable);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<Mapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -355,6 +371,15 @@ public class AccountingAccount {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingAccount withMapped(@Nullable Mapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingAccount withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -445,6 +470,7 @@ public class AccountingAccount {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isPayable, other.isPayable) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -461,10 +487,10 @@ public class AccountingAccount {
         return Utils.enhancedHash(
             balance, createdAt, currency,
             customerDefinedCode, description, id,
-            isPayable, metadata, name,
-            organizationId, parentId, raw,
-            status, taxonomy, type,
-            updatedAt);
+            isPayable, mapped, metadata,
+            name, organizationId, parentId,
+            raw, status, taxonomy,
+            type, updatedAt);
     }
     
     @Override
@@ -477,6 +503,7 @@ public class AccountingAccount {
                 "description", description,
                 "id", id,
                 "isPayable", isPayable,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "organizationId", organizationId,
@@ -504,6 +531,8 @@ public class AccountingAccount {
         private String id;
 
         private Boolean isPayable;
+
+        private Mapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -585,6 +614,14 @@ public class AccountingAccount {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable Mapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -653,10 +690,10 @@ public class AccountingAccount {
             return new AccountingAccount(
                 balance, createdAt, currency,
                 customerDefinedCode, description, id,
-                isPayable, metadata, name,
-                organizationId, parentId, raw,
-                status, taxonomy, type,
-                updatedAt);
+                isPayable, mapped, metadata,
+                name, organizationId, parentId,
+                raw, status, taxonomy,
+                type, updatedAt);
         }
 
     }

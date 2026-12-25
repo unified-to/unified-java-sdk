@@ -70,6 +70,13 @@ public class HealthcareCoverage {
     private List<HealthcareIdentifier> identifiers;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private HealthcareCoverageMapped mapped;
+
+    /**
      * Member/subscriber number on the insurance card
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -162,6 +169,7 @@ public class HealthcareCoverage {
             @JsonProperty("group_name") @Nullable String groupName,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("identifiers") @Nullable List<HealthcareIdentifier> identifiers,
+            @JsonProperty("mapped") @Nullable HealthcareCoverageMapped mapped,
             @JsonProperty("member_identifier") @Nullable String memberIdentifier,
             @JsonProperty("metadata") @Nullable List<HealthcareMetadata> metadata,
             @JsonProperty("patient_id") @Nullable String patientId,
@@ -181,6 +189,7 @@ public class HealthcareCoverage {
         this.groupName = groupName;
         this.id = id;
         this.identifiers = identifiers;
+        this.mapped = mapped;
         this.memberIdentifier = memberIdentifier;
         this.metadata = metadata;
         this.patientId = patientId;
@@ -202,7 +211,7 @@ public class HealthcareCoverage {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -252,6 +261,13 @@ public class HealthcareCoverage {
      */
     public Optional<List<HealthcareIdentifier>> identifiers() {
         return Optional.ofNullable(this.identifiers);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<HealthcareCoverageMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -407,6 +423,15 @@ public class HealthcareCoverage {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public HealthcareCoverage withMapped(@Nullable HealthcareCoverageMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Member/subscriber number on the insurance card
      */
     public HealthcareCoverage withMemberIdentifier(@Nullable String memberIdentifier) {
@@ -531,6 +556,7 @@ public class HealthcareCoverage {
             Utils.enhancedDeepEquals(this.groupName, other.groupName) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.identifiers, other.identifiers) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.memberIdentifier, other.memberIdentifier) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.patientId, other.patientId) &&
@@ -550,11 +576,11 @@ public class HealthcareCoverage {
         return Utils.enhancedHash(
             codes, createdAt, endAt,
             groupIdentifier, groupName, id,
-            identifiers, memberIdentifier, metadata,
-            patientId, payerName, planName,
-            priority, raw, relationship,
-            startAt, status, subscriberName,
-            updatedAt);
+            identifiers, mapped, memberIdentifier,
+            metadata, patientId, payerName,
+            planName, priority, raw,
+            relationship, startAt, status,
+            subscriberName, updatedAt);
     }
     
     @Override
@@ -567,6 +593,7 @@ public class HealthcareCoverage {
                 "groupName", groupName,
                 "id", id,
                 "identifiers", identifiers,
+                "mapped", mapped,
                 "memberIdentifier", memberIdentifier,
                 "metadata", metadata,
                 "patientId", patientId,
@@ -597,6 +624,8 @@ public class HealthcareCoverage {
         private String id;
 
         private List<HealthcareIdentifier> identifiers;
+
+        private HealthcareCoverageMapped mapped;
 
         private String memberIdentifier;
 
@@ -679,6 +708,14 @@ public class HealthcareCoverage {
          */
         public Builder identifiers(@Nullable List<HealthcareIdentifier> identifiers) {
             this.identifiers = identifiers;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable HealthcareCoverageMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -782,11 +819,11 @@ public class HealthcareCoverage {
             return new HealthcareCoverage(
                 codes, createdAt, endAt,
                 groupIdentifier, groupName, id,
-                identifiers, memberIdentifier, metadata,
-                patientId, payerName, planName,
-                priority, raw, relationship,
-                startAt, status, subscriberName,
-                updatedAt);
+                identifiers, mapped, memberIdentifier,
+                metadata, patientId, payerName,
+                planName, priority, raw,
+                relationship, startAt, status,
+                subscriberName, updatedAt);
         }
 
     }

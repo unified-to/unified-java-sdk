@@ -121,6 +121,13 @@ public class AccountingCreditmemo {
     @JsonProperty("lineitems")
     private List<AccountingLineitem> lineitems;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AccountingCreditmemoMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -252,6 +259,7 @@ public class AccountingCreditmemo {
             @JsonProperty("invoice_id") @Nullable String invoiceId,
             @JsonProperty("issued_at") @Nullable OffsetDateTime issuedAt,
             @JsonProperty("lineitems") @Nullable List<AccountingLineitem> lineitems,
+            @JsonProperty("mapped") @Nullable AccountingCreditmemoMapped mapped,
             @JsonProperty("metadata") @Nullable List<AccountingMetadata> metadata,
             @JsonProperty("notes") @Nullable String notes,
             @JsonProperty("organization_id") @Nullable String organizationId,
@@ -287,6 +295,7 @@ public class AccountingCreditmemo {
         this.invoiceId = invoiceId;
         this.issuedAt = issuedAt;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.notes = notes;
         this.organizationId = organizationId;
@@ -320,7 +329,7 @@ public class AccountingCreditmemo {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -414,6 +423,13 @@ public class AccountingCreditmemo {
 
     public Optional<List<AccountingLineitem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AccountingCreditmemoMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AccountingMetadata>> metadata() {
@@ -648,6 +664,15 @@ public class AccountingCreditmemo {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AccountingCreditmemo withMapped(@Nullable AccountingCreditmemoMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AccountingCreditmemo withMetadata(@Nullable List<AccountingMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -814,6 +839,7 @@ public class AccountingCreditmemo {
             Utils.enhancedDeepEquals(this.invoiceId, other.invoiceId) &&
             Utils.enhancedDeepEquals(this.issuedAt, other.issuedAt) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
             Utils.enhancedDeepEquals(this.organizationId, other.organizationId) &&
@@ -843,13 +869,13 @@ public class AccountingCreditmemo {
             createdAt, creditmemoNumber, currency,
             deliveredAt, discountAmount, dueAt,
             id, invoiceId, issuedAt,
-            lineitems, metadata, notes,
-            organizationId, paidAmount, paidAt,
-            paymentCollectionMethod, postedAt, raw,
-            refundAmount, refundReason, refundedAt,
-            send, serviceEndAt, serviceStartAt,
-            status, taxAmount, totalAmount,
-            updatedAt, url);
+            lineitems, mapped, metadata,
+            notes, organizationId, paidAmount,
+            paidAt, paymentCollectionMethod, postedAt,
+            raw, refundAmount, refundReason,
+            refundedAt, send, serviceEndAt,
+            serviceStartAt, status, taxAmount,
+            totalAmount, updatedAt, url);
     }
     
     @Override
@@ -871,6 +897,7 @@ public class AccountingCreditmemo {
                 "invoiceId", invoiceId,
                 "issuedAt", issuedAt,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "metadata", metadata,
                 "notes", notes,
                 "organizationId", organizationId,
@@ -926,6 +953,8 @@ public class AccountingCreditmemo {
         private OffsetDateTime issuedAt;
 
         private List<AccountingLineitem> lineitems;
+
+        private AccountingCreditmemoMapped mapped;
 
         private List<AccountingMetadata> metadata;
 
@@ -1078,6 +1107,14 @@ public class AccountingCreditmemo {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AccountingCreditmemoMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AccountingMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1206,13 +1243,13 @@ public class AccountingCreditmemo {
                 createdAt, creditmemoNumber, currency,
                 deliveredAt, discountAmount, dueAt,
                 id, invoiceId, issuedAt,
-                lineitems, metadata, notes,
-                organizationId, paidAmount, paidAt,
-                paymentCollectionMethod, postedAt, raw,
-                refundAmount, refundReason, refundedAt,
-                send, serviceEndAt, serviceStartAt,
-                status, taxAmount, totalAmount,
-                updatedAt, url);
+                lineitems, mapped, metadata,
+                notes, organizationId, paidAmount,
+                paidAt, paymentCollectionMethod, postedAt,
+                raw, refundAmount, refundReason,
+                refundedAt, send, serviceEndAt,
+                serviceStartAt, status, taxAmount,
+                totalAmount, updatedAt, url);
         }
 
     }

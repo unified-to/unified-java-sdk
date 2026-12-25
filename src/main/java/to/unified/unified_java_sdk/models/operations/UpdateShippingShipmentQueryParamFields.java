@@ -49,7 +49,8 @@ public enum UpdateShippingShipmentQueryParamFields {
     TRACKING_URL("tracking_url"),
     LINEITEMS("lineitems"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

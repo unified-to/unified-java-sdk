@@ -30,3 +30,4 @@ ListAccountingPurchaseordersQueryParamFields value = ListAccountingPurchaseorder
 | `METADATA`         | metadata           |
 | `ATTACHMENTS`      | attachments        |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

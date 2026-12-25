@@ -30,3 +30,4 @@ PatchComputeDeploymentQueryParamFields value = PatchComputeDeploymentQueryParamF
 | `ERROR`             | error               |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

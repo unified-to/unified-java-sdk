@@ -39,3 +39,4 @@ UpdateVerificationRequestQueryParamFields value = UpdateVerificationRequestQuery
 | `RESPONSE_SOURCE`             | response_source               |
 | `METADATA`                    | metadata                      |
 | `RAW`                         | raw                           |
+| `MAPPED`                      | mapped                        |

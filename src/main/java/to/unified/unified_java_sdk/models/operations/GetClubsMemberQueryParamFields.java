@@ -21,6 +21,7 @@ public enum GetClubsMemberQueryParamFields {
     MEMBERSHIP_STATUS("membership_status"),
     METADATA("metadata"),
     RAW("raw"),
+    MAPPED("mapped"),
     EMAILS("emails"),
     TELEPHONES("telephones"),
     ADDRESS("address"),

@@ -39,3 +39,4 @@ GetVerificationRequestQueryParamFields value = GetVerificationRequestQueryParamF
 | `RESPONSE_SOURCE`             | response_source               |
 | `METADATA`                    | metadata                      |
 | `RAW`                         | raw                           |
+| `MAPPED`                      | mapped                        |

@@ -35,3 +35,4 @@ CreatePaymentSubscriptionQueryParamFields value = CreatePaymentSubscriptionQuery
 | `LINEITEMS`               | lineitems                 |
 | `METADATA`                | metadata                  |
 | `RAW`                     | raw                       |
+| `MAPPED`                  | mapped                    |

@@ -21,3 +21,4 @@ ListTaskChangesQueryParamFields value = ListTaskChangesQueryParamFields.ID;
 | `ITEMS`      | items        |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

@@ -25,3 +25,4 @@ UpdateAffiliatePartnerQueryParamFields value = UpdateAffiliatePartnerQueryParamF
 | `METRICS`          | metrics            |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

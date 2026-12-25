@@ -77,6 +77,13 @@ public class SocialPost {
     private String language;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private SocialPostMapped mapped;
+
+    /**
      * Media assets attached to the post
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -189,6 +196,7 @@ public class SocialPost {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_ai_generated") @Nullable Boolean isAiGenerated,
             @JsonProperty("language") @Nullable String language,
+            @JsonProperty("mapped") @Nullable SocialPostMapped mapped,
             @JsonProperty("media") @Nullable List<SocialMedia> media,
             @JsonProperty("metadata") @Nullable List<SocialMetadata> metadata,
             @JsonProperty("metrics") @Nullable PropertySocialPostMetrics metrics,
@@ -212,6 +220,7 @@ public class SocialPost {
         this.id = id;
         this.isAiGenerated = isAiGenerated;
         this.language = language;
+        this.mapped = mapped;
         this.media = media;
         this.metadata = metadata;
         this.metrics = metrics;
@@ -237,7 +246,7 @@ public class SocialPost {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -294,6 +303,13 @@ public class SocialPost {
      */
     public Optional<String> language() {
         return Optional.ofNullable(this.language);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<SocialPostMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -476,6 +492,15 @@ public class SocialPost {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public SocialPost withMapped(@Nullable SocialPostMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * Media assets attached to the post
      */
     public SocialPost withMedia(@Nullable List<SocialMedia> media) {
@@ -625,6 +650,7 @@ public class SocialPost {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isAiGenerated, other.isAiGenerated) &&
             Utils.enhancedDeepEquals(this.language, other.language) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.media, other.media) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.metrics, other.metrics) &&
@@ -647,12 +673,12 @@ public class SocialPost {
         return Utils.enhancedHash(
             body, callToAction, createdAt,
             errorMessage, firstComment, id,
-            isAiGenerated, language, media,
-            metadata, metrics, parentId,
-            platform, profileId, publishedAt,
-            raw, scheduledAt, status,
-            title, type, updatedAt,
-            url, visibility);
+            isAiGenerated, language, mapped,
+            media, metadata, metrics,
+            parentId, platform, profileId,
+            publishedAt, raw, scheduledAt,
+            status, title, type,
+            updatedAt, url, visibility);
     }
     
     @Override
@@ -666,6 +692,7 @@ public class SocialPost {
                 "id", id,
                 "isAiGenerated", isAiGenerated,
                 "language", language,
+                "mapped", mapped,
                 "media", media,
                 "metadata", metadata,
                 "metrics", metrics,
@@ -701,6 +728,8 @@ public class SocialPost {
         private Boolean isAiGenerated;
 
         private String language;
+
+        private SocialPostMapped mapped;
 
         private List<SocialMedia> media;
 
@@ -797,6 +826,14 @@ public class SocialPost {
          */
         public Builder language(@Nullable String language) {
             this.language = language;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable SocialPostMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -921,12 +958,12 @@ public class SocialPost {
             return new SocialPost(
                 body, callToAction, createdAt,
                 errorMessage, firstComment, id,
-                isAiGenerated, language, media,
-                metadata, metrics, parentId,
-                platform, profileId, publishedAt,
-                raw, scheduledAt, status,
-                title, type, updatedAt,
-                url, visibility);
+                isAiGenerated, language, mapped,
+                media, metadata, metrics,
+                parentId, platform, profileId,
+                publishedAt, raw, scheduledAt,
+                status, title, type,
+                updatedAt, url, visibility);
         }
 
     }

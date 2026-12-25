@@ -52,6 +52,13 @@ public class MessagingChannel {
     @JsonProperty("is_private")
     private Boolean isPrivate;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private MessagingChannelMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("members")
@@ -97,6 +104,7 @@ public class MessagingChannel {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
             @JsonProperty("is_private") @Nullable Boolean isPrivate,
+            @JsonProperty("mapped") @Nullable MessagingChannelMapped mapped,
             @JsonProperty("members") @Nullable List<MessagingMember> members,
             @JsonProperty("metadata") @Nullable List<MessagingMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
@@ -110,6 +118,7 @@ public class MessagingChannel {
         this.id = id;
         this.isActive = isActive;
         this.isPrivate = isPrivate;
+        this.mapped = mapped;
         this.members = members;
         this.metadata = metadata;
         this.name = name;
@@ -124,7 +133,7 @@ public class MessagingChannel {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -152,6 +161,13 @@ public class MessagingChannel {
 
     public Optional<Boolean> isPrivate() {
         return Optional.ofNullable(this.isPrivate);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<MessagingChannelMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<MessagingMember>> members() {
@@ -229,6 +245,15 @@ public class MessagingChannel {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public MessagingChannel withMapped(@Nullable MessagingChannelMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public MessagingChannel withMembers(@Nullable List<MessagingMember> members) {
         this.members = members;
         return this;
@@ -290,6 +315,7 @@ public class MessagingChannel {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
             Utils.enhancedDeepEquals(this.isPrivate, other.isPrivate) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.members, other.members) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
@@ -304,9 +330,9 @@ public class MessagingChannel {
         return Utils.enhancedHash(
             createdAt, description, hasSubchannels,
             id, isActive, isPrivate,
-            members, metadata, name,
-            parentId, raw, updatedAt,
-            webUrl);
+            mapped, members, metadata,
+            name, parentId, raw,
+            updatedAt, webUrl);
     }
     
     @Override
@@ -318,6 +344,7 @@ public class MessagingChannel {
                 "id", id,
                 "isActive", isActive,
                 "isPrivate", isPrivate,
+                "mapped", mapped,
                 "members", members,
                 "metadata", metadata,
                 "name", name,
@@ -341,6 +368,8 @@ public class MessagingChannel {
         private Boolean isActive;
 
         private Boolean isPrivate;
+
+        private MessagingChannelMapped mapped;
 
         private List<MessagingMember> members;
 
@@ -393,6 +422,14 @@ public class MessagingChannel {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable MessagingChannelMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder members(@Nullable List<MessagingMember> members) {
             this.members = members;
             return this;
@@ -435,9 +472,9 @@ public class MessagingChannel {
             return new MessagingChannel(
                 createdAt, description, hasSubchannels,
                 id, isActive, isPrivate,
-                members, metadata, name,
-                parentId, raw, updatedAt,
-                webUrl);
+                mapped, members, metadata,
+                name, parentId, raw,
+                updatedAt, webUrl);
         }
 
     }

@@ -47,6 +47,13 @@ public class PerformanceFeedback {
     @JsonProperty("is_visible")
     private Boolean isVisible;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PerformanceFeedbackMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("message")
@@ -95,6 +102,7 @@ public class PerformanceFeedback {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_visible") @Nullable Boolean isVisible,
+            @JsonProperty("mapped") @Nullable PerformanceFeedbackMapped mapped,
             @JsonProperty("message") @Nullable String message,
             @JsonProperty("metadata") @Nullable List<PerformanceMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -106,6 +114,7 @@ public class PerformanceFeedback {
         this.createdAt = createdAt;
         this.id = id;
         this.isVisible = isVisible;
+        this.mapped = mapped;
         this.message = message;
         this.metadata = metadata;
         this.raw = raw;
@@ -121,7 +130,7 @@ public class PerformanceFeedback {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, userId);
+            null, null, userId);
     }
 
     /**
@@ -147,6 +156,13 @@ public class PerformanceFeedback {
      */
     public Optional<Boolean> isVisible() {
         return Optional.ofNullable(this.isVisible);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PerformanceFeedbackMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<String> message() {
@@ -227,6 +243,15 @@ public class PerformanceFeedback {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PerformanceFeedback withMapped(@Nullable PerformanceFeedbackMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PerformanceFeedback withMessage(@Nullable String message) {
         this.message = message;
         return this;
@@ -295,6 +320,7 @@ public class PerformanceFeedback {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isVisible, other.isVisible) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.message, other.message) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -308,9 +334,9 @@ public class PerformanceFeedback {
     public int hashCode() {
         return Utils.enhancedHash(
             authorUserId, createdAt, id,
-            isVisible, message, metadata,
-            raw, tags, type,
-            updatedAt, userId);
+            isVisible, mapped, message,
+            metadata, raw, tags,
+            type, updatedAt, userId);
     }
     
     @Override
@@ -320,6 +346,7 @@ public class PerformanceFeedback {
                 "createdAt", createdAt,
                 "id", id,
                 "isVisible", isVisible,
+                "mapped", mapped,
                 "message", message,
                 "metadata", metadata,
                 "raw", raw,
@@ -339,6 +366,8 @@ public class PerformanceFeedback {
         private String id;
 
         private Boolean isVisible;
+
+        private PerformanceFeedbackMapped mapped;
 
         private String message;
 
@@ -384,6 +413,14 @@ public class PerformanceFeedback {
          */
         public Builder isVisible(@Nullable Boolean isVisible) {
             this.isVisible = isVisible;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PerformanceFeedbackMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -437,9 +474,9 @@ public class PerformanceFeedback {
         public PerformanceFeedback build() {
             return new PerformanceFeedback(
                 authorUserId, createdAt, id,
-                isVisible, message, metadata,
-                raw, tags, type,
-                updatedAt, userId);
+                isVisible, mapped, message,
+                metadata, raw, tags,
+                type, updatedAt, userId);
         }
 
     }

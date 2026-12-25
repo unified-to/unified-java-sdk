@@ -46,3 +46,4 @@ ListDmsVehiclesalesQueryParamFields value = ListDmsVehiclesalesQueryParamFields.
 | `NOTES`                    | notes                      |
 | `METADATA`                 | metadata                   |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

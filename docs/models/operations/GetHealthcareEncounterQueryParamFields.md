@@ -28,3 +28,4 @@ GetHealthcareEncounterQueryParamFields value = GetHealthcareEncounterQueryParamF
 | `END_AT`           | end_at             |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

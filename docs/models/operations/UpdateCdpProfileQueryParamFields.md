@@ -33,3 +33,4 @@ UpdateCdpProfileQueryParamFields value = UpdateCdpProfileQueryParamFields.ID;
 | `CONSENT`      | consent        |
 | `SOURCE_ID`    | source_id      |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

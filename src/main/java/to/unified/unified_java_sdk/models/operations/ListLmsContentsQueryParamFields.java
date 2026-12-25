@@ -33,7 +33,8 @@ public enum ListLmsContentsQueryParamFields {
     INSTRUCTORS("instructors"),
     PUBLISHED_AT("published_at"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

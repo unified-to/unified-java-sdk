@@ -33,3 +33,4 @@ GetAccountingBankfeedtransactionQueryParamFields value = GetAccountingBankfeedtr
 | `CATEGORY_IDS`       | category_ids         |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

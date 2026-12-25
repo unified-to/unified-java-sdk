@@ -50,6 +50,13 @@ public class PerformanceCycle {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PerformanceCycleMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -98,6 +105,7 @@ public class PerformanceCycle {
             @JsonProperty("due_at") @Nullable OffsetDateTime dueAt,
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable PerformanceCycleMapped mapped,
             @JsonProperty("metadata") @Nullable List<PerformanceMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -110,6 +118,7 @@ public class PerformanceCycle {
         this.dueAt = dueAt;
         this.endAt = endAt;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -123,7 +132,8 @@ public class PerformanceCycle {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -153,6 +163,13 @@ public class PerformanceCycle {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PerformanceCycleMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<PerformanceMetadata>> metadata() {
@@ -236,6 +253,15 @@ public class PerformanceCycle {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PerformanceCycle withMapped(@Nullable PerformanceCycleMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PerformanceCycle withMetadata(@Nullable List<PerformanceMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -302,6 +328,7 @@ public class PerformanceCycle {
             Utils.enhancedDeepEquals(this.dueAt, other.dueAt) &&
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -315,9 +342,10 @@ public class PerformanceCycle {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, description, dueAt,
-            endAt, id, metadata,
-            name, raw, startAt,
-            status, type, updatedAt);
+            endAt, id, mapped,
+            metadata, name, raw,
+            startAt, status, type,
+            updatedAt);
     }
     
     @Override
@@ -328,6 +356,7 @@ public class PerformanceCycle {
                 "dueAt", dueAt,
                 "endAt", endAt,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -349,6 +378,8 @@ public class PerformanceCycle {
         private OffsetDateTime endAt;
 
         private String id;
+
+        private PerformanceCycleMapped mapped;
 
         private List<PerformanceMetadata> metadata;
 
@@ -402,6 +433,14 @@ public class PerformanceCycle {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PerformanceCycleMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<PerformanceMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -449,9 +488,10 @@ public class PerformanceCycle {
         public PerformanceCycle build() {
             return new PerformanceCycle(
                 createdAt, description, dueAt,
-                endAt, id, metadata,
-                name, raw, startAt,
-                status, type, updatedAt);
+                endAt, id, mapped,
+                metadata, name, raw,
+                startAt, status, type,
+                updatedAt);
         }
 
     }

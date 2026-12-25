@@ -21,7 +21,8 @@ public enum ListCdpActivationsQueryParamFields {
     LAST_RUN_AT("last_run_at"),
     IS_ENABLED("is_enabled"),
     METADATA("metadata"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

@@ -128,6 +128,13 @@ public class AtsCandidate {
     @JsonProperty("link_urls")
     private List<String> linkUrls;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AtsCandidateMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -230,6 +237,7 @@ public class AtsCandidate {
             @JsonProperty("job_ids") @Nullable List<String> jobIds,
             @JsonProperty("last_name") @Nullable String lastName,
             @JsonProperty("link_urls") @Nullable List<String> linkUrls,
+            @JsonProperty("mapped") @Nullable AtsCandidateMapped mapped,
             @JsonProperty("metadata") @Nullable List<AtsMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("origin") @Nullable Origin origin,
@@ -262,6 +270,7 @@ public class AtsCandidate {
         this.jobIds = jobIds;
         this.lastName = lastName;
         this.linkUrls = linkUrls;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.origin = origin;
@@ -289,7 +298,7 @@ public class AtsCandidate {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -388,6 +397,13 @@ public class AtsCandidate {
      */
     public Optional<List<String>> linkUrls() {
         return Optional.ofNullable(this.linkUrls);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AtsCandidateMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AtsMetadata>> metadata() {
@@ -603,6 +619,15 @@ public class AtsCandidate {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AtsCandidate withMapped(@Nullable AtsCandidateMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AtsCandidate withMetadata(@Nullable List<AtsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -733,6 +758,7 @@ public class AtsCandidate {
             Utils.enhancedDeepEquals(this.jobIds, other.jobIds) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
             Utils.enhancedDeepEquals(this.linkUrls, other.linkUrls) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.origin, other.origin) &&
@@ -758,11 +784,11 @@ public class AtsCandidate {
             externalIdentifier, firstName, hasDoNotContact,
             id, imageUrl, isPrivate,
             jobIds, lastName, linkUrls,
-            metadata, name, origin,
-            raw, skills, sources,
-            summary, tags, telephones,
-            title, updatedAt, userId,
-            userIds, webUrl);
+            mapped, metadata, name,
+            origin, raw, skills,
+            sources, summary, tags,
+            telephones, title, updatedAt,
+            userId, userIds, webUrl);
     }
     
     @Override
@@ -786,6 +812,7 @@ public class AtsCandidate {
                 "jobIds", jobIds,
                 "lastName", lastName,
                 "linkUrls", linkUrls,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "origin", origin,
@@ -840,6 +867,8 @@ public class AtsCandidate {
         private String lastName;
 
         private List<String> linkUrls;
+
+        private AtsCandidateMapped mapped;
 
         private List<AtsMetadata> metadata;
 
@@ -989,6 +1018,14 @@ public class AtsCandidate {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AtsCandidateMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AtsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -1085,11 +1122,11 @@ public class AtsCandidate {
                 externalIdentifier, firstName, hasDoNotContact,
                 id, imageUrl, isPrivate,
                 jobIds, lastName, linkUrls,
-                metadata, name, origin,
-                raw, skills, sources,
-                summary, tags, telephones,
-                title, updatedAt, userId,
-                userIds, webUrl);
+                mapped, metadata, name,
+                origin, raw, skills,
+                sources, summary, tags,
+                telephones, title, updatedAt,
+                userId, userIds, webUrl);
         }
 
     }

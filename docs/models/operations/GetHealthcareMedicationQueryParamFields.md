@@ -33,3 +33,4 @@ GetHealthcareMedicationQueryParamFields value = GetHealthcareMedicationQueryPara
 | `DOSE_UNIT`       | dose_unit         |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

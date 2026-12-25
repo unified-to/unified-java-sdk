@@ -61,6 +61,13 @@ public class AtsScorecard {
     @JsonProperty("job_id")
     private String jobId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private AtsScorecardMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -98,6 +105,7 @@ public class AtsScorecard {
             @JsonProperty("interview_id") @Nullable String interviewId,
             @JsonProperty("interviewer_id") @Nullable String interviewerId,
             @JsonProperty("job_id") @Nullable String jobId,
+            @JsonProperty("mapped") @Nullable AtsScorecardMapped mapped,
             @JsonProperty("metadata") @Nullable List<AtsMetadata> metadata,
             @JsonProperty("questions") @Nullable List<AtsScorecardQuestion> questions,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -111,6 +119,7 @@ public class AtsScorecard {
         this.interviewId = interviewId;
         this.interviewerId = interviewerId;
         this.jobId = jobId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.questions = questions;
         this.raw = raw;
@@ -123,7 +132,7 @@ public class AtsScorecard {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<String> applicationId() {
@@ -159,6 +168,13 @@ public class AtsScorecard {
 
     public Optional<String> jobId() {
         return Optional.ofNullable(this.jobId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<AtsScorecardMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<AtsMetadata>> metadata() {
@@ -240,6 +256,15 @@ public class AtsScorecard {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public AtsScorecard withMapped(@Nullable AtsScorecardMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public AtsScorecard withMetadata(@Nullable List<AtsMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -291,6 +316,7 @@ public class AtsScorecard {
             Utils.enhancedDeepEquals(this.interviewId, other.interviewId) &&
             Utils.enhancedDeepEquals(this.interviewerId, other.interviewerId) &&
             Utils.enhancedDeepEquals(this.jobId, other.jobId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.questions, other.questions) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -303,9 +329,9 @@ public class AtsScorecard {
         return Utils.enhancedHash(
             applicationId, candidateId, comment,
             createdAt, id, interviewId,
-            interviewerId, jobId, metadata,
-            questions, raw, recommendation,
-            updatedAt);
+            interviewerId, jobId, mapped,
+            metadata, questions, raw,
+            recommendation, updatedAt);
     }
     
     @Override
@@ -319,6 +345,7 @@ public class AtsScorecard {
                 "interviewId", interviewId,
                 "interviewerId", interviewerId,
                 "jobId", jobId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "questions", questions,
                 "raw", raw,
@@ -344,6 +371,8 @@ public class AtsScorecard {
         private String interviewerId;
 
         private String jobId;
+
+        private AtsScorecardMapped mapped;
 
         private List<AtsMetadata> metadata;
 
@@ -402,6 +431,14 @@ public class AtsScorecard {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable AtsScorecardMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<AtsMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -434,9 +471,9 @@ public class AtsScorecard {
             return new AtsScorecard(
                 applicationId, candidateId, comment,
                 createdAt, id, interviewId,
-                interviewerId, jobId, metadata,
-                questions, raw, recommendation,
-                updatedAt);
+                interviewerId, jobId, mapped,
+                metadata, questions, raw,
+                recommendation, updatedAt);
         }
 
     }

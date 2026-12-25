@@ -17,7 +17,8 @@ public enum GetGenaiModelQueryParamFields {
     HAS_TEMPERATURE("has_temperature"),
     HAS_QUESTIONS("has_questions"),
     HAS_VISION("has_vision"),
-    RAW("raw");
+    RAW("raw"),
+    MAPPED("mapped");
 
     @JsonValue
     private final String value;

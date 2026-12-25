@@ -141,6 +141,13 @@ public class EnrichPerson {
     private String linkedinUrl;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private EnrichPersonMapped mapped;
+
+    /**
      * The name of the person
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -227,6 +234,7 @@ public class EnrichPerson {
             @JsonProperty("image_url") @Nullable String imageUrl,
             @JsonProperty("last_name") @Nullable String lastName,
             @JsonProperty("linkedin_url") @Nullable String linkedinUrl,
+            @JsonProperty("mapped") @Nullable EnrichPersonMapped mapped,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("telephones") @Nullable List<EnrichTelephone> telephones,
@@ -254,6 +262,7 @@ public class EnrichPerson {
         this.imageUrl = imageUrl;
         this.lastName = lastName;
         this.linkedinUrl = linkedinUrl;
+        this.mapped = mapped;
         this.name = name;
         this.raw = raw;
         this.telephones = telephones;
@@ -275,7 +284,8 @@ public class EnrichPerson {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -390,6 +400,13 @@ public class EnrichPerson {
      */
     public Optional<String> linkedinUrl() {
         return Optional.ofNullable(this.linkedinUrl);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<EnrichPersonMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -613,6 +630,15 @@ public class EnrichPerson {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public EnrichPerson withMapped(@Nullable EnrichPersonMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * The name of the person
      */
     public EnrichPerson withName(@Nullable String name) {
@@ -726,6 +752,7 @@ public class EnrichPerson {
             Utils.enhancedDeepEquals(this.imageUrl, other.imageUrl) &&
             Utils.enhancedDeepEquals(this.lastName, other.lastName) &&
             Utils.enhancedDeepEquals(this.linkedinUrl, other.linkedinUrl) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.telephones, other.telephones) &&
@@ -746,10 +773,11 @@ public class EnrichPerson {
             createdAt, emails, facebookUrl,
             firstName, gender, githubUrl,
             githubUsername, id, imageUrl,
-            lastName, linkedinUrl, name,
-            raw, telephones, timezone,
-            title, twitterHandle, twitterUrl,
-            updatedAt, utcOffset, workHistories);
+            lastName, linkedinUrl, mapped,
+            name, raw, telephones,
+            timezone, title, twitterHandle,
+            twitterUrl, updatedAt, utcOffset,
+            workHistories);
     }
     
     @Override
@@ -772,6 +800,7 @@ public class EnrichPerson {
                 "imageUrl", imageUrl,
                 "lastName", lastName,
                 "linkedinUrl", linkedinUrl,
+                "mapped", mapped,
                 "name", name,
                 "raw", raw,
                 "telephones", telephones,
@@ -820,6 +849,8 @@ public class EnrichPerson {
         private String lastName;
 
         private String linkedinUrl;
+
+        private EnrichPersonMapped mapped;
 
         private String name;
 
@@ -977,6 +1008,14 @@ public class EnrichPerson {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable EnrichPersonMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * The name of the person
          */
         public Builder name(@Nullable String name) {
@@ -1060,10 +1099,11 @@ public class EnrichPerson {
                 createdAt, emails, facebookUrl,
                 firstName, gender, githubUrl,
                 githubUsername, id, imageUrl,
-                lastName, linkedinUrl, name,
-                raw, telephones, timezone,
-                title, twitterHandle, twitterUrl,
-                updatedAt, utcOffset, workHistories);
+                lastName, linkedinUrl, mapped,
+                name, raw, telephones,
+                timezone, title, twitterHandle,
+                twitterUrl, updatedAt, utcOffset,
+                workHistories);
         }
 
     }

@@ -26,3 +26,4 @@ ListComputeVolumesQueryParamFields value = ListComputeVolumesQueryParamFields.ID
 | `INSTANCE_IDS`      | instance_ids        |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

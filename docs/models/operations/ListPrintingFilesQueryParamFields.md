@@ -27,3 +27,4 @@ ListPrintingFilesQueryParamFields value = ListPrintingFilesQueryParamFields.ID;
 | `STATUS`      | status        |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

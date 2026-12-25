@@ -25,3 +25,4 @@ UpdateLmsClassQueryParamFields value = UpdateLmsClassQueryParamFields.ID;
 | `STUDENTS`    | students      |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

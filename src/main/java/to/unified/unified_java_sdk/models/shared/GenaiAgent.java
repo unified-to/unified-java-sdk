@@ -49,6 +49,13 @@ public class GenaiAgent {
     private Boolean isActive;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private GenaiAgentMapped mapped;
+
+    /**
      * The model that the agent runs on.
      */
     @JsonInclude(Include.NON_ABSENT)
@@ -79,6 +86,7 @@ public class GenaiAgent {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("instructions") @Nullable String instructions,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable GenaiAgentMapped mapped,
             @JsonProperty("model_id") @Nullable String modelId,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -88,6 +96,7 @@ public class GenaiAgent {
         this.id = id;
         this.instructions = instructions;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.modelId = modelId;
         this.name = name;
         this.raw = raw;
@@ -97,7 +106,8 @@ public class GenaiAgent {
     public GenaiAgent() {
         this(null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -124,6 +134,13 @@ public class GenaiAgent {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<GenaiAgentMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     /**
@@ -190,6 +207,15 @@ public class GenaiAgent {
 
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public GenaiAgent withMapped(@Nullable GenaiAgentMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
+    /**
      * The model that the agent runs on.
      */
     public GenaiAgent withModelId(@Nullable String modelId) {
@@ -234,6 +260,7 @@ public class GenaiAgent {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.instructions, other.instructions) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.modelId, other.modelId) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -244,8 +271,9 @@ public class GenaiAgent {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, description, id,
-            instructions, isActive, modelId,
-            name, raw, updatedAt);
+            instructions, isActive, mapped,
+            modelId, name, raw,
+            updatedAt);
     }
     
     @Override
@@ -256,6 +284,7 @@ public class GenaiAgent {
                 "id", id,
                 "instructions", instructions,
                 "isActive", isActive,
+                "mapped", mapped,
                 "modelId", modelId,
                 "name", name,
                 "raw", raw,
@@ -274,6 +303,8 @@ public class GenaiAgent {
         private String instructions;
 
         private Boolean isActive;
+
+        private GenaiAgentMapped mapped;
 
         private String modelId;
 
@@ -319,6 +350,14 @@ public class GenaiAgent {
         }
 
         /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable GenaiAgentMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
+        /**
          * The model that the agent runs on.
          */
         public Builder modelId(@Nullable String modelId) {
@@ -347,8 +386,9 @@ public class GenaiAgent {
         public GenaiAgent build() {
             return new GenaiAgent(
                 createdAt, description, id,
-                instructions, isActive, modelId,
-                name, raw, updatedAt);
+                instructions, isActive, mapped,
+                modelId, name, raw,
+                updatedAt);
         }
 
     }

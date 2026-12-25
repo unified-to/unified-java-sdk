@@ -65,6 +65,13 @@ public class PaymentPayout {
     @JsonProperty("lineitems")
     private List<PaymentPayoutLineitem> lineitems;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private PaymentPayoutMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -113,6 +120,7 @@ public class PaymentPayout {
             @JsonProperty("fee_amount") @Nullable Double feeAmount,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("lineitems") @Nullable List<PaymentPayoutLineitem> lineitems,
+            @JsonProperty("mapped") @Nullable PaymentPayoutMapped mapped,
             @JsonProperty("metadata") @Nullable List<PaymentMetadata> metadata,
             @JsonProperty("net_amount") @Nullable Double netAmount,
             @JsonProperty("notes") @Nullable String notes,
@@ -127,6 +135,7 @@ public class PaymentPayout {
         this.feeAmount = feeAmount;
         this.id = id;
         this.lineitems = lineitems;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.netAmount = netAmount;
         this.notes = notes;
@@ -141,7 +150,7 @@ public class PaymentPayout {
             null, null, null,
             null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -185,6 +194,13 @@ public class PaymentPayout {
      */
     public Optional<List<PaymentPayoutLineitem>> lineitems() {
         return Optional.ofNullable(this.lineitems);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<PaymentPayoutMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<PaymentMetadata>> metadata() {
@@ -283,6 +299,15 @@ public class PaymentPayout {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public PaymentPayout withMapped(@Nullable PaymentPayoutMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public PaymentPayout withMetadata(@Nullable List<PaymentMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -348,6 +373,7 @@ public class PaymentPayout {
             Utils.enhancedDeepEquals(this.feeAmount, other.feeAmount) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.lineitems, other.lineitems) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.netAmount, other.netAmount) &&
             Utils.enhancedDeepEquals(this.notes, other.notes) &&
@@ -362,9 +388,9 @@ public class PaymentPayout {
         return Utils.enhancedHash(
             accountId, arrivalAt, createdAt,
             currency, feeAmount, id,
-            lineitems, metadata, netAmount,
-            notes, raw, status,
-            totalAmount, updatedAt);
+            lineitems, mapped, metadata,
+            netAmount, notes, raw,
+            status, totalAmount, updatedAt);
     }
     
     @Override
@@ -377,6 +403,7 @@ public class PaymentPayout {
                 "feeAmount", feeAmount,
                 "id", id,
                 "lineitems", lineitems,
+                "mapped", mapped,
                 "metadata", metadata,
                 "netAmount", netAmount,
                 "notes", notes,
@@ -402,6 +429,8 @@ public class PaymentPayout {
         private String id;
 
         private List<PaymentPayoutLineitem> lineitems;
+
+        private PaymentPayoutMapped mapped;
 
         private List<PaymentMetadata> metadata;
 
@@ -471,6 +500,14 @@ public class PaymentPayout {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable PaymentPayoutMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<PaymentMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -516,9 +553,9 @@ public class PaymentPayout {
             return new PaymentPayout(
                 accountId, arrivalAt, createdAt,
                 currency, feeAmount, id,
-                lineitems, metadata, netAmount,
-                notes, raw, status,
-                totalAmount, updatedAt);
+                lineitems, mapped, metadata,
+                netAmount, notes, raw,
+                status, totalAmount, updatedAt);
         }
 
     }

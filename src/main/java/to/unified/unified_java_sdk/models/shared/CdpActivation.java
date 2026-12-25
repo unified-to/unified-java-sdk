@@ -55,6 +55,13 @@ public class CdpActivation {
     @JsonProperty("last_run_at")
     private OffsetDateTime lastRunAt;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CdpActivationMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -116,6 +123,7 @@ public class CdpActivation {
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_enabled") @Nullable Boolean isEnabled,
             @JsonProperty("last_run_at") @Nullable OffsetDateTime lastRunAt,
+            @JsonProperty("mapped") @Nullable CdpActivationMapped mapped,
             @JsonProperty("metadata") @Nullable List<CdpMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -129,6 +137,7 @@ public class CdpActivation {
         this.id = id;
         this.isEnabled = isEnabled;
         this.lastRunAt = lastRunAt;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -144,7 +153,7 @@ public class CdpActivation {
             null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -180,6 +189,13 @@ public class CdpActivation {
      */
     public Optional<OffsetDateTime> lastRunAt() {
         return Optional.ofNullable(this.lastRunAt);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CdpActivationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CdpMetadata>> metadata() {
@@ -285,6 +301,15 @@ public class CdpActivation {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CdpActivation withMapped(@Nullable CdpActivationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CdpActivation withMetadata(@Nullable List<CdpMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -369,6 +394,7 @@ public class CdpActivation {
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isEnabled, other.isEnabled) &&
             Utils.enhancedDeepEquals(this.lastRunAt, other.lastRunAt) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -383,10 +409,10 @@ public class CdpActivation {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, destinationId, id,
-            isEnabled, lastRunAt, metadata,
-            name, raw, schedule,
-            segmentId, sourceId, status,
-            updatedAt);
+            isEnabled, lastRunAt, mapped,
+            metadata, name, raw,
+            schedule, segmentId, sourceId,
+            status, updatedAt);
     }
     
     @Override
@@ -397,6 +423,7 @@ public class CdpActivation {
                 "id", id,
                 "isEnabled", isEnabled,
                 "lastRunAt", lastRunAt,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -419,6 +446,8 @@ public class CdpActivation {
         private Boolean isEnabled;
 
         private OffsetDateTime lastRunAt;
+
+        private CdpActivationMapped mapped;
 
         private List<CdpMetadata> metadata;
 
@@ -477,6 +506,14 @@ public class CdpActivation {
          */
         public Builder lastRunAt(@Nullable OffsetDateTime lastRunAt) {
             this.lastRunAt = lastRunAt;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CdpActivationMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -544,10 +581,10 @@ public class CdpActivation {
         public CdpActivation build() {
             return new CdpActivation(
                 createdAt, destinationId, id,
-                isEnabled, lastRunAt, metadata,
-                name, raw, schedule,
-                segmentId, sourceId, status,
-                updatedAt);
+                isEnabled, lastRunAt, mapped,
+                metadata, name, raw,
+                schedule, segmentId, sourceId,
+                status, updatedAt);
         }
 
     }

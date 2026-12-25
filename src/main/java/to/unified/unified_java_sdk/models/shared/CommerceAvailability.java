@@ -41,6 +41,13 @@ public class CommerceAvailability {
     @JsonProperty("location_id")
     private String locationId;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CommerceAvailabilityMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -75,6 +82,7 @@ public class CommerceAvailability {
             @JsonProperty("end_at") @Nullable OffsetDateTime endAt,
             @JsonProperty("item_id") @Nullable String itemId,
             @JsonProperty("location_id") @Nullable String locationId,
+            @JsonProperty("mapped") @Nullable CommerceAvailabilityMapped mapped,
             @JsonProperty("metadata") @Nullable List<CommerceMetadata> metadata,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
             @JsonProperty("size") @Nullable Double size,
@@ -83,6 +91,7 @@ public class CommerceAvailability {
         this.endAt = endAt;
         this.itemId = itemId;
         this.locationId = locationId;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.raw = raw;
         this.size = size;
@@ -93,7 +102,7 @@ public class CommerceAvailability {
     public CommerceAvailability() {
         this(null, null, null,
             null, null, null,
-            null, null);
+            null, null, null);
     }
 
     /**
@@ -115,6 +124,13 @@ public class CommerceAvailability {
      */
     public Optional<String> locationId() {
         return Optional.ofNullable(this.locationId);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CommerceAvailabilityMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CommerceMetadata>> metadata() {
@@ -175,6 +191,15 @@ public class CommerceAvailability {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CommerceAvailability withMapped(@Nullable CommerceAvailabilityMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CommerceAvailability withMetadata(@Nullable List<CommerceMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -224,6 +249,7 @@ public class CommerceAvailability {
             Utils.enhancedDeepEquals(this.endAt, other.endAt) &&
             Utils.enhancedDeepEquals(this.itemId, other.itemId) &&
             Utils.enhancedDeepEquals(this.locationId, other.locationId) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
             Utils.enhancedDeepEquals(this.size, other.size) &&
@@ -235,8 +261,8 @@ public class CommerceAvailability {
     public int hashCode() {
         return Utils.enhancedHash(
             endAt, itemId, locationId,
-            metadata, raw, size,
-            staffUserId, startAt);
+            mapped, metadata, raw,
+            size, staffUserId, startAt);
     }
     
     @Override
@@ -245,6 +271,7 @@ public class CommerceAvailability {
                 "endAt", endAt,
                 "itemId", itemId,
                 "locationId", locationId,
+                "mapped", mapped,
                 "metadata", metadata,
                 "raw", raw,
                 "size", size,
@@ -260,6 +287,8 @@ public class CommerceAvailability {
         private String itemId;
 
         private String locationId;
+
+        private CommerceAvailabilityMapped mapped;
 
         private List<CommerceMetadata> metadata;
 
@@ -299,6 +328,14 @@ public class CommerceAvailability {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CommerceAvailabilityMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<CommerceMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -333,8 +370,8 @@ public class CommerceAvailability {
         public CommerceAvailability build() {
             return new CommerceAvailability(
                 endAt, itemId, locationId,
-                metadata, raw, size,
-                staffUserId, startAt);
+                mapped, metadata, raw,
+                size, staffUserId, startAt);
         }
 
     }

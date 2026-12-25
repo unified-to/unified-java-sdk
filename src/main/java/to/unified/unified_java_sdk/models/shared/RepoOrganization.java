@@ -41,6 +41,13 @@ public class RepoOrganization {
     @JsonProperty("id")
     private String id;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private RepoOrganizationMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -81,6 +88,7 @@ public class RepoOrganization {
             @JsonProperty("created_at") @Nullable OffsetDateTime createdAt,
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
+            @JsonProperty("mapped") @Nullable RepoOrganizationMapped mapped,
             @JsonProperty("metadata") @Nullable List<RepoMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -91,6 +99,7 @@ public class RepoOrganization {
         this.createdAt = createdAt;
         this.description = description;
         this.id = id;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -103,7 +112,7 @@ public class RepoOrganization {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     public Optional<String> avatarUrl() {
@@ -123,6 +132,13 @@ public class RepoOrganization {
 
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<RepoOrganizationMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<RepoMetadata>> metadata() {
@@ -187,6 +203,15 @@ public class RepoOrganization {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public RepoOrganization withMapped(@Nullable RepoOrganizationMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public RepoOrganization withMetadata(@Nullable List<RepoMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -243,6 +268,7 @@ public class RepoOrganization {
             Utils.enhancedDeepEquals(this.createdAt, other.createdAt) &&
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -255,9 +281,9 @@ public class RepoOrganization {
     public int hashCode() {
         return Utils.enhancedHash(
             avatarUrl, createdAt, description,
-            id, metadata, name,
-            raw, updatedAt, userIds,
-            webUrl);
+            id, mapped, metadata,
+            name, raw, updatedAt,
+            userIds, webUrl);
     }
     
     @Override
@@ -267,6 +293,7 @@ public class RepoOrganization {
                 "createdAt", createdAt,
                 "description", description,
                 "id", id,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -285,6 +312,8 @@ public class RepoOrganization {
         private String description;
 
         private String id;
+
+        private RepoOrganizationMapped mapped;
 
         private List<RepoMetadata> metadata;
 
@@ -322,6 +351,14 @@ public class RepoOrganization {
 
         public Builder id(@Nullable String id) {
             this.id = id;
+            return this;
+        }
+
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable RepoOrganizationMapped mapped) {
+            this.mapped = mapped;
             return this;
         }
 
@@ -364,9 +401,9 @@ public class RepoOrganization {
         public RepoOrganization build() {
             return new RepoOrganization(
                 avatarUrl, createdAt, description,
-                id, metadata, name,
-                raw, updatedAt, userIds,
-                webUrl);
+                id, mapped, metadata,
+                name, raw, updatedAt,
+                userIds, webUrl);
         }
 
     }

@@ -31,3 +31,4 @@ GetCommerceTableQueryParamFields value = GetCommerceTableQueryParamFields.ID;
 | `SALESORDER_IDS`       | salesorder_ids         |
 | `METADATA`             | metadata               |
 | `RAW`                  | raw                    |
+| `MAPPED`               | mapped                 |

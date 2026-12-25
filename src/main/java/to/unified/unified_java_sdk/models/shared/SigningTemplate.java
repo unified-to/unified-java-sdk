@@ -55,6 +55,13 @@ public class SigningTemplate {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private SigningTemplateMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -88,6 +95,7 @@ public class SigningTemplate {
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable SigningTemplateMapped mapped,
             @JsonProperty("metadata") @Nullable List<SigningMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -97,6 +105,7 @@ public class SigningTemplate {
         this.description = description;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -106,7 +115,8 @@ public class SigningTemplate {
     public SigningTemplate() {
         this(null, null, null,
             null, null, null,
-            null, null, null);
+            null, null, null,
+            null);
     }
 
     /**
@@ -142,6 +152,13 @@ public class SigningTemplate {
      */
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<SigningTemplateMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<SigningMetadata>> metadata() {
@@ -219,6 +236,15 @@ public class SigningTemplate {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public SigningTemplate withMapped(@Nullable SigningTemplateMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public SigningTemplate withMetadata(@Nullable List<SigningMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -267,6 +293,7 @@ public class SigningTemplate {
             Utils.enhancedDeepEquals(this.description, other.description) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -277,8 +304,9 @@ public class SigningTemplate {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, creatorId, description,
-            id, isActive, metadata,
-            name, raw, updatedAt);
+            id, isActive, mapped,
+            metadata, name, raw,
+            updatedAt);
     }
     
     @Override
@@ -289,6 +317,7 @@ public class SigningTemplate {
                 "description", description,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -307,6 +336,8 @@ public class SigningTemplate {
         private String id;
 
         private Boolean isActive;
+
+        private SigningTemplateMapped mapped;
 
         private List<SigningMetadata> metadata;
 
@@ -360,6 +391,14 @@ public class SigningTemplate {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable SigningTemplateMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<SigningMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -392,8 +431,9 @@ public class SigningTemplate {
         public SigningTemplate build() {
             return new SigningTemplate(
                 createdAt, creatorId, description,
-                id, isActive, metadata,
-                name, raw, updatedAt);
+                id, isActive, mapped,
+                metadata, name, raw,
+                updatedAt);
         }
 
     }

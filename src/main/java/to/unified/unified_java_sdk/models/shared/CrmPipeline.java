@@ -48,6 +48,13 @@ public class CrmPipeline {
     @JsonProperty("is_active")
     private Boolean isActive;
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("mapped")
+    private CrmPipelineMapped mapped;
+
 
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("metadata")
@@ -82,6 +89,7 @@ public class CrmPipeline {
             @JsonProperty("display_order") @Nullable Double displayOrder,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("is_active") @Nullable Boolean isActive,
+            @JsonProperty("mapped") @Nullable CrmPipelineMapped mapped,
             @JsonProperty("metadata") @Nullable List<CrmMetadata> metadata,
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("raw") @Nullable Map<String, Object> raw,
@@ -92,6 +100,7 @@ public class CrmPipeline {
         this.displayOrder = displayOrder;
         this.id = id;
         this.isActive = isActive;
+        this.mapped = mapped;
         this.metadata = metadata;
         this.name = name;
         this.raw = raw;
@@ -103,7 +112,7 @@ public class CrmPipeline {
         this(null, null, null,
             null, null, null,
             null, null, null,
-            null);
+            null, null);
     }
 
     /**
@@ -127,6 +136,13 @@ public class CrmPipeline {
 
     public Optional<Boolean> isActive() {
         return Optional.ofNullable(this.isActive);
+    }
+
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public Optional<CrmPipelineMapped> mapped() {
+        return Optional.ofNullable(this.mapped);
     }
 
     public Optional<List<CrmMetadata>> metadata() {
@@ -190,6 +206,15 @@ public class CrmPipeline {
     }
 
 
+    /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     */
+    public CrmPipeline withMapped(@Nullable CrmPipelineMapped mapped) {
+        this.mapped = mapped;
+        return this;
+    }
+
+
     public CrmPipeline withMetadata(@Nullable List<CrmMetadata> metadata) {
         this.metadata = metadata;
         return this;
@@ -238,6 +263,7 @@ public class CrmPipeline {
             Utils.enhancedDeepEquals(this.displayOrder, other.displayOrder) &&
             Utils.enhancedDeepEquals(this.id, other.id) &&
             Utils.enhancedDeepEquals(this.isActive, other.isActive) &&
+            Utils.enhancedDeepEquals(this.mapped, other.mapped) &&
             Utils.enhancedDeepEquals(this.metadata, other.metadata) &&
             Utils.enhancedDeepEquals(this.name, other.name) &&
             Utils.enhancedDeepEquals(this.raw, other.raw) &&
@@ -249,9 +275,9 @@ public class CrmPipeline {
     public int hashCode() {
         return Utils.enhancedHash(
             createdAt, dealProbability, displayOrder,
-            id, isActive, metadata,
-            name, raw, stages,
-            updatedAt);
+            id, isActive, mapped,
+            metadata, name, raw,
+            stages, updatedAt);
     }
     
     @Override
@@ -262,6 +288,7 @@ public class CrmPipeline {
                 "displayOrder", displayOrder,
                 "id", id,
                 "isActive", isActive,
+                "mapped", mapped,
                 "metadata", metadata,
                 "name", name,
                 "raw", raw,
@@ -281,6 +308,8 @@ public class CrmPipeline {
         private String id;
 
         private Boolean isActive;
+
+        private CrmPipelineMapped mapped;
 
         private List<CrmMetadata> metadata;
 
@@ -324,6 +353,14 @@ public class CrmPipeline {
             return this;
         }
 
+        /**
+         * Values from this connection's saved field mappings, keyed by the mapping's name
+         */
+        public Builder mapped(@Nullable CrmPipelineMapped mapped) {
+            this.mapped = mapped;
+            return this;
+        }
+
         public Builder metadata(@Nullable List<CrmMetadata> metadata) {
             this.metadata = metadata;
             return this;
@@ -355,9 +392,9 @@ public class CrmPipeline {
         public CrmPipeline build() {
             return new CrmPipeline(
                 createdAt, dealProbability, displayOrder,
-                id, isActive, metadata,
-                name, raw, stages,
-                updatedAt);
+                id, isActive, mapped,
+                metadata, name, raw,
+                stages, updatedAt);
         }
 
     }
