@@ -796,6 +796,9 @@ public class UnifiedTo {
     private final Environment environment;
 
 
+    private final Fieldmapping fieldmapping;
+
+
     private final Integration integration;
 
 
@@ -2081,6 +2084,11 @@ public class UnifiedTo {
     }
 
 
+    public Fieldmapping fieldmapping() {
+        return fieldmapping;
+    }
+
+
     public Integration integration() {
         return integration;
     }
@@ -2535,6 +2543,7 @@ public class UnifiedTo {
         this.apicall = new Apicall(sdkConfiguration);
         this.connection = new Connection(sdkConfiguration);
         this.environment = new Environment(sdkConfiguration);
+        this.fieldmapping = new Fieldmapping(sdkConfiguration);
         this.integration = new Integration(sdkConfiguration);
         this.auth = new Auth(sdkConfiguration);
         this.login = new Login(sdkConfiguration);

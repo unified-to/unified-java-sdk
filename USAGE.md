@@ -27,7 +27,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("edb0d2e3-0423-41cd-a625-31ad3cf590e1")
+                    .id("9e54d191-652e-4a95-9463-c6c6e23cf30d")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -39,7 +39,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-23T09:45:13.028Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-23T15:36:13.964Z"))
                     .build())
                 .connectionId("<id>")
                 .build();

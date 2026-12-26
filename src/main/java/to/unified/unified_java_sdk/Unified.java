@@ -17,6 +17,8 @@ import to.unified.unified_java_sdk.models.operations.CreateUnifiedConnectionRequ
 import to.unified.unified_java_sdk.models.operations.CreateUnifiedConnectionResponse;
 import to.unified.unified_java_sdk.models.operations.CreateUnifiedEnvironmentRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreateUnifiedEnvironmentResponse;
+import to.unified.unified_java_sdk.models.operations.CreateUnifiedFieldmappingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.CreateUnifiedFieldmappingResponse;
 import to.unified.unified_java_sdk.models.operations.CreateUnifiedSecretsmanagerRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.CreateUnifiedSecretsmanagerResponse;
 import to.unified.unified_java_sdk.models.operations.CreateUnifiedWebhookRequest;
@@ -30,6 +32,9 @@ import to.unified.unified_java_sdk.models.operations.GetUnifiedApicallResponse;
 import to.unified.unified_java_sdk.models.operations.GetUnifiedConnectionRequest;
 import to.unified.unified_java_sdk.models.operations.GetUnifiedConnectionRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetUnifiedConnectionResponse;
+import to.unified.unified_java_sdk.models.operations.GetUnifiedFieldmappingRequest;
+import to.unified.unified_java_sdk.models.operations.GetUnifiedFieldmappingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.GetUnifiedFieldmappingResponse;
 import to.unified.unified_java_sdk.models.operations.GetUnifiedIntegrationAuthRequest;
 import to.unified.unified_java_sdk.models.operations.GetUnifiedIntegrationAuthRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.GetUnifiedIntegrationAuthResponse;
@@ -59,6 +64,9 @@ import to.unified.unified_java_sdk.models.operations.ListUnifiedConnectionsReque
 import to.unified.unified_java_sdk.models.operations.ListUnifiedConnectionsResponse;
 import to.unified.unified_java_sdk.models.operations.ListUnifiedEnvironmentsRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListUnifiedEnvironmentsResponse;
+import to.unified.unified_java_sdk.models.operations.ListUnifiedFieldmappingsRequest;
+import to.unified.unified_java_sdk.models.operations.ListUnifiedFieldmappingsRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.ListUnifiedFieldmappingsResponse;
 import to.unified.unified_java_sdk.models.operations.ListUnifiedIntegrationWorkspacesRequest;
 import to.unified.unified_java_sdk.models.operations.ListUnifiedIntegrationWorkspacesRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.ListUnifiedIntegrationWorkspacesResponse;
@@ -91,6 +99,9 @@ import to.unified.unified_java_sdk.models.operations.ListUnifiedWorkspaceintegra
 import to.unified.unified_java_sdk.models.operations.PatchUnifiedConnectionRequest;
 import to.unified.unified_java_sdk.models.operations.PatchUnifiedConnectionRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.PatchUnifiedConnectionResponse;
+import to.unified.unified_java_sdk.models.operations.PatchUnifiedFieldmappingRequest;
+import to.unified.unified_java_sdk.models.operations.PatchUnifiedFieldmappingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.PatchUnifiedFieldmappingResponse;
 import to.unified.unified_java_sdk.models.operations.PatchUnifiedSecretsmanagerRequest;
 import to.unified.unified_java_sdk.models.operations.PatchUnifiedSecretsmanagerRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.PatchUnifiedSecretsmanagerResponse;
@@ -112,6 +123,9 @@ import to.unified.unified_java_sdk.models.operations.RemoveUnifiedConnectionResp
 import to.unified.unified_java_sdk.models.operations.RemoveUnifiedEnvironmentRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveUnifiedEnvironmentRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.RemoveUnifiedEnvironmentResponse;
+import to.unified.unified_java_sdk.models.operations.RemoveUnifiedFieldmappingRequest;
+import to.unified.unified_java_sdk.models.operations.RemoveUnifiedFieldmappingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.RemoveUnifiedFieldmappingResponse;
 import to.unified.unified_java_sdk.models.operations.RemoveUnifiedPersonRequest;
 import to.unified.unified_java_sdk.models.operations.RemoveUnifiedPersonRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.RemoveUnifiedPersonResponse;
@@ -127,6 +141,9 @@ import to.unified.unified_java_sdk.models.operations.RemoveUnifiedWorkspaceinteg
 import to.unified.unified_java_sdk.models.operations.UpdateUnifiedConnectionRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateUnifiedConnectionRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdateUnifiedConnectionResponse;
+import to.unified.unified_java_sdk.models.operations.UpdateUnifiedFieldmappingRequest;
+import to.unified.unified_java_sdk.models.operations.UpdateUnifiedFieldmappingRequestBuilder;
+import to.unified.unified_java_sdk.models.operations.UpdateUnifiedFieldmappingResponse;
 import to.unified.unified_java_sdk.models.operations.UpdateUnifiedSecretsmanagerRequest;
 import to.unified.unified_java_sdk.models.operations.UpdateUnifiedSecretsmanagerRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdateUnifiedSecretsmanagerResponse;
@@ -143,16 +160,19 @@ import to.unified.unified_java_sdk.models.operations.UpdateUnifiedWorkspaceinteg
 import to.unified.unified_java_sdk.models.operations.UpdateUnifiedWorkspaceintegrationRequestBuilder;
 import to.unified.unified_java_sdk.models.operations.UpdateUnifiedWorkspaceintegrationResponse;
 import to.unified.unified_java_sdk.models.shared.Connection;
+import to.unified.unified_java_sdk.models.shared.Fieldmapping;
 import to.unified.unified_java_sdk.models.shared.SecretsManager;
 import to.unified.unified_java_sdk.models.shared.WorkspaceIntegration;
 import to.unified.unified_java_sdk.operations.CreateUnifiedConnection;
 import to.unified.unified_java_sdk.operations.CreateUnifiedConnectionReauth;
 import to.unified.unified_java_sdk.operations.CreateUnifiedEnvironment;
+import to.unified.unified_java_sdk.operations.CreateUnifiedFieldmapping;
 import to.unified.unified_java_sdk.operations.CreateUnifiedSecretsmanager;
 import to.unified.unified_java_sdk.operations.CreateUnifiedWebhook;
 import to.unified.unified_java_sdk.operations.CreateUnifiedWorkspaceintegration;
 import to.unified.unified_java_sdk.operations.GetUnifiedApicall;
 import to.unified.unified_java_sdk.operations.GetUnifiedConnection;
+import to.unified.unified_java_sdk.operations.GetUnifiedFieldmapping;
 import to.unified.unified_java_sdk.operations.GetUnifiedIntegrationAuth;
 import to.unified.unified_java_sdk.operations.GetUnifiedIssue;
 import to.unified.unified_java_sdk.operations.GetUnifiedPerson;
@@ -163,6 +183,7 @@ import to.unified.unified_java_sdk.operations.ListUnifiedApicalls;
 import to.unified.unified_java_sdk.operations.ListUnifiedApicallusages;
 import to.unified.unified_java_sdk.operations.ListUnifiedConnections;
 import to.unified.unified_java_sdk.operations.ListUnifiedEnvironments;
+import to.unified.unified_java_sdk.operations.ListUnifiedFieldmappings;
 import to.unified.unified_java_sdk.operations.ListUnifiedIntegrationWorkspaces;
 import to.unified.unified_java_sdk.operations.ListUnifiedIntegrations;
 import to.unified.unified_java_sdk.operations.ListUnifiedIssues;
@@ -174,6 +195,7 @@ import to.unified.unified_java_sdk.operations.ListUnifiedSecretsmanagers;
 import to.unified.unified_java_sdk.operations.ListUnifiedWebhooks;
 import to.unified.unified_java_sdk.operations.ListUnifiedWorkspaceintegrations;
 import to.unified.unified_java_sdk.operations.PatchUnifiedConnection;
+import to.unified.unified_java_sdk.operations.PatchUnifiedFieldmapping;
 import to.unified.unified_java_sdk.operations.PatchUnifiedSecretsmanager;
 import to.unified.unified_java_sdk.operations.PatchUnifiedWebhook;
 import to.unified.unified_java_sdk.operations.PatchUnifiedWebhookResume;
@@ -181,11 +203,13 @@ import to.unified.unified_java_sdk.operations.PatchUnifiedWebhookTrigger;
 import to.unified.unified_java_sdk.operations.PatchUnifiedWorkspaceintegration;
 import to.unified.unified_java_sdk.operations.RemoveUnifiedConnection;
 import to.unified.unified_java_sdk.operations.RemoveUnifiedEnvironment;
+import to.unified.unified_java_sdk.operations.RemoveUnifiedFieldmapping;
 import to.unified.unified_java_sdk.operations.RemoveUnifiedPerson;
 import to.unified.unified_java_sdk.operations.RemoveUnifiedSecretsmanager;
 import to.unified.unified_java_sdk.operations.RemoveUnifiedWebhook;
 import to.unified.unified_java_sdk.operations.RemoveUnifiedWorkspaceintegration;
 import to.unified.unified_java_sdk.operations.UpdateUnifiedConnection;
+import to.unified.unified_java_sdk.operations.UpdateUnifiedFieldmapping;
 import to.unified.unified_java_sdk.operations.UpdateUnifiedSecretsmanager;
 import to.unified.unified_java_sdk.operations.UpdateUnifiedWebhook;
 import to.unified.unified_java_sdk.operations.UpdateUnifiedWebhookResume;
@@ -337,6 +361,40 @@ public class Unified {
     public CreateUnifiedEnvironmentResponse createUnifiedEnvironment(@Nonnull List<String> request, @Nullable Options options) {
         RequestOperation<List<String>, CreateUnifiedEnvironmentResponse> operation
               = new CreateUnifiedEnvironment.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Create field mappings for an integration and object
+     * 
+     * @return The call builder
+     */
+    public CreateUnifiedFieldmappingRequestBuilder createUnifiedFieldmapping() {
+        return new CreateUnifiedFieldmappingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Create field mappings for an integration and object
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreateUnifiedFieldmappingResponse createUnifiedFieldmapping(@Nonnull Fieldmapping request) {
+        return createUnifiedFieldmapping(request, null);
+    }
+
+    /**
+     * Create field mappings for an integration and object
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public CreateUnifiedFieldmappingResponse createUnifiedFieldmapping(@Nonnull Fieldmapping request, @Nullable Options options) {
+        RequestOperation<Fieldmapping, CreateUnifiedFieldmappingResponse> operation
+              = new CreateUnifiedFieldmapping.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -519,6 +577,40 @@ public class Unified {
     public GetUnifiedConnectionResponse getUnifiedConnection(@Nonnull GetUnifiedConnectionRequest request, @Nullable Options options) {
         RequestOperation<GetUnifiedConnectionRequest, GetUnifiedConnectionResponse> operation
               = new GetUnifiedConnection.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Retrieve field mappings
+     * 
+     * @return The call builder
+     */
+    public GetUnifiedFieldmappingRequestBuilder getUnifiedFieldmapping() {
+        return new GetUnifiedFieldmappingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Retrieve field mappings
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetUnifiedFieldmappingResponse getUnifiedFieldmapping(@Nonnull GetUnifiedFieldmappingRequest request) {
+        return getUnifiedFieldmapping(request, null);
+    }
+
+    /**
+     * Retrieve field mappings
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public GetUnifiedFieldmappingResponse getUnifiedFieldmapping(@Nonnull GetUnifiedFieldmappingRequest request, @Nullable Options options) {
+        RequestOperation<GetUnifiedFieldmappingRequest, GetUnifiedFieldmappingResponse> operation
+              = new GetUnifiedFieldmapping.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 
@@ -891,6 +983,40 @@ public class Unified {
         RequestlessOperation<ListUnifiedEnvironmentsResponse> operation
             = new ListUnifiedEnvironments.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest());
+    }
+
+    /**
+     * List field mappings
+     * 
+     * @return The call builder
+     */
+    public ListUnifiedFieldmappingsRequestBuilder listUnifiedFieldmappings() {
+        return new ListUnifiedFieldmappingsRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * List field mappings
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListUnifiedFieldmappingsResponse listUnifiedFieldmappings(@Nonnull ListUnifiedFieldmappingsRequest request) {
+        return listUnifiedFieldmappings(request, null);
+    }
+
+    /**
+     * List field mappings
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public ListUnifiedFieldmappingsResponse listUnifiedFieldmappings(@Nonnull ListUnifiedFieldmappingsRequest request, @Nullable Options options) {
+        RequestOperation<ListUnifiedFieldmappingsRequest, ListUnifiedFieldmappingsResponse> operation
+              = new ListUnifiedFieldmappings.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
     }
 
     /**
@@ -1272,6 +1398,40 @@ public class Unified {
     }
 
     /**
+     * Update field mappings
+     * 
+     * @return The call builder
+     */
+    public PatchUnifiedFieldmappingRequestBuilder patchUnifiedFieldmapping() {
+        return new PatchUnifiedFieldmappingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update field mappings
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchUnifiedFieldmappingResponse patchUnifiedFieldmapping(@Nonnull PatchUnifiedFieldmappingRequest request) {
+        return patchUnifiedFieldmapping(request, null);
+    }
+
+    /**
+     * Update field mappings
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public PatchUnifiedFieldmappingResponse patchUnifiedFieldmapping(@Nonnull PatchUnifiedFieldmappingRequest request, @Nullable Options options) {
+        RequestOperation<PatchUnifiedFieldmappingRequest, PatchUnifiedFieldmappingResponse> operation
+              = new PatchUnifiedFieldmapping.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Update secrets manager
      * 
      * @return The call builder
@@ -1552,6 +1712,40 @@ public class Unified {
     }
 
     /**
+     * Remove field mappings
+     * 
+     * @return The call builder
+     */
+    public RemoveUnifiedFieldmappingRequestBuilder removeUnifiedFieldmapping() {
+        return new RemoveUnifiedFieldmappingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Remove field mappings
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemoveUnifiedFieldmappingResponse removeUnifiedFieldmapping(@Nonnull RemoveUnifiedFieldmappingRequest request) {
+        return removeUnifiedFieldmapping(request, null);
+    }
+
+    /**
+     * Remove field mappings
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public RemoveUnifiedFieldmappingResponse removeUnifiedFieldmapping(@Nonnull RemoveUnifiedFieldmappingRequest request, @Nullable Options options) {
+        RequestOperation<RemoveUnifiedFieldmappingRequest, RemoveUnifiedFieldmappingResponse> operation
+              = new RemoveUnifiedFieldmapping.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
      * Erase email addresses from the unified persons
      * 
      * @return The call builder
@@ -1718,6 +1912,40 @@ public class Unified {
     public UpdateUnifiedConnectionResponse updateUnifiedConnection(@Nonnull UpdateUnifiedConnectionRequest request, @Nullable Options options) {
         RequestOperation<UpdateUnifiedConnectionRequest, UpdateUnifiedConnectionResponse> operation
               = new UpdateUnifiedConnection.Sync(sdkConfiguration, options, _headers);
+        return operation.handleResponse(operation.doRequest(request));
+    }
+
+    /**
+     * Update field mappings
+     * 
+     * @return The call builder
+     */
+    public UpdateUnifiedFieldmappingRequestBuilder updateUnifiedFieldmapping() {
+        return new UpdateUnifiedFieldmappingRequestBuilder(sdkConfiguration);
+    }
+
+    /**
+     * Update field mappings
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdateUnifiedFieldmappingResponse updateUnifiedFieldmapping(@Nonnull UpdateUnifiedFieldmappingRequest request) {
+        return updateUnifiedFieldmapping(request, null);
+    }
+
+    /**
+     * Update field mappings
+     * 
+     * @param request The request object containing all the parameters for the API call.
+     * @param options additional options
+     * @return The response from the API call
+     * @throws RuntimeException subclass if the API call fails
+     */
+    public UpdateUnifiedFieldmappingResponse updateUnifiedFieldmapping(@Nonnull UpdateUnifiedFieldmappingRequest request, @Nullable Options options) {
+        RequestOperation<UpdateUnifiedFieldmappingRequest, UpdateUnifiedFieldmappingResponse> operation
+              = new UpdateUnifiedFieldmapping.Sync(sdkConfiguration, options, _headers);
         return operation.handleResponse(operation.doRequest(request));
     }
 

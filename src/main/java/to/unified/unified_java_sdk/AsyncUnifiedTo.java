@@ -515,6 +515,8 @@ public class AsyncUnifiedTo {
 
     private final AsyncEnvironment environment;
 
+    private final AsyncFieldmapping fieldmapping;
+
     private final AsyncIntegration integration;
 
     private final AsyncAuth auth;
@@ -1539,6 +1541,10 @@ public class AsyncUnifiedTo {
         return environment;
     }
 
+    public AsyncFieldmapping fieldmapping() {
+        return fieldmapping;
+    }
+
     public AsyncIntegration integration() {
         return integration;
     }
@@ -1836,6 +1842,7 @@ public class AsyncUnifiedTo {
         this.apicall = new AsyncApicall(syncSDK.apicall(), sdkConfiguration);
         this.connection = new AsyncConnection(syncSDK.connection(), sdkConfiguration);
         this.environment = new AsyncEnvironment(syncSDK.environment(), sdkConfiguration);
+        this.fieldmapping = new AsyncFieldmapping(syncSDK.fieldmapping(), sdkConfiguration);
         this.integration = new AsyncIntegration(syncSDK.integration(), sdkConfiguration);
         this.auth = new AsyncAuth(syncSDK.auth(), sdkConfiguration);
         this.login = new AsyncLogin(syncSDK.login(), sdkConfiguration);

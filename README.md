@@ -39,7 +39,7 @@ The samples below show how a published SDK artifact is used:
 
 Gradle:
 ```groovy
-implementation 'to.unified:unified-java-sdk:0.50.55'
+implementation 'to.unified:unified-java-sdk:0.50.56'
 ```
 
 Maven:
@@ -47,7 +47,7 @@ Maven:
 <dependency>
     <groupId>to.unified</groupId>
     <artifactId>unified-java-sdk</artifactId>
-    <version>0.50.55</version>
+    <version>0.50.56</version>
 </dependency>
 ```
 
@@ -99,7 +99,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("edb0d2e3-0423-41cd-a625-31ad3cf590e1")
+                    .id("9e54d191-652e-4a95-9463-c6c6e23cf30d")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -111,7 +111,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-23T09:45:13.028Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-23T15:36:13.964Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -158,7 +158,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("edb0d2e3-0423-41cd-a625-31ad3cf590e1")
+                    .id("9e54d191-652e-4a95-9463-c6c6e23cf30d")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -170,7 +170,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-23T09:45:13.028Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-23T15:36:13.964Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -1645,6 +1645,15 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [listFhirPatients](docs/sdks/fhir/README.md#listfhirpatients) - Search Patient resources
 * [listFhirPractitioners](docs/sdks/fhir/README.md#listfhirpractitioners) - Search Practitioner resources
 * [listFhirProcedures](docs/sdks/fhir/README.md#listfhirprocedures) - Search Procedure resources
+
+### [Fieldmapping](docs/sdks/fieldmapping/README.md)
+
+* [createUnifiedFieldmapping](docs/sdks/fieldmapping/README.md#createunifiedfieldmapping) - Create field mappings for an integration and object
+* [getUnifiedFieldmapping](docs/sdks/fieldmapping/README.md#getunifiedfieldmapping) - Retrieve field mappings
+* [listUnifiedFieldmappings](docs/sdks/fieldmapping/README.md#listunifiedfieldmappings) - List field mappings
+* [patchUnifiedFieldmapping](docs/sdks/fieldmapping/README.md#patchunifiedfieldmapping) - Update field mappings
+* [removeUnifiedFieldmapping](docs/sdks/fieldmapping/README.md#removeunifiedfieldmapping) - Remove field mappings
+* [updateUnifiedFieldmapping](docs/sdks/fieldmapping/README.md#updateunifiedfieldmapping) - Update field mappings
 
 ### [File](docs/sdks/file/README.md)
 
@@ -3485,11 +3494,13 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [createUnifiedConnection](docs/sdks/unified/README.md#createunifiedconnection) - Create connection
 * [createUnifiedConnectionReauth](docs/sdks/unified/README.md#createunifiedconnectionreauth) - Create a re-authorization token for a connection
 * [createUnifiedEnvironment](docs/sdks/unified/README.md#createunifiedenvironment) - Create new environments
+* [createUnifiedFieldmapping](docs/sdks/unified/README.md#createunifiedfieldmapping) - Create field mappings for an integration and object
 * [createUnifiedSecretsmanager](docs/sdks/unified/README.md#createunifiedsecretsmanager) - Create secrets manager
 * [createUnifiedWebhook](docs/sdks/unified/README.md#createunifiedwebhook) - Create webhook subscription
 * [createUnifiedWorkspaceintegration](docs/sdks/unified/README.md#createunifiedworkspaceintegration) - Create workspace integration
 * [getUnifiedApicall](docs/sdks/unified/README.md#getunifiedapicall) - Retrieve specific API Call by its ID
 * [getUnifiedConnection](docs/sdks/unified/README.md#getunifiedconnection) - Retrieve connection
+* [getUnifiedFieldmapping](docs/sdks/unified/README.md#getunifiedfieldmapping) - Retrieve field mappings
 * [getUnifiedIntegrationAuth](docs/sdks/unified/README.md#getunifiedintegrationauth) - Authorize or re-authorize a connection
 * [getUnifiedIssue](docs/sdks/unified/README.md#getunifiedissue) - Retrieve support issue
 * [getUnifiedPerson](docs/sdks/unified/README.md#getunifiedperson) - Retrieve a person by ID
@@ -3500,6 +3511,7 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [listUnifiedApicallusages](docs/sdks/unified/README.md#listunifiedapicallusages) - Returns API call usage
 * [listUnifiedConnections](docs/sdks/unified/README.md#listunifiedconnections) - List all connections
 * [listUnifiedEnvironments](docs/sdks/unified/README.md#listunifiedenvironments) - Returns all environments
+* [listUnifiedFieldmappings](docs/sdks/unified/README.md#listunifiedfieldmappings) - List field mappings
 * [listUnifiedIntegrationWorkspaces](docs/sdks/unified/README.md#listunifiedintegrationworkspaces) - Returns all activated integrations in a workspace
 * [listUnifiedIntegrations](docs/sdks/unified/README.md#listunifiedintegrations) - Returns all integrations
 * [listUnifiedIssues](docs/sdks/unified/README.md#listunifiedissues) - List support issues
@@ -3511,6 +3523,7 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [listUnifiedWebhooks](docs/sdks/unified/README.md#listunifiedwebhooks) - Returns all registered webhooks
 * [listUnifiedWorkspaceintegrations](docs/sdks/unified/README.md#listunifiedworkspaceintegrations) - List workspace integrations
 * [patchUnifiedConnection](docs/sdks/unified/README.md#patchunifiedconnection) - Update connection
+* [patchUnifiedFieldmapping](docs/sdks/unified/README.md#patchunifiedfieldmapping) - Update field mappings
 * [patchUnifiedSecretsmanager](docs/sdks/unified/README.md#patchunifiedsecretsmanager) - Update secrets manager
 * [patchUnifiedWebhook](docs/sdks/unified/README.md#patchunifiedwebhook) - Update webhook subscription
 * [patchUnifiedWebhookResume](docs/sdks/unified/README.md#patchunifiedwebhookresume) - Resume an unhealthy webhook subscription
@@ -3518,11 +3531,13 @@ For full model-specific examples (including Java 11/16/21 variants), see each un
 * [patchUnifiedWorkspaceintegration](docs/sdks/unified/README.md#patchunifiedworkspaceintegration) - Update workspace integration
 * [removeUnifiedConnection](docs/sdks/unified/README.md#removeunifiedconnection) - Remove connection
 * [removeUnifiedEnvironment](docs/sdks/unified/README.md#removeunifiedenvironment) - Remove an environment
+* [removeUnifiedFieldmapping](docs/sdks/unified/README.md#removeunifiedfieldmapping) - Remove field mappings
 * [removeUnifiedPerson](docs/sdks/unified/README.md#removeunifiedperson) - Erase email addresses from the unified persons
 * [removeUnifiedSecretsmanager](docs/sdks/unified/README.md#removeunifiedsecretsmanager) - Remove secrets manager
 * [removeUnifiedWebhook](docs/sdks/unified/README.md#removeunifiedwebhook) - Remove webhook subscription
 * [removeUnifiedWorkspaceintegration](docs/sdks/unified/README.md#removeunifiedworkspaceintegration) - Remove workspace integration
 * [updateUnifiedConnection](docs/sdks/unified/README.md#updateunifiedconnection) - Update connection
+* [updateUnifiedFieldmapping](docs/sdks/unified/README.md#updateunifiedfieldmapping) - Update field mappings
 * [updateUnifiedSecretsmanager](docs/sdks/unified/README.md#updateunifiedsecretsmanager) - Update secrets manager
 * [updateUnifiedWebhook](docs/sdks/unified/README.md#updateunifiedwebhook) - Update webhook subscription
 * [updateUnifiedWebhookResume](docs/sdks/unified/README.md#updateunifiedwebhookresume) - Resume an unhealthy webhook subscription
@@ -3699,7 +3714,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("edb0d2e3-0423-41cd-a625-31ad3cf590e1")
+                    .id("9e54d191-652e-4a95-9463-c6c6e23cf30d")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3711,7 +3726,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-23T09:45:13.028Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-23T15:36:13.964Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3759,7 +3774,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("edb0d2e3-0423-41cd-a625-31ad3cf590e1")
+                    .id("9e54d191-652e-4a95-9463-c6c6e23cf30d")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -3771,7 +3786,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-23T09:45:13.028Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-23T15:36:13.964Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
@@ -3838,7 +3853,7 @@ public class Application {
                         .currency("CAD")
                         .customerDefinedCode("6170")
                         .description("Comedo vilitas harum cupiditate animus quo iste.")
-                        .id("edb0d2e3-0423-41cd-a625-31ad3cf590e1")
+                        .id("9e54d191-652e-4a95-9463-c6c6e23cf30d")
                         .isPayable(false)
                         .metadata(List.of())
                         .name("Savings Account")
@@ -3850,7 +3865,7 @@ public class Application {
                                 .originalType("peccatus")
                                 .build()))
                         .type(Type.ACCOUNTS_RECEIVABLE)
-                        .updatedAt(OffsetDateTime.parse("2023-08-23T09:45:13.028Z"))
+                        .updatedAt(OffsetDateTime.parse("2023-08-23T15:36:13.964Z"))
                         .build())
                     .connectionId("<id>")
                     .build();
@@ -4005,7 +4020,7 @@ public class Application {
                     .currency("CAD")
                     .customerDefinedCode("6170")
                     .description("Comedo vilitas harum cupiditate animus quo iste.")
-                    .id("edb0d2e3-0423-41cd-a625-31ad3cf590e1")
+                    .id("9e54d191-652e-4a95-9463-c6c6e23cf30d")
                     .isPayable(false)
                     .metadata(List.of())
                     .name("Savings Account")
@@ -4017,7 +4032,7 @@ public class Application {
                             .originalType("peccatus")
                             .build()))
                     .type(Type.ACCOUNTS_RECEIVABLE)
-                    .updatedAt(OffsetDateTime.parse("2023-08-23T09:45:13.028Z"))
+                    .updatedAt(OffsetDateTime.parse("2023-08-23T15:36:13.964Z"))
                     .build())
                 .connectionId("<id>")
                 .build();
